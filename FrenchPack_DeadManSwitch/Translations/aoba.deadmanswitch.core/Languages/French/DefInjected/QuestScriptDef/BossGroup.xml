@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.questNameRules.rulesStrings>
+    <li>questName-&gt;bossgroup</li>
+  </DMS_Boss.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->bossgroup</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <DMS_Boss.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;bossgroup</li>
+  </DMS_Boss.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>bossDefeatedLetterLabel->[escortees0_label] defeated</li>
+    <li>bossDefeatedStudyChipLetterText->[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText->[defeated][manufacture]</li>
+    <li>defeated->The wandering [escortees0_label] has been defeated and has dropped a [reward_label]!</li>
+    <li>manufacture->\n\nIf it wasn't get destroyed during the neutralization process, you should be able to find that [reward_label] among the wreckage.</li>
+    <li>study->\n\nYou can unlock subsequent technologies by studying [reward_label].</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [escortees0_label] [defeated] [study] [manufacture] [reward_label] -->
+  <DMS_Boss.questContentRules.rulesStrings>
+    <li>bossDefeatedLetterLabel-&gt;[escortees0_label] vaincu</li>
+    <li>bossDefeatedStudyChipLetterText-&gt;[defeated][study][manufacture]</li>
+    <li>bossDefeatedLetterText-&gt;[defeated][manufacture]</li>
+    <li>defeated-&gt;Le [escortees0_label] errant a été vaincu et a laissé tomber un [reward_label] !</li>
+    <li>manufacture-&gt;\n\nS'il n'a pas été détruit durant la neutralisation, vous devriez retrouver ce [reward_label] parmi les débris.</li>
+    <li>study-&gt;\n\nVous pouvez débloquer les technologies suivantes en étudiant le [reward_label].</li>
+  </DMS_Boss.questContentRules.rulesStrings>
+
+</LanguageData>

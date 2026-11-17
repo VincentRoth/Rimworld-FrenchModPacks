@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: army steed -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <DMS_ArmySteed_APC_Blueprint.label>coursier de l'armée</DMS_ArmySteed_APC_Blueprint.label>
+
+  <!-- EN: An unmanned armored personnel carrier for armed transport, it's operated by an on-board computer and has the capability to carry more than 6 personal and cargos. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_ArmySteed_APC_Blueprint.description>Un transport de troupes blindé sans équipage pour le transport armé, piloté par un ordinateur de bord et capable de transporter plus de 6 personnes et de la cargaison.</DMS_ArmySteed_APC_Blueprint.description>
+
+</LanguageData>

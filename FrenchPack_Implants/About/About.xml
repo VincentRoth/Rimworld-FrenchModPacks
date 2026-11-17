@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Implants</packageId>
+  <name>Traductions françaises - implants et bioniques</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods d'implants, de prothèses et de bioniques.
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Psychic ♛ Implants
+* Crypto Bionics [Forked]
+* More Archotech Implants
+* Integrated Implants
+* Medical System Expansion 2
+* Anima Bionics - Forked
+* Expanded Prosthetics and Organ Engineering - Forked
+* EPOE-Forked: Royalty DLC expansion
+* More Archotech Garbage (Continued)</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>cedaro.psychicimplant</li>
+    <li>echotidefish.cryptobionicsforked</li>
+    <li>legendaryminuteman.mai</li>
+    <li>lts.i</li>
+    <li>mse2.core</li>
+    <li>seti.victor.animabodies</li>
+    <li>vat.epoeforked</li>
+    <li>vat.epoeforkedroyalty</li>
+    <li>zal.morearchotechgarbage</li>
+  </loadAfter>
+</ModMetaData>

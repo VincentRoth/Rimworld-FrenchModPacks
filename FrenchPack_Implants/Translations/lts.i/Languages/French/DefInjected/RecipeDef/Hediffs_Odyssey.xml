@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install emergency vac barrier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <LTS_InstallEmergencyVacseal.label>installer une barrière d'urgence antivide</LTS_InstallEmergencyVacseal.label>
+
+  <!-- EN: Install a emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_InstallEmergencyVacseal.description>Installe une barrière d'urgence antivide.</LTS_InstallEmergencyVacseal.description>
+
+  <!-- EN: Installing emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_InstallEmergencyVacseal.jobString>Installe la barrière d'urgence antivide.</LTS_InstallEmergencyVacseal.jobString>
+
+  <!-- EN: remove emergency vac barrier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <LTS_RemoveEmergencyVacseal.label>retirer une barrière d'urgence antivide</LTS_RemoveEmergencyVacseal.label>
+
+  <!-- EN: Remove emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_RemoveEmergencyVacseal.description>Retire une barrière d'urgence antivide.</LTS_RemoveEmergencyVacseal.description>
+
+  <!-- EN: Removing emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_RemoveEmergencyVacseal.jobString>Retire la barrière d'urgence antivide.</LTS_RemoveEmergencyVacseal.jobString>
+
+</LanguageData>

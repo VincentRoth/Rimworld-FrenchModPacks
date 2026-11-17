@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Exosuit</packageId>
+  <name>Traductions françaises - Exosuit Framework</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de l'Exosuit Framework et des mods qui l'utilisent (DMS MobileDragoon et ses extensions, Praetor Exosuit, Archotech Exosuit de Pesky, P-5000 Powered Work Loader, Loadout Cabinet, Exosuit Dedicated Layer).
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* The Dead Man's Switch - MobileDragoon
+* The Dead Man's Switch - MobileDragoon - Anomaly Add-ons
+* Enemy Mobile Dragoon Restored
+* Adds DMS MobileDragoon Techprints to AncientCorps Cargo Containers - 给失能机关古代军团遗迹添加龙骑兵图纸
+* Exosuit Framework
+* P–5000 Powered Work Loader
+* Praetor Exosuit
+* Exosuit Dedicated Layer
+* Loadout Cabinet (Exosuit Framework Addon)
+* Pesky's Archotech Exosuit - Balanced Edition</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>aoba.deadmanswitch.mobiledragoon</li>
+    <li>aoba.deadmanswitch.mobiledragoon.anomalyaddons</li>
+    <li>rhodacordex.enemy.mobiledragoon.restored</li>
+    <li>shadowstars616.dmsac.mobiledragoon.techprintloot</li>
+    <li>aoba.exosuit.framework</li>
+    <li>aoba.exosuit.powerloader</li>
+    <li>addie.mechanitorexosuit</li>
+    <li>aruminon.exosuitdedicatedlayer</li>
+    <li>lemore.loadoutcabinet</li>
+    <li>pesky.ae.be</li>
+  </loadAfter>
+</ModMetaData>

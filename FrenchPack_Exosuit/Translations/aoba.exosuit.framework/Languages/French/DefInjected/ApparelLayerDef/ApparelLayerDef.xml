@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: core modules -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <ExosuitLayer_Core.label>modules de noyau</ExosuitLayer_Core.label>
+
+  <!-- EN: attachment modules -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <ExosuitLayer_Attach.label>modules de fixation</ExosuitLayer_Attach.label>
+
+  <!-- EN: utility modules -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <ExosuitLayer_Utility.label>modules utilitaires</ExosuitLayer_Utility.label>
+
+</LanguageData>

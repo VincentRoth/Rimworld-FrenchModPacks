@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chameleon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <DMS_Chameleon_TD_Blueprint.label>caméléon</DMS_Chameleon_TD_Blueprint.label>
+
+  <!-- EN: A four-legged heavy automatroid used for anti-tank ambush. It is the main unit used by the colonial fleet to deal with armored regiments. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Chameleon_TD_Blueprint.description>Un automatroïde lourd à quatre pattes utilisé pour les embuscades antichar. C'est l'unité principale employée par la flotte coloniale contre les régiments blindés.</DMS_Chameleon_TD_Blueprint.description>
+
+</LanguageData>

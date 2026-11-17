@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Fortifications</packageId>
+  <name>Traductions françaises - Fortifications</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de la série Fortifications d'AOBA (Néolithique, Médiéval, Industriel, Citadel, Nuclear Dawn, Frontier, Concrete) et du Fortified Features Framework.
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Fortification Industrial - Frontier
+* Fortifications - Industrial
+* Fortification Industrial - Citadel
+* Industrial concrete
+* Fortification Industrial -Nuclear Dawn
+* Fortifications - Medieval
+* Fortifications - Medieval - Material
+* Fortifications - Neolithic
+* Fortified Features Framework</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>aoba.fortress.frontier</li>
+    <li>aoba.fortress.industrial</li>
+    <li>aoba.fortress.industrial.citadel</li>
+    <li>aoba.fortress.industrial.concrete</li>
+    <li>aoba.fortress.industrial.nucleardawn</li>
+    <li>aoba.fortress.medieval</li>
+    <li>aoba.fortress.medieval.material</li>
+    <li>aoba.fortress.neolithic</li>
+    <li>aoba.framework</li>
+  </loadAfter>
+</ModMetaData>

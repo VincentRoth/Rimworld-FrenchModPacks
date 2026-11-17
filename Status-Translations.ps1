@@ -1,0 +1,82 @@
+<#
+.SYNOPSIS
+    Etat d'avancement des traductions par famille (et par mod avec -Detail).
+
+.DESCRIPTION
+    Lit Families.json et TranslationExtractTool\out\<packageId>\Languages\French (lecture seule) :
+    pour chaque mod, compte les entrees (DefInjected + Keyed), celles deja traduites (valeur differente du
+    placeholder TODO, liste complete) et celles restant a traduire. Aucune ecriture, sauf -Csv.
+
+.PARAMETER Detail
+    Affiche aussi une ligne par mod.
+
+.PARAMETER Only
+    Familles a afficher (liste, prefixe FrenchPack_ facultatif), ex. -Only CeleTech,Other.
+
+.PARAMETER Csv
+    Ecrit le detail par mod dans ce fichier CSV.
+
+.EXAMPLE
+    .\Status-Translations.ps1
+    .\Status-Translations.ps1 -Detail -Only CeleTech
+#>
+[CmdletBinding()]
+param(
+    [string]$OutRoot,
+    [string]$Placeholder = 'TODO',
+    [string[]]$Only,
+    [switch]$Detail,
+    [string]$Csv
+)
+$ErrorActionPreference = 'Stop'
+$root = Split-Path -Parent $MyInvocation.MyCommand.Path
+if (-not $OutRoot) { $OutRoot = Join-Path (Split-Path $root -Parent) 'TranslationExtractTool\out' }
+$families = Get-Content (Join-Path $root 'Families.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+$onlyList = @($Only | ForEach-Object { $_ -split '[,;]' } | ForEach-Object { $_.Trim() } | Where-Object { $_ } |
+    ForEach-Object { if ($_ -like 'FrenchPack_*') { $_ } else { "FrenchPack_$_" } })
+
+function Count-Mod([string]$packageId) {
+    $dir = Join-Path $OutRoot "$packageId\Languages\French"
+    $total = 0; $done = 0
+    if (-not (Test-Path $dir)) { return [pscustomobject]@{ Total = 0; Done = 0; Missing = $true } }
+    foreach ($f in Get-ChildItem $dir -Recurse -Filter *.xml) {
+        try { $doc = New-Object System.Xml.XmlDocument; $doc.Load($f.FullName) } catch { continue }
+        foreach ($el in $doc.DocumentElement.ChildNodes) {
+            if ($el.NodeType -ne 'Element') { continue }
+            $total++
+            $lis = @($el.ChildNodes | Where-Object { $_.NodeType -eq 'Element' -and $_.Name -eq 'li' })
+            if ($lis.Count -gt 0) { $todo = @($lis | Where-Object { $_.InnerText.Trim() -eq $Placeholder }).Count -gt 0 }
+            else { $todo = ($el.InnerText.Trim() -eq $Placeholder) -or ($el.InnerText.Trim() -eq '') }
+            if (-not $todo) { $done++ }
+        }
+    }
+    [pscustomobject]@{ Total = $total; Done = $done; Missing = $false }
+}
+
+function Pct($d, $t) { if ($t -eq 0) { '-' } else { '{0,5:N1} %' -f (100.0 * $d / $t) } }
+
+$rows = @(); $famRows = @()
+foreach ($fam in $families) {
+    if ($onlyList.Count -gt 0 -and $onlyList -notcontains $fam.folder) { continue }
+    $ft = 0; $fd = 0; $mt = 0; $mdone = 0
+    foreach ($m in $fam.mods) {
+        $c = Count-Mod $m.packageId
+        $ft += $c.Total; $fd += $c.Done; $mt++
+        if ($c.Total -gt 0 -and $c.Done -eq $c.Total) { $mdone++ }
+        $rows += [pscustomobject]@{
+            Famille = $fam.folder -replace '^FrenchPack_', ''; Mod = $m.name; PackageId = $m.packageId
+            Total = $c.Total; Traduites = $c.Done; Restantes = $c.Total - $c.Done
+            Avancement = (Pct $c.Done $c.Total); Extraction = $(if ($c.Missing) { 'ABSENTE' } else { '' })
+        }
+    }
+    $famRows += [pscustomobject]@{
+        Famille = $fam.folder -replace '^FrenchPack_', ''; Mods = $mt; 'Mods finis' = $mdone
+        Total = $ft; Traduites = $fd; Restantes = $ft - $fd; Avancement = (Pct $fd $ft)
+    }
+}
+
+$famRows | Format-Table -AutoSize
+$tt = ($famRows | Measure-Object Total -Sum).Sum; $td = ($famRows | Measure-Object Traduites -Sum).Sum
+Write-Host ("Total : {0} entrees, {1} traduites, {2} restantes ({3})" -f $tt, $td, ($tt - $td), (Pct $td $tt))
+if ($Detail) { $rows | Sort-Object Famille, @{ Expression = 'Restantes'; Descending = $true } | Format-Table Famille, Mod, Total, Traduites, Restantes, Avancement, Extraction -AutoSize }
+if ($Csv) { $rows | Export-Csv -Path $Csv -NoTypeInformation -Encoding UTF8; Write-Host "CSV : $Csv" }

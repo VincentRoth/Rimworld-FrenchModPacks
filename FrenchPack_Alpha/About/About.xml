@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Alpha</packageId>
+  <name>Traductions françaises - mods Alpha</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises d'Alpha Animals, Alpha Genes et Alpha Implants.
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Alpha Animals
+* Alpha Genes
+* Alpha Implants</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>sarg.alphaanimals</li>
+    <li>sarg.alphagenes</li>
+    <li>sarg.alphaimplants</li>
+  </loadAfter>
+</ModMetaData>

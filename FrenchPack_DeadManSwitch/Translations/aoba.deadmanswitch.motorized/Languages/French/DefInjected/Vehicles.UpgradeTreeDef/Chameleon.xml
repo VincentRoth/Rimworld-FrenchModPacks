@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Main Turret -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.0.gizmoLabel>Tourelle princ.</DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.0.gizmoLabel>
+
+  <!-- EN: coaxial MG -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.1.gizmoLabel>mitr. coaxiale</DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.1.gizmoLabel>
+
+  <!-- EN: Left Grenade Launcher -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.2.gizmoLabel>Lance-grenades gauche</DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.2.gizmoLabel>
+
+  <!-- EN: Right Grenade Launcher -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.3.gizmoLabel>Lance-grenades droit</DMS_Chameleon_UpgradeTree.nodes.0.upgrades.0.turrets.3.gizmoLabel>
+
+  <!-- EN: Kord HMG -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMS_Chameleon_UpgradeTree.nodes.1.label>Kord lourde</DMS_Chameleon_UpgradeTree.nodes.1.label>
+
+  <!-- EN: Replace the light machine gun under chassis with Kord heavy machine gun -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <DMS_Chameleon_UpgradeTree.nodes.1.description>Remplace la mitrailleuse légère sous le châssis par une mitrailleuse lourde Kord</DMS_Chameleon_UpgradeTree.nodes.1.description>
+
+  <!-- EN: coaxial MG -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DMS_Chameleon_UpgradeTree.nodes.1.upgrades.0.turrets.0.gizmoLabel>mitr. coaxiale</DMS_Chameleon_UpgradeTree.nodes.1.upgrades.0.turrets.0.gizmoLabel>
+
+  <!-- EN: coaxial MG -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <DMS_Chameleon_UpgradeTree.nodes.2.upgrades.0.turrets.0.gizmoLabel>mitr. coaxiale</DMS_Chameleon_UpgradeTree.nodes.2.upgrades.0.turrets.0.gizmoLabel>
+
+</LanguageData>

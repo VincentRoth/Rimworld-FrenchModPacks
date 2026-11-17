@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.DeadManSwitch</packageId>
+  <name>Traductions françaises - The Dead Man's Switch</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de The Dead Man's Switch, de ses extensions (dont AncientCorps et MobileDragoon) et de ses correctifs.
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* The Dead Man's Switch - AncientCorps
+* The Dead Man's Switch
+* The Dead Man's Switch - Motorized
+* The Dead Man's Switch - Synthetic
+* The Dead Man's Switch - Expedition
+* The Dead Man's Switch - Additional Upgrades
+* The Dead Man's Switch - More Upgrades
+* The Dead Man's Switch - Control Spine
+* Dead Man Switch - Craftables
+* Resurrect Enemy Mechanoids - Dead Man's Switch Patch</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>aoba.deadmanswitch.ancientcorps</li>
+    <li>aoba.deadmanswitch.core</li>
+    <li>aoba.deadmanswitch.motorized</li>
+    <li>aoba.deadmanswitch.synthetic</li>
+    <li>aoba.deadmanswitch.expedition</li>
+    <li>wsp.deadmanswitch.upgrades</li>
+    <li>ntm.deadmanswitch.upgrades</li>
+    <li>riko.controlspine</li>
+    <li>excalibar.dmscraftable</li>
+    <li>valissa.dms.enemymechresurrection</li>
+  </loadAfter>
+</ModMetaData>

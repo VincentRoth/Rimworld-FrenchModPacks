@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.VanillaExpanded</packageId>
+  <name>Traductions françaises - Vanilla Expanded</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de la série Vanilla Expanded : xénotypes de Vanilla Races Expanded (Archon, Fungoid, Genie, Highmate, Hussar, Insector, Lycanthrope, Phytokin, Pigskin, Sanguophage, Saurid, Starjack, Waster), Vanilla Genetics Expanded, Memes and Structures et Quests - Ancients.
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Vanilla Races Expanded - Archon
+* Vanilla Races Expanded - Fungoid
+* Vanilla Races Expanded - Genie
+* Vanilla Races Expanded - Highmate
+* Vanilla Races Expanded - Hussar
+* Vanilla Races Expanded - Insector
+* Vanilla Races Expanded - Lycanthrope
+* Vanilla Races Expanded - Phytokin
+* Vanilla Races Expanded - Pigskin
+* Vanilla Races Expanded - Sanguophage
+* Vanilla Races Expanded - Saurid
+* Vanilla Races Expanded - Starjack
+* Vanilla Races Expanded - Waster
+* Vanilla Genetics Expanded
+* Vanilla Ideology Expanded - Memes and Structures
+* Vanilla Quests Expanded - Ancients</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>vanillaracesexpanded.archon</li>
+    <li>vanillaracesexpanded.fungoid</li>
+    <li>vanillaracesexpanded.genie</li>
+    <li>vanillaracesexpanded.highmate</li>
+    <li>vanillaracesexpanded.hussar</li>
+    <li>vanillaracesexpanded.insector</li>
+    <li>vanillaracesexpanded.lycanthrope</li>
+    <li>vanillaracesexpanded.phytokin</li>
+    <li>vanillaracesexpanded.pigskin</li>
+    <li>vanillaracesexpanded.sanguophage</li>
+    <li>vanillaracesexpanded.saurid</li>
+    <li>vanillaracesexpanded.starjack</li>
+    <li>vanillaracesexpanded.waster</li>
+    <li>vanillaexpanded.vgeneticse</li>
+    <li>vanillaexpanded.vmemese</li>
+    <li>vanillaquestsexpanded.ancients</li>
+  </loadAfter>
+</ModMetaData>

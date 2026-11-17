@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: carry to archotech gene extractor -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <MAG_CarryToArchotechGeneExtractor.label>porter à l'extracteur de gènes archotech</MAG_CarryToArchotechGeneExtractor.label>
+
+  <!-- EN: extract genes -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <MAG_CarryToArchotechGeneExtractor.verb>extraire des gènes</MAG_CarryToArchotechGeneExtractor.verb>
+
+  <!-- EN: extracting genes from -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <MAG_CarryToArchotechGeneExtractor.gerund>extraction de gènes de</MAG_CarryToArchotechGeneExtractor.gerund>
+
+</LanguageData>

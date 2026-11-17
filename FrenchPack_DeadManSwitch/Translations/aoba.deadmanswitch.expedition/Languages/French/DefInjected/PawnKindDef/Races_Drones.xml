@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: wildfowl -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <DMSE_Drone_Wildfowl.label>sauvagine</DMSE_Drone_Wildfowl.label>
+
+  <!-- EN: wildfowls -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <DMSE_Drone_Wildfowl.labelPlural>sauvagines</DMSE_Drone_Wildfowl.labelPlural>
+
+</LanguageData>

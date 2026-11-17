@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Other</packageId>
+  <name>Traductions françaises - autres mods</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de divers mods : Rimpacts, Worksites Expanded, Better Distress Call, Sunset Technology 3, Fray of the Fog, Ancient urban ruins, Intimacy, GravTech, et d'autres qui ajoutent des gènes ou des implants.
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Rimworld Courier
+* Biotech for Gravship
+* GravTech
+* More Persona Traits
+* EBSG Framework
+* Worksites Expanded
+* Intimacy - Friends n' Lovers
+* Intimacy - Gender Works
+* Better Distress Call
+* Fray of the Fog
+* Sunset Technology 3
+* RimPacts - Diplomacy Overhaul
+* Ancient urban ruins</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>akaired.rimworldcourier</li>
+    <li>als.biotechgravship</li>
+    <li>als.gravtech</li>
+    <li>arquebus.morepersonatraits</li>
+    <li>ebsg.framework</li>
+    <li>godsfathermixtape.worksitesexpanded</li>
+    <li>lovelydovey.sex.witheuterpe</li>
+    <li>lovelydovey.sex.withrosaline</li>
+    <li>nalzurin.betterdistresscall</li>
+    <li>notdvd.fraymod</li>
+    <li>sunsetmoderteam.sunsettechnology3</li>
+    <li>wowgag.rimpacts</li>
+    <li>xmb.ancienturbanruins.mo</li>
+  </loadAfter>
+</ModMetaData>

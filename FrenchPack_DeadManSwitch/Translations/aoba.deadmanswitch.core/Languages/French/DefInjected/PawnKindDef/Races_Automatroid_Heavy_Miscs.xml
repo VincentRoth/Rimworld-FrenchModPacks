@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ape -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <DMS_Mech_Ape.label>singe</DMS_Mech_Ape.label>
+
+  <!-- EN: hermit Crab -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_HermitCrab.label>bernard-l'ermite</DMS_Mech_HermitCrab.label>
+
+</LanguageData>

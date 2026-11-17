@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Flameblaster.tools.barrel-0.label>canon</DMS_Flameblaster.tools.barrel-0.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Flameblaster.tools.barrel-1.label>canon</DMS_Flameblaster.tools.barrel-1.label>
+
+  <!-- EN: Flameblaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DMS_Flameblaster.label>Flameblaster</DMS_Flameblaster.label>
+
+  <!-- EN: A flame launcher used by mechs that can and will ignite flammable materials within its range.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Flameblaster.description>Un lance-flammes utilisé par les méchas, qui peut enflammer — et enflammera — les matériaux inflammables à portée.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_Flameblaster.description>
+
+  <!-- EN: Close Inbound Defense System -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <DMS_ShotgunGunMounted.label>Système de défense rapprochée</DMS_ShotgunGunMounted.label>
+
+  <!-- EN: A multi-barrel shotgun designed to suppress enemies at close-range.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_ShotgunGunMounted.description>Un fusil à pompe multi-canons conçu pour supprimer les ennemis à courte portée.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_ShotgunGunMounted.description>
+
+  <!-- EN: Mounted SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DMS_SubMachineGunMounted.label>PM monté</DMS_SubMachineGunMounted.label>
+
+  <!-- EN: A suppressive weapon chambered in pistol rounds.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_SubMachineGunMounted.description>Une arme de suppression chambrée en munitions de pistolet.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_SubMachineGunMounted.description>
+
+  <!-- EN: Mounted LMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DMS_LightMachineGunMounted.label>FM monté</DMS_LightMachineGunMounted.label>
+
+  <!-- EN: A suppressive weapon chambered in a standard rifle round.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_LightMachineGunMounted.description>Une arme de suppression chambrée en munition de fusil standard.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_LightMachineGunMounted.description>
+
+  <!-- EN: Mounted HMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <DMS_HeavyMachineGunMounted.label>Mitrailleuse lourde montée</DMS_HeavyMachineGunMounted.label>
+
+  <!-- EN: A heavy machine gun for mech soldiers or infantry support platforms.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_HeavyMachineGunMounted.description>Une mitrailleuse lourde pour soldats mécha ou plateformes de soutien d'infanterie.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_HeavyMachineGunMounted.description>
+
+  <!-- EN: Kord -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <DMS_Gun_Kord_Vehicle.label>Kord</DMS_Gun_Kord_Vehicle.label>
+
+  <!-- EN: Kord anti-everything machinegun chambered in death.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_Kord_Vehicle.description>Mitrailleuse Kord anti-tout chambrée en mort.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_Gun_Kord_Vehicle.description>
+
+  <!-- EN: 2B9A Vasilek -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DMS_Gun_Vasilek_B.label>2B9A Vasilek</DMS_Gun_Vasilek_B.label>
+
+  <!-- EN: An ancient design for rapid fire indirect artillery fire. The Vasilek can fire four mortar rounds in one burst. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMS_Gun_Vasilek_B.description>Un ancien modèle de tir d'artillerie indirecte à tir rapide. Le Vasilek peut tirer quatre obus de mortier en une rafale.</DMS_Gun_Vasilek_B.description>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Flameblaster.tools.barrel.label>canon</DMS_Flameblaster.tools.barrel.label> -->
+
+</LanguageData>

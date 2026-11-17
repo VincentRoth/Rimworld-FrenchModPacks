@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name->[GILD_MaleFirst] [GILD_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [GILD_MaleFirst] [GILD_Last] -->
+  <Addie_Gilded_PawnNamerM.rulePack.rulesStrings>
+    <li>r_name-&gt;[GILD_MaleFirst] [GILD_Last]</li>
+  </Addie_Gilded_PawnNamerM.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[GILD_FemaleFirst] [GILD_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [GILD_FemaleFirst] [GILD_Last] -->
+  <Addie_Gilded_PawnNamerF.rulePack.rulesStrings>
+    <li>r_name-&gt;[GILD_FemaleFirst] [GILD_Last]</li>
+  </Addie_Gilded_PawnNamerF.rulePack.rulesStrings>
+
+</LanguageData>
