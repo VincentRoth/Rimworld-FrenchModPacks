@@ -1,4 +1,4 @@
-using System.Text;
+﻿using System.Text;
 using System.Text.RegularExpressions;
 using System.Xml;
 
@@ -25,7 +25,7 @@ var idLike = new Regex(@"^[A-Za-z0-9_\.\-]+$");
 
 var sb = new StringBuilder();
 string Q(string s) => "\"" + (s ?? "").Replace("\"", "'").Replace("\r", " ").Replace("\n", " ") + "\"";
-sb.AppendLine(string.Join(";", new[]{"actif","ordre","packageId","nom","auteurs","source","dossier","deps","loadAfter","loadFoldersIfModActive","dll","defsTexte","patchsTexte","keyedEN","defInjEN","totalEstime","frDossiers","frKeyed","frKeyedCommun","frDefInj","frEstCouv","traductionPour","description"}.Select(Q)));
+sb.AppendLine(string.Join(";", new[]{"actif","ordre","packageId","nom","auteurs","source","dossier","deps","loadAfter","loadFoldersIfModActive","dll","defsTexte","patchsTexte","keyedEN","defInjEN","totalEstime","frDossiers","frKeyed","frKeyedCommun","frDefInj","frEstCouv","traductionPour","description","versions"}.Select(Q)));
 
 int count = 0;
 foreach (var (dir, src) in dirs)
@@ -46,6 +46,7 @@ foreach (var (dir, src) in dirs)
     foreach (XmlNode n in meta.SelectNodes("modDependencies/li/packageId|modDependenciesByVersion/v1.6/li/packageId")) deps.Add(n.InnerText.Trim().ToLowerInvariant());
     var la = new HashSet<string>();
     foreach (XmlNode n in meta.SelectNodes("loadAfter/li|loadAfterByVersion/v1.6/li")) la.Add(n.InnerText.Trim().ToLowerInvariant());
+    string versions = string.Join(",", meta.SelectNodes("supportedVersions/li").Cast<XmlNode>().Select(n => n.InnerText.Trim()));
     string desc = meta.SelectSingleNode("description")?.InnerText ?? "";
     desc = Regex.Replace(desc, @"\[[^\]]*\]|<[^>]*>", " "); desc = Regex.Replace(desc, @"\s+", " ").Trim();
     if (desc.Length > 220) desc = desc[..220];
@@ -59,7 +60,12 @@ foreach (var (dir, src) in dirs)
         try
         {
             var ld = new XmlDocument(); ld.Load(lf);
-            var v = ld.DocumentElement.SelectSingleNode("v1.6");
+            // comme le jeu : v1.6, sinon la plus haute version déclarée <= 1.6, sinon "default"
+            var v = ld.DocumentElement.SelectSingleNode("v1.6")
+                ?? ld.DocumentElement.ChildNodes.OfType<XmlElement>()
+                    .Select(e => (e, ver: e.Name.StartsWith("v") && Version.TryParse(e.Name[1..], out var x) ? x : null))
+                    .Where(t => t.ver != null && t.ver <= new Version(1, 6)).OrderByDescending(t => t.ver).Select(t => (XmlNode)t.e).FirstOrDefault()
+                ?? ld.DocumentElement.SelectSingleNode("default");
             if (v != null)
             {
                 usedLf = true;
@@ -158,7 +164,7 @@ foreach (var (dir, src) in dirs)
     sb.AppendLine(string.Join(";", new[]{ isActive ? "1" : "0", isActive ? ord.ToString() : "", pid, name, string.Join(", ", authors), src, Path.GetFileName(dir),
         string.Join(",", deps), string.Join(",", la), string.Join(",", ifActive), dll.ToString(), defsT.ToString(), patchT.ToString(), keyedEn.ToString(), defInjEn.ToString(), total.ToString(),
         string.Join(" | ", frDirs.Distinct()), frKeyed.ToString(), frKeyedCommon.ToString(), frDefInj.ToString(), frDirs.Count > 0 ? cov.ToString("0.00", System.Globalization.CultureInfo.InvariantCulture) : "",
-        string.Join(",", transFor), desc }.Select(Q)));
+        string.Join(",", transFor), desc, versions }.Select(Q)));
     count++;
 }
 File.WriteAllText(outCsv, sb.ToString(), new UTF8Encoding(true));

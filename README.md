@@ -41,6 +41,8 @@ L'inventaire de tous les mods actifs à traduire, avec une famille proposée pou
    powershell -NoProfile -ExecutionPolicy Bypass -File .\Sync-Translations.ps1
    ```
    - Les entrées encore à `TODO` ne sont **pas copiées** : un fichier inachevé ne peut jamais remplacer l'anglais par « TODO » en jeu.
+   - Chaque famille est un seul mod pour le jeu, qui ne charge qu'une fois un même chemin relatif de fichier : les fichiers de chaque dossier sont donc rangés dans un sous-dossier à son nom (`DefInjected\<Type>\<packageId>\…`, `Keyed\<packageId>\…`), sinon deux mods traduits de la même famille se masqueraient.
+   - Clé modifiée par le patch d'un autre mod (fichiers `Patches_*.xml` de l'extracteur) et traduite des deux côtés : la traduction du mod d'origine O va dans `Translations\O-sans-P` (chargé si O est actif et P inactif), celle du mod P qui patche va dans `Translations\O-avec-P` de la famille de O (chargé si O et P sont actifs). Le texte chargé correspond ainsi aux mods actifs du joueur, une seule fois.
    - `LoadFolders.xml` et `About\About.xml` de chaque mod sont régénérés (un mod n'y apparaît qu'à partir de sa première entrée traduite), ainsi que `Steam_Description.txt`. `-WhatIf` affiche seulement les comptes.
 5. Régénérer les images de présentation si besoin : `.\New-Previews.ps1` (630x330).
 6. Déployer dans le jeu : `.\Deploy-Mod.ps1` (`-WhatIf` d'abord, `-Only FrenchPack_Biotech` pour un seul mod). Après le regroupement du 18/11/2026, les anciens dossiers `FrenchPack_Genes`, `_Cinders`, `_DeadManSwitch`, `_Exosuit` et `_Fortifications` déjà copiés dans `Mods\` ne sont plus mis à jour : les supprimer à la main et activer `FrenchPack_Biotech` et `FrenchPack_Aoba` à leur place.

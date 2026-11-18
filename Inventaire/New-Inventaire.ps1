@@ -51,8 +51,9 @@ if (-not $SkipScan) {
     & dotnet (Join-Path $work 'scan-bin\InventoryScan.dll') $invCsv
 }
 $raw = Import-Csv $invCsv -Delimiter ';' -Encoding UTF8
-# doublons de packageId : une ligne, la copie active puis la plus fournie
-$inv = $raw | Group-Object packageId | ForEach-Object { $_.Group | Sort-Object @{e = { $_.actif }; d = $true }, @{e = { [int]$_.totalEstime }; d = $true } | Select-Object -First 1 }
+# doublons de packageId (ex. DMS 1.6 et DMS 1.7 publiés séparément) : une ligne, la copie active, puis celle qui déclare 1.6,
+# puis la plus fournie
+$inv = $raw | Group-Object packageId | ForEach-Object { $_.Group | Sort-Object @{e = { $_.actif }; d = $true }, @{e = { ",$($_.versions)," -match ',1\.6,' }; d = $true }, @{e = { [int]$_.totalEstime }; d = $true } | Select-Object -First 1 }
 $byPid = @{}; foreach ($r in $inv) { $byPid[$r.packageId] = $r }
 
 $reTrad = '(?i)fran[cç]ais|french|\[fr\]|\bfr\b|traduction|translat'
