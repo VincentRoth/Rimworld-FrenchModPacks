@@ -3,26 +3,26 @@
   <packageId>dibolic.FrenchModsPack.CeleTech</packageId>
   <name>Traductions françaises - CeleTech</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de CeleTech Arsenal MKIII et de ses extensions (Subsonic Disruptor, Arsenal Expanded, Integrated Bionic Organs, CeleTech Faction, Shuttle Extension).
+  <description>Traductions françaises de CeleTech Arsenal MKIII et de ses extensions. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, CeleTech Arsenal Expanded, CeleTech Arsenal MKIII - Integrated Bionic Organs, CeleTech Faction…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
-* CeleTech Arsenal MKIII - Integrated Bionic Organs
-* CeleTech Faction
 * CeleTech Arsenal - Shuttle Extension
 * CeleTech Arsenal Expanded
 * CeleTech Arsenal MKIII
+* CeleTech Arsenal MKIII - Integrated Bionic Organs
+* CeleTech Faction
 * CeleTech Subsonic Disruptor</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
   <loadAfter>
-    <li>axzero.celetech.integratedorgans</li>
-    <li>ianlee.celetechfaction</li>
     <li>longrange.celetech.shuttleextension</li>
     <li>senselessfearful.celetech.arsenal.expanded</li>
     <li>tot.celetech.mkiii</li>
+    <li>axzero.celetech.integratedorgans</li>
+    <li>ianlee.celetechfaction</li>
     <li>tot.celetech.sub.fbs</li>
   </loadAfter>
 </ModMetaData>

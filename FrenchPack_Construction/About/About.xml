@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Construction</packageId>
+  <name>Traductions françaises - construction et mobilier</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods de construction, de sols, de mobilier, d'énergie et de stockage. Principaux mods : Flooring Floors, Flooring floor patches, Ultimate Concrete Patcher, RimForge, [JF] Geometric Floors…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [DG]Wall Mounted Function Furniture
+* [JF] Geometric Floors
+* [JF] Royal Carpets
+* [LC] Selectable Sculpture Graphic
+* [sbz] Bookcase
+* [sbz] Fridge
+* [sbz] Gravship Storage
+* [sbz] Neat Storage
+* [sbz] Workbench Shelf
+* Adaptive Ideology Storage
+* Adaptive Primitive Storage
+* Adaptive Simple Storage
+* Adaptive Storage - Global Settings
+* Adaptive Storage Framework
+* Advanced Moisture Pump (Continued)
+* Animal Medical Bed
+* Aquariums!
+* Bill Doors' Simple Signs
+* Cargo Holds
+* Craftable Animus Stone
+* Customize Room Role
+* Dark Ages : Crypts and Tombs
+* Deep Treasures
+* EGI Holograms and Projectors
+* Erin's Decorations
+* Flooring floor patches
+* Flooring Floors
+* Gerrymon's Hotspring Expanded
+* Gerrymon's Misc Props: Fences
+* Hull Style: NANAME Walls
+* Industrial Hardleather, Concrete and Cheese
+* LightsOut
+* Lute - Guitar Rustic Replacer
+* LWM's Adaptive Deep Storage
+* More animal beds
+* More Multi-Analyzers
+* More Sleep Accelerators
+* Museums
+* NANAME Doors
+* NANAME Floors
+* NANAME Floors: Expanded
+* Oharo's Infinite Neutroreactor
+* Onimods - Electric Torches and Braziers
+* Outfit Stands Plus
+* Perspective: Paths (unlisted)
+* Polyamory Beds (Vanilla Edition)
+* Poured Concrete
+* Power Poles
+* Power Poles Extended
+* Power: Re-Examined
+* ReBuild: Doors and Corners
+* Rebuild: Embrasures
+* Repair Hubs | Fork by [ECC]
+* Replace Stuff - Continued
+* Reverse Engineered Region Adjusters
+* RimForge
+* RimThunder Functional Furniture Expanded (Continued)
+* Roo's Painting Expansion
+* Simple Doors
+* Stuff on Tables Forked
+* Sun Lamp Auto-Basins
+* TerraPumps
+* The Zone - Guitar
+* Trade Ships Drop Spot
+* Ultimate Concrete Patcher
+* Utility Columns
+* Vanometric Generator
+* Wall Vitals Monitor (Continued)
+* Walls are solid
+* White Noise</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>wallmounted.functionfurniture</li>
+    <li>jf.geometricfloors</li>
+    <li>jf.royalcarpets</li>
+    <li>lc.tammybee.selectablesculpturegraphic</li>
+    <li>sbz.bookcase</li>
+    <li>sbz.neatstoragefridge</li>
+    <li>sbz.gravshipstorage</li>
+    <li>sbz.neatstorage</li>
+    <li>sbz.neatstorageworkbenchshelf</li>
+    <li>adaptive.ideology.storage</li>
+    <li>adaptive.primitivestorage</li>
+    <li>adaptive.simplestorage</li>
+    <li>nuanki.adaptivestorageglobalsettings</li>
+    <li>adaptive.storage.framework</li>
+    <li>cixwow.advancedmoisturepump</li>
+    <li>godlyannihilator.animalmedicalbed</li>
+    <li>nightmare.aquariums</li>
+    <li>3hstltd.signs</li>
+    <li>jdgg.adaptive.cargoholds</li>
+    <li>opg.animus</li>
+    <li>lingluo.customizeroomrole</li>
+    <li>van.dacrypts</li>
+    <li>romyashi.deeptreasures</li>
+    <li>vesper.egihologramsandprojectors</li>
+    <li>erin.decorations</li>
+    <li>lucius.floorpatch</li>
+    <li>ks.flooringfloors</li>
+    <li>gm.hotspring</li>
+    <li>gmmp.fences</li>
+    <li>oels.nanamewalls</li>
+    <li>talias.vfehardleatherconcrete</li>
+    <li>juanlopez2008.lightsout</li>
+    <li>amegakull.amelutereplacer</li>
+    <li>asf.deepstorage</li>
+    <li>animal.bedsnew</li>
+    <li>happycam.multianalyzers</li>
+    <li>amch.moresleepaccelerators</li>
+    <li>nightmare.museums</li>
+    <li>oels.nanamedoors</li>
+    <li>oels.nanamefloors</li>
+    <li>arrisar.nanamefloors.expanded</li>
+    <li>oharo.infiniteneutroreactor</li>
+    <li>onimods.electrictorches</li>
+    <li>khamenman.outfitstandsplus</li>
+    <li>owlchemist.perspectivepaths</li>
+    <li>meltup.polyamorybeds.vanilla</li>
+    <li>aelanna.pouredconcrete</li>
+    <li>co.uk.epicguru.rimforgepoles</li>
+    <li>gy.ppextend</li>
+    <li>smxrez.powerreexamined</li>
+    <li>rebuild.cotr.doorsandcorners</li>
+    <li>rebuild.embrasures</li>
+    <li>echocrosscat.repairhubsforked</li>
+    <li>memegoddess.replacestuff</li>
+    <li>pal5k.reverseengineeredregionadjusters</li>
+    <li>co.uk.epicguru.rimforge</li>
+    <li>zal.rimthunderfurniture</li>
+    <li>rooboid.paintings.ex</li>
+    <li>ods.simpledoors</li>
+    <li>moistestwhale.stuffontablesforked</li>
+    <li>sunlamphonesty.1trickpwnyta</li>
+    <li>hobbes.terrapumps</li>
+    <li>meat.thezoneguitar</li>
+    <li>smashphil.dropspot</li>
+    <li>daniangione.ultimatepatcher.concrete</li>
+    <li>nephlite.orbitaltradecolumn</li>
+    <li>hlx.vanometricgenerator</li>
+    <li>zal.wallvitalsmonitor</li>
+    <li>victor.wallsaresolid</li>
+    <li>zarii.whitenoise</li>
+  </loadAfter>
+</ModMetaData>

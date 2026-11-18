@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Factions</packageId>
+  <name>Traductions françaises - factions, quêtes et commerce</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods de factions, de quêtes, d'événements, de commerce, d'invités et de prison. Principaux mods : RimPacts - Diplomacy Overhaul, Research Commission, Hospitality (Continued), Don't Trash This, Better Traders Guild…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [1.4-1.6] Prisoner Delivery Service
+* [PL] Trading Spot
+* [RH2] CPERS: Arrest Here!
+* Ainoa Aimee Storyteller
+* AutoFactionRoads
+* Better Beggars (Continued)
+* Better Traders Guild
+* Call A Trader
+* Call For Intel
+* Comigo's Grim Traders (Continued)
+* Don't Trash This
+* Faction Customizer
+* Friendly Hostile Factions (C# Edition)
+* Gastronomy (Continued)
+* Go Explore!
+* Goodwill Preview
+* Hospital
+* Hospital Fix And Tweak
+* Hospitality (Continued)
+* Hospitality Silver Patch
+* Hospitality: Casino
+* Hospitality: Spa
+* Hospitality: Storefront
+* Hospitality: Vending machines
+* Hostile Empire Space Faction
+* I will be back
+* Ignorance Is Bliss
+* Joint Battles (Continued)
+* Livestock Traders
+* Mechs and Animals for NPC Factions
+* No One Left Behind
+* Orbital Bionics Trader (Continued)
+* Orbital Book Merchants
+* Permits: Re-Examined
+* PrisonerManagementPanel(囚犯管理面板)
+* Quest Generation Tweaks
+* RescueeJoinsPlus
+* Research Commission
+* RimPacts - Diplomacy Overhaul
+* Royalty Tweaks
+* Sale Of Minerals
+* Sanguophage Faction
+* Settlement Inventory
+* Settlement Quests (Continued)
+* Settlements buy more
+* Show work site faction relations
+* Shuttles - More Variety
+* Smarter Capture Them
+* Social Experience from Trade
+* Sometimes Raids Go Wrong
+* Staggered Raids
+* Trade Broadcast
+* Trader ships
+* Trader Ships - More Variety
+* Trading Options
+* Uncompromising Tribal Faction
+* Unwavering Persuasion
+* Visit Settlements
+* WanderJoinsPlus</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>questionedmemes.prisonerdeliveryservice</li>
+    <li>tradingpost.programmerlily.com</li>
+    <li>rh2.cpers.arrest.here</li>
+    <li>ainoa.storyteller</li>
+    <li>maxpaynes.autofactionroads</li>
+    <li>mlie.betterbeggars</li>
+    <li>shunter.bettertradersguild</li>
+    <li>arakos.callatrader.acat</li>
+    <li>8z.callforintel</li>
+    <li>zal.grimtraders</li>
+    <li>vita.donttrashthis</li>
+    <li>azravos.factioncustomizer</li>
+    <li>zal.fhfcsharp</li>
+    <li>orion.gastronomy</li>
+    <li>albion.goexplore</li>
+    <li>bluebird.goodwillpreview</li>
+    <li>adamas.hospital</li>
+    <li>assssssqwww.hospitaltweak</li>
+    <li>orion.hospitality</li>
+    <li>hospitality.silverpatch</li>
+    <li>adamas.hospitalitycasino</li>
+    <li>adamas.hospitalityspa</li>
+    <li>adamas.storefront</li>
+    <li>adamas.vendingmachines</li>
+    <li>geojak.mystuff.hostileempirespacefaction</li>
+    <li>hailuan.iwbb</li>
+    <li>dame.ignorance</li>
+    <li>zal.jointbattles</li>
+    <li>samael.livestocktraders</li>
+    <li>samael.npcmechsandanimals</li>
+    <li>ninagoblin.nooneleftbehind</li>
+    <li>zal.orbitalbionicstrader</li>
+    <li>orbital.books</li>
+    <li>smxrez.permitsreexamined</li>
+    <li>radio14.prisonermanagementpanel</li>
+    <li>jaeger972.questgenerationtweaks</li>
+    <li>ogliss.rescueejoinsplus</li>
+    <li>mrk.researchcommission</li>
+    <li>wowgag.rimpacts</li>
+    <li>mobius.royaltytweaks</li>
+    <li>hoxise.sellofminerals</li>
+    <li>ocarina.sanguophage.faction</li>
+    <li>nmeijer.settlementinventory</li>
+    <li>zal.settlementquests</li>
+    <li>victor.buymore</li>
+    <li>riebi.showfactionrelations</li>
+    <li>astryl.shuttlesmorevariety</li>
+    <li>lke.smarter.capturethem</li>
+    <li>krelinos.socialexpfromtrade</li>
+    <li>marvinkosh.sometimesraidsgowrong</li>
+    <li>scorpio.staggeredraids</li>
+    <li>codex.tradebroadcast</li>
+    <li>automatic.traderships</li>
+    <li>astryl.tradershipsmorevariety</li>
+    <li>joseasoler.tradingoptions</li>
+    <li>fuu.uncompromisingtribalfaction</li>
+    <li>kongkim.unwaveringpersuasion</li>
+    <li>ninagoblin.visitsettlements</li>
+    <li>ogliss.wanderjoinsplus</li>
+  </loadAfter>
+</ModMetaData>

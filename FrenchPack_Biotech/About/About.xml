@@ -1,0 +1,126 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Biotech</packageId>
+  <name>Traductions françaises - Biotech (gènes, mécanoïdes, enfants)</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : ReSplice: Charmweavers, Erin's Auraeyl, The Gilded Spiral - Brimstone Angels, Childhood Backstories, The Gilded Spiral - Spiralborn Xenotype…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [WYD] Worthless Mechanoids
+* 1trickPwnyta's Biotech Patch
+* Archotech Genetics
+* Better Gene Inheritance
+* Better Gene Processor UI
+* Biotech Capacitor Genes - Balanced
+* Childhood Backstories
+* Civilian Mechlord Apparel
+* Discover Ancient Mechanitor Complex Ritual
+* Enemy Mechanitors
+* Enhanced Vat Learning
+* Erin's Auraeyl
+* Expensive Mechlink
+* Expertise Augmentation
+* Forien's Naturalize Genome
+* Gene Extractor Tiers
+* Gene Fabrication
+* Gene Ledger
+* Gene Nodes - Genes for Sale
+* Gene Trader
+* Growth Moment Reroll
+* Helicopter Parenting
+* Inclusive Skin Tones Redux
+* Inject Genes
+* juc - Gene Assembler Visualizer
+* Less Deadly Dependency
+* Mech Charger Booster
+* Mech Work Tab
+* Mechanitor Encounters
+* Mechanoid Caravans: Rewritten
+* Mechanoid Waiter
+* Mechs Command Range by Psychic Sensitivity
+* Mechtech Trader
+* More Immersive Children
+* Necro Gene Extractor Tiers
+* Nonlethal Ripscanner
+* Oops All Gene Banks
+* Orphanage and Daycare (Continued)
+* Psilocap Genes
+* Psychic Bond Tweaks
+* Random Spawning Genes
+* ReSplice: Charmweavers
+* ReSplice: Core
+* Resurrect Enemy Mechanoids
+* Sanguophage Feed Relationship
+* Spite the Sky: Fer'Liebor Xenotype
+* The Gilded Spiral - Brimstone Angels
+* The Gilded Spiral - Spiralborn Xenotype
+* Tribal Crib
+* Tunnelers ARE deep drills
+* Vanilla Genes Rebalanced
+* WVC - Work Modes
+* Xenoforge Gene Pack
+* Xenotype Summary
+* Xenotype Xenogerms (Continued)</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>wyr3d.worthlessmechanoids</li>
+    <li>biotechpatch.1trickpwnyta</li>
+    <li>neronix17.archotech.genetics</li>
+    <li>redmattis.bettergeneinheritance</li>
+    <li>tomblenz.bettergeneui</li>
+    <li>petre27.biotechbalancedcapacitorgenes</li>
+    <li>zylle.childboodbackstories</li>
+    <li>gammacore.civilianmechlordapparel</li>
+    <li>broms.mechanitorcomplexritual</li>
+    <li>asunib.enemymechanitors</li>
+    <li>ninagoblin.enhancedvatlearning</li>
+    <li>erin.auraeyl</li>
+    <li>futurplanet.expensivemechlink</li>
+    <li>statistno1.expertiseaugmentation</li>
+    <li>forien.naturalizegenome</li>
+    <li>redmattis.geneextractor</li>
+    <li>amch.eragon.hcgenefabrication</li>
+    <li>zhuma.geneledger</li>
+    <li>redmattis.genenodes</li>
+    <li>tac.genetrader</li>
+    <li>saltgin.growthmomentreroll</li>
+    <li>cheatereater.helicopterparenting</li>
+    <li>koth.inclusiveskintones</li>
+    <li>zaf.injectgene</li>
+    <li>juc.geneassemblervisualizer</li>
+    <li>danzinagri.lessdeadlydependency</li>
+    <li>azzyh.mechchargerbooster</li>
+    <li>spacemoth.mechtab</li>
+    <li>makinglovetomy.warqueenmechwife.allnightlong</li>
+    <li>asunib.mechanoidcaravans</li>
+    <li>gondragon.mechanoidwaiter</li>
+    <li>leo.mechscommandrange.psychicsensitivity</li>
+    <li>jazzberry.mechtechtrader</li>
+    <li>public.learning</li>
+    <li>bardez.biotech.necrogeneextractor</li>
+    <li>huurin.nonlethalripscanner</li>
+    <li>redundant.oopsallgenepacks</li>
+    <li>zal.orphanageanddaycare</li>
+    <li>halicade.psilocapgenes</li>
+    <li>yowave.psychicbondtweaks</li>
+    <li>hali.randomgenesatstart</li>
+    <li>resplice.xotr.charmweavers</li>
+    <li>resplice.xotr.core</li>
+    <li>nikidigi.resurrectenemymechanoids</li>
+    <li>opponent019.sanguophagefeedrelationship</li>
+    <li>sinner.xenotype.bun</li>
+    <li>addie.brimstoneangels</li>
+    <li>addie.spiralbornxenotype</li>
+    <li>tribalcrib.mod</li>
+    <li>mrkociak.biotechtunnelersaredeepdrills</li>
+    <li>redmattis.vanillagenesrebalanced</li>
+    <li>wvc.sergkart.biotech.moremechanoidsworkmodes</li>
+    <li>cash.xenoforge</li>
+    <li>zhuma.xenotypesummary</li>
+    <li>gege.xenotypexenogerms</li>
+  </loadAfter>
+</ModMetaData>

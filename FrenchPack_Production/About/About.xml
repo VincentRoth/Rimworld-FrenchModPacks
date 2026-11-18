@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Production</packageId>
+  <name>Traductions françaises - production et travail</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : Marketable Craftsmanship, Persona Bond Forge, More Useful Materials, Recipes of the Rim, Axen's Power Priority…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [WYD] Worthless Junk (Adjusted)
+* Advanced Hydroponics
+* All Production Gives XP
+* Auto Analyze
+* Axen's Power Priority
+* Better ground-penetrating scanner
+* Butcher Rotten
+* Craft with Color
+* De-generalize Work
+* Extracted Psilocap
+* Hemomaterials
+* Improved Auto Slaughter
+* Marketable Craftsmanship
+* Mighty Persona Bond Forge Patch Mod
+* More Useful Materials
+* More Useful Materials Expansion
+* More Useful Materials VFEFactory Patch
+* Onimods - Cloth Weaving
+* Persona Bond Forge
+* Randomised Stone Refinery V2
+* Recipes of the Rim
+* Skilled Refueling
+* Skilled Slaughtering
+* Talias Brewery
+* Talias Furnaces
+* Vanilla Fix: Haul After Slaughter
+* Wastepack Cremating</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>wyr3d.worthlessjunkadjusted</li>
+    <li>ogre.advancedhydroponics</li>
+    <li>kattalisk.allproductionxp</li>
+    <li>rabiosus.autousetechprint</li>
+    <li>tastytoes745.powerpriority</li>
+    <li>kikohi.bettergroundpenetratingscanner</li>
+    <li>syrus.butcherrotten</li>
+    <li>kathanon.craftwithcolor</li>
+    <li>alias.degeneralizework</li>
+    <li>pvbo.extractedpsilocap</li>
+    <li>gatc.hemosteel</li>
+    <li>llunak.improvedautoslaughter</li>
+    <li>tleno.marketablecraftsmanship</li>
+    <li>daria40k.mightypersonabondforgepatch</li>
+    <li>cn.moreusefulmaterials</li>
+    <li>natsume.moreusefulmaterialsexpansion2</li>
+    <li>assssssqwww.moreusefulmaterialsvefactorypatch</li>
+    <li>onimods.clothweaving</li>
+    <li>statistno1.personabond</li>
+    <li>mrkociak.randomisedstonerefineryvanother</li>
+    <li>chrisb.recipesoftherim</li>
+    <li>mrhydralisk.skilledrefueling</li>
+    <li>mrhydralisk.skilledslaughtering</li>
+    <li>talias.brewery</li>
+    <li>talias.furnace</li>
+    <li>puremj.mjrimmods.vanillafixhaulafterslaughter</li>
+    <li>spacemoth.wastecremate</li>
+  </loadAfter>
+</ModMetaData>

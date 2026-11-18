@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Interface</packageId>
+  <name>Traductions françaises - interface</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : Pawn Editor Forked, Loading Progress, Modern Notifications, Research Reinvented, RimHUD…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [DR] Where's My Treasure
+* [UR] Better Filter for Storage, Clothes and Food Restrictions
+* [UR] Mark Book Status
+* Apparel Policy Builder
+* Architect Menu Optimizer
+* Automatic Night Owl
+* Batch Install
+* Bed Ownership Tools
+* Better Work Tab
+* Better Workbench Management
+* BetterSliders Continued
+* Bulk Load For Transporters
+* Busywork
+* Celsius
+* Celsius Patches
+* Cherry Picker
+* Clean Command Bar
+* Colored deep resources
+* Corpse info
+* Designations Tooltip
+* Drug Safety Filters Reborn
+* Dubs Mint Menus
+* Extra Alerts
+* Facial Animation Performance Patch
+* Graphics Settings
+* Ground Targeter
+* Grouped Pawns Lists
+* History Auto Cleaner
+* Improved Map Search
+* Improved Need Indicator
+* Info Card Plus
+* Ingredient Threshold
+* Interaction Bubbles
+* Inventory Management
+* Keyz' Allow Utilities
+* Knick Knacks - Let your colonists decorate!
+* Linkables Info Expanded
+* Loading Progress
+* LWM's Fuel Filter (Continued)
+* Mine Sight
+* Modern Notifications
+* Mutator and Landmark Defs for Cherry Picker
+* Nice Bill Tab
+* Nice Bill Tab - Expansion
+* Numbers
+* Ore Overlay
+* Pawn Compatibility Editor
+* Pawn Editor Forked
+* Performance Optimizer
+* Pick Up And Haul
+* Pillar Planner
+* Preset Work Schedules
+* PriorityMaster
+* Quality Colors (Continued)
+* Quick Area
+* RandomPlus
+* Realistic Rooms Rewritten
+* Research Reinvented
+* Resize Architect Info
+* RimHUD
+* RPG Style Inventory Revamped
+* RWLayout
+* Save File Compression
+* Schedule Everything!
+* Search Option
+* Semi Random Research:P-Fork Continued
+* Show Days to Rot in Info Window
+* Show Known Techprints
+* SimpleCameraSetting
+* Sleek Work Schedule Tab
+* Smart Speed
+* Some more jobs
+* Some more jobs Compatibility Add-On
+* Spellbook
+* Stats
+* Stop, Drop, And Roll! [BAL]
+* Tactical Crawling
+* TD Enhancement Pack - Continued
+* Team All Skills
+* UI Not Included: Customizable UI Overhaul
+* Undraft After Tucking Enhanced
+* Useful Marks
+* Vanilla Search Bars
+* Vivid Rim - Needs Tab
+* WeaponStats
+* What's That Mod</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>mjcg.wheresmytreasure</li>
+    <li>uranv.betterfilter</li>
+    <li>uranv.markbookstatus</li>
+    <li>skyl3lazer.apparelpolicybuilder</li>
+    <li>mrk.architectmenuoptimizer</li>
+    <li>ben.automaticnightowl</li>
+    <li>hellrevenger.batchinstall</li>
+    <li>polymeric.bedownershiptools</li>
+    <li>coolnether123.betterworktab</li>
+    <li>falconne.bwm</li>
+    <li>linnun.bettersliders</li>
+    <li>ilarion.bulkloadfortransporters</li>
+    <li>andromeda.busywork</li>
+    <li>garwel.celsius</li>
+    <li>albinogod.celsiuspatchs</li>
+    <li>owlchemist.cherrypicker</li>
+    <li>leo.cleancommandbar</li>
+    <li>kikohi.coloreddeepresources</li>
+    <li>arl85.corpseinfo</li>
+    <li>cheatereater.designationstooltip</li>
+    <li>gideon.drugsafetyfilters</li>
+    <li>dubwise.dubsmintmenus</li>
+    <li>zylle.extraalerts</li>
+    <li>astryl.facialanimationperformancepatch</li>
+    <li>telefonmast.graphicssettings</li>
+    <li>sclarke.groundtargeter1.6temp</li>
+    <li>name.krypt.rimworld.pawntablegrouped</li>
+    <li>yefreitor.historyautocleaner</li>
+    <li>kathanon.groupedmapsearch</li>
+    <li>amch.improvedneedindicator</li>
+    <li>kaamalauppias.infocardplus</li>
+    <li>rileydoggy.ingredientthreshold</li>
+    <li>jaxe.bubbles</li>
+    <li>helldan.inventorymanagement</li>
+    <li>keyz182.keyzallowutilities</li>
+    <li>vaguelysexual.modpackageid.goeshere</li>
+    <li>deadmano.linkablesinfoexpanded</li>
+    <li>ilyvion.loadingprogress</li>
+    <li>zal.lwmfuelfilter</li>
+    <li>rabiosus.minesight</li>
+    <li>astryl.modernnotifications</li>
+    <li>dorbo.cherrypickerlandmarks</li>
+    <li>andromeda.nicebilltab</li>
+    <li>hicon.nicebilltabexpansion</li>
+    <li>mehni.numbers</li>
+    <li>spacemoth.oreoverlay</li>
+    <li>jomar.pawncompatibilityeditor</li>
+    <li>segaswolf.pawneditor.fork</li>
+    <li>taranchuk.performanceoptimizer</li>
+    <li>mehni.pickupandhaul</li>
+    <li>astryl.pillarplanner</li>
+    <li>squishyjellyfish.presetworkschedules</li>
+    <li>lauriichan.prioritymaster</li>
+    <li>dawnsglow.qualcolor</li>
+    <li>hellrevenger.quickarea</li>
+    <li>mastertea.randomplus</li>
+    <li>lucifer.realisticrooms</li>
+    <li>petetimessix.researchreinvented</li>
+    <li>nonnonstop.resizearchitectinfo</li>
+    <li>jaxe.rimhud</li>
+    <li>sandy.rpgstyleinventory.avilmask.revamped</li>
+    <li>name.krypt.rimworld.rwlayout.alpha2</li>
+    <li>amch.savefilecompression</li>
+    <li>mazo.schedules</li>
+    <li>hellrevenger.searchoption</li>
+    <li>cruesoe.semirandompfork.continued</li>
+    <li>ocarina.daystorotininfowindow</li>
+    <li>spacemoth.showknowntechprints</li>
+    <li>ray1203.simplecamerasetting</li>
+    <li>squishyjellyfish.nicescheduletab</li>
+    <li>sarg.smartspeed</li>
+    <li>yoann.somemorejobs</li>
+    <li>sterlingkerman.smjaddon</li>
+    <li>mrk.spellbook</li>
+    <li>azzkiy.stats</li>
+    <li>balistafreak.stopdropandroll</li>
+    <li>np.tacticalcrawling</li>
+    <li>memegoddess.tdpack</li>
+    <li>hakan.teamallskills</li>
+    <li>gondragon.uinotincluded</li>
+    <li>ilarion.undraftaftertuckingenhanced</li>
+    <li>andromeda.usefulmarks</li>
+    <li>lucius.searchableideology</li>
+    <li>b4ttl3m3ds.betterneedstab</li>
+    <li>bodlosh.weaponstats</li>
+    <li>co.uk.epicguru.whatsthatmod</li>
+  </loadAfter>
+</ModMetaData>

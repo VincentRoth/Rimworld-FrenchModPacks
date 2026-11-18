@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Psycasts</packageId>
+  <name>Traductions françaises - psycasts</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de Vanilla Psycasts Expanded, de ses chemins et d'autres mods de psycasts. Principaux mods : Vanilla Psycasts Expanded, Psycasts², VPE - Mechanitor, Better autocasting for Vanilla Psycasts Expanded, VPE - Veincaster…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Anomaly Psycasts
+* Auraeyl Psycasts
+* BattIePatch: Psychic Silence Is Golden
+* Better autocasting for Vanilla Psycasts Expanded
+* EnchantQualityPlus
+* Many Many Many Mods Modularized - Rebalances - Psycast Tweaks
+* More Anima Tree Rituals
+* Myf's Vanilla Psycast Expanded Tweaks
+* Noble and Psycaster Furniture
+* Psycasts²
+* Psychic ♛ Implants
+* Psychic Sensitivity Affects More (VPE)
+* Vanilla Psycasts Expanded
+* Vanilla Psycasts Expanded - Hemosage
+* Vanilla Psycasts Expanded - Puppeteer
+* VPE - Aeromancer
+* VPE - Anima
+* VPE - Awoken Gauranlen
+* VPE - Biohazard | Biosoother
+* VPE - Blader
+* VPE - Bugmancer
+* VPE - Deadlife
+* VPE - Fleshshaper
+* VPE - Geomancer
+* VPE - Gravcaster
+* VPE - Horaxian
+* VPE - Hydromancer
+* VPE - Luminis
+* VPE - Luminis - Better explosions Patch
+* VPE - Mechanitor
+* VPE - Neurophage
+* VPE - Originium
+* VPE - PhaseShift
+* VPE - Pyromancer
+* VPE - Sentinel Framework
+* VPE - Umbra
+* VPE - Veincaster
+* VPE - Voidweaver
+* Who Knows That Psycast?
+* Wildheart Psycast</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>lucius.anomalypsycast</li>
+    <li>lucius.auraeylpsycast</li>
+    <li>battiebear.battiepatch.silenceisgolden</li>
+    <li>dev.tobot.vpe.betterautocast</li>
+    <li>statistno1.enchantqualityplusunofficial</li>
+    <li>danzinagri.vpetweaks</li>
+    <li>icezero.moreanimatreerituals</li>
+    <li>myf.vpe.tweaks</li>
+    <li>morton.nobleandpsycasterfurniture</li>
+    <li>astryl.psycasts</li>
+    <li>cedaro.psychicimplant</li>
+    <li>mute.vpesensitivity</li>
+    <li>vanillaexpanded.vpsycastse</li>
+    <li>vanillaexpanded.vpe.hemosage</li>
+    <li>vanillaexpanded.vpe.puppeteer</li>
+    <li>vpe.aeromancer.sentinel</li>
+    <li>vpe.anima.sentinel</li>
+    <li>vpe.gauranlen.sentinel</li>
+    <li>vpe.biohazard.sentinel</li>
+    <li>vpe.blader.sentinel</li>
+    <li>vpe.bugmancer.sentinel</li>
+    <li>vpe.deadlife.sentinel</li>
+    <li>vpe.fleshshaper.sentinel</li>
+    <li>vpe.geomancer.sentinel</li>
+    <li>vpe.gravcaster.sentinel</li>
+    <li>vpe.horaxian.sentinel</li>
+    <li>vpe.hydromancer.sentinel</li>
+    <li>vpe.luminis.sentinel</li>
+    <li>vpe.luminis.chronomancer</li>
+    <li>vpe.mechanitor.sentinel</li>
+    <li>vpe.neurophage.sentinel</li>
+    <li>vpe.originium.sentinel</li>
+    <li>vpe.phaseshift.sentinel</li>
+    <li>vpe.pyromancer.sentinel</li>
+    <li>vpe.framework.sentinel</li>
+    <li>vpe.umbra.sentinel</li>
+    <li>vpe.veincaster.sentinel</li>
+    <li>vpe.voidweaver.sentinel</li>
+    <li>gabrieel1482.whoknowsthatpsycast</li>
+    <li>aranmaho.ravenouseye.wildhunter.psycast</li>
+  </loadAfter>
+</ModMetaData>

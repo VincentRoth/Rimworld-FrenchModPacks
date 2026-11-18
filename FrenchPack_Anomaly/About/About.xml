@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Anomaly</packageId>
+  <name>Traductions françaises - Anomaly</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods autour du DLC Anomaly (entités, monolithe, creepjoiners…). Principaux mods : Protocol Anomaly: Syndicate, Dlc collaboration - Void universe, Better Distress Call, Cosmic Monoliths, Genderbending Corrupted Obelisk…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [DG]Obelisk Control
+* [WYD] Creepjoiner Revelations
+* 1trickPwnyta's Anomaly Patch
+* Allies Fight the Fleshmass Heart
+* Anomaly Study Reveal
+* AnomalyPsyTweaks
+* Better Distress Call
+* Containment Protocol
+* Controlled Rituals - Anomaly
+* Cosmic Monoliths
+* Dark Psychic Rituals: The Following
+* Dlc collaboration - Void universe
+* Fixed! - Entity Codex
+* Genderbending Corrupted Obelisk
+* Ghoul Corpse Filter
+* Grimoires
+* Integrated Creep Joiners
+* Keep the Cube
+* Metalhorror Scanner
+* More anomaly crafting recipes
+* Patricia's Moveable Monoliths
+* PlatformStudyToggle
+* Protocol Anomaly: Syndicate
+* Shard Psylink Neuroformer
+* Small Anomaly Security
+* Space Turbulence
+* Targeted Summon Creep Joiner
+* Thaumaphagy Ritual
+* Void Specialist</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>custom.anomaly.obeliskcontrol</li>
+    <li>wyd.creepjoinerrevelations</li>
+    <li>anomalypatch.1trickpwnyta</li>
+    <li>lg.fleshmassalliedtarget</li>
+    <li>metalocif.anomalystudyreveal</li>
+    <li>therocketsurgeon.anomalypsytweaks</li>
+    <li>nalzurin.betterdistresscall</li>
+    <li>ilarion.containmentprotocol</li>
+    <li>nuanki.controlledrituals</li>
+    <li>metalocif.cosmicmonoliths</li>
+    <li>dprtf.darkpsychicrituals.sentinel</li>
+    <li>hailuan.voiduniverse</li>
+    <li>nalzurin.entitycodexfixed</li>
+    <li>abraxas.genderbending.corrupted.obelisk</li>
+    <li>rabiosus.ghoulcorpsefilter</li>
+    <li>lts.pg</li>
+    <li>grillmaster.integratedcreepjoiners</li>
+    <li>dizzyeevee.keepthecube</li>
+    <li>mo.mhscanner</li>
+    <li>crftble.anmlies</li>
+    <li>pat.moveablemonoliths</li>
+    <li>tk421storm.platformstudytoggle</li>
+    <li>ghastly.protocolanomaly</li>
+    <li>blackkanye.shardpsylinkneuroformer</li>
+    <li>xale86.smallanomalysecurity</li>
+    <li>hailuan.spaceturbulence</li>
+    <li>teiwaz.tscj</li>
+    <li>metalocif.thaumaphagy</li>
+    <li>sierraonline.voidspecialist</li>
+  </loadAfter>
+</ModMetaData>

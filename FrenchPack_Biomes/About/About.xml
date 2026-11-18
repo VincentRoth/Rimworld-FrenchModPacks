@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Biomes</packageId>
+  <name>Traductions françaises - biomes, plantes et animaux</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : LandingZone, ReGrowth 2, Fabled Cervidae, Biomes! Fossils, Giddy-Up 2 - Continued…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Anima Wood - Pale Retexture
+* Anima Wood (Continued)
+* Animal Tab — Unofficial Update
+* Aquatic Repopulation
+* Biome Compatibility Project
+* Biomes! Fossils
+* Caravan Item Selection Enhanced
+* Caravans Can Clean
+* Choose Where To Land
+* Dont Leave it Behind
+* Fabled Cervidae
+* Giddy-Up 2 - Continued
+* LandingZone
+* Landmark Icons
+* Linked Planters
+* Map Expander
+* Meals On Wheels - Continued
+* Meatleaf
+* More filters for animals' pen
+* More Milkable and Shearable Animals
+* Nice Plants Menu
+* Outland - Toxic Forest
+* ReGrowth 2
+* Royal Thrumbos (Continued)
+* Scattered Stones 1.7
+* Truly Anything in Hydroponics</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>gorthor.animawoodpaleretexture</li>
+    <li>zal.animawood</li>
+    <li>fluffy.animaltab</li>
+    <li>bart.wbe</li>
+    <li>kopp.biomecompatibilityproject</li>
+    <li>biomesteam.biomesfossils</li>
+    <li>kopp.caravanitemselectionenhanced</li>
+    <li>saulens181.caravanscanclean</li>
+    <li>kearril.choosewheretoland</li>
+    <li>sk.dontleaveit</li>
+    <li>scurvyez.fabledcervidae</li>
+    <li>memegoddess.giddyup</li>
+    <li>wcb.landingzone</li>
+    <li>wailor.landmarkicons</li>
+    <li>rswallen.linkedplanters</li>
+    <li>cain.mapexpander</li>
+    <li>memegoddess.mealsonwheels</li>
+    <li>argon.meatleaf</li>
+    <li>arl85.animalsagefilter</li>
+    <li>koberiddle.milkandwoolpatches</li>
+    <li>andromeda.niceplantsmenu</li>
+    <li>neronix17.outland.toxicforest</li>
+    <li>regrowth.botr.core</li>
+    <li>mlie.royalthrumbos</li>
+    <li>owlchemist.scatteredstones</li>
+    <li>ceramic.trulyanythinginhydroponics</li>
+  </loadAfter>
+</ModMetaData>

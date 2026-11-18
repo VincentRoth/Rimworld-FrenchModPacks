@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Colons</packageId>
+  <name>Traductions françaises - colons</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods sur les colons : romance, hygiène, apparence, compétences, comportement au combat. Principaux mods : Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance, Intimacy - Friends n' Lovers…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [FM] DBH Addon: Expanded Pack
+* [NL] Facial Animation - WIP
+* [XND] Visible Pants
+* Beauty Matters
+* Better Pyromania
+* Categorized Cleaning - Combo
+* Defensive Positions - Forked
+* Dignified Departure
+* Do Something for Idle
+* Dubs Bad Hygiene
+* Erin's Hairstyles - Redux
+* Food Poisoning Investigator
+* Forced Rearmament
+* FriendRivalPatch
+* I Know Where You Sleep
+* Intimacy - Friends n' Lovers
+* Intimacy - Gender Works
+* Intimacy - Socio Butterfly
+* Level Up!
+* Mineuchi(Mercy Strike)
+* Morphs Assorted: Tattoos
+* One bed to sleep with all
+* Oracle + Erin's HD Tattoos
+* Philophagy Skill Selection
+* Reparable Artificial Parts
+* Romance &amp; Intimacy On The Rim
+* Romance On The Rim
+* RunAndGun - Continued
+* Sewage Tanks
+* Smart Meditation
+* Strides: Skills Overhaul
+* Tech Tattoos
+* Titles For Me
+* Tribal Tattoos
+* Unassigned Beds Alert
+* Vanilla Experimentals for Facial Animation
+* Way Better Romance
+* Wider Marriage Spot
+* You Are So Beautiful</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>farxmai2.dbh.expanded</li>
+    <li>nals.facialanimation</li>
+    <li>xeonovadan.visiblepants</li>
+    <li>royallytipsy.beautystatmod</li>
+    <li>aelanna.betterpyromania</li>
+    <li>petetimessix.categorizedcleaning.combo</li>
+    <li>gondragon.defensivepositions</li>
+    <li>mrk.dignifieddeparture</li>
+    <li>gguake.ai.dsfi</li>
+    <li>dubwise.dubsbadhygiene</li>
+    <li>erin.hairredux</li>
+    <li>leo.foodpoisoninginvestigator</li>
+    <li>seekiworksmod.no18</li>
+    <li>side1iner.friendrivalpatch</li>
+    <li>harmonea.sleepdanger</li>
+    <li>lovelydovey.sex.witheuterpe</li>
+    <li>lovelydovey.sex.withrosaline</li>
+    <li>lovelydovey.recreation.witheuterpe</li>
+    <li>krafs.levelup</li>
+    <li>azuremine.mineuchi.mod</li>
+    <li>morphsassorted.facetattoos</li>
+    <li>densevoid.onebedtosleepwithall</li>
+    <li>oracle.erin.tattoos</li>
+    <li>sp4rtan.philophagyskillselection</li>
+    <li>alma.reparableartificialparts</li>
+    <li>mianreplicate.romanceandintimacyontherim</li>
+    <li>telardo.romanceontherim</li>
+    <li>memegoddess.runandgun</li>
+    <li>mersid.sewagetanks</li>
+    <li>puremj.mjrimmods.smartmeditation</li>
+    <li>psychofit.stridesskillsoverhaul</li>
+    <li>shenanigans.techtattoos</li>
+    <li>zal.titlesforme</li>
+    <li>shenanigans.tribaltattoos</li>
+    <li>sk.unassignedbedsalert</li>
+    <li>sd.fa.movingvanillaeyes</li>
+    <li>divinederivative.romance</li>
+    <li>inglix.widermarriagespot</li>
+    <li>cn.youaresobeautiful</li>
+  </loadAfter>
+</ModMetaData>

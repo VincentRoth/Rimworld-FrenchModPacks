@@ -1,21 +1,31 @@
 {
-  "intro": {
-    "titlePrefix": "Traductions françaises - ",
-    "about": "Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).",
-    "steamNote": "Aucun réglage : chaque traduction ne se charge que si le mod correspondant est actif, et seules les entrées traduites remplacent l'anglais. À placer après les mods traduits (déjà déclaré).",
-    "covered": "Mods couverts :",
-    "steamCovered": "Mods couverts (liens vers le Workshop) :"
-  },
-  "families": {
-    "FrenchPack_VanillaExpanded": "Traductions françaises de la série Vanilla Expanded : xénotypes de Vanilla Races Expanded (Archon, Fungoid, Genie, Highmate, Hussar, Insector, Lycanthrope, Phytokin, Pigskin, Sanguophage, Saurid, Starjack, Waster), Vanilla Genetics Expanded, Memes and Structures et Quests - Ancients.",
-    "FrenchPack_Alpha": "Traductions françaises d'Alpha Animals, Alpha Genes et Alpha Implants.",
-    "FrenchPack_Genes": "Traductions françaises de mods de gènes et de xénotypes (Biotech).",
-    "FrenchPack_Implants": "Traductions françaises de mods d'implants, de prothèses et de bioniques.",
-    "FrenchPack_Cinders": "Traductions françaises de Cinders of the Embergarden et des mods qui s'appuient dessus (extensions d'armures et de fabrication, Ancient amorphous threat).",
-    "FrenchPack_DeadManSwitch": "Traductions françaises de The Dead Man's Switch, de ses extensions (dont AncientCorps et MobileDragoon) et de ses correctifs.",
-    "FrenchPack_Exosuit": "Traductions françaises de l'Exosuit Framework et des mods qui l'utilisent (DMS MobileDragoon et ses extensions, Praetor Exosuit, Archotech Exosuit de Pesky, P-5000 Powered Work Loader, Loadout Cabinet, Exosuit Dedicated Layer).",
-    "FrenchPack_Fortifications": "Traductions françaises de la série Fortifications d'AOBA (Néolithique, Médiéval, Industriel, Citadel, Nuclear Dawn, Frontier, Concrete) et du Fortified Features Framework.",
-    "FrenchPack_CeleTech": "Traductions françaises de CeleTech Arsenal MKIII et de ses extensions (Subsonic Disruptor, Arsenal Expanded, Integrated Bionic Organs, CeleTech Faction, Shuttle Extension).",
-    "FrenchPack_Other": "Traductions françaises de divers mods : Rimpacts, Worksites Expanded, Better Distress Call, Sunset Technology 3, Fray of the Fog, Ancient urban ruins, Intimacy, GravTech, et d'autres qui ajoutent des gènes ou des implants."
-  }
+    "intro":  {
+                  "titlePrefix":  "Traductions françaises - ",
+                  "about":  "Il n\u0027y a rien à configurer : chaque traduction n\u0027est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu\u0027il traduit (il le déclare déjà).",
+                  "steamNote":  "Aucun réglage : chaque traduction ne se charge que si le mod correspondant est actif, et seules les entrées traduites remplacent l\u0027anglais. À placer après les mods traduits (déjà déclaré).",
+                  "covered":  "Mods couverts :",
+                  "steamCovered":  "Mods couverts (liens vers le Workshop) :"
+              },
+    "families":  {
+                     "FrenchPack_VanillaExpanded":  "Traductions françaises de la série Vanilla Expanded (hors Psycasts, Gravship et Vehicles, rangés par thème) et des add-ons qui s\u0027appuient dessus. Principaux mods : Vanilla Genetics Expanded, Vanilla Furniture Expanded - Props and Decor, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2, Vanilla Expanded Framework…",
+                     "FrenchPack_Alpha":  "Traductions françaises de la série Alpha de Sarg Bjornson. Principaux mods : Alpha Animals, Alpha Memes, Alpha Genes, Alpha Prefabs, Alpha Mechs…",
+                     "FrenchPack_Aoba":  "Traductions françaises des mods d\u0027AOBA et de (Bread) MO : The Dead Man\u0027s Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions. Principaux mods : The Dead Man\u0027s Switch, Cinders of the Embergarden, Ancient urban ruins, Ascension Megacorp, The Dead Man\u0027s Switch - AncientCorps…",
+                     "FrenchPack_CeleTech":  "Traductions françaises de CeleTech Arsenal MKIII et de ses extensions. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, CeleTech Arsenal Expanded, CeleTech Arsenal MKIII - Integrated Bionic Organs, CeleTech Faction…",
+                     "FrenchPack_Progression":  "Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny. Principaux mods : Progression: Arsenal, Character Development, Progression: Furniture, Worldbuilder, ProgressionLESS: Arsenal…",
+                     "FrenchPack_Psycasts":  "Traductions françaises de Vanilla Psycasts Expanded, de ses chemins et d\u0027autres mods de psycasts. Principaux mods : Vanilla Psycasts Expanded, Psycasts², VPE - Mechanitor, Better autocasting for Vanilla Psycasts Expanded, VPE - Veincaster…",
+                     "FrenchPack_Odyssey":  "Traductions françaises de mods autour du DLC Odyssey (gravships, espace, navettes). Principaux mods : Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Vanilla Landmarks Expanded, Gravship Voyage, GravTech…",
+                     "FrenchPack_Anomaly":  "Traductions françaises de mods autour du DLC Anomaly (entités, monolithe, creepjoiners…). Principaux mods : Protocol Anomaly: Syndicate, Dlc collaboration - Void universe, Better Distress Call, Cosmic Monoliths, Genderbending Corrupted Obelisk…",
+                     "FrenchPack_Biotech":  "Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : ReSplice: Charmweavers, Erin\u0027s Auraeyl, The Gilded Spiral - Brimstone Angels, Childhood Backstories, The Gilded Spiral - Spiralborn Xenotype…",
+                     "FrenchPack_Vehicules":  "Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, RimThunder et d\u0027autres mods de véhicules. Principaux mods : Vanilla Vehicles Expanded, Vehicle Framework, VVE - Secondary Weapons, Vanilla Vehicles Expanded - Tier 3, RimThunder - Core…",
+                     "FrenchPack_Implants":  "Traductions françaises de mods d\u0027implants, de prothèses, de médecine et du biosculpteur. Principaux mods : Integrated Implants, Medical Expansion - Vaccines, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued), Medical System Expansion 2…",
+                     "FrenchPack_Equipement":  "Traductions françaises de mods d\u0027armes, d\u0027armures, de vêtements et d\u0027équipement. Principaux mods : Sunset Technology 3, More Persona Traits, Ushankas Hacking Expansion, Simple sidearms, Wall Mounted Turrets Version 2…",
+                     "FrenchPack_Construction":  "Traductions françaises de mods de construction, de sols, de mobilier, d\u0027énergie et de stockage. Principaux mods : Flooring Floors, Flooring floor patches, Ultimate Concrete Patcher, RimForge, [JF] Geometric Floors…",
+                     "FrenchPack_Production":  "Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : Marketable Craftsmanship, Persona Bond Forge, More Useful Materials, Recipes of the Rim, Axen\u0027s Power Priority…",
+                     "FrenchPack_Factions":  "Traductions françaises de mods de factions, de quêtes, d\u0027événements, de commerce, d\u0027invités et de prison. Principaux mods : RimPacts - Diplomacy Overhaul, Research Commission, Hospitality (Continued), Don\u0027t Trash This, Better Traders Guild…",
+                     "FrenchPack_Colons":  "Traductions françaises de mods sur les colons : romance, hygiène, apparence, compétences, comportement au combat. Principaux mods : Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance, Intimacy - Friends n\u0027 Lovers…",
+                     "FrenchPack_Ideologie":  "Traductions françaises de mods autour de l\u0027idéologie : mèmes, préceptes, styles, rituels. Principaux mods : Worksites Expanded, Breeding Ritual, ATH\u0027s styles Norse, ATH\u0027s style Draconic, Waymakers (Roads, Rails \u0026 Infrastructure Meme)…",
+                     "FrenchPack_Biomes":  "Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : LandingZone, ReGrowth 2, Fabled Cervidae, Biomes! Fossils, Giddy-Up 2 - Continued…",
+                     "FrenchPack_Interface":  "Traductions françaises de mods d\u0027interface, d\u0027information et de confort de jeu. Principaux mods : Pawn Editor Forked, Loading Progress, Modern Notifications, Research Reinvented, RimHUD…",
+                     "FrenchPack_Other":  "Traductions françaises de mods divers. Principaux mods : Fray of the Fog, [FSF] FrozenSnowFox Tweaks, Tweaks Galore, EBSG Framework, Eternal Pawns…"
+                 }
 }

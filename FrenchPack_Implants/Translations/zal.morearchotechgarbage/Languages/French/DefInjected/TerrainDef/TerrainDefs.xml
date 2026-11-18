@@ -3,7 +3,7 @@
 
   <!-- EN: archotech floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <FloorArchotechUwU.label>sol archotech</FloorArchotechUwU.label>
 
   <!-- EN: An archotech floor tile. Very clean and sturdy. -->
@@ -12,7 +12,7 @@
 
   <!-- EN: simple archotech floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
   <FloorArchotechOwO.label>sol archotech simple</FloorArchotechOwO.label>
 
   <!-- EN: An archotech floor tile. Very clean and sturdy. Now with 50% less eye-melting patterns. -->
@@ -21,7 +21,7 @@
 
   <!-- EN: primitive archotech soil -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <MAG_PrimitiveArchotechSoil.label>sol archotech primitif</MAG_PrimitiveArchotechSoil.label>
 
   <!-- EN: It seems that burying archotech fragments can turn any terrain into decently fertile soil, even if said terrain is literally a pile of rocks. This was presumably discovered by a tribe, possibly during or after some sort of ritual. -->
@@ -35,7 +35,7 @@
 
   <!-- EN: archotech bridge -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <FloorArchotechUwU_Bridge.label>pont archotech</FloorArchotechUwU_Bridge.label>
 
   <!-- EN: An archotech floor tile. Very clean and sturdy. Despite its weight it seems to effortlessly float on water. -->
@@ -44,7 +44,7 @@
 
   <!-- EN: simple archotech bridge -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
   <FloorArchotechOwO_Bridge.label>pont archotech simple</FloorArchotechOwO_Bridge.label>
 
   <!-- EN: An archotech floor tile. Very clean and sturdy. Despite its weight it seems to effortlessly float on water. Now with 50% less eye-melting patterns. -->

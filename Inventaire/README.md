@@ -1,0 +1,126 @@
+﻿# Inventaire des mods à traduire
+
+Liste de tous les mods actifs (et des mods inactifs d'une même série), avec leur volume de texte, l'état du français qu'ils embarquent, les traductions existantes à consulter et une **famille proposée**. Ce dossier sert à préparer `Families.json`. Il n'est pas déployé : `Deploy-Mod.ps1` ne copie que les dossiers `FrenchPack_*`.
+
+## Fichiers
+
+| Fichier | Contenu |
+|---|---|
+| `Inventaire_mods.csv` | Une ligne par mod : famille proposée et raison, actif, volume (`entrees`, `mesure`), `statut`, famille actuelle dans le pack, domaine de l'audit, traductions de référence (`referenceFr`), dossier workshop, description. Séparateur `;`, UTF-8 avec BOM, toutes les cellules entre guillemets. |
+| `Synthese_familles.csv` | Par famille (triée par nom) : nombre de mods, inactifs, entrées, mods déjà extraits, mods avec une traduction de référence, cinq plus gros mods. |
+| `Choix_familles.csv` | Choix manuels de famille (`packageId;famille;nom`), prioritaires sur toutes les règles. Issu de la relecture du 18/11/2026. Modifier ici, puis régénérer. |
+| `Export-Families.ps1` | Réécrit `Families.json` et les résumés de `Descriptions.fr.json` à partir de l'inventaire (`-WhatIf` pour un aperçu). Les mods déjà dans `Families.json` sont gardés. |
+| `New-Inventaire.ps1` | Régénère les deux CSV (scan, mesure, classement). |
+| `Scan\` | Scanner C# (lecture seule) appelé par le script. |
+| `work\` | Fichiers intermédiaires et mesures de l'extracteur (ignoré par git). |
+
+Régénérer (≈ 3 min ; 10 à 15 min de plus si de nouveaux mods doivent être mesurés) :
+```
+powershell -NoProfile -ExecutionPolicy Bypass -File .\Inventaire\New-Inventaire.ps1
+```
+`-SkipScan` réutilise le dernier scan ; `-SkipMeasure` ne relance pas l'extracteur. Le script lit ModsConfig.xml, le workshop, le dossier Mods du jeu, `mods_audit\mods_inventaire.csv` et `Families.json`. Il n'écrit que dans ce dossier. L'extracteur y est lancé avec `--out work\mesures\…`, jamais vers `TranslationExtractTool\out\` ni vers un mod.
+
+## Règles
+
+- **Statut**
+  - `à traduire` : le mod a du texte et n'embarque pas de français.
+  - `rien à traduire` : aucun texte détecté (mod purement code, textures, patch de compatibilité…).
+  - `FR embarqué à jour : exclu` : le français du mod couvre au moins 95 % des textes extraits et a peu de clés obsolètes.
+  - `FR embarqué incomplet : tout traduire` : le français du mod est en dessous de ce seuil. On traduit alors **tout le mod** pour garder une traduction cohérente.
+  - `inactif (série)` : mod non actif, gardé parce qu'il appartient à une série couverte.
+- **Volume** (`mesure`)
+  - `out\ (extrait)` : nombre exact, le mod est déjà dans `TranslationExtractTool\out`.
+  - `extracteur` : mesuré par l'extracteur. C'est le cas des mods qui embarquent du français et des 30 plus gros mods non extraits.
+  - `estimation` : comptage rapide des champs texte, environ 0,8 fois le nombre réel. Il reste des écarts ponctuels.
+- **Famille** : d'abord les choix manuels de `Choix_familles.csv`. Sinon, la première règle qui s'applique :
+  1. série, reconnue par le packageId ou l'auteur (tableau `$series` du script) ;
+  2. add-on : dépendance déclarée à un mod d'une famille. Les frameworks trop généraux (Harmony, VEF, HugsLib, XML Extensions…) ne comptent pas. Exemples : Gerrymon's Misc Props → VanillaExpanded, VVE – Secondary Weapons → Vehicules, add-ons Warcasket → VanillaExpanded, More Phytokin Xenotypes → VanillaExpanded, Psychic Implants → Psycasts ;
+  3. add-on Vanilla Expanded qui ne cite le mod VE qu'en `loadAfter`, si son nom évoque la série et que tous ses `loadAfter` VE mènent à une même famille. Exemples : Vanilla Outposts Expanded: Additional Outposts, QOL, Delivery Logistics → VanillaExpanded ;
+  4. auteur ferny → `Progression` (ses outils et correctifs ; ses mods inactifs sont aussi listés) ;
+  5. thème reconnu au nom du mod : prison, Hospitality et Gastronomy → `Factions` ; biosculpteur (biosculpt, bioform, bioregen) → `Implants` ; enfants (child, kids, growth moment, parenting, crib, floor drawing, daycare, orphanage) → `Biotech` ; abattage (slaughter, butcher) → `Production` ; animaux (abattage, dressage, apprivoisement, onglet…) → `Biomes`, sauf les constructions (lits, enclos…) ; puis thème DLC `Odyssey` ou `Anomaly` ;
+  6. famille existante de `Families.json`, choisie à la main, sauf `Other` et `VanillaExpanded`, qui sont redécoupées. `Fortifications`, `DeadManSwitch`, `Exosuit` et `Cinders` deviennent `Aoba`. Une série ou une dépendance l'emporte sur lui, mais lui l'emporte sur le thème de l'audit, moins fiable ;
+  7. thème, d'après le domaine attribué pendant l'audit (`mods_audit`) : 04 → Equipement, 06 et 08 → Biotech, 07 → Ideologie, 11 → Production, 12 → Implants, 13 et 19 → Construction… (tableau `$themes`, ajusté sur la relecture) ;
+  8. sinon `Other`.
+
+  Les choix manuels sont posés juste après les séries : les add-ons d'un mod déplacé à la main le suivent. `Choix_familles.csv` ne contient donc que les mods que les règles, après cette propagation, ne classent pas comme voulu ; un add-on qui doit rester ailleurs que son parent y a sa ligne (« garde X au lieu de suivre son mod parent »). La colonne `raison` indique la règle appliquée (« choix manuel (règle : X, …) » rappelle ce que les règles auraient donné) ; « (était dans X) » signale un changement par rapport à `Families.json`.
+- **Mods inactifs** : gardés seulement s'ils sont de la même série ou du même auteur que le mod central. Exemples : les VE non activés, Alpha Mythology, les Progression de ferny. Les add-ons inactifs d'autres auteurs sont écartés : Save Our Ship 2, Trains of the Rim…
+- **Traductions existantes** : elles ne sont jamais traduites ni utilisées comme source. La colonne `referenceFr` les indique pour comparer la couverture ou affiner les termes **après** notre propre traduction. Ce sont :
+  - ≈ 140 mods `[Fr]` de Joedox, dont Vanilla Mega Pack [Fr] ;
+  - le gros pack de Qux « Traductions française de mods » (`qux.traductions`, workshop 2789325791), qui sert de référence pour 90 des mods à traduire ;
+  - Noxpor et Baboun666.
+  
+  Le `LoadFolders.xml` du pack Qux ne déclare que `<v1.7>`, si bien que ses traductions ne se chargent plus en 1.6. C'est constaté en jeu, et l'auteur a été prévenu le 17/11/2026. Il reste quand même une référence : ses cibles sont lues dans tous les `LoadFolders*.xml`, quelle que soit la version.
+
+## État au 18/11/2026 (après relecture)
+
+1 361 mods listés :
+- **948 à traduire** (≈ 165 800 entrées), dont 69 inactifs de série et 36 mods au français embarqué incomplet ;
+- 78 mods exclus, parce que leur français embarqué est à jour ;
+- 335 mods sans rien à traduire.
+
+Les règles et la propagation aux add-ons classent 1 039 des 1 361 mods ; les 322 autres sont dans `Choix_familles.csv`. Pour comparaison, le pack contient aujourd'hui ≈ 60 000 entrées extraites, dont 14 200 traduites.
+
+| Famille proposée | Mods | Entrées |
+|---|---|---|
+| VanillaExpanded | 162 | 40 446 |
+| Alpha | 24 | 21 466 |
+| Construction | 71 | 16 848 |
+| Aoba | 49 | 13 645 |
+| Implants | 35 | 9 763 |
+| Factions | 59 | 8 040 |
+| Progression | 64 | 7 496 |
+| CeleTech | 6 | 6 123 |
+| Interface | 86 | 5 819 |
+| Odyssey | 46 | 5 604 |
+| Other | 30 | 4 603 |
+| Psycasts | 40 | 4 269 |
+| Vehicules | 20 | 4 214 |
+| Biotech | 55 | 3 340 |
+| Equipement | 36 | 3 146 |
+| Colons | 39 | 2 856 |
+| Biomes | 26 | 2 743 |
+| Ideologie | 45 | 2 457 |
+| Anomaly | 29 | 1 821 |
+| Production | 26 | 1 104 |
+
+Mods et entrées : à traduire seulement. Les cinq plus gros mods de chaque famille sont dans `Synthese_familles.csv`.
+
+## Décisions prises
+
+17/11/2026 :
+- **Vanilla Expanded** :
+  - une seule famille `VanillaExpanded` (dossier `FrenchPack_VanillaExpanded` existant) : le framework VEF ne peut être que dans une famille, et des mods comme Achievements, Christmas ou Anomaly Insanity n'entrent dans aucun thème (décision du 18/11/2026, qui remplace le découpage en six familles `VE_*` du 17/11) ;
+  - Vanilla Psycasts Expanded va dans `Psycasts`, Vanilla Gravship Expanded dans `Odyssey`, Vanilla Vehicles Expanded dans `Vehicules` (gardés dans leur thème le 18/11). Vanilla Landmarks Expanded va aussi dans `Odyssey` (les sites remarquables viennent de ce DLC). Shavius's Vanilla Expanded Patches est dans `VanillaExpanded`.
+
+  Les add-ons d'autres auteurs (Outposts, Warcaskets, Gerrymon's Props, VVE…) suivent la famille de leur mod central.
+- **Ancienne famille `Other` répartie par thème**.
+- **`Aoba`** remplace `Fortifications`, `DeadManSwitch`, `Exosuit` et `Cinders`, et reprend la série « Ancient … » de MO. Les mods principaux sont d'AobaKuma/AOBA et de (Bread) MO ; leurs add-ons d'autres auteurs (Control Spine, Praetor, armures CNEIO…) suivent. Exception : Engine Industries et RimThunder – Mobile Infantry vont dans `Vehicules`. Cinders, DMS et Exosuit sont aujourd'hui déployés comme mods séparés : il faudra activer `Aoba` à leur place.
+- **`Odyssey`** et **`Anomaly`** sont des familles par thème DLC, reconnues au **nom** du mod. Une série ou un add-on l'emporte (chemins VPE, VQE Deadlife, VWE Bioferrite, CeleTech Shuttle Extension restent dans leur famille).
+
+18/11/2026, relecture de toutes les lignes :
+- `Armement` devient **`Equipement`** ; **`Cuisine`** est supprimée (ses mods sont répartis dans Colons, Production, Interface…).
+- `Psycasts` ne garde que les psycasts : les mods d'animaux et d'Anima vont dans Biomes, Construction, Equipement ou Implants, les rituels dans `Ideologie`.
+- `Odyssey` : navettes, vaisseaux, vide spatial, quêtes spatiales ; les marchands « Orbital » vont dans `Factions` (ils existent sans le DLC).
+- `Anomaly` : aussi le cube, les creepjoiners, les shamblers, le fleshmass, la viande tordue, Grimoires, Thaumaphagy.
+- Hospitality, ses add-ons, Gastronomy et Hospital vont dans `Factions` (sauf Mechanoid Waiter → `Mecanoides`). RimForge et ses add-ons vont dans `Construction` (dépendance à Power Poles). More Useful Materials VFEFactory Patch → `Production`.
+- Pas de famille Dubs Bad Hygiene (5 mods, ≈ 770 entrées) : DBH et ses add-ons sont dans `Colons` (Sewage Tanks compris), sauf Hospitality: Spa (`Factions`), Gravship Water Systems (`Odyssey`) et les correctifs de ferny (`Progression`).
+- `Implants` devient « implants et médecine » : soins, maladies, vaccins, survie, fertilité et grossesse (Medical Expansion – Vaccines, Choose Your Medicine, Therapy, Death Rattle, Life Support…), plus More Useful Injection et les outils d'affichage médicaux (Disease Immunity Progress Tracker, Better Health Tab Forked, More Medical Information, Letter Permanent Injury, Mod Medicine Patch, Healer Mech Serum Choice). Restent ailleurs : Hospital (`Factions`), les mods d'enfants (`Biotech`). Shard Psylink Neuroformer va dans `Anomaly`. Les mods du biosculpteur (Faster Biosculpter Pod, BioSculptingPlus, Biosculpter Detox, Selective Bioregeneration, Bioform Matrix, Biosculpter Pod and Neural Supercharger Variations…) vont aussi dans `Implants` : ses cycles servent surtout au soin. Forien's Naturalize Genome (gènes) reste dans `Biotech`.
+- `Colons` garde la romance, l'hygiène (DBH), les enfants, l'apparence, le combat des colons et les compétences ; All Production Gives XP et Auto Analyze vont dans `Production`, Smarter Capture Them dans `Factions`.
+- `Mecanoides` : Repair Hubs et Reverse Engineered Region Adjusters vont dans `Construction` ; Civilian Mechlord Apparel rejoint `Mecanoides` ; Tinkering Bench and Biohacking Station reste dans `Equipement` (biocodage et qualité, pas les mécas).
+- **`Biotech`** remplace `Genes` et `Mecanoides` (gènes, xénotypes, mécanitors) et reprend les mods sur les enfants : Childhood Backstories, Growth Moment Reroll, Helicopter Parenting, More Immersive Children, Childrens Drawings, Floordrawings, Tribal Crib, Orphanage and Daycare… Birth Quality Lifespan Fix et Pregnancy Attitude restent dans `Implants` avec la grossesse. Le dossier `FrenchPack_Genes` sera renommé (rien n'est encore publié).
+- **Flooring Floors** (10 469 entrées) et **Flooring floor patches** (1 833) restent dans `Construction` et seront traduits **avec un outil**. 95 % du volume vient des patchs de matériaux (ExtraStone, Glitterstone, Gemstones, Expanded/Extended Woodworking, Alpha Biomes…) ; les descriptions se répètent (184 distinctes sur 6 221) et les libellés combinent matériau et motif (« sapphire crosshatch M tile »). Prévu : mémoire de traduction dans l'extracteur (même anglais → même français), générateur de libellés à partir d'une table des motifs et d'une table des matériaux (gabarit « … de <matériau> » pour éviter les accords), noms de matériaux repris de nos traductions des mods sources, à traduire avant. Qux (620 entrées, cœur seulement) sert de référence.
+- **`Alpha`** n'est pas découpée (24 mods, ≈ 21 500 entrées) : c'est une série cohérente, et la taille d'un mod de traduction ne pose pas de problème (fichiers XML texte, chargement conditionnel par `IfModActive`).
+- Les mods inactifs de série sont gardés (69 mods : les 37 de ferny, Ascension Megacorp, les VE non activés…) : le pack est publié et un joueur peut les activer.
+- Tous les mods de ferny vont dans `Progression`, y compris ses mods inactifs (16 de plus, ≈ 1 200 entrées).
+- Ce qui traite exclusivement de la prison va dans `Factions` (Arrest Here!, Prison Commons, Prisoners Should Fear Turrets…).
+- L'abattage (slaughter) va dans `Production`. Ce qui concerne les animaux va dans `Biomes` (dressage, apprivoisement, Animal Tab…), sauf les constructions (lits pour animaux → `Construction`). Restent à part par choix : EPOE surgeries for animals (`Implants`), Livestock Traders et Mechs and Animals for NPC Factions (`Factions`), Style Revised – Animalist (`Ideologie`), Prisoner Jumpsuits (`Equipement`).
+
+## Décisions à prendre
+
+Aucune pour l'instant. Le découpage est reporté dans `Families.json` (18/11/2026) par `Export-Families.ps1`.
+
+## Limites
+
+- Hors Vanilla Expanded, Alpha et DMS, les volumes non mesurés sont des estimations.
+- Les textes des patchs C# et ceux générés par le code du jeu ne sont pas comptés (voir `TranslationExtractTool\README.md`).
+- Un mod de traduction est reconnu à son nom (`[Fr]`, French, traduction…) ou à l'absence de contenu propre. Ses cibles viennent de ses `LoadFolders*.xml` (`IfModActive`) et de ses dépendances.

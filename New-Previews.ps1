@@ -21,29 +21,48 @@ $titleText = 'Pack de traduction'
 # Mods servant de base a la preview de chaque famille (tous presents dans le pack).
 $sources = [ordered]@{
     'FrenchPack_VanillaExpanded' = @('2023507013')   # Vanilla Expanded Framework (id Workshop direct, hors pack)
-    'FrenchPack_Cinders'         = @('breadmo.cinders')
-    'FrenchPack_DeadManSwitch'   = @('aoba.deadmanswitch.core')
-    'FrenchPack_Exosuit'         = @('aoba.exosuit.framework')
-    'FrenchPack_Alpha'           = @('sarg.alphaanimals', 'sarg.alphagenes', 'sarg.alphaimplants')
-    'FrenchPack_Genes'           = @('resplice.xotr.charmweavers', 'pumpkin.morephytokinxenotypes', 'addie.spiralbornxenotype')
-    'FrenchPack_Implants'        = @('lts.i', 'vat.epoeforked', 'mse2.core')
-    'FrenchPack_Fortifications'  = @('aoba.framework')
-    'FrenchPack_CeleTech'        = @('tot.celetech.mkiii', 'senselessfearful.celetech.arsenal.expanded', 'ianlee.celetechfaction')
-    'FrenchPack_Other'           = @('wowgag.rimpacts', 'xmb.ancienturbanruins.mo', 'notdvd.fraymod')
+    'FrenchPack_Alpha'           = @('sarg.alphaanimals', 'sarg.alphamemes', 'sarg.alphagenes')
+    'FrenchPack_Aoba'            = @('aoba.deadmanswitch.core', 'breadmo.cinders', 'aoba.exosuit.framework')
+    'FrenchPack_CeleTech'        = @('tot.celetech.mkiii', 'longrange.celetech.shuttleextension', 'senselessfearful.celetech.arsenal.expanded')
+    'FrenchPack_Progression'     = @('ferny.progressionarsenal', 'ferny.characterdevelopment', 'ferny.progressionfurniture')
+    'FrenchPack_Psycasts'        = @('vanillaexpanded.vpsycastse')
+    'FrenchPack_Odyssey'         = @('vanillaexpanded.gravship2', 'vanillaexpanded.gravship', 'vanillaexpanded.vexploratione')
+    'FrenchPack_Anomaly'         = @('ghastly.protocolanomaly', 'hailuan.voiduniverse', 'nalzurin.betterdistresscall')
+    'FrenchPack_Biotech'         = @('resplice.xotr.charmweavers', 'erin.auraeyl', 'addie.brimstoneangels')
+    'FrenchPack_Vehicules'       = @('oskarpotocki.vanillavehiclesexpanded', 'smashphil.vehicleframework', 'tgbm.vve.secondary.weapons')
+    'FrenchPack_Implants'        = @('lts.i', 'onofre150.me.vaccines', 'vat.epoeforked')
+    'FrenchPack_Equipement'      = @('sunsetmoderteam.sunsettechnology3', 'arquebus.morepersonatraits', 'ushanka.hackingexpansion')
+    'FrenchPack_Construction'    = @('ks.flooringfloors', 'rebuild.cotr.doorsandcorners', 'nightmare.museums')
+    'FrenchPack_Production'      = @('statistno1.personabond', 'cn.moreusefulmaterials', 'chrisb.recipesoftherim')
+    'FrenchPack_Factions'        = @('wowgag.rimpacts', 'mrk.researchcommission', 'orion.hospitality')
+    'FrenchPack_Colons'          = @('dubwise.dubsbadhygiene', 'telardo.romanceontherim', 'lovelydovey.sex.withrosaline')
+    'FrenchPack_Ideologie'       = @('godsfathermixtape.worksitesexpanded', 'mx.waymakers', 'anthitei.athsstylenorse.style')
+    'FrenchPack_Biomes'          = @('wcb.landingzone', 'regrowth.botr.core', 'scurvyez.fabledcervidae')
+    'FrenchPack_Interface'       = @('segaswolf.pawneditor.fork', 'ilyvion.loadingprogress', 'astryl.modernnotifications')
+    'FrenchPack_Other'           = @('notdvd.fraymod', 'frozensnowfox.frozensnowfoxtweaks', 'neronix17.tweaksgalore')
 }
 $subtitles = [ordered]@{
     'FrenchPack_VanillaExpanded' = "S$([char]0xE9)rie Vanilla Expanded"
-    'FrenchPack_Cinders'         = 'Cinders of the Embergarden'
-    'FrenchPack_DeadManSwitch'   = "The Dead Man's Switch"
-    'FrenchPack_Exosuit'         = 'Exosuit Framework et extensions'
-    'FrenchPack_Alpha'           = 'Alpha Animals, Genes et Implants'
-    'FrenchPack_Genes'           = "G$([char]0xE8)nes et x$([char]0xE9)notypes"
-    'FrenchPack_Implants'        = 'Implants et bioniques'
-    'FrenchPack_Fortifications'  = "S$([char]0xE9)rie Fortifications"
+    'FrenchPack_Alpha'           = "S$([char]0xE9)rie Alpha"
+    'FrenchPack_Aoba'            = "Dead Man's Switch, Cinders, Exosuit, Fortifications"
     'FrenchPack_CeleTech'        = 'CeleTech Arsenal et extensions'
+    'FrenchPack_Progression'     = 'Progression'
+    'FrenchPack_Psycasts'        = 'Psycasts'
+    'FrenchPack_Odyssey'         = 'Autour du DLC Odyssey'
+    'FrenchPack_Anomaly'         = 'Autour du DLC Anomaly'
+    'FrenchPack_Biotech'         = "G$([char]0xE8)nes, m$([char]0xE9)cano$([char]0xEF)des et enfants"
+    'FrenchPack_Vehicules'       = "V$([char]0xE9)hicules"
+    'FrenchPack_Implants'        = "Implants et m$([char]0xE9)decine"
+    'FrenchPack_Equipement'      = "Armes et $([char]0xE9)quipement"
+    'FrenchPack_Construction'    = 'Construction et mobilier'
+    'FrenchPack_Production'      = 'Production et travail'
+    'FrenchPack_Factions'        = "Factions, qu$([char]0xEA)tes et commerce"
+    'FrenchPack_Colons'          = 'Colons'
+    'FrenchPack_Ideologie'       = "Id$([char]0xE9)ologie"
+    'FrenchPack_Biomes'          = 'Biomes, plantes et animaux'
+    'FrenchPack_Interface'       = 'Interface'
     'FrenchPack_Other'           = 'Mods divers'
 }
-
 function Get-PreviewImage([string]$packageId) {
     # Un identifiant numerique est pris tel quel (mod hors pack, ex. VEF) ; sinon on cherche le packageId.
     if ($packageId -match '^\d+$') { $wid = $packageId }

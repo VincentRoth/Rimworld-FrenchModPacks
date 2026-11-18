@@ -3,40 +3,74 @@
   <packageId>dibolic.FrenchModsPack.Other</packageId>
   <name>Traductions françaises - autres mods</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de divers mods : Rimpacts, Worksites Expanded, Better Distress Call, Sunset Technology 3, Fray of the Fog, Ancient urban ruins, Intimacy, GravTech, et d'autres qui ajoutent des gènes ou des implants.
+  <description>Traductions françaises de mods divers. Principaux mods : Fray of the Fog, [FSF] FrozenSnowFox Tweaks, Tweaks Galore, EBSG Framework, Eternal Pawns…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
-* Rimworld Courier
-* Biotech for Gravship
-* GravTech
-* More Persona Traits
+* [FSF] FrozenSnowFox Tweaks
+* [Og] Automatic Power Switch
 * EBSG Framework
-* Worksites Expanded
-* Intimacy - Friends n' Lovers
-* Intimacy - Gender Works
-* Better Distress Call
+* Eternal Pawns
 * Fray of the Fog
-* Sunset Technology 3
-* RimPacts - Diplomacy Overhaul
-* Ancient urban ruins</description>
+* Many Many Many Mods Modularized - Convergence - Genetics
+* Many Many Many Mods Modularized - Convergence - Items
+* Many Many Many Mods Modularized - Convergence - Other
+* Many Many Many Mods Modularized - Integrations - Buildings
+* Many Many Many Mods Modularized - Integrations - Factions
+* Many Many Many Mods Modularized - Integrations - Genetics
+* Many Many Many Mods Modularized - Integrations - Ideology
+* Many Many Many Mods Modularized - Integrations - Items
+* Many Many Many Mods Modularized - Integrations - Other
+* Many Many Many Mods Modularized - Rebalances - Stronger Enemies
+* More Useful Crumbled
+* More Vanilla Textures
+* Need Bar Overflow
+* Nightmare Core
+* OgreStack
+* Pathfinding Avoidance
+* Resource Dictionary
+* Rimworld Courier
+* Snap Out!
+* Stranger In Black Techlevel
+* Tabula Rasa
+* Tweaks Galore
+* Ultimate Colonist Name Generator
+* Un-Limited Reborn
+* XML Extensions</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
   <loadAfter>
-    <li>akaired.rimworldcourier</li>
-    <li>als.biotechgravship</li>
-    <li>als.gravtech</li>
-    <li>arquebus.morepersonatraits</li>
+    <li>frozensnowfox.frozensnowfoxtweaks</li>
+    <li>og.automaticpowerswitch</li>
     <li>ebsg.framework</li>
-    <li>godsfathermixtape.worksitesexpanded</li>
-    <li>lovelydovey.sex.witheuterpe</li>
-    <li>lovelydovey.sex.withrosaline</li>
-    <li>nalzurin.betterdistresscall</li>
+    <li>helldan.eternalpawns</li>
     <li>notdvd.fraymod</li>
-    <li>sunsetmoderteam.sunsettechnology3</li>
-    <li>wowgag.rimpacts</li>
-    <li>xmb.ancienturbanruins.mo</li>
+    <li>danzinagri.mmmm.convergence.genetics</li>
+    <li>danzinagri.mmmm.convergence.items</li>
+    <li>danzinagri.mmmm.convergence.other</li>
+    <li>danzinagri.mmmm.integrations.buildings</li>
+    <li>danzinagri.mmmm.integrations.factions</li>
+    <li>danzinagri.mmmm.integrations.genetics</li>
+    <li>danzinagri.mmmm.integrations.ideology</li>
+    <li>danzinagri.mmmm.integrations.items</li>
+    <li>danzinagri.mmmm.integrations.other</li>
+    <li>danzinagri.mmmm.rebalances.strongerenemies</li>
+    <li>me.nanz.moreusefulcrumbled</li>
+    <li>tidal.morevanilla.textures</li>
+    <li>amch.needbaroverflow</li>
+    <li>nightmare.core</li>
+    <li>ogre.ogrestack</li>
+    <li>llunak.pathfindingavoidance</li>
+    <li>scorpio.resourcedictionary</li>
+    <li>akaired.rimworldcourier</li>
+    <li>weilbyte.snapout</li>
+    <li>zal.sibtl</li>
+    <li>neronix17.toolbox</li>
+    <li>neronix17.tweaksgalore</li>
+    <li>hol.ultcolnames</li>
+    <li>nuanki.unlimitedreborn</li>
+    <li>imranfish.xmlextensions</li>
   </loadAfter>
 </ModMetaData>

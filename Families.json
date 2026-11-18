@@ -3,8 +3,444 @@
         "folder":  "FrenchPack_VanillaExpanded",
         "packageId":  "dibolic.FrenchModsPack.VanillaExpanded",
         "name":  "Traductions françaises - Vanilla Expanded",
-        "summary":  "French translations for the Vanilla Expanded series: Vanilla Races Expanded xenotypes (Archon, Fungoid, Genie, Highmate, Hussar, Insector, Lycanthrope, Phytokin, Pigskin, Sanguophage, Saurid, Starjack, Waster), Vanilla Genetics Expanded, Memes and Structures, and Quests - Ancients.",
+        "summary":  "French translations for the Vanilla Expanded series and its add-ons.",
         "mods":  [
+                     {
+                         "packageId":  "alleyballey.corpsegrinder3000",
+                         "name":  "[AB] VRE - Sanguophage: More Hemogen Recipes"
+                     },
+                     {
+                         "packageId":  "farxmai2.vfestandalone",
+                         "name":  "[FM] Furniture Expanded Pack"
+                     },
+                     {
+                         "packageId":  "farxmai2.vanillaitemsexpandedpack",
+                         "name":  "[FM] Items Expanded Pack"
+                     },
+                     {
+                         "packageId":  "kb.aquacrops.in.hydroponics",
+                         "name":  "[KB] Aquacrops in Hydroponics - Vanilla Plants Expanded More Plants"
+                     },
+                     {
+                         "packageId":  "cantaloupe.advancedpolybeds",
+                         "name":  "Advanced Polyamory Beds"
+                     },
+                     {
+                         "packageId":  "aspirationsreset.patch",
+                         "name":  "Aspirations Reset Patch"
+                     },
+                     {
+                         "packageId":  "jabberwocky887.chemfuelappliances",
+                         "name":  "Chemfuel Appliances (forked)"
+                     },
+                     {
+                         "packageId":  "paradox.craftablevfeearmor",
+                         "name":  "Craftable VFEE armors"
+                     },
+                     {
+                         "packageId":  "ferny.decorintoprops",
+                         "name":  "Decor into Props"
+                     },
+                     {
+                         "packageId":  "redmattis.dryads.greater",
+                         "name":  "Dryads \u0026 Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads"
+                     },
+                     {
+                         "packageId":  "notdvd.eventide",
+                         "name":  "Eventide Warcasket"
+                     },
+                     {
+                         "packageId":  "gmmp.adultlife",
+                         "name":  "Gerrymon\u0027s Misc Props: Adult Life"
+                     },
+                     {
+                         "packageId":  "gmmp.dungeon",
+                         "name":  "Gerrymon\u0027s Misc Props: Dungeon"
+                     },
+                     {
+                         "packageId":  "gmmp.graveyard",
+                         "name":  "Gerrymon\u0027s Misc Props: Graveyard"
+                     },
+                     {
+                         "packageId":  "gmmp.market",
+                         "name":  "Gerrymon\u0027s Misc Props: Market"
+                     },
+                     {
+                         "packageId":  "cixwow.helixienboiler",
+                         "name":  "Helixien Gas Boiler"
+                     },
+                     {
+                         "packageId":  "cixwow.helixienbrazier",
+                         "name":  "Helixien Gas Brazier"
+                     },
+                     {
+                         "packageId":  "cixwow.helixiengasproduction",
+                         "name":  "Helixien Gas Production"
+                     },
+                     {
+                         "packageId":  "smxrez.laserreexamined",
+                         "name":  "Laser Weapons: Re-Examined"
+                     },
+                     {
+                         "packageId":  "astryl.modernempiretab",
+                         "name":  "Modern Empire Tab"
+                     },
+                     {
+                         "packageId":  "pumpkin.morephytokinxenotypes",
+                         "name":  "More Phytokin Xenotypes"
+                     },
+                     {
+                         "packageId":  "ferny.propscore",
+                         "name":  "More Prop Categories"
+                     },
+                     {
+                         "packageId":  "ferny.nofactoryfloorrequirement",
+                         "name":  "No Factory Floor Requirement"
+                     },
+                     {
+                         "packageId":  "cedaro.nonlethalgenomeexcavator",
+                         "name":  "Nonlethal Genome Excavator"
+                     },
+                     {
+                         "packageId":  "smxrez.nonlethalreexamined",
+                         "name":  "Non-Lethal: Re-Examined"
+                     },
+                     {
+                         "packageId":  "shyguyspirit.outpostmanager",
+                         "name":  "Outpost Manager"
+                     },
+                     {
+                         "packageId":  "chaoticbloom.propagandaandmanifestos",
+                         "name":  "PropagandaAndManifestos"
+                     },
+                     {
+                         "packageId":  "eragon.vrehighmategaypatch",
+                         "name":  "Psychic conception tweak (VRE Highmate Patch)"
+                     },
+                     {
+                         "packageId":  "smxrez.securityreexamined",
+                         "name":  "Security: Re-Examined"
+                     },
+                     {
+                         "packageId":  "nishe.sicoffeesandteas",
+                         "name":  "Simple Immersion - VBE Coffees and Teas"
+                     },
+                     {
+                         "packageId":  "hussars.blablabla.cantbearsedtocomeupwithafunnyid",
+                         "name":  "Simple Weapon Aptitudes for VRE - Hussars"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.achievements",
+                         "name":  "Vanilla Achievements Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vanillaanimalsexpanded",
+                         "name":  "Vanilla Animals Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vaeendandext",
+                         "name":  "Vanilla Animals Expanded — Endangered"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vaeroy",
+                         "name":  "Vanilla Animals Expanded — Royal Animals"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vaewaste",
+                         "name":  "Vanilla Animals Expanded — Waste Animals"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vanomalyeinsanity",
+                         "name":  "Vanilla Anomaly Expanded - Insanity"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vappe",
+                         "name":  "Vanilla Apparel Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vaeaccessories",
+                         "name":  "Vanilla Apparel Expanded — Accessories"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.varme",
+                         "name":  "Vanilla Armour Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vanillaaspirationsexpanded",
+                         "name":  "Vanilla Aspirations Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.backgrounds",
+                         "name":  "Vanilla Backgrounds Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vanillabackstoriesexpanded",
+                         "name":  "Vanilla Backstories Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vbookse",
+                         "name":  "Vanilla Books Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vbrewe",
+                         "name":  "Vanilla Brewing Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vbrewecandt",
+                         "name":  "Vanilla Brewing Expanded - Coffees and Teas"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vchemfuele",
+                         "name":  "Vanilla Chemfuel Expanded"
+                     },
+                     {
+                         "packageId":  "ve.vanillachristmasexpanded",
+                         "name":  "Vanilla Christmas Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vcooke",
+                         "name":  "Vanilla Cooking Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vcookebakery",
+                         "name":  "Vanilla Cooking Expanded - Bakery"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vcookehaute",
+                         "name":  "Vanilla Cooking Expanded - Haute"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vcookestews",
+                         "name":  "Vanilla Cooking Expanded - Stews"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vcookesushi",
+                         "name":  "Vanilla Cooking Expanded - Sushi"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vee",
+                         "name":  "Vanilla Events Expanded"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vanillafactionsexpanded.core",
+                         "name":  "Vanilla Expanded Framework"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vfe.classical",
+                         "name":  "Vanilla Factions Expanded - Classical"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vfe.deserters",
+                         "name":  "Vanilla Factions Expanded - Deserters"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vfe.empire",
+                         "name":  "Vanilla Factions Expanded - Empire"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vfe.insectoid2",
+                         "name":  "Vanilla Factions Expanded - Insectoids 2"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vfe.medieval2",
+                         "name":  "Vanilla Factions Expanded - Medieval 2"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vfe.pirates",
+                         "name":  "Vanilla Factions Expanded - Pirates"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vanillafactionsexpanded.settlersmodule",
+                         "name":  "Vanilla Factions Expanded - Settlers"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vfe.tribals",
+                         "name":  "Vanilla Factions Expanded - Tribals"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vcef",
+                         "name":  "Vanilla Fishing Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vanillafoodvarietyexpanded",
+                         "name":  "Vanilla Food Variety Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfecore",
+                         "name":  "Vanilla Furniture Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfearchitect",
+                         "name":  "Vanilla Furniture Expanded - Architect"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfeart",
+                         "name":  "Vanilla Furniture Expanded - Art"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfefactory",
+                         "name":  "Vanilla Furniture Expanded - Factory"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfefarming",
+                         "name":  "Vanilla Furniture Expanded - Farming"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfemedical",
+                         "name":  "Vanilla Furniture Expanded - Medical Module"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfepower",
+                         "name":  "Vanilla Furniture Expanded - Power"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfeproduction",
+                         "name":  "Vanilla Furniture Expanded - Production"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfepropsanddecor",
+                         "name":  "Vanilla Furniture Expanded - Props and Decor"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfesecurity",
+                         "name":  "Vanilla Furniture Expanded - Security"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vfespacer",
+                         "name":  "Vanilla Furniture Expanded - Spacer Module"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vgeneticse",
+                         "name":  "Vanilla Genetics Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vgeneticsemorelabstuff",
+                         "name":  "Vanilla Genetics Expanded - More Lab Stuff"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vhe",
+                         "name":  "Vanilla Hair Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.helixiengas",
+                         "name":  "Vanilla Helixien Gas Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vieat",
+                         "name":  "Vanilla Ideology Expanded - Anima Theme"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.ideo.dryads",
+                         "name":  "Vanilla Ideology Expanded - Dryads"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.viehar",
+                         "name":  "Vanilla Ideology Expanded - Hats and Rags"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vmemese",
+                         "name":  "Vanilla Ideology Expanded - Memes and Structures"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.ideo.relicsandartifacts",
+                         "name":  "Vanilla Ideology Expanded - Relics and Artifacts"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.ideo.sophianstyle",
+                         "name":  "Vanilla Ideology Expanded - Sophian Style"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.viesas",
+                         "name":  "Vanilla Ideology Expanded - Splits and Schisms"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vnutriente",
+                         "name":  "Vanilla Nutrient Paste Expanded"
+                     },
+                     {
+                         "packageId":  "zed.0xff.vnpe.minigrinder",
+                         "name":  "Vanilla Nutrient Paste Expanded: MiniGrinder"
+                     },
+                     {
+                         "packageId":  "mrhydralisk.vnpereimaginedprogression",
+                         "name":  "Vanilla Nutrient Paste Expanded: Reimagined Progression"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.outposts",
+                         "name":  "Vanilla Outposts Expanded"
+                     },
+                     {
+                         "packageId":  "scorpio.voefactory",
+                         "name":  "Vanilla Outposts Expanded - Factory Add-On"
+                     },
+                     {
+                         "packageId":  "mrhydralisk.voeadditionaloutposts",
+                         "name":  "Vanilla Outposts Expanded: Additional Outposts"
+                     },
+                     {
+                         "packageId":  "matathias.voedeliveryondemand",
+                         "name":  "Vanilla Outposts Expanded: Delivery On Demand"
+                     },
+                     {
+                         "packageId":  "shea.vanillaoutpostsexpandedqol",
+                         "name":  "Vanilla Outposts Expanded: QOL"
+                     },
+                     {
+                         "packageId":  "matathias.voetownscountoutposts",
+                         "name":  "Vanilla Outpots Expanded: Settings for Towns"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vpersonaweaponse",
+                         "name":  "Vanilla Persona Weapons Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vplantse",
+                         "name":  "Vanilla Plants Expanded"
+                     },
+                     {
+                         "packageId":  "archoran.utils.vpeautoplow",
+                         "name":  "Vanilla Plants Expanded - Auto Plow Patch"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vpeflowers",
+                         "name":  "Vanilla Plants Expanded - Flowers"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vplantsemore",
+                         "name":  "Vanilla Plants Expanded - More Plants"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vplantsemushrooms",
+                         "name":  "Vanilla Plants Expanded - Mushrooms"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vplantsesucculents",
+                         "name":  "Vanilla Plants Expanded - Succulents"
+                     },
+                     {
+                         "packageId":  "vanillaquestsexpanded.ancients",
+                         "name":  "Vanilla Quests Expanded - Ancients"
+                     },
+                     {
+                         "packageId":  "vanillaquestsexpanded.cryptoforge",
+                         "name":  "Vanilla Quests Expanded - Cryptoforge"
+                     },
+                     {
+                         "packageId":  "vanillaquestsexpanded.deadlife",
+                         "name":  "Vanilla Quests Expanded - Deadlife"
+                     },
+                     {
+                         "packageId":  "vanillaquestsexpanded.dronefactory",
+                         "name":  "Vanilla Quests Expanded - Drone Factory"
+                     },
+                     {
+                         "packageId":  "vanillaquestsexpanded.generator",
+                         "name":  "Vanilla Quests Expanded - The Generator"
+                     },
+                     {
+                         "packageId":  "vanillaracesexpanded.android",
+                         "name":  "Vanilla Races Expanded - Android"
+                     },
                      {
                          "packageId":  "vanillaracesexpanded.archon",
                          "name":  "Vanilla Races Expanded - Archon"
@@ -58,16 +494,164 @@
                          "name":  "Vanilla Races Expanded - Waster"
                      },
                      {
-                         "packageId":  "vanillaexpanded.vgeneticse",
-                         "name":  "Vanilla Genetics Expanded"
+                         "packageId":  "vanillaexpanded.recycling",
+                         "name":  "Vanilla Recycling Expanded"
                      },
                      {
-                         "packageId":  "vanillaexpanded.vmemese",
-                         "name":  "Vanilla Ideology Expanded - Memes and Structures"
+                         "packageId":  "vanillaexpanded.skills",
+                         "name":  "Vanilla Skills Expanded"
                      },
                      {
-                         "packageId":  "vanillaquestsexpanded.ancients",
-                         "name":  "Vanilla Quests Expanded - Ancients"
+                         "packageId":  "vanillaexpanded.vanillasocialinteractionsexpanded",
+                         "name":  "Vanilla Social Interactions Expanded"
+                     },
+                     {
+                         "packageId":  "vse.perrypersistent",
+                         "name":  "Vanilla Storytellers Expanded - Perry Persistent"
+                     },
+                     {
+                         "packageId":  "vanillastorytellersexpanded.winstonwave",
+                         "name":  "Vanilla Storytellers Expanded - Winston Waves"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.temperature",
+                         "name":  "Vanilla Temperature Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vtexe",
+                         "name":  "Vanilla Textures Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vanillatradingexpanded",
+                         "name":  "Vanilla Trading Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vanillatraitsexpanded",
+                         "name":  "Vanilla Traits Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwe",
+                         "name":  "Vanilla Weapons Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwebf",
+                         "name":  "Vanilla Weapons Expanded - Bioferrite"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwec",
+                         "name":  "Vanilla Weapons Expanded - Coilguns"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vweft",
+                         "name":  "Vanilla Weapons Expanded - Frontier"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vweg",
+                         "name":  "Vanilla Weapons Expanded - Grenades"
+                     },
+                     {
+                         "packageId":  "zal.heavyweaponsreloading",
+                         "name":  "Vanilla Weapons Expanded - Heavy - Reloading Patch (Continued)"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwehw",
+                         "name":  "Vanilla Weapons Expanded - Heavy Weapons"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwel",
+                         "name":  "Vanilla Weapons Expanded - Laser"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwems",
+                         "name":  "Vanilla Weapons Expanded - Makeshift"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwenl",
+                         "name":  "Vanilla Weapons Expanded - Non-Lethal"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vweq",
+                         "name":  "Vanilla Weapons Expanded - Quickdraw"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vwetb",
+                         "name":  "Vanilla Weapons Expanded - Tribal"
+                     },
+                     {
+                         "packageId":  "kimo.vfef.rebalance",
+                         "name":  "VFE Factories: Buffs and tweaks"
+                     },
+                     {
+                         "packageId":  "deruitertjes.vfefactory.vacstonepatch",
+                         "name":  "VFE Factory - Vacstone Drill Patch"
+                     },
+                     {
+                         "packageId":  "zal.vfeieq",
+                         "name":  "VFE Insectoids Equipment"
+                     },
+                     {
+                         "packageId":  "zal.craftableplasmaweapons",
+                         "name":  "VFE Insectoids Equipment - Craftable Patch"
+                     },
+                     {
+                         "packageId":  "kimo.insectoids.buffs",
+                         "name":  "VFE Insectoids2: Buffs and tweaks"
+                     },
+                     {
+                         "packageId":  "cantaloupetheclown.vanillafurnitureexpandedpack",
+                         "name":  "VFE Pack for Adaptive Storage Framework"
+                     },
+                     {
+                         "packageId":  "priestoffern.morewarcaskets",
+                         "name":  "VFE Pirates - More Warcaskets"
+                     },
+                     {
+                         "packageId":  "danzinagri.vfetribalsstartingcornerstones",
+                         "name":  "VFE Tribals - Starting Cornerstones"
+                     },
+                     {
+                         "packageId":  "sk.vfetribalsearch",
+                         "name":  "VFE Tribals Cornerstone Search"
+                     },
+                     {
+                         "packageId":  "mosi.vfec.doubletents",
+                         "name":  "VFE:C Addon - Double Tents [FORKED RELISTED]"
+                     },
+                     {
+                         "packageId":  "kim.vfed.deadlife.ied",
+                         "name":  "VFE-Deserters: Remote Deadlife IED"
+                     },
+                     {
+                         "packageId":  "cn.vge.qualitymoreeffective",
+                         "name":  "VGE-Quality Is More Effective"
+                     },
+                     {
+                         "packageId":  "ryan.voe.progressionminingpatch",
+                         "name":  "VOE - Progression Mining Patch"
+                     },
+                     {
+                         "packageId":  "gogatio.dronefactory.addon",
+                         "name":  "VQE - Drone Factory Add-On"
+                     },
+                     {
+                         "packageId":  "scorpio.vqeancientscraftable",
+                         "name":  "VQE Ancients Craftable"
+                     },
+                     {
+                         "packageId":  "kimo.vqea.rebalance",
+                         "name":  "VQE Ancients: Rebalance and tweaks"
+                     },
+                     {
+                         "packageId":  "rince.vreafaction.coolmodru",
+                         "name":  "VRE Android Factions"
+                     },
+                     {
+                         "packageId":  "zorin.insectorpatch",
+                         "name":  "VRE Insector rebalanced"
+                     },
+                     {
+                         "packageId":  "stagz.vsierationaltraitdevelopment",
+                         "name":  "VSIE - Rational Trait Development"
                      }
                  ]
     },
@@ -75,291 +659,199 @@
         "folder":  "FrenchPack_Alpha",
         "packageId":  "dibolic.FrenchModsPack.Alpha",
         "name":  "Traductions françaises - mods Alpha",
-        "summary":  "French translations for Alpha Animals, Alpha Genes and Alpha Implants.",
+        "summary":  "French translations for the Alpha series by Sarg Bjornson.",
         "mods":  [
                      {
                          "packageId":  "sarg.alphaanimals",
                          "name":  "Alpha Animals"
                      },
                      {
+                         "packageId":  "sarg.alphaarmoury",
+                         "name":  "Alpha Armoury"
+                     },
+                     {
+                         "packageId":  "sarg.alphabiomes",
+                         "name":  "Alpha Biomes"
+                     },
+                     {
+                         "packageId":  "sarg.alphabooks",
+                         "name":  "Alpha Books"
+                     },
+                     {
+                         "packageId":  "sarg.alphacrafts",
+                         "name":  "Alpha Crafts"
+                     },
+                     {
                          "packageId":  "sarg.alphagenes",
                          "name":  "Alpha Genes"
                      },
                      {
+                         "packageId":  "kupa.alphagenesintegrated",
+                         "name":  "Alpha Genes Integrated"
+                     },
+                     {
                          "packageId":  "sarg.alphaimplants",
                          "name":  "Alpha Implants"
+                     },
+                     {
+                         "packageId":  "sarg.alphamechs",
+                         "name":  "Alpha Mechs"
+                     },
+                     {
+                         "packageId":  "sarg.alphamemes",
+                         "name":  "Alpha Memes"
+                     },
+                     {
+                         "packageId":  "sarg.magicalmenagerie",
+                         "name":  "Alpha Mythology"
+                     },
+                     {
+                         "packageId":  "sarg.alphaprefabs",
+                         "name":  "Alpha Prefabs"
+                     },
+                     {
+                         "packageId":  "sarg.alphapropsparks",
+                         "name":  "Alpha Props - Parks and Gardens"
+                     },
+                     {
+                         "packageId":  "sarg.alphapropsships",
+                         "name":  "Alpha Props - Ship Parts"
+                     },
+                     {
+                         "packageId":  "sarg.alpharandom",
+                         "name":  "Alpha Random"
+                     },
+                     {
+                         "packageId":  "sarg.alphaskills",
+                         "name":  "Alpha Skills"
+                     },
+                     {
+                         "packageId":  "sarg.alphavehiclesageofsail",
+                         "name":  "Alpha Vehicles - Age of Sail"
+                     },
+                     {
+                         "packageId":  "sarg.alphavehiclesearlycars",
+                         "name":  "Alpha Vehicles - Early Cars"
+                     },
+                     {
+                         "packageId":  "sarg.alphavehiclesearlyflight",
+                         "name":  "Alpha Vehicles - Early Flight"
+                     },
+                     {
+                         "packageId":  "sarg.alphavehiclesneolithic",
+                         "name":  "Alpha Vehicles - Neolithic"
+                     },
+                     {
+                         "packageId":  "matsay.forsakenfaction",
+                         "name":  "Forsaken Faction For Alpha Genes"
+                     },
+                     {
+                         "packageId":  "aury.chipdowngrading",
+                         "name":  "Mech Chip Downgrading"
+                     },
+                     {
+                         "packageId":  "smxrez.sastarfireboss",
+                         "name":  "Simple Additions: Starfire Boss"
+                     },
+                     {
+                         "packageId":  "danzinagri.vpe.ravagerreimagined",
+                         "name":  "VPE - Ravager Reimagined"
                      }
                  ]
     },
     {
-        "folder":  "FrenchPack_Genes",
-        "packageId":  "dibolic.FrenchModsPack.Genes",
-        "name":  "Traductions françaises - gènes et xénotypes",
-        "summary":  "French translations for gene and xenotype mods (Biotech).",
+        "folder":  "FrenchPack_Aoba",
+        "packageId":  "dibolic.FrenchModsPack.Aoba",
+        "name":  "Traductions françaises - AOBA (Dead Man\u0027s Switch, Cinders, Exosuit, Fortifications)",
+        "summary":  "French translations for AOBA and Bread MO mods: The Dead Man\u0027s Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications and their add-ons.",
         "mods":  [
                      {
-                         "packageId":  "addie.brimstoneangels",
-                         "name":  "The Gilded Spiral - Brimstone Angels"
+                         "packageId":  "shadowstars616.dmsac.mobiledragoon.techprintloot",
+                         "name":  "Adds DMS MobileDragoon Techprints to AncientCorps Cargo Containers - 给失能机关古代军团遗迹添加龙骑兵图纸"
                      },
                      {
-                         "packageId":  "addie.spiralbornxenotype",
-                         "name":  "The Gilded Spiral - Spiralborn Xenotype"
+                         "packageId":  "xmb.amorphousstylepack.mo",
+                         "name":  "Amorphous style pack"
                      },
                      {
-                         "packageId":  "cash.xenoforge",
-                         "name":  "Xenoforge Gene Pack"
+                         "packageId":  "xmb.ancientthreat.mo",
+                         "name":  "Ancient amorphous threat"
                      },
                      {
-                         "packageId":  "erin.auraeyl",
-                         "name":  "Erin\u0027s Auraeyl"
+                         "packageId":  "xmb.ancienthydroponicfarmfacilities.mo",
+                         "name":  "Ancient hydroponic farm facilities"
                      },
                      {
-                         "packageId":  "halicade.psilocapgenes",
-                         "name":  "Psilocap Genes"
+                         "packageId":  "xmb.ancientminingindustry.mo",
+                         "name":  "Ancient mining industry"
                      },
                      {
-                         "packageId":  "hussars.blablabla.cantbearsedtocomeupwithafunnyid",
-                         "name":  "Simple Weapon Aptitudes for VRE - Hussars"
+                         "packageId":  "xmb.ancienturbanruins.mo",
+                         "name":  "Ancient urban ruins"
                      },
                      {
-                         "packageId":  "koth.inclusiveskintones",
-                         "name":  "Inclusive Skin Tones Redux"
+                         "packageId":  "aoba.usac.core",
+                         "name":  "Ascension Megacorp"
                      },
                      {
-                         "packageId":  "neronix17.archotech.genetics",
-                         "name":  "Archotech Genetics"
+                         "packageId":  "aoba.tent",
+                         "name":  "Camping Tent"
                      },
                      {
-                         "packageId":  "petre27.biotechbalancedcapacitorgenes",
-                         "name":  "Biotech Capacitor Genes - Balanced"
+                         "packageId":  "aoba.cargocontainer",
+                         "name":  "Cargo container"
                      },
                      {
-                         "packageId":  "pumpkin.morephytokinxenotypes",
-                         "name":  "More Phytokin Xenotypes"
-                     },
-                     {
-                         "packageId":  "redmattis.bettergeneinheritance",
-                         "name":  "Better Gene Inheritance"
-                     },
-                     {
-                         "packageId":  "redmattis.geneextractor",
-                         "name":  "Gene Extractor Tiers"
-                     },
-                     {
-                         "packageId":  "redmattis.genenodes",
-                         "name":  "Gene Nodes - Genes for Sale"
-                     },
-                     {
-                         "packageId":  "resplice.xotr.charmweavers",
-                         "name":  "ReSplice: Charmweavers"
-                     },
-                     {
-                         "packageId":  "resplice.xotr.core",
-                         "name":  "ReSplice: Core"
-                     },
-                     {
-                         "packageId":  "scurvyez.fabledcervidae",
-                         "name":  "Fabled Cervidae"
-                     },
-                     {
-                         "packageId":  "sinner.xenotype.bun",
-                         "name":  "Spite the Sky: Fer\u0027Liebor Xenotype"
-                     }
-                 ]
-    },
-    {
-        "folder":  "FrenchPack_Implants",
-        "packageId":  "dibolic.FrenchModsPack.Implants",
-        "name":  "Traductions françaises - implants et bioniques",
-        "summary":  "French translations for implant, prosthetic and bionic mods.",
-        "mods":  [
-                     {
-                         "packageId":  "cedaro.psychicimplant",
-                         "name":  "Psychic ♛ Implants"
-                     },
-                     {
-                         "packageId":  "echotidefish.cryptobionicsforked",
-                         "name":  "Crypto Bionics [Forked]"
-                     },
-                     {
-                         "packageId":  "legendaryminuteman.mai",
-                         "name":  "More Archotech Implants"
-                     },
-                     {
-                         "packageId":  "lts.i",
-                         "name":  "Integrated Implants"
-                     },
-                     {
-                         "packageId":  "mse2.core",
-                         "name":  "Medical System Expansion 2"
-                     },
-                     {
-                         "packageId":  "seti.victor.animabodies",
-                         "name":  "Anima Bionics - Forked"
-                     },
-                     {
-                         "packageId":  "vat.epoeforked",
-                         "name":  "Expanded Prosthetics and Organ Engineering - Forked"
-                     },
-                     {
-                         "packageId":  "vat.epoeforkedroyalty",
-                         "name":  "EPOE-Forked: Royalty DLC expansion"
-                     },
-                     {
-                         "packageId":  "zal.morearchotechgarbage",
-                         "name":  "More Archotech Garbage (Continued)"
-                     }
-                 ]
-    },
-    {
-        "folder":  "FrenchPack_Cinders",
-        "packageId":  "dibolic.FrenchModsPack.Cinders",
-        "name":  "Traductions françaises - Cinders of the Embergarden",
-        "summary":  "French translations for Cinders of the Embergarden and the mods built on it (armor and craftable add-ons, Ancient amorphous threat).",
-        "mods":  [
-                     {
-                         "packageId":  "breadmo.cinders",
-                         "name":  "Cinders of the Embergarden"
-                     },
-                     {
-                         "packageId":  "cn.amorphousarmor",
-                         "name":  "Extra Armor For Cinder"
+                         "packageId":  "aoba.cargocontainer.waste",
+                         "name":  "Cargo waste container"
                      },
                      {
                          "packageId":  "cn.cinderarmorfordms",
                          "name":  "Cinder Armor For DMS Mech"
                      },
                      {
+                         "packageId":  "breadmo.cinders",
+                         "name":  "Cinders of the Embergarden"
+                     },
+                     {
                          "packageId":  "excalibar.cotecraftable",
                          "name":  "Cinders of the Embergarden Craftables"
-                     },
-                     {
-                         "packageId":  "xmb.ancientthreat.mo",
-                         "name":  "Ancient amorphous threat"
-                     }
-                 ]
-    },
-    {
-        "folder":  "FrenchPack_DeadManSwitch",
-        "packageId":  "dibolic.FrenchModsPack.DeadManSwitch",
-        "name":  "Traductions françaises - The Dead Man\u0027s Switch",
-        "summary":  "French translations for The Dead Man\u0027s Switch, its add-ons (including AncientCorps and MobileDragoon) and its patches.",
-        "mods":  [
-                     {
-                         "packageId":  "aoba.deadmanswitch.ancientcorps",
-                         "name":  "The Dead Man\u0027s Switch - AncientCorps"
-                     },
-                     {
-                         "packageId":  "aoba.deadmanswitch.core",
-                         "name":  "The Dead Man\u0027s Switch"
-                     },
-                     {
-                         "packageId":  "aoba.deadmanswitch.motorized",
-                         "name":  "The Dead Man\u0027s Switch - Motorized"
-                     },
-                     {
-                         "packageId":  "aoba.deadmanswitch.synthetic",
-                         "name":  "The Dead Man\u0027s Switch - Synthetic"
-                     },
-                     {
-                         "packageId":  "aoba.deadmanswitch.expedition",
-                         "name":  "The Dead Man\u0027s Switch - Expedition"
-                     },
-                     {
-                         "packageId":  "wsp.deadmanswitch.upgrades",
-                         "name":  "The Dead Man\u0027s Switch - Additional Upgrades"
-                     },
-                     {
-                         "packageId":  "ntm.deadmanswitch.upgrades",
-                         "name":  "The Dead Man\u0027s Switch - More Upgrades"
-                     },
-                     {
-                         "packageId":  "riko.controlspine",
-                         "name":  "The Dead Man\u0027s Switch - Control Spine"
                      },
                      {
                          "packageId":  "excalibar.dmscraftable",
                          "name":  "Dead Man Switch - Craftables"
                      },
                      {
-                         "packageId":  "valissa.dms.enemymechresurrection",
-                         "name":  "Resurrect Enemy Mechanoids - Dead Man\u0027s Switch Patch"
-                     }
-                 ]
-    },
-    {
-        "folder":  "FrenchPack_Exosuit",
-        "packageId":  "dibolic.FrenchModsPack.Exosuit",
-        "name":  "Traductions françaises - Exosuit Framework",
-        "summary":  "French translations for the Exosuit Framework and the mods built on it (DMS MobileDragoon and its add-ons, Praetor Exosuit, Pesky\u0027s Archotech Exosuit, P-5000 Powered Work Loader, Loadout Cabinet, Exosuit Dedicated Layer).",
-        "mods":  [
-                     {
-                         "packageId":  "aoba.deadmanswitch.mobiledragoon",
-                         "name":  "The Dead Man\u0027s Switch - MobileDragoon"
-                     },
-                     {
-                         "packageId":  "aoba.deadmanswitch.mobiledragoon.anomalyaddons",
-                         "name":  "The Dead Man\u0027s Switch - MobileDragoon - Anomaly Add-ons"
-                     },
-                     {
                          "packageId":  "rhodacordex.enemy.mobiledragoon.restored",
                          "name":  "Enemy Mobile Dragoon Restored"
-                     },
-                     {
-                         "packageId":  "shadowstars616.dmsac.mobiledragoon.techprintloot",
-                         "name":  "Adds DMS MobileDragoon Techprints to AncientCorps Cargo Containers - 给失能机关古代军团遗迹添加龙骑兵图纸"
-                     },
-                     {
-                         "packageId":  "aoba.exosuit.framework",
-                         "name":  "Exosuit Framework"
-                     },
-                     {
-                         "packageId":  "aoba.exosuit.powerloader",
-                         "name":  "P–5000 Powered Work Loader"
-                     },
-                     {
-                         "packageId":  "addie.mechanitorexosuit",
-                         "name":  "Praetor Exosuit"
                      },
                      {
                          "packageId":  "aruminon.exosuitdedicatedlayer",
                          "name":  "Exosuit Dedicated Layer"
                      },
                      {
-                         "packageId":  "lemore.loadoutcabinet",
-                         "name":  "Loadout Cabinet (Exosuit Framework Addon)"
+                         "packageId":  "aoba.exosuit.framework",
+                         "name":  "Exosuit Framework"
                      },
                      {
-                         "packageId":  "pesky.ae.be",
-                         "name":  "Pesky\u0027s Archotech Exosuit - Balanced Edition"
-                     }
-                 ]
-    },
-    {
-        "folder":  "FrenchPack_Fortifications",
-        "packageId":  "dibolic.FrenchModsPack.Fortifications",
-        "name":  "Traductions françaises - Fortifications",
-        "summary":  "French translations for the AOBA Fortifications series (Neolithic, Medieval, Industrial, Citadel, Nuclear Dawn, Frontier, Concrete) and the Fortified Features Framework.",
-        "mods":  [
-                     {
-                         "packageId":  "aoba.fortress.frontier",
-                         "name":  "Fortification Industrial - Frontier"
-                     },
-                     {
-                         "packageId":  "aoba.fortress.industrial",
-                         "name":  "Fortifications - Industrial"
+                         "packageId":  "cn.amorphousarmor",
+                         "name":  "Extra Armor For Cinder"
                      },
                      {
                          "packageId":  "aoba.fortress.industrial.citadel",
                          "name":  "Fortification Industrial - Citadel"
                      },
                      {
-                         "packageId":  "aoba.fortress.industrial.concrete",
-                         "name":  "Industrial concrete"
+                         "packageId":  "aoba.fortress.frontier",
+                         "name":  "Fortification Industrial - Frontier"
                      },
                      {
                          "packageId":  "aoba.fortress.industrial.nucleardawn",
                          "name":  "Fortification Industrial -Nuclear Dawn"
+                     },
+                     {
+                         "packageId":  "aoba.fortress.industrial",
+                         "name":  "Fortifications - Industrial"
                      },
                      {
                          "packageId":  "aoba.fortress.medieval",
@@ -376,6 +868,102 @@
                      {
                          "packageId":  "aoba.framework",
                          "name":  "Fortified Features Framework"
+                     },
+                     {
+                         "packageId":  "moe.gestatablemechs",
+                         "name":  "Gestatable Mechs for DMS Ancient Corps"
+                     },
+                     {
+                         "packageId":  "aoba.tent.igloo",
+                         "name":  "Igloo"
+                     },
+                     {
+                         "packageId":  "aoba.trashbin",
+                         "name":  "Independent Trash bin"
+                     },
+                     {
+                         "packageId":  "aoba.fortress.industrial.concrete",
+                         "name":  "Industrial concrete"
+                     },
+                     {
+                         "packageId":  "aoba.fortress.industrial.concrete.teddy.extension.patch",
+                         "name":  "Industrial concrete - Extension Patch"
+                     },
+                     {
+                         "packageId":  "aoba.fortress.industrial.concrete.teddy.factory.patch",
+                         "name":  "Industrial concrete - VFE-Factory Patch"
+                     },
+                     {
+                         "packageId":  "lemore.loadoutcabinet",
+                         "name":  "Loadout Cabinet (Exosuit Framework Addon)"
+                     },
+                     {
+                         "packageId":  "aoba.exosuit.powerloader",
+                         "name":  "P–5000 Powered Work Loader"
+                     },
+                     {
+                         "packageId":  "pesky.ae.be",
+                         "name":  "Pesky\u0027s Archotech Exosuit - Balanced Edition"
+                     },
+                     {
+                         "packageId":  "aoba.tentshelters",
+                         "name":  "Post-apocalyptic Shelters"
+                     },
+                     {
+                         "packageId":  "addie.mechanitorexosuit",
+                         "name":  "Praetor Exosuit"
+                     },
+                     {
+                         "packageId":  "valissa.dms.enemymechresurrection",
+                         "name":  "Resurrect Enemy Mechanoids - Dead Man\u0027s Switch Patch"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.core",
+                         "name":  "The Dead Man\u0027s Switch"
+                     },
+                     {
+                         "packageId":  "wsp.deadmanswitch.upgrades",
+                         "name":  "The Dead Man\u0027s Switch - Additional Upgrades"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.ancientcorps",
+                         "name":  "The Dead Man\u0027s Switch - AncientCorps"
+                     },
+                     {
+                         "packageId":  "riko.controlspine",
+                         "name":  "The Dead Man\u0027s Switch - Control Spine"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.expedition",
+                         "name":  "The Dead Man\u0027s Switch - Expedition"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.mobiledragoon",
+                         "name":  "The Dead Man\u0027s Switch - MobileDragoon"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.mobiledragoon.anomalyaddons",
+                         "name":  "The Dead Man\u0027s Switch - MobileDragoon - Anomaly Add-ons"
+                     },
+                     {
+                         "packageId":  "ntm.deadmanswitch.upgrades",
+                         "name":  "The Dead Man\u0027s Switch - More Upgrades"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.motorized",
+                         "name":  "The Dead Man\u0027s Switch - Motorized"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.synthetic",
+                         "name":  "The Dead Man\u0027s Switch - Synthetic"
+                     },
+                     {
+                         "packageId":  "aoba.deadmanswitch.taktikmagier",
+                         "name":  "The Dead Man\u0027s Switch - Taktikmagier"
+                     },
+                     {
+                         "packageId":  "aoba.warcasket",
+                         "name":  "WarCasket Expanded"
                      }
                  ]
     },
@@ -383,16 +971,8 @@
         "folder":  "FrenchPack_CeleTech",
         "packageId":  "dibolic.FrenchModsPack.CeleTech",
         "name":  "Traductions françaises - CeleTech",
-        "summary":  "French translations for CeleTech Arsenal MKIII and its extensions (Subsonic Disruptor, Arsenal Expanded, Integrated Bionic Organs, CeleTech Faction, Shuttle Extension).",
+        "summary":  "French translations for CeleTech Arsenal MKIII and its extensions.",
         "mods":  [
-                     {
-                         "packageId":  "axzero.celetech.integratedorgans",
-                         "name":  "CeleTech Arsenal MKIII - Integrated Bionic Organs"
-                     },
-                     {
-                         "packageId":  "ianlee.celetechfaction",
-                         "name":  "CeleTech Faction"
-                     },
                      {
                          "packageId":  "longrange.celetech.shuttleextension",
                          "name":  "CeleTech Arsenal - Shuttle Extension"
@@ -406,40 +986,2096 @@
                          "name":  "CeleTech Arsenal MKIII"
                      },
                      {
+                         "packageId":  "axzero.celetech.integratedorgans",
+                         "name":  "CeleTech Arsenal MKIII - Integrated Bionic Organs"
+                     },
+                     {
+                         "packageId":  "ianlee.celetechfaction",
+                         "name":  "CeleTech Faction"
+                     },
+                     {
                          "packageId":  "tot.celetech.sub.fbs",
                          "name":  "CeleTech Subsonic Disruptor"
                      }
                  ]
     },
     {
-        "folder":  "FrenchPack_Other",
-        "packageId":  "dibolic.FrenchModsPack.Other",
-        "name":  "Traductions françaises - autres mods",
-        "summary":  "French translations for various mods that also add genes or implants.",
+        "folder":  "FrenchPack_Progression",
+        "packageId":  "dibolic.FrenchModsPack.Progression",
+        "name":  "Traductions françaises - Progression",
+        "summary":  "French translations for the Progression (ferny) and ProgressionLESS (Cruesoe) series.",
         "mods":  [
                      {
-                         "packageId":  "akaired.rimworldcourier",
-                         "name":  "Rimworld Courier"
+                         "packageId":  "ferny.alfredancient",
+                         "name":  "Alfred Ancient - Progression Storytellers"
+                     },
+                     {
+                         "packageId":  "ferny.vengeance",
+                         "name":  "Back For Vengeance"
+                     },
+                     {
+                         "packageId":  "ferny.betterarchitect",
+                         "name":  "Better Architect Menu"
+                     },
+                     {
+                         "packageId":  "ferny.captureexpansion",
+                         "name":  "Capture Expansion"
+                     },
+                     {
+                         "packageId":  "ferny.characterdevelopment",
+                         "name":  "Character Development"
+                     },
+                     {
+                         "packageId":  "ferny.chesterchoose",
+                         "name":  "Chester Choose - Progression Storytellers"
+                     },
+                     {
+                         "packageId":  "ferny.danniedouble",
+                         "name":  "Dannie Double - Progression Storytellers"
+                     },
+                     {
+                         "packageId":  "ferny.decorintostyles",
+                         "name":  "Decor into Styles"
+                     },
+                     {
+                         "packageId":  "ferny.discoveries",
+                         "name":  "Discoveries"
+                     },
+                     {
+                         "packageId":  "ferny.floorpipettetool",
+                         "name":  "Floor Pipette Tool"
+                     },
+                     {
+                         "packageId":  "ferny.footsteps",
+                         "name":  "Footsteps"
+                     },
+                     {
+                         "packageId":  "ferny.generallymoreresearch",
+                         "name":  "Generally More Research"
+                     },
+                     {
+                         "packageId":  "ferny.immersiveopening",
+                         "name":  "Immersive Opening"
+                     },
+                     {
+                         "packageId":  "ferny.loadingscreenrepository",
+                         "name":  "Loading Screen Repository"
+                     },
+                     {
+                         "packageId":  "ferny.mojavemask",
+                         "name":  "Mojave Mask - Progression Storytellers"
+                     },
+                     {
+                         "packageId":  "clk.nowastededucation",
+                         "name":  "No Wasted Education"
+                     },
+                     {
+                         "packageId":  "ferny.noderesearch",
+                         "name":  "Node Research"
+                     },
+                     {
+                         "packageId":  "ferny.pacingmanager",
+                         "name":  "Pacing Manager"
+                     },
+                     {
+                         "packageId":  "ferny.petoprogression",
+                         "name":  "Peto Progression - Progression Storytellers"
+                     },
+                     {
+                         "packageId":  "ferny.progressionagriculture",
+                         "name":  "Progression: Agriculture"
+                     },
+                     {
+                         "packageId":  "ferny.progressionammunition",
+                         "name":  "Progression: Ammunition"
+                     },
+                     {
+                         "packageId":  "ferny.progressionarsenal",
+                         "name":  "Progression: Arsenal"
+                     },
+                     {
+                         "packageId":  "ferny.progressionattire",
+                         "name":  "Progression: Attire"
+                     },
+                     {
+                         "packageId":  "ferny.progressionbionics",
+                         "name":  "Progression: Bionics"
+                     },
+                     {
+                         "packageId":  "ferny.progressioncore",
+                         "name":  "Progression: Core"
+                     },
+                     {
+                         "packageId":  "ferny.progressiondrugs",
+                         "name":  "Progression: Drugs"
+                     },
+                     {
+                         "packageId":  "ferny.progressioneducation",
+                         "name":  "Progression: Education"
+                     },
+                     {
+                         "packageId":  "ferny.progressionfactories",
+                         "name":  "Progression: Factories"
+                     },
+                     {
+                         "packageId":  "ferny.progressionfurniture",
+                         "name":  "Progression: Furniture"
+                     },
+                     {
+                         "packageId":  "ferny.progressiongravship",
+                         "name":  "Progression: Gravship"
+                     },
+                     {
+                         "packageId":  "ferny.progressionhives",
+                         "name":  "Progression: Hives"
+                     },
+                     {
+                         "packageId":  "ferny.progressionhospitality",
+                         "name":  "Progression: Hospitality"
+                     },
+                     {
+                         "packageId":  "ferny.progressionkitchen",
+                         "name":  "Progression: Kitchen"
+                     },
+                     {
+                         "packageId":  "ferny.progressionproduction",
+                         "name":  "Progression: Production"
+                     },
+                     {
+                         "packageId":  "ferny.progressionrobotics2",
+                         "name":  "Progression: Robotics"
+                     },
+                     {
+                         "packageId":  "ferny.progressionscenarios",
+                         "name":  "Progression: Scenarios"
+                     },
+                     {
+                         "packageId":  "ferny.progressionstorage",
+                         "name":  "Progression: Storage"
+                     },
+                     {
+                         "packageId":  "ferny.progressionstorytellers",
+                         "name":  "Progression: Storytellers"
+                     },
+                     {
+                         "packageId":  "ferny.progressiontherapy",
+                         "name":  "Progression: Therapy"
+                     },
+                     {
+                         "packageId":  "ferny.progressionwarrants",
+                         "name":  "Progression: Warrants"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessarsenal",
+                         "name":  "ProgressionLESS: Arsenal"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessattire",
+                         "name":  "ProgressionLESS: Attire"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessbionics",
+                         "name":  "ProgressionLESS: Bionics"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessdrugs",
+                         "name":  "ProgressionLESS: Drugs"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlesseducation",
+                         "name":  "ProgressionLESS: Education"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessfactories",
+                         "name":  "ProgressionLESS: Factories"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessfurniture",
+                         "name":  "ProgressionLESS: Furniture"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessgravship",
+                         "name":  "ProgressionLESS: Gravship"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlesshives",
+                         "name":  "ProgressionLESS: Hives"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlesshospitality",
+                         "name":  "ProgressionLESS: Hospitality"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlesskitchen",
+                         "name":  "ProgressionLESS: Kitchen"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessproduction",
+                         "name":  "ProgressionLESS: Production"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessrobotics",
+                         "name":  "ProgressionLESS: Robotics"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessstorage",
+                         "name":  "ProgressionLESS: Storage"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlesstemperature",
+                         "name":  "ProgressionLESS: Temperature"
+                     },
+                     {
+                         "packageId":  "ferny.resourcedeliveryhelper",
+                         "name":  "Resource Delivery Helper"
+                     },
+                     {
+                         "packageId":  "ferny.restrictundrawnapparel",
+                         "name":  "Restrict Undrawn Apparel"
+                     },
+                     {
+                         "packageId":  "ferny.rominaready",
+                         "name":  "Romina Ready - Progression Storytellers"
+                     },
+                     {
+                         "packageId":  "ferny.storagestatsindescription",
+                         "name":  "Storage Stats in Description"
+                     },
+                     {
+                         "packageId":  "ferny.texttool",
+                         "name":  "Text Tool"
+                     },
+                     {
+                         "packageId":  "ferny.traumaandintegrity",
+                         "name":  "Trauma and Integrity"
+                     },
+                     {
+                         "packageId":  "ferny.triumphantresearch",
+                         "name":  "Triumphant Research"
+                     },
+                     {
+                         "packageId":  "ferny.victorveto",
+                         "name":  "Victor Veto - Progression Storytellers"
+                     },
+                     {
+                         "packageId":  "ferny.worldbuilder",
+                         "name":  "Worldbuilder"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Psycasts",
+        "packageId":  "dibolic.FrenchModsPack.Psycasts",
+        "name":  "Traductions françaises - psycasts",
+        "summary":  "French translations for Vanilla Psycasts Expanded, its paths and other psycast mods.",
+        "mods":  [
+                     {
+                         "packageId":  "lucius.anomalypsycast",
+                         "name":  "Anomaly Psycasts"
+                     },
+                     {
+                         "packageId":  "lucius.auraeylpsycast",
+                         "name":  "Auraeyl Psycasts"
+                     },
+                     {
+                         "packageId":  "battiebear.battiepatch.silenceisgolden",
+                         "name":  "BattIePatch: Psychic Silence Is Golden"
+                     },
+                     {
+                         "packageId":  "dev.tobot.vpe.betterautocast",
+                         "name":  "Better autocasting for Vanilla Psycasts Expanded"
+                     },
+                     {
+                         "packageId":  "statistno1.enchantqualityplusunofficial",
+                         "name":  "EnchantQualityPlus"
+                     },
+                     {
+                         "packageId":  "danzinagri.vpetweaks",
+                         "name":  "Many Many Many Mods Modularized - Rebalances - Psycast Tweaks"
+                     },
+                     {
+                         "packageId":  "icezero.moreanimatreerituals",
+                         "name":  "More Anima Tree Rituals"
+                     },
+                     {
+                         "packageId":  "myf.vpe.tweaks",
+                         "name":  "Myf\u0027s Vanilla Psycast Expanded Tweaks"
+                     },
+                     {
+                         "packageId":  "morton.nobleandpsycasterfurniture",
+                         "name":  "Noble and Psycaster Furniture"
+                     },
+                     {
+                         "packageId":  "astryl.psycasts",
+                         "name":  "Psycasts²"
+                     },
+                     {
+                         "packageId":  "cedaro.psychicimplant",
+                         "name":  "Psychic ♛ Implants"
+                     },
+                     {
+                         "packageId":  "mute.vpesensitivity",
+                         "name":  "Psychic Sensitivity Affects More (VPE)"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vpsycastse",
+                         "name":  "Vanilla Psycasts Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vpe.hemosage",
+                         "name":  "Vanilla Psycasts Expanded - Hemosage"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vpe.puppeteer",
+                         "name":  "Vanilla Psycasts Expanded - Puppeteer"
+                     },
+                     {
+                         "packageId":  "vpe.aeromancer.sentinel",
+                         "name":  "VPE - Aeromancer"
+                     },
+                     {
+                         "packageId":  "vpe.anima.sentinel",
+                         "name":  "VPE - Anima"
+                     },
+                     {
+                         "packageId":  "vpe.gauranlen.sentinel",
+                         "name":  "VPE - Awoken Gauranlen"
+                     },
+                     {
+                         "packageId":  "vpe.biohazard.sentinel",
+                         "name":  "VPE - Biohazard | Biosoother"
+                     },
+                     {
+                         "packageId":  "vpe.blader.sentinel",
+                         "name":  "VPE - Blader"
+                     },
+                     {
+                         "packageId":  "vpe.bugmancer.sentinel",
+                         "name":  "VPE - Bugmancer"
+                     },
+                     {
+                         "packageId":  "vpe.deadlife.sentinel",
+                         "name":  "VPE - Deadlife"
+                     },
+                     {
+                         "packageId":  "vpe.fleshshaper.sentinel",
+                         "name":  "VPE - Fleshshaper"
+                     },
+                     {
+                         "packageId":  "vpe.geomancer.sentinel",
+                         "name":  "VPE - Geomancer"
+                     },
+                     {
+                         "packageId":  "vpe.gravcaster.sentinel",
+                         "name":  "VPE - Gravcaster"
+                     },
+                     {
+                         "packageId":  "vpe.horaxian.sentinel",
+                         "name":  "VPE - Horaxian"
+                     },
+                     {
+                         "packageId":  "vpe.hydromancer.sentinel",
+                         "name":  "VPE - Hydromancer"
+                     },
+                     {
+                         "packageId":  "vpe.luminis.sentinel",
+                         "name":  "VPE - Luminis"
+                     },
+                     {
+                         "packageId":  "vpe.luminis.chronomancer",
+                         "name":  "VPE - Luminis - Better explosions Patch"
+                     },
+                     {
+                         "packageId":  "vpe.mechanitor.sentinel",
+                         "name":  "VPE - Mechanitor"
+                     },
+                     {
+                         "packageId":  "vpe.neurophage.sentinel",
+                         "name":  "VPE - Neurophage"
+                     },
+                     {
+                         "packageId":  "vpe.originium.sentinel",
+                         "name":  "VPE - Originium"
+                     },
+                     {
+                         "packageId":  "vpe.phaseshift.sentinel",
+                         "name":  "VPE - PhaseShift"
+                     },
+                     {
+                         "packageId":  "vpe.pyromancer.sentinel",
+                         "name":  "VPE - Pyromancer"
+                     },
+                     {
+                         "packageId":  "vpe.framework.sentinel",
+                         "name":  "VPE - Sentinel Framework"
+                     },
+                     {
+                         "packageId":  "vpe.umbra.sentinel",
+                         "name":  "VPE - Umbra"
+                     },
+                     {
+                         "packageId":  "vpe.veincaster.sentinel",
+                         "name":  "VPE - Veincaster"
+                     },
+                     {
+                         "packageId":  "vpe.voidweaver.sentinel",
+                         "name":  "VPE - Voidweaver"
+                     },
+                     {
+                         "packageId":  "gabrieel1482.whoknowsthatpsycast",
+                         "name":  "Who Knows That Psycast?"
+                     },
+                     {
+                         "packageId":  "aranmaho.ravenouseye.wildhunter.psycast",
+                         "name":  "Wildheart Psycast"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Odyssey",
+        "packageId":  "dibolic.FrenchModsPack.Odyssey",
+        "name":  "Traductions françaises - Odyssey",
+        "summary":  "French translations for mods around the Odyssey DLC (gravships, space, shuttles).",
+        "mods":  [
+                     {
+                         "packageId":  "btd.remix.gravshipblueprints",
+                         "name":  "[BTD] Gravship Blueprints"
+                     },
+                     {
+                         "packageId":  "btd.remix.gravshiproofmountedturrets",
+                         "name":  "[BTD] Gravship Roof-Mounted Turrets"
+                     },
+                     {
+                         "packageId":  "btd.gbp.shippack.communitydesigns",
+                         "name":  "[BTD] Ship Pack: Community Designs"
+                     },
+                     {
+                         "packageId":  "gravship.tactical.holotable",
+                         "name":  "[DG]Gravship Tactical Holotable"
+                     },
+                     {
+                         "packageId":  "odysseypatch.1trickpwnyta",
+                         "name":  "1trickPwnyta\u0027s Odyssey Patch"
+                     },
+                     {
+                         "packageId":  "masstell.animasoilplus",
+                         "name":  "AnimaSoil+"
+                     },
+                     {
+                         "packageId":  "als.anomalygravship",
+                         "name":  "Anomaly for Gravship"
+                     },
+                     {
+                         "packageId":  "zoarak.anomalyplat",
+                         "name":  "Anomaly Research Asteroid"
+                     },
+                     {
+                         "packageId":  "broms.asteroidmineralscanner",
+                         "name":  "Asteroid Mineral Scanner"
                      },
                      {
                          "packageId":  "als.biotechgravship",
                          "name":  "Biotech for Gravship"
                      },
                      {
+                         "packageId":  "zoarak.bugasteroid",
+                         "name":  "Bug Infested Asteroid"
+                     },
+                     {
+                         "packageId":  "cerebrexnodeunleashed.sentinel",
+                         "name":  "Cerebrex Node Unleashed"
+                     },
+                     {
+                         "packageId":  "mrhydralisk.complementaryodyssey",
+                         "name":  "Complementary Odyssey"
+                     },
+                     {
+                         "packageId":  "redmattis.sentientanimals",
+                         "name":  "Craftable and Improved Sentience Catalysts"
+                     },
+                     {
+                         "packageId":  "nep.getoffmygravship",
+                         "name":  "Get Off My Gravship!"
+                     },
+                     {
+                         "packageId":  "kilo.capvachelm",
+                         "name":  "Gravship Captain Set"
+                     },
+                     {
+                         "packageId":  "asunib.gravshipcutscenespeed",
+                         "name":  "Gravship Cutscene Speed"
+                     },
+                     {
+                         "packageId":  "asunib.gravshipfleet",
+                         "name":  "Gravship Fleet"
+                     },
+                     {
+                         "packageId":  "sk.gravshipraids",
+                         "name":  "Gravship Raids"
+                     },
+                     {
+                         "packageId":  "asunib.gravshipvoyage",
+                         "name":  "Gravship Voyage"
+                     },
+                     {
+                         "packageId":  "tefnut.gravship.water.systems",
+                         "name":  "Gravship Water Systems"
+                     },
+                     {
                          "packageId":  "als.gravtech",
                          "name":  "GravTech"
+                     },
+                     {
+                         "packageId":  "als.gravtech.bc",
+                         "name":  "GravTech - Big cannons"
+                     },
+                     {
+                         "packageId":  "zoarak.hussarplat",
+                         "name":  "Hussar Cloning Platform"
+                     },
+                     {
+                         "packageId":  "kilo.lifesuppack",
+                         "name":  "Life Support Pack"
+                     },
+                     {
+                         "packageId":  "zoarak.mechplat",
+                         "name":  "Mechanitor Orbital Platform"
+                     },
+                     {
+                         "packageId":  "lts.mgw",
+                         "name":  "More Gravship Workbenches"
+                     },
+                     {
+                         "packageId":  "toshtaru.odyssey.transport.shuttle",
+                         "name":  "Odyssey Transport Shuttle"
+                     },
+                     {
+                         "packageId":  "smallmine.heavyshuttle",
+                         "name":  "Orca Shuttle"
+                     },
+                     {
+                         "packageId":  "chrisb.craftablegravcoremechhips",
+                         "name":  "Post-Odyssey Gravcore and Mechanoids"
+                     },
+                     {
+                         "packageId":  "amro.psychicanchormod",
+                         "name":  "Psychic Anchor"
+                     },
+                     {
+                         "packageId":  "asunib.gravlock",
+                         "name":  "Salvage Gravlock"
+                     },
+                     {
+                         "packageId":  "zoarak.salvagerplat",
+                         "name":  "Salvagers Refuel Asteroid"
+                     },
+                     {
+                         "packageId":  "chibi.shipholoai",
+                         "name":  "Ship HoloAI"
+                     },
+                     {
+                         "packageId":  "salvador143.shuttledock",
+                         "name":  "Shuttle Dock"
+                     },
+                     {
+                         "packageId":  "smalltanksforvge.byniki",
+                         "name":  "Small Tanks for VGE"
+                     },
+                     {
+                         "packageId":  "sarg.smartodyssey",
+                         "name":  "Smart Odyssey"
+                     },
+                     {
+                         "packageId":  "jdubarb.spaceservices",
+                         "name":  "Space Services"
+                     },
+                     {
+                         "packageId":  "stk.vacbarrierenabler",
+                         "name":  "StK VacDoors"
+                     },
+                     {
+                         "packageId":  "aelanna.transparentsubstructure",
+                         "name":  "Transparent Substructure"
+                     },
+                     {
+                         "packageId":  "trouperton.trystantravellersshuttleschematics",
+                         "name":  "Trystan Traveller\u0027s Shuttle Schematics"
+                     },
+                     {
+                         "packageId":  "kilo.vacslipsuit",
+                         "name":  "VacSlipsuit"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.gravship",
+                         "name":  "Vanilla Gravship Expanded - Chapter 1"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.gravship2",
+                         "name":  "Vanilla Gravship Expanded - Chapter 2"
+                     },
+                     {
+                         "packageId":  "soa.compactworkbenches",
+                         "name":  "Vanilla Gravship Expanded - Expanded"
+                     },
+                     {
+                         "packageId":  "vanillaexpanded.vexploratione",
+                         "name":  "Vanilla Landmarks Expanded"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Anomaly",
+        "packageId":  "dibolic.FrenchModsPack.Anomaly",
+        "name":  "Traductions françaises - Anomaly",
+        "summary":  "French translations for mods around the Anomaly DLC.",
+        "mods":  [
+                     {
+                         "packageId":  "custom.anomaly.obeliskcontrol",
+                         "name":  "[DG]Obelisk Control"
+                     },
+                     {
+                         "packageId":  "wyd.creepjoinerrevelations",
+                         "name":  "[WYD] Creepjoiner Revelations"
+                     },
+                     {
+                         "packageId":  "anomalypatch.1trickpwnyta",
+                         "name":  "1trickPwnyta\u0027s Anomaly Patch"
+                     },
+                     {
+                         "packageId":  "lg.fleshmassalliedtarget",
+                         "name":  "Allies Fight the Fleshmass Heart"
+                     },
+                     {
+                         "packageId":  "metalocif.anomalystudyreveal",
+                         "name":  "Anomaly Study Reveal"
+                     },
+                     {
+                         "packageId":  "therocketsurgeon.anomalypsytweaks",
+                         "name":  "AnomalyPsyTweaks"
+                     },
+                     {
+                         "packageId":  "nalzurin.betterdistresscall",
+                         "name":  "Better Distress Call"
+                     },
+                     {
+                         "packageId":  "ilarion.containmentprotocol",
+                         "name":  "Containment Protocol"
+                     },
+                     {
+                         "packageId":  "nuanki.controlledrituals",
+                         "name":  "Controlled Rituals - Anomaly"
+                     },
+                     {
+                         "packageId":  "metalocif.cosmicmonoliths",
+                         "name":  "Cosmic Monoliths"
+                     },
+                     {
+                         "packageId":  "dprtf.darkpsychicrituals.sentinel",
+                         "name":  "Dark Psychic Rituals: The Following"
+                     },
+                     {
+                         "packageId":  "hailuan.voiduniverse",
+                         "name":  "Dlc collaboration - Void universe"
+                     },
+                     {
+                         "packageId":  "nalzurin.entitycodexfixed",
+                         "name":  "Fixed! - Entity Codex"
+                     },
+                     {
+                         "packageId":  "abraxas.genderbending.corrupted.obelisk",
+                         "name":  "Genderbending Corrupted Obelisk"
+                     },
+                     {
+                         "packageId":  "rabiosus.ghoulcorpsefilter",
+                         "name":  "Ghoul Corpse Filter"
+                     },
+                     {
+                         "packageId":  "lts.pg",
+                         "name":  "Grimoires"
+                     },
+                     {
+                         "packageId":  "grillmaster.integratedcreepjoiners",
+                         "name":  "Integrated Creep Joiners"
+                     },
+                     {
+                         "packageId":  "dizzyeevee.keepthecube",
+                         "name":  "Keep the Cube"
+                     },
+                     {
+                         "packageId":  "mo.mhscanner",
+                         "name":  "Metalhorror Scanner"
+                     },
+                     {
+                         "packageId":  "crftble.anmlies",
+                         "name":  "More anomaly crafting recipes"
+                     },
+                     {
+                         "packageId":  "pat.moveablemonoliths",
+                         "name":  "Patricia\u0027s Moveable Monoliths"
+                     },
+                     {
+                         "packageId":  "tk421storm.platformstudytoggle",
+                         "name":  "PlatformStudyToggle"
+                     },
+                     {
+                         "packageId":  "ghastly.protocolanomaly",
+                         "name":  "Protocol Anomaly: Syndicate"
+                     },
+                     {
+                         "packageId":  "blackkanye.shardpsylinkneuroformer",
+                         "name":  "Shard Psylink Neuroformer"
+                     },
+                     {
+                         "packageId":  "xale86.smallanomalysecurity",
+                         "name":  "Small Anomaly Security"
+                     },
+                     {
+                         "packageId":  "hailuan.spaceturbulence",
+                         "name":  "Space Turbulence"
+                     },
+                     {
+                         "packageId":  "teiwaz.tscj",
+                         "name":  "Targeted Summon Creep Joiner"
+                     },
+                     {
+                         "packageId":  "metalocif.thaumaphagy",
+                         "name":  "Thaumaphagy Ritual"
+                     },
+                     {
+                         "packageId":  "sierraonline.voidspecialist",
+                         "name":  "Void Specialist"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Biotech",
+        "packageId":  "dibolic.FrenchModsPack.Biotech",
+        "name":  "Traductions françaises - Biotech (gènes, mécanoïdes, enfants)",
+        "summary":  "French translations for Biotech-related mods: genes and xenotypes, mechanoids, children.",
+        "mods":  [
+                     {
+                         "packageId":  "wyr3d.worthlessmechanoids",
+                         "name":  "[WYD] Worthless Mechanoids"
+                     },
+                     {
+                         "packageId":  "biotechpatch.1trickpwnyta",
+                         "name":  "1trickPwnyta\u0027s Biotech Patch"
+                     },
+                     {
+                         "packageId":  "neronix17.archotech.genetics",
+                         "name":  "Archotech Genetics"
+                     },
+                     {
+                         "packageId":  "redmattis.bettergeneinheritance",
+                         "name":  "Better Gene Inheritance"
+                     },
+                     {
+                         "packageId":  "tomblenz.bettergeneui",
+                         "name":  "Better Gene Processor UI"
+                     },
+                     {
+                         "packageId":  "petre27.biotechbalancedcapacitorgenes",
+                         "name":  "Biotech Capacitor Genes - Balanced"
+                     },
+                     {
+                         "packageId":  "zylle.childboodbackstories",
+                         "name":  "Childhood Backstories"
+                     },
+                     {
+                         "packageId":  "gammacore.civilianmechlordapparel",
+                         "name":  "Civilian Mechlord Apparel"
+                     },
+                     {
+                         "packageId":  "broms.mechanitorcomplexritual",
+                         "name":  "Discover Ancient Mechanitor Complex Ritual"
+                     },
+                     {
+                         "packageId":  "asunib.enemymechanitors",
+                         "name":  "Enemy Mechanitors"
+                     },
+                     {
+                         "packageId":  "ninagoblin.enhancedvatlearning",
+                         "name":  "Enhanced Vat Learning"
+                     },
+                     {
+                         "packageId":  "erin.auraeyl",
+                         "name":  "Erin\u0027s Auraeyl"
+                     },
+                     {
+                         "packageId":  "futurplanet.expensivemechlink",
+                         "name":  "Expensive Mechlink"
+                     },
+                     {
+                         "packageId":  "statistno1.expertiseaugmentation",
+                         "name":  "Expertise Augmentation"
+                     },
+                     {
+                         "packageId":  "forien.naturalizegenome",
+                         "name":  "Forien\u0027s Naturalize Genome"
+                     },
+                     {
+                         "packageId":  "redmattis.geneextractor",
+                         "name":  "Gene Extractor Tiers"
+                     },
+                     {
+                         "packageId":  "amch.eragon.hcgenefabrication",
+                         "name":  "Gene Fabrication"
+                     },
+                     {
+                         "packageId":  "zhuma.geneledger",
+                         "name":  "Gene Ledger"
+                     },
+                     {
+                         "packageId":  "redmattis.genenodes",
+                         "name":  "Gene Nodes - Genes for Sale"
+                     },
+                     {
+                         "packageId":  "tac.genetrader",
+                         "name":  "Gene Trader"
+                     },
+                     {
+                         "packageId":  "saltgin.growthmomentreroll",
+                         "name":  "Growth Moment Reroll"
+                     },
+                     {
+                         "packageId":  "cheatereater.helicopterparenting",
+                         "name":  "Helicopter Parenting"
+                     },
+                     {
+                         "packageId":  "koth.inclusiveskintones",
+                         "name":  "Inclusive Skin Tones Redux"
+                     },
+                     {
+                         "packageId":  "zaf.injectgene",
+                         "name":  "Inject Genes"
+                     },
+                     {
+                         "packageId":  "juc.geneassemblervisualizer",
+                         "name":  "juc - Gene Assembler Visualizer"
+                     },
+                     {
+                         "packageId":  "danzinagri.lessdeadlydependency",
+                         "name":  "Less Deadly Dependency"
+                     },
+                     {
+                         "packageId":  "azzyh.mechchargerbooster",
+                         "name":  "Mech Charger Booster"
+                     },
+                     {
+                         "packageId":  "spacemoth.mechtab",
+                         "name":  "Mech Work Tab"
+                     },
+                     {
+                         "packageId":  "makinglovetomy.warqueenmechwife.allnightlong",
+                         "name":  "Mechanitor Encounters"
+                     },
+                     {
+                         "packageId":  "asunib.mechanoidcaravans",
+                         "name":  "Mechanoid Caravans: Rewritten"
+                     },
+                     {
+                         "packageId":  "gondragon.mechanoidwaiter",
+                         "name":  "Mechanoid Waiter"
+                     },
+                     {
+                         "packageId":  "leo.mechscommandrange.psychicsensitivity",
+                         "name":  "Mechs Command Range by Psychic Sensitivity"
+                     },
+                     {
+                         "packageId":  "jazzberry.mechtechtrader",
+                         "name":  "Mechtech Trader"
+                     },
+                     {
+                         "packageId":  "public.learning",
+                         "name":  "More Immersive Children"
+                     },
+                     {
+                         "packageId":  "bardez.biotech.necrogeneextractor",
+                         "name":  "Necro Gene Extractor Tiers"
+                     },
+                     {
+                         "packageId":  "huurin.nonlethalripscanner",
+                         "name":  "Nonlethal Ripscanner"
+                     },
+                     {
+                         "packageId":  "redundant.oopsallgenepacks",
+                         "name":  "Oops All Gene Banks"
+                     },
+                     {
+                         "packageId":  "zal.orphanageanddaycare",
+                         "name":  "Orphanage and Daycare (Continued)"
+                     },
+                     {
+                         "packageId":  "halicade.psilocapgenes",
+                         "name":  "Psilocap Genes"
+                     },
+                     {
+                         "packageId":  "yowave.psychicbondtweaks",
+                         "name":  "Psychic Bond Tweaks"
+                     },
+                     {
+                         "packageId":  "hali.randomgenesatstart",
+                         "name":  "Random Spawning Genes"
+                     },
+                     {
+                         "packageId":  "resplice.xotr.charmweavers",
+                         "name":  "ReSplice: Charmweavers"
+                     },
+                     {
+                         "packageId":  "resplice.xotr.core",
+                         "name":  "ReSplice: Core"
+                     },
+                     {
+                         "packageId":  "nikidigi.resurrectenemymechanoids",
+                         "name":  "Resurrect Enemy Mechanoids"
+                     },
+                     {
+                         "packageId":  "opponent019.sanguophagefeedrelationship",
+                         "name":  "Sanguophage Feed Relationship"
+                     },
+                     {
+                         "packageId":  "sinner.xenotype.bun",
+                         "name":  "Spite the Sky: Fer\u0027Liebor Xenotype"
+                     },
+                     {
+                         "packageId":  "addie.brimstoneangels",
+                         "name":  "The Gilded Spiral - Brimstone Angels"
+                     },
+                     {
+                         "packageId":  "addie.spiralbornxenotype",
+                         "name":  "The Gilded Spiral - Spiralborn Xenotype"
+                     },
+                     {
+                         "packageId":  "tribalcrib.mod",
+                         "name":  "Tribal Crib"
+                     },
+                     {
+                         "packageId":  "mrkociak.biotechtunnelersaredeepdrills",
+                         "name":  "Tunnelers ARE deep drills"
+                     },
+                     {
+                         "packageId":  "redmattis.vanillagenesrebalanced",
+                         "name":  "Vanilla Genes Rebalanced"
+                     },
+                     {
+                         "packageId":  "wvc.sergkart.biotech.moremechanoidsworkmodes",
+                         "name":  "WVC - Work Modes"
+                     },
+                     {
+                         "packageId":  "cash.xenoforge",
+                         "name":  "Xenoforge Gene Pack"
+                     },
+                     {
+                         "packageId":  "zhuma.xenotypesummary",
+                         "name":  "Xenotype Summary"
+                     },
+                     {
+                         "packageId":  "gege.xenotypexenogerms",
+                         "name":  "Xenotype Xenogerms (Continued)"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Vehicules",
+        "packageId":  "dibolic.FrenchModsPack.Vehicules",
+        "name":  "Traductions françaises - véhicules",
+        "summary":  "French translations for Vehicle Framework, Vanilla Vehicles Expanded, RimThunder and other vehicle mods.",
+        "mods":  [
+                     {
+                         "packageId":  "rabiosus.vfautoparking",
+                         "name":  "Automatic Parking"
+                     },
+                     {
+                         "packageId":  "jaeger972.bettervehicleframework",
+                         "name":  "Better Cargo Interface for Vehicle Framework"
+                     },
+                     {
+                         "packageId":  "aoba.motorization.engine",
+                         "name":  "Engine Industries"
+                     },
+                     {
+                         "packageId":  "battyvanthe.eivvepatch",
+                         "name":  "Engine Industries for VVE"
+                     },
+                     {
+                         "packageId":  "atomicrobot.extravehiclepatterns",
+                         "name":  "Extra Vehicle Patterns"
+                     },
+                     {
+                         "packageId":  "edelweisspirate.alliesvfpatch",
+                         "name":  "Get in the van! - Vehicle Framework patch"
+                     },
+                     {
+                         "packageId":  "rimthunder.core",
+                         "name":  "RimThunder - Core"
+                     },
+                     {
+                         "packageId":  "rimthunderteams.rimthunder.flyingchariot",
+                         "name":  "RimThunder - Flying Chariot"
+                     },
+                     {
+                         "packageId":  "aoba.rimthunder.mobileinfantry",
+                         "name":  "RimThunder - Mobile Infantry"
+                     },
+                     {
+                         "packageId":  "zal.spacervehicleshal",
+                         "name":  "Titan Vehicles (Continued)"
+                     },
+                     {
+                         "packageId":  "roundtwo.yepanotherupgrademod.sotiredofthisshit",
+                         "name":  "Titan Vehicles Upgrades"
+                     },
+                     {
+                         "packageId":  "zoorackzoos.outpostsvehiclestoragemod",
+                         "name":  "Vanilla outposts expanded store vehicles in outposts"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vanillavehiclesexpanded",
+                         "name":  "Vanilla Vehicles Expanded"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vanillavehiclesexpandedtier3",
+                         "name":  "Vanilla Vehicles Expanded - Tier 3"
+                     },
+                     {
+                         "packageId":  "oskarpotocki.vanillavehiclesexpandedupgrades",
+                         "name":  "Vanilla Vehicles Expanded - Upgrades"
+                     },
+                     {
+                         "packageId":  "smashphil.vehicleframework",
+                         "name":  "Vehicle Framework"
+                     },
+                     {
+                         "packageId":  "nuanki.localflight",
+                         "name":  "Vehicle Framework - Local Flight Systems"
+                     },
+                     {
+                         "packageId":  "tgbm.vve.secondary.weapons",
+                         "name":  "VVE - Secondary Weapons"
+                     },
+                     {
+                         "packageId":  "tlupatac.vveraid",
+                         "name":  "VVE Raid"
+                     },
+                     {
+                         "packageId":  "idontevenreally.wannadothis.anymore",
+                         "name":  "VVE: Tier 3 Upgrades"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Implants",
+        "packageId":  "dibolic.FrenchModsPack.Implants",
+        "name":  "Traductions françaises - implants et médecine",
+        "summary":  "French translations for implant, prosthetic, medical and biosculpter mods.",
+        "mods":  [
+                     {
+                         "packageId":  "rh2.bcds.first.aid",
+                         "name":  "[RH2] BCD: First Aid"
+                     },
+                     {
+                         "packageId":  "seti.victor.animabodies",
+                         "name":  "Anima Bionics - Forked"
+                     },
+                     {
+                         "packageId":  "nikolaijakobslock.animagenitals",
+                         "name":  "Anima Reproductives"
+                     },
+                     {
+                         "packageId":  "bart.bioformmatrix",
+                         "name":  "Bioform Matrix"
+                     },
+                     {
+                         "packageId":  "syrus.bpansvariations",
+                         "name":  "Biosculpter Pod and Neural Supercharger Variations"
+                     },
+                     {
+                         "packageId":  "kopp.chooseyourmedicine",
+                         "name":  "Choose Your Medicine"
+                     },
+                     {
+                         "packageId":  "echotidefish.cryptobionicsforked",
+                         "name":  "Crypto Bionics [Forked]"
+                     },
+                     {
+                         "packageId":  "troopersmith1.deathrattle",
+                         "name":  "Death Rattle Continued [1.2+]"
+                     },
+                     {
+                         "packageId":  "v1024.ebframework",
+                         "name":  "Elite Bionics Framework"
+                     },
+                     {
+                         "packageId":  "vat.epoeforkedroyalty",
+                         "name":  "EPOE-Forked: Royalty DLC expansion"
+                     },
+                     {
+                         "packageId":  "vat.epoeforked",
+                         "name":  "Expanded Prosthetics and Organ Engineering - Forked"
+                     },
+                     {
+                         "packageId":  "cyanobot.flushbiotuning",
+                         "name":  "Flush Biosculpter Tuning"
+                     },
+                     {
+                         "packageId":  "smuffle.harvestorganspostmortem",
+                         "name":  "Harvest Organs Post Mortem Continued"
+                     },
+                     {
+                         "packageId":  "syrus.hmschoice",
+                         "name":  "Healer Mech Serum Choice"
+                     },
+                     {
+                         "packageId":  "haecriver.injuredcarry",
+                         "name":  "Injured Carry"
+                     },
+                     {
+                         "packageId":  "lts.i",
+                         "name":  "Integrated Implants"
+                     },
+                     {
+                         "packageId":  "asunib.cbiicompat",
+                         "name":  "Integrated Implants - Crypto Bionics Modular Compatibility"
+                     },
+                     {
+                         "packageId":  "asunib.epoeiicompat",
+                         "name":  "Integrated Implants - EPOE Modular Compatibility"
+                     },
+                     {
+                         "packageId":  "darian.iioc",
+                         "name":  "Integrated Implants Organ Conversion"
+                     },
+                     {
+                         "packageId":  "buggy.rimworld.letterpermanentinjury",
+                         "name":  "Letter Permanent Injury"
+                     },
+                     {
+                         "packageId":  "troopersmith1.lifesupport",
+                         "name":  "Life Support Continued [1.1+]"
+                     },
+                     {
+                         "packageId":  "godlyannihilator.malnutritionreworked",
+                         "name":  "Malnutrition Reworked"
+                     },
+                     {
+                         "packageId":  "onofre150.me.vaccines",
+                         "name":  "Medical Expansion - Vaccines"
+                     },
+                     {
+                         "packageId":  "mse2.core",
+                         "name":  "Medical System Expansion 2"
+                     },
+                     {
+                         "packageId":  "koth.modmedicinepatch",
+                         "name":  "Mod Medicine Patch 1.6"
+                     },
+                     {
+                         "packageId":  "zal.magfragmentcrafting",
+                         "name":  "More Archotech Garbage - Craftable Fragments (Continued)"
+                     },
+                     {
+                         "packageId":  "zal.morearchotechgarbage",
+                         "name":  "More Archotech Garbage (Continued)"
+                     },
+                     {
+                         "packageId":  "legendaryminuteman.mai",
+                         "name":  "More Archotech Implants"
+                     },
+                     {
+                         "packageId":  "cn.moreusefulinjection",
+                         "name":  "More Useful Injection"
+                     },
+                     {
+                         "packageId":  "carriedactyl.pregnancyattitude",
+                         "name":  "Pregnancy Attitude"
+                     },
+                     {
+                         "packageId":  "sambucher.selectivebioregeneration",
+                         "name":  "Selective Bioregeneration"
+                     },
+                     {
+                         "packageId":  "alt4s.selfsurgery",
+                         "name":  "Self Surgery"
+                     },
+                     {
+                         "packageId":  "zilla.fertilityinfo",
+                         "name":  "Show Fertility on Health Tab"
+                     },
+                     {
+                         "packageId":  "orion.therapy",
+                         "name":  "Therapy (Continued)"
+                     },
+                     {
+                         "packageId":  "ghastly.visualcybernetics",
+                         "name":  "Visible Cybernetics"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Equipement",
+        "packageId":  "dibolic.FrenchModsPack.Equipement",
+        "name":  "Traductions françaises - armes et équipement",
+        "summary":  "French translations for weapon, armour, apparel and equipment mods.",
+        "mods":  [
+                     {
+                         "packageId":  "lyn.magicalconversionstaff",
+                         "name":  "[LYN] Magical Conversion Staff"
+                     },
+                     {
+                         "packageId":  "xrushha.notdemo.animagear",
+                         "name":  "Anima Gear - Continued"
+                     },
+                     {
+                         "packageId":  "tsa.archotechtools",
+                         "name":  "ArchotechTools"
+                     },
+                     {
+                         "packageId":  "catlover366.bootsandgloves",
+                         "name":  "Cat\u0027s Boots and Gloves"
+                     },
+                     {
+                         "packageId":  "danzinagri.configurabledynamiccooldown",
+                         "name":  "Configurable Dynamic Weapon Cooldown"
+                     },
+                     {
+                         "packageId":  "van.datools",
+                         "name":  "Dark Ages : Medieval Tools"
+                     },
+                     {
+                         "packageId":  "dubwise.dubsappareltweaks",
+                         "name":  "Dubs Apparel Tweaks"
+                     },
+                     {
+                         "packageId":  "fire.hacking",
+                         "name":  "Hacking Expansion: Research Overhaul"
+                     },
+                     {
+                         "packageId":  "kikohi.jewelry",
+                         "name":  "Jewelry"
+                     },
+                     {
+                         "packageId":  "gerrymon.mco",
+                         "name":  "Medieval Coastal Outfits"
+                     },
+                     {
+                         "packageId":  "notfood.mendandrecycle",
+                         "name":  "MendAndRecycle"
                      },
                      {
                          "packageId":  "arquebus.morepersonatraits",
                          "name":  "More Persona Traits"
                      },
                      {
-                         "packageId":  "ebsg.framework",
-                         "name":  "EBSG Framework"
+                         "packageId":  "cn.morereasonablemortars",
+                         "name":  "More Reasonable Mortars"
                      },
                      {
-                         "packageId":  "godsfathermixtape.worksitesexpanded",
-                         "name":  "Worksites Expanded"
+                         "packageId":  "siggi.nonlethaltraps",
+                         "name":  "Non-Lethal Traps"
+                     },
+                     {
+                         "packageId":  "ocarina.prisonerjumpsuits",
+                         "name":  "Prisoner Jumpsuits"
+                     },
+                     {
+                         "packageId":  "lovelydoveymating.withmysuccubuswife.uuuuu",
+                         "name":  "Proper Polearms"
+                     },
+                     {
+                         "packageId":  "zal.rocketreloading",
+                         "name":  "Reloadable Rockets (Continued)"
+                     },
+                     {
+                         "packageId":  "river.tribal.mittens",
+                         "name":  "River\u0027s Tribal Mittens"
+                     },
+                     {
+                         "packageId":  "river.tribal.shoes",
+                         "name":  "River\u0027s Tribal Shoes"
+                     },
+                     {
+                         "packageId":  "ratys.rtsolarflareshield",
+                         "name":  "RT Solar Flare Shield"
+                     },
+                     {
+                         "packageId":  "petetimessix.simplesidearms",
+                         "name":  "Simple sidearms"
+                     },
+                     {
+                         "packageId":  "syrus.simplesidearmsswitchweapon",
+                         "name":  "Simple Sidearms - Switch Weapon"
+                     },
+                     {
+                         "packageId":  "usgiyi.slaveoutfits",
+                         "name":  "Slave Outfits [1.7]"
+                     },
+                     {
+                         "packageId":  "denev.smartturretcovering",
+                         "name":  "Smart Turret Covering"
+                     },
+                     {
+                         "packageId":  "notdvd.spacerpack2",
+                         "name":  "Spacer Pack - Repackaged"
+                     },
+                     {
+                         "packageId":  "lts.ps",
+                         "name":  "Spacer Shields"
+                     },
+                     {
+                         "packageId":  "gerrymon.stylizedslavecollar",
+                         "name":  "Stylized Slave Collars and Headgears"
+                     },
+                     {
+                         "packageId":  "sunsetmoderteam.sunsettechnology3",
+                         "name":  "Sunset Technology 3"
+                     },
+                     {
+                         "packageId":  "memegoddess.thickarmor",
+                         "name":  "Thick Armor - Continued"
+                     },
+                     {
+                         "packageId":  "arquebus.thrumboplushie",
+                         "name":  "Thrumbo Plushie"
+                     },
+                     {
+                         "packageId":  "propickelz.tinkerbench",
+                         "name":  "Tinkering Bench and Biohacking Station"
+                     },
+                     {
+                         "packageId":  "trickity.conversion.staff",
+                         "name":  "T\u0027s Conversion Staff"
+                     },
+                     {
+                         "packageId":  "ushanka.hackingexpansion",
+                         "name":  "Ushankas Hacking Expansion"
+                     },
+                     {
+                         "packageId":  "prestigespecialistarmours.final",
+                         "name":  "Vanilla Prestige Specialist Armours Reworked"
+                     },
+                     {
+                         "packageId":  "honeybadger.wallmountedturretsversiontwo",
+                         "name":  "Wall Mounted Turrets Version 2"
+                     },
+                     {
+                         "packageId":  "craftableodysseytraps.sentinel",
+                         "name":  "Wasp Trap/Pack + Sentry Trap/Pack"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Construction",
+        "packageId":  "dibolic.FrenchModsPack.Construction",
+        "name":  "Traductions françaises - construction et mobilier",
+        "summary":  "French translations for building, floor, furniture, power and storage mods.",
+        "mods":  [
+                     {
+                         "packageId":  "wallmounted.functionfurniture",
+                         "name":  "[DG]Wall Mounted Function Furniture"
+                     },
+                     {
+                         "packageId":  "jf.geometricfloors",
+                         "name":  "[JF] Geometric Floors"
+                     },
+                     {
+                         "packageId":  "jf.royalcarpets",
+                         "name":  "[JF] Royal Carpets"
+                     },
+                     {
+                         "packageId":  "lc.tammybee.selectablesculpturegraphic",
+                         "name":  "[LC] Selectable Sculpture Graphic"
+                     },
+                     {
+                         "packageId":  "sbz.bookcase",
+                         "name":  "[sbz] Bookcase"
+                     },
+                     {
+                         "packageId":  "sbz.neatstoragefridge",
+                         "name":  "[sbz] Fridge"
+                     },
+                     {
+                         "packageId":  "sbz.gravshipstorage",
+                         "name":  "[sbz] Gravship Storage"
+                     },
+                     {
+                         "packageId":  "sbz.neatstorage",
+                         "name":  "[sbz] Neat Storage"
+                     },
+                     {
+                         "packageId":  "sbz.neatstorageworkbenchshelf",
+                         "name":  "[sbz] Workbench Shelf"
+                     },
+                     {
+                         "packageId":  "adaptive.ideology.storage",
+                         "name":  "Adaptive Ideology Storage"
+                     },
+                     {
+                         "packageId":  "adaptive.primitivestorage",
+                         "name":  "Adaptive Primitive Storage"
+                     },
+                     {
+                         "packageId":  "adaptive.simplestorage",
+                         "name":  "Adaptive Simple Storage"
+                     },
+                     {
+                         "packageId":  "nuanki.adaptivestorageglobalsettings",
+                         "name":  "Adaptive Storage - Global Settings"
+                     },
+                     {
+                         "packageId":  "adaptive.storage.framework",
+                         "name":  "Adaptive Storage Framework"
+                     },
+                     {
+                         "packageId":  "cixwow.advancedmoisturepump",
+                         "name":  "Advanced Moisture Pump (Continued)"
+                     },
+                     {
+                         "packageId":  "godlyannihilator.animalmedicalbed",
+                         "name":  "Animal Medical Bed"
+                     },
+                     {
+                         "packageId":  "nightmare.aquariums",
+                         "name":  "Aquariums!"
+                     },
+                     {
+                         "packageId":  "3hstltd.signs",
+                         "name":  "Bill Doors\u0027 Simple Signs"
+                     },
+                     {
+                         "packageId":  "jdgg.adaptive.cargoholds",
+                         "name":  "Cargo Holds"
+                     },
+                     {
+                         "packageId":  "opg.animus",
+                         "name":  "Craftable Animus Stone"
+                     },
+                     {
+                         "packageId":  "lingluo.customizeroomrole",
+                         "name":  "Customize Room Role"
+                     },
+                     {
+                         "packageId":  "van.dacrypts",
+                         "name":  "Dark Ages : Crypts and Tombs"
+                     },
+                     {
+                         "packageId":  "romyashi.deeptreasures",
+                         "name":  "Deep Treasures"
+                     },
+                     {
+                         "packageId":  "vesper.egihologramsandprojectors",
+                         "name":  "EGI Holograms and Projectors"
+                     },
+                     {
+                         "packageId":  "erin.decorations",
+                         "name":  "Erin\u0027s Decorations"
+                     },
+                     {
+                         "packageId":  "lucius.floorpatch",
+                         "name":  "Flooring floor patches"
+                     },
+                     {
+                         "packageId":  "ks.flooringfloors",
+                         "name":  "Flooring Floors"
+                     },
+                     {
+                         "packageId":  "gm.hotspring",
+                         "name":  "Gerrymon\u0027s Hotspring Expanded"
+                     },
+                     {
+                         "packageId":  "gmmp.fences",
+                         "name":  "Gerrymon\u0027s Misc Props: Fences"
+                     },
+                     {
+                         "packageId":  "oels.nanamewalls",
+                         "name":  "Hull Style: NANAME Walls"
+                     },
+                     {
+                         "packageId":  "talias.vfehardleatherconcrete",
+                         "name":  "Industrial Hardleather, Concrete and Cheese"
+                     },
+                     {
+                         "packageId":  "juanlopez2008.lightsout",
+                         "name":  "LightsOut"
+                     },
+                     {
+                         "packageId":  "amegakull.amelutereplacer",
+                         "name":  "Lute - Guitar Rustic Replacer"
+                     },
+                     {
+                         "packageId":  "asf.deepstorage",
+                         "name":  "LWM\u0027s Adaptive Deep Storage"
+                     },
+                     {
+                         "packageId":  "animal.bedsnew",
+                         "name":  "More animal beds"
+                     },
+                     {
+                         "packageId":  "happycam.multianalyzers",
+                         "name":  "More Multi-Analyzers"
+                     },
+                     {
+                         "packageId":  "amch.moresleepaccelerators",
+                         "name":  "More Sleep Accelerators"
+                     },
+                     {
+                         "packageId":  "nightmare.museums",
+                         "name":  "Museums"
+                     },
+                     {
+                         "packageId":  "oels.nanamedoors",
+                         "name":  "NANAME Doors"
+                     },
+                     {
+                         "packageId":  "oels.nanamefloors",
+                         "name":  "NANAME Floors"
+                     },
+                     {
+                         "packageId":  "arrisar.nanamefloors.expanded",
+                         "name":  "NANAME Floors: Expanded"
+                     },
+                     {
+                         "packageId":  "oharo.infiniteneutroreactor",
+                         "name":  "Oharo\u0027s Infinite Neutroreactor"
+                     },
+                     {
+                         "packageId":  "onimods.electrictorches",
+                         "name":  "Onimods - Electric Torches and Braziers"
+                     },
+                     {
+                         "packageId":  "khamenman.outfitstandsplus",
+                         "name":  "Outfit Stands Plus"
+                     },
+                     {
+                         "packageId":  "owlchemist.perspectivepaths",
+                         "name":  "Perspective: Paths (unlisted)"
+                     },
+                     {
+                         "packageId":  "meltup.polyamorybeds.vanilla",
+                         "name":  "Polyamory Beds (Vanilla Edition)"
+                     },
+                     {
+                         "packageId":  "aelanna.pouredconcrete",
+                         "name":  "Poured Concrete"
+                     },
+                     {
+                         "packageId":  "co.uk.epicguru.rimforgepoles",
+                         "name":  "Power Poles"
+                     },
+                     {
+                         "packageId":  "gy.ppextend",
+                         "name":  "Power Poles Extended"
+                     },
+                     {
+                         "packageId":  "smxrez.powerreexamined",
+                         "name":  "Power: Re-Examined"
+                     },
+                     {
+                         "packageId":  "rebuild.cotr.doorsandcorners",
+                         "name":  "ReBuild: Doors and Corners"
+                     },
+                     {
+                         "packageId":  "rebuild.embrasures",
+                         "name":  "Rebuild: Embrasures"
+                     },
+                     {
+                         "packageId":  "echocrosscat.repairhubsforked",
+                         "name":  "Repair Hubs | Fork by [ECC]"
+                     },
+                     {
+                         "packageId":  "memegoddess.replacestuff",
+                         "name":  "Replace Stuff - Continued"
+                     },
+                     {
+                         "packageId":  "pal5k.reverseengineeredregionadjusters",
+                         "name":  "Reverse Engineered Region Adjusters"
+                     },
+                     {
+                         "packageId":  "co.uk.epicguru.rimforge",
+                         "name":  "RimForge"
+                     },
+                     {
+                         "packageId":  "zal.rimthunderfurniture",
+                         "name":  "RimThunder Functional Furniture Expanded (Continued)"
+                     },
+                     {
+                         "packageId":  "rooboid.paintings.ex",
+                         "name":  "Roo\u0027s Painting Expansion"
+                     },
+                     {
+                         "packageId":  "ods.simpledoors",
+                         "name":  "Simple Doors"
+                     },
+                     {
+                         "packageId":  "moistestwhale.stuffontablesforked",
+                         "name":  "Stuff on Tables Forked"
+                     },
+                     {
+                         "packageId":  "sunlamphonesty.1trickpwnyta",
+                         "name":  "Sun Lamp Auto-Basins"
+                     },
+                     {
+                         "packageId":  "hobbes.terrapumps",
+                         "name":  "TerraPumps"
+                     },
+                     {
+                         "packageId":  "meat.thezoneguitar",
+                         "name":  "The Zone - Guitar"
+                     },
+                     {
+                         "packageId":  "smashphil.dropspot",
+                         "name":  "Trade Ships Drop Spot"
+                     },
+                     {
+                         "packageId":  "daniangione.ultimatepatcher.concrete",
+                         "name":  "Ultimate Concrete Patcher"
+                     },
+                     {
+                         "packageId":  "nephlite.orbitaltradecolumn",
+                         "name":  "Utility Columns"
+                     },
+                     {
+                         "packageId":  "hlx.vanometricgenerator",
+                         "name":  "Vanometric Generator"
+                     },
+                     {
+                         "packageId":  "zal.wallvitalsmonitor",
+                         "name":  "Wall Vitals Monitor (Continued)"
+                     },
+                     {
+                         "packageId":  "victor.wallsaresolid",
+                         "name":  "Walls are solid"
+                     },
+                     {
+                         "packageId":  "zarii.whitenoise",
+                         "name":  "White Noise"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Production",
+        "packageId":  "dibolic.FrenchModsPack.Production",
+        "name":  "Traductions françaises - production et travail",
+        "summary":  "French translations for production, crafting and work mods.",
+        "mods":  [
+                     {
+                         "packageId":  "wyr3d.worthlessjunkadjusted",
+                         "name":  "[WYD] Worthless Junk (Adjusted)"
+                     },
+                     {
+                         "packageId":  "ogre.advancedhydroponics",
+                         "name":  "Advanced Hydroponics"
+                     },
+                     {
+                         "packageId":  "kattalisk.allproductionxp",
+                         "name":  "All Production Gives XP"
+                     },
+                     {
+                         "packageId":  "rabiosus.autousetechprint",
+                         "name":  "Auto Analyze"
+                     },
+                     {
+                         "packageId":  "tastytoes745.powerpriority",
+                         "name":  "Axen\u0027s Power Priority"
+                     },
+                     {
+                         "packageId":  "kikohi.bettergroundpenetratingscanner",
+                         "name":  "Better ground-penetrating scanner"
+                     },
+                     {
+                         "packageId":  "syrus.butcherrotten",
+                         "name":  "Butcher Rotten"
+                     },
+                     {
+                         "packageId":  "kathanon.craftwithcolor",
+                         "name":  "Craft with Color"
+                     },
+                     {
+                         "packageId":  "alias.degeneralizework",
+                         "name":  "De-generalize Work"
+                     },
+                     {
+                         "packageId":  "pvbo.extractedpsilocap",
+                         "name":  "Extracted Psilocap"
+                     },
+                     {
+                         "packageId":  "gatc.hemosteel",
+                         "name":  "Hemomaterials"
+                     },
+                     {
+                         "packageId":  "llunak.improvedautoslaughter",
+                         "name":  "Improved Auto Slaughter"
+                     },
+                     {
+                         "packageId":  "tleno.marketablecraftsmanship",
+                         "name":  "Marketable Craftsmanship"
+                     },
+                     {
+                         "packageId":  "daria40k.mightypersonabondforgepatch",
+                         "name":  "Mighty Persona Bond Forge Patch Mod"
+                     },
+                     {
+                         "packageId":  "cn.moreusefulmaterials",
+                         "name":  "More Useful Materials"
+                     },
+                     {
+                         "packageId":  "natsume.moreusefulmaterialsexpansion2",
+                         "name":  "More Useful Materials Expansion"
+                     },
+                     {
+                         "packageId":  "assssssqwww.moreusefulmaterialsvefactorypatch",
+                         "name":  "More Useful Materials VFEFactory Patch"
+                     },
+                     {
+                         "packageId":  "onimods.clothweaving",
+                         "name":  "Onimods - Cloth Weaving"
+                     },
+                     {
+                         "packageId":  "statistno1.personabond",
+                         "name":  "Persona Bond Forge"
+                     },
+                     {
+                         "packageId":  "mrkociak.randomisedstonerefineryvanother",
+                         "name":  "Randomised Stone Refinery V2"
+                     },
+                     {
+                         "packageId":  "chrisb.recipesoftherim",
+                         "name":  "Recipes of the Rim"
+                     },
+                     {
+                         "packageId":  "mrhydralisk.skilledrefueling",
+                         "name":  "Skilled Refueling"
+                     },
+                     {
+                         "packageId":  "mrhydralisk.skilledslaughtering",
+                         "name":  "Skilled Slaughtering"
+                     },
+                     {
+                         "packageId":  "talias.brewery",
+                         "name":  "Talias Brewery"
+                     },
+                     {
+                         "packageId":  "talias.furnace",
+                         "name":  "Talias Furnaces"
+                     },
+                     {
+                         "packageId":  "puremj.mjrimmods.vanillafixhaulafterslaughter",
+                         "name":  "Vanilla Fix: Haul After Slaughter"
+                     },
+                     {
+                         "packageId":  "spacemoth.wastecremate",
+                         "name":  "Wastepack Cremating"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Factions",
+        "packageId":  "dibolic.FrenchModsPack.Factions",
+        "name":  "Traductions françaises - factions, quêtes et commerce",
+        "summary":  "French translations for faction, quest, event, trade and prisoner mods.",
+        "mods":  [
+                     {
+                         "packageId":  "questionedmemes.prisonerdeliveryservice",
+                         "name":  "[1.4-1.6] Prisoner Delivery Service"
+                     },
+                     {
+                         "packageId":  "tradingpost.programmerlily.com",
+                         "name":  "[PL] Trading Spot"
+                     },
+                     {
+                         "packageId":  "rh2.cpers.arrest.here",
+                         "name":  "[RH2] CPERS: Arrest Here!"
+                     },
+                     {
+                         "packageId":  "ainoa.storyteller",
+                         "name":  "Ainoa Aimee Storyteller"
+                     },
+                     {
+                         "packageId":  "maxpaynes.autofactionroads",
+                         "name":  "AutoFactionRoads"
+                     },
+                     {
+                         "packageId":  "mlie.betterbeggars",
+                         "name":  "Better Beggars (Continued)"
+                     },
+                     {
+                         "packageId":  "shunter.bettertradersguild",
+                         "name":  "Better Traders Guild"
+                     },
+                     {
+                         "packageId":  "arakos.callatrader.acat",
+                         "name":  "Call A Trader"
+                     },
+                     {
+                         "packageId":  "8z.callforintel",
+                         "name":  "Call For Intel"
+                     },
+                     {
+                         "packageId":  "zal.grimtraders",
+                         "name":  "Comigo\u0027s Grim Traders (Continued)"
+                     },
+                     {
+                         "packageId":  "vita.donttrashthis",
+                         "name":  "Don\u0027t Trash This"
+                     },
+                     {
+                         "packageId":  "azravos.factioncustomizer",
+                         "name":  "Faction Customizer"
+                     },
+                     {
+                         "packageId":  "zal.fhfcsharp",
+                         "name":  "Friendly Hostile Factions (C# Edition)"
+                     },
+                     {
+                         "packageId":  "orion.gastronomy",
+                         "name":  "Gastronomy (Continued)"
+                     },
+                     {
+                         "packageId":  "albion.goexplore",
+                         "name":  "Go Explore!"
+                     },
+                     {
+                         "packageId":  "bluebird.goodwillpreview",
+                         "name":  "Goodwill Preview"
+                     },
+                     {
+                         "packageId":  "adamas.hospital",
+                         "name":  "Hospital"
+                     },
+                     {
+                         "packageId":  "assssssqwww.hospitaltweak",
+                         "name":  "Hospital Fix And Tweak"
+                     },
+                     {
+                         "packageId":  "orion.hospitality",
+                         "name":  "Hospitality (Continued)"
+                     },
+                     {
+                         "packageId":  "hospitality.silverpatch",
+                         "name":  "Hospitality Silver Patch"
+                     },
+                     {
+                         "packageId":  "adamas.hospitalitycasino",
+                         "name":  "Hospitality: Casino"
+                     },
+                     {
+                         "packageId":  "adamas.hospitalityspa",
+                         "name":  "Hospitality: Spa"
+                     },
+                     {
+                         "packageId":  "adamas.storefront",
+                         "name":  "Hospitality: Storefront"
+                     },
+                     {
+                         "packageId":  "adamas.vendingmachines",
+                         "name":  "Hospitality: Vending machines"
+                     },
+                     {
+                         "packageId":  "geojak.mystuff.hostileempirespacefaction",
+                         "name":  "Hostile Empire Space Faction"
+                     },
+                     {
+                         "packageId":  "hailuan.iwbb",
+                         "name":  "I will be back"
+                     },
+                     {
+                         "packageId":  "dame.ignorance",
+                         "name":  "Ignorance Is Bliss"
+                     },
+                     {
+                         "packageId":  "zal.jointbattles",
+                         "name":  "Joint Battles (Continued)"
+                     },
+                     {
+                         "packageId":  "samael.livestocktraders",
+                         "name":  "Livestock Traders"
+                     },
+                     {
+                         "packageId":  "samael.npcmechsandanimals",
+                         "name":  "Mechs and Animals for NPC Factions"
+                     },
+                     {
+                         "packageId":  "ninagoblin.nooneleftbehind",
+                         "name":  "No One Left Behind"
+                     },
+                     {
+                         "packageId":  "zal.orbitalbionicstrader",
+                         "name":  "Orbital Bionics Trader (Continued)"
+                     },
+                     {
+                         "packageId":  "orbital.books",
+                         "name":  "Orbital Book Merchants"
+                     },
+                     {
+                         "packageId":  "smxrez.permitsreexamined",
+                         "name":  "Permits: Re-Examined"
+                     },
+                     {
+                         "packageId":  "radio14.prisonermanagementpanel",
+                         "name":  "PrisonerManagementPanel(囚犯管理面板)"
+                     },
+                     {
+                         "packageId":  "jaeger972.questgenerationtweaks",
+                         "name":  "Quest Generation Tweaks"
+                     },
+                     {
+                         "packageId":  "ogliss.rescueejoinsplus",
+                         "name":  "RescueeJoinsPlus"
+                     },
+                     {
+                         "packageId":  "mrk.researchcommission",
+                         "name":  "Research Commission"
+                     },
+                     {
+                         "packageId":  "wowgag.rimpacts",
+                         "name":  "RimPacts - Diplomacy Overhaul"
+                     },
+                     {
+                         "packageId":  "mobius.royaltytweaks",
+                         "name":  "Royalty Tweaks"
+                     },
+                     {
+                         "packageId":  "hoxise.sellofminerals",
+                         "name":  "Sale Of Minerals"
+                     },
+                     {
+                         "packageId":  "ocarina.sanguophage.faction",
+                         "name":  "Sanguophage Faction"
+                     },
+                     {
+                         "packageId":  "nmeijer.settlementinventory",
+                         "name":  "Settlement Inventory"
+                     },
+                     {
+                         "packageId":  "zal.settlementquests",
+                         "name":  "Settlement Quests (Continued)"
+                     },
+                     {
+                         "packageId":  "victor.buymore",
+                         "name":  "Settlements buy more"
+                     },
+                     {
+                         "packageId":  "riebi.showfactionrelations",
+                         "name":  "Show work site faction relations"
+                     },
+                     {
+                         "packageId":  "astryl.shuttlesmorevariety",
+                         "name":  "Shuttles - More Variety"
+                     },
+                     {
+                         "packageId":  "lke.smarter.capturethem",
+                         "name":  "Smarter Capture Them"
+                     },
+                     {
+                         "packageId":  "krelinos.socialexpfromtrade",
+                         "name":  "Social Experience from Trade"
+                     },
+                     {
+                         "packageId":  "marvinkosh.sometimesraidsgowrong",
+                         "name":  "Sometimes Raids Go Wrong"
+                     },
+                     {
+                         "packageId":  "scorpio.staggeredraids",
+                         "name":  "Staggered Raids"
+                     },
+                     {
+                         "packageId":  "codex.tradebroadcast",
+                         "name":  "Trade Broadcast"
+                     },
+                     {
+                         "packageId":  "automatic.traderships",
+                         "name":  "Trader ships"
+                     },
+                     {
+                         "packageId":  "astryl.tradershipsmorevariety",
+                         "name":  "Trader Ships - More Variety"
+                     },
+                     {
+                         "packageId":  "joseasoler.tradingoptions",
+                         "name":  "Trading Options"
+                     },
+                     {
+                         "packageId":  "fuu.uncompromisingtribalfaction",
+                         "name":  "Uncompromising Tribal Faction"
+                     },
+                     {
+                         "packageId":  "kongkim.unwaveringpersuasion",
+                         "name":  "Unwavering Persuasion"
+                     },
+                     {
+                         "packageId":  "ninagoblin.visitsettlements",
+                         "name":  "Visit Settlements"
+                     },
+                     {
+                         "packageId":  "ogliss.wanderjoinsplus",
+                         "name":  "WanderJoinsPlus"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Colons",
+        "packageId":  "dibolic.FrenchModsPack.Colons",
+        "name":  "Traductions françaises - colons",
+        "summary":  "French translations for colonist mods: romance, hygiene, appearance, skills, combat behaviour.",
+        "mods":  [
+                     {
+                         "packageId":  "farxmai2.dbh.expanded",
+                         "name":  "[FM] DBH Addon: Expanded Pack"
+                     },
+                     {
+                         "packageId":  "nals.facialanimation",
+                         "name":  "[NL] Facial Animation - WIP"
+                     },
+                     {
+                         "packageId":  "xeonovadan.visiblepants",
+                         "name":  "[XND] Visible Pants"
+                     },
+                     {
+                         "packageId":  "royallytipsy.beautystatmod",
+                         "name":  "Beauty Matters"
+                     },
+                     {
+                         "packageId":  "aelanna.betterpyromania",
+                         "name":  "Better Pyromania"
+                     },
+                     {
+                         "packageId":  "petetimessix.categorizedcleaning.combo",
+                         "name":  "Categorized Cleaning - Combo"
+                     },
+                     {
+                         "packageId":  "gondragon.defensivepositions",
+                         "name":  "Defensive Positions - Forked"
+                     },
+                     {
+                         "packageId":  "mrk.dignifieddeparture",
+                         "name":  "Dignified Departure"
+                     },
+                     {
+                         "packageId":  "gguake.ai.dsfi",
+                         "name":  "Do Something for Idle"
+                     },
+                     {
+                         "packageId":  "dubwise.dubsbadhygiene",
+                         "name":  "Dubs Bad Hygiene"
+                     },
+                     {
+                         "packageId":  "erin.hairredux",
+                         "name":  "Erin\u0027s Hairstyles - Redux"
+                     },
+                     {
+                         "packageId":  "leo.foodpoisoninginvestigator",
+                         "name":  "Food Poisoning Investigator"
+                     },
+                     {
+                         "packageId":  "seekiworksmod.no18",
+                         "name":  "Forced Rearmament"
+                     },
+                     {
+                         "packageId":  "side1iner.friendrivalpatch",
+                         "name":  "FriendRivalPatch"
+                     },
+                     {
+                         "packageId":  "harmonea.sleepdanger",
+                         "name":  "I Know Where You Sleep"
                      },
                      {
                          "packageId":  "lovelydovey.sex.witheuterpe",
@@ -450,24 +3086,872 @@
                          "name":  "Intimacy - Gender Works"
                      },
                      {
-                         "packageId":  "nalzurin.betterdistresscall",
-                         "name":  "Better Distress Call"
+                         "packageId":  "lovelydovey.recreation.witheuterpe",
+                         "name":  "Intimacy - Socio Butterfly"
+                     },
+                     {
+                         "packageId":  "krafs.levelup",
+                         "name":  "Level Up!"
+                     },
+                     {
+                         "packageId":  "azuremine.mineuchi.mod",
+                         "name":  "Mineuchi(Mercy Strike)"
+                     },
+                     {
+                         "packageId":  "morphsassorted.facetattoos",
+                         "name":  "Morphs Assorted: Tattoos"
+                     },
+                     {
+                         "packageId":  "densevoid.onebedtosleepwithall",
+                         "name":  "One bed to sleep with all"
+                     },
+                     {
+                         "packageId":  "oracle.erin.tattoos",
+                         "name":  "Oracle + Erin\u0027s HD Tattoos"
+                     },
+                     {
+                         "packageId":  "sp4rtan.philophagyskillselection",
+                         "name":  "Philophagy Skill Selection"
+                     },
+                     {
+                         "packageId":  "alma.reparableartificialparts",
+                         "name":  "Reparable Artificial Parts"
+                     },
+                     {
+                         "packageId":  "mianreplicate.romanceandintimacyontherim",
+                         "name":  "Romance \u0026 Intimacy On The Rim"
+                     },
+                     {
+                         "packageId":  "telardo.romanceontherim",
+                         "name":  "Romance On The Rim"
+                     },
+                     {
+                         "packageId":  "memegoddess.runandgun",
+                         "name":  "RunAndGun - Continued"
+                     },
+                     {
+                         "packageId":  "mersid.sewagetanks",
+                         "name":  "Sewage Tanks"
+                     },
+                     {
+                         "packageId":  "puremj.mjrimmods.smartmeditation",
+                         "name":  "Smart Meditation"
+                     },
+                     {
+                         "packageId":  "psychofit.stridesskillsoverhaul",
+                         "name":  "Strides: Skills Overhaul"
+                     },
+                     {
+                         "packageId":  "shenanigans.techtattoos",
+                         "name":  "Tech Tattoos"
+                     },
+                     {
+                         "packageId":  "zal.titlesforme",
+                         "name":  "Titles For Me"
+                     },
+                     {
+                         "packageId":  "shenanigans.tribaltattoos",
+                         "name":  "Tribal Tattoos"
+                     },
+                     {
+                         "packageId":  "sk.unassignedbedsalert",
+                         "name":  "Unassigned Beds Alert"
+                     },
+                     {
+                         "packageId":  "sd.fa.movingvanillaeyes",
+                         "name":  "Vanilla Experimentals for Facial Animation"
+                     },
+                     {
+                         "packageId":  "divinederivative.romance",
+                         "name":  "Way Better Romance"
+                     },
+                     {
+                         "packageId":  "inglix.widermarriagespot",
+                         "name":  "Wider Marriage Spot"
+                     },
+                     {
+                         "packageId":  "cn.youaresobeautiful",
+                         "name":  "You Are So Beautiful"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Ideologie",
+        "packageId":  "dibolic.FrenchModsPack.Ideologie",
+        "name":  "Traductions françaises - idéologie",
+        "summary":  "French translations for Ideology-related mods: memes, precepts, styles, rituals.",
+        "mods":  [
+                     {
+                         "packageId":  "lynthecookie.militaryideology",
+                         "name":  "[LYN] Military Ideology"
+                     },
+                     {
+                         "packageId":  "sbz.vanillastuffcolors",
+                         "name":  "[sbz] Vanilla Stuff Colors"
+                     },
+                     {
+                         "packageId":  "ideologypatch.1trickpwnyta",
+                         "name":  "1trickPwnyta\u0027s Ideology Patch"
+                     },
+                     {
+                         "packageId":  "asp.halituisamaricanous",
+                         "name":  "Astronomy Style Pack"
+                     },
+                     {
+                         "packageId":  "anthitei.athsstyledraconic.style",
+                         "name":  "ATH\u0027s style Draconic"
+                     },
+                     {
+                         "packageId":  "anthitei.athsstylegothic.style",
+                         "name":  "ATH\u0027s style Gothic and Bloody Gothic"
+                     },
+                     {
+                         "packageId":  "anthitei.athsstyleableframework.style",
+                         "name":  "ATH\u0027s Styleable Framework"
+                     },
+                     {
+                         "packageId":  "anthitei.athsstylenorse.style",
+                         "name":  "ATH\u0027s styles Norse"
+                     },
+                     {
+                         "packageId":  "co.uk.epicguru.bettertranshumanists",
+                         "name":  "Better Transhumanists"
+                     },
+                     {
+                         "packageId":  "gulmadred.breedingritual",
+                         "name":  "Breeding Ritual"
+                     },
+                     {
+                         "packageId":  "lke.ideology.colovepartnerrelations",
+                         "name":  "Co-Love Relations"
+                     },
+                     {
+                         "packageId":  "alliephante.configurableconversions",
+                         "name":  "Configurable Conversions"
+                     },
+                     {
+                         "packageId":  "mortstrudel.mortideologyenv",
+                         "name":  "Conservationist and Polluter - Mort\u0027s Ideologies: Memes and Precepts"
+                     },
+                     {
+                         "packageId":  "nuanki.controlledritualsideo",
+                         "name":  "Controlled Rituals - Ideology"
+                     },
+                     {
+                         "packageId":  "sierraonline.advcannibal",
+                         "name":  "Cooking Specialist"
+                     },
+                     {
+                         "packageId":  "woolyung.dotheritualsyourselves",
+                         "name":  "Do The Rituals Yourselves"
+                     },
+                     {
+                         "packageId":  "redmattis.dryads",
+                         "name":  "Dryads \u0026 Gauranlen Trees Reworked"
+                     },
+                     {
+                         "packageId":  "nine.dryads.autoremovalfix",
+                         "name":  "Dryads \u0026 Gauranlen Trees Reworked - Auto Removal Fix"
+                     },
+                     {
+                         "packageId":  "mortstrudel.mortideologyscifai",
+                         "name":  "Empiricism and Faith - Mort\u0027s Ideologies: Memes and Precepts"
+                     },
+                     {
+                         "packageId":  "onetimeyapper57.entitledspecialists",
+                         "name":  "Entitled Specialists"
+                     },
+                     {
+                         "packageId":  "sflegion.genomist.continued",
+                         "name":  "Genomics (Continued)"
+                     },
+                     {
+                         "packageId":  "gm.erotic.style",
+                         "name":  "Gerrymon\u0027s Erotic Style"
+                     },
+                     {
+                         "packageId":  "gerrymon.greekcorestyle",
+                         "name":  "Gerrymon\u0027s Greekcore Style"
+                     },
+                     {
+                         "packageId":  "gm.nautian.style",
+                         "name":  "Gerrymon\u0027s Nautian Style"
+                     },
+                     {
+                         "packageId":  "amegakull.scvrole",
+                         "name":  "Ideology Scavenger Role"
+                     },
+                     {
+                         "packageId":  "lm.inspiredconversion",
+                         "name":  "Inspired Conversion"
+                     },
+                     {
+                         "packageId":  "linnun.keepconverting",
+                         "name":  "Keep Converting"
+                     },
+                     {
+                         "packageId":  "ezfi.altarsizes",
+                         "name":  "More Altar Sizes"
+                     },
+                     {
+                         "packageId":  "sinnamon.moreritualrewards",
+                         "name":  "More Ritual Rewards"
+                     },
+                     {
+                         "packageId":  "toastyman.moreritualseats",
+                         "name":  "More Ritual Seats"
+                     },
+                     {
+                         "packageId":  "gilith.newritualreward",
+                         "name":  "New Ritual Reward"
+                     },
+                     {
+                         "packageId":  "yoann.organusenosell",
+                         "name":  "Organ use No sell"
+                     },
+                     {
+                         "packageId":  "joseasoler.peerpressure",
+                         "name":  "Peer Pressure"
+                     },
+                     {
+                         "packageId":  "sierraonline.knightpenitent",
+                         "name":  "Penitent Specialist"
+                     },
+                     {
+                         "packageId":  "sierraonline.podcasterspecialist",
+                         "name":  "Podcaster Specialist"
+                     },
+                     {
+                         "packageId":  "garwel.recruitslaves",
+                         "name":  "Recruit Slaves"
+                     },
+                     {
+                         "packageId":  "delmaintweaks.ritualsizeattenuation",
+                         "name":  "Ritual Size Attenuation"
+                     },
+                     {
+                         "packageId":  "avilmask.selfdyeing",
+                         "name":  "Self Dyeing"
+                     },
+                     {
+                         "packageId":  "dra.stylechangeanytime",
+                         "name":  "Style Change Anytime"
+                     },
+                     {
+                         "packageId":  "thesepeople.usefulrelics",
+                         "name":  "Useful Relics"
+                     },
+                     {
+                         "packageId":  "mx.waymakers",
+                         "name":  "Waymakers (Roads, Rails \u0026 Infrastructure Meme)"
+                     },
+                     {
+                         "packageId":  "redmattis.betterconversion",
+                         "name":  "Wololoo - Better Conversion and Recruitment"
+                     },
+                     {
+                         "packageId":  "dra.woodisnaturalfortrees",
+                         "name":  "Wood Is Natural (For Trees)"
+                     },
+                     {
+                         "packageId":  "godsfathermixtape.worksitesexpanded",
+                         "name":  "Worksites Expanded"
+                     },
+                     {
+                         "packageId":  "sierraonline.zealot",
+                         "name":  "Zealot Specialist"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Biomes",
+        "packageId":  "dibolic.FrenchModsPack.Biomes",
+        "name":  "Traductions françaises - biomes, plantes et animaux",
+        "summary":  "French translations for biome, plant, world and animal mods.",
+        "mods":  [
+                     {
+                         "packageId":  "gorthor.animawoodpaleretexture",
+                         "name":  "Anima Wood - Pale Retexture"
+                     },
+                     {
+                         "packageId":  "zal.animawood",
+                         "name":  "Anima Wood (Continued)"
+                     },
+                     {
+                         "packageId":  "fluffy.animaltab",
+                         "name":  "Animal Tab — Unofficial Update"
+                     },
+                     {
+                         "packageId":  "bart.wbe",
+                         "name":  "Aquatic Repopulation"
+                     },
+                     {
+                         "packageId":  "kopp.biomecompatibilityproject",
+                         "name":  "Biome Compatibility Project"
+                     },
+                     {
+                         "packageId":  "biomesteam.biomesfossils",
+                         "name":  "Biomes! Fossils"
+                     },
+                     {
+                         "packageId":  "kopp.caravanitemselectionenhanced",
+                         "name":  "Caravan Item Selection Enhanced"
+                     },
+                     {
+                         "packageId":  "saulens181.caravanscanclean",
+                         "name":  "Caravans Can Clean"
+                     },
+                     {
+                         "packageId":  "kearril.choosewheretoland",
+                         "name":  "Choose Where To Land"
+                     },
+                     {
+                         "packageId":  "sk.dontleaveit",
+                         "name":  "Dont Leave it Behind"
+                     },
+                     {
+                         "packageId":  "scurvyez.fabledcervidae",
+                         "name":  "Fabled Cervidae"
+                     },
+                     {
+                         "packageId":  "memegoddess.giddyup",
+                         "name":  "Giddy-Up 2 - Continued"
+                     },
+                     {
+                         "packageId":  "wcb.landingzone",
+                         "name":  "LandingZone"
+                     },
+                     {
+                         "packageId":  "wailor.landmarkicons",
+                         "name":  "Landmark Icons"
+                     },
+                     {
+                         "packageId":  "rswallen.linkedplanters",
+                         "name":  "Linked Planters"
+                     },
+                     {
+                         "packageId":  "cain.mapexpander",
+                         "name":  "Map Expander"
+                     },
+                     {
+                         "packageId":  "memegoddess.mealsonwheels",
+                         "name":  "Meals On Wheels - Continued"
+                     },
+                     {
+                         "packageId":  "argon.meatleaf",
+                         "name":  "Meatleaf"
+                     },
+                     {
+                         "packageId":  "arl85.animalsagefilter",
+                         "name":  "More filters for animals\u0027 pen"
+                     },
+                     {
+                         "packageId":  "koberiddle.milkandwoolpatches",
+                         "name":  "More Milkable and Shearable Animals"
+                     },
+                     {
+                         "packageId":  "andromeda.niceplantsmenu",
+                         "name":  "Nice Plants Menu"
+                     },
+                     {
+                         "packageId":  "neronix17.outland.toxicforest",
+                         "name":  "Outland - Toxic Forest"
+                     },
+                     {
+                         "packageId":  "regrowth.botr.core",
+                         "name":  "ReGrowth 2"
+                     },
+                     {
+                         "packageId":  "mlie.royalthrumbos",
+                         "name":  "Royal Thrumbos (Continued)"
+                     },
+                     {
+                         "packageId":  "owlchemist.scatteredstones",
+                         "name":  "Scattered Stones 1.7"
+                     },
+                     {
+                         "packageId":  "ceramic.trulyanythinginhydroponics",
+                         "name":  "Truly Anything in Hydroponics"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Interface",
+        "packageId":  "dibolic.FrenchModsPack.Interface",
+        "name":  "Traductions françaises - interface",
+        "summary":  "French translations for interface, information and quality-of-life mods.",
+        "mods":  [
+                     {
+                         "packageId":  "mjcg.wheresmytreasure",
+                         "name":  "[DR] Where\u0027s My Treasure"
+                     },
+                     {
+                         "packageId":  "uranv.betterfilter",
+                         "name":  "[UR] Better Filter for Storage, Clothes and Food Restrictions"
+                     },
+                     {
+                         "packageId":  "uranv.markbookstatus",
+                         "name":  "[UR] Mark Book Status"
+                     },
+                     {
+                         "packageId":  "skyl3lazer.apparelpolicybuilder",
+                         "name":  "Apparel Policy Builder"
+                     },
+                     {
+                         "packageId":  "mrk.architectmenuoptimizer",
+                         "name":  "Architect Menu Optimizer"
+                     },
+                     {
+                         "packageId":  "ben.automaticnightowl",
+                         "name":  "Automatic Night Owl"
+                     },
+                     {
+                         "packageId":  "hellrevenger.batchinstall",
+                         "name":  "Batch Install"
+                     },
+                     {
+                         "packageId":  "polymeric.bedownershiptools",
+                         "name":  "Bed Ownership Tools"
+                     },
+                     {
+                         "packageId":  "coolnether123.betterworktab",
+                         "name":  "Better Work Tab"
+                     },
+                     {
+                         "packageId":  "falconne.bwm",
+                         "name":  "Better Workbench Management"
+                     },
+                     {
+                         "packageId":  "linnun.bettersliders",
+                         "name":  "BetterSliders Continued"
+                     },
+                     {
+                         "packageId":  "ilarion.bulkloadfortransporters",
+                         "name":  "Bulk Load For Transporters"
+                     },
+                     {
+                         "packageId":  "andromeda.busywork",
+                         "name":  "Busywork"
+                     },
+                     {
+                         "packageId":  "garwel.celsius",
+                         "name":  "Celsius"
+                     },
+                     {
+                         "packageId":  "albinogod.celsiuspatchs",
+                         "name":  "Celsius Patches"
+                     },
+                     {
+                         "packageId":  "owlchemist.cherrypicker",
+                         "name":  "Cherry Picker"
+                     },
+                     {
+                         "packageId":  "leo.cleancommandbar",
+                         "name":  "Clean Command Bar"
+                     },
+                     {
+                         "packageId":  "kikohi.coloreddeepresources",
+                         "name":  "Colored deep resources"
+                     },
+                     {
+                         "packageId":  "arl85.corpseinfo",
+                         "name":  "Corpse info"
+                     },
+                     {
+                         "packageId":  "cheatereater.designationstooltip",
+                         "name":  "Designations Tooltip"
+                     },
+                     {
+                         "packageId":  "gideon.drugsafetyfilters",
+                         "name":  "Drug Safety Filters Reborn"
+                     },
+                     {
+                         "packageId":  "dubwise.dubsmintmenus",
+                         "name":  "Dubs Mint Menus"
+                     },
+                     {
+                         "packageId":  "zylle.extraalerts",
+                         "name":  "Extra Alerts"
+                     },
+                     {
+                         "packageId":  "astryl.facialanimationperformancepatch",
+                         "name":  "Facial Animation Performance Patch"
+                     },
+                     {
+                         "packageId":  "telefonmast.graphicssettings",
+                         "name":  "Graphics Settings"
+                     },
+                     {
+                         "packageId":  "sclarke.groundtargeter1.6temp",
+                         "name":  "Ground Targeter"
+                     },
+                     {
+                         "packageId":  "name.krypt.rimworld.pawntablegrouped",
+                         "name":  "Grouped Pawns Lists"
+                     },
+                     {
+                         "packageId":  "yefreitor.historyautocleaner",
+                         "name":  "History Auto Cleaner"
+                     },
+                     {
+                         "packageId":  "kathanon.groupedmapsearch",
+                         "name":  "Improved Map Search"
+                     },
+                     {
+                         "packageId":  "amch.improvedneedindicator",
+                         "name":  "Improved Need Indicator"
+                     },
+                     {
+                         "packageId":  "kaamalauppias.infocardplus",
+                         "name":  "Info Card Plus"
+                     },
+                     {
+                         "packageId":  "rileydoggy.ingredientthreshold",
+                         "name":  "Ingredient Threshold"
+                     },
+                     {
+                         "packageId":  "jaxe.bubbles",
+                         "name":  "Interaction Bubbles"
+                     },
+                     {
+                         "packageId":  "helldan.inventorymanagement",
+                         "name":  "Inventory Management"
+                     },
+                     {
+                         "packageId":  "keyz182.keyzallowutilities",
+                         "name":  "Keyz\u0027 Allow Utilities"
+                     },
+                     {
+                         "packageId":  "vaguelysexual.modpackageid.goeshere",
+                         "name":  "Knick Knacks - Let your colonists decorate!"
+                     },
+                     {
+                         "packageId":  "deadmano.linkablesinfoexpanded",
+                         "name":  "Linkables Info Expanded"
+                     },
+                     {
+                         "packageId":  "ilyvion.loadingprogress",
+                         "name":  "Loading Progress"
+                     },
+                     {
+                         "packageId":  "zal.lwmfuelfilter",
+                         "name":  "LWM\u0027s Fuel Filter (Continued)"
+                     },
+                     {
+                         "packageId":  "rabiosus.minesight",
+                         "name":  "Mine Sight"
+                     },
+                     {
+                         "packageId":  "astryl.modernnotifications",
+                         "name":  "Modern Notifications"
+                     },
+                     {
+                         "packageId":  "dorbo.cherrypickerlandmarks",
+                         "name":  "Mutator and Landmark Defs for Cherry Picker"
+                     },
+                     {
+                         "packageId":  "andromeda.nicebilltab",
+                         "name":  "Nice Bill Tab"
+                     },
+                     {
+                         "packageId":  "hicon.nicebilltabexpansion",
+                         "name":  "Nice Bill Tab - Expansion"
+                     },
+                     {
+                         "packageId":  "mehni.numbers",
+                         "name":  "Numbers"
+                     },
+                     {
+                         "packageId":  "spacemoth.oreoverlay",
+                         "name":  "Ore Overlay"
+                     },
+                     {
+                         "packageId":  "jomar.pawncompatibilityeditor",
+                         "name":  "Pawn Compatibility Editor"
+                     },
+                     {
+                         "packageId":  "segaswolf.pawneditor.fork",
+                         "name":  "Pawn Editor Forked"
+                     },
+                     {
+                         "packageId":  "taranchuk.performanceoptimizer",
+                         "name":  "Performance Optimizer"
+                     },
+                     {
+                         "packageId":  "mehni.pickupandhaul",
+                         "name":  "Pick Up And Haul"
+                     },
+                     {
+                         "packageId":  "astryl.pillarplanner",
+                         "name":  "Pillar Planner"
+                     },
+                     {
+                         "packageId":  "squishyjellyfish.presetworkschedules",
+                         "name":  "Preset Work Schedules"
+                     },
+                     {
+                         "packageId":  "lauriichan.prioritymaster",
+                         "name":  "PriorityMaster"
+                     },
+                     {
+                         "packageId":  "dawnsglow.qualcolor",
+                         "name":  "Quality Colors (Continued)"
+                     },
+                     {
+                         "packageId":  "hellrevenger.quickarea",
+                         "name":  "Quick Area"
+                     },
+                     {
+                         "packageId":  "mastertea.randomplus",
+                         "name":  "RandomPlus"
+                     },
+                     {
+                         "packageId":  "lucifer.realisticrooms",
+                         "name":  "Realistic Rooms Rewritten"
+                     },
+                     {
+                         "packageId":  "petetimessix.researchreinvented",
+                         "name":  "Research Reinvented"
+                     },
+                     {
+                         "packageId":  "nonnonstop.resizearchitectinfo",
+                         "name":  "Resize Architect Info"
+                     },
+                     {
+                         "packageId":  "jaxe.rimhud",
+                         "name":  "RimHUD"
+                     },
+                     {
+                         "packageId":  "sandy.rpgstyleinventory.avilmask.revamped",
+                         "name":  "RPG Style Inventory Revamped"
+                     },
+                     {
+                         "packageId":  "name.krypt.rimworld.rwlayout.alpha2",
+                         "name":  "RWLayout"
+                     },
+                     {
+                         "packageId":  "amch.savefilecompression",
+                         "name":  "Save File Compression"
+                     },
+                     {
+                         "packageId":  "mazo.schedules",
+                         "name":  "Schedule Everything!"
+                     },
+                     {
+                         "packageId":  "hellrevenger.searchoption",
+                         "name":  "Search Option"
+                     },
+                     {
+                         "packageId":  "cruesoe.semirandompfork.continued",
+                         "name":  "Semi Random Research:P-Fork Continued"
+                     },
+                     {
+                         "packageId":  "ocarina.daystorotininfowindow",
+                         "name":  "Show Days to Rot in Info Window"
+                     },
+                     {
+                         "packageId":  "spacemoth.showknowntechprints",
+                         "name":  "Show Known Techprints"
+                     },
+                     {
+                         "packageId":  "ray1203.simplecamerasetting",
+                         "name":  "SimpleCameraSetting"
+                     },
+                     {
+                         "packageId":  "squishyjellyfish.nicescheduletab",
+                         "name":  "Sleek Work Schedule Tab"
+                     },
+                     {
+                         "packageId":  "sarg.smartspeed",
+                         "name":  "Smart Speed"
+                     },
+                     {
+                         "packageId":  "yoann.somemorejobs",
+                         "name":  "Some more jobs"
+                     },
+                     {
+                         "packageId":  "sterlingkerman.smjaddon",
+                         "name":  "Some more jobs Compatibility Add-On"
+                     },
+                     {
+                         "packageId":  "mrk.spellbook",
+                         "name":  "Spellbook"
+                     },
+                     {
+                         "packageId":  "azzkiy.stats",
+                         "name":  "Stats"
+                     },
+                     {
+                         "packageId":  "balistafreak.stopdropandroll",
+                         "name":  "Stop, Drop, And Roll! [BAL]"
+                     },
+                     {
+                         "packageId":  "np.tacticalcrawling",
+                         "name":  "Tactical Crawling"
+                     },
+                     {
+                         "packageId":  "memegoddess.tdpack",
+                         "name":  "TD Enhancement Pack - Continued"
+                     },
+                     {
+                         "packageId":  "hakan.teamallskills",
+                         "name":  "Team All Skills"
+                     },
+                     {
+                         "packageId":  "gondragon.uinotincluded",
+                         "name":  "UI Not Included: Customizable UI Overhaul"
+                     },
+                     {
+                         "packageId":  "ilarion.undraftaftertuckingenhanced",
+                         "name":  "Undraft After Tucking Enhanced"
+                     },
+                     {
+                         "packageId":  "andromeda.usefulmarks",
+                         "name":  "Useful Marks"
+                     },
+                     {
+                         "packageId":  "lucius.searchableideology",
+                         "name":  "Vanilla Search Bars"
+                     },
+                     {
+                         "packageId":  "b4ttl3m3ds.betterneedstab",
+                         "name":  "Vivid Rim - Needs Tab"
+                     },
+                     {
+                         "packageId":  "bodlosh.weaponstats",
+                         "name":  "WeaponStats"
+                     },
+                     {
+                         "packageId":  "co.uk.epicguru.whatsthatmod",
+                         "name":  "What\u0027s That Mod"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Other",
+        "packageId":  "dibolic.FrenchModsPack.Other",
+        "name":  "Traductions françaises - autres mods",
+        "summary":  "French translations for various other mods.",
+        "mods":  [
+                     {
+                         "packageId":  "frozensnowfox.frozensnowfoxtweaks",
+                         "name":  "[FSF] FrozenSnowFox Tweaks"
+                     },
+                     {
+                         "packageId":  "og.automaticpowerswitch",
+                         "name":  "[Og] Automatic Power Switch"
+                     },
+                     {
+                         "packageId":  "ebsg.framework",
+                         "name":  "EBSG Framework"
+                     },
+                     {
+                         "packageId":  "helldan.eternalpawns",
+                         "name":  "Eternal Pawns"
                      },
                      {
                          "packageId":  "notdvd.fraymod",
                          "name":  "Fray of the Fog"
                      },
                      {
-                         "packageId":  "sunsetmoderteam.sunsettechnology3",
-                         "name":  "Sunset Technology 3"
+                         "packageId":  "danzinagri.mmmm.convergence.genetics",
+                         "name":  "Many Many Many Mods Modularized - Convergence - Genetics"
                      },
                      {
-                         "packageId":  "wowgag.rimpacts",
-                         "name":  "RimPacts - Diplomacy Overhaul"
+                         "packageId":  "danzinagri.mmmm.convergence.items",
+                         "name":  "Many Many Many Mods Modularized - Convergence - Items"
                      },
                      {
-                         "packageId":  "xmb.ancienturbanruins.mo",
-                         "name":  "Ancient urban ruins"
+                         "packageId":  "danzinagri.mmmm.convergence.other",
+                         "name":  "Many Many Many Mods Modularized - Convergence - Other"
+                     },
+                     {
+                         "packageId":  "danzinagri.mmmm.integrations.buildings",
+                         "name":  "Many Many Many Mods Modularized - Integrations - Buildings"
+                     },
+                     {
+                         "packageId":  "danzinagri.mmmm.integrations.factions",
+                         "name":  "Many Many Many Mods Modularized - Integrations - Factions"
+                     },
+                     {
+                         "packageId":  "danzinagri.mmmm.integrations.genetics",
+                         "name":  "Many Many Many Mods Modularized - Integrations - Genetics"
+                     },
+                     {
+                         "packageId":  "danzinagri.mmmm.integrations.ideology",
+                         "name":  "Many Many Many Mods Modularized - Integrations - Ideology"
+                     },
+                     {
+                         "packageId":  "danzinagri.mmmm.integrations.items",
+                         "name":  "Many Many Many Mods Modularized - Integrations - Items"
+                     },
+                     {
+                         "packageId":  "danzinagri.mmmm.integrations.other",
+                         "name":  "Many Many Many Mods Modularized - Integrations - Other"
+                     },
+                     {
+                         "packageId":  "danzinagri.mmmm.rebalances.strongerenemies",
+                         "name":  "Many Many Many Mods Modularized - Rebalances - Stronger Enemies"
+                     },
+                     {
+                         "packageId":  "me.nanz.moreusefulcrumbled",
+                         "name":  "More Useful Crumbled"
+                     },
+                     {
+                         "packageId":  "tidal.morevanilla.textures",
+                         "name":  "More Vanilla Textures"
+                     },
+                     {
+                         "packageId":  "amch.needbaroverflow",
+                         "name":  "Need Bar Overflow"
+                     },
+                     {
+                         "packageId":  "nightmare.core",
+                         "name":  "Nightmare Core"
+                     },
+                     {
+                         "packageId":  "ogre.ogrestack",
+                         "name":  "OgreStack"
+                     },
+                     {
+                         "packageId":  "llunak.pathfindingavoidance",
+                         "name":  "Pathfinding Avoidance"
+                     },
+                     {
+                         "packageId":  "scorpio.resourcedictionary",
+                         "name":  "Resource Dictionary"
+                     },
+                     {
+                         "packageId":  "akaired.rimworldcourier",
+                         "name":  "Rimworld Courier"
+                     },
+                     {
+                         "packageId":  "weilbyte.snapout",
+                         "name":  "Snap Out!"
+                     },
+                     {
+                         "packageId":  "zal.sibtl",
+                         "name":  "Stranger In Black Techlevel"
+                     },
+                     {
+                         "packageId":  "neronix17.toolbox",
+                         "name":  "Tabula Rasa"
+                     },
+                     {
+                         "packageId":  "neronix17.tweaksgalore",
+                         "name":  "Tweaks Galore"
+                     },
+                     {
+                         "packageId":  "hol.ultcolnames",
+                         "name":  "Ultimate Colonist Name Generator"
+                     },
+                     {
+                         "packageId":  "nuanki.unlimitedreborn",
+                         "name":  "Un-Limited Reborn"
+                     },
+                     {
+                         "packageId":  "imranfish.xmlextensions",
+                         "name":  "XML Extensions"
                      }
                  ]
     }

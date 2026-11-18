@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Ideologie</packageId>
+  <name>Traductions françaises - idéologie</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods autour de l'idéologie : mèmes, préceptes, styles, rituels. Principaux mods : Worksites Expanded, Breeding Ritual, ATH's styles Norse, ATH's style Draconic, Waymakers (Roads, Rails &amp; Infrastructure Meme)…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [LYN] Military Ideology
+* [sbz] Vanilla Stuff Colors
+* 1trickPwnyta's Ideology Patch
+* Astronomy Style Pack
+* ATH's style Draconic
+* ATH's style Gothic and Bloody Gothic
+* ATH's Styleable Framework
+* ATH's styles Norse
+* Better Transhumanists
+* Breeding Ritual
+* Co-Love Relations
+* Configurable Conversions
+* Conservationist and Polluter - Mort's Ideologies: Memes and Precepts
+* Controlled Rituals - Ideology
+* Cooking Specialist
+* Do The Rituals Yourselves
+* Dryads &amp; Gauranlen Trees Reworked
+* Dryads &amp; Gauranlen Trees Reworked - Auto Removal Fix
+* Empiricism and Faith - Mort's Ideologies: Memes and Precepts
+* Entitled Specialists
+* Genomics (Continued)
+* Gerrymon's Erotic Style
+* Gerrymon's Greekcore Style
+* Gerrymon's Nautian Style
+* Ideology Scavenger Role
+* Inspired Conversion
+* Keep Converting
+* More Altar Sizes
+* More Ritual Rewards
+* More Ritual Seats
+* New Ritual Reward
+* Organ use No sell
+* Peer Pressure
+* Penitent Specialist
+* Podcaster Specialist
+* Recruit Slaves
+* Ritual Size Attenuation
+* Self Dyeing
+* Style Change Anytime
+* Useful Relics
+* Waymakers (Roads, Rails &amp; Infrastructure Meme)
+* Wololoo - Better Conversion and Recruitment
+* Wood Is Natural (For Trees)
+* Worksites Expanded
+* Zealot Specialist</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>lynthecookie.militaryideology</li>
+    <li>sbz.vanillastuffcolors</li>
+    <li>ideologypatch.1trickpwnyta</li>
+    <li>asp.halituisamaricanous</li>
+    <li>anthitei.athsstyledraconic.style</li>
+    <li>anthitei.athsstylegothic.style</li>
+    <li>anthitei.athsstyleableframework.style</li>
+    <li>anthitei.athsstylenorse.style</li>
+    <li>co.uk.epicguru.bettertranshumanists</li>
+    <li>gulmadred.breedingritual</li>
+    <li>lke.ideology.colovepartnerrelations</li>
+    <li>alliephante.configurableconversions</li>
+    <li>mortstrudel.mortideologyenv</li>
+    <li>nuanki.controlledritualsideo</li>
+    <li>sierraonline.advcannibal</li>
+    <li>woolyung.dotheritualsyourselves</li>
+    <li>redmattis.dryads</li>
+    <li>nine.dryads.autoremovalfix</li>
+    <li>mortstrudel.mortideologyscifai</li>
+    <li>onetimeyapper57.entitledspecialists</li>
+    <li>sflegion.genomist.continued</li>
+    <li>gm.erotic.style</li>
+    <li>gerrymon.greekcorestyle</li>
+    <li>gm.nautian.style</li>
+    <li>amegakull.scvrole</li>
+    <li>lm.inspiredconversion</li>
+    <li>linnun.keepconverting</li>
+    <li>ezfi.altarsizes</li>
+    <li>sinnamon.moreritualrewards</li>
+    <li>toastyman.moreritualseats</li>
+    <li>gilith.newritualreward</li>
+    <li>yoann.organusenosell</li>
+    <li>joseasoler.peerpressure</li>
+    <li>sierraonline.knightpenitent</li>
+    <li>sierraonline.podcasterspecialist</li>
+    <li>garwel.recruitslaves</li>
+    <li>delmaintweaks.ritualsizeattenuation</li>
+    <li>avilmask.selfdyeing</li>
+    <li>dra.stylechangeanytime</li>
+    <li>thesepeople.usefulrelics</li>
+    <li>mx.waymakers</li>
+    <li>redmattis.betterconversion</li>
+    <li>dra.woodisnaturalfortrees</li>
+    <li>godsfathermixtape.worksitesexpanded</li>
+    <li>sierraonline.zealot</li>
+  </loadAfter>
+</ModMetaData>

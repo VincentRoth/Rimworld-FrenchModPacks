@@ -3,11 +3,120 @@
   <packageId>dibolic.FrenchModsPack.VanillaExpanded</packageId>
   <name>Traductions françaises - Vanilla Expanded</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de la série Vanilla Expanded : xénotypes de Vanilla Races Expanded (Archon, Fungoid, Genie, Highmate, Hussar, Insector, Lycanthrope, Phytokin, Pigskin, Sanguophage, Saurid, Starjack, Waster), Vanilla Genetics Expanded, Memes and Structures et Quests - Ancients.
+  <description>Traductions françaises de la série Vanilla Expanded (hors Psycasts, Gravship et Vehicles, rangés par thème) et des add-ons qui s'appuient dessus. Principaux mods : Vanilla Genetics Expanded, Vanilla Furniture Expanded - Props and Decor, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2, Vanilla Expanded Framework…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
+* [AB] VRE - Sanguophage: More Hemogen Recipes
+* [FM] Furniture Expanded Pack
+* [FM] Items Expanded Pack
+* [KB] Aquacrops in Hydroponics - Vanilla Plants Expanded More Plants
+* Advanced Polyamory Beds
+* Aspirations Reset Patch
+* Chemfuel Appliances (forked)
+* Craftable VFEE armors
+* Decor into Props
+* Dryads &amp; Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads
+* Eventide Warcasket
+* Gerrymon's Misc Props: Adult Life
+* Gerrymon's Misc Props: Dungeon
+* Gerrymon's Misc Props: Graveyard
+* Gerrymon's Misc Props: Market
+* Helixien Gas Boiler
+* Helixien Gas Brazier
+* Helixien Gas Production
+* Laser Weapons: Re-Examined
+* Modern Empire Tab
+* More Phytokin Xenotypes
+* More Prop Categories
+* No Factory Floor Requirement
+* Nonlethal Genome Excavator
+* Non-Lethal: Re-Examined
+* Outpost Manager
+* PropagandaAndManifestos
+* Psychic conception tweak (VRE Highmate Patch)
+* Security: Re-Examined
+* Simple Immersion - VBE Coffees and Teas
+* Simple Weapon Aptitudes for VRE - Hussars
+* Vanilla Achievements Expanded
+* Vanilla Animals Expanded
+* Vanilla Animals Expanded — Endangered
+* Vanilla Animals Expanded — Royal Animals
+* Vanilla Animals Expanded — Waste Animals
+* Vanilla Anomaly Expanded - Insanity
+* Vanilla Apparel Expanded
+* Vanilla Apparel Expanded — Accessories
+* Vanilla Armour Expanded
+* Vanilla Aspirations Expanded
+* Vanilla Backgrounds Expanded
+* Vanilla Backstories Expanded
+* Vanilla Books Expanded
+* Vanilla Brewing Expanded
+* Vanilla Brewing Expanded - Coffees and Teas
+* Vanilla Chemfuel Expanded
+* Vanilla Christmas Expanded
+* Vanilla Cooking Expanded
+* Vanilla Cooking Expanded - Bakery
+* Vanilla Cooking Expanded - Haute
+* Vanilla Cooking Expanded - Stews
+* Vanilla Cooking Expanded - Sushi
+* Vanilla Events Expanded
+* Vanilla Expanded Framework
+* Vanilla Factions Expanded - Classical
+* Vanilla Factions Expanded - Deserters
+* Vanilla Factions Expanded - Empire
+* Vanilla Factions Expanded - Insectoids 2
+* Vanilla Factions Expanded - Medieval 2
+* Vanilla Factions Expanded - Pirates
+* Vanilla Factions Expanded - Settlers
+* Vanilla Factions Expanded - Tribals
+* Vanilla Fishing Expanded
+* Vanilla Food Variety Expanded
+* Vanilla Furniture Expanded
+* Vanilla Furniture Expanded - Architect
+* Vanilla Furniture Expanded - Art
+* Vanilla Furniture Expanded - Factory
+* Vanilla Furniture Expanded - Farming
+* Vanilla Furniture Expanded - Medical Module
+* Vanilla Furniture Expanded - Power
+* Vanilla Furniture Expanded - Production
+* Vanilla Furniture Expanded - Props and Decor
+* Vanilla Furniture Expanded - Security
+* Vanilla Furniture Expanded - Spacer Module
+* Vanilla Genetics Expanded
+* Vanilla Genetics Expanded - More Lab Stuff
+* Vanilla Hair Expanded
+* Vanilla Helixien Gas Expanded
+* Vanilla Ideology Expanded - Anima Theme
+* Vanilla Ideology Expanded - Dryads
+* Vanilla Ideology Expanded - Hats and Rags
+* Vanilla Ideology Expanded - Memes and Structures
+* Vanilla Ideology Expanded - Relics and Artifacts
+* Vanilla Ideology Expanded - Sophian Style
+* Vanilla Ideology Expanded - Splits and Schisms
+* Vanilla Nutrient Paste Expanded
+* Vanilla Nutrient Paste Expanded: MiniGrinder
+* Vanilla Nutrient Paste Expanded: Reimagined Progression
+* Vanilla Outposts Expanded
+* Vanilla Outposts Expanded - Factory Add-On
+* Vanilla Outposts Expanded: Additional Outposts
+* Vanilla Outposts Expanded: Delivery On Demand
+* Vanilla Outposts Expanded: QOL
+* Vanilla Outpots Expanded: Settings for Towns
+* Vanilla Persona Weapons Expanded
+* Vanilla Plants Expanded
+* Vanilla Plants Expanded - Auto Plow Patch
+* Vanilla Plants Expanded - Flowers
+* Vanilla Plants Expanded - More Plants
+* Vanilla Plants Expanded - Mushrooms
+* Vanilla Plants Expanded - Succulents
+* Vanilla Quests Expanded - Ancients
+* Vanilla Quests Expanded - Cryptoforge
+* Vanilla Quests Expanded - Deadlife
+* Vanilla Quests Expanded - Drone Factory
+* Vanilla Quests Expanded - The Generator
+* Vanilla Races Expanded - Android
 * Vanilla Races Expanded - Archon
 * Vanilla Races Expanded - Fungoid
 * Vanilla Races Expanded - Genie
@@ -21,13 +130,159 @@ Mods couverts :
 * Vanilla Races Expanded - Saurid
 * Vanilla Races Expanded - Starjack
 * Vanilla Races Expanded - Waster
-* Vanilla Genetics Expanded
-* Vanilla Ideology Expanded - Memes and Structures
-* Vanilla Quests Expanded - Ancients</description>
+* Vanilla Recycling Expanded
+* Vanilla Skills Expanded
+* Vanilla Social Interactions Expanded
+* Vanilla Storytellers Expanded - Perry Persistent
+* Vanilla Storytellers Expanded - Winston Waves
+* Vanilla Temperature Expanded
+* Vanilla Textures Expanded
+* Vanilla Trading Expanded
+* Vanilla Traits Expanded
+* Vanilla Weapons Expanded
+* Vanilla Weapons Expanded - Bioferrite
+* Vanilla Weapons Expanded - Coilguns
+* Vanilla Weapons Expanded - Frontier
+* Vanilla Weapons Expanded - Grenades
+* Vanilla Weapons Expanded - Heavy - Reloading Patch (Continued)
+* Vanilla Weapons Expanded - Heavy Weapons
+* Vanilla Weapons Expanded - Laser
+* Vanilla Weapons Expanded - Makeshift
+* Vanilla Weapons Expanded - Non-Lethal
+* Vanilla Weapons Expanded - Quickdraw
+* Vanilla Weapons Expanded - Tribal
+* VFE Factories: Buffs and tweaks
+* VFE Factory - Vacstone Drill Patch
+* VFE Insectoids Equipment
+* VFE Insectoids Equipment - Craftable Patch
+* VFE Insectoids2: Buffs and tweaks
+* VFE Pack for Adaptive Storage Framework
+* VFE Pirates - More Warcaskets
+* VFE Tribals - Starting Cornerstones
+* VFE Tribals Cornerstone Search
+* VFE:C Addon - Double Tents [FORKED RELISTED]
+* VFE-Deserters: Remote Deadlife IED
+* VGE-Quality Is More Effective
+* VOE - Progression Mining Patch
+* VQE - Drone Factory Add-On
+* VQE Ancients Craftable
+* VQE Ancients: Rebalance and tweaks
+* VRE Android Factions
+* VRE Insector rebalanced
+* VSIE - Rational Trait Development</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
   <loadAfter>
+    <li>alleyballey.corpsegrinder3000</li>
+    <li>farxmai2.vfestandalone</li>
+    <li>farxmai2.vanillaitemsexpandedpack</li>
+    <li>kb.aquacrops.in.hydroponics</li>
+    <li>cantaloupe.advancedpolybeds</li>
+    <li>aspirationsreset.patch</li>
+    <li>jabberwocky887.chemfuelappliances</li>
+    <li>paradox.craftablevfeearmor</li>
+    <li>ferny.decorintoprops</li>
+    <li>redmattis.dryads.greater</li>
+    <li>notdvd.eventide</li>
+    <li>gmmp.adultlife</li>
+    <li>gmmp.dungeon</li>
+    <li>gmmp.graveyard</li>
+    <li>gmmp.market</li>
+    <li>cixwow.helixienboiler</li>
+    <li>cixwow.helixienbrazier</li>
+    <li>cixwow.helixiengasproduction</li>
+    <li>smxrez.laserreexamined</li>
+    <li>astryl.modernempiretab</li>
+    <li>pumpkin.morephytokinxenotypes</li>
+    <li>ferny.propscore</li>
+    <li>ferny.nofactoryfloorrequirement</li>
+    <li>cedaro.nonlethalgenomeexcavator</li>
+    <li>smxrez.nonlethalreexamined</li>
+    <li>shyguyspirit.outpostmanager</li>
+    <li>chaoticbloom.propagandaandmanifestos</li>
+    <li>eragon.vrehighmategaypatch</li>
+    <li>smxrez.securityreexamined</li>
+    <li>nishe.sicoffeesandteas</li>
+    <li>hussars.blablabla.cantbearsedtocomeupwithafunnyid</li>
+    <li>vanillaexpanded.achievements</li>
+    <li>vanillaexpanded.vanillaanimalsexpanded</li>
+    <li>vanillaexpanded.vaeendandext</li>
+    <li>vanillaexpanded.vaeroy</li>
+    <li>vanillaexpanded.vaewaste</li>
+    <li>vanillaexpanded.vanomalyeinsanity</li>
+    <li>vanillaexpanded.vappe</li>
+    <li>vanillaexpanded.vaeaccessories</li>
+    <li>vanillaexpanded.varme</li>
+    <li>vanillaexpanded.vanillaaspirationsexpanded</li>
+    <li>vanillaexpanded.backgrounds</li>
+    <li>vanillaexpanded.vanillabackstoriesexpanded</li>
+    <li>vanillaexpanded.vbookse</li>
+    <li>vanillaexpanded.vbrewe</li>
+    <li>vanillaexpanded.vbrewecandt</li>
+    <li>vanillaexpanded.vchemfuele</li>
+    <li>ve.vanillachristmasexpanded</li>
+    <li>vanillaexpanded.vcooke</li>
+    <li>vanillaexpanded.vcookebakery</li>
+    <li>vanillaexpanded.vcookehaute</li>
+    <li>vanillaexpanded.vcookestews</li>
+    <li>vanillaexpanded.vcookesushi</li>
+    <li>vanillaexpanded.vee</li>
+    <li>oskarpotocki.vanillafactionsexpanded.core</li>
+    <li>oskarpotocki.vfe.classical</li>
+    <li>oskarpotocki.vfe.deserters</li>
+    <li>oskarpotocki.vfe.empire</li>
+    <li>oskarpotocki.vfe.insectoid2</li>
+    <li>oskarpotocki.vfe.medieval2</li>
+    <li>oskarpotocki.vfe.pirates</li>
+    <li>oskarpotocki.vanillafactionsexpanded.settlersmodule</li>
+    <li>oskarpotocki.vfe.tribals</li>
+    <li>vanillaexpanded.vcef</li>
+    <li>vanillaexpanded.vanillafoodvarietyexpanded</li>
+    <li>vanillaexpanded.vfecore</li>
+    <li>vanillaexpanded.vfearchitect</li>
+    <li>vanillaexpanded.vfeart</li>
+    <li>vanillaexpanded.vfefactory</li>
+    <li>vanillaexpanded.vfefarming</li>
+    <li>vanillaexpanded.vfemedical</li>
+    <li>vanillaexpanded.vfepower</li>
+    <li>vanillaexpanded.vfeproduction</li>
+    <li>vanillaexpanded.vfepropsanddecor</li>
+    <li>vanillaexpanded.vfesecurity</li>
+    <li>vanillaexpanded.vfespacer</li>
+    <li>vanillaexpanded.vgeneticse</li>
+    <li>vanillaexpanded.vgeneticsemorelabstuff</li>
+    <li>vanillaexpanded.vhe</li>
+    <li>vanillaexpanded.helixiengas</li>
+    <li>vanillaexpanded.vieat</li>
+    <li>vanillaexpanded.ideo.dryads</li>
+    <li>vanillaexpanded.viehar</li>
+    <li>vanillaexpanded.vmemese</li>
+    <li>vanillaexpanded.ideo.relicsandartifacts</li>
+    <li>vanillaexpanded.ideo.sophianstyle</li>
+    <li>vanillaexpanded.viesas</li>
+    <li>vanillaexpanded.vnutriente</li>
+    <li>zed.0xff.vnpe.minigrinder</li>
+    <li>mrhydralisk.vnpereimaginedprogression</li>
+    <li>vanillaexpanded.outposts</li>
+    <li>scorpio.voefactory</li>
+    <li>mrhydralisk.voeadditionaloutposts</li>
+    <li>matathias.voedeliveryondemand</li>
+    <li>shea.vanillaoutpostsexpandedqol</li>
+    <li>matathias.voetownscountoutposts</li>
+    <li>vanillaexpanded.vpersonaweaponse</li>
+    <li>vanillaexpanded.vplantse</li>
+    <li>archoran.utils.vpeautoplow</li>
+    <li>vanillaexpanded.vpeflowers</li>
+    <li>vanillaexpanded.vplantsemore</li>
+    <li>vanillaexpanded.vplantsemushrooms</li>
+    <li>vanillaexpanded.vplantsesucculents</li>
+    <li>vanillaquestsexpanded.ancients</li>
+    <li>vanillaquestsexpanded.cryptoforge</li>
+    <li>vanillaquestsexpanded.deadlife</li>
+    <li>vanillaquestsexpanded.dronefactory</li>
+    <li>vanillaquestsexpanded.generator</li>
+    <li>vanillaracesexpanded.android</li>
     <li>vanillaracesexpanded.archon</li>
     <li>vanillaracesexpanded.fungoid</li>
     <li>vanillaracesexpanded.genie</li>
@@ -41,8 +296,45 @@ Mods couverts :
     <li>vanillaracesexpanded.saurid</li>
     <li>vanillaracesexpanded.starjack</li>
     <li>vanillaracesexpanded.waster</li>
-    <li>vanillaexpanded.vgeneticse</li>
-    <li>vanillaexpanded.vmemese</li>
-    <li>vanillaquestsexpanded.ancients</li>
+    <li>vanillaexpanded.recycling</li>
+    <li>vanillaexpanded.skills</li>
+    <li>vanillaexpanded.vanillasocialinteractionsexpanded</li>
+    <li>vse.perrypersistent</li>
+    <li>vanillastorytellersexpanded.winstonwave</li>
+    <li>vanillaexpanded.temperature</li>
+    <li>vanillaexpanded.vtexe</li>
+    <li>vanillaexpanded.vanillatradingexpanded</li>
+    <li>vanillaexpanded.vanillatraitsexpanded</li>
+    <li>vanillaexpanded.vwe</li>
+    <li>vanillaexpanded.vwebf</li>
+    <li>vanillaexpanded.vwec</li>
+    <li>vanillaexpanded.vweft</li>
+    <li>vanillaexpanded.vweg</li>
+    <li>zal.heavyweaponsreloading</li>
+    <li>vanillaexpanded.vwehw</li>
+    <li>vanillaexpanded.vwel</li>
+    <li>vanillaexpanded.vwems</li>
+    <li>vanillaexpanded.vwenl</li>
+    <li>vanillaexpanded.vweq</li>
+    <li>vanillaexpanded.vwetb</li>
+    <li>kimo.vfef.rebalance</li>
+    <li>deruitertjes.vfefactory.vacstonepatch</li>
+    <li>zal.vfeieq</li>
+    <li>zal.craftableplasmaweapons</li>
+    <li>kimo.insectoids.buffs</li>
+    <li>cantaloupetheclown.vanillafurnitureexpandedpack</li>
+    <li>priestoffern.morewarcaskets</li>
+    <li>danzinagri.vfetribalsstartingcornerstones</li>
+    <li>sk.vfetribalsearch</li>
+    <li>mosi.vfec.doubletents</li>
+    <li>kim.vfed.deadlife.ied</li>
+    <li>cn.vge.qualitymoreeffective</li>
+    <li>ryan.voe.progressionminingpatch</li>
+    <li>gogatio.dronefactory.addon</li>
+    <li>scorpio.vqeancientscraftable</li>
+    <li>kimo.vqea.rebalance</li>
+    <li>rince.vreafaction.coolmodru</li>
+    <li>zorin.insectorpatch</li>
+    <li>stagz.vsierationaltraitdevelopment</li>
   </loadAfter>
 </ModMetaData>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Progression</packageId>
+  <name>Traductions françaises - Progression</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny. Principaux mods : Progression: Arsenal, Character Development, Progression: Furniture, Worldbuilder, ProgressionLESS: Arsenal…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Alfred Ancient - Progression Storytellers
+* Back For Vengeance
+* Better Architect Menu
+* Capture Expansion
+* Character Development
+* Chester Choose - Progression Storytellers
+* Dannie Double - Progression Storytellers
+* Decor into Styles
+* Discoveries
+* Floor Pipette Tool
+* Footsteps
+* Generally More Research
+* Immersive Opening
+* Loading Screen Repository
+* Mojave Mask - Progression Storytellers
+* No Wasted Education
+* Node Research
+* Pacing Manager
+* Peto Progression - Progression Storytellers
+* Progression: Agriculture
+* Progression: Ammunition
+* Progression: Arsenal
+* Progression: Attire
+* Progression: Bionics
+* Progression: Core
+* Progression: Drugs
+* Progression: Education
+* Progression: Factories
+* Progression: Furniture
+* Progression: Gravship
+* Progression: Hives
+* Progression: Hospitality
+* Progression: Kitchen
+* Progression: Production
+* Progression: Robotics
+* Progression: Scenarios
+* Progression: Storage
+* Progression: Storytellers
+* Progression: Therapy
+* Progression: Warrants
+* ProgressionLESS: Arsenal
+* ProgressionLESS: Attire
+* ProgressionLESS: Bionics
+* ProgressionLESS: Drugs
+* ProgressionLESS: Education
+* ProgressionLESS: Factories
+* ProgressionLESS: Furniture
+* ProgressionLESS: Gravship
+* ProgressionLESS: Hives
+* ProgressionLESS: Hospitality
+* ProgressionLESS: Kitchen
+* ProgressionLESS: Production
+* ProgressionLESS: Robotics
+* ProgressionLESS: Storage
+* ProgressionLESS: Temperature
+* Resource Delivery Helper
+* Restrict Undrawn Apparel
+* Romina Ready - Progression Storytellers
+* Storage Stats in Description
+* Text Tool
+* Trauma and Integrity
+* Triumphant Research
+* Victor Veto - Progression Storytellers
+* Worldbuilder</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>ferny.alfredancient</li>
+    <li>ferny.vengeance</li>
+    <li>ferny.betterarchitect</li>
+    <li>ferny.captureexpansion</li>
+    <li>ferny.characterdevelopment</li>
+    <li>ferny.chesterchoose</li>
+    <li>ferny.danniedouble</li>
+    <li>ferny.decorintostyles</li>
+    <li>ferny.discoveries</li>
+    <li>ferny.floorpipettetool</li>
+    <li>ferny.footsteps</li>
+    <li>ferny.generallymoreresearch</li>
+    <li>ferny.immersiveopening</li>
+    <li>ferny.loadingscreenrepository</li>
+    <li>ferny.mojavemask</li>
+    <li>clk.nowastededucation</li>
+    <li>ferny.noderesearch</li>
+    <li>ferny.pacingmanager</li>
+    <li>ferny.petoprogression</li>
+    <li>ferny.progressionagriculture</li>
+    <li>ferny.progressionammunition</li>
+    <li>ferny.progressionarsenal</li>
+    <li>ferny.progressionattire</li>
+    <li>ferny.progressionbionics</li>
+    <li>ferny.progressioncore</li>
+    <li>ferny.progressiondrugs</li>
+    <li>ferny.progressioneducation</li>
+    <li>ferny.progressionfactories</li>
+    <li>ferny.progressionfurniture</li>
+    <li>ferny.progressiongravship</li>
+    <li>ferny.progressionhives</li>
+    <li>ferny.progressionhospitality</li>
+    <li>ferny.progressionkitchen</li>
+    <li>ferny.progressionproduction</li>
+    <li>ferny.progressionrobotics2</li>
+    <li>ferny.progressionscenarios</li>
+    <li>ferny.progressionstorage</li>
+    <li>ferny.progressionstorytellers</li>
+    <li>ferny.progressiontherapy</li>
+    <li>ferny.progressionwarrants</li>
+    <li>cruesoe.progressionlessarsenal</li>
+    <li>cruesoe.progressionlessattire</li>
+    <li>cruesoe.progressionlessbionics</li>
+    <li>cruesoe.progressionlessdrugs</li>
+    <li>cruesoe.progressionlesseducation</li>
+    <li>cruesoe.progressionlessfactories</li>
+    <li>cruesoe.progressionlessfurniture</li>
+    <li>cruesoe.progressionlessgravship</li>
+    <li>cruesoe.progressionlesshives</li>
+    <li>cruesoe.progressionlesshospitality</li>
+    <li>cruesoe.progressionlesskitchen</li>
+    <li>cruesoe.progressionlessproduction</li>
+    <li>cruesoe.progressionlessrobotics</li>
+    <li>cruesoe.progressionlessstorage</li>
+    <li>cruesoe.progressionlesstemperature</li>
+    <li>ferny.resourcedeliveryhelper</li>
+    <li>ferny.restrictundrawnapparel</li>
+    <li>ferny.rominaready</li>
+    <li>ferny.storagestatsindescription</li>
+    <li>ferny.texttool</li>
+    <li>ferny.traumaandintegrity</li>
+    <li>ferny.triumphantresearch</li>
+    <li>ferny.victorveto</li>
+    <li>ferny.worldbuilder</li>
+  </loadAfter>
+</ModMetaData>

@@ -3,20 +3,62 @@
   <packageId>dibolic.FrenchModsPack.Alpha</packageId>
   <name>Traductions françaises - mods Alpha</name>
   <author>Dibolic</author>
-  <description>Traductions françaises d'Alpha Animals, Alpha Genes et Alpha Implants.
+  <description>Traductions françaises de la série Alpha de Sarg Bjornson. Principaux mods : Alpha Animals, Alpha Memes, Alpha Genes, Alpha Prefabs, Alpha Mechs…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * Alpha Animals
+* Alpha Armoury
+* Alpha Biomes
+* Alpha Books
+* Alpha Crafts
 * Alpha Genes
-* Alpha Implants</description>
+* Alpha Genes Integrated
+* Alpha Implants
+* Alpha Mechs
+* Alpha Memes
+* Alpha Mythology
+* Alpha Prefabs
+* Alpha Props - Parks and Gardens
+* Alpha Props - Ship Parts
+* Alpha Random
+* Alpha Skills
+* Alpha Vehicles - Age of Sail
+* Alpha Vehicles - Early Cars
+* Alpha Vehicles - Early Flight
+* Alpha Vehicles - Neolithic
+* Forsaken Faction For Alpha Genes
+* Mech Chip Downgrading
+* Simple Additions: Starfire Boss
+* VPE - Ravager Reimagined</description>
   <supportedVersions>
     <li>1.6</li>
   </supportedVersions>
   <loadAfter>
     <li>sarg.alphaanimals</li>
+    <li>sarg.alphaarmoury</li>
+    <li>sarg.alphabiomes</li>
+    <li>sarg.alphabooks</li>
+    <li>sarg.alphacrafts</li>
     <li>sarg.alphagenes</li>
+    <li>kupa.alphagenesintegrated</li>
     <li>sarg.alphaimplants</li>
+    <li>sarg.alphamechs</li>
+    <li>sarg.alphamemes</li>
+    <li>sarg.magicalmenagerie</li>
+    <li>sarg.alphaprefabs</li>
+    <li>sarg.alphapropsparks</li>
+    <li>sarg.alphapropsships</li>
+    <li>sarg.alpharandom</li>
+    <li>sarg.alphaskills</li>
+    <li>sarg.alphavehiclesageofsail</li>
+    <li>sarg.alphavehiclesearlycars</li>
+    <li>sarg.alphavehiclesearlyflight</li>
+    <li>sarg.alphavehiclesneolithic</li>
+    <li>matsay.forsakenfaction</li>
+    <li>aury.chipdowngrading</li>
+    <li>smxrez.sastarfireboss</li>
+    <li>danzinagri.vpe.ravagerreimagined</li>
   </loadAfter>
 </ModMetaData>

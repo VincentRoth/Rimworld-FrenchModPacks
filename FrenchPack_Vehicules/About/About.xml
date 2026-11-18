@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Vehicules</packageId>
+  <name>Traductions françaises - véhicules</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, RimThunder et d'autres mods de véhicules. Principaux mods : Vanilla Vehicles Expanded, Vehicle Framework, VVE - Secondary Weapons, Vanilla Vehicles Expanded - Tier 3, RimThunder - Core…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* Automatic Parking
+* Better Cargo Interface for Vehicle Framework
+* Engine Industries
+* Engine Industries for VVE
+* Extra Vehicle Patterns
+* Get in the van! - Vehicle Framework patch
+* RimThunder - Core
+* RimThunder - Flying Chariot
+* RimThunder - Mobile Infantry
+* Titan Vehicles (Continued)
+* Titan Vehicles Upgrades
+* Vanilla outposts expanded store vehicles in outposts
+* Vanilla Vehicles Expanded
+* Vanilla Vehicles Expanded - Tier 3
+* Vanilla Vehicles Expanded - Upgrades
+* Vehicle Framework
+* Vehicle Framework - Local Flight Systems
+* VVE - Secondary Weapons
+* VVE Raid
+* VVE: Tier 3 Upgrades</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>rabiosus.vfautoparking</li>
+    <li>jaeger972.bettervehicleframework</li>
+    <li>aoba.motorization.engine</li>
+    <li>battyvanthe.eivvepatch</li>
+    <li>atomicrobot.extravehiclepatterns</li>
+    <li>edelweisspirate.alliesvfpatch</li>
+    <li>rimthunder.core</li>
+    <li>rimthunderteams.rimthunder.flyingchariot</li>
+    <li>aoba.rimthunder.mobileinfantry</li>
+    <li>zal.spacervehicleshal</li>
+    <li>roundtwo.yepanotherupgrademod.sotiredofthisshit</li>
+    <li>zoorackzoos.outpostsvehiclestoragemod</li>
+    <li>oskarpotocki.vanillavehiclesexpanded</li>
+    <li>oskarpotocki.vanillavehiclesexpandedtier3</li>
+    <li>oskarpotocki.vanillavehiclesexpandedupgrades</li>
+    <li>smashphil.vehicleframework</li>
+    <li>nuanki.localflight</li>
+    <li>tgbm.vve.secondary.weapons</li>
+    <li>tlupatac.vveraid</li>
+    <li>idontevenreally.wannadothis.anymore</li>
+  </loadAfter>
+</ModMetaData>
