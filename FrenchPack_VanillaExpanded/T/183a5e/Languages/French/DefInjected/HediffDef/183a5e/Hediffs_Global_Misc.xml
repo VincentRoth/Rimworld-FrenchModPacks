@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <VFEIEQ_TempDown.stages.initial-0.label>initial</VFEIEQ_TempDown.stages.initial-0.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <VFEIEQ_TempDown.stages.initial-1.label>initial</VFEIEQ_TempDown.stages.initial-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <VFEIEQ_TempDown.stages.minor.label>mineur</VFEIEQ_TempDown.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <VFEIEQ_TempDown.stages.moderate.label>modéré</VFEIEQ_TempDown.stages.moderate.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <VFEIEQ_TempDown.stages.serious.label>grave</VFEIEQ_TempDown.stages.serious.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <VFEIEQ_TempDown.stages.extreme.label>extrême</VFEIEQ_TempDown.stages.extreme.label>
+
+</LanguageData>

@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: regenerating -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_AntimicrobialPeptides.labelShortAdj>régénérant</VRE_AntimicrobialPeptides.labelShortAdj>
+
+  <!-- EN: regen -->
+  <VRE_AntimicrobialPeptides.symbolPack.prefixSymbols.0.symbol>régén</VRE_AntimicrobialPeptides.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: fly -->
+  <VRE_InsectWings.symbolPack.prefixSymbols.0.symbol>vol</VRE_InsectWings.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: jump -->
+  <VRE_InsectWings.symbolPack.prefixSymbols.1.symbol>saut</VRE_InsectWings.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: jumper -->
+  <VRE_InsectWings.symbolPack.suffixSymbols.1.symbol>sauteur</VRE_InsectWings.symbolPack.suffixSymbols.1.symbol>
+
+  <!-- EN: fly -->
+  <VRE_InsectWings.symbolPack.suffixSymbols.3.symbol>vol</VRE_InsectWings.symbolPack.suffixSymbols.3.symbol>
+
+  <!-- EN: mandible -->
+  <VRE_InsectMandibles.symbolPack.suffixSymbols.1.symbol>mandibule</VRE_InsectMandibles.symbolPack.suffixSymbols.1.symbol>
+
+  <!-- EN: horn -->
+  <VRE_MegaspiderHorns.symbolPack.suffixSymbols.1.symbol>corne</VRE_MegaspiderHorns.symbolPack.suffixSymbols.1.symbol>
+
+  <!-- EN: immune -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VRE_CuticleShell.labelShortAdj>immun</VRE_CuticleShell.labelShortAdj>
+
+  <!-- EN: horn -->
+  <VRE_SpelopedeHorn.symbolPack.prefixSymbols.1.symbol>corne</VRE_SpelopedeHorn.symbolPack.prefixSymbols.1.symbol>
+
+</LanguageData>

@@ -1,0 +1,388 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: left lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Theropod.corePart.parts.left_lung.customLabel>poumon gauche</VGE_Theropod.corePart.parts.left_lung.customLabel>
+
+  <!-- EN: right lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Theropod.corePart.parts.right_lung.customLabel>poumon droit</VGE_Theropod.corePart.parts.right_lung.customLabel>
+
+  <!-- EN: left kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Theropod.corePart.parts.left_kidney.customLabel>rein gauche</VGE_Theropod.corePart.parts.left_kidney.customLabel>
+
+  <!-- EN: right kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Theropod.corePart.parts.right_kidney.customLabel>rein droit</VGE_Theropod.corePart.parts.right_kidney.customLabel>
+
+  <!-- EN: left eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Theropod.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</VGE_Theropod.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+
+  <!-- EN: right eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Theropod.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</VGE_Theropod.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Theropod.corePart.parts.left_leg.customLabel>jambe gauche</VGE_Theropod.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VGE_Theropod.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</VGE_Theropod.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Theropod.corePart.parts.right_leg.customLabel>jambe droite</VGE_Theropod.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VGE_Theropod.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</VGE_Theropod.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: left lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.left_lung.customLabel>poumon gauche</VGE_TheropodWithClaws.corePart.parts.left_lung.customLabel>
+
+  <!-- EN: right lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.right_lung.customLabel>poumon droit</VGE_TheropodWithClaws.corePart.parts.right_lung.customLabel>
+
+  <!-- EN: left kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.left_kidney.customLabel>rein gauche</VGE_TheropodWithClaws.corePart.parts.left_kidney.customLabel>
+
+  <!-- EN: right kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.right_kidney.customLabel>rein droit</VGE_TheropodWithClaws.corePart.parts.right_kidney.customLabel>
+
+  <!-- EN: left eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</VGE_TheropodWithClaws.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+
+  <!-- EN: right eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</VGE_TheropodWithClaws.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.left_leg.customLabel>jambe gauche</VGE_TheropodWithClaws.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</VGE_TheropodWithClaws.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.right_leg.customLabel>jambe droite</VGE_TheropodWithClaws.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: left lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_BipedalOther.corePart.parts.left_lung.customLabel>poumon gauche</VGE_BipedalOther.corePart.parts.left_lung.customLabel>
+
+  <!-- EN: right lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_BipedalOther.corePart.parts.right_lung.customLabel>poumon droit</VGE_BipedalOther.corePart.parts.right_lung.customLabel>
+
+  <!-- EN: left kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_BipedalOther.corePart.parts.left_kidney.customLabel>rein gauche</VGE_BipedalOther.corePart.parts.left_kidney.customLabel>
+
+  <!-- EN: right kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_BipedalOther.corePart.parts.right_kidney.customLabel>rein droit</VGE_BipedalOther.corePart.parts.right_kidney.customLabel>
+
+  <!-- EN: left eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_BipedalOther.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</VGE_BipedalOther.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+
+  <!-- EN: right eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_BipedalOther.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</VGE_BipedalOther.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+
+  <!-- EN: left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_BipedalOther.corePart.parts.left_leg.customLabel>jambe gauche</VGE_BipedalOther.corePart.parts.left_leg.customLabel>
+
+  <!-- EN: left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VGE_BipedalOther.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</VGE_BipedalOther.corePart.parts.left_leg.parts.left_foot.customLabel>
+
+  <!-- EN: right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_BipedalOther.corePart.parts.right_leg.customLabel>jambe droite</VGE_BipedalOther.corePart.parts.right_leg.customLabel>
+
+  <!-- EN: right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <VGE_BipedalOther.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</VGE_BipedalOther.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: left shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_BipedalOther.corePart.parts.left_shoulder.customLabel>épaule gauche</VGE_BipedalOther.corePart.parts.left_shoulder.customLabel>
+
+  <!-- EN: left arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_BipedalOther.corePart.parts.left_shoulder.parts.left_arm.customLabel>bras gauche</VGE_BipedalOther.corePart.parts.left_shoulder.parts.left_arm.customLabel>
+
+  <!-- EN: right shoulder -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_BipedalOther.corePart.parts.right_shoulder.customLabel>épaule droite</VGE_BipedalOther.corePart.parts.right_shoulder.customLabel>
+
+  <!-- EN: right arm -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_BipedalOther.corePart.parts.right_shoulder.parts.right_arm.customLabel>bras droit</VGE_BipedalOther.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: left lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Sauropod.corePart.parts.left_lung.customLabel>poumon gauche</VGE_Sauropod.corePart.parts.left_lung.customLabel>
+
+  <!-- EN: right lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Sauropod.corePart.parts.right_lung.customLabel>poumon droit</VGE_Sauropod.corePart.parts.right_lung.customLabel>
+
+  <!-- EN: left kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Sauropod.corePart.parts.left_kidney.customLabel>rein gauche</VGE_Sauropod.corePart.parts.left_kidney.customLabel>
+
+  <!-- EN: right kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Sauropod.corePart.parts.right_kidney.customLabel>rein droit</VGE_Sauropod.corePart.parts.right_kidney.customLabel>
+
+  <!-- EN: left eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Sauropod.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</VGE_Sauropod.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+
+  <!-- EN: right eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Sauropod.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</VGE_Sauropod.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Sauropod.corePart.parts.front_left_leg.customLabel>patte avant gauche</VGE_Sauropod.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Sauropod.corePart.parts.front_right_leg.customLabel>patte avant droite</VGE_Sauropod.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: rear left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Sauropod.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</VGE_Sauropod.corePart.parts.rear_left_leg.customLabel>
+
+  <!-- EN: rear right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Sauropod.corePart.parts.rear_right_leg.customLabel>patte arrière droite</VGE_Sauropod.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: left lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.left_lung.customLabel>poumon gauche</VGE_Ceratopsid.corePart.parts.left_lung.customLabel>
+
+  <!-- EN: right lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.right_lung.customLabel>poumon droit</VGE_Ceratopsid.corePart.parts.right_lung.customLabel>
+
+  <!-- EN: left kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.left_kidney.customLabel>rein gauche</VGE_Ceratopsid.corePart.parts.left_kidney.customLabel>
+
+  <!-- EN: right kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.right_kidney.customLabel>rein droit</VGE_Ceratopsid.corePart.parts.right_kidney.customLabel>
+
+  <!-- EN: left eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+
+  <!-- EN: right eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.front_left_leg.customLabel>patte avant gauche</VGE_Ceratopsid.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.front_right_leg.customLabel>patte avant droite</VGE_Ceratopsid.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: rear left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</VGE_Ceratopsid.corePart.parts.rear_left_leg.customLabel>
+
+  <!-- EN: rear right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.rear_right_leg.customLabel>patte arrière droite</VGE_Ceratopsid.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: left lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.left_lung.customLabel>poumon gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.left_lung.customLabel>
+
+  <!-- EN: right lung -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.right_lung.customLabel>poumon droit</VGE_ThyreophoraeWithSpikes.corePart.parts.right_lung.customLabel>
+
+  <!-- EN: left kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.left_kidney.customLabel>rein gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.left_kidney.customLabel>
+
+  <!-- EN: right kidney -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.right_kidney.customLabel>rein droit</VGE_ThyreophoraeWithSpikes.corePart.parts.right_kidney.customLabel>
+
+  <!-- EN: left eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>œil gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.Neck.parts.Head.parts.left_eye.customLabel>
+
+  <!-- EN: right eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</VGE_ThyreophoraeWithSpikes.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
+
+  <!-- EN: front left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.front_left_leg.customLabel>patte avant gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.front_right_leg.customLabel>patte avant droite</VGE_ThyreophoraeWithSpikes.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: rear left leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.rear_left_leg.customLabel>
+
+  <!-- EN: rear right leg -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.rear_right_leg.customLabel>patte arrière droite</VGE_ThyreophoraeWithSpikes.corePart.parts.rear_right_leg.customLabel>
+
+</LanguageData>

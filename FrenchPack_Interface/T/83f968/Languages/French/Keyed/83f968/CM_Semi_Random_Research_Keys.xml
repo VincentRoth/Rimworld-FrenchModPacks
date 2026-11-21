@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Never -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_None_Label>Jamais</CM_Semi_Random_Research_Setting_Manual_Reroll_None_Label>
+
+  <!-- EN: Always -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Label>Toujours</CM_Semi_Random_Research_Setting_Manual_Reroll_Always_Label>
+
+  <!-- EN: Always -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Label>Toujours</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Always_Label>
+
+  <!-- EN: Never -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>Jamais</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>
+
+  <!-- EN: General -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <CM_Semi_Random_Research_Setting_Section_General>Général</CM_Semi_Random_Research_Setting_Section_General>
+
+  <!-- EN: Auto -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <CM_Semi_Random_Research_AutoToggleLabel>Auto</CM_Semi_Random_Research_AutoToggleLabel>
+
+</LanguageData>

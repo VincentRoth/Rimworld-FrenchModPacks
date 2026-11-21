@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: painless -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AG_Painless.label>indolore</AG_Painless.label>
+
+  <!-- EN: painless -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AG_Painless.labelShortAdj>indolore</AG_Painless.labelShortAdj>
+
+  <!-- EN: dull -->
+  <AG_Painless.symbolPack.prefixSymbols.0.symbol>terne</AG_Painless.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: painless -->
+  <AG_Painless.symbolPack.prefixSymbols.1.symbol>indolore</AG_Painless.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: tough -->
+  <AG_Painless.symbolPack.prefixSymbols.2.symbol>robuste</AG_Painless.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: brittle -->
+  <AG_BrittleBones.symbolPack.prefixSymbols.0.symbol>fragile</AG_BrittleBones.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: weak -->
+  <AG_BrittleBones.symbolPack.prefixSymbols.2.symbol>faible</AG_BrittleBones.symbolPack.prefixSymbols.2.symbol>
+
+</LanguageData>

@@ -5,7 +5,8 @@
 .DESCRIPTION
     One family per value of the "famille" column. A mod is listed when its status says it has to be
     translated (à traduire, FR embarqué incomplet / à mesurer), or when it is already listed in the
-    current Families.json and still in the inventory (so existing work is never dropped).
+    current Families.json (so existing work is never dropped). A listed mod that is no longer in the
+    inventory (uninstalled, or deactivated outside a covered series) keeps its current family.
     Family titles and summaries come from the $meta table below; a family missing from it gets a
     generic title. Mods are sorted by name. Only writes Families.json and Descriptions.fr.json.
 
@@ -69,7 +70,17 @@ $meta = [ordered]@{
 $rows = Import-Csv (Join-Path $PSScriptRoot 'Inventaire_mods.csv') -Delimiter ';' -Encoding UTF8
 $old = Get-Content $famFile -Raw -Encoding UTF8 | ConvertFrom-Json
 $listed = @{}; foreach ($f in $old) { foreach ($m in $f.mods) { $listed[$m.packageId.ToLowerInvariant()] = $true } }
-$keep = $rows | Where-Object { $_.statut -match '(^|: )(à traduire|FR embarqué incomplet|FR embarqué : couverture)' -or $listed[$_.packageId] }
+$keep = @($rows | Where-Object { $_.statut -match '(^|: )(à traduire|FR embarqué incomplet|FR embarqué : couverture)' -or $listed[$_.packageId] })
+# Mods listed in Families.json but gone from the inventory (uninstalled, or deactivated outside a covered
+# series) stay in their current family: the pack is published and other players may still use them.
+$inInv = @{}; foreach ($r in $rows) { $inInv[$r.packageId] = $true }
+$gone = foreach ($f in $old) {
+    foreach ($m in $f.mods) {
+        $id = $m.packageId.ToLowerInvariant()
+        if (-not $inInv[$id]) { [pscustomobject]@{ packageId = $id; nom = $m.name; famille = $f.folder -replace '^FrenchPack_', ''; entrees = '0' } }
+    }
+}
+if ($gone) { "Hors inventaire, gardés dans leur famille : $(@($gone).Count) ($((@($gone) | ForEach-Object nom) -join ', '))"; $keep += @($gone) }
 
 $groups = @{}; foreach ($g in $keep | Group-Object famille) { $groups[$g.Name] = $g.Group }
 $order = @($meta.Keys | Where-Object { $groups.ContainsKey($_) }) + @($groups.Keys | Where-Object { -not $meta.Contains($_) } | Sort-Object)

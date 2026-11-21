@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A large metallic pillar that emanates a putrid psychic energy. The pillar hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WarpedObelisk_CosmicObelisk.description>Un grand pilier métallique qui dégage une énergie psychique fétide. Le pilier bourdonne de manière sinistre et son activité semble augmenter. On ignore ce qui se produira lorsqu'il atteindra sa pleine capacité.\n\nVous pouvez envoyer des colons supprimer l'obélisque pour l'empêcher de s'activer. Vous pouvez aussi le désigner pour étude afin d'essayer d'en comprendre le but et peut-être d'en tirer parti.\n\nVous pouvez attaquer l'obélisque pour le détruire, mais cela risque de déclencher des phénomènes contre nature et dangereux.</WarpedObelisk_CosmicObelisk.description>
+
+  <!-- EN: Obelisk study progress -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk.comps.CompStudyUnlocks.studyNotes.0.label>progression de l'étude de l'obélisque</WarpedObelisk_CosmicObelisk.comps.CompStudyUnlocks.studyNotes.0.label>
+
+  <!-- EN: Obelisk study progress -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk.comps.CompStudyUnlocks.studyNotes.1.label>progression de l'étude de l'obélisque</WarpedObelisk_CosmicObelisk.comps.CompStudyUnlocks.studyNotes.1.label>
+
+  <!-- EN: Obelisk study complete -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk.comps.CompStudyUnlocks.studyNotes.2.label>étude de l'obélisque terminée</WarpedObelisk_CosmicObelisk.comps.CompStudyUnlocks.studyNotes.2.label>
+
+  <!-- EN: Activate... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.activateLabelString>Activer...</WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.activateLabelString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.guiLabelString>Choisir qui doit le faire</WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.guiLabelString>
+
+  <!-- EN: Activate obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.jobString>Activer l'obélisque</WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.jobString>
+
+  <!-- EN: activating obelisk -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.activatingStringPending>active l'obélisque</WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.activatingStringPending>
+
+  <!-- EN: activating obelisk: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.activatingString>active l'obélisque : {1} s</WarpedObelisk_CosmicObelisk.comps.CompObelisk_CosmicPortal.activatingString>
+
+</LanguageData>

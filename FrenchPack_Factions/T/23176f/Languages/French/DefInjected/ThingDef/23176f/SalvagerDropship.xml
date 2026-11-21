@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} is ready to launch again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0} -->
+  <BTG_SalvagerDropship.comps.CompLaunchable.cooldownEndedMessage>{0} est de nouveau prêt à décoller.</BTG_SalvagerDropship.comps.CompLaunchable.cooldownEndedMessage>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BTG_SalvagerDropship.comps.CompRefuelable.fuelLabel>Carburant</BTG_SalvagerDropship.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BTG_SalvagerDropship.comps.CompRefuelable.fuelGizmoLabel>Carburant</BTG_SalvagerDropship.comps.CompRefuelable.fuelGizmoLabel>
+
+</LanguageData>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: scrapper -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Scrapper.label>ferrailleur</VFEP_Scrapper.label>
+
+  <!-- EN: scrapper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Scrapper.labelPlural>ferrailleurs</VFEP_Scrapper.labelPlural>
+
+  <!-- EN: scrapper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Scrapper.labelMale>ferrailleur</VFEP_Scrapper.labelMale>
+
+  <!-- EN: scrapper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Scrapper.labelMalePlural>ferrailleurs</VFEP_Scrapper.labelMalePlural>
+
+  <!-- EN: scrapper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Scrapper.labelFemale>ferrailleuse</VFEP_Scrapper.labelFemale>
+
+  <!-- EN: scrapper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Scrapper.labelFemalePlural>ferrailleuses</VFEP_Scrapper.labelFemalePlural>
+
+</LanguageData>

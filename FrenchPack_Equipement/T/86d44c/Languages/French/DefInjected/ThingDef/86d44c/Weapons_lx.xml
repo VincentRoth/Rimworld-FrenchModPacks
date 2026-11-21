@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <LXS58Pistol_cy.tools.stock.label>crosse</LXS58Pistol_cy.tools.stock.label>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <LXC9SMG_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</LXC9SMG_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <LXC9SMG_cy.tools.stock.label>crosse</LXC9SMG_cy.tools.stock.label>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <LXB55Carbine_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</LXB55Carbine_cy.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <LXB55Carbine_cy.tools.stock.label>crosse</LXB55Carbine_cy.tools.stock.label>
+
+</LanguageData>

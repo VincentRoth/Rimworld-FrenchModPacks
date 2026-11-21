@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bronze -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <RF_Bronze.label>bronze</RF_Bronze.label>
+
+  <!-- EN: bronze -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <RF_Bronze.stuffProps.stuffAdjective>bronze</RF_Bronze.stuffProps.stuffAdjective>
+
+</LanguageData>

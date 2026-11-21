@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <BadHygiene.stages.moderate.label>modéré</BadHygiene.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <BadHygiene.stages.severe.label>sévère</BadHygiene.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <BadHygiene.stages.extreme.label>extrême</BadHygiene.stages.extreme.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <Diarrhea.stages.major.label>majeur</Diarrhea.stages.major.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Diarrhea.stages.initial.label>initial</Diarrhea.stages.initial.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <Dysentery.stages.minor.label>mineur</Dysentery.stages.minor.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <Dysentery.stages.major.label>majeur</Dysentery.stages.major.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <Dysentery.stages.extreme.label>extrême</Dysentery.stages.extreme.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <Cholera.stages.minor.label>mineur</Cholera.stages.minor.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <Cholera.stages.major.label>majeur</Cholera.stages.major.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <Cholera.stages.extreme-0.label>extrême</Cholera.stages.extreme-0.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <Cholera.stages.extreme-1.label>extrême</Cholera.stages.extreme-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <DBHDehydration.stages.minor.label>mineur</DBHDehydration.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <DBHDehydration.stages.moderate.label>modéré</DBHDehydration.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <DBHDehydration.stages.severe.label>sévère</DBHDehydration.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <DBHDehydration.stages.extreme.label>extrême</DBHDehydration.stages.extreme.label>
+
+</LanguageData>

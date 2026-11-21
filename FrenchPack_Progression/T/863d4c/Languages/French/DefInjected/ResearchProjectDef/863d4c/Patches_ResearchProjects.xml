@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cyberlink -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 9) max=26 -->
+  <USH_BasicCybertech.label>cyberlien</USH_BasicCybertech.label>
+  <!-- EN: Manufacture a bionic implant that provides access to cyberspace. implants allow installation of other implants and enable hackers to interact with cyber entities more efficiently. Although it offers many benefits, it can also trigger specialized security-system responses that are normally ineffective against disconnected hackers. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <USH_BasicCybertech.description>Vous permet de fabriquer un implant bionique qui donne accès au cyberespace. Il permet d'installer d'autres implants et aide les pirates à interagir plus efficacement avec les cyberentités. Malgré ses nombreux avantages, il peut aussi déclencher des réponses spécialisées des systèmes de sécurité, d'ordinaire inefficaces contre les pirates non connectés.</USH_BasicCybertech.description>
+  <!-- EN: exec data case -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <USH_ExecData.label>boîtier de données exec</USH_ExecData.label>
+  <!-- EN: Manufacture an implant that links exec data to the cyberlink with nanoconnectors, allowing the usage and training of execs.\n\nExecs are trained during hacking. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <USH_ExecData.description>Vous permet de fabriquer un implant qui relie les données exec au cyberlien par des nanoconnecteurs, ce qui permet d'utiliser et d'entraîner des execs.\n\nLes execs s'entraînent pendant le piratage.</USH_ExecData.description></LanguageData>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AG_MineralCraving.stages.minor.label>mineur</AG_MineralCraving.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AG_MineralCraving.stages.moderate.label>modéré</AG_MineralCraving.stages.moderate.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AG_MineralCraving.stages.major.label>majeur</AG_MineralCraving.stages.major.label>
+
+</LanguageData>

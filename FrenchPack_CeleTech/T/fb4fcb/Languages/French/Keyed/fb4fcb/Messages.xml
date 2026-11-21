@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <StatShootNum_Desc>{0}</StatShootNum_Desc>
+
+  <!-- EN: Custom -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <TOT_Camo_Custom>Personnalisée</TOT_Camo_Custom>
+
+  <!-- EN: None -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_Camo_None>Aucune</TOT_Camo_None>
+
+  <!-- EN: Load -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_Camo_Load>Charger</TOT_Camo_Load>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_Camo_Cancel>Annuler</TOT_Camo_Cancel>
+
+  <!-- EN: Weapon -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <WeaponModificationBench_DefaultWeaponLabel>Arme</WeaponModificationBench_DefaultWeaponLabel>
+
+  <!-- EN: Escort -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <TOT_ModeGuard>Escorte</TOT_ModeGuard>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_FunnelSlot_ChooseOption>{0}</TOT_FunnelSlot_ChooseOption>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_DamageDeductionRange_Value>{0}</TOT_SW_Stat_DamageDeductionRange_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_MinDamageMultiplier_Value>{0}</TOT_SW_Stat_MinDamageMultiplier_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_MinPenetrationMultiplier_Value>{0}</TOT_SW_Stat_MinPenetrationMultiplier_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_BulletCanCrit_Value>{0}</TOT_SW_Stat_BulletCanCrit_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_CritSkillThreshold_Value>{0}</TOT_SW_Stat_CritSkillThreshold_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_CritBaseChance_Value>{0}</TOT_SW_Stat_CritBaseChance_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_CritMaxBonus_Value>{0}</TOT_SW_Stat_CritMaxBonus_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_HitWeightIntellectual_Value>{0}</TOT_SW_Stat_HitWeightIntellectual_Value>
+
+  <!-- EN: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <TOT_SW_Stat_HitWeightShooting_Value>{0}</TOT_SW_Stat_HitWeightShooting_Value>
+
+  <!-- EN: free -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
+  <TurretUpgrade_Cost_Free>libre</TurretUpgrade_Cost_Free>
+
+  <!-- EN: Single -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <CMC_MortarAmmo_FireMode_Single>Coup par coup</CMC_MortarAmmo_FireMode_Single>
+
+  <!-- EN: Fuel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CMC_Refuelable_Fuel>Carburant</CMC_Refuelable_Fuel>
+
+  <!-- EN: empty -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <CMC_WS_Empty>vide</CMC_WS_Empty>
+
+</LanguageData>

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: claw -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AA_MechanicalClaw.label>griffe</AA_MechanicalClaw.label>
+
+  <!-- EN: chassis -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_TankPlateFirst.labelShort>châssis</AA_TankPlateFirst.labelShort>
+
+  <!-- EN: chassis -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_TankPlateSecond.labelShort>châssis</AA_TankPlateSecond.labelShort>
+
+  <!-- EN: chassis -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_TankPlateThird.labelShort>châssis</AA_TankPlateThird.labelShort>
+
+  <!-- EN: chassis -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_TankPlateFourth.labelShort>châssis</AA_TankPlateFourth.labelShort>
+
+  <!-- EN: chassis -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_TankPlateFifth.labelShort>châssis</AA_TankPlateFifth.labelShort>
+
+  <!-- EN: chassis -->
+  <!-- Contexte: BodyPartDef : nom court de partie du corps -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_TankPlateSixth.labelShort>châssis</AA_TankPlateSixth.labelShort>
+
+</LanguageData>

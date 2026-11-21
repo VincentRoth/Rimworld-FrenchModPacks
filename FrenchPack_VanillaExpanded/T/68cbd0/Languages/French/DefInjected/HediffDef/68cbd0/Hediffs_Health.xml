@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_GeneInfection.stages.minor.label>mineur</VRE_GeneInfection.stages.minor.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_GeneInfection.stages.major.label>majeur</VRE_GeneInfection.stages.major.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VRE_GeneInfection.stages.extreme-0.label>extrême</VRE_GeneInfection.stages.extreme-0.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VRE_GeneInfection.stages.extreme-1.label>extrême</VRE_GeneInfection.stages.extreme-1.label>
+
+</LanguageData>

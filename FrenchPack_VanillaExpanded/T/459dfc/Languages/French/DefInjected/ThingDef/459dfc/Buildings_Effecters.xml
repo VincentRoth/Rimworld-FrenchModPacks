@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: drill -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <VFEPD_DrillEffect.label>foreuse</VFEPD_DrillEffect.label>
+
+  <!-- EN: repair -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <VFEPD_RepairEffect.label>réparer</VFEPD_RepairEffect.label>
+
+</LanguageData>

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dirt -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <VEE_VolcanicSoilRich.tools.dirt.label>terre</VEE_VolcanicSoilRich.tools.dirt.label>
+
+  <!-- EN: dirt -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <VEE_FertileRiverbank.tools.dirt.label>terre</VEE_FertileRiverbank.tools.dirt.label>
+
+  <!-- EN: dirt -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <VEE_AnimaSoil.tools.dirt.label>terre</VEE_AnimaSoil.tools.dirt.label>
+
+  <!-- EN: dirt -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <VEE_AnimaSoilRich.tools.dirt.label>terre</VEE_AnimaSoilRich.tools.dirt.label>
+
+  <!-- EN: basalt -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <VEE_Basalt.label>basalte</VEE_Basalt.label>
+
+</LanguageData>

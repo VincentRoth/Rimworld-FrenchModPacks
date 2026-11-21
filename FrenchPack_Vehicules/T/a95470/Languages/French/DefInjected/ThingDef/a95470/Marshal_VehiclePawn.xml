@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: driver -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Marshal.properties.roles.0.label>conducteur</VVE_Marshal.properties.roles.0.label>
+
+  <!-- EN: gunner -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Marshal.properties.roles.1.label>tireur</VVE_Marshal.properties.roles.1.label>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VVE_Marshal.comps.CompReloadableWithVerbs.cooldownGerund>en recharge</VVE_Marshal.comps.CompReloadableWithVerbs.cooldownGerund>
+
+</LanguageData>

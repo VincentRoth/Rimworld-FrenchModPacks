@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: coward -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.pigskin) : à relire -->
+  <VTE_Coward.degreeDatas.coward.label>lâche</VTE_Coward.degreeDatas.coward.label>
+
+  <!-- EN: brave -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.pigskin) : à relire -->
+  <VTE_Brave.degreeDatas.brave.label>courageux</VTE_Brave.degreeDatas.brave.label>
+
+</LanguageData>

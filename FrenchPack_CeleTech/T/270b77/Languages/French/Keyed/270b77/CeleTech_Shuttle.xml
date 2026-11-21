@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Launch -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_UI_Launch>Décoller</CT_Shuttle_UI_Launch>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <CT_Shuttle_Main_Remove>Retirer</CT_Shuttle_Main_Remove>
+
+  <!-- EN: Module -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Main_Module>Module</CT_Shuttle_Main_Module>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Main_Cancel>Annuler</CT_Shuttle_Main_Cancel>
+
+  <!-- EN: Module -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Medical_ModuleStatus>Module</CT_Shuttle_Medical_ModuleStatus>
+
+  <!-- EN: Doctor -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_Medical_Doctor>Docteur</CT_Shuttle_Medical_Doctor>
+
+  <!-- EN: Pending -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Medical_AdmissionMode_Pending>En attente</CT_Shuttle_Medical_AdmissionMode_Pending>
+
+  <!-- EN: Pending -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Medical_Metric_Pending>En attente</CT_Shuttle_Medical_Metric_Pending>
+
+  <!-- EN: Colonist -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <CT_Shuttle_Crew_Colonist>colon</CT_Shuttle_Crew_Colonist>
+
+  <!-- EN: none -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_ShieldInterceptNone>aucun</CT_Shuttle_ShieldInterceptNone>
+
+  <!-- EN: active -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <CT_Shuttle_ShieldStatusActive>actif</CT_Shuttle_ShieldStatusActive>
+
+  <!-- EN: none -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_WeaponForcedTargetNone>aucun</CT_Shuttle_WeaponForcedTargetNone>
+
+  <!-- EN: Rocket -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <CT_Shuttle_WeaponRole_Rocket>Roquette</CT_Shuttle_WeaponRole_Rocket>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <CT_Shuttle_UI_RemoveModule>Retirer</CT_Shuttle_UI_RemoveModule>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_UI_ModuleReplace_Cancel>Annuler</CT_Shuttle_UI_ModuleReplace_Cancel>
+
+  <!-- EN: active -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <CT_Shuttle_UI_RefrigeratedCargoActiveShort>actif</CT_Shuttle_UI_RefrigeratedCargoActiveShort>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_UI_Cancel>Annuler</CT_Shuttle_UI_Cancel>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_ModuleRemoval_Cancel>Annuler</CT_Shuttle_ModuleRemoval_Cancel>
+
+  <!-- EN: unknown -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->
+  <CT_Shuttle_Command_ExternalRuntimeOwnerUnknown>inconnu</CT_Shuttle_Command_ExternalRuntimeOwnerUnknown>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <CT_Shuttle_Cargo_RemoveCount>Retirer</CT_Shuttle_Cargo_RemoveCount>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Cargo_CancelPartial>Annuler</CT_Shuttle_Cargo_CancelPartial>
+
+  <!-- EN: Launch -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_QuickAction_Launch>Décoller</CT_Shuttle_QuickAction_Launch>
+
+  <!-- EN: Pending -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_UI_Status_Pending>En attente</CT_Shuttle_UI_Status_Pending>
+
+  <!-- EN: Save -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_Save>Enregistrer</CT_Shuttle_HabitatJoyConfig_Save>
+
+  <!-- EN: Cancel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_Cancel>Annuler</CT_Shuttle_HabitatJoyConfig_Cancel>
+
+  <!-- EN: none -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_None>aucun</CT_Shuttle_HabitatJoyConfig_None>
+
+  <!-- EN: Clean -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_Clean>Propre</CT_Shuttle_HabitatJoyConfig_Clean>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_Reset>Réinitialiser</CT_Shuttle_HabitatJoyConfig_Reset>
+
+  <!-- EN: Module -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_Module>Module</CT_Shuttle_HabitatJoyConfig_Module>
+
+  <!-- EN: Select -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <CT_Shuttle_MedicalSurgery_Select>Sélectionner</CT_Shuttle_MedicalSurgery_Select>
+
+  <!-- EN: active -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <CT_Shuttle_MedicalBay_StatusActive>actif</CT_Shuttle_MedicalBay_StatusActive>
+
+  <!-- EN: Weapon -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Type_Segment_Weapon>Arme</CT_Shuttle_Type_Segment_Weapon>
+
+  <!-- EN: Battery -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_Type_Module_Battery>batterie</CT_Shuttle_Type_Module_Battery>
+
+  <!-- EN: Weapon -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Type_Module_Weapon>Arme</CT_Shuttle_Type_Module_Weapon>
+
+  <!-- EN: Capacity -->
+  <!-- Auto (mémoire de traduction, autre mod : petre27.biotechbalancedcapacitorgenes) : à relire -->
+  <CT_Shuttle_PrisonCell_Capacity>capacité</CT_Shuttle_PrisonCell_Capacity>
+
+  <!-- EN: Doctor -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_PrisonCell_SelectedDoctor>Docteur</CT_Shuttle_PrisonCell_SelectedDoctor>
+
+  <!-- EN: Save -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_AutoWorkTable_SavePolicy>Enregistrer</CT_Shuttle_AutoWorkTable_SavePolicy>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
+  <CT_Shuttle_AutoWorkTable_ResetPolicy>Réinitialiser</CT_Shuttle_AutoWorkTable_ResetPolicy>
+
+  <!-- EN: Select -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <CT_Shuttle_Processing_Button_Select>Sélectionner</CT_Shuttle_Processing_Button_Select>
+
+  <!-- EN: None -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Processing_None>Aucune</CT_Shuttle_Processing_None>
+
+  <!-- EN: Normal -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Processing_Status_Normal>Normal</CT_Shuttle_Processing_Status_Normal>
+
+  <!-- EN: work -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <CT_Shuttle_Processing_Unit_WorkLower>travailler</CT_Shuttle_Processing_Unit_WorkLower>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
+  <CT_Shuttle_Cargo_Config_Reset>Réinitialiser</CT_Shuttle_Cargo_Config_Reset>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <CT_Shuttle_LoadCargo_Remove>Retirer</CT_Shuttle_LoadCargo_Remove>
+
+  <!-- EN: Normal -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_SurfaceShield_RechargeSpeedNormal>Normal</CT_Shuttle_SurfaceShield_RechargeSpeedNormal>
+
+  <!-- EN: Overdrive -->
+  <!-- Auto (mémoire de traduction, autre mod : redmattis.geneextractor) : à relire -->
+  <CT_Shuttle_SurfaceShield_RechargeSpeedOverdrive>Surcharge</CT_Shuttle_SurfaceShield_RechargeSpeedOverdrive>
+
+  <!-- EN: Battery -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_Header_Status_StoredPower>batterie</CT_Shuttle_Header_Status_StoredPower>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
+  <CT_Shuttle_SurfaceShield_RechargeReset>Réinitialiser</CT_Shuttle_SurfaceShield_RechargeReset>
+
+  <!-- EN: Normal -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Hull_Status_Nominal>Normal</CT_Shuttle_Hull_Status_Nominal>
+
+  <!-- EN: Custom -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <CT_Shuttle_PerformanceSettings_Preset_Custom>Personnalisée</CT_Shuttle_PerformanceSettings_Preset_Custom>
+
+  <!-- EN: Primary color -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <CT_Shuttle_Paint_PrimaryColor>Couleur primaire</CT_Shuttle_Paint_PrimaryColor>
+
+  <!-- EN: Secondary color -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <CT_Shuttle_Paint_SecondaryColor>Couleur secondaire</CT_Shuttle_Paint_SecondaryColor>
+
+  <!-- EN: Red -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Paint_Red>Rouge</CT_Shuttle_Paint_Red>
+
+  <!-- EN: Green -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Paint_Green>Vert</CT_Shuttle_Paint_Green>
+
+  <!-- EN: Blue -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Paint_Blue>Bleu</CT_Shuttle_Paint_Blue>
+
+  <!-- EN: Red -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Paint_ColorRed>Rouge</CT_Shuttle_Paint_ColorRed>
+
+  <!-- EN: Blue -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Paint_ColorBlue>Bleu</CT_Shuttle_Paint_ColorBlue>
+
+  <!-- EN: Weapon -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_CombatTuning_Category_Weapon>Arme</CT_Shuttle_CombatTuning_Category_Weapon>
+
+  <!-- EN: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_CombatTuning_BonusFormat>{0}</CT_Shuttle_CombatTuning_BonusFormat>
+
+  <!-- EN: None -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Common_None>Aucune</CT_Shuttle_Common_None>
+
+  <!-- EN: Normal -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Common_Normal>Normal</CT_Shuttle_Common_Normal>
+
+  <!-- EN: Module -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Module>Module</CT_Shuttle_ExternalRuntime_Module>
+
+  <!-- EN: Segment -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Segment>segment</CT_Shuttle_ExternalRuntime_Segment>
+
+  <!-- EN: Info -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_InfoPanel_Severity_Info>Infos</CT_Shuttle_InfoPanel_Severity_Info>
+
+  <!-- EN: Segment -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Segment>segment</CT_Shuttle_InfoPanel_Category_Segment>
+
+  <!-- EN: Launch -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Launch>Décoller</CT_Shuttle_InfoPanel_Category_Launch>
+
+  <!-- EN: General -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <CT_Shuttle_Issue_Category_General>Général</CT_Shuttle_Issue_Category_General>
+
+  <!-- EN: Launch -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_Issue_Category_Launch>Décoller</CT_Shuttle_Issue_Category_Launch>
+
+  <!-- EN: Info -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_InfoPanel_Summary_Info>Infos</CT_Shuttle_InfoPanel_Summary_Info>
+
+  <!-- EN: Launch -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_InfoPanel_Summary_Launch>Décoller</CT_Shuttle_InfoPanel_Summary_Launch>
+
+  <!-- EN: Info -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <CT_Shuttle_InfoPanel_Summary_InfoShort>Infos</CT_Shuttle_InfoPanel_Summary_InfoShort>
+
+  <!-- EN: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_InfoPanel_NamedSlot>{0}</CT_Shuttle_InfoPanel_NamedSlot>
+
+  <!-- EN: Capacity -->
+  <!-- Auto (mémoire de traduction, autre mod : petre27.biotechbalancedcapacitorgenes) : à relire -->
+  <CT_Shuttle_Issue_Evidence_Capacity>capacité</CT_Shuttle_Issue_Evidence_Capacity>
+
+  <!-- EN: Module -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Issue_Evidence_Module>Module</CT_Shuttle_Issue_Evidence_Module>
+
+  <!-- EN: engine -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <CT_Shuttle_Slot_EngineShort>moteur</CT_Shuttle_Slot_EngineShort>
+
+  <!-- EN: processing -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <CT_Shuttle_ModuleSlot_ProcessingShort>traitement de</CT_Shuttle_ModuleSlot_ProcessingShort>
+
+  <!-- EN: Remove -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <CT_Shuttle_Unload_RemoveSelection>Retirer</CT_Shuttle_Unload_RemoveSelection>
+
+  <!-- EN: Filter -->
+  <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
+  <CT_Shuttle_AutoWorkTable_Filter>Filtre</CT_Shuttle_AutoWorkTable_Filter>
+
+  <!-- EN: Module -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <CT_Shuttle_Performance_Module>Module</CT_Shuttle_Performance_Module>
+
+</LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <ZCB_TribalHunter.titleShort>chasseur</ZCB_TribalHunter.titleShort>
+
+  <!-- EN: hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <ZCB_TribalHunter.titleShortFemale>chasseur</ZCB_TribalHunter.titleShortFemale>
+
+  <!-- EN: healer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <ZCB_Healer.titleShort>guérisseur</ZCB_Healer.titleShort>
+
+  <!-- EN: healer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <ZCB_Healer.titleShortFemale>guérisseur</ZCB_Healer.titleShortFemale>
+
+</LanguageData>

@@ -1,5 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- sarg.alphaanimals -->
+    <li IfModActive="sarg.alphaanimals">T/fec850</li>
+    <!-- sarg.alphaarmoury -->
+    <li IfModActive="sarg.alphaarmoury">T/42bac3</li>
+    <!-- sarg.alphabiomes -->
+    <li IfModActive="sarg.alphabiomes">T/740fa4</li>
+    <!-- sarg.alphabooks -->
+    <li IfModActive="sarg.alphabooks">T/9c841e</li>
+    <!-- sarg.alphacrafts -->
+    <li IfModActive="sarg.alphacrafts">T/afbdb7</li>
+    <!-- sarg.alphagenes -->
+    <li IfModActive="sarg.alphagenes">T/9747c4</li>
+    <!-- kupa.alphagenesintegrated -->
+    <li IfModActive="kupa.alphagenesintegrated">T/ec3bb0</li>
+    <!-- sarg.alphaimplants -->
+    <li IfModActive="sarg.alphaimplants">T/817968</li>
+    <!-- sarg.alphamechs -->
+    <li IfModActive="sarg.alphamechs">T/e04a0c</li>
+    <!-- sarg.alphamemes -->
+    <li IfModActive="sarg.alphamemes">T/471165</li>
+    <!-- sarg.magicalmenagerie -->
+    <li IfModActive="sarg.magicalmenagerie">T/d35bb4</li>
+    <!-- sarg.alphaprefabs -->
+    <li IfModActive="sarg.alphaprefabs">T/973eb0</li>
+    <!-- sarg.alpharandom -->
+    <li IfModActive="sarg.alpharandom">T/a98925</li>
+    <!-- sarg.alphaskills -->
+    <li IfModActive="sarg.alphaskills">T/f16398</li>
+    <!-- sarg.alphavehiclesearlycars -->
+    <li IfModActive="sarg.alphavehiclesearlycars">T/a3ac4f</li>
+    <!-- sarg.alphavehiclesearlyflight -->
+    <li IfModActive="sarg.alphavehiclesearlyflight">T/10e8a0</li>
+    <!-- sarg.alphavehiclesneolithic -->
+    <li IfModActive="sarg.alphavehiclesneolithic">T/f91ce5</li>
+    <!-- matsay.forsakenfaction -->
+    <li IfModActive="matsay.forsakenfaction">T/9cef0e</li>
+    <!-- smxrez.sastarfireboss -->
+    <li IfModActive="smxrez.sastarfireboss">T/6802ec</li>
+    <!-- danzinagri.vpe.ravagerreimagined -->
+    <li IfModActive="danzinagri.vpe.ravagerreimagined">T/38cade</li>
+    <!-- sarg.alphamechs avec ferny.progressionrobotics2 -->
+    <li IfModActive="sarg.alphamechs" IfModActiveAll="ferny.progressionrobotics2">T/01a6fb</li>
+    <!-- sarg.alphacrafts avec cruesoe.progressionlessproduction -->
+    <li IfModActive="sarg.alphacrafts" IfModActiveAll="cruesoe.progressionlessproduction">T/23add9</li>
+    <!-- sarg.alphagenes avec ferny.progressiongenetics -->
+    <li IfModActive="sarg.alphagenes" IfModActiveAll="ferny.progressiongenetics">T/39ef83</li>
+    <!-- matsay.forsakenfaction avec ferny.progressiondrugs -->
+    <li IfModActive="matsay.forsakenfaction" IfModActiveAll="ferny.progressiondrugs">T/3cbbbd</li>
+    <!-- sarg.alphapropsparks avec cruesoe.progressionlessfurniture -->
+    <li IfModActive="sarg.alphapropsparks" IfModActiveAll="cruesoe.progressionlessfurniture">T/41ec5f</li>
+    <!-- commun sarg.alphaanimals + sarg.alphamemes -->
+    <li IfModActive="sarg.alphaanimals,sarg.alphamemes">T/443ccc</li>
+    <!-- sarg.alphacrafts avec ferny.progressionkitchen -->
+    <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionkitchen">T/5fabb0</li>
+    <!-- smxrez.sastarfireboss avec cruesoe.progressionlessrobotics -->
+    <li IfModActive="smxrez.sastarfireboss" IfModActiveAll="cruesoe.progressionlessrobotics">T/6c0918</li>
+    <!-- sarg.alphamechs avec cruesoe.progressionlessrobotics -->
+    <li IfModActive="sarg.alphamechs" IfModActiveAll="cruesoe.progressionlessrobotics">T/7afab0</li>
+    <!-- matsay.forsakenfaction avec cruesoe.progressionlessdrugs -->
+    <li IfModActive="matsay.forsakenfaction" IfModActiveAll="cruesoe.progressionlessdrugs">T/7c2a7c</li>
+    <!-- sarg.alphaimplants avec cruesoe.progressionlessbionics -->
+    <li IfModActive="sarg.alphaimplants" IfModActiveAll="cruesoe.progressionlessbionics">T/9d80f8</li>
+    <!-- sarg.alphapropsparks avec ferny.progressionfurniture -->
+    <li IfModActive="sarg.alphapropsparks" IfModActiveAll="ferny.progressionfurniture">T/a37799</li>
+    <!-- sarg.alphacrafts avec cruesoe.progressionlesskitchen -->
+    <li IfModActive="sarg.alphacrafts" IfModActiveAll="cruesoe.progressionlesskitchen">T/a92774</li>
+    <!-- smxrez.sastarfireboss avec ferny.progressionrobotics2 -->
+    <li IfModActive="smxrez.sastarfireboss" IfModActiveAll="ferny.progressionrobotics2">T/b346f1</li>
+    <!-- sarg.alphagenes avec ferny.progressionscenarios -->
+    <li IfModActive="sarg.alphagenes" IfModActiveAll="ferny.progressionscenarios">T/bc97cd</li>
+    <!-- sarg.alphacrafts avec ferny.progressionproduction -->
+    <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionproduction">T/eaa20d</li>
+    <!-- sarg.alphaimplants avec ferny.progressionbionics -->
+    <li IfModActive="sarg.alphaimplants" IfModActiveAll="ferny.progressionbionics">T/faa0f5</li>
   </v1.6>
 </loadFolders>

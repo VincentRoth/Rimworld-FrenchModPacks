@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
-    <li IfModActive="nalzurin.betterdistresscall">Translations/nalzurin.betterdistresscall</li>
+    <!-- custom.anomaly.obeliskcontrol -->
+    <li IfModActive="custom.anomaly.obeliskcontrol">T/834cba</li>
+    <!-- therocketsurgeon.anomalypsytweaks -->
+    <li IfModActive="therocketsurgeon.anomalypsytweaks">T/f6d04e</li>
+    <!-- nalzurin.betterdistresscall -->
+    <li IfModActive="nalzurin.betterdistresscall">T/10f1cf</li>
+    <!-- metalocif.cosmicmonoliths -->
+    <li IfModActive="metalocif.cosmicmonoliths">T/68ca4f</li>
+    <!-- dprtf.darkpsychicrituals.sentinel -->
+    <li IfModActive="dprtf.darkpsychicrituals.sentinel">T/a6b5e5</li>
+    <!-- hailuan.voiduniverse -->
+    <li IfModActive="hailuan.voiduniverse">T/241a09</li>
+    <!-- nalzurin.entitycodexfixed -->
+    <li IfModActive="nalzurin.entitycodexfixed">T/413186</li>
+    <!-- grillmaster.integratedcreepjoiners -->
+    <li IfModActive="grillmaster.integratedcreepjoiners">T/c0be89</li>
+    <!-- crftble.anmlies -->
+    <li IfModActive="crftble.anmlies">T/b6efe3</li>
+    <!-- ghastly.protocolanomaly -->
+    <li IfModActive="ghastly.protocolanomaly">T/6a6bb4</li>
+    <!-- hailuan.spaceturbulence -->
+    <li IfModActive="hailuan.spaceturbulence">T/5a6442</li>
+    <!-- metalocif.thaumaphagy -->
+    <li IfModActive="metalocif.thaumaphagy">T/4fed0a</li>
   </v1.6>
 </loadFolders>

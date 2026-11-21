@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <Monoliths_CosmicGigalith.tools.head.label>tête</Monoliths_CosmicGigalith.tools.head.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <Monoliths_GigalithBeamMote.label>Particule</Monoliths_GigalithBeamMote.label>
+
+  <!-- EN: Mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <Monoliths_GigalithBeamMote_Charge.label>Particule</Monoliths_GigalithBeamMote_Charge.label>
+
+</LanguageData>

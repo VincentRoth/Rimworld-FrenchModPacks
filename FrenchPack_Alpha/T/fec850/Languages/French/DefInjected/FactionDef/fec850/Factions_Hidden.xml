@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <AA_BlackHive.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</AA_BlackHive.messageDefendersAttacking>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AA_BlackHive.leaderTitle>chef</AA_BlackHive.leaderTitle>
+
+  <!-- EN: leader -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <AA_BlackHive.leaderTitleFemale>chef</AA_BlackHive.leaderTitleFemale>
+
+</LanguageData>

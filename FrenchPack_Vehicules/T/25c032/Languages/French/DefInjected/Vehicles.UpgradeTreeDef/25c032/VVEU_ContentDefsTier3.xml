@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Minigun -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <TGBM_VVE_Cherokee_UpgradeTree.nodes.9.label>Minigun</TGBM_VVE_Cherokee_UpgradeTree.nodes.9.label>
+
+  <!-- EN: Minigun -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <TGBM_VVE_Louie_UpgradeTree.nodes.8.label>Minigun</TGBM_VVE_Louie_UpgradeTree.nodes.8.label>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <TGBM_VVE_Paladin_UpgradeTree.nodes.6.upgrades.1.activate.CompReloadableWithVerbs.cooldownGerund>en recharge</TGBM_VVE_Paladin_UpgradeTree.nodes.6.upgrades.1.activate.CompReloadableWithVerbs.cooldownGerund>
+
+  <!-- EN: Main Turret -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TGBM_VVE_Paladin_UpgradeTree.nodes.6.upgrades.2.turrets.0.gizmoLabel>Tourelle princ.</TGBM_VVE_Paladin_UpgradeTree.nodes.6.upgrades.2.turrets.0.gizmoLabel>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <TGBM_VVE_Paladin_UpgradeTree.nodes.7.upgrades.1.activate.CompReloadableWithVerbs.cooldownGerund>en recharge</TGBM_VVE_Paladin_UpgradeTree.nodes.7.upgrades.1.activate.CompReloadableWithVerbs.cooldownGerund>
+
+  <!-- EN: Main Turret -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TGBM_VVE_Paladin_UpgradeTree.nodes.7.upgrades.2.turrets.0.gizmoLabel>Tourelle princ.</TGBM_VVE_Paladin_UpgradeTree.nodes.7.upgrades.2.turrets.0.gizmoLabel>
+
+</LanguageData>

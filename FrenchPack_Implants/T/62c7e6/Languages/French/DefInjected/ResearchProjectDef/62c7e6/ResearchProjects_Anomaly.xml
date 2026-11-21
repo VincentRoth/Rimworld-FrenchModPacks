@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced ghoul enhancements -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 27) max=26 -->
+  <LTS_AdvancedGhoulEnhancements.label>améliorations avancées de goule</LTS_AdvancedGhoulEnhancements.label>
+  <!-- EN: Craft bioferrite bionics to make ghouls stronger. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_AdvancedGhoulEnhancements.description>Vous permet de fabriquer des bioniques en bioferrite pour renforcer les goules.</LTS_AdvancedGhoulEnhancements.description>
+  <!-- EN: dreadheart regeneration -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <DreadheartRegeneration.label>régénération du cœur d'effroi</DreadheartRegeneration.label>
+  <!-- EN: Modify a dreadmeld core so that it can be implanted in a human, allowing them to temporarily gain incredible regeneration. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DreadheartRegeneration.description>Vous permet de modifier un noyau d'amalgore pour qu'il puisse être implanté dans un humain, lui permettant de bénéficier temporairement d'une régénération incroyable.</DreadheartRegeneration.description>
+  <!-- EN: Modify a nociosphere emitter so that it can be implanted in a human, allowing them to project a wave of crippling pain. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <PsychicAgonizer.description>Vous permet de modifier un émetteur de nociosphère pour qu'il puisse être implanté dans un humain, lui permettant de projeter une vague de douleur paralysante.</PsychicAgonizer.description>
+  <!-- EN: Modify noctolith sensors so that they can be implanted in a human, allowing them to partially enter the void. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <BlacksightDevice.description>Vous permet de modifier des capteurs de noctolithe pour qu'ils puissent être implantés dans un humain, lui permettant d'entrer en partie dans le néant.</BlacksightDevice.description>
+  <!-- EN: metalhorror symbiosis -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <MetalhorrorSymbiont.label>symbiose d'horreur métallique</MetalhorrorSymbiont.label>
+  <!-- EN: Modify a metalhorror seed so that it can be implanted in a human, enhancing their combative capabilities. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <MetalhorrorSymbiont.description>Vous permet de modifier une graine d'horreur métallique pour qu'elle puisse être implantée dans un humain, renforçant ses capacités de combat.</MetalhorrorSymbiont.description>
+  <!-- EN: hyperalkalaic archites -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 22) max=26 -->
+  <HyperalkalaicArchites.label>archites hyperalcalines</HyperalkalaicArchites.label>
+  <!-- EN: Modify the hyperalkalaic archites lining a devourer's stomach so that they can be implanted in a human, protecting them from acid. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <HyperalkalaicArchites.description>Vous permet de modifier les archites hyperalcalines qui tapissent l'estomac d'un dévoreur pour qu'elles puissent être implantées dans un humain, le protégeant de l'acide.</HyperalkalaicArchites.description>
+  <!-- EN: Modify a golden cube so that it can be implanted in a human, granting them manipulative powers. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <PsychicBeguiler.description>Vous permet de modifier un cube doré pour qu'il puisse être implanté dans un humain, lui conférant des pouvoirs de manipulation.</PsychicBeguiler.description>
+  <!-- EN: hyper-adrenaline -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <HyperAdrenalineGland.label>hyper-adrénaline</HyperAdrenalineGland.label>
+  <!-- EN: Modify a hyper-adrenal gland so that it can be implanted in a human, granting them incredible speed and pain resistance when injured. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <HyperAdrenalineGland.description>Vous permet de modifier une glande hyper-adrénale pour qu'elle puisse être implantée dans un humain, lui conférant une vitesse et une résistance à la douleur incroyables lorsqu'il est blessé.</HyperAdrenalineGland.description>
+  <!-- EN: Modify gorehulk nervous systems so that it can be implanted in a human, granting them retractable bionic quills. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DefensiveImpaler.description>Vous permet de modifier des systèmes nerveux de mastomonstre pour qu'ils puissent être implantés dans un humain, lui conférant des piquants bioniques rétractables.</DefensiveImpaler.description>
+  <!-- EN: Modify deadlife dust present in a human, granting them a far more powerful shambler form. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DeadlifeCoil.description>Vous permet de modifier la poussière de vie-morte présente dans un humain, lui conférant une forme de zombie bien plus puissante.</DeadlifeCoil.description>
+  <!-- EN: Modify necrotic archotechnology so that it can be implanted in a human, letting them to cheat death by causing it. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SlayersCollar.description>Vous permet de modifier de l'archotechnologie nécrotique pour qu'elle puisse être implantée dans un humain, lui permettant de tromper la mort en la provoquant.</SlayersCollar.description>
+  <!-- EN: occultist implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <PsychicSustainer.label>implants d'occultiste</PsychicSustainer.label>
+  <!-- EN: Modify archotechnology so that it can be implanted in a human, enhancing their unnatural powers. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <PsychicSustainer.description>Vous permet de modifier de l'archotechnologie pour qu'elle puisse être implantée dans un humain, renforçant ses pouvoirs surnaturels.</PsychicSustainer.description></LanguageData>

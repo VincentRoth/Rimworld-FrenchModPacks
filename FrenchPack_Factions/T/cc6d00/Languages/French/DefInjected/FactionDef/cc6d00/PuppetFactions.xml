@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Neolithic.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Neolithic.messageDefendersAttacking>
+
+  <!-- EN: chief -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <Rpt_Puppet_Neolithic.leaderTitle>chef</Rpt_Puppet_Neolithic.leaderTitle>
+
+  <!-- EN: chief -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <Rpt_Puppet_Neolithic.leaderTitleFemale>chef</Rpt_Puppet_Neolithic.leaderTitleFemale>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Medieval.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Medieval.messageDefendersAttacking>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Medieval2.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Medieval2.messageDefendersAttacking>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Medieval3.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Medieval3.messageDefendersAttacking>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Medieval4.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Medieval4.messageDefendersAttacking>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Industrial.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Industrial.messageDefendersAttacking>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Spacer.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Spacer.messageDefendersAttacking>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <Rpt_Puppet_Ultra.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Rpt_Puppet_Ultra.messageDefendersAttacking>
+
+</LanguageData>

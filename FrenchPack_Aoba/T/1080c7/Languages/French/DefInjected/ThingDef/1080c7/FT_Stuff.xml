@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: concrete -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
+  <FT_BlocksConcrete.label>béton</FT_BlocksConcrete.label>
+  <!-- EN: concrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
+  <FT_BlocksConcrete.stuffProps.stuffAdjective>béton</FT_BlocksConcrete.stuffProps.stuffAdjective></LanguageData>

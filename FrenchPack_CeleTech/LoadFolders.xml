@@ -1,7 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
-    <li IfModActive="ianlee.celetechfaction">Translations/ianlee.celetechfaction</li>
-    <li IfModActive="tot.celetech.sub.fbs">Translations/tot.celetech.sub.fbs</li>
+    <!-- longrange.celetech.shuttleextension -->
+    <li IfModActive="longrange.celetech.shuttleextension">T/270b77</li>
+    <!-- tot.celetech.mkiii -->
+    <li IfModActive="tot.celetech.mkiii">T/fb4fcb</li>
+    <!-- ianlee.celetechfaction -->
+    <li IfModActive="ianlee.celetechfaction">T/407260</li>
+    <!-- tot.celetech.sub.fbs -->
+    <li IfModActive="tot.celetech.sub.fbs">T/14ca4f</li>
   </v1.6>
 </loadFolders>

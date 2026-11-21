@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dirt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
+  <VFEPD_FilthDirt.label>terre</VFEPD_FilthDirt.label>
+
+  <!-- EN: blood -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <VFEPD_FilthBlood.label>sang</VFEPD_FilthBlood.label>
+
+</LanguageData>

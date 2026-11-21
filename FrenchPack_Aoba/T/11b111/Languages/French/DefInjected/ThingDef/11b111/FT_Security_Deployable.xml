@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Pick up {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_GPMG.comps.CompUsable.useLabel>Ramasser {0_label}</FT_GPMG.comps.CompUsable.useLabel>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <FT_GPMG.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FT_GPMG.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <FT_GPMG.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FT_GPMG.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Pick up {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_GPMG_Minified.comps.CompUsable.useLabel>Ramasser {0_label}</FT_GPMG_Minified.comps.CompUsable.useLabel>
+
+  <!-- EN: Pick up {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_HeavyMachinegun.comps.CompUsable.useLabel>Ramasser {0_label}</FT_HeavyMachinegun.comps.CompUsable.useLabel>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <FT_HeavyMachinegun.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FT_HeavyMachinegun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <FT_HeavyMachinegun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FT_HeavyMachinegun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Pick up {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_InfantryAutoCannon.comps.CompUsable.useLabel>Ramasser {0_label}</FT_InfantryAutoCannon.comps.CompUsable.useLabel>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <FT_InfantryAutoCannon.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</FT_InfantryAutoCannon.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <FT_InfantryAutoCannon.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</FT_InfantryAutoCannon.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <FT_InfantryAutoCannon.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</FT_InfantryAutoCannon.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Pick up {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <FT_InfantryAutoCannon_Minified.comps.CompUsable.useLabel>Ramasser {0_label}</FT_InfantryAutoCannon_Minified.comps.CompUsable.useLabel>
+
+</LanguageData>

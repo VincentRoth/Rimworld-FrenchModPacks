@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <Apparel_ArmorPhoenixPrestige.comps.CompApparelReloadable.cooldownGerund>en recharge</Apparel_ArmorPhoenixPrestige.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: jump -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <Apparel_ArmorLocustPrestige.comps.CompApparelReloadable.chargeNoun>saut</Apparel_ArmorLocustPrestige.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <Apparel_ArmorLocustPrestige.comps.CompApparelReloadable.cooldownGerund>en recharge</Apparel_ArmorLocustPrestige.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: jump -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <Apparel_ArmorLocustPrestige.verbs.jump.label>saut</Apparel_ArmorLocustPrestige.verbs.jump.label>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <Apparel_ArmorGrenadierPrestige.comps.CompApparelReloadable.cooldownGerund>en recharge</Apparel_ArmorGrenadierPrestige.comps.CompApparelReloadable.cooldownGerund>
+
+</LanguageData>

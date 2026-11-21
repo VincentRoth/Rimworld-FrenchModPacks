@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: draining -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VRE_LowHemogenDrain.labelShortAdj>drainant</VRE_LowHemogenDrain.labelShortAdj>
+
+  <!-- EN: hemogen -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VRE_LowHemogenDrain.resourceLabel>hémogène</VRE_LowHemogenDrain.resourceLabel>
+
+  <!-- EN: hemogen -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VRE_ExtremeHemogenDrain.resourceLabel>hémogène</VRE_ExtremeHemogenDrain.resourceLabel>
+
+</LanguageData>

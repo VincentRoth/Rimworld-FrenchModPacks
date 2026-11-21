@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <dvd_NovaHailRifle.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</dvd_NovaHailRifle.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <dvd_NovaHailRifle.tools.stock.label>crosse</dvd_NovaHailRifle.tools.stock.label>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <dvd_NovaSquallPistol.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</dvd_NovaSquallPistol.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <dvd_NovaSquallPistol.tools.grip.label>poignée</dvd_NovaSquallPistol.tools.grip.label>
+
+</LanguageData>

@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Beds in use: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <BedsFilled>Lits occupés : {0}/{1}</BedsFilled>
+
+  <!-- EN: wounds -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <DiagnosisWounds>blessures</DiagnosisWounds>
+
+  <!-- EN: tend to wounds -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <CureWounds>soigner les blessures</CureWounds>
+
+  <!-- EN: apply medicine -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <CureDisease>administrer des médicaments</CureDisease>
+
+  <!-- EN: problem with {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <DiagnosisSurgeryOnPart>problème : {0}</DiagnosisSurgeryOnPart>
+
+  <!-- EN: needs an operation -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <DiagnosisSurgeryNoPart>doit être opéré</DiagnosisSurgeryNoPart>
+
+  <!-- EN: wants a {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <DiagnosisArtificialBodyPart>souhaite : {0}</DiagnosisArtificialBodyPart>
+
+  <!-- EN: Dismiss -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <Dismiss>Renvoyer</Dismiss>
+
+  <!-- EN: Refuse operation -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <Disallow>Refuser l'opération</Disallow>
+
+  <!-- EN: Refused operations: -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <RefusedOperations>Opérations refusées :</RefusedOperations>
+
+  <!-- EN: Hospital Policies -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <HospitalSettings>Règles de l'hôpital</HospitalSettings>
+
+  <!-- EN: check this if you want to override the check if the map if safe for patients to arrive -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <AcceptDangerTooltip>Cocher pour laisser venir des patients même si la carte n'est pas sûre.</AcceptDangerTooltip>
+
+  <!-- EN: Silver multiplier -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <SilverMultiplier>Multiplicateur d'argent</SilverMultiplier>
+
+  <!-- EN: Changes the patients bill by this percentage. (recommended: 100%) -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <SilverMultiplierTooltip>Modifie la facture des patients de ce pourcentage (recommandé : 100 %).</SilverMultiplierTooltip>
+
+  <!-- EN: Reset to defaults -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <ResetToDefaults>Rétablir les valeurs par défaut</ResetToDefaults>
+
+  <!-- EN: Beds reserved for colonists -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <BedsReserved>Lits réservés aux colons</BedsReserved>
+
+  <!-- EN: To make sure your beds are not all filled up with patients -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <BedsReservedTooltip>Pour éviter que tous vos lits soient occupés par des patients.</BedsReservedTooltip>
+
+  <!-- EN: Show message instead of letter -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <ShowMessageAtArrival>Message au lieu d'une lettre</ShowMessageAtArrival>
+
+  <!-- EN: Shows as a message instead of a letter when a new patient arrives. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <ShowMessageAtArrivalTooltip>Affiche un message plutôt qu'une lettre à l'arrivée d'un nouveau patient.</ShowMessageAtArrivalTooltip>
+
+  <!-- EN: Enable mass casualty events -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <MassCasualties>Afflux massifs de blessés</MassCasualties>
+
+  <!-- EN: A MCE will sporadically overwhelm your hospital with patients. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <MassCasualtiesTooltip>Un afflux massif de blessés submergera de temps en temps votre hôpital de patients.</MassCasualtiesTooltip>
+
+  <!-- EN: A pandemic -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <MCE_Pandemic>Une pandémie</MCE_Pandemic>
+
+  <!-- EN: A big raid -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <MCE_Raid>Un raid important</MCE_Raid>
+
+  <!-- EN: A large plane crash -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <MCE_Crash>Un grave accident d'avion</MCE_Crash>
+
+  <!-- EN: A large building fire -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <MCE_Fire>Un grand incendie</MCE_Fire>
+
+</LanguageData>

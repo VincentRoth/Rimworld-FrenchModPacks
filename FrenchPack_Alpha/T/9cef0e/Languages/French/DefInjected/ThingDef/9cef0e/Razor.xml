@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Take {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <FOF_Razor.ingestible.ingestCommandString>Prendre {0}</FOF_Razor.ingestible.ingestCommandString>
+
+  <!-- EN: Taking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <FOF_Razor.ingestible.ingestReportString>Prend {0}.</FOF_Razor.ingestible.ingestReportString>
+
+</LanguageData>

@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mechanic -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_StarfighterMaintainer.titleShort>Mécanicien</VBE_StarfighterMaintainer.titleShort>
+
+  <!-- EN: Mechanic -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_StarfighterMaintainer.titleShortFemale>Mécanicien</VBE_StarfighterMaintainer.titleShortFemale>
+
+  <!-- EN: Engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_WalkerEngineer.titleShort>Ingénieur</VBE_WalkerEngineer.titleShort>
+
+  <!-- EN: Engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_WalkerEngineer.titleShortFemale>Ingénieur</VBE_WalkerEngineer.titleShortFemale>
+
+  <!-- EN: Colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VBE_VatgrownColonist.titleShort>colon</VBE_VatgrownColonist.titleShort>
+
+  <!-- EN: Colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VBE_VatgrownColonist.titleShortFemale>colon</VBE_VatgrownColonist.titleShortFemale>
+
+  <!-- EN: Engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_StructuralEngineer.titleShort>Ingénieur</VBE_StructuralEngineer.titleShort>
+
+  <!-- EN: Engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_StructuralEngineer.titleShortFemale>Ingénieur</VBE_StructuralEngineer.titleShortFemale>
+
+  <!-- EN: Researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_ResearchScientist.titleShort>Chercheur</VBE_ResearchScientist.titleShort>
+
+  <!-- EN: Researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_ResearchScientist.titleShortFemale>Chercheur</VBE_ResearchScientist.titleShortFemale>
+
+  <!-- EN: Researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_AnomalousCreatureResearcher.titleShort>Chercheur</VBE_AnomalousCreatureResearcher.titleShort>
+
+  <!-- EN: Researcher -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_AnomalousCreatureResearcher.titleShortFemale>Chercheur</VBE_AnomalousCreatureResearcher.titleShortFemale>
+
+  <!-- EN: Colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VBE_AbandonedColonist.titleShort>colon</VBE_AbandonedColonist.titleShort>
+
+  <!-- EN: Colonist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VBE_AbandonedColonist.titleShortFemale>colon</VBE_AbandonedColonist.titleShortFemale>
+
+  <!-- EN: Cadet -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_ReluctantCadet.titleShort>Élève officière</VBE_ReluctantCadet.titleShort>
+
+  <!-- EN: Cadet -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_ReluctantCadet.titleShortFemale>Élève officière</VBE_ReluctantCadet.titleShortFemale>
+
+  <!-- EN: Farmer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_ChemfuelFarmer.titleShort>Fermier</VBE_ChemfuelFarmer.titleShort>
+
+  <!-- EN: Farmer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_ChemfuelFarmer.titleShortFemale>Fermier</VBE_ChemfuelFarmer.titleShortFemale>
+
+  <!-- EN: Engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_TrainDriver.titleShort>Ingénieur</VBE_TrainDriver.titleShort>
+
+  <!-- EN: Engineer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_TrainDriver.titleShortFemale>Ingénieur</VBE_TrainDriver.titleShortFemale>
+
+  <!-- EN: Farmer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_OliveFarmer.titleShort>Fermier</VBE_OliveFarmer.titleShort>
+
+  <!-- EN: Farmer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_OliveFarmer.titleShortFemale>Fermier</VBE_OliveFarmer.titleShortFemale>
+
+  <!-- EN: Mechanic -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_AnimatronicMechanic.titleShort>Mécanicien</VBE_AnimatronicMechanic.titleShort>
+
+  <!-- EN: Mechanic -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_AnimatronicMechanic.titleShortFemale>Mécanicien</VBE_AnimatronicMechanic.titleShortFemale>
+
+  <!-- EN: Captain -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_PrivateerCaptain.titleShort>Capitaine</VBE_PrivateerCaptain.titleShort>
+
+  <!-- EN: Captain -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VBE_PrivateerCaptain.titleShortFemale>Capitaine</VBE_PrivateerCaptain.titleShortFemale>
+
+</LanguageData>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <RTMI_Gun_Autocannon.tools.grip.label>poignée</RTMI_Gun_Autocannon.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <RTMI_Gun_Autocannon.tools.barrel.label>canon</RTMI_Gun_Autocannon.tools.barrel.label>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <RTMI_Gun_MachineGun.tools.grip.label>poignée</RTMI_Gun_MachineGun.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <RTMI_Gun_MachineGun.tools.barrel.label>canon</RTMI_Gun_MachineGun.tools.barrel.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
+  <RTMI_Gun_Autocannon.tools.muzzle.label>bouche</RTMI_Gun_Autocannon.tools.muzzle.label>
+
+  <!-- EN: muzzle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
+  <RTMI_Gun_MachineGun.tools.muzzle.label>bouche</RTMI_Gun_MachineGun.tools.muzzle.label>
+
+</LanguageData>

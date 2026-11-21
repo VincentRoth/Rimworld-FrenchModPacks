@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: slaughter -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <AncientSlaughter.label>massacre</AncientSlaughter.label>
+
+  <!-- EN: slaughter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <AncientSlaughter.labelPlural>massacres</AncientSlaughter.labelPlural>
+
+  <!-- EN: slaughter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <AncientSlaughter.labelMale>massacre</AncientSlaughter.labelMale>
+
+  <!-- EN: slaughter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <AncientSlaughter.labelMalePlural>massacres</AncientSlaughter.labelMalePlural>
+
+  <!-- EN: slaughter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <AncientSlaughter.labelFemale>massacre</AncientSlaughter.labelFemale>
+
+  <!-- EN: slaughter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <AncientSlaughter.labelFemalePlural>massacres</AncientSlaughter.labelFemalePlural>
+
+</LanguageData>

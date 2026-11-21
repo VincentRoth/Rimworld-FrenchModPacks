@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: . -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VFEP_KillItself.description>.</VFEP_KillItself.description>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VFEP_KillItself.stages.minor.label>mineur</VFEP_KillItself.stages.minor.label>
+
+</LanguageData>

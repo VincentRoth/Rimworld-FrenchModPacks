@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VREA_NeutroLoss.stages.minor-0.label>mineur</VREA_NeutroLoss.stages.minor-0.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VREA_NeutroLoss.stages.minor-1.label>mineur</VREA_NeutroLoss.stages.minor-1.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VREA_NeutroLoss.stages.moderate.label>modéré</VREA_NeutroLoss.stages.moderate.label>
+
+  <!-- EN: severe -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VREA_NeutroLoss.stages.severe.label>sévère</VREA_NeutroLoss.stages.severe.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VREA_NeutroLoss.stages.extreme.label>extrême</VREA_NeutroLoss.stages.extreme.label>
+
+  <!-- EN: freezing -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VREA_Freezing.label>congélation</VREA_Freezing.label>
+
+  <!-- EN: shivering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VREA_Freezing.stages.shivering-0.label>frissons</VREA_Freezing.stages.shivering-0.label>
+
+  <!-- EN: shivering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VREA_Freezing.stages.shivering-1.label>frissons</VREA_Freezing.stages.shivering-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VREA_Freezing.stages.minor.label>mineur</VREA_Freezing.stages.minor.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VREA_Freezing.stages.serious.label>grave</VREA_Freezing.stages.serious.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VREA_Freezing.stages.extreme.label>extrême</VREA_Freezing.stages.extreme.label>
+
+  <!-- EN: freezing -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VREA_Freezing.labelNoun>congélation</VREA_Freezing.labelNoun>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VREA_Freeze.labelNounPretty>{0} dans {1}</VREA_Freeze.labelNounPretty>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VREA_Overheating.stages.initial.label>initial</VREA_Overheating.stages.initial.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VREA_Overheating.stages.minor.label>mineur</VREA_Overheating.stages.minor.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VREA_Overheating.stages.serious.label>grave</VREA_Overheating.stages.serious.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VREA_Overheating.stages.extreme.label>extrême</VREA_Overheating.stages.extreme.label>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Manufacture bionic versions of job-specific arms. Covers, depending on your mods: advanced field hand and advanced drill arm. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <EPOE_AdvancedSpecializedLimbs.description>Vous permet de fabriquer des versions bioniques des bras spécialisés. Comprend, selon vos mods : main verte avancée et bras de forage avancé.</EPOE_AdvancedSpecializedLimbs.description>
+  <!-- EN: bionic compact weapons -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 22) max=26 -->
+  <EPOE_AdvancedCompactWeaponry.label>armes compactes bioniques</EPOE_AdvancedCompactWeaponry.label>
+  <!-- EN: Build bionic blades and spikes into replacement limbs. Covers, depending on your mods: bionic hand talon, bionic elbow blade and bionic knee spike. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <EPOE_AdvancedCompactWeaponry.description>Vous permet d'intégrer des lames et des pics bioniques aux membres de remplacement. Comprend, selon vos mods : serre de main, lame de coude et pic de genou bioniques.</EPOE_AdvancedCompactWeaponry.description>
+  <!-- EN: Grow enhanced synthetic organs that filter toxins and boost immunity. Covers, depending on your mods: synthetic detoxifier liver and synthetic immunoenhanced kidney. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <EPOE_SyntheticOrgansIntegration.description>Vous permet de cultiver des organes synthétiques améliorés qui filtrent les toxines et renforcent l'immunité. Comprend, selon vos mods : foie synthétique détoxifiant et rein synthétique immunorenforcé.</EPOE_SyntheticOrgansIntegration.description></LanguageData>

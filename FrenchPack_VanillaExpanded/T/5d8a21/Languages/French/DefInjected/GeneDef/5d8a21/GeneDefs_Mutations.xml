@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: weak -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VRE_Immunodeficiency.labelShortAdj>faible</VRE_Immunodeficiency.labelShortAdj>
+
+  <!-- EN: brittle -->
+  <VRE_Immunodeficiency.symbolPack.prefixSymbols.0.symbol>fragile</VRE_Immunodeficiency.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: slow -->
+  <VRE_InflexibleJoints.symbolPack.prefixSymbols.0.symbol>lent</VRE_InflexibleJoints.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: dull -->
+  <VRE_LowGreyMatter.symbolPack.prefixSymbols.3.symbol>terne</VRE_LowGreyMatter.symbolPack.prefixSymbols.3.symbol>
+
+</LanguageData>

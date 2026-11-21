@@ -12,6 +12,8 @@
        Choix manuels de Choix_familles.csv en priorité ; sinon, dans l'ordre : série (packageId/auteur, tableau $series),
        add-on (dépendance ou loadAfter VE), auteur ferny, thème DLC au nom du mod, famille existante de Families.json,
        thème (domaine de mods_audit\mods_inventaire.csv), sinon Other (détail : README.md).
+    4. Traductions tierces -> Traductions_tierces.csv : pour chaque mod [Fr] actif d'un autre auteur, cibles actives
+       non couvertes et colonne desactivable (lit l'avancement dans out\).
     Les mods de traduction (ex. [Fr] de Joedox) ne sont jamais à traduire : ils servent seulement de
     référence (colonne referenceFr). Un mod dont le français embarqué couvre >= 95 % est exclu ; sinon il est
     à traduire en entier.
@@ -110,6 +112,7 @@ $existing = @{}; foreach ($f in $fam) { foreach ($m in $f.mods) { $existing[$m.p
 
 # traductions de référence (mods [Fr] d'autres auteurs) : cibles par IfModActive (toutes versions) + dépendances
 $refs = @{}
+$tradTargets = New-Object System.Collections.Generic.List[object]   # (mod de traduction, cibles) pour Traductions_tierces.csv
 foreach ($r in $inv | Where-Object { (Is-Trad $_) -and $_.auteurs -notmatch 'Dibolic' }) {
     $root = if ($r.source -eq 'local') { Join-Path $GameMods $r.dossier } else { Join-Path $Workshop $r.dossier }
     $targets = New-Object System.Collections.Generic.HashSet[string]
@@ -119,6 +122,7 @@ foreach ($r in $inv | Where-Object { (Is-Trad $_) -and $_.auteurs -notmatch 'Dib
     foreach ($x in ($r.deps + ',' + $r.loadAfter).Split(',')) { if ($x) { [void]$targets.Add($x.Trim().ToLower()) } }
     $label = "{0}{1}" -f $r.nom, $(if ($r.actif -eq '1') { '' } else { ' (inactif)' })
     foreach ($t in $targets) { if ($t -notmatch '^ludeon\.') { if (-not $refs[$t]) { $refs[$t] = @() }; $refs[$t] += $label } }
+    $tradTargets.Add([pscustomobject]@{ mod = $r; targets = @($targets | Where-Object { $_ -notmatch '^(ludeon\.|brrainz\.harmony$|unlimitedhugs\.hugslib$)' }) })
 }
 
 # séries (premier match gagne) ; f = famille proposée (dossier FrenchPack_<f>)
@@ -284,3 +288,51 @@ $synth = $todo | Group-Object famille | ForEach-Object {
 $synth | Export-Csv (Join-Path $here 'Synthese_familles.csv') -Delimiter ';' -Encoding UTF8 -NoTypeInformation
 "Mods listés : $($rows.Count) ; à traduire : $($todo.Count) (dont inactifs de série : $(@($todo | Where-Object actif -eq 'non').Count)) ; entrées : $(($todo | ForEach-Object { [int]$_.entrees } | Measure-Object -Sum).Sum)"
 $synth | Format-Table famille, mods, inactifs, entrees, dejaExtraits, avecReferenceFr -AutoSize | Out-String -Width 200
+
+# ---------- 4. traductions tierces : désactivables ? ----------
+# Un mod [Fr] d'un autre auteur est désactivable quand chacune de ses cibles actives est couverte : traduite à 100 % dans out\
+# (une entrée vide en anglais compte comme traduite), couverte par Qux, ou sans besoin (français embarqué à jour, rien à traduire).
+# Cibles absentes ou inactives : ne bloquent pas (voir Mods_couverts_hors_pack.csv pour les ajouter au pack).
+$progress = @{}
+foreach ($d in Get-ChildItem $outRoot -Directory -ErrorAction SilentlyContinue) {
+    $fr = Join-Path $d.FullName 'Languages\French'; if (-not (Test-Path $fr)) { continue }
+    $n = 0; $todoN = 0
+    foreach ($f in Get-ChildItem $fr -Recurse -Filter *.xml) {
+        try { [xml]$xd = Get-Content $f.FullName -Raw -Encoding UTF8 } catch { continue }
+        foreach ($e in @($xd.LanguageData.ChildNodes | Where-Object { $_.NodeType -eq 'Element' })) {
+            $n++
+            if ($e.InnerText.Trim() -eq 'TODO' -or @($e.ChildNodes | Where-Object { $_.Name -eq 'li' -and $_.InnerText.Trim() -eq 'TODO' }).Count) { $todoN++ }
+        }
+    }
+    $progress[$d.Name.ToLower()] = [pscustomobject]@{ total = $n; faites = $n - $todoN }
+}
+$rowById = @{}; foreach ($x in $rows) { $rowById[$x.packageId.ToLower()] = $x }
+$quxTargets = @($tradTargets | Where-Object { $_.mod.packageId -eq 'qux.traductions' } | ForEach-Object { $_.targets })
+$modifs = @{}
+$modifCsv = Join-Path $here 'Traductions_tierces_modifications.csv'
+if (Test-Path $modifCsv) { foreach ($m in Import-Csv $modifCsv -Delimiter ';' -Encoding UTF8) { $modifs[$m.workshop] = 1 + [int]$modifs[$m.workshop] } }
+$tierces = foreach ($tt in $tradTargets | Where-Object { $_.mod.actif -eq '1' }) {
+    $r = $tt.mod; $isQux = $r.packageId -eq 'qux.traductions'
+    $active = @(); $missing = @()
+    foreach ($t in $tt.targets) {
+        $m = $byPid[$t]
+        if (-not $m -or $m.actif -ne '1' -or (Is-Trad $m) -or $m.auteurs -match 'Dibolic') { continue }
+        $active += $t
+        $row = $rowById[$t]; $p = $progress[$t]
+        if ($row -and $row.statut -match 'exclu|rien à traduire') { continue }
+        if (-not $isQux -and $quxTargets -contains $t) { continue }
+        if ($p -and $p.total -gt 0 -and $p.faites -eq $p.total) { continue }
+        $pct = if ($p -and $p.total -gt 0) { [math]::Floor(100.0 * $p.faites / $p.total) } else { 0 }
+        $missing += "$($m.nom) ($pct %)"
+    }
+    [pscustomobject]@{
+        traduction = $r.nom; packageId = $r.packageId; workshop = if ($r.source -eq 'workshop') { $r.dossier } else { 'local' }
+        ciblesActives = $active.Count; ciblesManquantes = $missing.Count
+        desactivable = if ($active.Count -eq 0) { 'oui (aucune cible active)' } elseif ($missing.Count -eq 0) { 'oui' } else { 'non' }
+        manquantes = (($missing | Select-Object -First 15) -join ' ; ') + $(if ($missing.Count -gt 15) { " ; … ($($missing.Count - 15) autres)" } else { '' })
+        autresApports = if ($modifs[$r.dossier]) { "$($modifs[$r.dossier]) (Traductions_tierces_modifications.csv)" } else { '' }
+    }
+}
+$tierces = @($tierces | Sort-Object @{ e = { $_.desactivable -like 'oui*' }; d = $true }, ciblesManquantes, traduction)
+$tierces | Export-Csv (Join-Path $here 'Traductions_tierces.csv') -Delimiter ';' -Encoding UTF8 -NoTypeInformation
+"Traductions tierces actives : $($tierces.Count) ; désactivables : $(@($tierces | Where-Object { $_.desactivable -like 'oui*' }).Count) (Traductions_tierces.csv)"

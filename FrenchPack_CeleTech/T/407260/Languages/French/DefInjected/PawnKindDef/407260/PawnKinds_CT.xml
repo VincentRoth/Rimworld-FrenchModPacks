@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Cyanith Logistic -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Logistic.label>Logisticien Cyanith</CT_Logistic.label>
+
+  <!-- EN: Cyanith Logistic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Logistic.labelPlural>Logisticiens Cyanith</CT_Logistic.labelPlural>
+
+  <!-- EN: Cyanith Logistic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Logistic.labelMale>Logisticien Cyanith</CT_Logistic.labelMale>
+
+  <!-- EN: Cyanith Logistic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Logistic.labelMalePlural>Logisticiens Cyanith</CT_Logistic.labelMalePlural>
+
+  <!-- EN: Cyanith Logistic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Logistic.labelFemale>Logisticienne Cyanith</CT_Logistic.labelFemale>
+
+  <!-- EN: Cyanith Logistic -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Logistic.labelFemalePlural>Logisticiennes Cyanith</CT_Logistic.labelFemalePlural>
+
+  <!-- EN: Cyanith Assault -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CT_Assault.label>Assaillant Cyanith</CT_Assault.label>
+
+  <!-- EN: Cyanith Assault -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CT_Assault.labelPlural>Assaillants Cyanith</CT_Assault.labelPlural>
+
+  <!-- EN: Cyanith Assault -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CT_Assault.labelMale>Assaillant Cyanith</CT_Assault.labelMale>
+
+  <!-- EN: Cyanith Assault -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CT_Assault.labelMalePlural>Assaillants Cyanith</CT_Assault.labelMalePlural>
+
+  <!-- EN: Cyanith Assault -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CT_Assault.labelFemale>Assaillante Cyanith</CT_Assault.labelFemale>
+
+  <!-- EN: Cyanith Assault -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <CT_Assault.labelFemalePlural>Assaillantes Cyanith</CT_Assault.labelFemalePlural>
+
+  <!-- EN: Cyanith Infantry -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Infantry.label>Fantassin Cyanith</CT_Infantry.label>
+
+  <!-- EN: Cyanith Infantry -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Infantry.labelPlural>Fantassins Cyanith</CT_Infantry.labelPlural>
+
+  <!-- EN: Cyanith Infantry -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Infantry.labelMale>Fantassin Cyanith</CT_Infantry.labelMale>
+
+  <!-- EN: Cyanith Infantry -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Infantry.labelMalePlural>Fantassins Cyanith</CT_Infantry.labelMalePlural>
+
+  <!-- EN: Cyanith Infantry -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Infantry.labelFemale>Fantassin Cyanith</CT_Infantry.labelFemale>
+
+  <!-- EN: Cyanith Infantry -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <CT_Infantry.labelFemalePlural>Fantassins Cyanith</CT_Infantry.labelFemalePlural>
+
+  <!-- EN: Cyanith Sniper -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CT_Sniper.label>Sniper Cyanith</CT_Sniper.label>
+
+  <!-- EN: Cyanith Sniper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CT_Sniper.labelPlural>Snipers Cyanith</CT_Sniper.labelPlural>
+
+  <!-- EN: Cyanith Sniper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CT_Sniper.labelMale>Sniper Cyanith</CT_Sniper.labelMale>
+
+  <!-- EN: Cyanith Sniper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CT_Sniper.labelMalePlural>Snipers Cyanith</CT_Sniper.labelMalePlural>
+
+  <!-- EN: Cyanith Sniper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CT_Sniper.labelFemale>Sniper Cyanith</CT_Sniper.labelFemale>
+
+  <!-- EN: Cyanith Sniper -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <CT_Sniper.labelFemalePlural>Snipers Cyanith</CT_Sniper.labelFemalePlural>
+
+  <!-- EN: Cyanith Elite -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CT_Elite.label>Élite Cyanith</CT_Elite.label>
+
+  <!-- EN: Cyanith Elite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CT_Elite.labelPlural>Élites Cyanith</CT_Elite.labelPlural>
+
+  <!-- EN: Cyanith Elite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CT_Elite.labelMale>Élite Cyanith</CT_Elite.labelMale>
+
+  <!-- EN: Cyanith Elite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CT_Elite.labelMalePlural>Élites Cyanith</CT_Elite.labelMalePlural>
+
+  <!-- EN: Cyanith Elite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CT_Elite.labelFemale>Élite Cyanith</CT_Elite.labelFemale>
+
+  <!-- EN: Cyanith Elite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <CT_Elite.labelFemalePlural>Élites Cyanith</CT_Elite.labelFemalePlural>
+
+  <!-- EN: Cyanith Commander -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CT_Commander.label>Commandant Cyanith</CT_Commander.label>
+
+  <!-- EN: Cyanith Commander -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CT_Commander.labelPlural>Commandants Cyanith</CT_Commander.labelPlural>
+
+  <!-- EN: Cyanith Commander -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CT_Commander.labelMale>Commandant Cyanith</CT_Commander.labelMale>
+
+  <!-- EN: Cyanith Commander -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CT_Commander.labelMalePlural>Commandants Cyanith</CT_Commander.labelMalePlural>
+
+  <!-- EN: Cyanith Commander -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CT_Commander.labelFemale>Commandante Cyanith</CT_Commander.labelFemale>
+
+  <!-- EN: Cyanith Commander -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <CT_Commander.labelFemalePlural>Commandantes Cyanith</CT_Commander.labelFemalePlural>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: scyther blade -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AG_ScytherHands.label>lame de faucheur</AG_ScytherHands.label>
+
+  <!-- EN: scyther blade -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <AG_ScytherHands.comps.HediffComp_VerbGiver.tools.scyther_blade.label>lame de faucheur</AG_ScytherHands.comps.HediffComp_VerbGiver.tools.scyther_blade.label>
+
+  <!-- EN: scyther blade -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AG_ScytherHands.labelNoun>lame de faucheur</AG_ScytherHands.labelNoun>
+
+  <!-- EN: claw -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <AG_CrabClaw.comps.HediffComp_VerbGiver.tools.claw.label>griffe</AG_CrabClaw.comps.HediffComp_VerbGiver.tools.claw.label>
+
+</LanguageData>

@@ -1,6 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
-    <li IfModActive="godsfathermixtape.worksitesexpanded">Translations/godsfathermixtape.worksitesexpanded</li>
+    <!-- sbz.vanillastuffcolors -->
+    <li IfModActive="sbz.vanillastuffcolors">T/71f143</li>
+    <!-- asp.halituisamaricanous -->
+    <li IfModActive="asp.halituisamaricanous">T/f49662</li>
+    <!-- anthitei.athsstylegothic.style -->
+    <li IfModActive="anthitei.athsstylegothic.style">T/d149af</li>
+    <!-- gulmadred.breedingritual -->
+    <li IfModActive="gulmadred.breedingritual">T/85520d</li>
+    <!-- mortstrudel.mortideologyenv -->
+    <li IfModActive="mortstrudel.mortideologyenv">T/6c06ba</li>
+    <!-- woolyung.dotheritualsyourselves -->
+    <li IfModActive="woolyung.dotheritualsyourselves">T/21c695</li>
+    <!-- redmattis.dryads -->
+    <li IfModActive="redmattis.dryads">T/fe9f37</li>
+    <!-- sflegion.genomist.continued -->
+    <li IfModActive="sflegion.genomist.continued">T/e739a6</li>
+    <!-- amegakull.scvrole -->
+    <li IfModActive="amegakull.scvrole">T/536d5c</li>
+    <!-- sinnamon.moreritualrewards -->
+    <li IfModActive="sinnamon.moreritualrewards">T/6555bf</li>
+    <!-- gilith.newritualreward -->
+    <li IfModActive="gilith.newritualreward">T/8bfef5</li>
+    <!-- joseasoler.peerpressure -->
+    <li IfModActive="joseasoler.peerpressure">T/d09eed</li>
+    <!-- delmaintweaks.ritualsizeattenuation -->
+    <li IfModActive="delmaintweaks.ritualsizeattenuation">T/550c37</li>
+    <!-- avilmask.selfdyeing -->
+    <li IfModActive="avilmask.selfdyeing">T/2fd471</li>
+    <!-- godsfathermixtape.worksitesexpanded -->
+    <li IfModActive="godsfathermixtape.worksitesexpanded">T/734bc6</li>
   </v1.6>
 </loadFolders>

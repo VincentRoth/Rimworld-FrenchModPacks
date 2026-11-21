@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: autocannon shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VGE_Bullet_GravshipAutocannon.label>obus de canon auto</VGE_Bullet_GravshipAutocannon.label>
+
+  <!-- EN: Uranium slugs -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_GaussHowitzer.comps.CompRefuelable.fuelLabel>Balles d'uranium</VGE_GaussHowitzer.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Uranium slugs -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>Balles d'uranium</VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Missing rockets -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VGE_JavelinLauncher.comps.CompRefuelable.outOfFuelMessage>Roquettes manquantes</VGE_JavelinLauncher.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: activate -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.medieval) : à relire -->
+  <VGE_LargeGravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>activer</VGE_LargeGravshipShieldGenerator.comps.CompInteractable_GravshipShieldGenerator.jobString>
+
+</LanguageData>

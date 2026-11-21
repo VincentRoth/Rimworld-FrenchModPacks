@@ -1,4 +1,4 @@
-<#
+﻿<#
 .SYNOPSIS
     Etat d'avancement des traductions par famille (et par mod avec -Detail).
 
@@ -35,6 +35,15 @@ $families = Get-Content (Join-Path $root 'Families.json') -Raw -Encoding UTF8 | 
 $onlyList = @($Only | ForEach-Object { $_ -split '[,;]' } | ForEach-Object { $_.Trim() } | Where-Object { $_ } |
     ForEach-Object { if ($_ -like 'FrenchPack_*') { $_ } else { "FrenchPack_$_" } })
 
+# An entry left empty is translated when the English text is empty too (EN: comment above it).
+function Test-EmptyEnglish($el) {
+    $n = $el.PreviousSibling
+    while ($n -and $n.NodeType -ne 'Element') {
+        if ($n.NodeType -eq 'Comment' -and $n.Value.Trim().StartsWith('EN:')) { return $n.Value.Trim().Substring(3).Trim() -eq '' }
+        $n = $n.PreviousSibling
+    }
+    return $false
+}
 function Count-Mod([string]$packageId) {
     $dir = Join-Path $OutRoot "$packageId\Languages\French"
     $total = 0; $done = 0
@@ -46,7 +55,7 @@ function Count-Mod([string]$packageId) {
             $total++
             $lis = @($el.ChildNodes | Where-Object { $_.NodeType -eq 'Element' -and $_.Name -eq 'li' })
             if ($lis.Count -gt 0) { $todo = @($lis | Where-Object { $_.InnerText.Trim() -eq $Placeholder }).Count -gt 0 }
-            else { $todo = ($el.InnerText.Trim() -eq $Placeholder) -or ($el.InnerText.Trim() -eq '') }
+            else { $todo = ($el.InnerText.Trim() -eq $Placeholder) -or ($el.InnerText.Trim() -eq '' -and -not (Test-EmptyEnglish $el)) }
             if (-not $todo) { $done++ }
         }
     }

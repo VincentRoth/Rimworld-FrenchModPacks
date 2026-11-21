@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: amber -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <BMT_AmberResource.label>ambre</BMT_AmberResource.label>
+
+  <!-- EN: amber -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <BMT_AmberResource.stuffProps.stuffAdjective>ambre</BMT_AmberResource.stuffProps.stuffAdjective>
+
+</LanguageData>

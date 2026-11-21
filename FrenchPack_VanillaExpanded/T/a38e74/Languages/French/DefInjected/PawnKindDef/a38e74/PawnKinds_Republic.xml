@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: villager -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_RepublicVillager.label>villageois</VFEC_RepublicVillager.label>
+
+  <!-- EN: villager -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_RepublicVillager.labelPlural>villageois</VFEC_RepublicVillager.labelPlural>
+
+  <!-- EN: villager -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_RepublicVillager.labelMale>villageois</VFEC_RepublicVillager.labelMale>
+
+  <!-- EN: villager -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_RepublicVillager.labelMalePlural>villageois</VFEC_RepublicVillager.labelMalePlural>
+
+  <!-- EN: villager -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_RepublicVillager.labelFemale>villageoise</VFEC_RepublicVillager.labelFemale>
+
+  <!-- EN: villager -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_RepublicVillager.labelFemalePlural>villageoises</VFEC_RepublicVillager.labelFemalePlural>
+
+  <!-- EN: trader -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <VFEC_RepublicTrader.label>marchand</VFEC_RepublicTrader.label>
+
+  <!-- EN: trader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <VFEC_RepublicTrader.labelPlural>marchands</VFEC_RepublicTrader.labelPlural>
+
+  <!-- EN: trader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <VFEC_RepublicTrader.labelMale>marchand</VFEC_RepublicTrader.labelMale>
+
+  <!-- EN: trader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <VFEC_RepublicTrader.labelMalePlural>marchands</VFEC_RepublicTrader.labelMalePlural>
+
+  <!-- EN: trader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <VFEC_RepublicTrader.labelFemale>marchande</VFEC_RepublicTrader.labelFemale>
+
+  <!-- EN: trader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
+  <VFEC_RepublicTrader.labelFemalePlural>marchandes</VFEC_RepublicTrader.labelFemalePlural>
+
+  <!-- EN: town guard -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_TownGuard.label>garde de la ville</VFEC_TownGuard.label>
+
+  <!-- EN: town guard -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_TownGuard.labelPlural>gardes de la ville</VFEC_TownGuard.labelPlural>
+
+  <!-- EN: town guard -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_TownGuard.labelMale>garde de la ville</VFEC_TownGuard.labelMale>
+
+  <!-- EN: town guard -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_TownGuard.labelMalePlural>gardes de la ville</VFEC_TownGuard.labelMalePlural>
+
+  <!-- EN: town guard -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_TownGuard.labelFemale>garde de la ville</VFEC_TownGuard.labelFemale>
+
+  <!-- EN: town guard -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
+  <VFEC_TownGuard.labelFemalePlural>gardes de la ville</VFEC_TownGuard.labelFemalePlural>
+
+</LanguageData>

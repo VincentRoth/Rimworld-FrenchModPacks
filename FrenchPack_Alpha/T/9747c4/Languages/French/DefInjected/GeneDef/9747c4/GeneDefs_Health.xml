@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sickly -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AG_Gene_VeryWeakImmunity.labelShortAdj>maladif</AG_Gene_VeryWeakImmunity.labelShortAdj>
+
+  <!-- EN: sick -->
+  <AG_Gene_VeryWeakImmunity.symbolPack.prefixSymbols.0.symbol>malade</AG_Gene_VeryWeakImmunity.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: frail -->
+  <AG_Gene_VeryWeakImmunity.symbolPack.prefixSymbols.1.symbol>frêle</AG_Gene_VeryWeakImmunity.symbolPack.prefixSymbols.1.symbol>
+
+</LanguageData>

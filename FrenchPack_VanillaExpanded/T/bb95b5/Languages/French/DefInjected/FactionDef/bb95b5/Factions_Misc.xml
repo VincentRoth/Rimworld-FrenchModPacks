@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <VFEP_Junkers.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEP_Junkers.messageDefendersAttacking>
+
+  <!-- EN: {0} from {1} are attacking your {2}. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <VFEP_Mercenaries.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEP_Mercenaries.messageDefendersAttacking>
+
+  <!-- EN: mercenary -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEP_Mercenaries.pawnSingular>mercenaire</VFEP_Mercenaries.pawnSingular>
+
+</LanguageData>

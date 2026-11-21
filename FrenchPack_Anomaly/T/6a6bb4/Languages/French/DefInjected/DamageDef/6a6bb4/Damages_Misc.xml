@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: nerve -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <Gha_Plasma_Nerve.label>nerf</Gha_Plasma_Nerve.label>
+
+  <!-- EN: {0} has been killed by nerve shock. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <Gha_Plasma_Nerve.deathMessage>{0} a été tué par un choc nerveux.</Gha_Plasma_Nerve.deathMessage>
+
+</LanguageData>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <VFEP_ShipChunkGauntletTurret.comps.Fueled.fuelLabel>Tirs avant changement de canon</VFEP_ShipChunkGauntletTurret.comps.Fueled.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VFEP_ShipChunkGauntletTurret.comps.Fueled.fuelGizmoLabel>Durabilité du canon</VFEP_ShipChunkGauntletTurret.comps.Fueled.fuelGizmoLabel>
+
+</LanguageData>

@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Odyssey</packageId>
   <name>Traductions françaises - Odyssey</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Odyssey (gravships, espace, navettes). Principaux mods : Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Vanilla Landmarks Expanded, Gravship Voyage, GravTech…
+  <description>Traductions françaises de mods autour du DLC Odyssey (gravships, espace, navettes). Principaux mods : Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Vanilla Landmarks Expanded, GravTech, Gravship Voyage…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -49,6 +49,8 @@ Mods couverts :
 * StK VacDoors
 * Transparent Substructure
 * Trystan Traveller's Shuttle Schematics
+* Unique Melee Weapons
+* Unique Weapons Unbound
 * VacSlipsuit
 * Vanilla Gravship Expanded - Chapter 1
 * Vanilla Gravship Expanded - Chapter 2
@@ -99,6 +101,8 @@ Mods couverts :
     <li>stk.vacbarrierenabler</li>
     <li>aelanna.transparentsubstructure</li>
     <li>trouperton.trystantravellersshuttleschematics</li>
+    <li>shunter.uniquemeleeweapons</li>
+    <li>shunter.uniqueweaponsunbound</li>
     <li>kilo.vacslipsuit</li>
     <li>vanillaexpanded.gravship</li>
     <li>vanillaexpanded.gravship2</li>

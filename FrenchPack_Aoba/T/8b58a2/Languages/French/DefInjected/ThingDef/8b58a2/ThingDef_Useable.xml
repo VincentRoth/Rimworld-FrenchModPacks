@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Take {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_SurgicalBag.ingestible.ingestCommandString>Prendre {0}</AM_SurgicalBag.ingestible.ingestCommandString>
+
+  <!-- EN: Taking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_SurgicalBag.ingestible.ingestReportString>Prend {0}.</AM_SurgicalBag.ingestible.ingestReportString>
+
+  <!-- EN: Take {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_BigSurgicalBag.ingestible.ingestCommandString>Prendre {0}</AM_BigSurgicalBag.ingestible.ingestCommandString>
+
+  <!-- EN: Taking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_BigSurgicalBag.ingestible.ingestReportString>Prend {0}.</AM_BigSurgicalBag.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <AM_MetalbloodInjector.comps.CompUsable.useLabel>Utiliser {0_label}</AM_MetalbloodInjector.comps.CompUsable.useLabel>
+
+  <!-- EN: inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AM_MetalbloodInjector.ingestible.ingestCommandString>S'injecter {0}</AM_MetalbloodInjector.ingestible.ingestCommandString>
+
+  <!-- EN: injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AM_MetalbloodInjector.ingestible.ingestReportString>S'injecte {0}.</AM_MetalbloodInjector.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <AM_AnalgesicRegenerationInjector.comps.CompUsable.useLabel>Utiliser {0_label}</AM_AnalgesicRegenerationInjector.comps.CompUsable.useLabel>
+
+  <!-- EN: inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AM_AnalgesicRegenerationInjector.ingestible.ingestCommandString>S'injecter {0}</AM_AnalgesicRegenerationInjector.ingestible.ingestCommandString>
+
+  <!-- EN: injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AM_AnalgesicRegenerationInjector.ingestible.ingestReportString>S'injecte {0}.</AM_AnalgesicRegenerationInjector.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <AM_CellRegenerationInjector.comps.CompUsable.useLabel>Utiliser {0_label}</AM_CellRegenerationInjector.comps.CompUsable.useLabel>
+
+  <!-- EN: inject {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AM_CellRegenerationInjector.ingestible.ingestCommandString>S'injecter {0}</AM_CellRegenerationInjector.ingestible.ingestCommandString>
+
+  <!-- EN: injecting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <AM_CellRegenerationInjector.ingestible.ingestReportString>S'injecte {0}.</AM_CellRegenerationInjector.ingestible.ingestReportString>
+
+  <!-- EN: Take {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_Ibuprofen.ingestible.ingestCommandString>Prendre {0}</AM_Ibuprofen.ingestible.ingestCommandString>
+
+  <!-- EN: Taking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_Ibuprofen.ingestible.ingestReportString>Prend {0}.</AM_Ibuprofen.ingestible.ingestReportString>
+
+  <!-- EN: Take {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_Antibiotic.ingestible.ingestCommandString>Prendre {0}</AM_Antibiotic.ingestible.ingestCommandString>
+
+  <!-- EN: Taking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AM_Antibiotic.ingestible.ingestReportString>Prend {0}.</AM_Antibiotic.ingestible.ingestReportString>
+
+</LanguageData>

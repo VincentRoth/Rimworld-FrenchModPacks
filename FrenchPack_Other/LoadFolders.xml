@@ -1,6 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
-    <li IfModActive="akaired.rimworldcourier">Translations/akaired.rimworldcourier</li>
+    <!-- frozensnowfox.frozensnowfoxtweaks -->
+    <li IfModActive="frozensnowfox.frozensnowfoxtweaks">T/dadb33</li>
+    <!-- ebsg.framework -->
+    <li IfModActive="ebsg.framework">T/7f9842</li>
+    <!-- notdvd.fraymod -->
+    <li IfModActive="notdvd.fraymod">T/0d51ea</li>
+    <!-- danzinagri.mmmm.integrations.buildings -->
+    <li IfModActive="danzinagri.mmmm.integrations.buildings">T/c925ed</li>
+    <!-- nightmare.core -->
+    <li IfModActive="nightmare.core">T/44d2a6</li>
+    <!-- ogre.ogrestack -->
+    <li IfModActive="ogre.ogrestack">T/191dcc</li>
+    <!-- scorpio.resourcedictionary -->
+    <li IfModActive="scorpio.resourcedictionary">T/6ba603</li>
+    <!-- akaired.rimworldcourier -->
+    <li IfModActive="akaired.rimworldcourier">T/92c0a0</li>
+    <!-- neronix17.toolbox -->
+    <li IfModActive="neronix17.toolbox">T/cc7f6a</li>
+    <!-- neronix17.tweaksgalore -->
+    <li IfModActive="neronix17.tweaksgalore">T/d91cc2</li>
+    <!-- nuanki.unlimitedreborn -->
+    <li IfModActive="nuanki.unlimitedreborn">T/6a31b1</li>
+    <!-- imranfish.xmlextensions -->
+    <li IfModActive="imranfish.xmlextensions">T/6bfa78</li>
   </v1.6>
 </loadFolders>

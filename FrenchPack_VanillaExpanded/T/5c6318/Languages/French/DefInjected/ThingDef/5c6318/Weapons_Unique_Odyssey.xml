@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Bow_Crossbow_Unique.tools.limb.label>branche</VWE_Bow_Crossbow_Unique.tools.limb.label>
+
+  <!-- EN: poke -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Bow_Crossbow_Unique.tools.poke.label>estoc</VWE_Bow_Crossbow_Unique.tools.poke.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Bow_Long_Unique.tools.limb.label>branche</VWE_Bow_Long_Unique.tools.limb.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: limb -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Bow_Compound_Unique.tools.limb.label>branche</VWE_Bow_Compound_Unique.tools.limb.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Gun_HandCannon_Unique.tools.grip.label>poignée</VWE_Gun_HandCannon_Unique.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_HandCannon_Unique.tools.barrel.label>canon</VWE_Gun_HandCannon_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Gun_CombatHandgun_Unique.tools.grip.label>poignée</VWE_Gun_CombatHandgun_Unique.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_CombatHandgun_Unique.tools.barrel.label>canon</VWE_Gun_CombatHandgun_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_SawedOffShotgun_Unique.tools.stock.label>crosse</VWE_Gun_SawedOffShotgun_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_SawedOffShotgun_Unique.tools.barrel.label>canon</VWE_Gun_SawedOffShotgun_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.tools.stock.label>crosse</VWE_Gun_SemiAutomaticRifle_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.tools.barrel.label>canon</VWE_Gun_SemiAutomaticRifle_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_LeverActionRifle_Unique.tools.stock.label>crosse</VWE_Gun_LeverActionRifle_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_LeverActionRifle_Unique.tools.barrel.label>canon</VWE_Gun_LeverActionRifle_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_TrenchGun_Unique.tools.stock.label>crosse</VWE_Gun_TrenchGun_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_TrenchGun_Unique.tools.barrel.label>canon</VWE_Gun_TrenchGun_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Gun_LightSMG_Unique.tools.grip.label>poignée</VWE_Gun_LightSMG_Unique.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_LightSMG_Unique.tools.barrel.label>canon</VWE_Gun_LightSMG_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: grip -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VWE_Gun_SMG_Unique.tools.grip.label>poignée</VWE_Gun_SMG_Unique.tools.grip.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_SMG_Unique.tools.barrel.label>canon</VWE_Gun_SMG_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_HMG_Unique.tools.stock.label>crosse</VWE_Gun_HMG_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_HMG_Unique.tools.barrel.label>canon</VWE_Gun_HMG_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_ServiceRifle_Unique.tools.stock.label>crosse</VWE_Gun_ServiceRifle_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_ServiceRifle_Unique.tools.barrel.label>canon</VWE_Gun_ServiceRifle_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_BattleRifle_Unique.tools.stock.label>crosse</VWE_Gun_BattleRifle_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_BattleRifle_Unique.tools.barrel.label>canon</VWE_Gun_BattleRifle_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_Carbine_Unique.tools.stock.label>crosse</VWE_Gun_Carbine_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_Carbine_Unique.tools.barrel.label>canon</VWE_Gun_Carbine_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_MarksmanRifle_Unique.tools.stock.label>crosse</VWE_Gun_MarksmanRifle_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_MarksmanRifle_Unique.tools.barrel.label>canon</VWE_Gun_MarksmanRifle_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_AntiMaterialRifle_Unique.tools.stock.label>crosse</VWE_Gun_AntiMaterialRifle_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_AntiMaterialRifle_Unique.tools.barrel.label>canon</VWE_Gun_AntiMaterialRifle_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_ChargePistol_Unique.tools.stock.label>crosse</VWE_Gun_ChargePistol_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_ChargePistol_Unique.tools.barrel.label>canon</VWE_Gun_ChargePistol_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_ChargeShotgun_Unique.tools.stock.label>crosse</VWE_Gun_ChargeShotgun_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_ChargeShotgun_Unique.tools.barrel.label>canon</VWE_Gun_ChargeShotgun_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_ChargeSMG_Unique.tools.stock.label>crosse</VWE_Gun_ChargeSMG_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_ChargeSMG_Unique.tools.barrel.label>canon</VWE_Gun_ChargeSMG_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_ChargeLMG_Unique.tools.barrel.label>canon</VWE_Gun_ChargeLMG_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_ChargeMinigun_Unique.tools.barrel.label>canon</VWE_Gun_ChargeMinigun_Unique.tools.barrel.label>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VWE_Gun_ChargeSniperRifle_Unique.tools.stock.label>crosse</VWE_Gun_ChargeSniperRifle_Unique.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VWE_Gun_ChargeSniperRifle_Unique.tools.barrel.label>canon</VWE_Gun_ChargeSniperRifle_Unique.tools.barrel.label>
+
+</LanguageData>

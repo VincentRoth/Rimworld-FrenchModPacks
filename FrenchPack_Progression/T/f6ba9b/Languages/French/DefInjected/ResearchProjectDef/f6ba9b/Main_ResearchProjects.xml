@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Construct a heavy table for butchering dead creatures into pieces of raw meat for meal preperation. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_ButcherTable.description>Vous permet de construire une lourde table pour découper les créatures mortes en morceaux de viande crue destinés à la cuisine.</Ferny_ButcherTable.description>
+
+  <!-- EN: Electric stove -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <Ferny_ElectricStove.label>cuisinière électrique</Ferny_ElectricStove.label>
+
+  <!-- EN: Learn to build an electric cooking station for more reliable meal preparation. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_ElectricStove.description>Vous apprend à construire un poste de cuisson électrique pour préparer les plats de façon plus fiable.</Ferny_ElectricStove.description>
+
+</LanguageData>

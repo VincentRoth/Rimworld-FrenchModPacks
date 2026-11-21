@@ -9,8 +9,11 @@ Liste de tous les mods actifs (et des mods inactifs d'une même série), avec le
 | `Inventaire_mods.csv` | Une ligne par mod : famille proposée et raison, actif, volume (`entrees`, `mesure`), `statut`, famille actuelle dans le pack, domaine de l'audit, traductions de référence (`referenceFr`), dossier workshop, description. Séparateur `;`, UTF-8 avec BOM, toutes les cellules entre guillemets. |
 | `Synthese_familles.csv` | Par famille (triée par nom) : nombre de mods, inactifs, entrées, mods déjà extraits, mods avec une traduction de référence, cinq plus gros mods. |
 | `Choix_familles.csv` | Choix manuels de famille (`packageId;famille;nom`), prioritaires sur toutes les règles. Issu de la relecture du 18/11/2026. Modifier ici, puis régénérer. |
-| `Export-Families.ps1` | Réécrit `Families.json` et les résumés de `Descriptions.fr.json` à partir de l'inventaire (`-WhatIf` pour un aperçu). Les mods déjà dans `Families.json` sont gardés. |
-| `New-Inventaire.ps1` | Régénère les deux CSV (scan, mesure, classement). |
+| `Export-Families.ps1` | Réécrit `Families.json` et les résumés de `Descriptions.fr.json` à partir de l'inventaire (`-WhatIf` pour un aperçu). Les mods déjà dans `Families.json` sont gardés, même s'ils ont quitté l'inventaire (désinstallés ou désactivés hors série) : ils restent dans leur famille actuelle, car le pack publié peut servir à d'autres joueurs. |
+| `Traductions_tierces.csv` | Une ligne par mod de traduction tiers actif : `traduction;packageId;workshop;ciblesActives;ciblesManquantes;desactivable;manquantes;autresApports`. Une cible active est couverte si elle est traduite à 100 % dans `out\` (entrée vide en anglais comptée comme traduite), couverte par Qux (sauf pour Qux lui-même), ou sans besoin (français embarqué à jour, rien à traduire). `desactivable` = `oui` quand toutes le sont ; les cibles absentes ou inactives ne bloquent pas. `manquantes` : cibles non couvertes avec leur avancement. `autresApports` : lignes de `Traductions_tierces_modifications.csv` (images, contenu ajouté), à relire avant de désactiver. Relevé du 21/11/2026 : 64 désactivables sur 96. |
+| `New-Inventaire.ps1` | Régénère les CSV ci-dessus (scan, mesure, classement, traductions tierces). |
+| `Defs_retirees.csv` | Defs d'un mod retirées par un autre (`packageId;type;defName;retire_par;source`), lu par `Sync-Translations.ps1` : leurs clés vont dans « O sans P » (`IfModNotActive`). Créé le 21/11/2026 pour EPOE Forked et EPOE Royalty retirés par MSE2 (tiré des `Removals.xml` de `ModSpecific\EPOE-F*` ; MSE2 renomme les anciens noms vers les defs vanilla, nos textes s'y reportaient). À régénérer si MSE2 change ses retraits. |
+| `Mods_couverts_hors_pack.csv` | Mods visés par une traduction tierce (hors Qux, Vanilla Mega Pack et Alpha) qui ne sont pas dans le pack : `traduction;workshopTraduction;packageId;nom;dossierDansTraduction;etat;couvertParQux;volumeEstime`. État : absent (non installé), installé inactif, français embarqué, rien à traduire. À reprendre pour élargir le pack (relevé du 21/11/2026, 153 lignes, dont 133 mods non installés : on n'en connaît que le packageId et le dossier dans la traduction). |
 | `Scan\` | Scanner C# (lecture seule) appelé par le script. |
 | `work\` | Fichiers intermédiaires et mesures de l'extracteur (ignoré par git). |
 
@@ -50,6 +53,8 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Inventaire\New-Inventaire.
   - Noxpor et Baboun666.
   
   Le `LoadFolders.xml` du pack Qux ne déclare que `<v1.7>`, si bien que ses traductions ne se chargent plus en 1.6. C'est constaté en jeu, et l'auteur a été prévenu le 17/11/2026. Il reste quand même une référence : ses cibles sont lues dans tous les `LoadFolders*.xml`, quelle que soit la version.
+
+  Certaines de ces traductions apportent autre chose que du texte : images traduites, contenu ajouté, patchs d'équilibrage. Relevé du 21/11/2026 et action retenue pour chaque point : `Traductions_tierces_modifications.csv` (`;`, UTF-8 BOM). **Décision du 21/11/2026** : seuls les 52 panneaux muraux de Vanilla Furniture Expanded - Props and Decor (mots peints, `DecalWord*`) sont à traduire par nous, en images ; il faudra pour cela un dossier `Textures` conditionnel dans la famille Vanilla Expanded (la synchro ne copie aujourd'hui que `Languages`). Rien d'autre n'est à reprendre de ces mods pour la traduction ; le contenu ajouté se discute point par point.
 
 ## État au 18/11/2026 (après relecture)
 
@@ -114,6 +119,13 @@ Mods et entrées : à traduire seulement. Les cinq plus gros mods de chaque fami
 - Tous les mods de ferny vont dans `Progression`, y compris ses mods inactifs (16 de plus, ≈ 1 200 entrées).
 - Ce qui traite exclusivement de la prison va dans `Factions` (Arrest Here!, Prison Commons, Prisoners Should Fear Turrets…).
 - L'abattage (slaughter) va dans `Production`. Ce qui concerne les animaux va dans `Biomes` (dressage, apprivoisement, Animal Tab…), sauf les constructions (lits pour animaux → `Construction`). Restent à part par choix : EPOE surgeries for animals (`Implants`), Livestock Traders et Mechs and Animals for NPC Factions (`Factions`), Style Revised – Animalist (`Ideologie`), Prisoner Jumpsuits (`Equipement`).
+
+19/11/2026 :
+- **Requalifier un mod isolé pendant la traduction** : un mod qui n'appartient à aucune série (même série de mods ou même auteur, add-on d'un mod central) peut changer de famille si ses textes relèvent surtout d'une autre famille. Exemple : un mod classé `Other` d'après son nom, dont presque tous les textes portent sur des implants, passe dans `Implants`. Les mods d'une série et leurs add-ons ne bougent pas. Pour requalifier :
+  1. **proposer le déplacement à l'utilisateur et attendre sa confirmation**, avant tout autre changement : on évite un travail qui pourrait être annulé. Donner le mod, la famille actuelle, la famille proposée, et pourquoi (ce que disent ses textes) ;
+  2. une fois confirmé, ajouter une ligne dans `Choix_familles.csv` ;
+  3. lancer `New-Inventaire.ps1 -SkipScan -SkipMeasure`, puis `Export-Families.ps1` ;
+  4. relancer `Sync-Translations.ps1`.
 
 ## Décisions à prendre
 

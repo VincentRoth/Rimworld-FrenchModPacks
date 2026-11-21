@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AM_ToxicBuildup.stages.initial-0.label>initial</AM_ToxicBuildup.stages.initial-0.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AM_ToxicBuildup.stages.initial-1.label>initial</AM_ToxicBuildup.stages.initial-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AM_ToxicBuildup.stages.minor.label>mineur</AM_ToxicBuildup.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AM_ToxicBuildup.stages.moderate.label>modéré</AM_ToxicBuildup.stages.moderate.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AM_ToxicBuildup.stages.serious.label>grave</AM_ToxicBuildup.stages.serious.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AM_ToxicBuildup.stages.extreme.label>extrême</AM_ToxicBuildup.stages.extreme.label>
+
+  <!-- EN: critical -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AM_Kamikaze.stages.critical.label>critique</AM_Kamikaze.stages.critical.label>
+
+</LanguageData>

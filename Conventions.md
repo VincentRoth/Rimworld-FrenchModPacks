@@ -1,0 +1,143 @@
+# Conventions de traduction
+
+Règles suivies pour toutes les familles du pack. Les termes un par un sont dans [`Glossaire.csv`](Glossaire.csv). Ce fichier n'est pas déployé : `Deploy-Mod.ps1` ne copie que les dossiers des familles.
+
+Source des règles : la traduction française officielle de Core et des DLC (Royalty, Ideology, Biotech, Anomaly, Odyssey), mesurée sur les fichiers `DefInjected` et `Keyed` du jeu (relevé du 19/11/2026). Quand un comptage est donné, il vient de ce relevé.
+
+## 0. Méthode : les termes d'abord
+
+Pour chaque mod, et pour chaque famille, avant la traduction complète :
+
+1. **Relever les termes nouveaux** : noms de factions, d'objets, de ressources, de mécanismes, d'onglets, mots inventés. Ce sont ceux qui sont absents de `Glossaire.csv` et de la traduction officielle.
+2. **Chercher l'existant** dans cet ordre :
+   - le glossaire ;
+   - la traduction officielle : `Officiel.csv` (anglais → français de Core et des DLC, régénéré par `New-Officiel.ps1` ; colonne `variantes` > 1 = l'officiel n'est pas cohérent, choisir la forme la plus fréquente ou la plus juste) ;
+   - nos traductions dans `TranslationExtractTool\out\` (`grep` sur le terme anglais) ;
+   - les traductions de référence ([Fr] de Joedox, Qux, Noxpor).
+3. **Proposer les termes à l'utilisateur** avec leur contexte (texte anglais, mod, ce que fait l'objet) et une recommandation. Ne pas fixer seul un terme nouveau qui revient souvent ou qui structure le mod.
+4. **Les inscrire dans le glossaire** (statut `validé`, ou `proposé` en attendant), puis seulement traduire le mod.
+5. **Quand un terme validé change**, le remplacer partout dans `out\` en vérifiant les accords :
+   - le genre (« armure » → « sarcophage » : passage au masculin) ;
+   - l'élision (« d'armure » → « de sarcophage ») ;
+   - les formes au pluriel et au féminin.
+
+   Il faut aussi relancer `Sync-Translations.ps1`.
+
+Pendant la traduction :
+- **Formes de PawnKind** (`labelPlural`, `labelFemale`, `labelFemalePlural`) : la mémoire de traduction les remplit avec le masculin singulier, il faut les accorder à la main.
+- **Élision** : « de » et « que » devant une voyelle ou un h muet (« prothèse d'orteil », jamais « de orteil »).
+- **Symboles** (`{PAWN_...}`, `[PAWN_...]`, `{0}`, `TargetA`) : les garder tels quels. Les possessifs anglais peuvent disparaître si le français n'en a pas besoin.
+
+## 1. Vocabulaire
+
+- **Reprendre le terme officiel** quand il existe, même s'il est discutable, sauf écart validé et noté dans le glossaire (colonne `officiel`). Exemple d'écart : *incendiary launcher* = « lanceur incendiaire » et non « lance-flammes ».
+- **Chercher une traduction existante dans `out\`** avant de fixer un terme nouveau (cas « rachis de contrôle », déjà employé dans le mod Control Spine).
+- Les noms de ressources gardés en anglais par l'officiel restent en anglais, ainsi que leurs dérivés : *chemfuel*, *deepchem*, *smokeleaf*, *mechanitor*.
+- *Pawn* = « colon », jamais « pion ».
+- *Mechanoid* / *mech* = « mécanoïde », en forme complète partout où elle tient, par cohérence. « méca » seulement quand la place manque vraiment (libellé court, bouton) ; jamais « mécha » (décision du 19/11/2026). L'officiel n'a que « mécanoïde », ou « mech » invariable dans quelques libellés. **Exception de la série Aoba** (DMS, Fortified, USAC, Cinders, Exosuit et extensions ; décision du 21/11/2026) : leurs robots de guerre et les machines pilotées sont des « méchas » (*mech*, *mecha*) ; les robots à taille humaine sont des « automatroïdes » (*automatroid*) ; « mécanoïde » reste pour les mécanoïdes de RimWorld, quand l'anglais dit *mechanoid* (« construit à l'image d'autres mécanoïdes », fiches d'information de Fortified sur le contrôle par un mechanitor).
+- Vouvoiement du joueur (« vous ») : 1 453 occurrences contre une poignée de « tu », qui sont des dialogues.
+- **Générateurs de noms** (règles `RulePackDef` et fichiers `Strings/Names`, `Strings/Words`) : un nom fait de **mots qui ont un sens** se traduit (*Scratch*, *Rose*, *Fang* → « Griffe », « Rose », « Croc »), comme l'officiel pour les noms tribaux, construits avec `[Color]` et `[Animal]` traduits. Un nom **inventé** (syllabes, noms propres : prénoms Spiralborn *Gildarin*, *Quessiel*) reste tel quel. Décision du 21/11/2026 (cas Fer'Liebor). Les mots retenus sont proposés à l'utilisateur comme les autres termes (§0).
+  **Majuscules des noms générés** : en anglais le jeu met une majuscule à chaque mot du nom (`ToTitleCaseSmart`), en français seulement à la première lettre du nom complet (`LanguageWorker.ToTitleCase` → `CapitalizeFirst`, vérifié dans le code le 21/11/2026). Le premier mot peut rester en minuscule ; tout mot qui doit porter une majuscule ailleurs (nom de famille, second prénom) l'écrit lui-même, comme l'officiel avec ses listes `_Cap` (`[WordTribal_Cap]`). Cas Fer'Liebor : préfixes de nom de famille « Ardoise », « Marbre »… → « Griffure Ardoisesang ».
+
+## 2. Majuscules
+
+Le jeu met lui-même la majuscule à l'affichage (`LabelCap`). Les libellés s'écrivent donc **en minuscules**, sauf les noms propres. Exceptions officielles : quelques titres.
+
+| Type de texte | Officiel (min. / maj.) | Règle |
+|---|---|---|
+| `ThingDef.label` (objets, bâtiments, armes) | 2 115 / 243 | minuscules (les majuscules officielles sont surtout des effets « Particule ») |
+| `ResearchProjectDef.label` (recherches) | 156 / 5 | minuscules |
+| `DesignationCategoryDef.label` (onglets Architecte) | 15 / 0 | minuscules |
+| `RecipeDef.label`, `HediffDef`, `TraitDef`, `PawnKindDef`, `AbilityDef`, `TerrainDef`, `WorkGiverDef` | quasi tout en minuscules | minuscules |
+| `ThoughtDef.label` (humeurs) | 1 173 / 63 | minuscules |
+| `StatDef.label` | 212 / 31 | minuscules |
+| `WorkTypeDef.label`, `StatCategoryDef`, `ConceptDef`, `ScenarioDef` | majuscules | majuscule initiale (titres) |
+| `StorytellerDef.label` | — | nom propre + qualificatif traduit, voir §5 |
+
+Noms propres qui gardent leur majuscule :
+- les noms de mods ou de marques (*Dead Man's Switch*, *Rim of War*, *Dragoon*, *Exosuit*) ;
+- les fêtes (*Frostivus*) ;
+- les noms de drogues ou de boissons, comme l'officiel *Yayo* et *Flake*.
+
+Les sigles restent en capitales (DMR, FM, PDW, ADP, USAC).
+
+**Interfaces des mods** (vérifié par décompilation le 19/11/2026) : un def propre à un mod n'est capitalisé que si le mod affiche son libellé avec `LabelCap`. Avant de changer la casse d'un nouveau type, vérifier son code.
+
+| Affichage | Types de def | Règle |
+|---|---|---|
+| `LabelCap` (majuscule ajoutée) | Better Architect (onglets), noms de tourelles de Vehicle Framework (`VehicleTurretDef.label`), Better Research Menu (`ResearchClusterDef`), Aquariums (décorations), PipeSystem (`ProcessDef`), Character Development (`WQ_BaseDef`), catégories de Tweaks Galore, onglets de recherche (`ResearchTabDef`) et colonnes de tableau (`PawnColumnDef`) du jeu, `JobDef.reportString` du jeu | minuscules |
+| tel quel, en titre ou en liste | fonds d'écran de VBE (menu déroulant), emplacements de Sandy's RPG Inventory (infobulle), modes de tir des tourelles de Vehicle Framework (`VehicleTurretDef.fireModes.N.label` : « Rafale », « Auto »), nœuds de l'arbre d'améliorations de Vehicle Framework (`UpgradeTreeDef`), emplacements d'Exosuit (`Exosuit.SlotDef`, `WalkerGear.SlotDef`), camouflages de Fortified (`FFF_CamoDef`), menus de XmlExtensions (`SettingsMenuDef`), catégories de ModSettingsFramework (`ModOptionCategoryDef`), produits USAC (`USACProductDef`) | **majuscule initiale** |
+| tel quel, en milieu de phrase | compagnies d'Ancient Corps (`CompanyDef`, inséré dans « Il s'agit d'une {1} rattachée à {0} ») | minuscules, et un nom féminin (« équipe », « batterie »), car la phrase dit « une » |
+
+**Noms de modèles et de marques** (décision du 21/11/2026) : un nom d'unité, d'arme ou de véhicule donné exprès dans une autre langue est un nom de modèle ou de marque. Il garde sa langue et sa majuscule : unités DMS en allemand (Soldat, Grenadier, Kanonier, Jaeger), en anglais (Pioneer, Sniper, Lady, Armiman, Maiden, Arquebusier, Gatekeeper → « Gardien », déjà traduit) ou en russe (Krepost, Okhotnik, Zabor…).
+
+**Les noms de mécanoïdes sont en minuscules** dans l'officiel, même latins : « tesseron », « diabolus », « centurion », « légionnaire », « cyclope ».
+
+## 3. Onglets du menu Architecte
+
+L'officiel nomme les onglets par des **noms**, en minuscules : « structures », « mobilier », « production », « énergie », « sécurité », « divers », « sols », « zones », « ordres », « température », « loisirs », « vaisseau ». Pour les DLC : « biotech », « idéologie », « anomalie », « odyssée ».
+
+- Un onglet exprimé par un verbe en anglais se traduit par le nom correspondant : *Build* → « construction », *Make* → « fabrication », *Store* → « stockage », *Automate* → « automatisation », *Manage* → « gestion », *Plan* → « planification ».
+- Le terme officiel du même def est prioritaire : *Furnish* (def `Furniture`) → « mobilier ».
+- Un sous-onglet qui qualifie l'onglet parent peut rester un adjectif : « terrestre », « aérien », « naval » sous « transport ».
+
+## 4. Formes grammaticales selon le champ
+
+| Champ | Forme officielle | Exemple officiel |
+|---|---|---|
+| `RecipeDef.label` | infinitif, minuscule | « installer un cœur surrénal » |
+| `RecipeDef.jobString` | 3e personne du présent, majuscule, point final (« Fabrique » 83, « Installe » 53, « Retire » 28 ; forme nominale rare) | « Installe la prothèse d'orteil. » |
+| `JobDef.reportString` | 3e personne du présent, minuscule, point final | « apporte TargetB à TargetA. » |
+| `WorkGiverDef.verb` / `.gerund` | infinitif / 3e personne, **minuscules** (inséré dans une phrase du menu) | « relâcher » / « relâche », « construire un toit » / « construit un toit » |
+| `WorkTypeDef.verb` / `.label` | majuscule (titres de l'onglet Travail) | « Nettoyer », « Construire » |
+| `ResearchProjectDef.description` | **comme l'officiel** (décision du 19/11/2026) : « Vous apprend… » (49) ou « Vous permet de… » (44), parfois l'impératif pour une action à mener (« Construisez… », « Accomplissez un rituel… »). Pas d'infinitif en tête (2 sur 161 dans l'officiel). L'anglais « Build turrets… » devient « Vous permet de construire des tourelles… ». L'existant a été repris le 21/11/2026 (`Dette.md`). | « Vous permet de fabriquer des moquettes pour améliorer la qualité de l'environnement. » |
+| `ThoughtDef` (description) | 1re personne, accordée au genre du colon | « Je me sens un peu plus détendu{PAWN_gender ? : e} après ce verre. » |
+| `ScenarioDef`, `GameStartDialog` | traduction fidèle, pas de limite stricte | |
+
+## 5. Narrateurs
+
+Nom propre conservé et qualificatif traduit. L'officiel donne « Cassandra Classique », « Phoebe l'Amicale » (*Chillax*) et « Randy Hasard ».
+
+- Forme courte quand elle sonne bien (« Randy Hasard »), sinon article + adjectif (« Phoebe l'Amicale »).
+- Accorder au genre du narrateur (« Fan la Voyante », « Daji l'Immortelle »).
+- Exemples du pack : Chelsea l'Amicale, Hansel des Hordes, Taylin Terraformeuse, Perry le Persévérant, Erin l'Excentrique.
+
+## 6. Accord au genre du colon
+
+L'officiel accorde les textes qui parlent d'un colon avec la syntaxe de genre du jeu, environ 1 800 fois. Les formes les plus fréquentes :
+
+| Syntaxe | Occurrences |
+|---|---|
+| `{PAWN_gender ? é : ée : é(e)}` | 628 |
+| `{PAWN_gender ? u : ue : u(e)}` | 121 |
+| `{PAWN_gender ? : e}` | 115 |
+| `{PAWN_gender ? un : une : un(e)}` | 90 |
+| `{PAWN_gender ? le : la : le/la}` | 76 |
+
+- Préfixes utilisés : `PAWN` (1 659), `ANYPAWN`, `OTHERPAWN`, `ANIMAL`, `SUBJECT`. Toujours employer **le préfixe présent dans le texte anglais**.
+- Utiliser cette syntaxe dès qu'un adjectif ou un participe se rapporte à un colon nommé par un symbole (`{PAWN_nameDef}`, `[PAWN_nameDef]`…).
+- Elle s'emploie aussi **sans symbole dans l'anglais**, quand le texte parle du colon concerné : humeurs à la 1re personne (« détendu{PAWN_gender ? : e} »), descriptions de souvenirs, etc. Les possessifs anglais (`{PAWN_possessive}`) peuvent être omis quand le français n'en a pas besoin (« son », « sa »).
+- Les libellés de PawnKind ont des formes au féminin et au pluriel (`labelFemale`, `labelPlural`, `labelFemalePlural`). Les accorder, ne pas recopier le masculin singulier.
+
+## 7. Typographie
+
+**Ponctuation française** (décision du 19/11/2026) : guillemets « » et espace insécable U+00A0, appliqués par `TranslationExtractTool\Fix-Typography.ps1` (à relancer après chaque lot ; `-WhatIf` pour un aperçu). L'officiel le fait aussi en partie : 128 insécables avant `:` et des « » avec espaces.
+
+| Point | Officiel | Règle du pack |
+|---|---|---|
+| Avant `:` `;` `!` `?` | espace simple surtout (4 537 avant `:`), parfois insécable | **espace insécable**, ajoutée si elle manque (« Attention : ») ; un groupe `?!` reste collé |
+| Guillemets | mélange : `"` (211) et « » (74) | **« »** avec espaces insécables à l'intérieur (« bonjour ») ; les `"` droits sont convertis |
+| Exceptions | | heures et rapports (10:30), adresses (`://`), contenu des `{symboles}` et `[symboles]`, partie avant `->` dans les règles de texte |
+| Apostrophe | droite `'` (14 954) contre `’` (1 593) | apostrophe droite |
+| Points de suspension | `...` (268) contre `…` (83) | `...` |
+| Pourcentage | | **espace insécable avant %** après un nombre ou un symbole (« 25 % », « {0} % ») ; ajoutée par `Fix-Typography.ps1` depuis le 21/11/2026 |
+| Ligatures | « cœur », jamais « coeur » | toujours œ |
+| Tiret d'incise | « — » rare | virgules ou deux-points de préférence |
+
+## 8. Longueur
+
+La limite indiquée par l'extracteur est un repère :
+- **souple** pour les noms d'objets, de sols et de recettes ;
+- **stricte** pour les boutons et pour les stats affichées sur une ligne.
+
+Un dépassement de quelques caractères est accepté si raccourcir rendrait le texte artificiel.

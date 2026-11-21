@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AA_BladeAttackTool.label>lame</AA_BladeAttackTool.label>
+  <!-- EN: tentacle -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_TentacleAttackTool.label>tentacule</AA_TentacleAttackTool.label>
+  <!-- EN: leg -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <LegAttackTool.label>jambe</LegAttackTool.label>
+  <!-- EN: tusk -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- FR du jeu de base : défenses -->
+  <TuskAttackTool.label>défense</TuskAttackTool.label></LanguageData>

@@ -1,0 +1,14 @@
+# Fins de ligne LF partout (format produit par Sync-Translations.ps1), quel que soit core.autocrlf.
+* text=auto eol=lf
+
+# Scripts batch Windows : CRLF obligatoire.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+
+# Binaires : aucune conversion.
+*.png binary
+*.jpg binary
+*.dds binary
+*.psd binary
+*.dll binary
+*.zip binary

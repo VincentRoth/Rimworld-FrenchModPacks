@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-0.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompObeliskAction-0.guiLabelString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompObeliskAction-1.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompObeliskAction-1.guiLabelString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Duplicator.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-0.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Duplicator.comps.CompObeliskAction-0.guiLabelString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompObeliskAction-1.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Duplicator.comps.CompObeliskAction-1.guiLabelString>
+
+  <!-- EN: Teleportation cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.onCooldownString>Délai de recharge de la téléportation</WarpedObelisk_Abductor.comps.CompControlledTrigger.onCooldownString>
+
+  <!-- EN: Teleport... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activateLabelString>Téléporter...</WarpedObelisk_Abductor.comps.CompControlledTrigger.activateLabelString>
+
+  <!-- EN: Transport a willing person to a distant spatial dimension. It may be difficult for them to return. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activateDescString>Transporter une personne consentante vers une dimension spatiale lointaine. Son retour pourrait être difficile.</WarpedObelisk_Abductor.comps.CompControlledTrigger.activateDescString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Abductor.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Trigger teleportation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.jobString>Déclencher la téléportation</WarpedObelisk_Abductor.comps.CompControlledTrigger.jobString>
+
+  <!-- EN: triggering obelisk teleportation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingStringPending>déclenche la téléportation de l'obélisque</WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingStringPending>
+
+  <!-- EN: triggering obelisk teleportation: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingString>déclenche la téléportation de l'obélisque : {1} s</WarpedObelisk_Abductor.comps.CompControlledTrigger.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk teleportation. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCompletedString>{PAWN_nameDef} a déclenché avec succès la téléportation de l'obélisque.</WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCompletedString>
+
+  <!-- EN: The warped obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCooldownEnded>L'obélisque dénaturé est de nouveau prêt à l'emploi.</WarpedObelisk_Abductor.comps.CompControlledTrigger.messageCooldownEnded>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-0.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Abductor.comps.CompObeliskAction-0.guiLabelString>
+
+  <!-- EN: Choose who should do this -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <WarpedObelisk_Abductor.comps.CompObeliskAction-1.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Abductor.comps.CompObeliskAction-1.guiLabelString>
+
+</LanguageData>

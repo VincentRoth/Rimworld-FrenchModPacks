@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Inclusive Skin Tones -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <IST.SettingsCategory>Teintes de peau inclusives</IST.SettingsCategory>
+
+  <!-- EN: Red shader on light skin -->
+  <IST.RedShader>Nuance rouge sur peau claire</IST.RedShader>
+
+  <!-- EN: Dark skin never uses the red shader. Hediff shaders, overridden skin colors, and CutoutComplex are left alone. -->
+  <!-- Contexte: Infobulle -->
+  <IST.RedShaderTip>La peau foncée n'utilise jamais la nuance rouge. Les nuanceurs d'hediff, les couleurs de peau remplacées et CutoutComplex ne sont pas modifiés.</IST.RedShaderTip>
+
+  <!-- EN: Skin scale -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <IST.ScaleHeader>Échelle de peau</IST.ScaleHeader>
+
+  <!-- EN: High contrast (21) -->
+  <IST.HighContrast>Contraste élevé (21)</IST.HighContrast>
+
+  <!-- EN: Tones 1 through 21, each with an equal share of the melanin range. Stops before the tones where facial details get harder to see. -->
+  <!-- Contexte: Infobulle -->
+  <IST.HighContrastTip>Teintes 1 à 21, chacune avec une part égale de la plage de mélanine. S'arrête avant les teintes où les détails du visage deviennent plus difficiles à voir.</IST.HighContrastTip>
+
+  <!-- EN: Full (29) -->
+  <IST.Full>Complète (29)</IST.Full>
+
+  <!-- EN: Default. All 29 tones, spaced evenly. -->
+  <!-- Contexte: Infobulle -->
+  <IST.FullTip>Par défaut. Les 29 teintes, régulièrement espacées.</IST.FullTip>
+
+  <!-- EN: Simple (9) -->
+  <IST.Simple>Simple (9)</IST.Simple>
+
+  <!-- EN: Nine tones spread from the lightest to the darkest. -->
+  <!-- Contexte: Infobulle -->
+  <IST.SimpleTip>Neuf teintes réparties de la plus claire à la plus foncée.</IST.SimpleTip>
+
+  <!-- EN: Custom -->
+  <IST.Custom>Personnalisée</IST.Custom>
+
+  <!-- EN: The colors saved from Edit colors. -->
+  <!-- Contexte: Infobulle -->
+  <IST.CustomTip>Les couleurs enregistrées depuis « Modifier les couleurs ».</IST.CustomTip>
+
+  <!-- EN: Edit colors -->
+  <IST.Edit>Modifier les couleurs</IST.Edit>
+
+  <!-- EN: New pawns roll the selected tones evenly. Someone who already has a tone keeps that gene, and the color updates to the swatch. -->
+  <IST.ApplyNote>Les nouveaux colons tirent équitablement les teintes sélectionnées. Quelqu'un qui a déjà une teinte garde ce gène, et la couleur est mise à jour selon l'échantillon.</IST.ApplyNote>
+
+  <!-- EN: Tone {0}: {1}, {2}, {3} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <IST.ToneTip>Teinte {0} : {1}, {2}, {3}</IST.ToneTip>
+
+  <!-- EN: Facial details may be harder to read on this tone. -->
+  <!-- Contexte: Infobulle -->
+  <IST.DarkTip>Les détails du visage peuvent être plus difficiles à lire sur cette teinte.</IST.DarkTip>
+
+  <!-- EN: skin tone {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <IST.SkinTone>teinte de peau {0}</IST.SkinTone>
+
+  <!-- EN: tone {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <IST.SkinToneShort>teinte {0}</IST.SkinToneShort>
+
+  <!-- EN: Edit skin scale -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <IST.EditTitle>Modifier l'échelle de peau</IST.EditTitle>
+
+  <!-- EN: Add tone -->
+  <IST.AddTone>Ajouter une teinte</IST.AddTone>
+
+  <!-- EN: Remove -->
+  <IST.Remove>Retirer</IST.Remove>
+
+  <!-- EN: Done -->
+  <IST.Done>Terminé</IST.Done>
+
+  <!-- EN: Cancel -->
+  <IST.Cancel>Annuler</IST.Cancel>
+
+  <!-- EN: High contrast -->
+  <IST.ResetHigh>Contraste élevé</IST.ResetHigh>
+
+  <!-- EN: Full scale -->
+  <IST.ResetFull>Échelle complète</IST.ResetFull>
+
+</LanguageData>

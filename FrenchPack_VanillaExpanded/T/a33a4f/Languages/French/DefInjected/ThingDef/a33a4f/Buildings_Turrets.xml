@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_MilitaryTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ArmoredTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ShotgunTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_AutocannonDouble.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Complex_Hmg.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Complex_Hmg.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Complex_Hmg.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Complex_Hmg.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Complex_Minigun.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Complex_Minigun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Complex_Minigun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Complex_Minigun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_Minigun.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_Minigun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_Minigun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_Minigun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ChargeTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_ChargeRailgun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Complex_Charge.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</VFES_Complex_Charge.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFES_Complex_Charge.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Complex_Charge.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>
+
+</LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: frag -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <VWE_Apparel_GrenadeFragBelt.comps.CompApparelReloadable.chargeNoun>frag</VWE_Apparel_GrenadeFragBelt.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <VWE_Apparel_GrenadeFragBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeFragBelt.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <VWE_Apparel_GrenadeMolotovBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeMolotovBelt.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <VWE_Apparel_GrenadeEMPBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeEMPBelt.comps.CompApparelReloadable.cooldownGerund>
+
+</LanguageData>

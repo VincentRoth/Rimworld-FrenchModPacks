@@ -1,0 +1,176 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: M88 "Rocky" -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <USAC_Product_Rocky.label>M88 « Rocky »</USAC_Product_Rocky.label>
+
+  <!-- EN: INFANTRY // Tactical Mech -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <USAC_Product_Rocky.subLabel>INFANTERIE // Mécha tactique</USAC_Product_Rocky.subLabel>
+
+  <!-- EN: A second-generation humanoid mech independently developed by USAC. Built on an advanced USAC compute core and deep bionic design, it delivers overwhelming intelligence and stealth advantages in precision tactical operations. With very high compatibility and strong cost-effectiveness, it has become the preferred model among security forces and private armed groups across the sector. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_Rocky.description>Un mécha humanoïde de deuxième génération développé par l'USAC. Doté d'un noyau de calcul USAC avancé et d'une conception bionique poussée, il offre un avantage écrasant en intelligence et en furtivité dans les opérations tactiques de précision. Très compatible et d'un excellent rapport coût-efficacité, c'est le modèle préféré des forces de sécurité et des groupes armés privés du secteur.</USAC_Product_Rocky.description>
+
+  <!-- EN: M7 "Cobalt" -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <USAC_Product_Cobalt.label>M7 « Cobalt »</USAC_Product_Cobalt.label>
+
+  <!-- EN: LOGISTICS // Logistics Platform -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <USAC_Product_Cobalt.subLabel>LOGISTIQUE // Plateforme logistique</USAC_Product_Cobalt.subLabel>
+
+  <!-- EN: A medium quadruped mech platform independently developed by USAC, designed to support infantry advances with heavy firepower and conduct point-clearance operations. Its hull uses a patented high-temperature-resistant nanocoating, allowing steady movement even in severe fire conditions. Its calm, unstoppable mechanical bearing has earned it the nickname "hellhound." -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_Cobalt.description>Une plateforme mécha quadrupède moyenne développée par l'USAC, conçue pour appuyer la progression de l'infanterie par un feu lourd et nettoyer des positions. Sa coque reçoit un nanorevêtement breveté résistant aux hautes températures, qui lui permet d'avancer même au milieu d'incendies violents. Son allure mécanique calme et inarrêtable lui a valu le surnom de « chien de l'enfer ».</USAC_Product_Cobalt.description>
+
+  <!-- EN: M939 "Paraman" -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <USAC_Product_Paraman.label>M939 « Paraman »</USAC_Product_Paraman.label>
+
+  <!-- EN: AIRBORNE // Orbital Drop System -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <USAC_Product_Paraman.subLabel>AÉROPORTÉ // Largage orbital</USAC_Product_Paraman.subLabel>
+
+  <!-- EN: A large humanoid mech designed as a multifunctional unmanned wingman for USAC mechanized airborne formations. As all-domain autonomous warfare has advanced, this model's extremely low attrition rate and strong survivability have proven exceptional in multiple sector-scale deep-space orbital insertion operations, making it a cornerstone of modern high-intensity orbital assault warfare. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_Paraman.description>Un grand mécha humanoïde conçu comme ailier polyvalent sans pilote des formations aéroportées mécanisées de l'USAC. Avec l'essor de la guerre autonome multidomaine, son taux de pertes très faible et sa grande capacité de survie se sont révélés exceptionnels lors de plusieurs insertions orbitales en espace profond à l'échelle d'un secteur, ce qui en fait un pilier de l'assaut orbital moderne de haute intensité.</USAC_Product_Paraman.description>
+
+  <!-- EN: XM3 "Gonk" -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <USAC_Product_Gonk.label>XM3 « Gonk »</USAC_Product_Gonk.label>
+
+  <!-- EN: ARTILLERY // Long-Range Barrage -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <USAC_Product_Gonk.subLabel>ARTILLERIE // Barrage longue portée</USAC_Product_Gonk.subLabel>
+
+  <!-- EN: An anti-infantry support platform for security operations in occupied urban zones. It is designed for urban combat against armored ambushers equipped with exoskeletons and heavy anti-tank weapons. With high survivability, it also mounts an experimental rapid-response laser weapon system. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_Gonk.description>Une plateforme d'appui anti-infanterie pour les opérations de sécurité en zone urbaine occupée. Elle est conçue pour le combat urbain contre des embusqués blindés équipés d'exosquelettes et d'armes antichars lourdes. Très résistante, elle embarque aussi un système d'arme laser expérimental à réaction rapide.</USAC_Product_Gonk.description>
+
+  <!-- EN: M110 "Omaha" -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USAC_Product_Omaha.label>M110 « Omaha »</USAC_Product_Omaha.label>
+
+  <!-- EN: ASSAULT // Breach Assault -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <USAC_Product_Omaha.subLabel>ASSAUT // Percée</USAC_Product_Omaha.subLabel>
+
+  <!-- EN: An ultra-heavy breaching mech designed for mine clearing and ambush sweeping along transport routes. It features a massive mine plow and a pair of rocket-propelled line charges for long-range obstacle clearance. Built for demolishing structures and fortifications, it also carries sufficient self-defense firepower to neutralize nearby illegal armed groups and guerrilla armored vehicles. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_Omaha.description>Un mécha de percée ultra-lourd conçu pour le déminage et le nettoyage d'embuscades le long des voies de transport. Il dispose d'une énorme charrue de déminage et de deux lignes de déminage propulsées par roquette pour dégager les obstacles à distance. Conçu pour démolir structures et fortifications, il emporte aussi assez de puissance de feu défensive pour neutraliser les groupes armés illégaux et les blindés de guérilla proches.</USAC_Product_Omaha.description>
+
+  <!-- EN: Advanced auto rifle -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <USAC_Product_AssaultRifle.label>Fusil automatique avancé</USAC_Product_AssaultRifle.label>
+
+  <!-- EN: RIFLE // Infantry Light -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Product_AssaultRifle.subLabel>FUSIL // Infanterie légère</USAC_Product_AssaultRifle.subLabel>
+
+  <!-- EN: An advanced automatic rifle. Standard issue for USAC infantry, it strikes what marketing calls the perfect "corporate balance" between accuracy, firepower and weight. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_AssaultRifle.description>Un fusil automatique avancé. Dotation standard de l'infanterie de l'USAC, il trouve ce que le marketing appelle le parfait « équilibre d'entreprise » entre précision, puissance de feu et poids.</USAC_Product_AssaultRifle.description>
+
+  <!-- EN: Advanced LMG -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USAC_Product_LMG.label>Mitrailleuse avancée</USAC_Product_LMG.label>
+
+  <!-- EN: LMG // Squad Suppression -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <USAC_Product_LMG.subLabel>MITRAILLEUSE // Suppression d'escouade</USAC_Product_LMG.subLabel>
+
+  <!-- EN: An advanced light machine gun. Its air-cooled barrel and belt feed provide sustained suppressive fire, making it a prime choice for area denial. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_LMG.description>Une mitrailleuse légère avancée. Son canon refroidi par air et son alimentation par bande assurent un tir de suppression soutenu, idéal pour l'interdiction de zone.</USAC_Product_LMG.description>
+
+  <!-- EN: Marksman rifle -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <USAC_Product_Marksman.label>Fusil de tireur d'élite</USAC_Product_Marksman.label>
+
+  <!-- EN: DMR // Long-Range Precision -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <USAC_Product_Marksman.subLabel>DMR // Précision longue portée</USAC_Product_Marksman.subLabel>
+
+  <!-- EN: An advanced designated marksman rifle. Designed for rapid follow-up fire at long range, it uses full-power ammunition and can effectively penetrate standard ballistic protection. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <USAC_Product_Marksman.description>Un fusil de tireur d'élite désigné avancé. Conçu pour enchaîner rapidement les tirs à longue portée, il utilise des munitions pleine puissance et perce efficacement les protections balistiques standard.</USAC_Product_Marksman.description>
+
+  <!-- EN: Cobra assault cannon -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <USAC_Product_Cobra.label>Canon d'assaut Cobra</USAC_Product_Cobra.label>
+
+  <!-- EN: Viper DMR -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <USAC_Product_Viper.label>DMR Viper</USAC_Product_Viper.label>
+
+  <!-- EN: Objective sniper weapon -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Product_OSW.label>Arme de précision objective</USAC_Product_OSW.label>
+
+  <!-- EN: Advanced support weapon -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <USAC_Product_ACSW.label>Arme d'appui avancée</USAC_Product_ACSW.label>
+
+  <!-- EN: Credit bonds -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USAC_Product_Bond.label>Titres de crédit</USAC_Product_Bond.label>
+
+  <!-- EN: Neuro-booster -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <USAC_Product_NeuroBooster.label>Neuro-stimulant</USAC_Product_NeuroBooster.label>
+
+  <!-- EN: Mechlink serum -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <USAC_Product_Subscription.label>Sérum de mécalien</USAC_Product_Subscription.label>
+
+  <!-- EN: Disposable battery -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <USAC_Product_Battery.label>Batterie jetable</USAC_Product_Battery.label>
+
+  <!-- EN: Gladiator helmet -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <USAC_Product_MeleeHelmet.label>Casque de gladiateur</USAC_Product_MeleeHelmet.label>
+
+  <!-- EN: Heavy helmet -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <USAC_Product_HeavyHelmet.label>Casque lourd</USAC_Product_HeavyHelmet.label>
+
+  <!-- EN: Night vision helmet -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <USAC_Product_NightVisionHelmet.label>Casque de vision nocturne</USAC_Product_NightVisionHelmet.label>
+
+  <!-- EN: B-ration -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <USAC_Product_Ration.label>Ration B</USAC_Product_Ration.label>
+
+</LanguageData>

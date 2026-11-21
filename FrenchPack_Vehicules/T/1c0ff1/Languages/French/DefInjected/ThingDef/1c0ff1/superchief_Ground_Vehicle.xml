@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: autocannon shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <JAHV_Superchief_AutocannonBullet.label>obus de canon auto</JAHV_Superchief_AutocannonBullet.label>
+
+  <!-- EN: rocket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <JAHV_Proj_Rocket.label>roquette</JAHV_Proj_Rocket.label>
+
+  <!-- EN: Main Turret -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Tourelle princ.</JASV_Superchief.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+
+  <!-- EN: left track -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <JASV_Superchief.components.1.label>chenille gauche</JASV_Superchief.components.1.label>
+
+  <!-- EN: right track -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <JASV_Superchief.components.2.label>chenille droite</JASV_Superchief.components.2.label>
+
+  <!-- EN: left road wheels -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.3.label>galets de roulement gauches</JASV_Superchief.components.3.label>
+
+  <!-- EN: right road wheels -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.4.label>galets de roulement droits</JASV_Superchief.components.4.label>
+
+  <!-- EN: left drive sprocket -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.5.label>barbotin gauche</JASV_Superchief.components.5.label>
+
+  <!-- EN: right drive sprocket -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.6.label>barbotin droit</JASV_Superchief.components.6.label>
+
+  <!-- EN: left tensioner wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.7.label>roue de tension gauche</JASV_Superchief.components.7.label>
+
+  <!-- EN: right tensioner wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.8.label>roue de tension droite</JASV_Superchief.components.8.label>
+
+  <!-- EN: front armor Plating -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.9.label>blindage avant</JASV_Superchief.components.9.label>
+
+  <!-- EN: left armor plating -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.10.label>blindage gauche</JASV_Superchief.components.10.label>
+
+  <!-- EN: right armor plating -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.11.label>blindage droit</JASV_Superchief.components.11.label>
+
+  <!-- EN: roof armor plating -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.12.label>blindage de toit</JASV_Superchief.components.12.label>
+
+  <!-- EN: rear armor plating -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.components.13.label>blindage arrière</JASV_Superchief.components.13.label>
+
+</LanguageData>

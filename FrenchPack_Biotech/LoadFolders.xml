@@ -1,19 +1,75 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
-    <li IfModActive="neronix17.archotech.genetics">Translations/neronix17.archotech.genetics</li>
-    <li IfModActive="redmattis.bettergeneinheritance">Translations/redmattis.bettergeneinheritance</li>
-    <li IfModActive="petre27.biotechbalancedcapacitorgenes">Translations/petre27.biotechbalancedcapacitorgenes</li>
-    <li IfModActive="erin.auraeyl">Translations/erin.auraeyl</li>
-    <li IfModActive="redmattis.geneextractor">Translations/redmattis.geneextractor</li>
-    <li IfModActive="redmattis.genenodes">Translations/redmattis.genenodes</li>
-    <li IfModActive="koth.inclusiveskintones">Translations/koth.inclusiveskintones</li>
-    <li IfModActive="halicade.psilocapgenes">Translations/halicade.psilocapgenes</li>
-    <li IfModActive="resplice.xotr.charmweavers">Translations/resplice.xotr.charmweavers</li>
-    <li IfModActive="resplice.xotr.core">Translations/resplice.xotr.core</li>
-    <li IfModActive="sinner.xenotype.bun">Translations/sinner.xenotype.bun</li>
-    <li IfModActive="addie.brimstoneangels">Translations/addie.brimstoneangels</li>
-    <li IfModActive="addie.spiralbornxenotype">Translations/addie.spiralbornxenotype</li>
-    <li IfModActive="cash.xenoforge">Translations/cash.xenoforge</li>
+    <!-- biotechpatch.1trickpwnyta -->
+    <li IfModActive="biotechpatch.1trickpwnyta">T/5f1e68</li>
+    <!-- neronix17.archotech.genetics -->
+    <li IfModActive="neronix17.archotech.genetics">T/5d82aa</li>
+    <!-- redmattis.bettergeneinheritance -->
+    <li IfModActive="redmattis.bettergeneinheritance">T/b6fe25</li>
+    <!-- tomblenz.bettergeneui -->
+    <li IfModActive="tomblenz.bettergeneui">T/53fd6f</li>
+    <!-- petre27.biotechbalancedcapacitorgenes -->
+    <li IfModActive="petre27.biotechbalancedcapacitorgenes">T/fe1435</li>
+    <!-- zylle.childboodbackstories -->
+    <li IfModActive="zylle.childboodbackstories">T/acabd9</li>
+    <!-- ninagoblin.enhancedvatlearning -->
+    <li IfModActive="ninagoblin.enhancedvatlearning">T/1fb4a5</li>
+    <!-- erin.auraeyl -->
+    <li IfModActive="erin.auraeyl">T/fe35b5</li>
+    <!-- statistno1.expertiseaugmentation -->
+    <li IfModActive="statistno1.expertiseaugmentation">T/294caa</li>
+    <!-- redmattis.geneextractor -->
+    <li IfModActive="redmattis.geneextractor">T/9b76f8</li>
+    <!-- zhuma.geneledger -->
+    <li IfModActive="zhuma.geneledger">T/187ca1</li>
+    <!-- redmattis.genenodes -->
+    <li IfModActive="redmattis.genenodes">T/1e2f55</li>
+    <!-- cheatereater.helicopterparenting -->
+    <li IfModActive="cheatereater.helicopterparenting">T/d1c9fc</li>
+    <!-- koth.inclusiveskintones -->
+    <li IfModActive="koth.inclusiveskintones">T/e22e67</li>
+    <!-- danzinagri.lessdeadlydependency -->
+    <li IfModActive="danzinagri.lessdeadlydependency">T/2206cd</li>
+    <!-- azzyh.mechchargerbooster -->
+    <li IfModActive="azzyh.mechchargerbooster">T/dad6b8</li>
+    <!-- spacemoth.mechtab -->
+    <li IfModActive="spacemoth.mechtab">T/31a54d</li>
+    <!-- makinglovetomy.warqueenmechwife.allnightlong -->
+    <li IfModActive="makinglovetomy.warqueenmechwife.allnightlong">T/65201f</li>
+    <!-- gondragon.mechanoidwaiter -->
+    <li IfModActive="gondragon.mechanoidwaiter">T/ad9fbd</li>
+    <!-- leo.mechscommandrange.psychicsensitivity -->
+    <li IfModActive="leo.mechscommandrange.psychicsensitivity">T/2907b0</li>
+    <!-- bardez.biotech.necrogeneextractor -->
+    <li IfModActive="bardez.biotech.necrogeneextractor">T/b42be9</li>
+    <!-- redundant.oopsallgenepacks -->
+    <li IfModActive="redundant.oopsallgenepacks">T/15b118</li>
+    <!-- halicade.psilocapgenes -->
+    <li IfModActive="halicade.psilocapgenes">T/57e340</li>
+    <!-- hali.randomgenesatstart -->
+    <li IfModActive="hali.randomgenesatstart">T/8eebe1</li>
+    <!-- resplice.xotr.charmweavers -->
+    <li IfModActive="resplice.xotr.charmweavers">T/d3856c</li>
+    <!-- resplice.xotr.core -->
+    <li IfModActive="resplice.xotr.core">T/bf3ac5</li>
+    <!-- nikidigi.resurrectenemymechanoids -->
+    <li IfModActive="nikidigi.resurrectenemymechanoids">T/289ce0</li>
+    <!-- sinner.xenotype.bun -->
+    <li IfModActive="sinner.xenotype.bun">T/a92f5c</li>
+    <!-- addie.brimstoneangels -->
+    <li IfModActive="addie.brimstoneangels">T/58b46f</li>
+    <!-- addie.spiralbornxenotype -->
+    <li IfModActive="addie.spiralbornxenotype">T/ea668e</li>
+    <!-- wvc.sergkart.biotech.moremechanoidsworkmodes -->
+    <li IfModActive="wvc.sergkart.biotech.moremechanoidsworkmodes">T/1d4ea3</li>
+    <!-- cash.xenoforge -->
+    <li IfModActive="cash.xenoforge">T/9854ec</li>
+    <!-- gege.xenotypexenogerms -->
+    <li IfModActive="gege.xenotypexenogerms">T/44efea</li>
+    <!-- resplice.xotr.core avec ferny.progressiongenetics -->
+    <li IfModActive="resplice.xotr.core" IfModActiveAll="ferny.progressiongenetics">T/8d04cf</li>
+    <!-- resplice.xotr.core sans ferny.progressiongenetics -->
+    <li IfModActive="resplice.xotr.core" IfModNotActive="ferny.progressiongenetics">T/bc6569</li>
   </v1.6>
 </loadFolders>

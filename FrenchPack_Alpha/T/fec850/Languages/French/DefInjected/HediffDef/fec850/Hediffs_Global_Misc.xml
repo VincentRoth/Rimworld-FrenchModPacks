@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AA_PermanentBurn.labelNounPretty>{0} dans {1}</AA_PermanentBurn.labelNounPretty>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_Paralysis.stages.initial.label>initial</AA_Paralysis.stages.initial.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_Electric.stages.initial.label>initial</AA_Electric.stages.initial.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_ToxicBuildup.stages.initial-0.label>initial</AA_ToxicBuildup.stages.initial-0.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_ToxicBuildup.stages.initial-1.label>initial</AA_ToxicBuildup.stages.initial-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AA_ToxicBuildup.stages.minor.label>mineur</AA_ToxicBuildup.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_ToxicBuildup.stages.moderate.label>modéré</AA_ToxicBuildup.stages.moderate.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_ToxicBuildup.stages.serious.label>grave</AA_ToxicBuildup.stages.serious.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_ToxicBuildup.stages.extreme.label>extrême</AA_ToxicBuildup.stages.extreme.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AA_SwarmlingImplantation.stages.minor.label>mineur</AA_SwarmlingImplantation.stages.minor.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AA_SwarmlingImplantation.stages.major.label>majeur</AA_SwarmlingImplantation.stages.major.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_SwarmlingImplantation.stages.extreme-0.label>extrême</AA_SwarmlingImplantation.stages.extreme-0.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_SwarmlingImplantation.stages.extreme-1.label>extrême</AA_SwarmlingImplantation.stages.extreme-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AA_VirulentFungalInfection.stages.minor.label>mineur</AA_VirulentFungalInfection.stages.minor.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <AA_VirulentFungalInfection.stages.major.label>majeur</AA_VirulentFungalInfection.stages.major.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_VirulentFungalInfection.stages.extreme-0.label>extrême</AA_VirulentFungalInfection.stages.extreme-0.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_VirulentFungalInfection.stages.extreme-1.label>extrême</AA_VirulentFungalInfection.stages.extreme-1.label>
+
+  <!-- EN: claws -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <AA_AnoleGrown.comps.HediffComp_VerbGiver.tools.claws.label>griffes</AA_AnoleGrown.comps.HediffComp_VerbGiver.tools.claws.label>
+
+  <!-- EN: critical -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Kamikaze.stages.critical.label>critique</AA_Kamikaze.stages.critical.label>
+
+</LanguageData>

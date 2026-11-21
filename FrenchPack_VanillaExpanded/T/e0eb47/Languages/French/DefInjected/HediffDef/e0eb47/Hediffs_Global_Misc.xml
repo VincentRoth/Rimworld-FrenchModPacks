@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
+  <VEF_PermanentBurn.labelNounPretty>{0} dans {1}</VEF_PermanentBurn.labelNounPretty>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
+  <VEF_AcidBurn.labelNounPretty>{0} dans {1}</VEF_AcidBurn.labelNounPretty>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
+  <VEF_AcidBurn.comps.HediffComp_TendDuration.labelTendedWell>bandé</VEF_AcidBurn.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <VEF_ToxicBuildup.stages.initial-0.label>initial</VEF_ToxicBuildup.stages.initial-0.label>
+
+  <!-- EN: initial -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <VEF_ToxicBuildup.stages.initial-1.label>initial</VEF_ToxicBuildup.stages.initial-1.label>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
+  <VEF_ToxicBuildup.stages.minor.label>mineur</VEF_ToxicBuildup.stages.minor.label>
+
+  <!-- EN: moderate -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <VEF_ToxicBuildup.stages.moderate.label>modéré</VEF_ToxicBuildup.stages.moderate.label>
+
+  <!-- EN: serious -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <VEF_ToxicBuildup.stages.serious.label>grave</VEF_ToxicBuildup.stages.serious.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <VEF_ToxicBuildup.stages.extreme.label>extrême</VEF_ToxicBuildup.stages.extreme.label>
+
+  <!-- EN: critical -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <VEF_Kamikaze.stages.critical.label>critique</VEF_Kamikaze.stages.critical.label>
+
+  <!-- EN: invisibility -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <VEF_ControlledInvisibility.label>invisibilité</VEF_ControlledInvisibility.label>
+
+  <!-- EN: invisibility -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <VEF_ControlledInvisibility.labelNoun>invisibilité</VEF_ControlledInvisibility.labelNoun>
+
+</LanguageData>

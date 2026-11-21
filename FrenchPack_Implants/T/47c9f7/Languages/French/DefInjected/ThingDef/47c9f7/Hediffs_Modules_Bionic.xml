@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ranged platform module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <RangedPlatformModule.label>module de plateforme à distance</RangedPlatformModule.label>
+
+  <!-- EN: An advanced ranged platform module. With stabilizer and targeting system can give your pawn great accuracy and improve your pawn's ranged combat ability. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <RangedPlatformModule.description>Un module de plateforme à distance avancé. Avec un stabilisateur et un système de ciblage, il peut donner à votre colon une grande précision et améliorer son aptitude au combat à distance.</RangedPlatformModule.description>
+
+  <!-- EN: melee platform module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <MeleePlatformModule.label>module de plateforme de mêlée</MeleePlatformModule.label>
+
+  <!-- EN: An advanced melee platform module. With sensory motor and targeting system can give your pawn great melee damage and improve your pawn's melee combat ability. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <MeleePlatformModule.description>Un module de plateforme de mêlée avancé. Avec un moteur sensoriel et un système de ciblage, il peut donner à votre colon de gros dégâts de mêlée et améliorer son aptitude au combat au corps à corps.</MeleePlatformModule.description>
+
+  <!-- EN: advanced processing module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <ModuleEfficiency.label>module de traitement avancé</ModuleEfficiency.label>
+
+  <!-- EN: Extra processing power to optimize and boost the performance of a bionic prosthesis. It will improve the efficiency of the part it is installed on and of any connected bionics. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ModuleEfficiency.description>De la puissance de calcul supplémentaire pour optimiser et améliorer les performances d'une prothèse bionique. Il améliore l'efficacité de la pièce sur laquelle il est installé et de toutes les bioniques connectées.</ModuleEfficiency.description>
+
+  <!-- EN: crafting tools module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <CraftingToolsModule.label>module d'outils d'artisanat</CraftingToolsModule.label>
+
+  <!-- EN: A crafting tools module. Provides screwdrivers, shears, welders and other miniaturized mechanical tools to help with smithing, producing items and building. The tools can be retracted to allow normal functionality of the part, however its overall ungainlyness slows down movement slightly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <CraftingToolsModule.description>Un module d'outils d'artisanat. Fournit tournevis, cisailles, soudeuses et autres outils mécaniques miniaturisés pour aider à la forge, à la fabrication d'objets et à la construction. Les outils sont rétractables pour permettre le fonctionnement normal de la pièce, mais son encombrement général ralentit légèrement les déplacements.</CraftingToolsModule.description>
+
+</LanguageData>

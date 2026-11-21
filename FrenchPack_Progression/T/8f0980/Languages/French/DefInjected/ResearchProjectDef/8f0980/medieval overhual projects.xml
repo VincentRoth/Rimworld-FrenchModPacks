@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Workbenches -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <Ferny_Workbench.label>établis</Ferny_Workbench.label>
+
+  <!-- EN: Build workbenches, mending benches and cleaning benches. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Workbench.description>Vous permet de construire des établis, des établis de réparation et des établis de nettoyage.</Ferny_Workbench.description>
+
+  <!-- EN: Build scribe tables for writing books. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Writing.description>Vous permet de construire des tables de scribe pour écrire des livres.</Ferny_Writing.description>
+
+  <!-- EN: Industrial workshops -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <Ferny_IndustrialSmithing.label>ateliers industriels</Ferny_IndustrialSmithing.label>
+
+  <!-- EN: Build industrial smithies, blast furnaces, table saws, tanning drums and cloth spinners. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_IndustrialSmithing.description>Vous permet de construire des forges industrielles, des hauts fourneaux, des scies circulaires, des tambours de tannage et des fileuses.</Ferny_IndustrialSmithing.description>
+
+</LanguageData>

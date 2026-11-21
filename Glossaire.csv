@@ -1,0 +1,142 @@
+﻿anglais;francais;type;contexte;mods;officiel;statut;date;remarque
+pawn;colon;général;personnage du joueur ou PNJ;Core;colon;validé;17/11/2026;jamais « pion »
+mechanitor;mechanitor;personnage;colon relié aux mécanoïdes;Biotech;mechanitor;validé;17/11/2026;reste en anglais
+mechlink;mécalien;implant;implant du mechanitor;Biotech;mécalien;validé;17/11/2026;
+gravship;vaisseau gravitationnel;bâtiment;vaisseau volant d'Odyssey;Odyssey;vaisseau gravitationnel;validé;19/11/2026;forme courte « vaisseau », « équipage du vaisseau »
+drop pod;capsule de largage;objet;;Core;capsule de largage;validé;17/11/2026;
+vacstone;vaccolithe;matériau;;Odyssey;vaccolithe;validé;17/11/2026;
+rimworld;monde périphérique;lieu;planètes de la Bordure;Core;monde périphérique;validé;17/11/2026;
+deadlife;poussière de résurrection;objet;poussière / obus qui relève les morts;Biotech;poussière de résurrection;validé;17/11/2026;
+genepack;pack de gènes;objet;;Biotech;pack de gènes;validé;17/11/2026;
+chemfuel;chemfuel;ressource;carburant chimique;Core;chemfuel;validé;17/11/2026;reste en anglais
+deepchem;deepchem;ressource;chemfuel brut extrait en profondeur et raffiné;VE Chemfuel, Progression, Genetic Rim;;validé;19/11/2026;reste en anglais comme chemfuel
+patchleather;patchwork;matériau;cuir de chutes;Core;patchwork;validé;19/11/2026;
+smokeleaf;smokeleaf;drogue;;Core;smokeleaf;validé;19/11/2026;reste en anglais
+warcasket;sarcophage de guerre;armure;carcasse blindée rivetée à vie sur le pilote, relié nerveusement au cadre;VFE Pirates, Aoba Warcasket, Progression Arsenal, Character Development;;validé;19/11/2026;masculin : accorder ; forme courte « sarcophage » seulement si la place manque vraiment (risque de confusion avec le sarcophage funéraire d'Ideology)
+incendiary launcher;lanceur incendiaire;arme;lanceur de projectiles incendiaires (Gun_IncendiaryLauncher);Core, Progression;lance-flammes;validé;19/11/2026;écart volontaire avec l'officiel, pour distinguer du vrai lance-flammes
+flamethrower;lance-flammes;arme;arme à jet de flammes;DMS, Fortifications, VE Weapons, Progression;;validé;19/11/2026;sans « portatif »
+creep;mucus;sol;sol sécrété par les ruches, ralentit tout ce qui n'est pas insectoïde;VFE Insectoids 2, Alpha Animals, Progression Hives;;validé;19/11/2026;masculin
+creeper;glande à mucus;bâtiment;organe vivant de la ruche qui étend le mucus;VFE Insectoids 2, Progression Hives;;validé;19/11/2026;organe vivant : féminin, « glandes à mucus noir » pour black creeper
+jellyspreader;épandeur de gelée;bâtiment;transforme le mucus en sol de gelée d'insecte;VFE Insectoids 2, Progression Hives;;validé;19/11/2026;
+Bestiagenics;Bestiagénie;onglet / domaine;expérimentation génétique sur les animaux;Genetic Rim;;validé;19/11/2026;adjectif « bestiagénique » ; « Génétique » écarté (onglet Biotech)
+composure;sang-froid;compétence / souhait;régulation émotionnelle;Character Development;;validé;19/11/2026;« maîtrise de soi » écarté (conflit avec proficiency)
+proficiency;maîtrise;système;niveau de maîtrise d'un savoir;Progression Education;;validé;19/11/2026;
+subpersona;sous-persona;IA;IA secondaire des implants archotech;Progression Bionics;;validé;19/11/2026;
+charge (weapons);à impulsion;arme;fusil à impulsion, lance à impulsion;Core;fusil à impulsion;validé;19/11/2026;
+LMG;mitrailleuse;arme;;Core, Progression;mitrailleuse;validé;19/11/2026;
+hunter pack;pack du chasseur;équipement;;Progression;;validé;19/11/2026;
+Forsaken;Délaissés;faction;;;;validé;19/11/2026;
+smithy;forge;bâtiment / recherche;;Progression;établi de forgeron (ElectricSmithy, FueledSmithy);validé;19/11/2026;les établis gardent le nom officiel « établi de forgeron »
+Cornerstone;pierre angulaire;bâtiment / mécanique;;VFE Tribals;;validé;19/11/2026;
+United Stellar Armament Company;United Stellar Armament Company;faction;mégacorporation armée, exploitation minière et commerce;Ascension Megacorp (Aoba USAC);;validé;19/11/2026;sigle USAC gardé partout (« caisse USAC »)
+Control Spine;rachis de contrôle;implant;;Control Spine (riko);;validé;19/11/2026;traduction existante reprise
+Night Choir;Chœur de la Nuit;faction;;Control Spine (riko);;validé;19/11/2026;traduction existante reprise
+bay / gantry;baie de maintenance;bâtiment;même bâtiment sous deux noms;Exosuit Framework;;validé;17/11/2026;
+parking spot;aire de parking;zone;;Exosuit Framework;;validé;17/11/2026;
+LMG / DMR (Dragoon);FM / DMR;arme;abréviations gardées;Dragoon;;validé;17/11/2026;fusil à pompe Dragoon pour le shotgun
+Linkables;annexes;onglet Architecte;bâtiments liables à un établi;Better Architect;;validé;19/11/2026;
+Build / Make / Store / Automate / Manage / Plan;construction / fabrication / stockage / automatisation / gestion / planification;onglet Architecte;onglets en noms minuscules;Better Architect;;validé;19/11/2026;voir Conventions.md §3
+Furnish;mobilier;onglet Architecte;def Furniture;Better Architect;mobilier;validé;19/11/2026;
+Chillax (narrateur);l'Amicale;narrateur;qualificatif;Core, Progression;Phoebe l'Amicale;validé;19/11/2026;Chelsea l'Amicale
+Hansel Hordes;Hansel des Hordes;narrateur;mode hordes d'insectoïdes;VFE Insectoids 2, Progression;;validé;19/11/2026;
+Fan Farseer;Fan la Voyante;narrateur;révèle les incidents à venir;Yaoma, Progression;;validé;19/11/2026;
+Taylin Terrain;Taylin Terraformeuse;narrateur;transforme le terrain;Yaoma, Progression;;validé;19/11/2026;
+Daji Deathless;Daji l'Immortelle;narrateur;ressuscite les morts;Yaoma, Progression;;validé;19/11/2026;
+Perry Persistent;Perry le Persévérant;narrateur;;VSE, Progression;;validé;19/11/2026;
+Erin Eccentric;Erin l'Excentrique;narrateur;;Progression;;validé;19/11/2026;
+mechanoid / mech;mécanoïde;général;;Core;mécanoïde (747), « mech » invariable en forme courte (une trentaine);validé;19/11/2026;forme complète partout où elle tient ; « méca » seulement si la place manque vraiment ; jamais « mécha »
+revenant;revenant;entité;;Anomaly;revenant;validé;17/11/2026;
+standard subcore / high subcore;sous-noyau standard / sous-noyau supérieur;objet;;Biotech;sous-noyau standard / supérieur;validé;17/11/2026;
+Sarcophagus (warcasket);sarcophage de guerre mausolée;armure;modèle de warcasket de survie (bioniques qui maintiennent le pilote en vie);VFE Pirates, Progression Arsenal;;validé;19/11/2026;évite « sarcophage de guerre sarcophage »
+Single / Single Shot (mode de tir);Coup par coup;mode de tir;mode de tir des tourelles de véhicules (affiché tel quel, majuscule gardée);Vehicle Framework, VVE, Alpha Vehicles, DMS Motorized;;validé;19/11/2026;Burst = Rafale, Auto = Auto
+mecha;mécha;général;robot piloté ou robot de guerre de type Gundam (exosquelette lourd, mecha d'attaque, « Mecha Gear »), distinct des mécanoïdes de RimWorld;Exosuit Framework, Cinders, DMS;;validé;21/11/2026;ne pas remplacer par « mécanoïde »
+mech (série Aoba);mécha;général;robots de guerre de DMS, Fortified, USAC, Cinders et machines pilotées ; « automatroïde » pour les robots à taille humaine (automatroid) ; « mécanoïde » seulement pour les mécanoïdes de RimWorld (mechanoid);DMS, Fortified Features Framework, USAC, Cinders, Exosuit;;validé;21/11/2026;remplace l'usage mélangé d'origine (méca 82, mécanoïde 95, mécha 30)
+noms d'unités DMS (Soldat, Grenadier, Kanonier, Jaeger, Pioneer, Sniper, Lady, Armiman, Maiden, Arquebusier, Krepost, Zabor…);inchangés;nom de modèle;noms de modèles de méchas et d'automatroïdes donnés exprès en allemand, anglais ou russe;The Dead Man's Switch et extensions;;validé;21/11/2026;majuscule gardée, pas de traduction
+stellic;stellaire;adjectif;garde stellaire de l'Empire (défenseur, gardien, chevalier);Royalty, Protocol Anomaly, Control Spine;stellaire;validé;21/11/2026;pas « stellique »
+cataphract;cataphracte;personnage;soldat lourd de l'Empire;Royalty, Protocol Anomaly, Control Spine;cataphracte;validé;21/11/2026;pas « cataphractaire »
+major (rank);major;personnage;grade militaire;VFE Pirates;;validé;21/11/2026;épicène, pas « majeur »
+dragoon (DMS, pilote humain);dragoon;personnage;pilote de dragoon : l'adjectif s'accorde au féminin;Aoba DMS Mobile Dragoon, Mobile Dragoon Restored;;validé;21/11/2026;« dragoon urbaine », « dragoon exilée »
+scratch;griffure;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+ruin;ruine;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+plague;peste;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+fang;croc;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+thorn;épine;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+dig;creuse;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+claw;griffe;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+snap;claque;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+wolf;loup;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+rat;rat;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+hound;molosse;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;plutôt que « chien »
+carrion;charogne;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+dust;poussière;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+rubble;gravats;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+winter;hiver;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+horns;cornes;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+soar;envol;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+fox;renard;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+frost;givre;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+cobweb;toile;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+sparrow;moineau;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+salt;sel;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+lynx;lynx;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+crow;corneille;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;« corbeau » réservé à raven
+feather;plume;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+arrow;flèche;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+larva;larve;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+butcher;boucher;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+shred;lambeau;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+rust;rouille;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+storm;tempête;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+rain;pluie;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+wind;vent;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+shade;ombre;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+venom;venin;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+snake;serpent;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+wither;flétri;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;« fané » écarté
+break;casse;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;pas « brise » (vent)
+stalk;traque;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+strike;frappe;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+hunt;chasse;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+sick;malade;prénom;prénom « choisi » (violent) des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;« morbide » écarté
+crystal;cristal;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+rose;rose;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+glow;lueur;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+fawn;faon;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+snow;neige;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+petal;pétale;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+mycelium;mycélium;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+silver;argent;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+swan;cygne;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+bloom;fleur;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;« floraison » trop long
+summer;été;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+dove;colombe;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+dream;rêve;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+river;rivière;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+leaf;feuille;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+ember;braise;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+moon;lune;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+sky;ciel;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+willow;saule;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+raven;corbeau;prénom;prénom « doux » des Fer'Liebor (Strings/Names, générateur de noms, minuscules : le jeu met la majuscule);Spite the Sky: Fer'Liebor Xenotype;;validé;21/11/2026;
+stockpile;zone de stockage / réserves;général;« zone de stockage » pour une zone, « réserves » pour l'ensemble des stockages de la colonie (« toutes les réserves », « hors réserves »);Better Workbench Management, Utility Columns;réserve / zones de stockage;validé;21/11/2026;décision de l'utilisateur
+bill;tâche;interface;ordre de travail d'un établi (onglet Tâches);Better Workbench Management;tâche;validé;21/11/2026;terme officiel
+vacsuit;combinaison pressurisée;objet;combinaison spatiale d'Odyssey (casque : casque pressurisé);Kilo Mega Pack;combinaison pressurisée;validé;21/11/2026;terme officiel
+VacSlipsuit;combinaison moulante pressurisée;objet;combinaison moulante de Kilo ; « combinaison pressurisée » seul est déjà la combinaison du jeu de base (« prestigieuse combinaison moulante pressurisée », « combinaison moulante pressurisée pour enfant »);Kilo VacSlipsuit;;validé;21/11/2026;décision de l'utilisateur ; la traduction tierce dit « combinaison au vide »
+vending machine;distributeur automatique;bâtiment;distributeur pour les invités (« distributeur médiéval », « distributeur réfrigéré »);Hospitality: Vending machines;;validé;21/11/2026;
+mech recharger booster;amplificateur de chargeur;bâtiment;accélère le chargeur de mécanoïde adjacent (I à IV);Mech Charger Booster;;validé;21/11/2026;
+gene archive / gene register;archive de gènes / registre de gènes;bâtiment;stockages de packs de gènes plus grands que la banque de gènes;Oops All Gene Banks;;validé;21/11/2026;
+gene macroprocessor / subprocessor;macroprocesseur / sous-processeur de gènes;bâtiment;processeurs de gènes avancés;Oops All Gene Banks;;validé;21/11/2026;
+power pavise;pavois blindé;objet;bouclier lourd en plastacier (power = motorisé, comme l'armure de commando);Spacer Shields;;validé;21/11/2026;la traduction tierce dit « pavois énergétique »
+force buckler;rondache de force;objet;petit bouclier répulsif à émetteur;Spacer Shields;;validé;21/11/2026;
+shield banner;étendard-bouclier;objet;bouclier répulsif monté sur un étendard impérial;Spacer Shields;;validé;21/11/2026;
+solenoid shield;bouclier à solénoïde;objet;bouclier électromagnétique qui attire les ennemis métalliques (capacité « attraction solénoïde »);Spacer Shields;;validé;21/11/2026;
+therapist / counsel;thérapeute / conseiller;métier;métier et tâche de Therapy (divan de thérapie, cabinet de thérapie);Therapy;;validé;21/11/2026;Progression Therapy dit aussi « thérapeute »
+casting mold / heavy casting;moule de fonderie / pièce moulée lourde;objet;pièces de fonderie des moteurs;Engine Industries;;validé;21/11/2026;
+turbocharged;turbocompression;recherche;projet de recherche des moteurs à réaction;Engine Industries;;validé;21/11/2026;
+utility column / utility wall pad;colonne utilitaire / panneau utilitaire;bâtiment;colonnes et panneaux muraux multifonctions (« panneau horticole » pour sun pad : « panneau solaire » évoquerait l'énergie);Utility Columns;;validé;21/11/2026;
+chunk (stone);gravats;objet;blocs de pierre (« gravats en granite »);Randomised Stone Refinery;gravats;validé;21/11/2026;terme officiel
+shambler;zombie;créature;mort relevé par la poussière de résurrection;Utility Columns;zombie;validé;21/11/2026;terme officiel
+belt (apparel layer);utilitaire;interface;couche de vêtement et emplacement d'inventaire;RPG Style Inventory;utilitaire;validé;21/11/2026;terme officiel
+sway (weapon);balancement;statistique;balancement de l'arme (CE), à ne pas confondre avec le recul;WeaponStats;;validé;21/11/2026;
+trader ship / space trader;vaisseau marchand / marchand spatial;objet;vaisseau qui se pose sur la carte pour commercer;Trader ships;;validé;21/11/2026;
+projector (small / large / grand);petit / grand projecteur, projecteur monumental;bâtiment;projecteurs holographiques (projections et trônes projecteurs suivent la même échelle);EGI Holograms and Projectors;;validé;21/11/2026;

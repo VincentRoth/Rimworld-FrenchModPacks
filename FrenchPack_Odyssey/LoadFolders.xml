@@ -1,5 +1,79 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- btd.remix.gravshipblueprints -->
+    <li IfModActive="btd.remix.gravshipblueprints">T/14f430</li>
+    <!-- btd.remix.gravshiproofmountedturrets -->
+    <li IfModActive="btd.remix.gravshiproofmountedturrets">T/e7120c</li>
+    <!-- odysseypatch.1trickpwnyta -->
+    <li IfModActive="odysseypatch.1trickpwnyta">T/6f90d9</li>
+    <!-- als.anomalygravship -->
+    <li IfModActive="als.anomalygravship">T/a3712f</li>
+    <!-- zoarak.anomalyplat -->
+    <li IfModActive="zoarak.anomalyplat">T/0d1eb9</li>
+    <!-- broms.asteroidmineralscanner -->
+    <li IfModActive="broms.asteroidmineralscanner">T/a2c375</li>
+    <!-- als.biotechgravship -->
+    <li IfModActive="als.biotechgravship">T/a5261a</li>
+    <!-- cerebrexnodeunleashed.sentinel -->
+    <li IfModActive="cerebrexnodeunleashed.sentinel">T/cbe197</li>
+    <!-- mrhydralisk.complementaryodyssey -->
+    <li IfModActive="mrhydralisk.complementaryodyssey">T/eaa94e</li>
+    <!-- nep.getoffmygravship -->
+    <li IfModActive="nep.getoffmygravship">T/c9a9e8</li>
+    <!-- kilo.capvachelm -->
+    <li IfModActive="kilo.capvachelm">T/e95801</li>
+    <!-- asunib.gravshipcutscenespeed -->
+    <li IfModActive="asunib.gravshipcutscenespeed">T/c98420</li>
+    <!-- asunib.gravshipfleet -->
+    <li IfModActive="asunib.gravshipfleet">T/2f185e</li>
+    <!-- asunib.gravshipvoyage -->
+    <li IfModActive="asunib.gravshipvoyage">T/af5b48</li>
+    <!-- als.gravtech -->
+    <li IfModActive="als.gravtech">T/23e8d7</li>
+    <!-- als.gravtech.bc -->
+    <li IfModActive="als.gravtech.bc">T/84f4dd</li>
+    <!-- zoarak.hussarplat -->
+    <li IfModActive="zoarak.hussarplat">T/9a360e</li>
+    <!-- kilo.lifesuppack -->
+    <li IfModActive="kilo.lifesuppack">T/ce3b61</li>
+    <!-- zoarak.mechplat -->
+    <li IfModActive="zoarak.mechplat">T/c2e44b</li>
+    <!-- toshtaru.odyssey.transport.shuttle -->
+    <li IfModActive="toshtaru.odyssey.transport.shuttle">T/c898e8</li>
+    <!-- smallmine.heavyshuttle -->
+    <li IfModActive="smallmine.heavyshuttle">T/8ba689</li>
+    <!-- chrisb.craftablegravcoremechhips -->
+    <li IfModActive="chrisb.craftablegravcoremechhips">T/b85c08</li>
+    <!-- amro.psychicanchormod -->
+    <li IfModActive="amro.psychicanchormod">T/377545</li>
+    <!-- chibi.shipholoai -->
+    <li IfModActive="chibi.shipholoai">T/e445bd</li>
+    <!-- sarg.smartodyssey -->
+    <li IfModActive="sarg.smartodyssey">T/3c1170</li>
+    <!-- jdubarb.spaceservices -->
+    <li IfModActive="jdubarb.spaceservices">T/594359</li>
+    <!-- stk.vacbarrierenabler -->
+    <li IfModActive="stk.vacbarrierenabler">T/91b96f</li>
+    <!-- trouperton.trystantravellersshuttleschematics -->
+    <li IfModActive="trouperton.trystantravellersshuttleschematics">T/fefd1c</li>
+    <!-- kilo.vacslipsuit -->
+    <li IfModActive="kilo.vacslipsuit">T/635f9e</li>
+    <!-- vanillaexpanded.gravship -->
+    <li IfModActive="vanillaexpanded.gravship">T/24b388</li>
+    <!-- vanillaexpanded.gravship2 -->
+    <li IfModActive="vanillaexpanded.gravship2">T/514ac6</li>
+    <!-- soa.compactworkbenches -->
+    <li IfModActive="soa.compactworkbenches">T/1211e2</li>
+    <!-- vanillaexpanded.vexploratione -->
+    <li IfModActive="vanillaexpanded.vexploratione">T/bb2e21</li>
+    <!-- vanillaexpanded.gravship avec ferny.betterarchitect -->
+    <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">T/221c4d</li>
+    <!-- vanillaexpanded.gravship avec ferny.progressiongravship -->
+    <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.progressiongravship">T/c70153</li>
+    <!-- vanillaexpanded.gravship2 avec ferny.progressionscenarios -->
+    <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="ferny.progressionscenarios">T/e5e9af</li>
+    <!-- vanillaexpanded.gravship sans ferny.betterarchitect -->
+    <li IfModActive="vanillaexpanded.gravship" IfModNotActive="ferny.betterarchitect">T/fc428a</li>
   </v1.6>
 </loadFolders>

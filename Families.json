@@ -50,6 +50,10 @@
                          "name":  "Eventide Warcasket"
                      },
                      {
+                         "packageId":  "gm.cannibal.style",
+                         "name":  "Gerrymon\u0027s Cannibal Style"
+                     },
+                     {
                          "packageId":  "gmmp.adultlife",
                          "name":  "Gerrymon\u0027s Misc Props: Adult Life"
                      },
@@ -1118,8 +1122,16 @@
                          "name":  "Progression: Factories"
                      },
                      {
+                         "packageId":  "ferny.progressionfantasy",
+                         "name":  "Progression: Fantasy"
+                     },
+                     {
                          "packageId":  "ferny.progressionfurniture",
                          "name":  "Progression: Furniture"
+                     },
+                     {
+                         "packageId":  "ferny.progressiongenetics",
+                         "name":  "Progression: Genetics"
                      },
                      {
                          "packageId":  "ferny.progressiongravship",
@@ -1136,6 +1148,10 @@
                      {
                          "packageId":  "ferny.progressionkitchen",
                          "name":  "Progression: Kitchen"
+                     },
+                     {
+                         "packageId":  "ferny.progressionpower",
+                         "name":  "Progression: Power"
                      },
                      {
                          "packageId":  "ferny.progressionproduction",
@@ -1158,12 +1174,24 @@
                          "name":  "Progression: Storytellers"
                      },
                      {
+                         "packageId":  "ferny.progressiontemperature",
+                         "name":  "Progression: Temperature"
+                     },
+                     {
                          "packageId":  "ferny.progressiontherapy",
                          "name":  "Progression: Therapy"
                      },
                      {
+                         "packageId":  "ferny.progressionvehicles",
+                         "name":  "Progression: Vehicles"
+                     },
+                     {
                          "packageId":  "ferny.progressionwarrants",
                          "name":  "Progression: Warrants"
+                     },
+                     {
+                         "packageId":  "ferny.progressionwaste",
+                         "name":  "Progression: Waste"
                      },
                      {
                          "packageId":  "cruesoe.progressionlessarsenal",
@@ -1210,6 +1238,10 @@
                          "name":  "ProgressionLESS: Kitchen"
                      },
                      {
+                         "packageId":  "cruesoe.progressionlesspower",
+                         "name":  "ProgressionLESS: Power"
+                     },
+                     {
                          "packageId":  "cruesoe.progressionlessproduction",
                          "name":  "ProgressionLESS: Production"
                      },
@@ -1224,6 +1256,18 @@
                      {
                          "packageId":  "cruesoe.progressionlesstemperature",
                          "name":  "ProgressionLESS: Temperature"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlessvehicles",
+                         "name":  "ProgressionLESS: Vehicles"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlesswaste",
+                         "name":  "ProgressionLESS: Waste"
+                     },
+                     {
+                         "packageId":  "cruesoe.progressionlesswater",
+                         "name":  "ProgressionLESS: Water"
                      },
                      {
                          "packageId":  "ferny.resourcedeliveryhelper",
@@ -1602,6 +1646,14 @@
                          "name":  "Trystan Traveller\u0027s Shuttle Schematics"
                      },
                      {
+                         "packageId":  "shunter.uniquemeleeweapons",
+                         "name":  "Unique Melee Weapons"
+                     },
+                     {
+                         "packageId":  "shunter.uniqueweaponsunbound",
+                         "name":  "Unique Weapons Unbound"
+                     },
+                     {
                          "packageId":  "kilo.vacslipsuit",
                          "name":  "VacSlipsuit"
                      },
@@ -1754,6 +1806,10 @@
         "summary":  "French translations for Biotech-related mods: genes and xenotypes, mechanoids, children.",
         "mods":  [
                      {
+                         "packageId":  "mjcg.mechresonance",
+                         "name":  "[DR] Mechanitor: Resonance"
+                     },
+                     {
                          "packageId":  "wyr3d.worthlessmechanoids",
                          "name":  "[WYD] Worthless Mechanoids"
                      },
@@ -1852,6 +1908,10 @@
                      {
                          "packageId":  "juc.geneassemblervisualizer",
                          "name":  "juc - Gene Assembler Visualizer"
+                     },
+                     {
+                         "packageId":  "asunib.lazarusmechanisation",
+                         "name":  "Lazarus Mechanisation"
                      },
                      {
                          "packageId":  "danzinagri.lessdeadlydependency",
@@ -3379,7 +3439,7 @@
                      },
                      {
                          "packageId":  "fluffy.animaltab",
-                         "name":  "Animal Tab — Unofficial Update"
+                         "name":  "Animal Tab (Continued 1.6)"
                      },
                      {
                          "packageId":  "bart.wbe",

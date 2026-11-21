@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: GameStartDialog -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <IndustrialMeteorShower.scenario.parts.GameStartDialog.textKey>GameStartDialog</IndustrialMeteorShower.scenario.parts.GameStartDialog.textKey>
+
+  <!-- EN: Three colonists bombared with constant meteor showers, some containing valuable resources. -->
+  <IndustrialMeteorShower.scenario.summary>Trois colons bombardés de pluies de météorites incessantes, dont certaines contiennent des ressources précieuses.</IndustrialMeteorShower.scenario.summary>
+
+  <!-- EN: Meteor Showers -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <IndustrialMeteorShower.label>Pluies de météorites</IndustrialMeteorShower.label>
+
+  <!-- EN: A nearby moon is breaking apart, hurling chunks of rock onto the planet's surface. As you look into the sky, you stow your existensial dread and come to terms with your new reality. The clock is ticking. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <IndustrialMeteorShower.description>Une lune voisine se désagrège et projette des blocs de roche sur la surface de la planète. En levant les yeux au ciel, vous ravalez votre angoisse existentielle et acceptez votre nouvelle réalité. Le temps presse.</IndustrialMeteorShower.description>
+
+  <!-- EN: Three tribespeople bombared with constant meteor showers, some containing valuable resources. -->
+  <TribalMeteorShower.scenario.summary>Trois tribaux bombardés de pluies de météorites incessantes, dont certaines contiennent des ressources précieuses.</TribalMeteorShower.scenario.summary>
+
+  <!-- EN: Meteor Showers -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <TribalMeteorShower.label>Pluies de météorites</TribalMeteorShower.label>
+
+  <!-- EN: A nearby moon is breaking apart, hurling chunks of rock onto the planet's surface. As you look into the sky, you stow your existensial dread and come to terms with your new reality. The clock is ticking. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <TribalMeteorShower.description>Une lune voisine se désagrège et projette des blocs de roche sur la surface de la planète. En levant les yeux au ciel, vous ravalez votre angoisse existentielle et acceptez votre nouvelle réalité. Le temps presse.</TribalMeteorShower.description>
+
+</LanguageData>

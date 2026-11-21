@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: load -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <LoadUpgradeMaterials.verb>charger</LoadUpgradeMaterials.verb>
+
+  <!-- EN: repair -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <RepairVehicle.verb>réparer</RepairVehicle.verb>
+
+  <!-- EN: repairing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <RepairVehicle.gerund>répare</RepairVehicle.gerund>
+
+  <!-- EN: disassembling -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <DisassembleVehicle.gerund>démonte</DisassembleVehicle.gerund>
+
+</LanguageData>

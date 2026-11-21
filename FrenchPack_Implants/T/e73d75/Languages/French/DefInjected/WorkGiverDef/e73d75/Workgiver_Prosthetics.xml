@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Craft bionic prosthesis -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DoBillsBionicWorkbench.label>fabriquer prothèses bioniques</DoBillsBionicWorkbench.label>
+
+  <!-- EN: assemble -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <DoBillsBionicWorkbench.verb>assembler</DoBillsBionicWorkbench.verb>
+
+  <!-- EN: assembling -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <DoBillsBionicWorkbench.gerund>assemble</DoBillsBionicWorkbench.gerund>
+
+  <!-- EN: Print organs -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <DoBillsTableOrgans.label>imprimer organes</DoBillsTableOrgans.label>
+
+  <!-- EN: print -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <DoBillsTableOrgans.verb>imprimer</DoBillsTableOrgans.verb>
+
+  <!-- EN: printing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <DoBillsTableOrgans.gerund>imprime</DoBillsTableOrgans.gerund>
+
+</LanguageData>

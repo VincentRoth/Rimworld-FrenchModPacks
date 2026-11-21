@@ -1,0 +1,256 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_ImmunizationDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_ImmunizationDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_ImmunizationDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_ImmunizationDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_ImmunizationDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_ImmunizationDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_HealingDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_HealingDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_HealingDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_HealingDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_HealingDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_HealingDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_StrengthDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_StrengthDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_StrengthDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_StrengthDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_StrengthDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_StrengthDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_EfficiencyDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_EfficiencyDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_EfficiencyDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_EfficiencyDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_EfficiencyDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_EfficiencyDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_PainkillerDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_PainkillerDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_PainkillerDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_PainkillerDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_PainkillerDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_PainkillerDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_TorturerDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_TorturerDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_TorturerDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_TorturerDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_TorturerDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_TorturerDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_FocusDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_FocusDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_FocusDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_FocusDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_FocusDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_FocusDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_FertilityDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_FertilityDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_FertilityDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_FertilityDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_FertilityDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_FertilityDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_InspirationDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_InspirationDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_InspirationDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_InspirationDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_InspirationDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_InspirationDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_StoneskinDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_StoneskinDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_StoneskinDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_StoneskinDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_StoneskinDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_StoneskinDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_AmnesiaDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_AmnesiaDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_AmnesiaDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_AmnesiaDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_AmnesiaDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_AmnesiaDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_ComaDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_ComaDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_ComaDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_ComaDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_ComaDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_ComaDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_PoisonDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_PoisonDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_PoisonDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_PoisonDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_PoisonDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_PoisonDraught.ingestible.ingestReportString>
+
+  <!-- EN: Use {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
+  <VFEM2_AntitoxDraught.comps.CompUsable.useLabel>Utiliser {0_label}</VFEM2_AntitoxDraught.comps.CompUsable.useLabel>
+
+  <!-- EN: Ingest {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_AntitoxDraught.ingestible.ingestCommandString>Ingérer {0}</VFEM2_AntitoxDraught.ingestible.ingestCommandString>
+
+  <!-- EN: Ingesting {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
+  <VFEM2_AntitoxDraught.ingestible.ingestReportString>Ingère {0}.</VFEM2_AntitoxDraught.ingestible.ingestReportString>
+
+</LanguageData>

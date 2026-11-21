@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <VFEI_Artifacts_PsychicPacifier.comps.CompApparelReloadable.chargeNoun>charge</VFEI_Artifacts_PsychicPacifier.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <VFEI_Artifacts_PsychicPacifier.comps.CompApparelReloadable.cooldownGerund>en recharge</VFEI_Artifacts_PsychicPacifier.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <VFEI_Artifacts_PsychicAnimalTamer.comps.CompApparelReloadable.chargeNoun>charge</VFEI_Artifacts_PsychicAnimalTamer.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <VFEI_Artifacts_PsychicAnimalTamer.comps.CompApparelReloadable.cooldownGerund>en recharge</VFEI_Artifacts_PsychicAnimalTamer.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <VFEI_Artifacts_ArchotechEraser.comps.CompApparelReloadable.chargeNoun>charge</VFEI_Artifacts_ArchotechEraser.comps.CompApparelReloadable.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <VFEI_Artifacts_ArchotechEraser.comps.CompApparelReloadable.cooldownGerund>en recharge</VFEI_Artifacts_ArchotechEraser.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: Activate {0_label} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {0_label} -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.archotech.genetics) : à relire -->
+  <VFEI_Artifacts_ArchotechTeleporter.comps.CompUsable.useLabel>Activer {0_label}</VFEI_Artifacts_ArchotechTeleporter.comps.CompUsable.useLabel>
+
+</LanguageData>

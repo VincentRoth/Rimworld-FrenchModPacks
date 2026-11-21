@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: executive -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <USAC_Executive.label>dirigeant</USAC_Executive.label>
+
+  <!-- EN: executive -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <USAC_Executive.labelMale>dirigeant</USAC_Executive.labelMale>
+
+  <!-- EN: executive -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <USAC_Executive.labelMalePlural>dirigeants</USAC_Executive.labelMalePlural>
+
+  <!-- EN: executive -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <USAC_Executive.labelFemale>dirigeante</USAC_Executive.labelFemale>
+
+  <!-- EN: executive -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <USAC_Executive.labelFemalePlural>dirigeantes</USAC_Executive.labelFemalePlural>
+
+</LanguageData>

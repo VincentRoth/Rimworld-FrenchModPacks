@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanical implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 19) max=26 -->
+  <I_BasicImplants.label>implants mécaniques</I_BasicImplants.label>
+  <!-- EN: Craft specialised implants that enhance the body through mechanical means. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_BasicImplants.description>Vous permet de fabriquer des implants spécialisés qui améliorent le corps par des moyens mécaniques.</I_BasicImplants.description>
+  <!-- EN: sanguophage implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <I_SanguophageImplants.label>implants de sanguophage</I_SanguophageImplants.label>
+  <!-- EN: Craft and install bionic organs that can boost a sanguophage's unnatural traits. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_SanguophageImplants.description>Vous permet de fabriquer et installer des organes bioniques capables de renforcer les traits surnaturels d'un sanguophage.</I_SanguophageImplants.description>
+  <!-- EN: Craft subdermal armor, a super-light implanted power armor suit used by diplomats who need concealed protection. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_SubdermalArmour.description>Vous permet de fabriquer une armure sous-cutanée, une armure assistée implantée ultralégère utilisée par les diplomates qui ont besoin d'une protection dissimulée.</I_SubdermalArmour.description>
+  <!-- EN: implanted turrets -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <I_ShoulderTurrets.label>tourelles implantées</I_ShoulderTurrets.label>
+  <!-- EN: Craft miniature, implantable bionic weapons. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_ShoulderTurrets.description>Vous permet de fabriquer des armes bioniques miniatures implantables.</I_ShoulderTurrets.description>
+  <!-- EN: Craft and install electromagnetic insulation that can, through a combination of special shielding and shock-dissipation filaments, defends other implants from EMP shock. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_CranialInsulation.description>Vous permet de fabriquer et installer une isolation électromagnétique qui, grâce à un blindage spécial et à des filaments de dissipation des chocs, protège les autres implants contre les chocs IEM.</I_CranialInsulation.description>
+  <!-- EN: Use biogel nerve-extensions spliced into the base of the vertebral column to install an artificial tail. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_BionicTails.description>Vous permet d'utiliser des prolongements nerveux en biogel greffés à la base de la colonne vertébrale pour installer une queue artificielle.</I_BionicTails.description>
+  <!-- EN: Craft special, eltex enhanced implants to assist with psycasting. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_EltexAugmentation.description>Vous permet de fabriquer des implants spéciaux, renforcés à l'eltex, pour aider à la psylance.</I_EltexAugmentation.description>
+  <!-- EN: cellular manipulation -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <I_Biomimicry.label>manipulation cellulaire</I_Biomimicry.label>
+  <!-- EN: Craft implants able to change a person at the cellular level. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_Biomimicry.description>Vous permet de fabriquer des implants capables de transformer une personne au niveau cellulaire.</I_Biomimicry.description>
+  <!-- EN: bionic faceplates -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <LTS_BionicFaceplates.label>plaques faciales bioniques</LTS_BionicFaceplates.label>
+  <!-- EN: Use advanced sensory and optical computing technology attached to the optic nerves with nerve-gel split-links to utilise bionic faceplates. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_BionicFaceplates.description>Vous permet d'utiliser une technologie avancée de calcul sensoriel et optique, reliée aux nerfs optiques par des liaisons en gel nerveux, pour exploiter des plaques faciales bioniques.</LTS_BionicFaceplates.description>
+  <!-- EN: Craft implants that can be activated in specific emergency situations to save a person's life. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_EmergencyImplants.description>Vous permet de fabriquer des implants activables dans des situations d'urgence précises pour sauver la vie d'une personne.</LTS_EmergencyImplants.description>
+  <!-- EN: Craft implants able to change a manipulate electromagnetic fields around a person. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_FieldManipulationImplants.description>Vous permet de fabriquer des implants capables de manipuler les champs électromagnétiques autour d'une personne.</LTS_FieldManipulationImplants.description></LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: An installed prosthetic arm. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- FR du jeu de base : Une prothèse de bras installée. -->
+  <SimpleProstheticArm.description>Une prothèse de bras installée.</SimpleProstheticArm.description>
+  <!-- EN: a prosthetic hand -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SimpleProstheticHand.labelNoun>une prothèse de main</SimpleProstheticHand.labelNoun>
+  <!-- EN: An installed prosthetic hand. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticHand.description>Une prothèse de main installée.</SimpleProstheticHand.description>
+  <!-- EN: An installed prosthetic finger. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticFinger.description>Une prothèse de doigt installée.</SimpleProstheticFinger.description>
+  <!-- EN: An installed prosthetic leg. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- FR du jeu de base : Une prothèse de jambe installée. -->
+  <SimpleProstheticLeg.description>Une prothèse de jambe installée.</SimpleProstheticLeg.description>
+  <!-- EN: a prosthetic foot -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SimpleProstheticFoot.labelNoun>une prothèse de pied</SimpleProstheticFoot.labelNoun>
+  <!-- EN: An installed prosthetic foot. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticFoot.description>Une prothèse de pied installée.</SimpleProstheticFoot.description>
+  <!-- EN: An installed prosthetic toe. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <SimpleProstheticToe.description>Une prothèse d'orteil installée.</SimpleProstheticToe.description></LanguageData>

@@ -1,6 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
-    <li IfModActive="cedaro.psychicimplant">Translations/cedaro.psychicimplant</li>
+    <!-- lucius.auraeylpsycast -->
+    <li IfModActive="lucius.auraeylpsycast">T/83db92</li>
+    <!-- dev.tobot.vpe.betterautocast -->
+    <li IfModActive="dev.tobot.vpe.betterautocast">T/4e3daa</li>
+    <!-- astryl.psycasts -->
+    <li IfModActive="astryl.psycasts">T/1954a6</li>
+    <!-- cedaro.psychicimplant -->
+    <li IfModActive="cedaro.psychicimplant">T/9d4f20</li>
+    <!-- vanillaexpanded.vpsycastse -->
+    <li IfModActive="vanillaexpanded.vpsycastse">T/dc0d7d</li>
+    <!-- vanillaexpanded.vpe.hemosage -->
+    <li IfModActive="vanillaexpanded.vpe.hemosage">T/a64dee</li>
+    <!-- vanillaexpanded.vpe.puppeteer -->
+    <li IfModActive="vanillaexpanded.vpe.puppeteer">T/b26d3a</li>
+    <!-- vpe.aeromancer.sentinel -->
+    <li IfModActive="vpe.aeromancer.sentinel">T/9874d3</li>
+    <!-- vpe.deadlife.sentinel -->
+    <li IfModActive="vpe.deadlife.sentinel">T/8d196b</li>
+    <!-- vpe.fleshshaper.sentinel -->
+    <li IfModActive="vpe.fleshshaper.sentinel">T/824752</li>
+    <!-- vpe.horaxian.sentinel -->
+    <li IfModActive="vpe.horaxian.sentinel">T/7c0c83</li>
+    <!-- vpe.hydromancer.sentinel -->
+    <li IfModActive="vpe.hydromancer.sentinel">T/ced0a3</li>
+    <!-- vpe.mechanitor.sentinel -->
+    <li IfModActive="vpe.mechanitor.sentinel">T/b5a017</li>
+    <!-- vpe.neurophage.sentinel -->
+    <li IfModActive="vpe.neurophage.sentinel">T/3a18d2</li>
+    <!-- vpe.veincaster.sentinel -->
+    <li IfModActive="vpe.veincaster.sentinel">T/6eb251</li>
+    <!-- vpe.voidweaver.sentinel -->
+    <li IfModActive="vpe.voidweaver.sentinel">T/adac85</li>
+    <!-- vanillaexpanded.vpsycastse avec ferny.progressionstorytellers -->
+    <li IfModActive="vanillaexpanded.vpsycastse" IfModActiveAll="ferny.progressionstorytellers">T/ee3567</li>
   </v1.6>
 </loadFolders>

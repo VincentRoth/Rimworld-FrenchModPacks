@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} in the {1} -->
+  <!-- Contexte: HediffDef : nom joli (journal de soins) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
+  <dvd_Skipwound.labelNounPretty>{0} dans {1}</dvd_Skipwound.labelNounPretty>
+
+  <!-- EN: bandaged -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
+  <dvd_Skipwound.comps.HediffComp_TendDuration.labelTendedWell>bandé</dvd_Skipwound.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: sutured -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
+  <dvd_Skipwound.comps.HediffComp_TendDuration.labelTendedWellInner>suturé</dvd_Skipwound.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: set -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
+  <dvd_Skipwound.comps.HediffComp_TendDuration.labelSolidTendedWell>réduit</dvd_Skipwound.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+</LanguageData>

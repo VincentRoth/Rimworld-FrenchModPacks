@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Never -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <DropMode_option_Never>Jamais</DropMode_option_Never>
+
+  <!-- EN: Always -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
+  <DropMode_option_Always>Toujours</DropMode_option_Always>
+
+  <!-- EN: Custom -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <PresetCustom_title>Personnalisée</PresetCustom_title>
+
+  <!-- EN: None -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <Preset_option_NoneApplied>Aucune</Preset_option_NoneApplied>
+
+  <!-- EN: Custom -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
+  <Preset_option_Custom>Personnalisée</Preset_option_Custom>
+
+</LanguageData>

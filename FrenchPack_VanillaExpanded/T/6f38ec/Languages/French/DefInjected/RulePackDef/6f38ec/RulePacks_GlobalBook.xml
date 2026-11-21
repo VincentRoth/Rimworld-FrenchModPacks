@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>bookstyle->Words/BookWords/BookStyles</li>
+    <li>bookstyle_adj->Words/BookWords/BookStylesAdjectives</li>
+    <li>ShootingSkill->Words/BookWords/ShootingSkill</li>
+    <li>AnimalsSkill->Words/BookWords/AnimalsSkill</li>
+    <li>ArtSkill->Words/BookWords/ArtSkill</li>
+    <li>ConstructionSkill->Words/BookWords/ConstructionSkill</li>
+    <li>CookingSkill->Words/BookWords/CookingSkill</li>
+    <li>CraftingSkill->Words/BookWords/CraftingSkill</li>
+    <li>GrowingSkill->Words/BookWords/GrowingSkill</li>
+    <li>IntellectualSkill->Words/BookWords/IntellectualSkill</li>
+    <li>MedicalSkill->Words/BookWords/MedicalSkill</li>
+    <li>MeleeSkill->Words/BookWords/MeleeSkill</li>
+    <li>MiningSkill->Words/BookWords/MiningSkill</li>
+    <li>SocialSkill->Words/BookWords/SocialSkill</li>
+    <li>Books->Words/BookWords/Books</li>
+    <li>Newspapers->Words/BookWords/Newspapers</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VBE_BookUtility.rulePack.rulesFiles>
+    <li>bookstyle-&gt;Words/BookWords/BookStyles</li>
+    <li>bookstyle_adj-&gt;Words/BookWords/BookStylesAdjectives</li>
+    <li>ShootingSkill-&gt;Words/BookWords/ShootingSkill</li>
+    <li>AnimalsSkill-&gt;Words/BookWords/AnimalsSkill</li>
+    <li>ArtSkill-&gt;Words/BookWords/ArtSkill</li>
+    <li>ConstructionSkill-&gt;Words/BookWords/ConstructionSkill</li>
+    <li>CookingSkill-&gt;Words/BookWords/CookingSkill</li>
+    <li>CraftingSkill-&gt;Words/BookWords/CraftingSkill</li>
+    <li>GrowingSkill-&gt;Words/BookWords/GrowingSkill</li>
+    <li>IntellectualSkill-&gt;Words/BookWords/IntellectualSkill</li>
+    <li>MedicalSkill-&gt;Words/BookWords/MedicalSkill</li>
+    <li>MeleeSkill-&gt;Words/BookWords/MeleeSkill</li>
+    <li>MiningSkill-&gt;Words/BookWords/MiningSkill</li>
+    <li>SocialSkill-&gt;Words/BookWords/SocialSkill</li>
+    <li>Books-&gt;Words/BookWords/Books</li>
+    <li>Newspapers-&gt;Words/BookWords/Newspapers</li>
+  </VBE_BookUtility.rulePack.rulesFiles>
+
+</LanguageData>

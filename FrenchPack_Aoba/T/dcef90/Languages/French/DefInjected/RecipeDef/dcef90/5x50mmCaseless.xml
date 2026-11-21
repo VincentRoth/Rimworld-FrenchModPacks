@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make 5x50mm Caseless (Erosion) cartridge x500 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <MakeAmmo_5x50mmCaseless_Erosion.label>fabriquer des cartouches 5x50mm Caseless (Érosion) x500</MakeAmmo_5x50mmCaseless_Erosion.label>
+
+  <!-- EN: Craft 500 5x50mm Caseless (Erosion) cartridges. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <MakeAmmo_5x50mmCaseless_Erosion.description>Fabrique 500 cartouches 5x50mm Caseless (Érosion).</MakeAmmo_5x50mmCaseless_Erosion.description>
+
+  <!-- EN: Making 5x50mm Caseless (Erosion) cartridges. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <MakeAmmo_5x50mmCaseless_Erosion.jobString>Fabrique des cartouches 5x50mm Caseless (Érosion).</MakeAmmo_5x50mmCaseless_Erosion.jobString>
+
+</LanguageData>

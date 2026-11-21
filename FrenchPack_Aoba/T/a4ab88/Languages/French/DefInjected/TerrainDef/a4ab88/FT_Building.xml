@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
+  <FT_Flagstone.description>Des dalles de pierre grossièrement taillées. Elles ne sont pas belles, mais constituent de bonnes surfaces pour les routes et les chemins extérieurs. Déconstruire des dalles ne rend aucune ressource.</FT_Flagstone.description>
+
+  <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
+  <FT_TileStone.description>Des dalles de pierre soigneusement taillées et ajustées pour une ambiance de château. Elles sont jolies, mais longues à poser.</FT_TileStone.description>
+
+</LanguageData>

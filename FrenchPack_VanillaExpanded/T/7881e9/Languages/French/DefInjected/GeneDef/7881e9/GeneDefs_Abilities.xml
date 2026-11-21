@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cleaner -->
+  <VRE_FilterInfection.symbolPack.suffixSymbols.1.symbol>nettoyeur</VRE_FilterInfection.symbolPack.suffixSymbols.1.symbol>
+
+  <!-- EN: heart -->
+  <VRE_HeartCrush.symbolPack.prefixSymbols.1.symbol>cœur</VRE_HeartCrush.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: resurrect -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VRE_Resurrect.label>résurrection</VRE_Resurrect.label>
+
+  <!-- EN: life -->
+  <VRE_Resurrect.symbolPack.prefixSymbols.0.symbol>vie</VRE_Resurrect.symbolPack.prefixSymbols.0.symbol>
+
+</LanguageData>

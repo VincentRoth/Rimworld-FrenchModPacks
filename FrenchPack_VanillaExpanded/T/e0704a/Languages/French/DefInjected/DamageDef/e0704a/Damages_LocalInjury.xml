@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} has been cut to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <GR_GoForTheHead.deathMessage>{0} a été tailladé à mort.</GR_GoForTheHead.deathMessage>
+
+  <!-- EN: {0} has been cut to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <GR_GoForTheEyes.deathMessage>{0} a été tailladé à mort.</GR_GoForTheEyes.deathMessage>
+
+  <!-- EN: {0} has been cut to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <GR_RabidSlash.deathMessage>{0} a été tailladé à mort.</GR_RabidSlash.deathMessage>
+
+  <!-- EN: {0} has been cut to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <GR_DoubleSlash.deathMessage>{0} a été tailladé à mort.</GR_DoubleSlash.deathMessage>
+
+  <!-- EN: {0} has been bitten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <GR_DevastatingBite.deathMessage>{0} a été mordu à mort.</GR_DevastatingBite.deathMessage>
+
+  <!-- EN: {0} has been cut to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <GR_BloodFrenzy.deathMessage>{0} a été tailladé à mort.</GR_BloodFrenzy.deathMessage>
+
+  <!-- EN: {0} has been bitten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <GR_VeryToxicBite.deathMessage>{0} a été mordu à mort.</GR_VeryToxicBite.deathMessage>
+
+  <!-- EN: {0} has been bitten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <GR_LightToxicBite.deathMessage>{0} a été mordu à mort.</GR_LightToxicBite.deathMessage>
+
+  <!-- EN: {0} has been bitten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <GR_HairballProjectileDamage.deathMessage>{0} a été mordu à mort.</GR_HairballProjectileDamage.deathMessage>
+
+  <!-- EN: {0} has been bitten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <GR_GreatHairballProjectileDamage.deathMessage>{0} a été mordu à mort.</GR_GreatHairballProjectileDamage.deathMessage>
+
+  <!-- EN: {0} has been bitten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <GR_PlagueBite.deathMessage>{0} a été mordu à mort.</GR_PlagueBite.deathMessage>
+
+  <!-- EN: bomb -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <GR_MiniGrain.label>bombe</GR_MiniGrain.label>
+
+  <!-- EN: {0} has died in an explosion. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <GR_MiniGrain.deathMessage>{0} est mort dans une explosion.</GR_MiniGrain.deathMessage>
+
+</LanguageData>

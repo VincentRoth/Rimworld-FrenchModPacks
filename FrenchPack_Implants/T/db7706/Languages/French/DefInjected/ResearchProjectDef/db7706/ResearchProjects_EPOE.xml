@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionics -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <AdvancedBionics.label>bioniques avancées</AdvancedBionics.label>
+  <!-- EN: Upgrade regular bionics to make them even better. Unlocks new recipes on the bionics workbench. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AdvancedBionics.description>Vous permet d'améliorer les bioniques ordinaires pour les rendre encore meilleures. Débloque de nouvelles recettes à l'établi de bionique.</AdvancedBionics.description>
+  <!-- EN: rib implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <RibReplacements.label>implants de côtes</RibReplacements.label>
+  <!-- EN: Selectively removing portions of the costal cartilage and inserting artificially crafted rib extensions, a new concept of implants was born - with dispensers to release their contents through nano-tubes into the manubrium where they are relayed in controlled doses to the correct areas of the body. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <RibReplacements.description>En retirant sélectivement des portions du cartilage costal et en insérant des prolongements de côtes fabriqués artificiellement, un nouveau concept d'implants est né : des distributeurs libèrent leur contenu par des nanotubes jusqu'au manubrium, d'où il est relayé en doses contrôlées vers les bonnes zones du corps.</RibReplacements.description>
+  <!-- EN: surrogate organs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <SurrogateOrgans.label>organes de substitution</SurrogateOrgans.label>
+  <!-- EN: Build inexpensive prosthetic organs to replace lost or damaged ones. Requires a skilled doctor to transplant. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SurrogateOrgans.description>Vous permet de construire des organes prothétiques bon marché pour remplacer ceux qui sont perdus ou endommagés. Nécessite un médecin qualifié pour la greffe.</SurrogateOrgans.description>
+  <!-- EN: synthetic organs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <SyntheticOrgans.label>organes synthétiques</SyntheticOrgans.label>
+  <!-- EN: Further research in nano-technology allows you to print incredibly well-engineered synthetic organs. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <SyntheticOrgans.description>Des recherches plus poussées en nanotechnologie permettent d'imprimer des organes synthétiques remarquablement bien conçus.</SyntheticOrgans.description>
+  <!-- EN: Synthetic repair -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <EPOE_SyntheticRepair.label>réparation synthétique</EPOE_SyntheticRepair.label>
+  <!-- EN: Further research into nano technology allows you to print incredibly well-engineered artificial tissues and nerves to aid with healing scars, frailty and bad backs. Unlocks synthetic tissue and neuromuscular framework recipes on the synthetic nano printer. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <EPOE_SyntheticRepair.description>Des recherches plus poussées en nanotechnologie permettent d'imprimer des tissus et des nerfs artificiels remarquablement bien conçus pour aider à guérir les cicatrices, la fragilité et les maux de dos. Débloque les recettes de tissu synthétique et de structure neuromusculaire à la nano-imprimante synthétique.</EPOE_SyntheticRepair.description>
+  <!-- EN: Neurological treatment -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 22) max=26 -->
+  <EPOE_NeurologicalTreatment.label>traitement neurologique</EPOE_NeurologicalTreatment.label>
+  <!-- EN: Extensive research into nano technology allows you to print incredibly well-engineered framework kit consisting of artificial adaptable brain tissues, nerves and nanomachines to aid with countering dementia, alzheimer, chemical damage and scars in the brain. Unlocks neuro-cure framework recipe on the synthetic nano printer.\n\nNeuro-cure framework only cures dementia and alzheimer, and does not prevent it from appearing again. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <EPOE_NeurologicalTreatment.description>D'importantes recherches en nanotechnologie permettent d'imprimer des kits de structure remarquablement bien conçus, composés de tissus cérébraux artificiels adaptables, de nerfs et de nanomachines, pour aider à lutter contre la démence, la maladie d'Alzheimer, les dégâts chimiques et les cicatrices du cerveau. Débloque la recette de structure neurocurative à la nano-imprimante synthétique.\n\nLa structure neurocurative ne guérit que la démence et la maladie d'Alzheimer, et n'empêche pas leur réapparition.</EPOE_NeurologicalTreatment.description>
+  <!-- EN: Glitterworld implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 21) max=26 -->
+  <EPOE_Glitterworld_Implants.label>implants de monde avancé</EPOE_Glitterworld_Implants.label>
+  <!-- EN: Allows you to make Glitterworld implants. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <EPOE_Glitterworld_Implants.description>Vous permet de fabriquer des implants de monde avancé.</EPOE_Glitterworld_Implants.description>
+  <!-- EN: Organic optimization -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <EPOE_OrganicOptimizer.label>optimisation organique</EPOE_OrganicOptimizer.label>
+  <!-- EN: Allows you to develop nanobots to optimize and bring out the full potential of the natural body, specifically designed to aid body purists. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <EPOE_OrganicOptimizer.description>Vous permet de développer des nanorobots pour optimiser et révéler tout le potentiel du corps naturel, spécialement conçus pour aider les puristes du corps.</EPOE_OrganicOptimizer.description></LanguageData>

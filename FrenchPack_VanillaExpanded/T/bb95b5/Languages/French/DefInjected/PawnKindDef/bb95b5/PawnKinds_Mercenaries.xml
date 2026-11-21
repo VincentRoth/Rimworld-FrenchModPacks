@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: corporal -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Corporal.label>caporal</VFEP_Corporal.label>
+
+  <!-- EN: corporal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Corporal.labelPlural>caporaux</VFEP_Corporal.labelPlural>
+
+  <!-- EN: corporal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Corporal.labelMale>caporal</VFEP_Corporal.labelMale>
+
+  <!-- EN: corporal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Corporal.labelMalePlural>caporaux</VFEP_Corporal.labelMalePlural>
+
+  <!-- EN: corporal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Corporal.labelFemale>caporale</VFEP_Corporal.labelFemale>
+
+  <!-- EN: corporal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Corporal.labelFemalePlural>caporales</VFEP_Corporal.labelFemalePlural>
+
+  <!-- EN: sergeant -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Sergeant.label>sergent</VFEP_Sergeant.label>
+
+  <!-- EN: sergeant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Sergeant.labelPlural>sergents</VFEP_Sergeant.labelPlural>
+
+  <!-- EN: sergeant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Sergeant.labelMale>sergent</VFEP_Sergeant.labelMale>
+
+  <!-- EN: sergeant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Sergeant.labelMalePlural>sergents</VFEP_Sergeant.labelMalePlural>
+
+  <!-- EN: sergeant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Sergeant.labelFemale>sergente</VFEP_Sergeant.labelFemale>
+
+  <!-- EN: sergeant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEP_Sergeant.labelFemalePlural>sergentes</VFEP_Sergeant.labelFemalePlural>
+
+  <!-- EN: lieutenant -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Lieutenant.label>lieutenant</VFEP_Lieutenant.label>
+
+  <!-- EN: lieutenant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Lieutenant.labelPlural>lieutenants</VFEP_Lieutenant.labelPlural>
+
+  <!-- EN: lieutenant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Lieutenant.labelMale>lieutenant</VFEP_Lieutenant.labelMale>
+
+  <!-- EN: lieutenant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Lieutenant.labelMalePlural>lieutenants</VFEP_Lieutenant.labelMalePlural>
+
+  <!-- EN: lieutenant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Lieutenant.labelFemale>lieutenante</VFEP_Lieutenant.labelFemale>
+
+  <!-- EN: lieutenant -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEP_Lieutenant.labelFemalePlural>lieutenantes</VFEP_Lieutenant.labelFemalePlural>
+
+  <!-- EN: captain -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VFEP_Captain.label>capitaine</VFEP_Captain.label>
+
+  <!-- EN: captain -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VFEP_Captain.labelPlural>capitaines</VFEP_Captain.labelPlural>
+
+  <!-- EN: captain -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VFEP_Captain.labelMale>capitaine</VFEP_Captain.labelMale>
+
+  <!-- EN: captain -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VFEP_Captain.labelMalePlural>capitaines</VFEP_Captain.labelMalePlural>
+
+  <!-- EN: captain -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VFEP_Captain.labelFemale>capitaine</VFEP_Captain.labelFemale>
+
+  <!-- EN: captain -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VFEP_Captain.labelFemalePlural>capitaines</VFEP_Captain.labelFemalePlural>
+
+  <!-- EN: major -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VFEP_Major.label>major</VFEP_Major.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VFEP_Major.labelPlural>majors</VFEP_Major.labelPlural>
+
+  <!-- EN: major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VFEP_Major.labelMale>major</VFEP_Major.labelMale>
+
+  <!-- EN: major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VFEP_Major.labelMalePlural>majors</VFEP_Major.labelMalePlural>
+
+  <!-- EN: major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VFEP_Major.labelFemale>major</VFEP_Major.labelFemale>
+
+  <!-- EN: major -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VFEP_Major.labelFemalePlural>majors</VFEP_Major.labelFemalePlural>
+
+</LanguageData>

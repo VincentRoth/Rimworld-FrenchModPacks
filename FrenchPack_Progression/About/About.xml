@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Progression</packageId>
   <name>Traductions françaises - Progression</name>
   <author>Dibolic</author>
-  <description>Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny. Principaux mods : Progression: Arsenal, Character Development, Progression: Furniture, Worldbuilder, ProgressionLESS: Arsenal…
+  <description>Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny. Principaux mods : Progression: Bionics, Progression: Arsenal, Character Development, Worldbuilder, Progression: Furniture…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -36,18 +36,24 @@ Mods couverts :
 * Progression: Drugs
 * Progression: Education
 * Progression: Factories
+* Progression: Fantasy
 * Progression: Furniture
+* Progression: Genetics
 * Progression: Gravship
 * Progression: Hives
 * Progression: Hospitality
 * Progression: Kitchen
+* Progression: Power
 * Progression: Production
 * Progression: Robotics
 * Progression: Scenarios
 * Progression: Storage
 * Progression: Storytellers
+* Progression: Temperature
 * Progression: Therapy
+* Progression: Vehicles
 * Progression: Warrants
+* Progression: Waste
 * ProgressionLESS: Arsenal
 * ProgressionLESS: Attire
 * ProgressionLESS: Bionics
@@ -59,10 +65,14 @@ Mods couverts :
 * ProgressionLESS: Hives
 * ProgressionLESS: Hospitality
 * ProgressionLESS: Kitchen
+* ProgressionLESS: Power
 * ProgressionLESS: Production
 * ProgressionLESS: Robotics
 * ProgressionLESS: Storage
 * ProgressionLESS: Temperature
+* ProgressionLESS: Vehicles
+* ProgressionLESS: Waste
+* ProgressionLESS: Water
 * Resource Delivery Helper
 * Restrict Undrawn Apparel
 * Romina Ready - Progression Storytellers
@@ -104,18 +114,24 @@ Mods couverts :
     <li>ferny.progressiondrugs</li>
     <li>ferny.progressioneducation</li>
     <li>ferny.progressionfactories</li>
+    <li>ferny.progressionfantasy</li>
     <li>ferny.progressionfurniture</li>
+    <li>ferny.progressiongenetics</li>
     <li>ferny.progressiongravship</li>
     <li>ferny.progressionhives</li>
     <li>ferny.progressionhospitality</li>
     <li>ferny.progressionkitchen</li>
+    <li>ferny.progressionpower</li>
     <li>ferny.progressionproduction</li>
     <li>ferny.progressionrobotics2</li>
     <li>ferny.progressionscenarios</li>
     <li>ferny.progressionstorage</li>
     <li>ferny.progressionstorytellers</li>
+    <li>ferny.progressiontemperature</li>
     <li>ferny.progressiontherapy</li>
+    <li>ferny.progressionvehicles</li>
     <li>ferny.progressionwarrants</li>
+    <li>ferny.progressionwaste</li>
     <li>cruesoe.progressionlessarsenal</li>
     <li>cruesoe.progressionlessattire</li>
     <li>cruesoe.progressionlessbionics</li>
@@ -127,10 +143,14 @@ Mods couverts :
     <li>cruesoe.progressionlesshives</li>
     <li>cruesoe.progressionlesshospitality</li>
     <li>cruesoe.progressionlesskitchen</li>
+    <li>cruesoe.progressionlesspower</li>
     <li>cruesoe.progressionlessproduction</li>
     <li>cruesoe.progressionlessrobotics</li>
     <li>cruesoe.progressionlessstorage</li>
     <li>cruesoe.progressionlesstemperature</li>
+    <li>cruesoe.progressionlessvehicles</li>
+    <li>cruesoe.progressionlesswaste</li>
+    <li>cruesoe.progressionlesswater</li>
     <li>ferny.resourcedeliveryhelper</li>
     <li>ferny.restrictundrawnapparel</li>
     <li>ferny.rominaready</li>

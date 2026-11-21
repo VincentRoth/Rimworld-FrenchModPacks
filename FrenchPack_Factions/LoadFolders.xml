@@ -1,5 +1,73 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- maxpaynes.autofactionroads -->
+    <li IfModActive="maxpaynes.autofactionroads">T/ca96b7</li>
+    <!-- mlie.betterbeggars -->
+    <li IfModActive="mlie.betterbeggars">T/83e71c</li>
+    <!-- shunter.bettertradersguild -->
+    <li IfModActive="shunter.bettertradersguild">T/23176f</li>
+    <!-- azravos.factioncustomizer -->
+    <li IfModActive="azravos.factioncustomizer">T/662961</li>
+    <!-- orion.gastronomy -->
+    <li IfModActive="orion.gastronomy">T/4f3621</li>
+    <!-- adamas.hospital -->
+    <li IfModActive="adamas.hospital">T/b7f990</li>
+    <!-- orion.hospitality -->
+    <li IfModActive="orion.hospitality">T/89c456</li>
+    <!-- adamas.hospitalitycasino -->
+    <li IfModActive="adamas.hospitalitycasino">T/8f69f2</li>
+    <!-- adamas.hospitalityspa -->
+    <li IfModActive="adamas.hospitalityspa">T/3cf9e9</li>
+    <!-- adamas.storefront -->
+    <li IfModActive="adamas.storefront">T/7760ba</li>
+    <!-- adamas.vendingmachines -->
+    <li IfModActive="adamas.vendingmachines">T/6c0b91</li>
+    <!-- geojak.mystuff.hostileempirespacefaction -->
+    <li IfModActive="geojak.mystuff.hostileempirespacefaction">T/545521</li>
+    <!-- hailuan.iwbb -->
+    <li IfModActive="hailuan.iwbb">T/e11e05</li>
+    <!-- dame.ignorance -->
+    <li IfModActive="dame.ignorance">T/177a35</li>
+    <!-- zal.jointbattles -->
+    <li IfModActive="zal.jointbattles">T/051241</li>
+    <!-- radio14.prisonermanagementpanel -->
+    <li IfModActive="radio14.prisonermanagementpanel">T/024ad3</li>
+    <!-- ogliss.rescueejoinsplus -->
+    <li IfModActive="ogliss.rescueejoinsplus">T/8b4a30</li>
+    <!-- mrk.researchcommission -->
+    <li IfModActive="mrk.researchcommission">T/db168c</li>
+    <!-- wowgag.rimpacts -->
+    <li IfModActive="wowgag.rimpacts">T/cc6d00</li>
+    <!-- hoxise.sellofminerals -->
+    <li IfModActive="hoxise.sellofminerals">T/48846d</li>
+    <!-- ocarina.sanguophage.faction -->
+    <li IfModActive="ocarina.sanguophage.faction">T/4de8fd</li>
+    <!-- nmeijer.settlementinventory -->
+    <li IfModActive="nmeijer.settlementinventory">T/a726f3</li>
+    <!-- victor.buymore -->
+    <li IfModActive="victor.buymore">T/9059b5</li>
+    <!-- astryl.shuttlesmorevariety -->
+    <li IfModActive="astryl.shuttlesmorevariety">T/1fb091</li>
+    <!-- marvinkosh.sometimesraidsgowrong -->
+    <li IfModActive="marvinkosh.sometimesraidsgowrong">T/91bfb3</li>
+    <!-- automatic.traderships -->
+    <li IfModActive="automatic.traderships">T/cdcabd</li>
+    <!-- astryl.tradershipsmorevariety -->
+    <li IfModActive="astryl.tradershipsmorevariety">T/1d35b3</li>
+    <!-- joseasoler.tradingoptions -->
+    <li IfModActive="joseasoler.tradingoptions">T/68693f</li>
+    <!-- fuu.uncompromisingtribalfaction -->
+    <li IfModActive="fuu.uncompromisingtribalfaction">T/c39ad5</li>
+    <!-- ogliss.wanderjoinsplus -->
+    <li IfModActive="ogliss.wanderjoinsplus">T/8fa175</li>
+    <!-- adamas.vendingmachines avec cruesoe.progressionlesshospitality -->
+    <li IfModActive="adamas.vendingmachines" IfModActiveAll="cruesoe.progressionlesshospitality">T/408fd8</li>
+    <!-- adamas.vendingmachines avec ferny.progressionhospitality -->
+    <li IfModActive="adamas.vendingmachines" IfModActiveAll="ferny.progressionhospitality">T/7c3e95</li>
+    <!-- adamas.hospital avec ferny.betterarchitect -->
+    <li IfModActive="adamas.hospital" IfModActiveAll="ferny.betterarchitect">T/abafc9</li>
+    <!-- adamas.vendingmachines sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="adamas.vendingmachines" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">T/c3727c</li>
   </v1.6>
 </loadFolders>

@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.VanillaExpanded</packageId>
   <name>Traductions françaises - Vanilla Expanded</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de la série Vanilla Expanded (hors Psycasts, Gravship et Vehicles, rangés par thème) et des add-ons qui s'appuient dessus. Principaux mods : Vanilla Genetics Expanded, Vanilla Furniture Expanded - Props and Decor, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2, Vanilla Expanded Framework…
+  <description>Traductions françaises de la série Vanilla Expanded (hors Psycasts, Gravship et Vehicles, rangés par thème) et des add-ons qui s'appuient dessus. Principaux mods : Vanilla Genetics Expanded, Vanilla Furniture Expanded - Props and Decor, Vanilla Ideology Expanded - Memes and Structures, Vanilla Animals Expanded, Vanilla Factions Expanded - Medieval 2…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -19,6 +19,7 @@ Mods couverts :
 * Decor into Props
 * Dryads &amp; Gauranlen Trees Rework + Vanilla Ideology Expanded - Dryads: Compatibility - Greater Dryads
 * Eventide Warcasket
+* Gerrymon's Cannibal Style
 * Gerrymon's Misc Props: Adult Life
 * Gerrymon's Misc Props: Dungeon
 * Gerrymon's Misc Props: Graveyard
@@ -185,6 +186,7 @@ Mods couverts :
     <li>ferny.decorintoprops</li>
     <li>redmattis.dryads.greater</li>
     <li>notdvd.eventide</li>
+    <li>gm.cannibal.style</li>
     <li>gmmp.adultlife</li>
     <li>gmmp.dungeon</li>
     <li>gmmp.graveyard</li>
