@@ -118,6 +118,10 @@ L'officiel accorde les textes qui parlent d'un colon avec la syntaxe de genre du
 - Utiliser cette syntaxe dès qu'un adjectif ou un participe se rapporte à un colon nommé par un symbole (`{PAWN_nameDef}`, `[PAWN_nameDef]`…).
 - Elle s'emploie aussi **sans symbole dans l'anglais**, quand le texte parle du colon concerné : humeurs à la 1re personne (« détendu{PAWN_gender ? : e} »), descriptions de souvenirs, etc. Les possessifs anglais (`{PAWN_possessive}`) peuvent être omis quand le français n'en a pas besoin (« son », « sa »).
 - Les libellés de PawnKind ont des formes au féminin et au pluriel (`labelFemale`, `labelPlural`, `labelFemalePlural`). Les accorder, ne pas recopier le masculin singulier.
+- Accorder aussi les métiers et noms de personne (`{PAWN_gender ? livreur : livreuse}`, `{PAWN_gender ? un : une} enfant`) et les pronoms écrits en dur (`{PAWN_gender ? Il : Elle}`). Sauf « colon », qui n'a pas de féminin (glossaire).
+- `[PAWN_pronoun]` donne « il » ou « elle » : ne pas l'élider (`S'[PAWN_pronoun]` donnerait « S'elle ») ; écrire `{PAWN_gender ? S'il : Si elle}`. `[PAWN_objective]` (« le »/« la ») ne remplace pas « l' » devant un auxiliaire : `l'a formé{PAWN_gender ? : e}`.
+- Vérifié en jeu (22/11/2026) : humeurs, historiques, lettres d'états mentaux. Dans la grammaire (interactions, règles de nom), même syntaxe avec le préfixe du symbole (`{RECIPIENT_gender ? : e}`) ; le résolveur la traite (`GrammarResolver.ResolveAllFunctions`). Deux colons au pluriel : masculin par défaut.
+- **Nom d'objet inséré sans genre connu** (`{0}` = libellé d'une navette, d'un bâtiment…) : le jeu ne donne pas son genre, préférer une tournure neutre sans accord. Décision du 22/11/2026 : « {0} peut de nouveau décoller. » pour `CompLaunchable.cooldownEndedMessage` (l'officiel écrit « {0} est prêt à être lancé à nouveau. », faux avec « navette » ; le remplacement de l'officiel est mis de côté).
 
 ## 7. Typographie
 

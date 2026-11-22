@@ -39,7 +39,7 @@
   <!-- EN: Mech HMG -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <DMS_HeavyMachineGun.label>Mitrailleuse lourde de mécha</DMS_HeavyMachineGun.label>
+  <DMS_HeavyMachineGun.label>mitrailleuse lourde de mécha</DMS_HeavyMachineGun.label>
 
   <!-- EN: A heavy machine gun for mech soldiers or infantry support platforms.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it unless it's mounted to a support platform. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -69,7 +69,7 @@
   <!-- EN: Mech Autocannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <DMS_Autocannon.label>Canon automatique de mécha</DMS_Autocannon.label>
+  <DMS_Autocannon.label>canon automatique de mécha</DMS_Autocannon.label>
 
   <!-- EN: An autocannon designed for mech soldier or mounting on to an infantry support platform.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it unless it's mounted to a support platform. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -124,7 +124,7 @@
   <!-- EN: MK44 BushMasterII AutoCannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <DMS_Gun_MK44_Autocannon.label>Canon automatique MK44 BushMaster II</DMS_Gun_MK44_Autocannon.label>
+  <DMS_Gun_MK44_Autocannon.label>canon automatique MK44 BushMaster II</DMS_Gun_MK44_Autocannon.label>
 
   <!-- EN: The MK44 Bushmaster II autocannon is a low-rate-of-fire (200 RPM), high-power, and high-precision weapon. It can be equipped on medium-sized mechanoids and fires 30×173mm NATO ammunition, effectively filling the role of a precision burst-fire autocannon. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -134,7 +134,7 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~39 car. (EN: 28) max=39 -->
   <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>Canon automatique MK44 BushMaster II</DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>
+  <DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>canon automatique MK44 BushMaster II</DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -174,7 +174,7 @@
   <!-- EN: Mech Anti-Tank Rifle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <DMS_Gun_DragoonRifle.label>Fusil antichar de mécha</DMS_Gun_DragoonRifle.label>
+  <DMS_Gun_DragoonRifle.label>fusil antichar de mécha</DMS_Gun_DragoonRifle.label>
 
   <!-- EN: A lightweight mass producible anti-tank rifle for heavy mechs and dragoons.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -184,7 +184,7 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>Fusil antichar de mécha</DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>
+  <DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>fusil antichar de mécha</DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: Armor Piercing Shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -204,7 +204,7 @@
   <!-- EN: Mech Heavy Grenade Launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <DMS_Gun_DragoonGrenade.label>Lance-grenades lourd de mécha</DMS_Gun_DragoonGrenade.label>
+  <DMS_Gun_DragoonGrenade.label>lance-grenades lourd de mécha</DMS_Gun_DragoonGrenade.label>
 
   <!-- EN: A hand held mortar designed for mech operation built with a six round revolving action to allow for quick successive shots.\n\nThis weapon is designed specifically for automatroid use,it's so heavy only specific automatroids can operate it. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -214,7 +214,7 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
   <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>Lance-grenades lourd de mécha</DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>
+  <DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>lance-grenades lourd de mécha</DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>
 
   <!-- EN: heavy grenade round -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

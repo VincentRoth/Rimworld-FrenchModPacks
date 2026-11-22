@@ -25,8 +25,6 @@
   <VRE_OrganRegeneration.label>régénération d'organes</VRE_OrganRegeneration.label>
 
   <!-- EN: A random organ wound is reduced by 1 severity every 6-15 days. If the organ has been destroyed it will be restored with 1 hit point. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>A random organ wound is reduced by 1 severity every 6-15 days. If the organ has been destroyed it will be restored with 1 hit point.</li>
-    <li>This will affect damage to the brain, stomach, kidneys, lungs, liver and heart.</li> -->
   <VRE_OrganRegeneration.customEffectDescriptions.0>Une blessure d'organe aléatoire perd 1 de gravité tous les 6 à 15 jours. Si l'organe a été détruit, il est restauré avec 1 point de vie.</VRE_OrganRegeneration.customEffectDescriptions.0>
 
   <!-- EN: This will affect damage to the brain, stomach, kidneys, lungs, liver and heart. -->

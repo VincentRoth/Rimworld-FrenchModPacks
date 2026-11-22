@@ -33,7 +33,7 @@
   <!-- EN: [PAWN_nameDef] joined the great colonization effort and ended up on a rimworld. [PAWN_pronoun] is among the most experienced colonists in the colonization force, having lived through more settlement attempts - successful and otherwise - than most people ever hear about. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <USAC_Civilian02.description>[PAWN_nameDef] a rejoint le grand effort de colonisation et a fini sur un monde de la Bordure. C'est l'un des colons les plus expérimentés de la force de colonisation, avec plus de tentatives d'implantation vécues, réussies ou non, que la plupart des gens n'en entendront jamais parler.</USAC_Civilian02.description>
+  <USAC_Civilian02.description>[PAWN_nameDef] a rejoint le grand effort de colonisation et a fini sur un monde de la Bordure. C'est {PAWN_gender ? l'un : l'une} des colons les plus expérimentés de la force de colonisation, avec plus de tentatives d'implantation vécues, réussies ou non, que la plupart des gens n'en entendront jamais parler.</USAC_Civilian02.description>
 
   <!-- EN: survival expert -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->

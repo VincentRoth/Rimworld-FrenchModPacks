@@ -6,21 +6,9 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
   <VFEC_TileConcrete.description>Des dalles de pierre soigneusement taillées et ajustées pour une ambiance de château. Elles sont jolies, mais longues à poser.</VFEC_TileConcrete.description>
 
-  <!-- EN: concrete tile -->
-  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
-  <VFEC_TileConcrete.label>dalle de béton</VFEC_TileConcrete.label>
-
   <!-- EN: Roughly-cut stone tiles. These are not beautiful, but they make good surfaces for roads and outdoor walkways. Deconstructing flagstone yields no resources. -->
   <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
   <VFEC_FlagstoneConcrete.description>Des dalles de pierre grossièrement taillées. Elles ne sont pas belles, mais constituent de bonnes surfaces pour les routes et les chemins extérieurs. Déconstruire des dalles ne rend aucune ressource.</VFEC_FlagstoneConcrete.description>
-
-  <!-- EN: concrete flagstone -->
-  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
-  <VFEC_FlagstoneConcrete.label>dalle de béton brute</VFEC_FlagstoneConcrete.label>
 
 </LanguageData>

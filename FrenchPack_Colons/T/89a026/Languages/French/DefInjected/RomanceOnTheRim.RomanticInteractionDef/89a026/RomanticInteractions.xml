@@ -381,14 +381,14 @@
     <li>topic_question-&gt;[INITIATOR_pronoun] a demandé à [RECIPIENT_nameDef] comment supporter l'isolement de la vie sur une planète de la bordure</li>
     <li>topic_question-&gt;[INITIATOR_pronoun] a demandé à [RECIPIENT_nameDef] comment gérer le stress pendant un raid</li>
     <li>topic_question-&gt;[INITIATOR_pronoun] a interrogé [RECIPIENT_nameDef] sur ses espoirs pour l'avenir de la colonie</li>
-    <li>question_reaction-&gt;[RECIPIENT_nameDef] est resté un instant silencieux, puis a répondu en détail</li>
+    <li>question_reaction-&gt;[RECIPIENT_nameDef] est resté{RECIPIENT_gender ? : e} un instant silencieu{RECIPIENT_gender ? x : se}, puis a répondu en détail</li>
     <li>question_reaction-&gt;[RECIPIENT_nameDef] a souri et a taquiné [INITIATOR_nameDef] avant de répondre sérieusement</li>
     <li>question_reaction-&gt;[RECIPIENT_nameDef] a rougi, mais a répondu franchement à la question</li>
     <li>question_reaction-&gt;[RECIPIENT_nameDef] a souri chaleureusement et a partagé son point de vue avec entrain</li>
     <li>question_reaction-&gt;[RECIPIENT_nameDef] a soupiré et a confié ses sentiments sans détour</li>
-    <li>question_reaction-&gt;[RECIPIENT_nameDef] a souri en coin et a demandé, taquin, pourquoi cette question</li>
-    <li>question_reaction-&gt;[RECIPIENT_nameDef] a souri, touché par cette curiosité</li>
-    <li>question_reaction-&gt;[RECIPIENT_nameDef] a hoché la tête, pensif, et a pris la question au sérieux avant de répondre</li>
+    <li>question_reaction-&gt;[RECIPIENT_nameDef] a souri en coin et a demandé, {RECIPIENT_gender ? taquin : taquine}, pourquoi cette question</li>
+    <li>question_reaction-&gt;[RECIPIENT_nameDef] a souri, touché{RECIPIENT_gender ? : e} par cette curiosité</li>
+    <li>question_reaction-&gt;[RECIPIENT_nameDef] a hoché la tête, {RECIPIENT_gender ? pensif : pensive}, et a pris la question au sérieux avant de répondre</li>
     <li>question_reaction-&gt;[RECIPIENT_nameDef] a écouté attentivement et a partagé ses réflexions</li>
     <li>question_reaction-&gt;[RECIPIENT_nameDef] lui a murmuré la réponse à l'oreille</li>
     <li>topic_and_reaction(p=1.5)-&gt;[topic_confession]</li>
@@ -402,14 +402,14 @@
     <li>confession_admiration-&gt;[INITIATOR_pronoun] a avoué admirer le courage et la détermination de [RECIPIENT_nameDef]</li>
     <li>confession_admiration-&gt;[INITIATOR_pronoun] a dit à [RECIPIENT_nameDef] combien ses talents et son savoir forçaient son admiration</li>
     <li>confession_admiration-&gt;[INITIATOR_pronoun] a parlé de sa profonde admiration pour la résilience et l'adaptabilité de [RECIPIENT_nameDef]</li>
-    <li>confession_admiration-&gt;[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] le prendre pour modèle à bien des égards</li>
-    <li>confession_admiration-&gt;[INITIATOR_pronoun] a révélé avoir toujours été impressionné par l'optimisme de [RECIPIENT_nameDef]</li>
-    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a rougi, visiblement touché par ces mots</li>
+    <li>confession_admiration-&gt;[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] {RECIPIENT_gender ? le : la} prendre pour modèle à bien des égards</li>
+    <li>confession_admiration-&gt;[INITIATOR_pronoun] a révélé avoir toujours été impressionné{INITIATOR_gender ? : e} par l'optimisme de [RECIPIENT_nameDef]</li>
+    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a rougi, visiblement touché{RECIPIENT_gender ? : e} par ces mots</li>
     <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a regardé [INITIATOR_nameDef] avec une reconnaissance surprise, sans voix un instant</li>
-    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a souri, manifestement ému par cet aveu d'admiration</li>
-    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a ri doucement, visiblement ravi de cet aveu</li>
+    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a souri, manifestement ému{RECIPIENT_gender ? : e} par cet aveu d'admiration</li>
+    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a ri doucement, visiblement ravi{RECIPIENT_gender ? : e} de cet aveu</li>
     <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a plongé son regard dans celui de [INITIATOR_nameDef], les yeux brillants de gratitude</li>
-    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a été pris de court, mais un sourire chaleureux a illuminé son visage</li>
+    <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a été pris{RECIPIENT_gender ? : e} de court, mais un sourire chaleureux a illuminé son visage</li>
     <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a ri doucement, une étincelle dans les yeux qui en disait long</li>
     <li>confession_admiration_reaction-&gt;[RECIPIENT_nameDef] a serré la main de [INITIATOR_nameDef] en signe de reconnaissance muette</li>
     <li>topic_confession-&gt;[subtopic_confession_fear]</li>
@@ -418,7 +418,7 @@
     <li>confession_fear-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] son angoisse des dangers qui rôdent hors de la colonie</li>
     <li>confession_fear-&gt;[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] sa terreur de perdre l'être aimé</li>
     <li>confession_fear-&gt;[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] sa peur profonde de faillir envers la colonie</li>
-    <li>confession_fear-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] sa crainte de mourir seul sur cette étrange planète</li>
+    <li>confession_fear-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] sa crainte de mourir seul{INITIATOR_gender ? : e} sur cette étrange planète</li>
     <li>confession_fear-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] ses doutes sur ses propres compétences</li>
     <li>confession_fear-&gt;[INITIATOR_pronoun] a fait part à [RECIPIENT_nameDef] de sa peur d'être un fardeau pour les autres</li>
     <li>confession_fear-&gt;[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] le poids de ses erreurs passées</li>
@@ -443,19 +443,19 @@
     <li>confession_mistake_reflection-&gt;[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] un mensonge du début de leur relation</li>
     <li>confession_mistake_reflection-&gt;[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] regretter d'avoir douté de ses intentions par le passé</li>
     <li>confession_mistake_reflection-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] sa culpabilité après une dispute où les mots avaient dépassé sa pensée</li>
-    <li>confession_mistake_reflection-&gt;[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] regretter de ne pas l'avoir défendu face aux critiques des autres</li>
+    <li>confession_mistake_reflection-&gt;[INITIATOR_pronoun] a révélé à [RECIPIENT_nameDef] regretter de ne pas l'avoir défendu{RECIPIENT_gender ? : e} face aux critiques des autres</li>
     <li>confession_mistake_reflection-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] son repentir d'avoir trouvé son dur labeur tout naturel</li>
     <li>confession_mistake_lesson_reaction-&gt;[RECIPIENT_nameDef] a consolé [INITIATOR_nameDef] : le passé ne peut pas changer, mais l'avenir reste à écrire</li>
-    <li>confession_mistake_lesson_reaction-&gt;[RECIPIENT_nameDef] a écouté en silence, conscient du poids de ces regrets</li>
+    <li>confession_mistake_lesson_reaction-&gt;[RECIPIENT_nameDef] a écouté en silence, conscient{RECIPIENT_gender ? : e} du poids de ces regrets</li>
     <li>confession_mistake_lesson_reaction-&gt;[RECIPIENT_nameDef] a proposé d'ouvrir ici un nouveau chapitre et de laisser les erreurs passées derrière eux</li>
     <li>confession_mistake_lesson_reaction-&gt;[RECIPIENT_nameDef] a rappelé doucement que chacun a dans son passé des choses dont il n'est pas fier</li>
     <li>confession_mistake_lesson_reaction-&gt;[RECIPIENT_nameDef] a réconforté [INITIATOR_nameDef] : les erreurs nous rendent humains et nous permettent de grandir</li>
     <li>confession_mistake_lesson_reaction-&gt;[RECIPIENT_nameDef] a regardé [INITIATOR_nameDef] avec compréhension : avoir des regrets est normal, ce qui compte, c'est la suite</li>
     <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] a pris sa main, saluant le courage qu'il fallait pour avouer ces erreurs</li>
-    <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] l'a regardé dans les yeux en assurant que l'honnêteté est essentielle dans leur couple</li>
+    <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] l'a regardé{INITIATOR_gender ? : e} dans les yeux en assurant que l'honnêteté est essentielle dans leur couple</li>
     <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] a serré [INITIATOR_nameDef] dans ses bras en promettant de surmonter ces problèmes ensemble</li>
     <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] a assuré [INITIATOR_nameDef] de son amour, malgré les erreurs passées</li>
-    <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] a pris une grande inspiration et a avoué avoir, lui aussi, des choses à confesser</li>
+    <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] a pris une grande inspiration et a avoué avoir, {RECIPIENT_gender ? lui : elle} aussi, des choses à confesser</li>
     <li>confession_mistake_reflection_reaction-&gt;[RECIPIENT_nameDef] a rassuré [INITIATOR_nameDef] : ils pourront toujours se parler à cœur ouvert</li>
     <li>topic_and_reaction-&gt;[topic_sharing][sharing_reaction]</li>
     <li>topic_sharing-&gt;[INITIATOR_pronoun] a ri doucement en évoquant une blague commune</li>
@@ -471,14 +471,14 @@
     <li>topic_sharing-&gt;[INITIATOR_pronoun] a raconté à [RECIPIENT_nameDef] un rêve de la nuit dernière</li>
     <li>topic_sharing-&gt;[INITIATOR_pronoun] a partagé ses impressions sur les différentes cultures et personnes rencontrées dans la colonie</li>
     <li>sharing_reaction-&gt;, ce qui a plongé [RECIPIENT_nameDef] dans ses pensées</li>
-    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] s'est endormi avec un soupir de bonheur</li>
+    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] s'est endormi{RECIPIENT_gender ? : e} avec un soupir de bonheur</li>
     <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a cligné des yeux et lui a raconté une histoire</li>
     <li>sharing_reaction-&gt;, tandis que [RECIPIENT_nameDef] écoutait en silence</li>
-    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a bâillé et s'est blotti contre [INITIATOR_nameDef] avant de s'endormir</li>
+    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a bâillé et s'est blotti{RECIPIENT_gender ? : e} contre [INITIATOR_nameDef] avant de s'endormir</li>
     <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a ri et a attiré [INITIATOR_nameDef] plus près</li>
     <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a regardé [INITIATOR_nameDef] avec des yeux pleins d'amour et de tendresse</li>
-    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a doucement caressé son visage pendant qu'il parlait</li>
-    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] s'est blotti plus fort, les paupières lourdes de sommeil</li>
+    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a doucement caressé son visage pendant qu'{INITIATOR_gender ? il : elle} parlait</li>
+    <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] s'est blotti{RECIPIENT_gender ? : e} plus fort, les paupières lourdes de sommeil</li>
     <li>sharing_reaction-&gt;. [RECIPIENT_nameDef] a ri aussi, une étincelle dans les yeux</li>
     <li>topic_and_reaction-&gt;[topic_children]</li>
     <li>topic_children-&gt;[subtopic_children_concern]</li>
@@ -500,11 +500,11 @@
     <li>children_dreaming-&gt;[INITIATOR_pronoun] a dit en riant à [RECIPIENT_nameDef] quels enfants turbulents ils auraient sans doute</li>
     <li>children_dreaming-&gt;[INITIATOR_pronoun] a avoué à [RECIPIENT_nameDef] son désir d'avoir des enfants</li>
     <li>children_dreaming-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] son rêve d'une grande famille</li>
-    <li>children_dreaming-&gt;[INITIATOR_pronoun] a doucement demandé à [RECIPIENT_nameDef] ce qu'il pensait d'avoir des enfants</li>
+    <li>children_dreaming-&gt;[INITIATOR_pronoun] a doucement demandé à [RECIPIENT_nameDef] ce qu'{RECIPIENT_gender ? il : elle} pensait d'avoir des enfants</li>
     <li>children_dreaming-&gt;[INITIATOR_pronoun] s'est demandé à voix haute à quoi ressembleraient leurs futurs enfants</li>
     <li>children_dreaming-&gt;[INITIATOR_pronoun] a confié à [RECIPIENT_nameDef] son vœu le plus cher : que leur futur enfant mène la colonie vers la prospérité</li>
-    <li>children_dreaming_reaction-&gt;[RECIPIENT_nameDef] a rougi et avoué timidement rêver, lui aussi, d'avoir des enfants</li>
-    <li>children_dreaming_reaction-&gt;[RECIPIENT_nameDef] est resté silencieux, à réfléchir à ses propres sentiments sur la question</li>
+    <li>children_dreaming_reaction-&gt;[RECIPIENT_nameDef] a rougi et avoué timidement rêver, {RECIPIENT_gender ? lui : elle} aussi, d'avoir des enfants</li>
+    <li>children_dreaming_reaction-&gt;[RECIPIENT_nameDef] est resté{RECIPIENT_gender ? : e} silencieu{RECIPIENT_gender ? x : se}, à réfléchir à ses propres sentiments sur la question</li>
     <li>children_dreaming_reaction-&gt;[RECIPIENT_nameDef] a souri chaleureusement, partageant le rêve d'une grande famille</li>
     <li>children_dreaming_reaction-&gt;[RECIPIENT_nameDef] a taquiné [INITIATOR_nameDef] sur les difficultés d'élever des enfants</li>
     <li>children_dreaming_reaction-&gt;[RECIPIENT_nameDef] a ri de l'idée, sans pour autant la rejeter</li>

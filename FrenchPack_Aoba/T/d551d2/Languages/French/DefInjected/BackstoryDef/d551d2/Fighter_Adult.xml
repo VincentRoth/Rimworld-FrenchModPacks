@@ -12,7 +12,7 @@
   <!-- EN: [PAWN_nameDef] made a poor bandit, and was eventually caught by a mercenary company. Serving out a labor sentence among them, [PAWN_pronoun] noticed how much better these people lived than [PAWN_pronoun] ever had - and chose to stay on once released. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <USAC_Military01.description>[PAWN_nameDef] était un piètre bandit et a fini capturé par une compagnie de mercenaires. En purgeant une peine de travaux parmi eux, [PAWN_pronoun] a constaté qu'ils vivaient bien mieux que [PAWN_pronoun] ne l'avait jamais fait, et a choisi de rester une fois libéré.</USAC_Military01.description>
+  <USAC_Military01.description>[PAWN_nameDef] était un piètre bandit et a fini capturé{PAWN_gender ? : e} par une compagnie de mercenaires. En purgeant une peine de travaux parmi eux, [PAWN_pronoun] a constaté qu'ils vivaient bien mieux que [PAWN_pronoun] ne l'avait jamais fait, et a choisi de rester une fois libéré{PAWN_gender ? : e}.</USAC_Military01.description>
 
   <!-- EN: reformed bandit -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -33,7 +33,7 @@
   <!-- EN: [PAWN_nameDef] served as a medic in the armed forces, and was invalided out of the service early after a serious injury. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] -->
-  <USAC_Military02.description>[PAWN_nameDef] a servi comme infirmier dans les forces armées et a été réformé prématurément après une grave blessure.</USAC_Military02.description>
+  <USAC_Military02.description>[PAWN_nameDef] a servi comme {PAWN_gender ? infirmier : infirmière} dans les forces armées et a été réformé{PAWN_gender ? : e} prématurément après une grave blessure.</USAC_Military02.description>
 
   <!-- EN: retired medic -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -75,7 +75,7 @@
   <!-- EN: [PAWN_nameDef] worked as a bodyguard for military contractors until automatroids proved they could do the job better, and [PAWN_pronoun] was laid off. In the end [PAWN_pronoun] signed onto a frontier project and came to the rimworld to make a living. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <USAC_Military04.description>[PAWN_nameDef] était garde du corps pour des sociétés militaires privées, jusqu'à ce que les automatroïdes prouvent qu'ils faisaient mieux le travail et qu'on [PAWN_objective] licencie. [PAWN_pronoun] a fini par s'engager sur un projet de colonisation et est venu gagner sa vie dans la Bordure.</USAC_Military04.description>
+  <USAC_Military04.description>[PAWN_nameDef] était garde du corps pour des sociétés militaires privées, jusqu'à ce que les automatroïdes prouvent qu'ils faisaient mieux le travail et qu'on {PAWN_gender ? le : la} licencie. [PAWN_pronoun] a fini par s'engager sur un projet de colonisation et est venu{PAWN_gender ? : e} gagner sa vie dans la Bordure.</USAC_Military04.description>
 
   <!-- EN: laid-off bodyguard -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -117,7 +117,7 @@
   <!-- EN: The money and opportunity promised by frontier projects drew in crowds of out-of-work laborers like [PAWN_nameDef]. Like all the rest of them, [PAWN_pronoun] signed the liability waivers and shipped out to the rimworld. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <USAC_Military06.description>L'argent et les opportunités promis par les projets de colonisation ont attiré des foules d'ouvriers sans emploi comme [PAWN_nameDef]. Comme tous les autres, [PAWN_pronoun] a signé les décharges de responsabilité et est parti pour la Bordure.</USAC_Military06.description>
+  <USAC_Military06.description>L'argent et les opportunités promis par les projets de colonisation ont attiré des foules d'ouvriers sans emploi comme [PAWN_nameDef]. Comme tous les autres, [PAWN_pronoun] a signé les décharges de responsabilité et est parti{PAWN_gender ? : e} pour la Bordure.</USAC_Military06.description>
 
   <!-- EN: frontier worker -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -138,7 +138,7 @@
   <!-- EN: [PAWN_nameDef] worked for a megacorporation as a forensic assistant, processing the bodies posted as credit collateral. With no connections to protect [PAWN_objective], the daily workload pushed [PAWN_objective] to the edge of collapse - but it also sharpened [PAWN_possessive] medical skills to a fine edge. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_possessive] -->
-  <USAC_Military07.description>[PAWN_nameDef] était assistant médico-légal pour une mégacorporation et traitait les corps déposés en garantie de crédit. Sans relations pour [PAWN_objective] protéger, la charge de travail quotidienne [PAWN_objective] a poussé au bord de l'effondrement, mais a aussi affûté ses compétences médicales.</USAC_Military07.description>
+  <USAC_Military07.description>[PAWN_nameDef] était {PAWN_gender ? assistant : assistante} médico-légal pour une mégacorporation et traitait les corps déposés en garantie de crédit. Sans relations pour [PAWN_objective] protéger, la charge de travail quotidienne l'a poussé{PAWN_gender ? : e} au bord de l'effondrement, mais a aussi affûté ses compétences médicales.</USAC_Military07.description>
 
   <!-- EN: megacorp coroner -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -180,7 +180,7 @@
   <!-- EN: [PAWN_nameDef] arrived on the rimworld with a frontier project and proceeded to do exactly as [PAWN_pronoun] pleased. Having offended a great many people and broken most of the contract, [PAWN_pronoun] is now hunted - which is very much the life [PAWN_pronoun] was after. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <USAC_Military09.description>[PAWN_nameDef] est arrivé dans la Bordure avec un projet de colonisation et a fait exactement ce qui lui plaisait. Après avoir offensé beaucoup de monde et rompu l'essentiel du contrat, [PAWN_pronoun] est maintenant traqué, ce qui correspond tout à fait à la vie recherchée.</USAC_Military09.description>
+  <USAC_Military09.description>[PAWN_nameDef] est arrivé{PAWN_gender ? : e} dans la Bordure avec un projet de colonisation et a fait exactement ce qui lui plaisait. Après avoir offensé beaucoup de monde et rompu l'essentiel du contrat, [PAWN_pronoun] est maintenant traqué{PAWN_gender ? : e}, ce qui correspond tout à fait à la vie recherchée.</USAC_Military09.description>
 
   <!-- EN: lawless rogue -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -201,7 +201,7 @@
   <!-- EN: [PAWN_nameDef] once held high rank, until the infighting between the military and the arms industry needed a scapegoat. Old connections were enough to keep [PAWN_objective] alive, but not enough to keep [PAWN_objective] home - [PAWN_pronoun] left with a frontier project bound for the rimworld. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_objective] [PAWN_pronoun] -->
-  <USAC_Military10.description>[PAWN_nameDef] occupait autrefois un haut rang, jusqu'à ce que la lutte entre l'armée et l'industrie de l'armement exige un bouc émissaire. Ses anciennes relations ont suffi à [PAWN_objective] garder en vie, mais pas au pays : [PAWN_pronoun] est parti avec un projet de colonisation vers la Bordure.</USAC_Military10.description>
+  <USAC_Military10.description>[PAWN_nameDef] occupait autrefois un haut rang, jusqu'à ce que la lutte entre l'armée et l'industrie de l'armement exige un bouc émissaire. Ses anciennes relations ont suffi à [PAWN_objective] garder en vie, mais pas au pays : [PAWN_pronoun] est parti{PAWN_gender ? : e} avec un projet de colonisation vers la Bordure.</USAC_Military10.description>
 
   <!-- EN: retired general -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -222,7 +222,7 @@
   <!-- EN: [PAWN_nameDef] gave [PAWN_possessive] youth to [PAWN_possessive] country, and the battlefield gave back post-traumatic stress. No proper treatment ever came after the war, and the grind of ordinary life eventually drove [PAWN_objective] out to the rimworld to make a living. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_possessive] [PAWN_objective] -->
-  <USAC_Military11.description>[PAWN_nameDef] a donné sa jeunesse à son pays, et le champ de bataille lui a rendu un stress post-traumatique. Aucun vrai traitement n'est venu après la guerre, et l'usure de la vie ordinaire [PAWN_objective] a fini par pousser vers la Bordure pour gagner sa vie.</USAC_Military11.description>
+  <USAC_Military11.description>[PAWN_nameDef] a donné sa jeunesse à son pays, et le champ de bataille lui a rendu un stress post-traumatique. Aucun vrai traitement n'est venu après la guerre, et l'usure de la vie ordinaire a fini par [PAWN_objective] pousser vers la Bordure pour gagner sa vie.</USAC_Military11.description>
 
   <!-- EN: traumatized veteran -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->

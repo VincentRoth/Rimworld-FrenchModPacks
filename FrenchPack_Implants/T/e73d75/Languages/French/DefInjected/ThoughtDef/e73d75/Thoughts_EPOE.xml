@@ -8,7 +8,7 @@
 
   <!-- EN: I don't know why, but somehow I feel relaxed. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <DruggedRibThought.stages.Drugged_rib.description>Je ne sais pas pourquoi, mais je me sens détendu.</DruggedRibThought.stages.Drugged_rib.description>
+  <DruggedRibThought.stages.Drugged_rib.description>Je ne sais pas pourquoi, mais je me sens détendu{PAWN_gender ? : e}.</DruggedRibThought.stages.Drugged_rib.description>
 
   <!-- EN: AI minor failure -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -44,7 +44,7 @@
 
   <!-- EN: Why did this thing in my head force me to attack my friends? I just want it to stop messing with my head! -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <CoreDepression.stages.AI_core_depression.description>Pourquoi cette chose dans ma tête m'a-t-elle forcé à attaquer mes amis ? Je veux juste qu'elle arrête de me faire des misères !</CoreDepression.stages.AI_core_depression.description>
+  <CoreDepression.stages.AI_core_depression.description>Pourquoi cette chose dans ma tête m'a-t-elle forcé{PAWN_gender ? : e} à attaquer mes amis ? Je veux juste qu'elle arrête de me faire des misères !</CoreDepression.stages.AI_core_depression.description>
 
   <!-- EN: Optimized body -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -62,12 +62,12 @@
 
   <!-- EN: Optimized potential or not, I am still limited by the flesh! -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <EPOE_OrganicOptimizedTranshumanist.stages.Optimized_body_is_still_limited.description>Optimisé ou non, je reste limité par la chair !</EPOE_OrganicOptimizedTranshumanist.stages.Optimized_body_is_still_limited.description>
+  <EPOE_OrganicOptimizedTranshumanist.stages.Optimized_body_is_still_limited.description>Optimisé{PAWN_gender ? : e} ou non, je reste limité{PAWN_gender ? : e} par la chair !</EPOE_OrganicOptimizedTranshumanist.stages.Optimized_body_is_still_limited.description>
 
   <!-- EN: Annoyingly super reactive eye -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~40 car. (EN: 29) max=40 -->
-  <EPOE_InstinctImprovedEyesTranshumanist.stages.Annoyingly_super_reactive_eye.label>Œil agaçant de réactivité</EPOE_InstinctImprovedEyesTranshumanist.stages.Annoyingly_super_reactive_eye.label>
+  <EPOE_InstinctImprovedEyesTranshumanist.stages.Annoyingly_super_reactive_eye.label>œil agaçant de réactivité</EPOE_InstinctImprovedEyesTranshumanist.stages.Annoyingly_super_reactive_eye.label>
 
   <!-- EN: I feel my eye is being unreliably twitchy and reacting to everything I don't need it to! -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->

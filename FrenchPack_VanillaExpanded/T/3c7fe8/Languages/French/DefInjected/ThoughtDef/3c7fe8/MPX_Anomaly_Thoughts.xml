@@ -26,7 +26,7 @@
 
   <!-- EN: Horax created me, yet I killed another entity with my own hands. I still remember the days when we lived together in peace. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
-  <MPX_KilledHumanlikeEntity.description>Horax m'a créé, et pourtant j'ai tué une autre entité de mes propres mains. Je me souviens encore des jours où nous vivions en paix ensemble.</MPX_KilledHumanlikeEntity.description>
+  <MPX_KilledHumanlikeEntity.description>Horax m'a créé{PAWN_gender ? : e}, et pourtant j'ai tué une autre entité de mes propres mains. Je me souviens encore des jours où nous vivions en paix ensemble.</MPX_KilledHumanlikeEntity.description>
 
   <!-- EN: killed an entity -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -35,7 +35,7 @@
 
   <!-- EN: Horax created me, yet I killed another entity with my own hands. I still remember the days when we lived together in peace. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <MPX_KilledHumanlikeEntity.stages.killed_an_entity.description>Horax m'a créé, et pourtant j'ai tué une autre entité de mes propres mains. Je me souviens encore des jours où nous vivions en paix ensemble.</MPX_KilledHumanlikeEntity.stages.killed_an_entity.description>
+  <MPX_KilledHumanlikeEntity.stages.killed_an_entity.description>Horax m'a créé{PAWN_gender ? : e}, et pourtant j'ai tué une autre entité de mes propres mains. Je me souviens encore des jours où nous vivions en paix ensemble.</MPX_KilledHumanlikeEntity.stages.killed_an_entity.description>
 
   <!-- EN: entity -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->

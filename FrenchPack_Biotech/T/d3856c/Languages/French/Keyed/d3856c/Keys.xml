@@ -19,7 +19,7 @@
 
   <!-- EN: New thrall: {PAWN_nameDef} -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <RS.NewThrall>Nouvel asservi : {PAWN_nameDef}</RS.NewThrall>
+  <RS.NewThrall>{PAWN_gender ? Nouvel asservi : Nouvelle asservie} : {PAWN_nameDef}</RS.NewThrall>
 
   <!-- EN: {CASTER_nameDef} successfully enthralled {TARGET_nameDef}. -->
   <!-- Contexte: Description / infobulle -->
@@ -189,6 +189,6 @@
   <!-- EN: {PAWN_labelShort} tried to feed on {TARGET_labelShort}, but their synthetic body has no hemogen to take. The attempt left {PAWN_labelShort} retching neutroamine-laced vomit and they will not try to feed on {TARGET_possessive} blood again. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {PAWN_labelShort} {TARGET_labelShort} {TARGET_possessive} -->
-  <RS.MessageFedOnAndroid>{PAWN_labelShort} a tenté de se nourrir de {TARGET_labelShort}, mais son corps synthétique n'a pas d'hémogène à prendre. La tentative a laissé {PAWN_labelShort} à vomir un liquide imprégné de neutroamine et il ne tentera plus de se nourrir de son sang.</RS.MessageFedOnAndroid>
+  <RS.MessageFedOnAndroid>{PAWN_labelShort} a tenté de se nourrir de {TARGET_labelShort}, mais son corps synthétique n'a pas d'hémogène à prendre. La tentative a laissé {PAWN_labelShort} à vomir un liquide imprégné de neutroamine et {PAWN_gender ? il : elle} ne tentera plus de se nourrir de son sang.</RS.MessageFedOnAndroid>
 
 </LanguageData>

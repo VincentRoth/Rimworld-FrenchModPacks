@@ -8,6 +8,6 @@
 
   <!-- EN: I feel reassured in my understanding of the world around me. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <Addie_EnlightenThought.stages.enlightenment.description>Je me sens rassuré dans ma compréhension du monde qui m'entoure.</Addie_EnlightenThought.stages.enlightenment.description>
+  <Addie_EnlightenThought.stages.enlightenment.description>Je me sens rassuré{PAWN_gender ? : e} dans ma compréhension du monde qui m'entoure.</Addie_EnlightenThought.stages.enlightenment.description>
 
 </LanguageData>

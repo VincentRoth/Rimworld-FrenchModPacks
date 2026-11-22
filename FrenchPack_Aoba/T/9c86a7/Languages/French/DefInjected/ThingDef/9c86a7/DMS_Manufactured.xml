@@ -181,7 +181,7 @@
   <!-- EN: T/R Component -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <ComponentTransmitter.label>Composant T/R</ComponentTransmitter.label>
+  <ComponentTransmitter.label>composant T/R</ComponentTransmitter.label>
 
   <!-- EN: Precision electronic components for radar and communication devices. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

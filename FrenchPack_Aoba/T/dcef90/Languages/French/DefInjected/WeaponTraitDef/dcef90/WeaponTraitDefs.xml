@@ -11,11 +11,6 @@
   <Cinder_QuickMagazine.description>Cette arme à feu utilise un chargeur à chargement rapide.</Cinder_QuickMagazine.description>
 
   <!-- EN: quick -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>quick</li>
-    <li>nimble</li>
-    <li>quickload</li>
-    <li>quickshot</li>
-    <li>fastload</li> -->
   <Cinder_QuickMagazine.traitAdjectives.0>rapide</Cinder_QuickMagazine.traitAdjectives.0>
 
   <!-- EN: nimble -->
@@ -40,11 +35,6 @@
   <Cinder_PolymerPointer.description>Cette arme est équipée d'un pointeur simple en polymère qui aligne automatiquement le canon sur la cible à courte portée, mais, à cause de sa résolution, il peut nuire à la précision à longue distance.</Cinder_PolymerPointer.description>
 
   <!-- EN: seeking -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>seeking</li>
-    <li>accurate</li>
-    <li>precise</li>
-    <li>automatic-pointing</li>
-    <li>self-aim</li> -->
   <Cinder_PolymerPointer.traitAdjectives.0>chercheur</Cinder_PolymerPointer.traitAdjectives.0>
 
   <!-- EN: accurate -->
@@ -69,10 +59,6 @@
   <Cinder_AntiSlipGripPiece.description>Cette arme est équipée de lames de prise antidérapantes, ce qui permet une cadence de tir plus élevée.</Cinder_AntiSlipGripPiece.description>
 
   <!-- EN: custom -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>custom</li>
-    <li>customized</li>
-    <li>gripped</li>
-    <li>hi-grip</li> -->
   <Cinder_AntiSlipGripPiece.traitAdjectives.0>sur mesure</Cinder_AntiSlipGripPiece.traitAdjectives.0>
 
   <!-- EN: customized -->
@@ -94,10 +80,6 @@
   <Cinder_TacticalFrontGrip.description>La poignée avant tactique de cette arme accélère la visée et améliore la précision, mais alourdit aussi l'arme.</Cinder_TacticalFrontGrip.description>
 
   <!-- EN: custom -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>custom</li>
-    <li>customized</li>
-    <li>gripped</li>
-    <li>hi-grip</li> -->
   <Cinder_TacticalFrontGrip.traitAdjectives.0>sur mesure</Cinder_TacticalFrontGrip.traitAdjectives.0>
 
   <!-- EN: customized -->
@@ -119,8 +101,6 @@
   <Cinder_LightBarrel.description>Cette arme utilise un canon léger, qui accélère efficacement le temps de tir mais sacrifie la précision.</Cinder_LightBarrel.description>
 
   <!-- EN: light -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>light</li>
-    <li>light-weight</li> -->
   <Cinder_LightBarrel.traitAdjectives.0>léger</Cinder_LightBarrel.traitAdjectives.0>
 
   <!-- EN: light-weight -->
@@ -136,8 +116,6 @@
   <Cinder_LightStock.description>Cette arme utilise une crosse légère, qui réduit efficacement le temps de chargement mais rend le recul difficile à contrôler.</Cinder_LightStock.description>
 
   <!-- EN: light -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>light</li>
-    <li>light-weight</li> -->
   <Cinder_LightStock.traitAdjectives.0>léger</Cinder_LightStock.traitAdjectives.0>
 
   <!-- EN: light-weight -->
@@ -153,8 +131,6 @@
   <Cinder_LongTentacleBlade.description>Cette arme possède une lame d'épée de tentacule capable de frapper efficacement les cibles.</Cinder_LongTentacleBlade.description>
 
   <!-- EN: tentacle -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>tentacle</li>
-    <li>twisted</li> -->
   <Cinder_LongTentacleBlade.traitAdjectives.0>tentaculaire</Cinder_LongTentacleBlade.traitAdjectives.0>
 
   <!-- EN: twisted -->
@@ -170,8 +146,6 @@
   <Cinder_UncontrollableTentacleBlade.description>Des tentacules incontrôlables ont poussé sur cette arme, et les agiter au hasard nuit à la précision.</Cinder_UncontrollableTentacleBlade.description>
 
   <!-- EN: tentacle -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>tentacle</li>
-    <li>twisted</li> -->
   <Cinder_UncontrollableTentacleBlade.traitAdjectives.0>tentaculaire</Cinder_UncontrollableTentacleBlade.traitAdjectives.0>
 
   <!-- EN: twisted -->
@@ -187,9 +161,6 @@
   <Cinder_Choke.description>Cette arme à feu est équipée d'un étranglement de gorge, ce qui rend la répartition des projectiles plus dense et plus précise.</Cinder_Choke.description>
 
   <!-- EN: Low-spread -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Low-spread</li>
-    <li>accurate</li>
-    <li>precise</li> -->
   <Cinder_Choke.traitAdjectives.0>à faible dispersion</Cinder_Choke.traitAdjectives.0>
 
   <!-- EN: accurate -->
@@ -208,8 +179,6 @@
   <Cinder_StrongCharge.description>La quantité de poudre utilisée dans cette arme est nettement supérieure à la normale, ce qui augmente sa puissance mais la rend plus difficile à contrôler.</Cinder_StrongCharge.description>
 
   <!-- EN: strong-charged -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>strong-charged</li>
-    <li>drug-cannon</li> -->
   <Cinder_StrongCharge.traitAdjectives.0>à forte charge</Cinder_StrongCharge.traitAdjectives.0>
 
   <!-- EN: drug-cannon -->
@@ -225,9 +194,6 @@
   <Cinder_ErosionRounds.description>Cette arme utilise des munitions d'érosion pour réduire le blindage de la cible.</Cinder_ErosionRounds.description>
 
   <!-- EN: erosive -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>erosive</li>
-    <li>Anti-armor</li>
-    <li>erosion</li> -->
   <Cinder_ErosionRounds.traitAdjectives.0>érosif</Cinder_ErosionRounds.traitAdjectives.0>
 
   <!-- EN: Anti-armor -->
@@ -246,9 +212,6 @@
   <Cinder_MultiHeadedRounds.description>Cette arme tire des balles à têtes multiples, qui causent des blessures supplémentaires.</Cinder_MultiHeadedRounds.description>
 
   <!-- EN: multi-headed -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>multi-headed</li>
-    <li>divisive</li>
-    <li>multiple</li> -->
   <Cinder_MultiHeadedRounds.traitAdjectives.0>à têtes multiples</Cinder_MultiHeadedRounds.traitAdjectives.0>
 
   <!-- EN: divisive -->
@@ -267,9 +230,6 @@
   <Cinder_EMPRounds.description>Cette arme tire des munitions contenant des condensateurs IEM, qui désactivent temporairement l'électronique et les mécanoïdes.</Cinder_EMPRounds.description>
 
   <!-- EN: EMP -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>EMP</li>
-    <li>electric</li>
-    <li>shocking</li> -->
   <Cinder_EMPRounds.traitAdjectives.0>IEM</Cinder_EMPRounds.traitAdjectives.0>
 
   <!-- EN: electric -->
@@ -288,11 +248,6 @@
   <Cinder_HollowPointRounds.description>Cette arme tire des balles qui s'expansent à l'impact, infligeant plus de dégâts que la normale. Mais la capacité de perforation du blindage est réduite.</Cinder_HollowPointRounds.description>
 
   <!-- EN: shredding -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>shredding</li>
-    <li>hollowpoint</li>
-    <li>hardpunch</li>
-    <li>meatrip</li>
-    <li>grinder</li> -->
   <Cinder_HollowPointRounds.traitAdjectives.0>déchiqueteur</Cinder_HollowPointRounds.traitAdjectives.0>
 
   <!-- EN: hollowpoint -->
@@ -317,8 +272,6 @@
   <Cinder_Flechette.description>Cette arme utilise des fléchettes dotées d'un plus fort pouvoir de pénétration.</Cinder_Flechette.description>
 
   <!-- EN: dart-shaped -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>dart-shaped</li>
-    <li>flechette</li> -->
   <Cinder_Flechette.traitAdjectives.0>en forme de dard</Cinder_Flechette.traitAdjectives.0>
 
   <!-- EN: flechette -->
@@ -334,8 +287,6 @@
   <Cinder_HeavyPellets.description>Cette arme tire de lourdes balles à têtes multiples de forte puissance.</Cinder_HeavyPellets.description>
 
   <!-- EN: heavyshot -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>heavyshot</li>
-    <li>high-powered</li> -->
   <Cinder_HeavyPellets.traitAdjectives.0>gros tir</Cinder_HeavyPellets.traitAdjectives.0>
 
   <!-- EN: high-powered -->
@@ -351,8 +302,6 @@
   <Cinder_ImprovedSights.description>Cette arme possède un viseur personnalisé, qui améliore sa précision à longue distance.</Cinder_ImprovedSights.description>
 
   <!-- EN: accurate -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>accurate</li>
-    <li>precise</li> -->
   <Cinder_ImprovedSights.traitAdjectives.0>précis</Cinder_ImprovedSights.traitAdjectives.0>
 
   <!-- EN: precise -->
@@ -368,8 +317,6 @@
   <Cinder_PrecisionSights.description>Cette arme est équipée d'un viseur longue portée encombrant, qui améliore sa précision à longue distance. Mais il est difficile de viser la cible à courte portée.</Cinder_PrecisionSights.description>
 
   <!-- EN: farsighted -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>farsighted</li>
-    <li>accurate</li> -->
   <Cinder_PrecisionSights.traitAdjectives.0>presbyte</Cinder_PrecisionSights.traitAdjectives.0>
 
   <!-- EN: accurate -->
@@ -385,8 +332,6 @@
   <Cinder_ShoddySights.description>Des défauts du viseur de cette arme diminuent sa précision à longue distance.</Cinder_ShoddySights.description>
 
   <!-- EN: inaccurate -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>inaccurate</li>
-    <li>imprecise</li> -->
   <Cinder_ShoddySights.traitAdjectives.0>imprécis</Cinder_ShoddySights.traitAdjectives.0>
 
   <!-- EN: imprecise -->
@@ -402,8 +347,6 @@
   <Cinder_PrecisionScope.description>La lunette de cette arme utilise un logiciel de reconnaissance de cible qui automatise le suivi, ce qui accélère le tir. Mais elle réduit légèrement la portée</Cinder_PrecisionScope.description>
 
   <!-- EN: trackscope -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>trackscope</li>
-    <li>fastfire</li> -->
   <Cinder_PrecisionScope.traitAdjectives.0>à suivi de cible</Cinder_PrecisionScope.traitAdjectives.0>
 
   <!-- EN: fastfire -->
@@ -419,12 +362,10 @@
   <Cinder_RangefinderScope.description>La lunette de cette arme contient un télémètre avancé, qui lui permet de tirer plus loin.</Cinder_RangefinderScope.description>
 
   <!-- EN: eagle -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>eagle</li>
-    <li>farsight</li> -->
-  <Cinder_RangefinderScope.traitAdjectives.0>aigle</Cinder_RangefinderScope.traitAdjectives.0>
+  <Cinder_RangefinderScope.traitAdjectives.0>à œil d'aigle</Cinder_RangefinderScope.traitAdjectives.0>
 
   <!-- EN: farsight -->
-  <Cinder_RangefinderScope.traitAdjectives.1>longue vue</Cinder_RangefinderScope.traitAdjectives.1>
+  <Cinder_RangefinderScope.traitAdjectives.1>à longue vue</Cinder_RangefinderScope.traitAdjectives.1>
 
   <!-- EN: rapid fire -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -436,9 +377,6 @@
   <Cinder_RapidFire.description>Cette arme contient un mécanisme de chargement automatique amélioré. Lors de rafales de plusieurs coups, le temps entre chaque coup est considérablement réduit. Mais l'arme devient difficile à contrôler.</Cinder_RapidFire.description>
 
   <!-- EN: rapid -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>rapid</li>
-    <li>burst</li>
-    <li>rapid-fire</li> -->
   <Cinder_RapidFire.traitAdjectives.0>rapide</Cinder_RapidFire.traitAdjectives.0>
 
   <!-- EN: burst -->
@@ -457,8 +395,6 @@
   <Cinder_HeavyReceiver.description>Cette arme utilise une culasse lourde, qui ralentit la cadence de tir mais facilite le contrôle de l'arme.</Cinder_HeavyReceiver.description>
 
   <!-- EN: slow -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>slow</li>
-    <li>Steady</li> -->
   <Cinder_HeavyReceiver.traitAdjectives.0>lent</Cinder_HeavyReceiver.traitAdjectives.0>
 
   <!-- EN: Steady -->
@@ -474,8 +410,6 @@
   <Cinder_ExtendedMagazine.description>Cette arme tire 20 % de coups en plus par rafale que la normale.</Cinder_ExtendedMagazine.description>
 
   <!-- EN: high-capacity -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>high-capacity</li>
-    <li>extendo-clip</li> -->
   <Cinder_ExtendedMagazine.traitAdjectives.0>grande capacité</Cinder_ExtendedMagazine.traitAdjectives.0>
 
   <!-- EN: extendo-clip -->
@@ -491,8 +425,6 @@
   <Cinder_ShortedMagazine.description>Cette arme tire 33 % de coups en moins par rafale que la normale. Mais elle améliore la vitesse de chargement.</Cinder_ShortedMagazine.description>
 
   <!-- EN: low-capacity -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>low-capacity</li>
-    <li>tactical</li> -->
   <Cinder_ShortedMagazine.traitAdjectives.0>faible capacité</Cinder_ShortedMagazine.traitAdjectives.0>
 
   <!-- EN: tactical -->
@@ -508,9 +440,6 @@
   <Cinder_RapidMedication.description>Cette gourde contient une potion rapide qui permet aux tentacules d'attaquer plus vite.</Cinder_RapidMedication.description>
 
   <!-- EN: rapid -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>rapid</li>
-    <li>burst</li>
-    <li>rapid-fire</li> -->
   <Cinder_RapidMedication.traitAdjectives.0>rapide</Cinder_RapidMedication.traitAdjectives.0>
 
   <!-- EN: burst -->
@@ -529,8 +458,6 @@
   <Cinder_ErosionMedication.description>Cette gourde contient une potion qui peut neutraliser l'érosion de la cible.</Cinder_ErosionMedication.description>
 
   <!-- EN: erosive -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>erosive</li>
-    <li>erosion</li> -->
   <Cinder_ErosionMedication.traitAdjectives.0>érosif</Cinder_ErosionMedication.traitAdjectives.0>
 
   <!-- EN: erosion -->
@@ -546,8 +473,6 @@
   <Cinder_StrengtheningMedication.description>Les tentacules de cette gourde seront plus forts.</Cinder_StrengtheningMedication.description>
 
   <!-- EN: strengthening -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>strengthening</li>
-    <li>high-powered</li> -->
   <Cinder_StrengtheningMedication.traitAdjectives.0>fortifiant</Cinder_StrengtheningMedication.traitAdjectives.0>
 
   <!-- EN: high-powered -->
@@ -563,8 +488,6 @@
   <Cinder_ImprovedLoadingSystem.description>Le système de chargement de cette arme a été amélioré : que ce soit en mode roquette ou mitrailleuse à tir rapide, elle peut effectuer plus vite la reconnaissance de l'ennemi et le rechargement.</Cinder_ImprovedLoadingSystem.description>
 
   <!-- EN: light -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>light</li>
-    <li>quickloading</li> -->
   <Cinder_ImprovedLoadingSystem.traitAdjectives.0>léger</Cinder_ImprovedLoadingSystem.traitAdjectives.0>
 
   <!-- EN: quickloading -->
@@ -580,8 +503,6 @@
   <Cinder_HeavyAmmunition.description>Cette arme utilise des roquettes et des cartouches de mitrailleuse plus lourdes, qui infligent plus de dégâts et perforent mieux le blindage, mais le poids de l'arme a augmenté.</Cinder_HeavyAmmunition.description>
 
   <!-- EN: heavy-duty -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>heavy-duty</li>
-    <li>high-powered</li> -->
   <Cinder_HeavyAmmunition.traitAdjectives.0>renforcé</Cinder_HeavyAmmunition.traitAdjectives.0>
 
   <!-- EN: high-powered -->
@@ -597,8 +518,6 @@
   <Cinder_ExtraGreatSword.description>Cette arme est équipée de la munition de gros calibre « très grand espadon », qui augmente fortement sa puissance tout en réduisant sa cadence de tir.</Cinder_ExtraGreatSword.description>
 
   <!-- EN: extra -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>extra</li>
-    <li>extra-large</li> -->
   <Cinder_ExtraGreatSword.traitAdjectives.0>supplémentaire</Cinder_ExtraGreatSword.traitAdjectives.0>
 
   <!-- EN: extra-large -->
@@ -614,8 +533,6 @@
   <Cinder_SwiftSword.description>Cette arme est équipée d'une structure légère appelée « épée preste » et utilise des munitions à charge réduite, qui permettent de tirer plus vite et plus précisément, mais sa puissance est réduite.</Cinder_SwiftSword.description>
 
   <!-- EN: swift -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>swift</li>
-    <li>sensitive</li> -->
   <Cinder_SwiftSword.traitAdjectives.0>preste</Cinder_SwiftSword.traitAdjectives.0>
 
   <!-- EN: sensitive -->
@@ -631,9 +548,6 @@
   <Cinder_Ornamental.description>Cette arme a été conçue pour l'esthétique plutôt que pour la fonction. Elle inflige moins de dégâts mais est superbe.</Cinder_Ornamental.description>
 
   <!-- EN: beautiful -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>beautiful</li>
-    <li>elegant</li>
-    <li>ornamental</li> -->
   <Cinder_Ornamental.traitAdjectives.0>beau</Cinder_Ornamental.traitAdjectives.0>
 
   <!-- EN: elegant -->
@@ -652,9 +566,6 @@
   <Cinder_Ugly.description>Cette arme a été fabriquée sans le moindre égard pour l'esthétique. Elle ressemble à de la ferraille mais fait le travail. Les marchands l'achèteront moins cher.</Cinder_Ugly.description>
 
   <!-- EN: monstrous -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>monstrous</li>
-    <li>crude</li>
-    <li>ugly</li> -->
   <Cinder_Ugly.traitAdjectives.0>monstrueux</Cinder_Ugly.traitAdjectives.0>
 
   <!-- EN: crude -->
@@ -673,12 +584,10 @@
   <Cinder_Lightweight.description>Cette arme est bien plus légère que la normale, ce qui réduit son temps de visée.</Cinder_Lightweight.description>
 
   <!-- EN: light -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>light</li>
-    <li>quickdraw</li> -->
   <Cinder_Lightweight.traitAdjectives.0>léger</Cinder_Lightweight.traitAdjectives.0>
 
   <!-- EN: quickdraw -->
-  <Cinder_Lightweight.traitAdjectives.1>dégainage rapide</Cinder_Lightweight.traitAdjectives.1>
+  <Cinder_Lightweight.traitAdjectives.1>à dégainage rapide</Cinder_Lightweight.traitAdjectives.1>
 
   <!-- EN: cumbersome -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -690,9 +599,6 @@
   <Cinder_Cumbersome.description>Cette arme est peu maniable, ce qui ralentit la visée.</Cinder_Cumbersome.description>
 
   <!-- EN: cumbersome -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>cumbersome</li>
-    <li>bulky</li>
-    <li>awkward</li> -->
   <Cinder_Cumbersome.traitAdjectives.0>encombrant</Cinder_Cumbersome.traitAdjectives.0>
 
   <!-- EN: bulky -->
@@ -711,8 +617,6 @@
   <Cinder_GridTentacle.description>Les tentacules de cette arme peuvent frapper les ennemis avec souplesse.</Cinder_GridTentacle.description>
 
   <!-- EN: terrifying -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>terrifying</li>
-    <li>agile</li> -->
   <Cinder_GridTentacle.traitAdjectives.0>terrifiant</Cinder_GridTentacle.traitAdjectives.0>
 
   <!-- EN: agile -->

@@ -9,7 +9,7 @@
   <!-- EN: {OTHERPAWN_nameDef} seems to have come from the Archean eon. Talking heart to heart with her is like talking to an ancient tree. How reassuring. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <!-- Conserver tels quels : {OTHERPAWN_nameDef} -->
-  <MPX_AncientAuraSocial.description>{OTHERPAWN_nameDef} semble venir de l'éon archéen. Parler cœur à cœur avec elle, c'est comme parler à un arbre ancien. Quelle sérénité.</MPX_AncientAuraSocial.description>
+  <MPX_AncientAuraSocial.description>{OTHERPAWN_nameDef} semble venir de l'éon archéen. Parler cœur à cœur avec {OTHERPAWN_gender ? lui : elle}, c'est comme parler à un arbre ancien. Quelle sérénité.</MPX_AncientAuraSocial.description>
 
   <!-- EN: ancient sense of safety -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -19,6 +19,6 @@
   <!-- EN: {OTHERPAWN_nameDef} seems to have come from the Archean eon. Talking heart to heart with her is like talking to an ancient tree. How reassuring. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
   <!-- Conserver tels quels : {OTHERPAWN_nameDef} -->
-  <MPX_AncientAuraSocial.stages.ancient_sense_of_safety.description>{OTHERPAWN_nameDef} semble venir de l'éon archéen. Parler cœur à cœur avec elle, c'est comme parler à un arbre ancien. Quelle sérénité.</MPX_AncientAuraSocial.stages.ancient_sense_of_safety.description>
+  <MPX_AncientAuraSocial.stages.ancient_sense_of_safety.description>{OTHERPAWN_nameDef} semble venir de l'éon archéen. Parler cœur à cœur avec {OTHERPAWN_gender ? lui : elle}, c'est comme parler à un arbre ancien. Quelle sérénité.</MPX_AncientAuraSocial.stages.ancient_sense_of_safety.description>
 
 </LanguageData>

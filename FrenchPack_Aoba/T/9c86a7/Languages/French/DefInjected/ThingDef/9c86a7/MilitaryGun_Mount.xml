@@ -24,7 +24,7 @@
 
   <!-- EN: A flame launcher used by mechs that can and will ignite flammable materials within its range.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Flameblaster.description>Un lance-flammes utilisé par les méchas, qui peut enflammer — et enflammera — les matériaux inflammables à portée.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_Flameblaster.description>
+  <DMS_Flameblaster.description>Un lance-flammes utilisé par les méchas, qui peut enflammer (et enflammera) les matériaux inflammables à portée.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_Flameblaster.description>
 
   <!-- EN: Flameblaster -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->

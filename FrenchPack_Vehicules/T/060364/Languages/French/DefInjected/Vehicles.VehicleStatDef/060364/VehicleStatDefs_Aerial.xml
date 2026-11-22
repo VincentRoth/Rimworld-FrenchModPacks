@@ -4,7 +4,7 @@
   <!-- EN: Flight Speed -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <FlightSpeed.label>Vitesse de vol</FlightSpeed.label>
+  <FlightSpeed.label>vitesse de vol</FlightSpeed.label>
 
   <!-- EN: Speed of movement on the world map while flying. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
@@ -13,7 +13,7 @@
   <!-- EN: Flight Control -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <FlightControl.label>Contrôle de vol</FlightControl.label>
+  <FlightControl.label>contrôle de vol</FlightControl.label>
 
   <!-- EN: Capacity of vehicle for flight.  If value reaches 0, the vehicle will be forced to crash land. -->
   <!-- Contexte: Description / infobulle - longueur libre -->

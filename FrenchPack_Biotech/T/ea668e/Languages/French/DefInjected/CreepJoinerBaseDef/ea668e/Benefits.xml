@@ -8,7 +8,7 @@
 
   <!-- EN: {PAWN_pronoun} claims to be a talented musician, and that {PAWN_possessive} mysterious saxophone is capable of shielding allies from harm. At the very least, {PAWN_possessive} charm is undeniable. -->
   <!-- Conserver tels quels : {PAWN_pronoun} {PAWN_possessive} -->
-  <Addie_MusicianBenefit.letterExtra>{PAWN_pronoun} prétend être un musicien talentueux, et que son mystérieux saxophone peut protéger ses alliés du danger. À tout le moins, son charme est indéniable.</Addie_MusicianBenefit.letterExtra>
+  <Addie_MusicianBenefit.letterExtra>{PAWN_pronoun} prétend être {PAWN_gender ? un musicien talentueux : une musicienne talentueuse}, et que son mystérieux saxophone peut protéger ses alliés du danger. À tout le moins, son charme est indéniable.</Addie_MusicianBenefit.letterExtra>
 
   <!-- EN: master sculpter -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -17,6 +17,6 @@
 
   <!-- EN: {PAWN_nameDef} claims to be a master sculpter. {PAWN_pronoun} claims {PAWN_possessive} ornate chisel can psychically sculpt a sculpture for every situation. {PAWN_pronoun} claims no understanding of how {PAWN_pronoun} aquired the chisel or the nature of its abilities. -->
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} {PAWN_possessive} -->
-  <Addie_SculpterBenefit.letterExtra>{PAWN_nameDef} prétend être un maître sculpteur. {PAWN_pronoun} affirme que son ciseau orné peut sculpter psychiquement une sculpture pour chaque situation. {PAWN_pronoun} ne comprend pas comment {PAWN_pronoun} a obtenu le ciseau ni la nature de ses capacités.</Addie_SculpterBenefit.letterExtra>
+  <Addie_SculpterBenefit.letterExtra>{PAWN_nameDef} prétend être {PAWN_gender ? un maître sculpteur : une maître sculptrice}. {PAWN_pronoun} affirme que son ciseau orné peut sculpter psychiquement une sculpture pour chaque situation. {PAWN_pronoun} ne comprend pas comment {PAWN_pronoun} a obtenu le ciseau ni la nature de ses capacités.</Addie_SculpterBenefit.letterExtra>
 
 </LanguageData>

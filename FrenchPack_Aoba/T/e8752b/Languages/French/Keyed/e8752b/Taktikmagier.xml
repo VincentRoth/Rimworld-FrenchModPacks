@@ -51,11 +51,11 @@
 
   <!-- EN: {PAWN_labelShort}'s magier sigil folded space and carried {PAWN_objective} back to the colony. -->
   <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_objective} -->
-  <DMST_SigilRecalled>Le sceau de magier de {PAWN_labelShort} a replié l'espace et l'a ramené à la colonie.</DMST_SigilRecalled>
+  <DMST_SigilRecalled>Le sceau de magier de {PAWN_labelShort} a replié l'espace et l'a ramené{PAWN_gender ? : e} à la colonie.</DMST_SigilRecalled>
 
   <!-- EN: {PAWN_labelShort} vanished: a magier sigil folded space around {PAWN_objective}. -->
   <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_objective} -->
-  <DMST_SigilEscaped>{PAWN_labelShort} a disparu : un sceau de magier a replié l'espace autour de lui.</DMST_SigilEscaped>
+  <DMST_SigilEscaped>{PAWN_labelShort} a disparu : un sceau de magier a replié l'espace autour de {PAWN_gender ? lui : elle}.</DMST_SigilEscaped>
 
   <!-- EN: {PAWN_labelShort}'s magier sigil carried {PAWN_possessive} body back to the colony. -->
   <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_possessive} -->
@@ -69,7 +69,7 @@
   <!-- EN: {PAWN_labelShort}, a cloaked enemy magier, has appeared out of thin air! -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {PAWN_labelShort} -->
-  <DMST_MagierRevealedDesc>{PAWN_labelShort}, un magier ennemi camouflé, est apparu de nulle part !</DMST_MagierRevealedDesc>
+  <DMST_MagierRevealedDesc>{PAWN_labelShort}, {PAWN_gender ? un : une} magier {PAWN_gender ? ennemi camouflé : ennemie camouflée}, est apparu{PAWN_gender ? : e} de nulle part !</DMST_MagierRevealedDesc>
 
   <!-- EN: A cloaked magier has appeared: {PAWN_labelShort}. -->
   <!-- Contexte: Message affiché en haut à gauche -->

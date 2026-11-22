@@ -43,7 +43,7 @@
   <!-- EN: Due to his outstanding performance in the Colonial Military Academy, [PAWN_nameDef] was trained as an Officer Cadet during his childhood. [PAWN_nameDef] achieved the rank of Warrant Officer upon reaching adulthood. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] -->
-  <DMS_OfficerChild01.description>Grâce à ses excellents résultats à l'Académie militaire coloniale, [PAWN_nameDef] a été formé comme élève officier durant son enfance. [PAWN_nameDef] a atteint le rang d'adjudant à l'âge adulte.</DMS_OfficerChild01.description>
+  <DMS_OfficerChild01.description>Grâce à ses excellents résultats à l'Académie militaire coloniale, [PAWN_nameDef] a été formé{PAWN_gender ? : e} comme élève officier durant son enfance. [PAWN_nameDef] a atteint le rang d'adjudant à l'âge adulte.</DMS_OfficerChild01.description>
 
   <!-- EN: Child Orderly -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -101,7 +101,7 @@
   <!-- EN: [PAWN_nameDef] was born out of wedlock in the colonial fleet stationed on the planet's surface, and his biological father is unknown. Fortunately, the soldiers stationed in the camp treated [PAWN_pronoun] as one of their own, allowing [PAWN_pronoun] to have a relatively complete childhood -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_pronoun] -->
-  <DMS_MilitaryChild01.description>[PAWN_nameDef] est venu au monde hors mariage dans la flotte coloniale stationnée à la surface de la planète, et son père biologique est inconnu. Heureusement, les soldats stationnés au camp l'ont traité comme l'un des leurs, ce qui lui a permis d'avoir une enfance relativement complète</DMS_MilitaryChild01.description>
+  <DMS_MilitaryChild01.description>[PAWN_nameDef] est venu{PAWN_gender ? : e} au monde hors mariage dans la flotte coloniale stationnée à la surface de la planète, et son père biologique est inconnu. Heureusement, les soldats stationnés au camp l'ont traité{PAWN_gender ? : e} comme l'un des leurs, ce qui lui a permis d'avoir une enfance relativement complète</DMS_MilitaryChild01.description>
 
   <!-- EN: Bastard Child -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->

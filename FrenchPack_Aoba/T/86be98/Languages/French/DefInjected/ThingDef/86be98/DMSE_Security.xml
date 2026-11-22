@@ -108,7 +108,7 @@
   <!-- EN: Type 85 Multi-Purpose-Quick-Firing System -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
-  <DMSE_Gun_Dawnblade_Striker.label>Système multirôle à tir rapide Type 85</DMSE_Gun_Dawnblade_Striker.label>
+  <DMSE_Gun_Dawnblade_Striker.label>système multirôle à tir rapide Type 85</DMSE_Gun_Dawnblade_Striker.label>
 
   <!-- EN: An automated artillery system widely used on small to medium-sized frigates and corvettes in colonial fleets. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -118,7 +118,7 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~56 car. (EN: 41) max=56 -->
   <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMSE_Gun_Dawnblade_Striker.verbs.Verb_Shoot.label>Système multirôle à tir rapide Type 85</DMSE_Gun_Dawnblade_Striker.verbs.Verb_Shoot.label>
+  <DMSE_Gun_Dawnblade_Striker.verbs.Verb_Shoot.label>système multirôle à tir rapide Type 85</DMSE_Gun_Dawnblade_Striker.verbs.Verb_Shoot.label>
 
   <!-- EN: armor piercing shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

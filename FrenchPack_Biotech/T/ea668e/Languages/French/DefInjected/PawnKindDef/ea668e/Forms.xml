@@ -15,7 +15,7 @@
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
   <!-- Conserver tels quels : {PAWN_possessive} {PAWN_pronoun} -->
   <!-- Limite: ~334 car. (EN: 255) max=334 -->
-  <Addie_RadiantMusician.letterPrompt>un étranger parsemé de spirales, dont les yeux irradient d'une perçante teinte ambrée.\n\nQuand {PAWN_pronoun} approche, son charme naturel devient indéniable. {PAWN_pronoun} cherche à rejoindre la colonie, mais ses intentions restent inconnues.</Addie_RadiantMusician.letterPrompt>
+  <Addie_RadiantMusician.letterPrompt>{PAWN_gender ? un étranger parsemé : une étrangère parsemée} de spirales, dont les yeux irradient d'une perçante teinte ambrée.\n\nQuand {PAWN_pronoun} approche, son charme naturel devient indéniable. {PAWN_pronoun} cherche à rejoindre la colonie, mais ses intentions restent inconnues.</Addie_RadiantMusician.letterPrompt>
 
   <!-- EN: radiant musician -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -56,7 +56,7 @@
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
   <!-- Conserver tels quels : {PAWN_possessive} {PAWN_pronoun} -->
   <!-- Limite: ~495 car. (EN: 379) max=495 -->
-  <Addie_RadiantSculpter.letterPrompt>un étranger parsemé de spirales, dont les yeux irradient d'une perçante teinte ambrée.\n\nQuand {PAWN_pronoun} approche, on entend le cliquetis d'un ciseau à sa hanche. Son expression trahit une jubilation sans retenue lorsqu'il parle. {PAWN_pronoun} cherche à rejoindre la colonie, mais ses intentions restent inconnues.</Addie_RadiantSculpter.letterPrompt>
+  <Addie_RadiantSculpter.letterPrompt>{PAWN_gender ? un étranger parsemé : une étrangère parsemée} de spirales, dont les yeux irradient d'une perçante teinte ambrée.\n\nQuand {PAWN_pronoun} approche, on entend le cliquetis d'un ciseau à sa hanche. Son expression trahit une jubilation sans retenue lorsqu'{PAWN_gender ? il : elle} parle. {PAWN_pronoun} cherche à rejoindre la colonie, mais ses intentions restent inconnues.</Addie_RadiantSculpter.letterPrompt>
 
   <!-- EN: radiant sculpter -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->

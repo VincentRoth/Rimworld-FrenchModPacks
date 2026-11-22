@@ -93,7 +93,7 @@
   <!-- EN: Arquebusier suppression augment -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <DMSAU_ArquebusierSuppresser.label>Augmentation de suppression Arquebusier</DMSAU_ArquebusierSuppresser.label>
+  <DMSAU_ArquebusierSuppresser.label>augmentation de suppression Arquebusier</DMSAU_ArquebusierSuppresser.label>
 
   <!-- EN: An augment that tweaks the behavior of an Arquebusier. It will rapidly calculate firing solutions and movements to maximise rate of fire at the cost of all else, including accuracy. This allows the unit to put more rounds down range, making it ideal for laying down suppessive fire. \n\nNot compatible with integrated fire control systems or advanced coprocessors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -107,7 +107,7 @@
   <!-- EN: Trashcan IED augment -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <DMSAU_ClaymoreRoomba.label>Augmentation EEI poubelle</DMSAU_ClaymoreRoomba.label>
+  <DMSAU_ClaymoreRoomba.label>augmentation EEI poubelle</DMSAU_ClaymoreRoomba.label>
 
   <!-- EN: An augment that turns a trashcan into a moving bomb that vaporises the unit and everyone around it. This can be triggered at any time, and will automatically detonate when the unit is killed. Also slows the unit. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -149,7 +149,7 @@
   <!-- EN: Killdozer Fortress Augment -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <DMSAU_FortressAugment.label>Augmentation Forteresse Killdozer</DMSAU_FortressAugment.label>
+  <DMSAU_FortressAugment.label>augmentation Forteresse Killdozer</DMSAU_FortressAugment.label>
 
   <!-- EN: An augment and upgrade package for Killdozers that allows them to activate 'Fortress Mode'. This reroutes all power from maneuvering systems to the newly installed FCS, massively boosting ranged performance but slowing the unit down to a crawl. The new FCS does not run on full power until activated, so the passive effects are smaller than an Integrated Fire Control System.\n\nNot compatible with integrated fire control systems or advanced coprocessors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

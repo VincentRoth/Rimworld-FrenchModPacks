@@ -62,7 +62,7 @@
 
   <!-- EN: I still haven't forgotten that I feel like a dog. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <Thought_SweetedenDeal_Tier3a.stages.groveling_constantly.description>Je n'ai toujours pas oublié que je me suis senti comme un chien.</Thought_SweetedenDeal_Tier3a.stages.groveling_constantly.description>
+  <Thought_SweetedenDeal_Tier3a.stages.groveling_constantly.description>Je n'ai toujours pas oublié que je me suis senti{PAWN_gender ? : e} comme un chien.</Thought_SweetedenDeal_Tier3a.stages.groveling_constantly.description>
 
   <!-- EN: utterly submissive -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -80,7 +80,7 @@
 
   <!-- EN: I was humiliated by a weaker faction. I'll never live this down. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <Thought_CounterParleyHumiliation.stages.humiliated_by_outpost.description>J'ai été humilié par une faction plus faible. Je ne m'en remettrai jamais.</Thought_CounterParleyHumiliation.stages.humiliated_by_outpost.description>
+  <Thought_CounterParleyHumiliation.stages.humiliated_by_outpost.description>J'ai été humilié{PAWN_gender ? : e} par une faction plus faible. Je ne m'en remettrai jamais.</Thought_CounterParleyHumiliation.stages.humiliated_by_outpost.description>
 
   <!-- EN: fled ambush -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->

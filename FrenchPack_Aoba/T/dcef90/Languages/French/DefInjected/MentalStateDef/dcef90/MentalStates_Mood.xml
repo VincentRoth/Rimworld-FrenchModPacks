@@ -17,7 +17,7 @@
   <!-- EN: {0} seeing the true essence through the surface of the world, {PAWN_pronoun} spirit has been greatly impacted， {PAWN_pronoun} began to run away in panic. -->
   <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
   <!-- Conserver tels quels : {0} {PAWN_pronoun} -->
-  <Cinder_EternalFear.beginLetter>{0} a vu l'essence véritable à travers la surface du monde, son esprit a été fortement ébranlé et {PAWN_pronoun} s'est mis à fuir, pris de panique.</Cinder_EternalFear.beginLetter>
+  <Cinder_EternalFear.beginLetter>{0} a vu l'essence véritable à travers la surface du monde, son esprit a été fortement ébranlé et {PAWN_pronoun} s'est mis{PAWN_gender ? : e} à fuir, pris{PAWN_gender ? : e} de panique.</Cinder_EternalFear.beginLetter>
 
   <!-- EN: Mental state: Eternal Fear -->
   <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->

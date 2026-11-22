@@ -29,8 +29,9 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 6. **Contrôle** :
    - `extract.cmd --check <dossier>` : longueurs, TODO restants, symboles ;
    - repasser la typographie française (`TranslationExtractTool\Fix-Typography.ps1`) ;
-   - chercher les élisions ratées (« de » ou « que » devant une voyelle).
-7. **Synchronisation** : `Sync-Translations.ps1 -Only <packageId1>,<packageId2>` avec **seulement les mods touchés par le travail** (traduits, corrigés ou réextraits) : leurs dossiers sont recopiés, les autres restent tels quels (le calcul et les `LoadFolders.xml` restent complets). Synchronisation complète (sans `-Only`) seulement quand une règle de la synchro change (nouveau fichier de règles, priorités, `Defs_retirees.csv`) ou à la demande. Lire la fin de la sortie :
+   - chercher les élisions ratées (« de » ou « que » devant une voyelle) ;
+   - relever la dette : `Audit-Dette.ps1 -Only '<packageId1>,<Famille>'` (syntaxe `{X_gender ? … }` et raccourcis, termes écartés, majuscules, formes des PawnKind, accords au genre, descriptions de recherche). Relire chaque cas du relevé (`Inventaire\work\Dette_releve.csv`) : corriger les vrais écarts ; ceux qui sont voulus vont dans `Dette_gardes.csv` avec leur raison (`-AddToKept -KeptReason '…'`, seulement quand tout le relevé est relu). Un relevé complet (sans `-Only`) après un changement de règle ; `-PruneKept` retire les entrées gardées qui ne sont plus relevées.
+7. **Synchronisation** : `Sync-Translations.ps1 -Only '<packageId1>,<packageId2>'` (entre guillemets : sans eux, PowerShell en fait un tableau et refuse le paramètre) avec **seulement les mods touchés par le travail** (traduits, corrigés ou réextraits) : leurs dossiers sont recopiés, les autres restent tels quels (le calcul et les `LoadFolders.xml` restent complets). Synchronisation complète (sans `-Only`) seulement quand une règle de la synchro change (nouveau fichier de règles, priorités, `Defs_retirees.csv`) ou à la demande. Lire la fin de la sortie :
    - les clés communes traduites différemment sont listées dans `Inventaire\Cles_communes_a_harmoniser.csv`, à harmoniser ;
    - les paires de mods sans règle sont à soumettre à l'utilisateur (`Priorites_cles.csv`).
 8. **Compte rendu** :
@@ -51,7 +52,9 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 - Avant une modification en masse, garder une copie des fichiers touchés, dans le scratchpad.
 - Après une modification en masse :
   - vérifier que tous les XML de `out\` se chargent (`Sync-Translations.ps1` s'arrête sur un fichier invalide) ;
-  - compter les entrées visées encore non modifiées.
+  - compter les entrées visées encore non modifiées ;
+  - relancer `Audit-Dette.ps1` : une correction par valeur exacte peut manquer une entrée dont le texte a changé entre-temps (22/11 : 14 armes DMS restées en majuscule après le passage méca → mécha).
+- Une nouvelle détection (terme écarté, nouvelle règle) s'ajoute à `Audit-Dette.ps1`, pas à un script jetable.
 
   Erreurs déjà rencontrées : groupes `$1` écrasés par une recherche intermédiaire dans un script Perl ; filtres `m.c` qui ne voient pas les lettres accentuées sur deux octets ; `-ne` insensible à la casse en PowerShell.
 

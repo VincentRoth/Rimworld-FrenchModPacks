@@ -16,9 +16,6 @@
   <MPX_Gene_SoilTreeAffinity.description>Les porteurs de ce gène partagent un lien spécial avec les arbres archéens, ce qui leur permet d'amplifier les capacités inhabituelles des arbres. Les porteurs produisent continuellement un « limon archéen » spécial et étendent le rayon de conversion des arbres archéens. Ils héritent aussi de la lente capacité de régénération des arbres, ce qui leur permet d'utiliser périodiquement une capacité pour soigner leurs blessures.</MPX_Gene_SoilTreeAffinity.description>
 
   <!-- EN: Each active carrier on the map increases archean tree conversion radius by 1. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Each active carrier on the map increases archean tree conversion radius by 1.</li>
-    <li>Produces 10 archean loam every 15 days.</li>
-    <li>"Archean tree regeneration" is equivalent to using a dose of healer mech serum on oneself and can only target the user; 5-second warmup and 5-day cooldown.</li> -->
   <MPX_Gene_SoilTreeAffinity.customEffectDescriptions.0>Chaque porteur actif sur la carte augmente de 1 le rayon de conversion des arbres archéens.</MPX_Gene_SoilTreeAffinity.customEffectDescriptions.0>
 
   <!-- EN: Produces 10 archean loam every 15 days. -->
@@ -42,8 +39,6 @@
   <MPX_Gene_AncientTreeOxygen.description>Les porteurs de ce gène possèdent un système de survie producteur d'oxygène qui ne s'active qu'en orbite. Comme un arbre archéen, il réduit continuellement le niveau de vide d'une pièce, au prix d'un métabolisme très accéléré.</MPX_Gene_AncientTreeOxygen.description>
 
   <!-- EN: Activates only in orbit and continuously lowers the vacuum level of the carrier's enclosed room. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Activates only in orbit and continuously lowers the vacuum level of the carrier's enclosed room.</li>
-    <li>While active, food need falls at ×125% of its normal rate.</li> -->
   <MPX_Gene_AncientTreeOxygen.customEffectDescriptions.0>S'active uniquement en orbite et abaisse continuellement le niveau de vide de la pièce fermée du porteur.</MPX_Gene_AncientTreeOxygen.customEffectDescriptions.0>
 
   <!-- EN: While active, food need falls at ×125% of its normal rate. -->
@@ -64,8 +59,6 @@
   <MPX_Gene_AgeStasis.description>Les porteurs de ce gène ne peuvent se reproduire que sur un monde glitter inconnu. Sur un monde périphérique, ils sont pleinement matures dès le début et ne grandissent plus.\n\n« Sur un monde périphérique, un arbre archéen commence à pleine taille mature et plein rendement de récolte, tandis que son taux de croissance reste en permanence à 0 %. »</MPX_Gene_AgeStasis.description>
 
   <!-- EN: Fertility ×0%. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Fertility ×0%.</li>
-    <li>Biological age remains permanently at 20 years. Carriers do not age and are never generated younger or older than 20.</li> -->
   <MPX_Gene_AgeStasis.customEffectDescriptions.0>Fertilité ×0 %.</MPX_Gene_AgeStasis.customEffectDescriptions.0>
 
   <!-- EN: Biological age remains permanently at 20 years. Carriers do not age and are never generated younger or older than 20. -->
@@ -86,8 +79,6 @@
   <MPX_Gene_PrecambrianWreath.description>Les porteurs de ce gène sont habitués à l'environnement sans oxygène de l'éon archéen, avant l'apparition de la photosynthèse, ce qui leur permet de se déplacer sans danger dans le vide froid. La couronne sur la tête du porteur ressemble aux feuilles d'un arbre archéen, l'aide à résister au vide et lui confère une affinité particulière avec les colons.</MPX_Gene_PrecambrianWreath.description>
 
   <!-- EN: Colonists who interact with the carrier gain "ancient sense of safety": +3 mood for 1 day. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Colonists who interact with the carrier gain "ancient sense of safety": +3 mood for 1 day.</li>
-    <li>Colonists' chance of insulting or slighting the carrier is reduced to 10%.</li> -->
   <MPX_Gene_PrecambrianWreath.customEffectDescriptions.0>Les colons qui interagissent avec le porteur gagnent « sentiment de sécurité ancestral » : +3 d'humeur pendant 1 jour.</MPX_Gene_PrecambrianWreath.customEffectDescriptions.0>
 
   <!-- EN: Colonists' chance of insulting or slighting the carrier is reduced to 10%. -->
@@ -103,7 +94,6 @@
   <MPX_Gene_SoilTreeHair.description>Les porteurs de ce gène ont une couleur de cheveux précise. Si plusieurs gènes de couleur de cheveux sont présents, l'un est choisi au hasard.</MPX_Gene_SoilTreeHair.description>
 
   <!-- EN: Changes hair color to the color of an archean tree. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Changes hair color to the color of an archean tree.</li> -->
   <MPX_Gene_SoilTreeHair.customEffectDescriptions.0>Change la couleur des cheveux en celle d'un arbre archéen.</MPX_Gene_SoilTreeHair.customEffectDescriptions.0>
 
 </LanguageData>

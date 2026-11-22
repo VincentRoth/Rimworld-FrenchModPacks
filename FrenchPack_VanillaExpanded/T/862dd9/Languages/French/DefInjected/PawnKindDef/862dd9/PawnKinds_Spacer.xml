@@ -11,7 +11,7 @@
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiontherapy) : à relire -->
-  <VQE_Patient.labelPlural>patient</VQE_Patient.labelPlural>
+  <VQE_Patient.labelPlural>patients</VQE_Patient.labelPlural>
 
   <!-- EN: patient -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -23,18 +23,18 @@
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiontherapy) : à relire -->
-  <VQE_Patient.labelMalePlural>patient</VQE_Patient.labelMalePlural>
+  <VQE_Patient.labelMalePlural>patients</VQE_Patient.labelMalePlural>
 
   <!-- EN: patient -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiontherapy) : à relire -->
-  <VQE_Patient.labelFemale>patient</VQE_Patient.labelFemale>
+  <VQE_Patient.labelFemale>patiente</VQE_Patient.labelFemale>
 
   <!-- EN: patient -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiontherapy) : à relire -->
-  <VQE_Patient.labelFemalePlural>patient</VQE_Patient.labelFemalePlural>
+  <VQE_Patient.labelFemalePlural>patientes</VQE_Patient.labelFemalePlural>
 
 </LanguageData>

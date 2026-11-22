@@ -16,8 +16,6 @@
   <MPX_Gene_DeathTreeAbility.description>Les porteurs de ce gène ont reçu des gènes d'arbre-héraut. Comme les arbres-hérauts sous forme humaine, ils peuvent consommer des cadavres et produire de la bioferrite. Ils supportent l'odeur des cadavres comme les arbres-hérauts, et produisent de grandes quantités de viande difforme et de bioferrite à leur mort.</MPX_Gene_DeathTreeAbility.description>
 
   <!-- EN: While food need remains at or above 50%, produces 20 bioferrite per day. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>While food need remains at or above 50%, produces 20 bioferrite per day.</li>
-    <li>When butchered, produces twisted meat, dread leather, and bioferrite instead of human meat and human leather.</li> -->
   <MPX_Gene_DeathTreeAbility.customEffectDescriptions.0>Tant que le besoin de nourriture reste à 50 % ou plus, produit 20 bioferrite par jour.</MPX_Gene_DeathTreeAbility.customEffectDescriptions.0>
 
   <!-- EN: When butchered, produces twisted meat, dread leather, and bioferrite instead of human meat and human leather. -->
@@ -38,10 +36,6 @@
   <MPX_Gene_CarrionFeeding.description>Les porteurs de ce gène ne peuvent manger que de la viande crue et des cadavres, la même nourriture que consomment les arbres-hérauts. En retour, les cadavres leur apportent une quantité exceptionnelle de nutrition, et manger des cadavres ne cause aucun malus d'humeur.</MPX_Gene_CarrionFeeding.description>
 
   <!-- EN: Can eat only raw meat and corpses. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Can eat only raw meat and corpses.</li>
-    <li>Nutrition from raw meat ×300%.</li>
-    <li>Nutrition from corpses ×500%.</li>
-    <li>No negative mood effects from eating raw food or corpses.</li> -->
   <MPX_Gene_CarrionFeeding.customEffectDescriptions.0>Ne peut manger que de la viande crue et des cadavres.</MPX_Gene_CarrionFeeding.customEffectDescriptions.0>
 
   <!-- EN: Nutrition from raw meat ×300%. -->
@@ -82,10 +76,6 @@
   <MPX_Gene_HungerDormancy.description>Les porteurs de ce gène ne meurent pas de faim. La malnutrition les fait entrer en dormance, et une nutrition suffisante les réveille. Toutefois, une malnutrition modérée les rend inconscients.\n\nLes arbres-hérauts ne meurent pas non plus quand ils sont privés de nutrition.</MPX_Gene_HungerDormancy.description>
 
   <!-- EN: Immediately enters hunger dormancy and loses consciousness upon reaching moderate malnutrition. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Immediately enters hunger dormancy and loses consciousness upon reaching moderate malnutrition.</li>
-    <li>Wakes from hunger dormancy when food need recovers to at least 30%.</li>
-    <li>Can still be fed during dormancy unless the carrier also has the "cannot eat" gene.</li>
-    <li>Cannot die from malnutrition; its severity stops increasing once it reaches extreme.</li> -->
   <MPX_Gene_HungerDormancy.customEffectDescriptions.0>Entre immédiatement en dormance de faim et perd conscience dès qu'il atteint une malnutrition modérée.</MPX_Gene_HungerDormancy.customEffectDescriptions.0>
 
   <!-- EN: Wakes from hunger dormancy when food need recovers to at least 30%. -->
@@ -112,9 +102,6 @@
   <MPX_Gene_HumanoidEntity.description>Les porteurs de ce gène sont considérés comme des entités. Les autres entités n'attaquent pas activement les porteurs, mais les porteurs subissent un malus d'humeur quand ils tuent une entité.</MPX_Gene_HumanoidEntity.description>
 
   <!-- EN: Entities will not actively target the carrier unless the carrier attacks them first. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Entities will not actively target the carrier unless the carrier attacks them first.</li>
-    <li>Other people have a lower opinion of the carrier as an entity.</li>
-    <li>Witnessing an entity's death or killing an entity lowers mood.</li> -->
   <MPX_Gene_HumanoidEntity.customEffectDescriptions.0>Les entités ne cibleront pas activement le porteur à moins qu'il ne les attaque d'abord.</MPX_Gene_HumanoidEntity.customEffectDescriptions.0>
 
   <!-- EN: Other people have a lower opinion of the carrier as an entity. -->
@@ -138,7 +125,6 @@
   <MPX_Gene_NutritionalParthenogenesis.description>Les porteuses de ce gène tombent enceintes par parthénogenèse quand elles sont extrêmement bien nourries, tout comme un arbre-héraut bien nourri produit de nouveaux plants. Curieusement, des relations intimes ordinaires peuvent aussi rendre une porteuse enceinte.</MPX_Gene_NutritionalParthenogenesis.description>
 
   <!-- EN: Female carriers with food need at or above 90% have a 2% chance per day to become pregnant through parthenogenesis. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Female carriers with food need at or above 90% have a 2% chance per day to become pregnant through parthenogenesis.</li> -->
   <MPX_Gene_NutritionalParthenogenesis.customEffectDescriptions.0>Les porteuses dont le besoin de nourriture est à 90 % ou plus ont 2 % de chances par jour de tomber enceintes par parthénogenèse.</MPX_Gene_NutritionalParthenogenesis.customEffectDescriptions.0>
 
   <!-- EN: dark scholar -->
@@ -170,7 +156,6 @@
   <MPX_Gene_OccultFaith.description>Les porteurs de ce gène sont profondément dévoués au culte d'Horax. Ils ne croient à aucune technologie autre que celle des anomalies et refusent de faire quoi que ce soit qui ait l'air « scientifique ». Ils ne réalisent clairement pas qu'Horax est lui-même une intelligence archotech mécanique.</MPX_Gene_OccultFaith.description>
 
   <!-- EN: Cannot perform work: research, hacking. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Cannot perform work: research, hacking.</li> -->
   <MPX_Gene_OccultFaith.customEffectDescriptions.0>Ne peut pas effectuer de travail : recherche, piratage.</MPX_Gene_OccultFaith.customEffectDescriptions.0>
 
   <!-- EN: harbinger tree hair -->
@@ -183,7 +168,6 @@
   <MPX_Gene_DeathTreeHair.description>Les porteurs de ce gène ont une couleur de cheveux précise. Si plusieurs gènes de couleur de cheveux sont présents, l'un est choisi au hasard.</MPX_Gene_DeathTreeHair.description>
 
   <!-- EN: Changes hair color to the color of a harbinger tree. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Changes hair color to the color of a harbinger tree.</li> -->
   <MPX_Gene_DeathTreeHair.customEffectDescriptions.0>Change la couleur des cheveux en celle d'un arbre-héraut.</MPX_Gene_DeathTreeHair.customEffectDescriptions.0>
 
   <!-- EN: flesh flower -->
@@ -201,7 +185,6 @@
   <MPX_Gene_FleshFlower.description>Les porteurs de ce gène fleurissent de plus en plus à mesure que leur estomac se remplit, comme les arbres-hérauts.</MPX_Gene_FleshFlower.description>
 
   <!-- EN: Displays harbinger tree flowers on the head in three stages: sparse below 30% food need, normal from 30% to 80%, and abundant at or above 80%. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Displays harbinger tree flowers on the head in three stages: sparse below 30% food need, normal from 30% to 80%, and abundant at or above 80%.</li> -->
   <MPX_Gene_FleshFlower.customEffectDescriptions.0>Affiche des fleurs d'arbre-héraut sur la tête en trois stades : clairsemées sous 30 % de besoin de nourriture, normales de 30 % à 80 %, et abondantes à 80 % ou plus.</MPX_Gene_FleshFlower.customEffectDescriptions.0>
 
   <!-- EN: harbinger tree affinity -->
@@ -219,11 +202,6 @@
   <MPX_Gene_DeathTreeAffinity.description>Les porteurs de ce gène partagent un lien spécial avec les arbres-hérauts qui amplifie les capacités inhabituelles des arbres. Comme les arbres-hérauts, ils supportent l'odeur des cadavres et peuvent invoquer une pousse d'arbre-héraut une fois par quadrum. Ils étendent aussi le rayon de consommation de cadavres des arbres et partagent leur niveau de satiété.</MPX_Gene_DeathTreeAffinity.description>
 
   <!-- EN: When butchered, produces twisted meat, dread leather, and bioferrite instead of human meat and human leather. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>When butchered, produces twisted meat, dread leather, and bioferrite instead of human meat and human leather.</li>
-    <li>Each active carrier on the map increases the corpse-consumption radius of harbinger trees by 2.</li>
-    <li>Having harbinger trees in the colony increases mood; their absence lowers mood.</li>
-    <li>Can use an ability to summon a harbinger tree.</li>
-    <li>Can draw nutrition from harbinger trees.</li> -->
   <MPX_Gene_DeathTreeAffinity.customEffectDescriptions.0>Lorsqu'il est dépecé, produit de la viande difforme, du cuir d'effroi et de la bioferrite au lieu de viande et de cuir humains.</MPX_Gene_DeathTreeAffinity.customEffectDescriptions.0>
 
   <!-- EN: Each active carrier on the map increases the corpse-consumption radius of harbinger trees by 2. -->
@@ -253,7 +231,6 @@
   <MPX_Gene_CannotEat.description>Les porteurs de ce gène ne peuvent manger aucune nourriture normale. S'ils ont aussi le gène d'affinité avec l'arbre-héraut, ils peuvent se remplir l'estomac en puisant de la nutrition dans un arbre-héraut.\n\nAttention : ajouter ce gène à un colon sans le gène d'affinité avec l'arbre-héraut n'est pas recommandé.</MPX_Gene_CannotEat.description>
 
   <!-- EN: Cannot eat any food. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Cannot eat any food.</li> -->
   <MPX_Gene_CannotEat.customEffectDescriptions.0>Ne peut manger aucune nourriture.</MPX_Gene_CannotEat.customEffectDescriptions.0>
 
   <!-- EN: carrionkin aversion -->
@@ -271,8 +248,6 @@
   <MPX_Gene_DeathTreeAversion.description>Les porteurs de ce gène ont été créés dans le cadre d'un plan visant à contrer les carrionkins, et nourrissent donc une intense aversion pour eux.</MPX_Gene_DeathTreeAversion.description>
 
   <!-- EN: Opinion of carrionkin: -60. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>Opinion of carrionkin: -60.</li>
-    <li>Having carrionkin in the colony gives -5 mood.</li> -->
   <MPX_Gene_DeathTreeAversion.customEffectDescriptions.0>Opinion des carrionkins : -60.</MPX_Gene_DeathTreeAversion.customEffectDescriptions.0>
 
   <!-- EN: Having carrionkin in the colony gives -5 mood. -->
@@ -293,7 +268,6 @@
   <MPX_Gene_BranchClaws.description>Les mains des porteurs de ce gène peuvent transpercer autrui comme les branches acérées d'un arbre-héraut, tout en gardant la capacité d'effectuer des travaux délicats. Les porteurs peuvent utiliser ces branches acérées pour pulvériser des cadavres en bouillie de viande que les arbres-hérauts absorberont.</MPX_Gene_BranchClaws.description>
 
   <!-- EN: "Pulverize corpse" turns corpses into meat mush; 1-second warmup and 5-second cooldown. -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: <li>"Pulverize corpse" turns corpses into meat mush; 1-second warmup and 5-second cooldown.</li> -->
   <MPX_Gene_BranchClaws.customEffectDescriptions.0>« Pulvériser un cadavre » transforme les cadavres en bouillie de viande ; 1 seconde de préparation et 5 secondes de recharge.</MPX_Gene_BranchClaws.customEffectDescriptions.0>
 
 </LanguageData>

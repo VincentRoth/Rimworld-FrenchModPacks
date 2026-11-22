@@ -12,7 +12,7 @@
   <!-- EN: [PAWN_nameDef] was a weapons controller at a Command and Control Facility. [PAWN_nameDef] was temporarily laid off due to a lack of maintenance parts for the control system and had to cross-train as a weapons system operator for the task force's autonomous robots at the weapons control station to mitigate friendly fire incidents. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] -->
-  <DMS_Officer01.description>[PAWN_nameDef] était contrôleur d'armes dans une installation de commandement et de contrôle. [PAWN_nameDef] a été temporairement mis à pied faute de pièces de maintenance pour le système de contrôle, et a dû se reconvertir en opérateur de système d'armes pour les robots autonomes de la force opérationnelle à la station de contrôle des armes afin de limiter les tirs fratricides.</DMS_Officer01.description>
+  <DMS_Officer01.description>[PAWN_nameDef] était {PAWN_gender ? contrôleur : contrôleuse} d'armes dans une installation de commandement et de contrôle. [PAWN_nameDef] a été temporairement mis{PAWN_gender ? : e} à pied faute de pièces de maintenance pour le système de contrôle, et a dû se reconvertir en {PAWN_gender ? opérateur : opératrice} de système d'armes pour les robots autonomes de la force opérationnelle à la station de contrôle des armes afin de limiter les tirs fratricides.</DMS_Officer01.description>
 
   <!-- EN: Weapon Systems Officer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
@@ -104,7 +104,7 @@
   <!-- EN: [PAWN_nameDef] worked for the diplomatic department of the Colonial Forces. [PAWN_nameDef] was posted to various outposts on the planet to provide contacts with friendly local militias and mercenary groups alike. -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Conserver tels quels : [PAWN_nameDef] -->
-  <DMS_Officer05.description>[PAWN_nameDef] travaillait pour le département diplomatique des forces coloniales. [PAWN_nameDef] a été affecté dans divers avant-postes de la planète pour assurer des contacts avec les milices locales amies comme avec les groupes de mercenaires.</DMS_Officer05.description>
+  <DMS_Officer05.description>[PAWN_nameDef] travaillait pour le département diplomatique des forces coloniales. [PAWN_nameDef] a été affecté{PAWN_gender ? : e} dans divers avant-postes de la planète pour assurer des contacts avec les milices locales amies comme avec les groupes de mercenaires.</DMS_Officer05.description>
 
   <!-- EN: Military Attaché -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
