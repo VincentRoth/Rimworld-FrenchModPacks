@@ -265,6 +265,8 @@
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule" IfModActiveAll="ferny.progressionattire">T/18b65d</li>
     <!-- vanillaexpanded.vgeneticse sans ferny.progressiongenetics -->
     <li IfModActive="vanillaexpanded.vgeneticse" IfModNotActive="ferny.progressiongenetics">T/18ebad</li>
+    <!-- oskarpotocki.vfe.classical sans aoba.fortress.industrial -->
+    <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="aoba.fortress.industrial">T/1b3228</li>
     <!-- vanillaexpanded.vfespacer avec cruesoe.progressionlessfurniture -->
     <li IfModActive="vanillaexpanded.vfespacer" IfModActiveAll="cruesoe.progressionlessfurniture">T/1bce96</li>
     <!-- vanillaexpanded.vwenl avec ferny.progressionarsenal -->
@@ -457,6 +459,8 @@
     <li IfModActive="vanillaquestsexpanded.dronefactory" IfModActiveAll="cruesoe.progressionlessrobotics">T/edc574</li>
     <!-- oskarpotocki.vfe.empire avec cruesoe.progressionlessfurniture -->
     <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="cruesoe.progressionlessfurniture">T/ee1b5d</li>
+    <!-- oskarpotocki.vfe.classical avec aoba.fortress.industrial -->
+    <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="aoba.fortress.industrial">T/f197fc</li>
     <!-- oskarpotocki.vfe.classical avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="ferny.progressionscenarios">T/fe7255</li>
   </v1.6>

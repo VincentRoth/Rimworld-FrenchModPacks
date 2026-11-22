@@ -95,6 +95,8 @@
     <li IfModActive="aoba.warcasket">T/dfc276</li>
     <!-- commun aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete.teddy.extension.patch">T/014996</li>
+    <!-- aoba.fortress.industrial sans daniangione.ultimatepatcher.concrete -->
+    <li IfModActive="aoba.fortress.industrial" IfModNotActive="daniangione.ultimatepatcher.concrete">T/0de815</li>
     <!-- commun aoba.fortress.industrial + aoba.fortress.industrial.concrete + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch">T/1080c7</li>
     <!-- xmb.ancientthreat.mo sans cruesoe.progressionlessattire + ferny.progressionattire -->
@@ -151,6 +153,8 @@
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.factory.patch" IfModNotActive="daniangione.ultimatepatcher.concrete">T/dd2d68</li>
     <!-- xmb.ancientthreat.mo avec cruesoe.progressionlessattire -->
     <li IfModActive="xmb.ancientthreat.mo" IfModActiveAll="cruesoe.progressionlessattire">T/e4e13c</li>
+    <!-- oskarpotocki.vfe.classical avec aoba.fortress.industrial -->
+    <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="aoba.fortress.industrial" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/f197fc</li>
     <!-- aoba.fortress.industrial.concrete.teddy.extension.patch sans aoba.fortress.industrial -->
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.extension.patch" IfModNotActive="aoba.fortress.industrial">T/fafab1</li>
     <!-- aoba.fortress.industrial.concrete sans aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch + daniangione.ultimatepatcher.concrete -->

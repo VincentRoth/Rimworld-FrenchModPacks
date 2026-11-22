@@ -7,10 +7,10 @@
   <!-- EN: make Concrete from chunk -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <FT_Make_ConcreteByChunk.label>fabriquer du béton à partir de blocs</FT_Make_ConcreteByChunk.label>
+  <FT_Make_ConcreteByChunk.label>fabriquer du béton avec des gravats</FT_Make_ConcreteByChunk.label>
   <!-- EN: crush chunks and made into Concrete. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <FT_Make_ConcreteByChunk.description>Broie des blocs de pierre pour en faire du béton.</FT_Make_ConcreteByChunk.description>
+  <FT_Make_ConcreteByChunk.description>Réduire des gravats en poudre pour en faire du béton.</FT_Make_ConcreteByChunk.description>
   <!-- EN: making Concrete from material -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <FT_Make_ConcreteByBlock.jobString>Fabrique du béton à partir de matériau.</FT_Make_ConcreteByBlock.jobString>
@@ -20,4 +20,4 @@
   <FT_Make_ConcreteByBlock.label>fabriquer du béton</FT_Make_ConcreteByBlock.label>
   <!-- EN: crush blocks and made into concrete. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <FT_Make_ConcreteByBlock.description>Broie des blocs pour en faire du béton.</FT_Make_ConcreteByBlock.description></LanguageData>
+  <FT_Make_ConcreteByBlock.description>Réduire des blocs en poudre pour en faire du béton.</FT_Make_ConcreteByBlock.description></LanguageData>
