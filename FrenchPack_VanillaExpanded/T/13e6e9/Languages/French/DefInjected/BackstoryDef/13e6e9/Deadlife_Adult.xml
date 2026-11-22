@@ -21,6 +21,26 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VQE_Necroengineer3.titleShortFemale>ingénieur</VQE_Necroengineer3.titleShortFemale>
 
+  <!-- EN: commander -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <VQE_PreservedCommander4.titleShort>commandant</VQE_PreservedCommander4.titleShort>
+
+  <!-- EN: commander -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <VQE_PreservedCommander4.titleShortFemale>commandant</VQE_PreservedCommander4.titleShortFemale>
+
+  <!-- EN: null -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : falconne.bwm) : à relire -->
+  <VQE_NullInfantry7.titleShort>aucun</VQE_NullInfantry7.titleShort>
+
+  <!-- EN: null -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : falconne.bwm) : à relire -->
+  <VQE_NullInfantry7.titleShortFemale>aucun</VQE_NullInfantry7.titleShortFemale>
+
   <!-- EN: guard -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
@@ -40,5 +60,15 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <VQE_DockGunner19.titleShortFemale>tireur</VQE_DockGunner19.titleShortFemale>
+
+  <!-- EN: scribe -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
+  <VQE_DoctrineScribe27.titleShort>scribe</VQE_DoctrineScribe27.titleShort>
+
+  <!-- EN: scribe -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
+  <VQE_DoctrineScribe27.titleShortFemale>scribe</VQE_DoctrineScribe27.titleShortFemale>
 
 </LanguageData>

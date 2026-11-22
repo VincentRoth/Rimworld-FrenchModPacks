@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_AstrofireLauncher.comps.CompRefuelable.fuelLabel>astrocarburant</VGE_AstrofireLauncher.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_AstrofireLauncher.comps.CompRefuelable.fuelGizmoLabel>astrocarburant</VGE_AstrofireLauncher.comps.CompRefuelable.fuelGizmoLabel>
+
   <!-- EN: Missing rockets -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->

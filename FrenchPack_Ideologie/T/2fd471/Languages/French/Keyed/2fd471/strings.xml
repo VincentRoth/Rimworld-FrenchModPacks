@@ -1,11 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Enabled -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
+  <SelfDyeingEnabled>Activé</SelfDyeingEnabled>
+
   <!-- EN: Custom -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CommandSelfDyeingPatternColorCustomLabel>Personnalisée</CommandSelfDyeingPatternColorCustomLabel>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <SelfDyeingListItemLabel>{0} : {1}</SelfDyeingListItemLabel>
 
   <!-- EN: Always -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->

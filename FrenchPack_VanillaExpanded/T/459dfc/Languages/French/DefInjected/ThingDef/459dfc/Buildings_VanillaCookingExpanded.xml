@@ -7,4 +7,16 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEPD_Wheat.label>blé</VFEPD_Wheat.label>
 
+  <!-- EN: deep fryer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesskitchen) : à relire -->
+  <VFEPD_DeepFrier.label>friteuse</VFEPD_DeepFrier.label>
+
+  <!-- EN: canning machine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesskitchen) : à relire -->
+  <VFEPD_CanningMachine.label>machine à conserves</VFEPD_CanningMachine.label>
+
 </LanguageData>

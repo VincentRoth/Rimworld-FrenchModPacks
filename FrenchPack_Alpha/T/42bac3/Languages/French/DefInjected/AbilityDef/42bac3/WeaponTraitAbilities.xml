@@ -6,4 +6,10 @@
   <!-- Limite: ~22 car. (EN: 12) max=22 -->
   <AArmoury_LaunchFlare.label>lancer une fusée</AArmoury_LaunchFlare.label>
 
+  <!-- EN: firefoam launcher -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <AArmoury_FirefoamLauncher.label>lanceur de mousse ignifuge</AArmoury_FirefoamLauncher.label>
+
 </LanguageData>

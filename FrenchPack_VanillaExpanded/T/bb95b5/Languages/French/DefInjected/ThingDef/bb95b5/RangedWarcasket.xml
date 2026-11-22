@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: warcasket autorifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEP_WarcasketGun_Autorifle.label>fusil automatique de sarcophage de guerre</VFEP_WarcasketGun_Autorifle.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -10,6 +16,18 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_Autorifle.tools.barrel.label>canon</VFEP_WarcasketGun_Autorifle.tools.barrel.label>
+
+  <!-- EN: warcasket autorifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEP_WarcasketGun_Autorifle.verbs.Verb_Shoot.label>fusil automatique de sarcophage de guerre</VFEP_WarcasketGun_Autorifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: warcasket uranium slug rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_UraniumSlugRifle.label>fusil à balles d'uranium de sarcophage de guerre</VFEP_WarcasketGun_UraniumSlugRifle.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -21,6 +39,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_UraniumSlugRifle.tools.barrel.label>canon</VFEP_WarcasketGun_UraniumSlugRifle.tools.barrel.label>
 
+  <!-- EN: warcasket uranium slug rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_UraniumSlugRifle.verbs.Verb_Shoot.label>fusil à balles d'uranium de sarcophage de guerre</VFEP_WarcasketGun_UraniumSlugRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: warcasket slugthrower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_Slugthrower.label>lance-balles de sarcophage de guerre</VFEP_WarcasketGun_Slugthrower.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -30,6 +60,18 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_Slugthrower.tools.barrel.label>canon</VFEP_WarcasketGun_Slugthrower.tools.barrel.label>
+
+  <!-- EN: warcasket slugthrower -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_Slugthrower.verbs.Verb_Shoot.label>lance-balles de sarcophage de guerre</VFEP_WarcasketGun_Slugthrower.verbs.Verb_Shoot.label>
+
+  <!-- EN: warcasket minigun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_Minigun.label>minigun de sarcophage de guerre</VFEP_WarcasketGun_Minigun.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -41,6 +83,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_Minigun.tools.barrel.label>canon</VFEP_WarcasketGun_Minigun.tools.barrel.label>
 
+  <!-- EN: warcasket minigun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_Minigun.verbs.Verb_Shoot.label>minigun de sarcophage de guerre</VFEP_WarcasketGun_Minigun.verbs.Verb_Shoot.label>
+
+  <!-- EN: warcasket grenade launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_GrenadeLauncher.label>lance-grenades de sarcophage de guerre</VFEP_WarcasketGun_GrenadeLauncher.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -50,6 +104,18 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_GrenadeLauncher.tools.barrel.label>canon</VFEP_WarcasketGun_GrenadeLauncher.tools.barrel.label>
+
+  <!-- EN: warcasket grenade launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_GrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades de sarcophage de guerre</VFEP_WarcasketGun_GrenadeLauncher.verbs.Verb_Shoot.label>
+
+  <!-- EN: warcasket heavy flamer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_HeavyFlamer.label>lance-flammes lourd de sarcophage de guerre</VFEP_WarcasketGun_HeavyFlamer.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -61,6 +127,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_HeavyFlamer.tools.barrel.label>canon</VFEP_WarcasketGun_HeavyFlamer.tools.barrel.label>
 
+  <!-- EN: warcasket heavy flamer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_HeavyFlamer.verbs.Verb_Shoot.label>lance-flammes lourd de sarcophage de guerre</VFEP_WarcasketGun_HeavyFlamer.verbs.Verb_Shoot.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -71,6 +143,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_ChargeLance.tools.barrel.label>canon</VFEP_WarcasketGun_ChargeLance.tools.barrel.label>
 
+  <!-- EN: warcasket handheld cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_HandheldCannon.label>canon portatif de sarcophage de guerre</VFEP_WarcasketGun_HandheldCannon.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -80,6 +158,12 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEP_WarcasketGun_HandheldCannon.tools.barrel.label>canon</VFEP_WarcasketGun_HandheldCannon.tools.barrel.label>
+
+  <!-- EN: warcasket handheld cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEP_WarcasketGun_HandheldCannon.verbs.Verb_Shoot.label>canon portatif de sarcophage de guerre</VFEP_WarcasketGun_HandheldCannon.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

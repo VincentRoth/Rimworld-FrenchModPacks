@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pickaxe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEPD_PickAxe.label>pioche</VFEPD_PickAxe.label>
+
+  <!-- EN: shovel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEPD_Shovel.label>pelle</VFEPD_Shovel.label>
+
+</LanguageData>

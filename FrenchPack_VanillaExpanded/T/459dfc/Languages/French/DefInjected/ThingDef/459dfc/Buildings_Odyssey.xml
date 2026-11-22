@@ -1,11 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: grav field extender -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_GravFieldExtender_Prop.label>extenseur de champ grav</VFEPD_GravFieldExtender_Prop.label>
+
+  <!-- EN: gravcore power cell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_GravcorePowerCell_Prop.label>cellule d'énergie gravcore</VFEPD_GravcorePowerCell_Prop.label>
+
+  <!-- EN: grav anchor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_GravAnchor_Prop.label>ancre grav</VFEPD_GravAnchor_Prop.label>
+
   <!-- EN: ancient stockpile entrance -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
   <VFEPD_AncientHatch.label>entrée de dépôt ancien</VFEPD_AncientHatch.label>
+
+  <!-- EN: orbital scanner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_OrbitalScanner.label>scanner orbital</VFEPD_OrbitalScanner.label>
 
   <!-- EN: archean tree -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

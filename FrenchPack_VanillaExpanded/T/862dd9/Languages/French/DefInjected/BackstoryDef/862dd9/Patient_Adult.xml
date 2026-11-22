@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <VQE_EnhancedSoldier5.titleShort>soldat</VQE_EnhancedSoldier5.titleShort>
+
+  <!-- EN: soldier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
+  <VQE_EnhancedSoldier5.titleShortFemale>soldat</VQE_EnhancedSoldier5.titleShortFemale>
+
   <!-- EN: obedient -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VQE_ObedienceTrial18.titleShort>obéissant</VQE_ObedienceTrial18.titleShort>

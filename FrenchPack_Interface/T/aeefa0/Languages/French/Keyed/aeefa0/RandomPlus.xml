@@ -25,9 +25,20 @@
   <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
   <RandomPlus.FilterButton>Filtre</RandomPlus.FilterButton>
 
+  <!-- EN: Add -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
+  <RandomPlus.PanelTraits.AddDialog.AddButton>Ajouter</RandomPlus.PanelTraits.AddDialog.AddButton>
+
   <!-- EN: Normal -->
   <!-- Contexte: Option / entrée de menu -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <RandomPlus.PanelOthers.RerollAlgorithmOptionValues.Normal>Normal</RandomPlus.PanelOthers.RerollAlgorithmOptionValues.Normal>
+
+  <!-- EN: Close -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <RandomPlus.Dialog.Close>Fermer</RandomPlus.Dialog.Close>
 
 </LanguageData>

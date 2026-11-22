@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: crossbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Bow_Crossbow.label>arbalète</VWE_Bow_Crossbow.label>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -10,6 +16,12 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <VWE_Bow_Crossbow.tools.poke.label>estoc</VWE_Bow_Crossbow.tools.poke.label>
+
+  <!-- EN: crossbow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Bow_Crossbow.verbs.Verb_Shoot.label>arbalète</VWE_Bow_Crossbow.verbs.Verb_Shoot.label>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -21,9 +33,21 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <VWE_Throwing_Knives.tools.blade.label>lame</VWE_Throwing_Knives.tools.blade.label>
 
+  <!-- EN: longbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Bow_Long.label>arc long</VWE_Bow_Long.label>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <VWE_Bow_Long.tools.limb.label>branche</VWE_Bow_Long.tools.limb.label>
+
+  <!-- EN: longbow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Bow_Long.verbs.Verb_Shoot.label>arc long</VWE_Bow_Long.verbs.Verb_Shoot.label>
 
 </LanguageData>

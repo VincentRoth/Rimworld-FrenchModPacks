@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: animal skin hardener -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalSkinHardener.label>durcisseur de peau (animal)</AI_AnimalSkinHardener.label>
+
+  <!-- EN: animal venom fangs -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalVenomFangs.label>crocs à venin (animal)</AI_AnimalVenomFangs.label>
+
+</LanguageData>

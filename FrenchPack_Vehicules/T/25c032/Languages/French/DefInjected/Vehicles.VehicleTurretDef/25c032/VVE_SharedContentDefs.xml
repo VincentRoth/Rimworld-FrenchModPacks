@@ -36,6 +36,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <TGBM_ExposedRecoillessRifle.fireModes.0.label>Coup par coup</TGBM_ExposedRecoillessRifle.fireModes.0.label>
 
+  <!-- EN: minigun -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <TGBM_ExposedMinigun.label>minigun</TGBM_ExposedMinigun.label>
+
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -60,6 +66,12 @@
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <TGBM_WindowHMG.fireModes.1.label>Rafale</TGBM_WindowHMG.fireModes.1.label>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <TGBM_WindowMinigun.label>minigun</TGBM_WindowMinigun.label>
 
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
@@ -95,6 +107,12 @@
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <TGBM_VVEPintleMMG.fireModes.1.label>Rafale</TGBM_VVEPintleMMG.fireModes.1.label>
+
+  <!-- EN: military turret -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <TGBM_GoliathPDCopy.label>tourelle militaire</TGBM_GoliathPDCopy.label>
 
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->

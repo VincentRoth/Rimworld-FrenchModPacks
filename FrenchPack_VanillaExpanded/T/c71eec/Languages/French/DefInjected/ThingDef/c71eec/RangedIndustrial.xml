@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: makeshift pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_MakeshiftPistol.label>pistolet de fortune</VWE_Gun_MakeshiftPistol.label>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -12,6 +18,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_MakeshiftPistol.tools.barrel.label>canon</VWE_Gun_MakeshiftPistol.tools.barrel.label>
+
+  <!-- EN: makeshift pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_MakeshiftPistol.verbs.Verb_MakeshiftShoot.label>pistolet de fortune</VWE_Gun_MakeshiftPistol.verbs.Verb_MakeshiftShoot.label>
+
+  <!-- EN: makeshift SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_MakeshiftSMG.label>pistolet-mitrailleur de fortune</VWE_Gun_MakeshiftSMG.label>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -25,6 +43,18 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_MakeshiftSMG.tools.barrel.label>canon</VWE_Gun_MakeshiftSMG.tools.barrel.label>
 
+  <!-- EN: makeshift SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_MakeshiftSMG.verbs.Verb_MakeshiftShoot.label>pistolet-mitrailleur de fortune</VWE_Gun_MakeshiftSMG.verbs.Verb_MakeshiftShoot.label>
+
+  <!-- EN: makeshift rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_MakeshiftRifle.label>fusil de fortune</VWE_Gun_MakeshiftRifle.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -36,6 +66,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_MakeshiftRifle.tools.barrel.label>canon</VWE_Gun_MakeshiftRifle.tools.barrel.label>
+
+  <!-- EN: makeshift rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_MakeshiftRifle.verbs.Verb_MakeshiftShoot.label>fusil de fortune</VWE_Gun_MakeshiftRifle.verbs.Verb_MakeshiftShoot.label>
+
+  <!-- EN: makeshift shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_MakeshiftShotgun.label>fusil de chasse de fortune</VWE_Gun_MakeshiftShotgun.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -49,6 +91,18 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_MakeshiftShotgun.tools.barrel.label>canon</VWE_Gun_MakeshiftShotgun.tools.barrel.label>
 
+  <!-- EN: makeshift shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_MakeshiftShotgun.verbs.Verb_MakeshiftShoot.label>fusil de chasse de fortune</VWE_Gun_MakeshiftShotgun.verbs.Verb_MakeshiftShoot.label>
+
+  <!-- EN: makeshift LMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_MakeshiftLMG.label>mitrailleuse de fortune</VWE_Gun_MakeshiftLMG.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -60,5 +114,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_MakeshiftLMG.tools.barrel.label>canon</VWE_Gun_MakeshiftLMG.tools.barrel.label>
+
+  <!-- EN: makeshift LMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_MakeshiftLMG.verbs.Verb_MakeshiftShoot.label>mitrailleuse de fortune</VWE_Gun_MakeshiftLMG.verbs.Verb_MakeshiftShoot.label>
 
 </LanguageData>

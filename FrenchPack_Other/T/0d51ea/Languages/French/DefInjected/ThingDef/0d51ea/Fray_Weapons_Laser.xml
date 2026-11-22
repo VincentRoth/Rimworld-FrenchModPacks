@@ -10,6 +10,12 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <dvd_NovaHailRifle.tools.stock.label>crosse</dvd_NovaHailRifle.tools.stock.label>
 
+  <!-- EN: frame -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <dvd_NovaHailRifle.tools.frame.label>structure</dvd_NovaHailRifle.tools.frame.label>
+
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <dvd_NovaSquallPistol.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</dvd_NovaSquallPistol.comps.CompEquippableAbilityReloadable.cooldownGerund>

@@ -9,6 +9,16 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_GaussRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_GaussRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: gauss rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil gauss</VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: fusil -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_GaussRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -27,6 +37,26 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_GaussMagnum_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_GaussMagnum_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: gauss revolver -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.0>revolver gauss</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: revolver -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.1>revolver</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: iron -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.3>fer</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: hammer -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.4>marteau</VWE_Gun_GaussMagnum_Unique.comps.CompUniqueWeapon.namerLabels.4>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -44,6 +74,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_GaussLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_GaussLance_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: gauss lance -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.0>lance gauss</VWE_Gun_GaussLance_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

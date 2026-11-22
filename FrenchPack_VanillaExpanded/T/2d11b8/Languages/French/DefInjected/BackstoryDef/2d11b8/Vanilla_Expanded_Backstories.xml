@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Beauty -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VBE_GeneModdedBeauty.titleShort>Beauté</VBE_GeneModdedBeauty.titleShort>
+
+  <!-- EN: Beauty -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VBE_GeneModdedBeauty.titleShortFemale>Beauté</VBE_GeneModdedBeauty.titleShortFemale>
+
   <!-- EN: Mechanic -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
@@ -20,6 +30,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VBE_WalkerEngineer.titleShortFemale>Ingénieur</VBE_WalkerEngineer.titleShortFemale>
+
+  <!-- EN: Bombardier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_AtomicBombardier.titleShort>bombardier</VBE_AtomicBombardier.titleShort>
+
+  <!-- EN: Bombardier -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_AtomicBombardier.titleShortFemale>bombardier</VBE_AtomicBombardier.titleShortFemale>
 
   <!-- EN: Colonist -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -50,6 +70,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VBE_ResearchScientist.titleShortFemale>Chercheur</VBE_ResearchScientist.titleShortFemale>
+
+  <!-- EN: Student -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <VBE_UrbworldWarStudent.titleShort>Élève</VBE_UrbworldWarStudent.titleShort>
+
+  <!-- EN: Student -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <VBE_UrbworldWarStudent.titleShortFemale>Élève</VBE_UrbworldWarStudent.titleShortFemale>
 
   <!-- EN: Researcher -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -121,6 +151,26 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VBE_AnimatronicMechanic.titleShortFemale>Mécanicien</VBE_AnimatronicMechanic.titleShortFemale>
 
+  <!-- EN: Hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_BountyHunter.titleShort>chasseur</VBE_BountyHunter.titleShort>
+
+  <!-- EN: Hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_BountyHunter.titleShortFemale>chasseur</VBE_BountyHunter.titleShortFemale>
+
+  <!-- EN: Paramedic -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_TraineeCombatMedic.titleShort>médiktoïde</VBE_TraineeCombatMedic.titleShort>
+
+  <!-- EN: Paramedic -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_TraineeCombatMedic.titleShortFemale>médiktoïde</VBE_TraineeCombatMedic.titleShortFemale>
+
   <!-- EN: Captain -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
@@ -130,5 +180,25 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VBE_PrivateerCaptain.titleShortFemale>Capitaine</VBE_PrivateerCaptain.titleShortFemale>
+
+  <!-- EN: Optio -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_CenturionsDeputy.titleShort>optio</VBE_CenturionsDeputy.titleShort>
+
+  <!-- EN: Optio -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_CenturionsDeputy.titleShortFemale>optio</VBE_CenturionsDeputy.titleShortFemale>
+
+  <!-- EN: Hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_AndroidHunter.titleShort>chasseur</VBE_AndroidHunter.titleShort>
+
+  <!-- EN: Hunter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
+  <VBE_AndroidHunter.titleShortFemale>chasseur</VBE_AndroidHunter.titleShortFemale>
 
 </LanguageData>

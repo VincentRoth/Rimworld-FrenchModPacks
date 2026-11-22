@@ -7,4 +7,10 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <USH_ExecDataCase.comps.CompUsableImplant.useLabel>Implanter {0_label}</USH_ExecDataCase.comps.CompUsableImplant.useLabel>
 
+  <!-- EN: exec data case -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
+  <USH_ExecDataCase.label>boîtier de données exec</USH_ExecDataCase.label>
+
 </LanguageData>

@@ -1,9 +1,67 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: freezing -->
+  <!-- Auto (mémoire de traduction, autre mod : echotidefish.cryptobionicsforked) : à relire -->
+  <AArmoury_Cryo.traitAdjectives.2>congélation</AArmoury_Cryo.traitAdjectives.2>
+
+  <!-- EN: incendiary launcher -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <AArmoury_IncendiaryLauncher.label>lanceur incendiaire</AArmoury_IncendiaryLauncher.label>
+
+  <!-- EN: EMP -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <AArmoury_EMPLauncher.traitAdjectives.0>IEM</AArmoury_EMPLauncher.traitAdjectives.0>
+
+  <!-- EN: toxbomb launcher -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <AArmoury_ToxLauncherMain.label>lanceur de bombes tox</AArmoury_ToxLauncherMain.label>
+
+  <!-- EN: toxic -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <AArmoury_ToxLauncherMain.traitAdjectives.0>toxique</AArmoury_ToxLauncherMain.traitAdjectives.0>
+
+  <!-- EN: flamethrower -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <AArmoury_Flamethrower.label>lance-flammes</AArmoury_Flamethrower.label>
+
+  <!-- EN: flamethrower -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <AArmoury_Flamethrower.traitAdjectives.0>lance-flammes</AArmoury_Flamethrower.traitAdjectives.0>
+
+  <!-- EN: fiery -->
+  <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
+  <AArmoury_Flamethrower.traitAdjectives.1>ardent</AArmoury_Flamethrower.traitAdjectives.1>
+
+  <!-- EN: random -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.tradershipsmorevariety) : à relire -->
+  <AArmoury_RandomProjectiles.traitAdjectives.1>aléatoire</AArmoury_RandomProjectiles.traitAdjectives.1>
+
+  <!-- EN: electric -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <AArmoury_Tesla.traitAdjectives.1>électrique</AArmoury_Tesla.traitAdjectives.1>
+
+  <!-- EN: electric -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <AArmoury_Electric.traitAdjectives.0>électrique</AArmoury_Electric.traitAdjectives.0>
+
   <!-- EN: psychic -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <AArmoury_Psychic.label>psychique</AArmoury_Psychic.label>
+
+  <!-- EN: psychic -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AArmoury_Psychic.traitAdjectives.0>psychique</AArmoury_Psychic.traitAdjectives.0>
+
+  <!-- EN: repairing -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <AArmoury_RepairGun.traitAdjectives.0>répare</AArmoury_RepairGun.traitAdjectives.0>
 
 </LanguageData>

@@ -1,0 +1,172 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: royal jelly wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_RoyalJellyWall.label>mur de gelée royale</VFEI2_RoyalJellyWall.label>
+
+  <!-- EN: large glow pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_LargeGlowPod.label>grande cosse lumineuse</VFEI2_LargeGlowPod.label>
+
+  <!-- EN: glow pod formation -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_GlowPodFormation.label>formation de cosses lumineuses</VFEI2_GlowPodFormation.label>
+
+  <!-- EN: glow pod spire -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_GlowPodSpire.label>flèche de cosses lumineuses</VFEI2_GlowPodSpire.label>
+
+  <!-- EN: staticpod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_StaticPod.label>cosse statique</VFEI2_StaticPod.label>
+
+  <!-- EN: tendril farm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_TendrilFarm.label>ferme à vrilles</VFEI2_TendrilFarm.label>
+
+  <!-- EN: creeper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Creeper.label>glande à mucus</VFEI2_Creeper.label>
+
+  <!-- EN: jelly farm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_JellyFarm.label>ferme à gelée</VFEI2_JellyFarm.label>
+
+  <!-- EN: kemian hive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_KemianHive.label>ruche kemian</VFEI2_KemianHive.label>
+
+  <!-- EN: chelis hive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshives) : à relire -->
+  <VFEI2_ChelisHive.label>ruche chelis</VFEI2_ChelisHive.label>
+
+  <!-- EN: xanides hive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_XanidesHive.label>ruche xanides</VFEI2_XanidesHive.label>
+
+  <!-- EN: nuchadus hive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_NuchadusHive.label>ruche nuchadus</VFEI2_NuchadusHive.label>
+
+  <!-- EN: heat pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_HeatPod.label>cosse chauffante</VFEI2_HeatPod.label>
+
+  <!-- EN: deep heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_DeepHeater.label>chauffage profond</VFEI2_DeepHeater.label>
+
+  <!-- EN: jelly morpher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_JellyMorpher.label>transformeur de gelée</VFEI2_JellyMorpher.label>
+
+  <!-- EN: petroglypher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Petroglypher.label>pétroglypheur</VFEI2_Petroglypher.label>
+
+  <!-- EN: hivenode -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Hivenode.label>nœud de ruche</VFEI2_Hivenode.label>
+
+  <!-- EN: vilelobber -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Vilelobber.label>lance-bile</VFEI2_Vilelobber.label>
+
+  <!-- EN: vilelobber -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Vilelobber_Gun.label>lance-bile</VFEI2_Vilelobber_Gun.label>
+
+  <!-- EN: vilelobber -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Vilelobber_Gun.verbs.Verb_Shoot.label>lance-bile</VFEI2_Vilelobber_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: thornworm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Thornworm.label>ver à épines</VFEI2_Thornworm.label>
+
+  <!-- EN: thornworm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Thornworm_Gun.label>ver à épines</VFEI2_Thornworm_Gun.label>
+
+  <!-- EN: thornworm -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Thornworm_Gun.verbs.Verb_MakeshiftShoot.label>ver à épines</VFEI2_Thornworm_Gun.verbs.Verb_MakeshiftShoot.label>
+
+  <!-- EN: thornspitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Thornspitter.label>cracheur d'épines</VFEI2_Thornspitter.label>
+
+  <!-- EN: thornspitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Thornspitter_Gun.label>cracheur d'épines</VFEI2_Thornspitter_Gun.label>
+
+  <!-- EN: thornspitter -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Thornspitter_Gun.verbs.Verb_Shoot.label>cracheur d'épines</VFEI2_Thornspitter_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: jellyspreader -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_Jellyspreader.label>diffuseur de gelée</VFEI2_Jellyspreader.label>
+
+  <!-- EN: royal jellyspreader -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_RoyalJellyspreader.label>diffuseur de gelée royale</VFEI2_RoyalJellyspreader.label>
+
+</LanguageData>

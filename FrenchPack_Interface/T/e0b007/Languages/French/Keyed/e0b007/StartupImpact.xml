@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LoadingProgress.StartupImpact.History.ClearBaseline>Effacer</LoadingProgress.StartupImpact.History.ClearBaseline>
+
   <!-- EN: Load -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LoadingProgress.StartupImpact.History.Load>Charger</LoadingProgress.StartupImpact.History.Load>
@@ -12,6 +16,10 @@
   <!-- EN: none -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <LoadingProgress.StartupImpact.History.NoLoadTime>aucun</LoadingProgress.StartupImpact.History.NoLoadTime>
+
+  <!-- EN: Change -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <LoadingProgress.StartupImpact.Compare.Change>Modifier</LoadingProgress.StartupImpact.Compare.Change>
 
   <!-- EN: unknown -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->

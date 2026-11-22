@@ -6,10 +6,27 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <RTMI_MobileSuit.comps.Comp_VerbGiver.verbProps.0.label>saut</RTMI_MobileSuit.comps.Comp_VerbGiver.verbProps.0.label>
 
+  <!-- EN: smoke launcher -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
+  <RTMI_MobileSuit.comps.Comp_VerbGiver.verbProps.2.label>lanceur de fumigène</RTMI_MobileSuit.comps.Comp_VerbGiver.verbProps.2.label>
+
+  <!-- EN: smoke launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
+  <RTMI_MobileSuit.verbs.smoke_launcher.label>lanceur de fumigène</RTMI_MobileSuit.verbs.smoke_launcher.label>
+
   <!-- EN: jump -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <RTMI_MobileSuit.verbs.jump.label>saut</RTMI_MobileSuit.verbs.jump.label>
+
+  <!-- EN: smoke launcher shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
+  <RTMI_Bullet_SmokeLauncher.label>obus de lance-fumigène</RTMI_Bullet_SmokeLauncher.label>
 
 </LanguageData>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: laser pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWEL_Gun_LaserPistol.label>pistolet laser</VWEL_Gun_LaserPistol.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_LaserPistol.verbs.Standard.label>Standard</VWEL_Gun_LaserPistol.verbs.Standard.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -12,6 +24,18 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserPistol.tools.grip.label>poignée</VWEL_Gun_LaserPistol.tools.grip.label>
+
+  <!-- EN: laser SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_LaserSMG.label>pistolet-mitrailleur laser</VWEL_Gun_LaserSMG.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_LaserSMG.verbs.Standard.label>Standard</VWEL_Gun_LaserSMG.verbs.Standard.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -25,6 +49,18 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserSMG.tools.grip.label>poignée</VWEL_Gun_LaserSMG.tools.grip.label>
 
+  <!-- EN: laser rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_LaserRifle.label>fusil laser</VWEL_Gun_LaserRifle.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_LaserRifle.verbs.Standard.label>Standard</VWEL_Gun_LaserRifle.verbs.Standard.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -36,6 +72,18 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserRifle.tools.grip.label>poignée</VWEL_Gun_LaserRifle.tools.grip.label>
+
+  <!-- EN: laser shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_LaserShotgun.label>fusil à pompe laser</VWEL_Gun_LaserShotgun.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_LaserShotgun.verbs.Standard.label>Standard</VWEL_Gun_LaserShotgun.verbs.Standard.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -49,6 +97,18 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserShotgun.tools.grip.label>poignée</VWEL_Gun_LaserShotgun.tools.grip.label>
 
+  <!-- EN: laser sniper rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_LaserSniperRifle.label>fusil de précision laser</VWEL_Gun_LaserSniperRifle.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_LaserSniperRifle.verbs.Standard.label>Standard</VWEL_Gun_LaserSniperRifle.verbs.Standard.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -60,6 +120,18 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserSniperRifle.tools.grip.label>poignée</VWEL_Gun_LaserSniperRifle.tools.grip.label>
+
+  <!-- EN: laser minigun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_LaserMinigun.label>minigun laser</VWEL_Gun_LaserMinigun.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_LaserMinigun.verbs.Standard.label>Standard</VWEL_Gun_LaserMinigun.verbs.Standard.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -73,6 +145,18 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserMinigun.tools.grip.label>poignée</VWEL_Gun_LaserMinigun.tools.grip.label>
 
+  <!-- EN: tesla gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_TeslaGun.label>fusil Tesla</VWEL_Gun_TeslaGun.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_TeslaGun.verbs.Standard.label>Standard</VWEL_Gun_TeslaGun.verbs.Standard.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -84,6 +168,18 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_TeslaGun.tools.grip.label>poignée</VWEL_Gun_TeslaGun.tools.grip.label>
+
+  <!-- EN: salvaged laser pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWEL_Gun_SalvagedLaserPistol.label>pistolet laser de récupération</VWEL_Gun_SalvagedLaserPistol.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_SalvagedLaserPistol.verbs.Standard.label>Standard</VWEL_Gun_SalvagedLaserPistol.verbs.Standard.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -97,6 +193,18 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_SalvagedLaserPistol.tools.grip.label>poignée</VWEL_Gun_SalvagedLaserPistol.tools.grip.label>
 
+  <!-- EN: salvaged laser rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_SalvagedLaserRifle.label>fusil laser de récupération</VWEL_Gun_SalvagedLaserRifle.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_SalvagedLaserRifle.verbs.Standard.label>Standard</VWEL_Gun_SalvagedLaserRifle.verbs.Standard.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -109,6 +217,18 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_SalvagedLaserRifle.tools.grip.label>poignée</VWEL_Gun_SalvagedLaserRifle.tools.grip.label>
 
+  <!-- EN: salvaged laser shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_SalvagedLaserShotgun.label>fusil à pompe laser de récupération</VWEL_Gun_SalvagedLaserShotgun.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_SalvagedLaserShotgun.verbs.Standard.label>Standard</VWEL_Gun_SalvagedLaserShotgun.verbs.Standard.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -120,6 +240,18 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_SalvagedLaserShotgun.tools.grip.label>poignée</VWEL_Gun_SalvagedLaserShotgun.tools.grip.label>
+
+  <!-- EN: salvaged laser sniper rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEL_Gun_SalvagedLaserSniperRifle.label>fusil de précision laser de récupération</VWEL_Gun_SalvagedLaserSniperRifle.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VWEL_Gun_SalvagedLaserSniperRifle.verbs.Standard.label>Standard</VWEL_Gun_SalvagedLaserSniperRifle.verbs.Standard.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

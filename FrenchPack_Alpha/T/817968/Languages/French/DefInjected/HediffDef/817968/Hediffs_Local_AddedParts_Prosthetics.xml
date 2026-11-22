@@ -11,9 +11,21 @@
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <AI_AnimalProstheticArm.comps.HediffComp_VerbGiver.tools.prosthetic_arm.label>prothèse de bras</AI_AnimalProstheticArm.comps.HediffComp_VerbGiver.tools.prosthetic_arm.label>
 
+  <!-- EN: animal power claw -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalPowerClaw.label>griffe énergétique (animal)</AI_AnimalPowerClaw.label>
+
   <!-- EN: power claw -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
   <AI_AnimalPowerClaw.comps.HediffComp_VerbGiver.tools.power_claw.label>griffe motorisée</AI_AnimalPowerClaw.comps.HediffComp_VerbGiver.tools.power_claw.label>
+
+  <!-- EN: animal painstopper -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalPainstopper.label>implant analgésique (animal)</AI_AnimalPainstopper.label>
 
 </LanguageData>

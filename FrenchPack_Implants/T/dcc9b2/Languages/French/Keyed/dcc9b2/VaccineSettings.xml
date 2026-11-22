@@ -1,8 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Medium -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <MEV_EpidemiologyMedium>Moyenne</MEV_EpidemiologyMedium>
+
   <!-- EN: Custom -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <MEV_EpidemiologyCustom>Personnalisée</MEV_EpidemiologyCustom>
+
+  <!-- EN: Status: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <MEV_EpidemiologyStatus>État : {0}</MEV_EpidemiologyStatus>
 
 </LanguageData>

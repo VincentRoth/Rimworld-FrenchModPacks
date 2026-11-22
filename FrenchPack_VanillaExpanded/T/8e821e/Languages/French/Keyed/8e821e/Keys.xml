@@ -5,6 +5,12 @@
   <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
   <VFEFactory_TabSplitterFilter>Filtre</VFEFactory_TabSplitterFilter>
 
+  <!-- EN: Break link -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.taktikmagier) : à relire -->
+  <VFEFactory_CommandBreakLink>Rompre le lien</VFEFactory_CommandBreakLink>
+
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <VFEFactory_CancelAutofarmer>Annuler</VFEFactory_CancelAutofarmer>

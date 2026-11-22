@@ -1,8 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: inactive -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VGE_OxygenPackInactive>inactive</VGE_OxygenPackInactive>
+
+  <!-- EN: oxygen u³ -->
+  <!-- Auto (mémoire de traduction, autre mod : kilo.lifesuppack) : à relire -->
+  <VGE_OxygenUnits>oxygène u³</VGE_OxygenUnits>
+
   <!-- EN: Reset -->
   <VGE_Reset>Réinitialiser</VGE_Reset>
+
+  <!-- EN: More -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_More>plus</VGE_More>
+
+  <!-- EN: brightness -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VGE_ColorPickerValue>luminosité</VGE_ColorPickerValue>
+
+  <!-- EN: gravjumper -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VGE_Gravjumper>gravisauteur</VGE_Gravjumper>
+
+  <!-- EN: gravship -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VGE_Gravship>vaisseau gravitationnel</VGE_Gravship>
 
   <!-- EN: Fuel -->
   <VGE_GravshipFuelTab>Carburant</VGE_GravshipFuelTab>

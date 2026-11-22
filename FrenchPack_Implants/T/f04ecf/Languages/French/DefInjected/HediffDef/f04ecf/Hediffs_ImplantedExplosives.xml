@@ -102,15 +102,15 @@
   <!-- EN: implanted deadlife bomb -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <LTS_ImplantedDeadlife.label>bombe de vie-morte implantée</LTS_ImplantedDeadlife.label>
+  <LTS_ImplantedDeadlife.label>bombe de résurrection implantée</LTS_ImplantedDeadlife.label>
 
   <!-- EN: an implanted deadlife bomb -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <LTS_ImplantedDeadlife.labelNoun>une bombe de vie-morte implantée</LTS_ImplantedDeadlife.labelNoun>
+  <LTS_ImplantedDeadlife.labelNoun>une bombe de résurrection implantée</LTS_ImplantedDeadlife.labelNoun>
 
   <!-- EN: An implanted deadlife bomb. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LTS_ImplantedDeadlife.description>Une bombe de vie-morte implantée.</LTS_ImplantedDeadlife.description>
+  <LTS_ImplantedDeadlife.description>Une bombe de résurrection implantée.</LTS_ImplantedDeadlife.description>
 
 </LanguageData>

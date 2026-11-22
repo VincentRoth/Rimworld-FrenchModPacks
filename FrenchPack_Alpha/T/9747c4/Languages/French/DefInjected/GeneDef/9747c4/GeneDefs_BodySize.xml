@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: larger -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
+  <AG_LargerBodySize.label>plus grand</AG_LargerBodySize.label>
+
+  <!-- EN: smaller -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
+  <AG_SmallerBodySize.label>plus petit</AG_SmallerBodySize.label>
+
+</LanguageData>

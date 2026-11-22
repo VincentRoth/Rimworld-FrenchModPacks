@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: heavy revolver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_HeavyRevolver.label>revolver lourd</VWEFT_Gun_HeavyRevolver.label>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -12,6 +18,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWEFT_Gun_HeavyRevolver.tools.barrel.label>canon</VWEFT_Gun_HeavyRevolver.tools.barrel.label>
+
+  <!-- EN: heavy revolver -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_HeavyRevolver.verbs.Verb_Shoot.label>revolver lourd</VWEFT_Gun_HeavyRevolver.verbs.Verb_Shoot.label>
+
+  <!-- EN: volcanic pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_VolcanicPistol.label>pistolet volcanic</VWEFT_Gun_VolcanicPistol.label>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -25,6 +43,18 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWEFT_Gun_VolcanicPistol.tools.barrel.label>canon</VWEFT_Gun_VolcanicPistol.tools.barrel.label>
 
+  <!-- EN: volcanic pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_VolcanicPistol.verbs.Verb_Shoot.label>pistolet volcanic</VWEFT_Gun_VolcanicPistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: frontier pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWEFT_Gun_FrontierPistol.label>pistolet de la frontière</VWEFT_Gun_FrontierPistol.label>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -36,6 +66,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWEFT_Gun_FrontierPistol.tools.barrel.label>canon</VWEFT_Gun_FrontierPistol.tools.barrel.label>
+
+  <!-- EN: frontier pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWEFT_Gun_FrontierPistol.verbs.Verb_Shoot.label>pistolet de la frontière</VWEFT_Gun_FrontierPistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: rolling block rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_RollingBlockRifle.label>fusil à bloc tombant</VWEFT_Gun_RollingBlockRifle.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -49,6 +91,18 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWEFT_Gun_RollingBlockRifle.tools.barrel.label>canon</VWEFT_Gun_RollingBlockRifle.tools.barrel.label>
 
+  <!-- EN: rolling block rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_RollingBlockRifle.verbs.Verb_Shoot.label>fusil à bloc tombant</VWEFT_Gun_RollingBlockRifle.verbs.Verb_Shoot.label>
+
+  <!-- EN: repeating shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_RepeatingShotgun.label>fusil de chasse à répétition</VWEFT_Gun_RepeatingShotgun.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -60,5 +114,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWEFT_Gun_RepeatingShotgun.tools.barrel.label>canon</VWEFT_Gun_RepeatingShotgun.tools.barrel.label>
+
+  <!-- EN: repeating shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWEFT_Gun_RepeatingShotgun.verbs.Verb_Shoot.label>fusil de chasse à répétition</VWEFT_Gun_RepeatingShotgun.verbs.Verb_Shoot.label>
 
 </LanguageData>

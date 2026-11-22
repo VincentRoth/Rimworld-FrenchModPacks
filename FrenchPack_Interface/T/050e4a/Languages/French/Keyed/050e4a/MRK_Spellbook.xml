@@ -1,9 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <MRK_SpellBook_SearchPlaceholder>Rechercher</MRK_SpellBook_SearchPlaceholder>
+
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <MRK_SpellBook_Remove>Retirer</MRK_SpellBook_Remove>
+
+  <!-- EN: Add -->
+  <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
+  <MRK_SpellBook_Add>Ajouter</MRK_SpellBook_Add>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <MRK_SpellBook_EditGizmoHint>{0} : {1}</MRK_SpellBook_EditGizmoHint>
 
   <!-- EN: Rename -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -12,6 +27,22 @@
   <!-- EN: Delete -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <MRK_SpellBook_DeleteGroup>Supprimer</MRK_SpellBook_DeleteGroup>
+
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MRK_SpellBook_ReleaseModeClose>Fermer</MRK_SpellBook_ReleaseModeClose>
+
+  <!-- EN: Locked -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <MRK_SpellBook_ReleaseModeLocked>Verrouillés</MRK_SpellBook_ReleaseModeLocked>
+
+  <!-- EN: Animals -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MRK_SpellBook_ObjectAnimals>animaux</MRK_SpellBook_ObjectAnimals>
+
+  <!-- EN: Mechanoids -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MRK_SpellBook_ObjectMechs>mécanoïdes</MRK_SpellBook_ObjectMechs>
 
   <!-- EN: Custom -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->

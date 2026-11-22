@@ -1,9 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: heavy -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.hussar) : à relire -->
+  <VWE_ThumpRetrofit.traitAdjectives.3>lourd</VWE_ThumpRetrofit.traitAdjectives.3>
+
+  <!-- EN: critical -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <VWE_LuckyShots.traitAdjectives.0>critique</VWE_LuckyShots.traitAdjectives.0>
+
+  <!-- EN: scrap -->
+  <!-- Auto (mémoire de traduction, autre mod : hussars.blablabla.cantbearsedtocomeupwithafunnyid) : à relire -->
+  <VWE_MakeshiftTrait.traitAdjectives.3>rixe</VWE_MakeshiftTrait.traitAdjectives.3>
+
   <!-- EN: ancient -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VWE_AncientTrait.label>ancien</VWE_AncientTrait.label>
+
+  <!-- EN: ancient -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <VWE_AncientTrait.traitAdjectives.0>ancien</VWE_AncientTrait.traitAdjectives.0>
+
+  <!-- EN: freezing -->
+  <!-- Auto (mémoire de traduction, autre mod : echotidefish.cryptobionicsforked) : à relire -->
+  <VWE_CryptoRounds.traitAdjectives.2>congélation</VWE_CryptoRounds.traitAdjectives.2>
+
+  <!-- EN: void -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <VWE_VoidInscriptions.traitAdjectives.0>vide</VWE_VoidInscriptions.traitAdjectives.0>
 
 </LanguageData>

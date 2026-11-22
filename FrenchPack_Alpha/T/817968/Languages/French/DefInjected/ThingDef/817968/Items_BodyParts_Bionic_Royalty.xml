@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: animal immunoenhancer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalImmunoenhancer.label>activateur d'immunité (animal)</AI_AnimalImmunoenhancer.label>
+
+  <!-- EN: animal circadian supercharger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalCircadianSupercharger.label>suralimenteur circadien (animal)</AI_AnimalCircadianSupercharger.label>
+
+  <!-- EN: animal healclot synergizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalHealClotSynergizer.label>synergiseur cicatrisant (animal)</AI_AnimalHealClotSynergizer.label>
+
+  <!-- EN: animal dermal armor gland -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalDermalArmorGland.label>glande d'armure dermique (animal)</AI_AnimalDermalArmorGland.label>
+
+  <!-- EN: animal nuclear stomach -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalNuclearStomach.label>estomac nucléaire (animal)</AI_AnimalNuclearStomach.label>
+
+  <!-- EN: animal unstable skip synapsis -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalUnstableSkipSynapsis.label>synapse de saut instable (animal)</AI_AnimalUnstableSkipSynapsis.label>
+
+</LanguageData>

@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Interface</packageId>
   <name>Traductions françaises - interface</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : Some more jobs, Pawn Editor Forked, Loading Progress, Modern Notifications, RimHUD…
+  <description>Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : Some more jobs, Pawn Editor Forked, Loading Progress, Modern Notifications, Research Reinvented…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -68,6 +68,7 @@ Mods couverts :
 * Research Reinvented
 * Resize Architect Info
 * RimHUD
+* Room Quality Colors
 * RPG Style Inventory Revamped
 * RWLayout
 * Save File Compression
@@ -158,6 +159,7 @@ Mods couverts :
     <li>petetimessix.researchreinvented</li>
     <li>nonnonstop.resizearchitectinfo</li>
     <li>jaxe.rimhud</li>
+    <li>crtdgd.roomqualitycolors</li>
     <li>sandy.rpgstyleinventory.avilmask.revamped</li>
     <li>name.krypt.rimworld.rwlayout.alpha2</li>
     <li>amch.savefilecompression</li>

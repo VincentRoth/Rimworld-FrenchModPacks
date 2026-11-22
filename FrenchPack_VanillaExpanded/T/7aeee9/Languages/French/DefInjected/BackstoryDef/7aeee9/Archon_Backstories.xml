@@ -25,6 +25,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VREA_VoidVanguard.titleShortFemale>avant-garde</VREA_VoidVanguard.titleShortFemale>
 
+  <!-- EN: general -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VREA_EclipsedGeneral.titleShort>général</VREA_EclipsedGeneral.titleShort>
+
+  <!-- EN: general -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VREA_EclipsedGeneral.titleShortFemale>général</VREA_EclipsedGeneral.titleShortFemale>
+
   <!-- EN: vanguard -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VREA_AstralVanguard.titleShort>avant-garde</VREA_AstralVanguard.titleShort>
@@ -40,5 +50,15 @@
   <!-- EN: hunter -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VREA_EltexHunter.titleShortFemale>chasseur</VREA_EltexHunter.titleShortFemale>
+
+  <!-- EN: cadet -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VREA_ArchonCadet.titleShort>cadet</VREA_ArchonCadet.titleShort>
+
+  <!-- EN: cadet -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VREA_ArchonCadet.titleShortFemale>cadet</VREA_ArchonCadet.titleShortFemale>
 
 </LanguageData>

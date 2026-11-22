@@ -1,6 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Save Preset -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_SavePresetFromAdvanced>Enregistrer le préréglage</LandingZone_SavePresetFromAdvanced>
+
+  <!-- EN: {0} results -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <LandingZone_ResultCountLabel>{0} résultats</LandingZone_ResultCountLabel>
+
+  <!-- EN: Save Preset -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_SavePresetTitle>Enregistrer le préréglage</LandingZone_SavePresetTitle>
+
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LandingZone_Save>Enregistrer</LandingZone_Save>
@@ -12,6 +29,14 @@
   <!-- EN: None -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LandingZone_None>Aucune</LandingZone_None>
+
+  <!-- EN: Search... -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_SearchPlaceholder>Rechercher...</LandingZone_SearchPlaceholder>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <LandingZone_All>Tout</LandingZone_All>
 
   <!-- EN: None -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -27,18 +52,90 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LandingZone_Delete>Supprimer</LandingZone_Delete>
 
+  <!-- EN: Climate -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_TabClimate>Climat</LandingZone_TabClimate>
+
+  <!-- EN: Resources -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_TabResources>ressources</LandingZone_TabResources>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <LandingZone_ShowAll>Tout</LandingZone_ShowAll>
+
   <!-- EN: none -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <LandingZone_ForageNone>aucun</LandingZone_ForageNone>
+
+  <!-- EN: River -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_River>Rivière</LandingZone_River>
+
+  <!-- EN: Road -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_Road>Route</LandingZone_Road>
+
+  <!-- EN: Pollution -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_Pollution>pollution</LandingZone_Pollution>
+
+  <!-- EN: Elevation -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_Elevation>niveaux</LandingZone_Elevation>
+
+  <!-- EN: Pollution -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_FilterPollution>pollution</LandingZone_FilterPollution>
+
+  <!-- EN: Elevation -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_FilterElevation>niveaux</LandingZone_FilterElevation>
+
+  <!-- EN: Power -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_Preset_power_Name>énergie</LandingZone_Preset_power_Name>
 
   <!-- EN: Anomaly -->
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
   <LandingZone_Preset_anomaly_Name>Anomalie</LandingZone_Preset_anomaly_Name>
 
+  <!-- EN: Pollution -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_Filter_Pollution>pollution</LandingZone_Filter_Pollution>
+
+  <!-- EN: Unknown mod -->
+  <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
+  <LandingZone_StoneSource_Unknown>Mod inconnu</LandingZone_StoneSource_Unknown>
+
+  <!-- EN: Elevation -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_Filter_Elevation>niveaux</LandingZone_Filter_Elevation>
+
+  <!-- EN: Resources -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_Filter_ResourcesGroup>ressources</LandingZone_Filter_ResourcesGroup>
+
+  <!-- EN: Climate -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_Workspace_Category_Climate>Climat</LandingZone_Workspace_Category_Climate>
+
   <!-- EN: Confirm -->
   <!-- Contexte: Dialogue de confirmation -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <LandingZone_Confirm>Confirmer</LandingZone_Confirm>
+
+  <!-- EN: Climate -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <LandingZone_MutatorCategory_Climate>Climat</LandingZone_MutatorCategory_Climate>
+
+  <!-- EN: Elevation -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <LandingZone_MutatorCategory_Elevation>niveaux</LandingZone_MutatorCategory_Elevation>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <LandingZone_MutatorCategory_Other>Autres</LandingZone_MutatorCategory_Other>
 
   <!-- EN: Rename -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->

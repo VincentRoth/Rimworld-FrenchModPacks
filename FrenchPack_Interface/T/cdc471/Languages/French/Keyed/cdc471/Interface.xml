@@ -1,11 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Yes -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <RimHUD.Interface.Button.Yes>Oui</RimHUD.Interface.Button.Yes>
+
+  <!-- EN: No -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~5 car. (EN: 2) max=5 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <RimHUD.Interface.Button.No>Non</RimHUD.Interface.Button.No>
+
   <!-- EN: Cancel -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <RimHUD.Interface.Button.Cancel>Annuler</RimHUD.Interface.Button.Cancel>
+
+  <!-- EN: Close -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <RimHUD.Interface.Button.Close>Fermer</RimHUD.Interface.Button.Close>
 
   <!-- EN: Save -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
@@ -13,10 +31,27 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <RimHUD.Interface.Button.Save>Enregistrer</RimHUD.Interface.Button.Save>
 
+  <!-- EN: Edit color for {0} -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : dawnsglow.qualcolor) : à relire -->
+  <RimHUD.Interface.Dialog_Config.Tab_Colors.Editor>Modifier la couleur de {0}</RimHUD.Interface.Dialog_Config.Tab_Colors.Editor>
+
+  <!-- EN: Save preset -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <RimHUD.Interface.Dialog_Config.Tab_Content.Presets.Save>Enregistrer le préréglage</RimHUD.Interface.Dialog_Config.Tab_Content.Presets.Save>
+
   <!-- EN: Remove -->
   <!-- Contexte: Texte de dialogue -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <RimHUD.Interface.Dialog_Config.Tab_Content.Layer.Remove>Retirer</RimHUD.Interface.Dialog_Config.Tab_Content.Layer.Remove>
+
+  <!-- EN: Save preset -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <RimHUD.Interface.Dialog_SavePreset.Title>Enregistrer le préréglage</RimHUD.Interface.Dialog_SavePreset.Title>
 
   <!-- EN: Name -->
   <!-- Contexte: Texte de dialogue -->

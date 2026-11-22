@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- lynthecookie.militaryideology -->
+    <li IfModActive="lynthecookie.militaryideology">T/60db8c</li>
     <!-- sbz.vanillastuffcolors -->
     <li IfModActive="sbz.vanillastuffcolors">T/71f143</li>
+    <!-- ideologypatch.1trickpwnyta -->
+    <li IfModActive="ideologypatch.1trickpwnyta">T/060c5a</li>
     <!-- asp.halituisamaricanous -->
     <li IfModActive="asp.halituisamaricanous">T/f49662</li>
     <!-- anthitei.athsstylegothic.style -->
     <li IfModActive="anthitei.athsstylegothic.style">T/d149af</li>
+    <!-- anthitei.athsstylenorse.style -->
+    <li IfModActive="anthitei.athsstylenorse.style">T/d8ad23</li>
     <!-- gulmadred.breedingritual -->
     <li IfModActive="gulmadred.breedingritual">T/85520d</li>
     <!-- mortstrudel.mortideologyenv -->
@@ -15,6 +21,8 @@
     <li IfModActive="woolyung.dotheritualsyourselves">T/21c695</li>
     <!-- redmattis.dryads -->
     <li IfModActive="redmattis.dryads">T/fe9f37</li>
+    <!-- mortstrudel.mortideologyscifai -->
+    <li IfModActive="mortstrudel.mortideologyscifai">T/08ceb3</li>
     <!-- sflegion.genomist.continued -->
     <li IfModActive="sflegion.genomist.continued">T/e739a6</li>
     <!-- amegakull.scvrole -->
@@ -29,6 +37,8 @@
     <li IfModActive="delmaintweaks.ritualsizeattenuation">T/550c37</li>
     <!-- avilmask.selfdyeing -->
     <li IfModActive="avilmask.selfdyeing">T/2fd471</li>
+    <!-- dra.stylechangeanytime -->
+    <li IfModActive="dra.stylechangeanytime">T/f911f2</li>
     <!-- godsfathermixtape.worksitesexpanded -->
     <li IfModActive="godsfathermixtape.worksitesexpanded">T/734bc6</li>
   </v1.6>

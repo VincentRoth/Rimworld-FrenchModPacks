@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cold tolerant -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
+  <VREA_ColdTolerant.label>tolérant au froid</VREA_ColdTolerant.label>
+
+  <!-- EN: heat tolerant -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
+  <VREA_HeatTolerant.label>tolérant à la chaleur</VREA_HeatTolerant.label>
+
+</LanguageData>

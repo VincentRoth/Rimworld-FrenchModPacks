@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Send away -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <VisitorsArrivedRefuse>Renvoyer</VisitorsArrivedRefuse>
+
+  <!-- EN: Hospitality -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <Hospitality>hospitalité</Hospitality>
+
+  <!-- EN: Beds in use: {0}/{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <BedsFilled>Lits occupés : {0}/{1}</BedsFilled>
+
+  <!-- EN: Vending machine -->
+  <!-- Auto (mémoire de traduction, autre mod : adamas.vendingmachines) : à relire -->
+  <Hospitality_VendingMachine>Distributeur automatique</Hospitality_VendingMachine>
+
+  <!-- EN: Contains: -->
+  <!-- Auto (mémoire de traduction, autre mod : adamas.vendingmachines) : à relire -->
+  <Hospitality_VendingMachineContains>Contenu :</Hospitality_VendingMachineContains>
+
+  <!-- EN: Allow guests to use this facility. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : adamas.vendingmachines) : à relire -->
+  <Hospitality_VendingMachineToggleDesc>Autoriser les invités à utiliser cet équipement.</Hospitality_VendingMachineToggleDesc>
+
+  <!-- EN: Silver multiplier -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <SilverMultiplier>Multiplicateur d'argent</SilverMultiplier>
+
+</LanguageData>

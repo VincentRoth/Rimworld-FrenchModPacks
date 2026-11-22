@@ -16,4 +16,14 @@
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <VFEP_Mercenaries.pawnSingular>mercenaire</VFEP_Mercenaries.pawnSingular>
 
+  <!-- EN: general -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VFEP_Mercenaries.leaderTitle>général</VFEP_Mercenaries.leaderTitle>
+
+  <!-- EN: general -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VFEP_Mercenaries.leaderTitleFemale>général</VFEP_Mercenaries.leaderTitleFemale>
+
 </LanguageData>

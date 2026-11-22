@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: concealed charge turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Turret_FloorTurretCharge.label>tourelle à impulsion dissimulée</VFES_Turret_FloorTurretCharge.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->

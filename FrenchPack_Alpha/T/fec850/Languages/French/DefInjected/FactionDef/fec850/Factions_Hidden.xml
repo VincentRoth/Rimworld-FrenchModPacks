@@ -6,6 +6,17 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <AA_BlackHive.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</AA_BlackHive.messageDefendersAttacking>
 
+  <!-- EN: black hive -->
+  <!-- Contexte: FactionDef : nom du type de faction (liste des factions) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackHive.label>ruche noire</AA_BlackHive.label>
+
+  <!-- EN: black hive -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackHive.fixedName>ruche noire</AA_BlackHive.fixedName>
+
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <AA_BlackHive.leaderTitle>chef</AA_BlackHive.leaderTitle>

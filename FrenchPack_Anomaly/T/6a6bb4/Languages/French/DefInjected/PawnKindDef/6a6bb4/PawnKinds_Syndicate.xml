@@ -289,6 +289,42 @@
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <Gha_Syndicate_Fighter_StellicGuardMelee.labelFemalePlural>gardiennes stellaires</Gha_Syndicate_Fighter_StellicGuardMelee.labelFemalePlural>
 
+  <!-- EN: operative -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Syndicate_Royal_Acolyte.label>agent</Gha_Syndicate_Royal_Acolyte.label>
+
+  <!-- EN: operative -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Syndicate_Royal_Acolyte.labelPlural>agent</Gha_Syndicate_Royal_Acolyte.labelPlural>
+
+  <!-- EN: operative -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Syndicate_Royal_Acolyte.labelMale>agent</Gha_Syndicate_Royal_Acolyte.labelMale>
+
+  <!-- EN: operative -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Syndicate_Royal_Acolyte.labelMalePlural>agent</Gha_Syndicate_Royal_Acolyte.labelMalePlural>
+
+  <!-- EN: operative -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Syndicate_Royal_Acolyte.labelFemale>agent</Gha_Syndicate_Royal_Acolyte.labelFemale>
+
+  <!-- EN: operative -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Syndicate_Royal_Acolyte.labelFemalePlural>agent</Gha_Syndicate_Royal_Acolyte.labelFemalePlural>
+
   <!-- EN: enforcer -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->

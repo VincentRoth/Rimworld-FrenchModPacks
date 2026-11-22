@@ -7,4 +7,22 @@
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
   <RB_Core.label>Général</RB_Core.label>
 
+  <!-- EN: Walls -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <RB_Walls.label>murs</RB_Walls.label>
+
+  <!-- EN: Floors -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfurniture) : à relire -->
+  <RB_Floors.label>sols</RB_Floors.label>
+
+  <!-- EN: Doors -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <RB_Doors.label>portes</RB_Doors.label>
+
 </LanguageData>

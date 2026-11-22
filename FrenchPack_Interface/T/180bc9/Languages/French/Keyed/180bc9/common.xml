@@ -1,12 +1,45 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Drugs -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <ConditionPawnDrugInduced>drogues</ConditionPawnDrugInduced>
+
+  <!-- EN: Any -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <MarkerAny>Toutes</MarkerAny>
+
+  <!-- EN: Value -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <SkillValue>Valeur</SkillValue>
+
+  <!-- EN: Colonists -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <AssignToColonistMarker>Colons</AssignToColonistMarker>
+
   <!-- EN: Auto -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <MarkerHasCondition>Auto</MarkerHasCondition>
 
+  <!-- EN: Implants -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <ConditionImplant>implants</ConditionImplant>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <ConditionFaction>Faction</ConditionFaction>
+
   <!-- EN: Weapon -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <ConditionHoldingWeaponThing>Arme</ConditionHoldingWeaponThing>
+
+  <!-- EN: Tech level -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <ConditionTechLevel>Niveau technologique</ConditionTechLevel>
+
+  <!-- EN: Biotech -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <BiotechSubMenuConditions>biotech</BiotechSubMenuConditions>
 
 </LanguageData>

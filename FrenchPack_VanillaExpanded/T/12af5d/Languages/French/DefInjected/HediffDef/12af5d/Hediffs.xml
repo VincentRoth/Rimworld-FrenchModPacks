@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionRegeneration.stages.inactive.label>inactive</VRE_PollutionRegeneration.stages.inactive.label>
+
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -15,6 +21,12 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionRegeneration.stages.extreme.label>extrême</VRE_PollutionRegeneration.stages.extreme.label>
+
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionRage.stages.inactive.label>inactive</VRE_PollutionRage.stages.inactive.label>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -31,6 +43,12 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionRage.stages.extreme.label>extrême</VRE_PollutionRage.stages.extreme.label>
 
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionSustenance.stages.inactive.label>inactive</VRE_PollutionSustenance.stages.inactive.label>
+
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -45,6 +63,12 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionSustenance.stages.extreme.label>extrême</VRE_PollutionSustenance.stages.extreme.label>
+
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionCognition.stages.inactive.label>inactive</VRE_PollutionCognition.stages.inactive.label>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -61,6 +85,12 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionCognition.stages.extreme.label>extrême</VRE_PollutionCognition.stages.extreme.label>
 
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionNumbness.stages.inactive.label>inactive</VRE_PollutionNumbness.stages.inactive.label>
+
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -75,6 +105,12 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionNumbness.stages.extreme.label>extrême</VRE_PollutionNumbness.stages.extreme.label>
+
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionHappiness.stages.inactive.label>inactive</VRE_PollutionHappiness.stages.inactive.label>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -91,6 +127,12 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionHappiness.stages.extreme.label>extrême</VRE_PollutionHappiness.stages.extreme.label>
 
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionProductivity.stages.inactive.label>inactive</VRE_PollutionProductivity.stages.inactive.label>
+
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -105,6 +147,12 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionProductivity.stages.extreme.label>extrême</VRE_PollutionProductivity.stages.extreme.label>
+
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionPsySensitivity.stages.inactive.label>inactive</VRE_PollutionPsySensitivity.stages.inactive.label>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -121,6 +169,12 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionPsySensitivity.stages.extreme.label>extrême</VRE_PollutionPsySensitivity.stages.extreme.label>
 
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionFertility.stages.inactive.label>inactive</VRE_PollutionFertility.stages.inactive.label>
+
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -135,6 +189,12 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VRE_PollutionFertility.stages.extreme.label>extrême</VRE_PollutionFertility.stages.extreme.label>
+
+  <!-- EN: inactive -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <VRE_PollutionAccuracy.stages.inactive.label>inactive</VRE_PollutionAccuracy.stages.inactive.label>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->

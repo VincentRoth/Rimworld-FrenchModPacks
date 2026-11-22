@@ -6,6 +6,12 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <Gun_GatlingGun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</Gun_GatlingGun.description>
 
+  <!-- EN: gatling gun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <Turret_GatlingGun.label>tourelle gatling</Turret_GatlingGun.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->

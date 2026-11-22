@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Select faction -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <PawnEditor.SelectFaction>Choisir une faction</PawnEditor.SelectFaction>
+
+  <!-- EN: animal -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <PawnEditor.PawnCategory.Animals>animal</PawnEditor.PawnCategory.Animals>
+
+  <!-- EN: Randomize -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <PawnEditor.Randomize>Aléatoire</PawnEditor.Randomize>
+
   <!-- EN: Head -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <PawnEditor.Head>Tête</PawnEditor.Head>
@@ -13,32 +25,128 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <PawnEditor.Preset>Préréglage</PawnEditor.Preset>
 
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PawnEditor.All>Tout</PawnEditor.All>
+
   <!-- EN: Name -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <PawnEditor.Name>Nom</PawnEditor.Name>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <PawnEditor.Fallback.Food>nourriture</PawnEditor.Fallback.Food>
+
+  <!-- EN: Medicine -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <PawnEditor.Fallback.Medicine>médecine</PawnEditor.Fallback.Medicine>
+
+  <!-- EN: Drugs -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <PawnEditor.Fallback.Drugs>drogues</PawnEditor.Fallback.Drugs>
 
   <!-- EN: Hex -->
   <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
   <PawnEditor.Hex>Hexa</PawnEditor.Hex>
 
+  <!-- EN: Paste HEX -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.texttool) : à relire -->
+  <PawnEditor.PasteFromClipboard>Coller un code hex</PawnEditor.PasteFromClipboard>
+
   <!-- EN: Filter -->
   <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
   <PawnEditor.Filter>Filtre</PawnEditor.Filter>
+
+  <!-- EN: Tech level -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <PawnEditor.TechLevel>Niveau technologique</PawnEditor.TechLevel>
+
+  <!-- EN: Settlements -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <PawnEditor.Settlements>Colonies</PawnEditor.Settlements>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PawnEditor.ItemType.All>Tout</PawnEditor.ItemType.All>
+
+  <!-- EN: Apparel -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PawnEditor.ItemType.Apparel>Vêtements</PawnEditor.ItemType.Apparel>
+
+  <!-- EN: Equipment -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <PawnEditor.ItemType.Equipment>équipement</PawnEditor.ItemType.Equipment>
 
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <PawnEditor.RemoveAspiration>Retirer</PawnEditor.RemoveAspiration>
 
+  <!-- EN: Reset all -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <PawnEditor.UncompleteAllAspirations>Tout rétablir</PawnEditor.UncompleteAllAspirations>
+
   <!-- EN: Pending -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <PawnEditor.AspirationPending>En attente</PawnEditor.AspirationPending>
+
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <PawnEditor.Search>Rechercher</PawnEditor.Search>
+
+  <!-- EN: Source -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <PawnEditor.Source>Source</PawnEditor.Source>
+
+  <!-- EN: Eyes -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <PawnEditor.FA.Eyes>Yeux</PawnEditor.FA.Eyes>
 
   <!-- EN: Head -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <PawnEditor.FA.Head>Tête</PawnEditor.FA.Head>
 
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <PawnEditor.Apply>Appliquer</PawnEditor.Apply>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <PawnEditor.Royalty.ClearSuccessor>Effacer</PawnEditor.Royalty.ClearSuccessor>
+
   <!-- EN: Select -->
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <PawnEditor.Royalty.Select>Sélectionner</PawnEditor.Royalty.Select>
+
+  <!-- EN: Wants -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
+  <PawnEditor.Development.Wants>Envies</PawnEditor.Development.Wants>
+
+  <!-- EN: Quirks -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
+  <PawnEditor.Development.Quirks>Particularités</PawnEditor.Development.Quirks>
+
+  <!-- EN: Trauma -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <PawnEditor.Development.TraumaPercent>Traumatisme</PawnEditor.Development.TraumaPercent>
+
+  <!-- EN: Innocent -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <PawnEditor.Development.Innocent>Innocent</PawnEditor.Development.Innocent>
+
+  <!-- EN: Disturbed -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <PawnEditor.Development.Disturbed>Perturbé</PawnEditor.Development.Disturbed>
+
+  <!-- EN: Tempered -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <PawnEditor.Development.Tempered>Endurci</PawnEditor.Development.Tempered>
+
+  <!-- EN: Integrity -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <PawnEditor.Development.IntegrityPercent>Intégrité</PawnEditor.Development.IntegrityPercent>
+
+  <!-- EN: Paste -->
+  <!-- Auto (mémoire de traduction, autre mod : falconne.bwm) : à relire -->
+  <PawnEditor.PasteTraits.Paste>Coller</PawnEditor.PasteTraits.Paste>
 
 </LanguageData>

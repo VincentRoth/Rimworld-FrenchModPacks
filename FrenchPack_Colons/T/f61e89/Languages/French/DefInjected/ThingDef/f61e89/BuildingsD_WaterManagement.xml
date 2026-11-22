@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sewage dump port -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <SewageDumpPort.label>sas d'évacuation des eaux usées</SewageDumpPort.label>
+
+  <!-- EN: cryogenic extraction node -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <CryogenicExtractionNode.label>nœud d'extraction cryogénique</CryogenicExtractionNode.label>
+
+  <!-- EN: water recovery system -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <SpacerWaterRecoverySystem.label>système de récupération d'eau</SpacerWaterRecoverySystem.label>
+
+</LanguageData>

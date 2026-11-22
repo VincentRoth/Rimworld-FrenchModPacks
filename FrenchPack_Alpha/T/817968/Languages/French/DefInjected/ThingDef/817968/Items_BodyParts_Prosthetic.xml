@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: animal power claw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalPowerClaw.label>griffe énergétique (animal)</AI_AnimalPowerClaw.label>
+
+  <!-- EN: animal painstopper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <AI_AnimalPainstopper.label>implant analgésique (animal)</AI_AnimalPainstopper.label>
+
+</LanguageData>

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: charge pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargePistol.label>pistolet à impulsion</VWE_Gun_ChargePistol.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -10,6 +16,18 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargePistol.tools.barrel.label>canon</VWE_Gun_ChargePistol.tools.barrel.label>
+
+  <!-- EN: charge pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargePistol.verbs.Verb_Shoot.label>pistolet à impulsion</VWE_Gun_ChargePistol.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeShotgun.label>fusil à pompe à impulsion</VWE_Gun_ChargeShotgun.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -21,6 +39,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeShotgun.tools.barrel.label>canon</VWE_Gun_ChargeShotgun.tools.barrel.label>
 
+  <!-- EN: charge shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeShotgun.verbs.Verb_Shoot.label>fusil à pompe à impulsion</VWE_Gun_ChargeShotgun.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeSMG.label>pistolet-mitrailleur à impulsion</VWE_Gun_ChargeSMG.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -31,15 +61,51 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeSMG.tools.barrel.label>canon</VWE_Gun_ChargeSMG.tools.barrel.label>
 
+  <!-- EN: charge SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur à impulsion</VWE_Gun_ChargeSMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_ChargeLMG.label>blaster lourd</VWE_Gun_ChargeLMG.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeLMG.tools.barrel.label>canon</VWE_Gun_ChargeLMG.tools.barrel.label>
 
+  <!-- EN: charge blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_ChargeLMG.verbs.Verb_Shoot.label>blaster lourd</VWE_Gun_ChargeLMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: heavy charge blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeMinigun.label>blaster lourd à impulsion</VWE_Gun_ChargeMinigun.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeMinigun.tools.barrel.label>canon</VWE_Gun_ChargeMinigun.tools.barrel.label>
+
+  <!-- EN: heavy charge blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeMinigun.verbs.Verb_Shoot.label>blaster lourd à impulsion</VWE_Gun_ChargeMinigun.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge missile launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeRocketLauncher.label>lance-missiles à impulsion</VWE_Gun_ChargeRocketLauncher.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -51,6 +117,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeRocketLauncher.tools.barrel.label>canon</VWE_Gun_ChargeRocketLauncher.tools.barrel.label>
 
+  <!-- EN: charge missile launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeRocketLauncher.verbs.Verb_Shoot_FlyOverhead.label>lance-missiles à impulsion</VWE_Gun_ChargeRocketLauncher.verbs.Verb_Shoot_FlyOverhead.label>
+
+  <!-- EN: charge sniper rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeSniperRifle.label>fusil de précision à impulsion</VWE_Gun_ChargeSniperRifle.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -60,5 +138,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeSniperRifle.tools.barrel.label>canon</VWE_Gun_ChargeSniperRifle.tools.barrel.label>
+
+  <!-- EN: charge sniper rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeSniperRifle.verbs.Verb_Shoot.label>fusil de précision à impulsion</VWE_Gun_ChargeSniperRifle.verbs.Verb_Shoot.label>
 
 </LanguageData>

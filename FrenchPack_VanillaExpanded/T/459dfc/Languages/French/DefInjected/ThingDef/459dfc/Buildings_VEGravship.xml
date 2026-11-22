@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: gravship shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_GravshipShelf.label>étagère de vaisseau</VFEPD_GravshipShelf.label>
+
+  <!-- EN: small heatsink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_VGE_SmallHeatsink.label>petit dissipateur</VFEPD_VGE_SmallHeatsink.label>
+
+  <!-- EN: engineering console -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_VGE_EngineeringConsole.label>console d'ingénierie</VFEPD_VGE_EngineeringConsole.label>
+
+  <!-- EN: gravship capacitor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_VGE_GravshipCapacitor.label>condensateur de vaisseau</VFEPD_VGE_GravshipCapacitor.label>
+
+  <!-- EN: gravtech console -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_VGE_GravtechConsole.label>console gravtech</VFEPD_VGE_GravtechConsole.label>
+
+  <!-- EN: astrofuel generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
+  <VFEPD_VGE_AstrofuelGenerator.label>générateur à astrocarburant</VFEPD_VGE_AstrofuelGenerator.label>
+
+</LanguageData>

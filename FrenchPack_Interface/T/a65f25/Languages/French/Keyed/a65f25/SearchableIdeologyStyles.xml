@@ -1,8 +1,70 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <SearchableIdeologyStyles_Search>Rechercher</SearchableIdeologyStyles_Search>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <VanillaScroll_MedicalCategoryAll>Tout</VanillaScroll_MedicalCategoryAll>
+
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <VanillaScroll_MedicalCategoryRemove>Retirer</VanillaScroll_MedicalCategoryRemove>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <VanillaScroll_ItemCategoryAll>Tout</VanillaScroll_ItemCategoryAll>
+
+  <!-- EN: Implants -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VanillaScroll_ItemCategoryImplants>implants</VanillaScroll_ItemCategoryImplants>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VanillaScroll_ItemCategoryFood>nourriture</VanillaScroll_ItemCategoryFood>
+
+  <!-- EN: Ammunition -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <VanillaScroll_ItemCategoryAmmunition>Munitions</VanillaScroll_ItemCategoryAmmunition>
+
+  <!-- EN: Medicine -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <VanillaScroll_ItemCategoryMedicine>médecine</VanillaScroll_ItemCategoryMedicine>
+
+  <!-- EN: Drugs -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <VanillaScroll_ItemCategoryDrugs>drogues</VanillaScroll_ItemCategoryDrugs>
+
+  <!-- EN: Apparel -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <VanillaScroll_ItemCategoryApparel>Vêtements</VanillaScroll_ItemCategoryApparel>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <VanillaScroll_ItemCategoryOther>Autres</VanillaScroll_ItemCategoryOther>
+
+  <!-- EN: Source -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <VanillaScroll_SourceFilterToggle>Source</VanillaScroll_SourceFilterToggle>
+
+  <!-- EN: {0} sources · {1} of {2} entries expanded -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <VanillaScroll_SourceGroupsSummary>{0} sources · {1} entrées sur {2} dépliées</VanillaScroll_SourceGroupsSummary>
+
+  <!-- EN: {0} categories · {1} of {2} entries expanded -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <VanillaScroll_CategoryGroupsSummary>{0} catégories · {1} entrées sur {2} dépliées</VanillaScroll_CategoryGroupsSummary>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <VanillaScroll_OtherSource>Autres</VanillaScroll_OtherSource>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <VanillaScroll_OtherCategory>Autres</VanillaScroll_OtherCategory>
 
 </LanguageData>

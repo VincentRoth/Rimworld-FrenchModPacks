@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: animal -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <RimHUD.Model.Creature.Tame>animal</RimHUD.Model.Creature.Tame>
+
   <!-- EN: entity -->
   <!-- Auto (mémoire de traduction, autre mod : pumpkin.morephytokinxenotypes) : à relire -->
   <RimHUD.Model.Creature.Entity>entité</RimHUD.Model.Creature.Entity>
@@ -9,5 +13,9 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
   <RimHUD.Model.Info.Attacking>Attaque de {0}</RimHUD.Model.Info.Attacking>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <RimHUD.Model.Selector.FoodFormat>nourriture</RimHUD.Model.Selector.FoodFormat>
 
 </LanguageData>

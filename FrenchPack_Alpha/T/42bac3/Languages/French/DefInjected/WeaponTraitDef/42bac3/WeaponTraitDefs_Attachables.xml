@@ -5,8 +5,32 @@
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <AArmoury_FlareLauncher.modExtensions.0.abilityWithCharges.chargeNoun>fusée</AArmoury_FlareLauncher.modExtensions.0.abilityWithCharges.chargeNoun>
 
+  <!-- EN: grenade -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
+  <AArmoury_HolyLauncher.modExtensions.0.abilityWithCharges.chargeNoun>grenade</AArmoury_HolyLauncher.modExtensions.0.abilityWithCharges.chargeNoun>
+
+  <!-- EN: deadlife -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
+  <AArmoury_DeadlifeLauncher.traitAdjectives.0>résurrection</AArmoury_DeadlifeLauncher.traitAdjectives.0>
+
   <!-- EN: deadlife shell -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <AArmoury_DeadlifeLauncher.modExtensions.0.abilityWithCharges.chargeNoun>obus de résurrection</AArmoury_DeadlifeLauncher.modExtensions.0.abilityWithCharges.chargeNoun>
+
+  <!-- EN: rot -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <AArmoury_RotstinkLauncher.traitAdjectives.0>pourri</AArmoury_RotstinkLauncher.traitAdjectives.0>
+
+  <!-- EN: firefoam launcher -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <AArmoury_FirefoamLauncher.label>lanceur de mousse ignifuge</AArmoury_FirefoamLauncher.label>
+
+  <!-- EN: barricade -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfurniture) : à relire -->
+  <AArmoury_BarricadeDeployer.modExtensions.0.abilityWithCharges.chargeNoun>barricade</AArmoury_BarricadeDeployer.modExtensions.0.abilityWithCharges.chargeNoun>
 
 </LanguageData>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.OtherCategory>Autres</APB.OtherCategory>
+
   <!-- EN: Global -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <APB.Global>Global</APB.Global>
@@ -9,17 +13,45 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <APB.WeaponScope>Arme</APB.WeaponScope>
 
+  <!-- EN: Apparel -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.PaletteApparel>Vêtements</APB.PaletteApparel>
+
+  <!-- EN: Weapons -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.PaletteWeapons>armes</APB.PaletteWeapons>
+
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <APB.CancelPick>Annuler</APB.CancelPick>
+
+  <!-- EN: Quality -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <APB.Facet.Quality>Qualité</APB.Facet.Quality>
 
   <!-- EN: none -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <APB.Mode.None>aucun</APB.Mode.None>
 
+  <!-- EN: Copy -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <APB.Copy>Copier</APB.Copy>
+
+  <!-- EN: Paste -->
+  <!-- Auto (mémoire de traduction, autre mod : falconne.bwm) : à relire -->
+  <APB.Paste>Coller</APB.Paste>
+
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <APB.SaveDoc>Enregistrer</APB.SaveDoc>
+
+  <!-- EN: Multiplier -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.pacingmanager) : à relire -->
+  <APB.Multiplier>Multiplicateur</APB.Multiplier>
+
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <APB.Apply>Appliquer</APB.Apply>
 
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: military turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Turret_MilitaryTurret.label>tourelle militaire</VFES_Turret_MilitaryTurret.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
@@ -17,6 +23,12 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_MilitaryTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: armored turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Turret_ArmoredTurret.label>tourelle blindée</VFES_Turret_ArmoredTurret.label>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -35,6 +47,36 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ArmoredTurret.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: searchlight -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_Turret_Searchlight.label>projecteur de recherche</VFES_Turret_Searchlight.label>
+
+  <!-- EN: searchlight -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_Gun_Searchlight.label>projecteur de recherche</VFES_Gun_Searchlight.label>
+
+  <!-- EN: searchlight -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_Gun_Searchlight.verbs.Verb_Dazzle.label>projecteur de recherche</VFES_Gun_Searchlight.verbs.Verb_Dazzle.label>
+
+  <!-- EN: flamer turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Turret_Flame.label>tourelle lance-flammes</VFES_Turret_Flame.label>
+
+  <!-- EN: shotgun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Turret_ShotgunTurret.label>tourelle fusil à pompe</VFES_Turret_ShotgunTurret.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
@@ -51,6 +93,12 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ShotgunTurret.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: double autocannon turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_Turret_AutocannonDouble.label>tourelle à double autocanon</VFES_Turret_AutocannonDouble.label>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -69,6 +117,12 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_AutocannonDouble.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: HMG complex -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Complex_Hmg.label>complexe de mitrailleuse lourde</VFES_Complex_Hmg.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
@@ -85,6 +139,24 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Hmg.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: HMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_ComplexHmg_Top.label>mitrailleuse lourde</VFES_ComplexHmg_Top.label>
+
+  <!-- EN: HMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>mitrailleuse lourde</VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>
+
+  <!-- EN: minigun complex -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Complex_Minigun.label>complexe minigun</VFES_Complex_Minigun.label>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -103,6 +175,24 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Minigun.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: minigun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_ComplexMinigun_Top.label>minigun</VFES_ComplexMinigun_Top.label>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_ComplexMinigun_Top.verbs.Verb_Shoot.label>minigun</VFES_ComplexMinigun_Top.verbs.Verb_Shoot.label>
+
+  <!-- EN: minigun turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
+  <VFES_Turret_Minigun.label>tourelle minigun</VFES_Turret_Minigun.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
@@ -119,6 +209,24 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_Minigun.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_TurretMinigun_Top.label>minigun</VFES_TurretMinigun_Top.label>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_TurretMinigun_Top.verbs.Verb_Shoot.label>minigun</VFES_TurretMinigun_Top.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Turret_ChargeTurret.label>tourelle à impulsion</VFES_Turret_ChargeTurret.label>
 
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -137,6 +245,12 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ChargeTurret.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: charge railgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_Turret_ChargeRailgun.label>canon électrique à impulsion</VFES_Turret_ChargeRailgun.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
@@ -154,6 +268,30 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_ChargeRailgun.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: tesla blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_Turret_TeslaBlaster.label>blaster Tesla</VFES_Turret_TeslaBlaster.label>
+
+  <!-- EN: tesla blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <Gun_TeslaBlaster.label>blaster Tesla</Gun_TeslaBlaster.label>
+
+  <!-- EN: tesla blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <Gun_TeslaBlaster.verbs.Verb_Shoot.label>blaster Tesla</Gun_TeslaBlaster.verbs.Verb_Shoot.label>
+
+  <!-- EN: charge complex -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFES_Complex_Charge.label>complexe à impulsion</VFES_Complex_Charge.label>
+
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
@@ -170,5 +308,17 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_Charge.comps.CompRefuelable.outOfFuelMessage>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_ComplexCharge_Top.label>minigun</VFES_ComplexCharge_Top.label>
+
+  <!-- EN: minigun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFES_ComplexCharge_Top.verbs.Verb_Shoot.label>minigun</VFES_ComplexCharge_Top.verbs.Verb_Shoot.label>
 
 </LanguageData>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Value -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VEF.Value>Valeur</VEF.Value>
+
   <!-- EN: Name -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <VEF.Name>Nom</VEF.Name>
@@ -8,5 +12,19 @@
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <VEF.Cancel>Annuler</VEF.Cancel>
+
+  <!-- EN: Mechanoids -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VEF.MechsSection>mécanoïdes</VEF.MechsSection>
+
+  <!-- EN: Default -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VEF.DoorLockDefault>Par défaut</VEF.DoorLockDefault>
+
+  <!-- EN: Change visual -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.captureexpansion) : à relire -->
+  <VFE.ChangeVisualLabel>Changer l'apparence</VFE.ChangeVisualLabel>
 
 </LanguageData>

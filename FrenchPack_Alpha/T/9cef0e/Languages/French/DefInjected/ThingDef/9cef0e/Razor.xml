@@ -13,4 +13,10 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <FOF_Razor.ingestible.ingestReportString>Prend {0}.</FOF_Razor.ingestible.ingestReportString>
 
+  <!-- EN: razor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessdrugs) : à relire -->
+  <FOF_Razor.label>razor</FOF_Razor.label>
+
 </LanguageData>

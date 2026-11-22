@@ -61,7 +61,10 @@ Relevé du 19/11/2026, sur les entrées traduites (hors `TODO` et hors commentai
 
 Hors Aoba : Règle du 19/11/2026 : « mécanoïde » partout où il tient, « méca » seulement si la place manque vraiment. Le 20/11, 48 sont passés en forme complète. Il reste 30 « méca » : 28 libellés qui dépasseraient leur limite (noms d'armes montées de DMS surtout, boutons) et le titre court USAC « technicien méca », affiché à côté du nom du colon. À garder sauf si la limite est revue.
 
-### 5. *Deadlife* traduit « vie-morte » (Glossaire)
+### 5. *Deadlife* traduit « vie-morte » (Glossaire) : repris le 21/11/2026
+
+**Repris** : 67 textes dans 17 fichiers (Lucy's Implants, ReSplice Core, Alpha Armoury, Progression: Bionics, ProgressionLESS: Bionics, dont « mort-vie »), sur le modèle déjà en place (« obus de résurrection », « module cracheur de résurrection ») : « de vie-morte » → « de résurrection » (« bombe de résurrection implantée », « griffe au venin de résurrection »), « poussière de résurrection », symbole et adjectif d'arme « résurrection ». Il ne reste aucun « vie-morte » dans `out\`.
+
 
 Relevé du 21/11/2026 : 63 entrées traduites disent « vie-morte » (« bombe de vie-morte implantée », « griffe au venin de vie-morte »), alors que le glossaire (validé, officiel) dit « poussière de résurrection ». Mods : Lucy's Implants (`lts.i`, 13 fichiers), Progression: Bionics, ReSplice Core. Corrigé dans Utility Columns. **Méthode** : remplacer selon le sens (« poussière de résurrection », ou « de résurrection » en complément : « bombe de résurrection implantée »), en vérifiant les longueurs, puis synchroniser ces trois mods.
 
@@ -80,6 +83,12 @@ Règles appliquées ou prévues dont l'effet n'est pas encore confirmé.
 **À vérifier en jeu (utilisateur)**
 - Accords `{PAWN_gender ? … }` dans les textes des mods : ils ne marchent que si le mod fait passer le texte par la grammaire du jeu. C'est le cas des humeurs ; c'est à vérifier pour les lettres et les champs propres à un mod (souhaits de Character Development, textes C#).
 - Research Reinvented, catégorie `Clinical` (2 clés encore en `TODO`) : une fois traduite, vérifier qu'elle s'affiche en français. Le code dit que oui (le mod ne renomme que l'ancien defName `Medical`), alors que le traducteur de Research Reinvented [Fr] passait par un patch (`Inventaire\Traductions_tierces_modifications.csv`, n° 17).
+- Room Quality Colors (`crtdgd.roomqualitycolors`), libellés raccourcis du 22/11/2026 : sélectionner un lit dans des pièces de niveaux élevés et vérifier dans l'encadré « stats de la pièce » (`Gizmo_RoomStats`) qu'aucune balise `<color=…>` ne s'affiche en clair. Ce gizmo coupe les textes trop larges par la fin (`GenText.Truncate`), ce qui retire le `</color>`. Les largeurs ont été estimées en Arial par rapport aux libellés anglais du mod : 1ʳᵉ ligne environ 280 px, police Small (pièce + impressionnant + score) ; stats environ 140 px, police Tiny (libellé + score). Libellés les plus longs, à la limite :
+  - « impressionnante (7/10) », 1ʳᵉ ligne avec un nom de pièce long (« Salle de réunion ») ;
+  - « taille moyenne (3/7) » et « très spacieuse (6/7) » avec un grand score d'espace ;
+  - « merveilleuse (10/10) », « assez riche (4/9) », « spectaculaire (9/10) », « très luxueuse (7/9) » avec une richesse à 5 chiffres.
+  
+  Si l'un d'eux déborde, le raccourcir (copie avant modification : textes officiels complets).
 
 **Travaux prévus sur l'outil et la synchro (relevé du 21/11/2026, `Inventaire\Traductions_tierces_modifications.csv`)**
 - N° 1, images traduites : traduire les 52 panneaux muraux (`DecalWord*`) de Vanilla Furniture Expanded - Props and Decor. Synchro prête depuis le 21/11/2026 : `out\<packageId>\Textures\` est copié au même chemin dans `T\<code>\Textures\` (dossier déjà chargé par `IfModActive`), `-Only <packageId>` pour un seul mod. **Fichiers d'essai en place** : les 52 images d'origine sont dans `out\vanillaexpanded.vfepropsanddecor\Textures\Things\Building\Decals\` (donc dans le pack), à remplacer par les images traduites. Autres images à texte des mods actifs : liste de candidats produite par `TextureTextScan\` (OCR, à relire). Revue de l'utilisateur du 21/11/2026 sur les 280 candidats : à traduire en plus, l'enseigne de bibliothèque d'Alpha Books (`sarg.alphabooks`, `Textures/Things/Building/ABooks_LibrarySign/`, `Graphic_Random` : 5 variantes sur 6 portent le mot, A « library », C, E, F « LIBRARY », D « Town Library » ; B n'a que des livres). Le reste est du bruit ou acceptable en anglais (logos, marquages, titres, captures d'aide).

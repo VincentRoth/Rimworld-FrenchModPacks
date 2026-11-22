@@ -73,4 +73,40 @@
   <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Trader.labelFemalePlural>marchandes</VFEM2_Trader.labelFemalePlural>
 
+  <!-- EN: greatsword -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEM2_Greatsword.label>espadon</VFEM2_Greatsword.label>
+
+  <!-- EN: greatsword -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEM2_Greatsword.labelPlural>espadon</VFEM2_Greatsword.labelPlural>
+
+  <!-- EN: greatsword -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEM2_Greatsword.labelMale>espadon</VFEM2_Greatsword.labelMale>
+
+  <!-- EN: greatsword -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEM2_Greatsword.labelMalePlural>espadon</VFEM2_Greatsword.labelMalePlural>
+
+  <!-- EN: greatsword -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEM2_Greatsword.labelFemale>espadon</VFEM2_Greatsword.labelFemale>
+
+  <!-- EN: greatsword -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VFEM2_Greatsword.labelFemalePlural>espadon</VFEM2_Greatsword.labelFemalePlural>
+
 </LanguageData>

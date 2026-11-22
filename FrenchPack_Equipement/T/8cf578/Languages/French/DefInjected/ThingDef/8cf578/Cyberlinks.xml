@@ -6,8 +6,18 @@
   <!-- Conserver tels quels : {0_label} -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <USH_Cyberlink.comps.CompUsableImplant.useLabel>Installer {0_label}</USH_Cyberlink.comps.CompUsableImplant.useLabel>
+  <!-- EN: cyberlink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
+  <USH_Cyberlink.label>cyberlien</USH_Cyberlink.label>
   <!-- EN: Install {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {0_label} -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
-  <USH_AdvancedCyberlink.comps.CompUsableImplant.useLabel>Installer {0_label}</USH_AdvancedCyberlink.comps.CompUsableImplant.useLabel></LanguageData>
+  <USH_AdvancedCyberlink.comps.CompUsableImplant.useLabel>Installer {0_label}</USH_AdvancedCyberlink.comps.CompUsableImplant.useLabel>
+  <!-- EN: advanced cyberlink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
+  <USH_AdvancedCyberlink.label>cyberlien avancé</USH_AdvancedCyberlink.label></LanguageData>

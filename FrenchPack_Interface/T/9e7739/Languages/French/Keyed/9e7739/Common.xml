@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Damage -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <FlatDamage>Dégâts</FlatDamage>
+
+  <!-- EN: Cooldown -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CooldownReload>Récupération</CooldownReload>
+
+  <!-- EN: Accuracy -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <WeaponAccuracy>Précision</WeaponAccuracy>
+
   <!-- EN: medium -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <WeaponAccuracyMedium>moyen</WeaponAccuracyMedium>
@@ -8,5 +20,11 @@
   <!-- EN: long -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.genie) : à relire -->
   <WeaponAccuracyLong>long</WeaponAccuracyLong>
+
+  <!-- EN: Make -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <BillButton_Make>fabrication</BillButton_Make>
 
 </LanguageData>

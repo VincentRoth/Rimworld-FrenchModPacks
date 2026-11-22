@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: operate on -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.captureexpansion) : à relire -->
+  <VREA_DoBillsAndroidOperation.verb>opérer</VREA_DoBillsAndroidOperation.verb>
+
+  <!-- EN: operating on -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.captureexpansion) : à relire -->
+  <VREA_DoBillsAndroidOperation.gerund>opère</VREA_DoBillsAndroidOperation.gerund>
+
   <!-- EN: repair -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <VREA_RepairAndroid.verb>réparer</VREA_RepairAndroid.verb>

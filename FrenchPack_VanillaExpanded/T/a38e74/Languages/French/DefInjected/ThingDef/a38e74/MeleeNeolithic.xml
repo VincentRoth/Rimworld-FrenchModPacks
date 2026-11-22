@@ -19,6 +19,12 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEC_MeleeWeapon_Spatha.tools.edge.label>tranchant</VFEC_MeleeWeapon_Spatha.tools.edge.label>
 
+  <!-- EN: dagger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFEC_MeleeWeapon_Dagger.label>dague</VFEC_MeleeWeapon_Dagger.label>
+
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->

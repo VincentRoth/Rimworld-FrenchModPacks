@@ -9,6 +9,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Crossbow_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: crossbow -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Bow_Crossbow_Unique.comps.CompUniqueWeapon.namerLabels.0>arbalète</VWE_Bow_Crossbow_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -27,6 +32,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Long_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: longbow -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Bow_Long_Unique.comps.CompUniqueWeapon.namerLabels.0>arc long</VWE_Bow_Long_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -40,6 +50,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Bow_Compound_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: compound bow -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Bow_Compound_Unique.comps.CompUniqueWeapon.namerLabels.0>arc à poulies</VWE_Bow_Compound_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -52,6 +67,21 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_HandCannon_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: revolver -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.0>revolver</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: iron -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
+  <VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.2>fer</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: hammer -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.3>marteau</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.3>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -71,6 +101,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_CombatHandgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: combat handgun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_CombatHandgun_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet de combat</VWE_Gun_CombatHandgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -88,6 +123,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SawedOffShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: sawed-off shotgun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à canon scié</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -125,6 +165,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_LeverActionRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: lever-action rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à levier</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -142,6 +187,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_TrenchGun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: trench gun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de tranchée</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -161,6 +211,16 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_LightSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: light SMG -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet-mitrailleur léger</VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: SMG -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.1>pistolet-mitrailleur</VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -178,6 +238,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: SMG -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet-mitrailleur</VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -197,6 +262,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_HMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: HMG -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.0>mitrailleuse lourde</VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -214,6 +284,16 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ServiceRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: service rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil réglementaire</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: fusil -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -233,6 +313,16 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_BattleRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: battle rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de combat</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: fusil -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -250,6 +340,16 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_Carbine_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: carbine -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.0>carabine</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: fusil -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.3>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -269,6 +369,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: marksman rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de tireur d'élite</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -286,6 +391,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: anti-materiel rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil antimatériel</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -305,6 +415,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargePistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: charge pistol -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargePistol_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet à impulsion</VWE_Gun_ChargePistol_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -322,6 +437,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeShotgun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: charge shotgun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à pompe à impulsion</VWE_Gun_ChargeShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -341,6 +461,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeSMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: charge SMG -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet-mitrailleur à impulsion</VWE_Gun_ChargeSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -359,6 +484,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeLMG_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: charge blaster -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_ChargeLMG_Unique.comps.CompUniqueWeapon.namerLabels.0>blaster lourd</VWE_Gun_ChargeLMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -372,6 +502,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeMinigun_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: heavy charge blaster -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeMinigun_Unique.comps.CompUniqueWeapon.namerLabels.0>blaster lourd à impulsion</VWE_Gun_ChargeMinigun_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -384,6 +519,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_ChargeSniperRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: charge sniper rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de précision à impulsion</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

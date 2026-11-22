@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>Munitions</VGE_PointDefenseTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Ammunition -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
+  <VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>Munitions</VGE_PointDefenseTurret.comps.CompRefuelable.fuelGizmoLabel>
+
   <!-- EN: Uranium slugs -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
@@ -10,6 +22,18 @@
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>Balles d'uranium</VGE_GaussGun.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_JavelinPod.comps.CompRefuelable.fuelLabel>astrocarburant</VGE_JavelinPod.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>astrocarburant</VGE_JavelinPod.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: Missing rockets -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

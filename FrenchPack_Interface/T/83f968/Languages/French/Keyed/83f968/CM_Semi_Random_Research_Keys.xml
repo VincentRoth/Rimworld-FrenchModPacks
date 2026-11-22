@@ -30,10 +30,30 @@
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
   <CM_Semi_Random_Research_Setting_Section_General>Général</CM_Semi_Random_Research_Setting_Section_General>
 
+  <!-- EN: Finished -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <CM_Semi_Random_Research_Finished>Terminé</CM_Semi_Random_Research_Finished>
+
+  <!-- EN: Locked -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CM_Semi_Random_Research_Locked>Verrouillés</CM_Semi_Random_Research_Locked>
+
+  <!-- EN: Emergence -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CM_Semi_Random_Research_Emergence>Émergence</CM_Semi_Random_Research_Emergence>
+
   <!-- EN: Auto -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <CM_Semi_Random_Research_AutoToggleLabel>Auto</CM_Semi_Random_Research_AutoToggleLabel>
+
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CM_Semi_Random_Research_Unknown>Inconnue</CM_Semi_Random_Research_Unknown>
+
+  <!-- EN: Idle -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <CM_Semi_Random_Research_TimingIdle>Inactif</CM_Semi_Random_Research_TimingIdle>
 
 </LanguageData>

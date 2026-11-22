@@ -7,6 +7,12 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFES_PlayerSettlement.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFES_PlayerSettlement.messageDefendersAttacking>
 
+  <!-- EN: bandit -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VFES_PlayerSettlement.pawnSingular>bandit</VFES_PlayerSettlement.pawnSingular>
+
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->

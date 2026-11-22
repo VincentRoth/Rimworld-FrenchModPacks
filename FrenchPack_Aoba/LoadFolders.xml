@@ -107,6 +107,8 @@
     <li IfModActive="aoba.exosuit.framework" IfModNotActive="aruminon.exosuitdedicatedlayer">T/37e98b</li>
     <!-- aoba.deadmanswitch.mobiledragoon sans aoba.deadmanswitch.core -->
     <li IfModActive="aoba.deadmanswitch.mobiledragoon" IfModNotActive="aoba.deadmanswitch.core">T/3c2c58</li>
+    <!-- xmb.ancienthydroponicfarmfacilities.mo sans ferny.betterarchitect -->
+    <li IfModActive="xmb.ancienthydroponicfarmfacilities.mo" IfModNotActive="ferny.betterarchitect">T/402ab7</li>
     <!-- aoba.fortress.industrial.concrete sans aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial.concrete" IfModNotActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete.teddy.extension.patch">T/4704d2</li>
     <!-- aoba.deadmanswitch.ancientcorps avec aoba.deadmanswitch.core -->

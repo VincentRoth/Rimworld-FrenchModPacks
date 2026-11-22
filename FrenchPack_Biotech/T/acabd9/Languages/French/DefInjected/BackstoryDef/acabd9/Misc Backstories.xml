@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
+  <ZCB_SoleSurvivor.titleShort>survivant</ZCB_SoleSurvivor.titleShort>
+
+  <!-- EN: survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
+  <ZCB_SoleSurvivor.titleShortFemale>survivant</ZCB_SoleSurvivor.titleShortFemale>
+
   <!-- EN: victim -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->

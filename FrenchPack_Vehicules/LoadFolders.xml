@@ -3,6 +3,8 @@
   <v1.6>
     <!-- rabiosus.vfautoparking -->
     <li IfModActive="rabiosus.vfautoparking">T/e877d7</li>
+    <!-- jaeger972.bettervehicleframework -->
+    <li IfModActive="jaeger972.bettervehicleframework">T/ef3838</li>
     <!-- aoba.motorization.engine -->
     <li IfModActive="aoba.motorization.engine">T/d73583</li>
     <!-- rimthunder.core -->
@@ -35,12 +37,18 @@
     <li IfModActive="idontevenreally.wannadothis.anymore" IfModActiveAll="tgbm.vve.secondary.weapons">T/2b9b05</li>
     <!-- idontevenreally.wannadothis.anymore sans tgbm.vve.secondary.weapons -->
     <li IfModActive="idontevenreally.wannadothis.anymore" IfModNotActive="tgbm.vve.secondary.weapons">T/3594b3</li>
+    <!-- rimthunder.core sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
+    <li IfModActive="rimthunder.core" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">T/3ddfd3</li>
+    <!-- oskarpotocki.vanillavehiclesexpanded sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">T/41cbcb</li>
     <!-- oskarpotocki.vanillavehiclesexpanded avec cruesoe.progressionlessvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModActiveAll="cruesoe.progressionlessvehicles">T/5aa24d</li>
     <!-- oskarpotocki.vanillavehiclesexpandedupgrades sans tgbm.vve.secondary.weapons -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedupgrades" IfModNotActive="tgbm.vve.secondary.weapons">T/5f73ac</li>
     <!-- oskarpotocki.vanillavehiclesexpanded avec ferny.progressionvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModActiveAll="ferny.progressionvehicles">T/628a92</li>
+    <!-- smashphil.vehicleframework sans ferny.betterarchitect -->
+    <li IfModActive="smashphil.vehicleframework" IfModNotActive="ferny.betterarchitect">T/65b065</li>
     <!-- commun aoba.deadmanswitch.ancientcorps + rimthunder.core -->
     <li IfModActive="aoba.deadmanswitch.ancientcorps,rimthunder.core" IfModNotActive="dibolic.FrenchModsPack.Aoba">T/67030b</li>
     <!-- oskarpotocki.vanillavehiclesexpandedupgrades avec tgbm.vve.secondary.weapons -->

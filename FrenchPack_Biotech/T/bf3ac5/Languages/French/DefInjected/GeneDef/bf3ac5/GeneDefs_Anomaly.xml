@@ -106,17 +106,17 @@
   <!-- EN: deadlife dust -->
   <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <RS_DeadlifeDust.label>poussière de vie-morte</RS_DeadlifeDust.label>
+  <RS_DeadlifeDust.label>poussière de résurrection</RS_DeadlifeDust.label>
 
   <!-- EN: Carriers can release a cloud of dust-like substance that will settle on nearby corpses and raise them as shamblers. The shamblers will only attack your enemies. Deadlife dust is made of nano-scale archites that penetrate and reanimate dead tissue at the cellular level. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
-  <RS_DeadlifeDust.description>Les porteurs peuvent libérer un nuage de substance pulvérulente qui se dépose sur les cadavres proches et les relève en hagards. Les hagards n'attaqueront que vos ennemis. La poussière de vie-morte est faite d'archites à l'échelle nanométrique qui pénètrent et raniment les tissus morts au niveau cellulaire.</RS_DeadlifeDust.description>
+  <RS_DeadlifeDust.description>Les porteurs peuvent libérer un nuage de substance pulvérulente qui se dépose sur les cadavres proches et les relève en hagards. Les hagards n'attaqueront que vos ennemis. La poussière de résurrection est faite d'archites à l'échelle nanométrique qui pénètrent et raniment les tissus morts au niveau cellulaire.</RS_DeadlifeDust.description>
 
   <!-- EN: raiser -->
   <RS_DeadlifeDust.symbolPack.wholeNameSymbols.0.symbol>ressusciteur</RS_DeadlifeDust.symbolPack.wholeNameSymbols.0.symbol>
 
   <!-- EN: deadlife -->
-  <RS_DeadlifeDust.symbolPack.prefixSymbols.0.symbol>vie-morte</RS_DeadlifeDust.symbolPack.prefixSymbols.0.symbol>
+  <RS_DeadlifeDust.symbolPack.prefixSymbols.0.symbol>résurrection</RS_DeadlifeDust.symbolPack.prefixSymbols.0.symbol>
 
   <!-- EN: dead -->
   <RS_DeadlifeDust.symbolPack.prefixSymbols.1.symbol>mort</RS_DeadlifeDust.symbolPack.prefixSymbols.1.symbol>

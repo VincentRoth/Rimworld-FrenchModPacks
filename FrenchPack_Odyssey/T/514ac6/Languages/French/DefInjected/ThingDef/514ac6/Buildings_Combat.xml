@@ -1,11 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Steel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelLabel>acier</VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Steel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>acier</VGE_GravshipMinigunTurret.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Steel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelLabel>acier</VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Steel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelGizmoLabel>acier</VGE_GravshipAutocannonTurret.comps.CompRefuelable.fuelGizmoLabel>
+
   <!-- EN: autocannon shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VGE_Bullet_GravshipAutocannon.label>obus de canon auto</VGE_Bullet_GravshipAutocannon.label>
+
+  <!-- EN: Uranium -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelLabel>uranium</VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Uranium -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>uranium</VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: Uranium slugs -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
@@ -18,6 +54,18 @@
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>Balles d'uranium</VGE_GaussHowitzer.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_JavelinLauncher.comps.CompRefuelable.fuelLabel>astrocarburant</VGE_JavelinLauncher.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <VGE_JavelinLauncher.comps.CompRefuelable.fuelGizmoLabel>astrocarburant</VGE_JavelinLauncher.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: Missing rockets -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

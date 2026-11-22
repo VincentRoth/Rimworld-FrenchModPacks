@@ -129,17 +129,17 @@
   <!-- EN: deadlife coil -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <DeadlifeCollar.label>bobine de vie-morte</DeadlifeCollar.label>
+  <DeadlifeCollar.label>bobine de résurrection</DeadlifeCollar.label>
 
   <!-- EN: An installed implant that makes the user far stronger as a shambler, and revives them as one upon death. The implant consists of a strange archo-organ surrounded by twisting bioferrite pipes and uses an archotech shard at it's core to maintain and supercharge any deadlife archites present in the user’s body. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DeadlifeCollar.description>Un implant installé qui rend l'utilisateur bien plus fort sous forme de zombie et le ranime comme tel à sa mort. L'implant se compose d'un étrange archo-organe entouré de conduits de bioferrite tordus et utilise en son cœur un éclat archotech pour entretenir et suralimenter les archites de vie-morte présentes dans le corps de l'utilisateur.</DeadlifeCollar.description>
+  <DeadlifeCollar.description>Un implant installé qui rend l'utilisateur bien plus fort sous forme de zombie et le ranime comme tel à sa mort. L'implant se compose d'un étrange archo-organe entouré de conduits de bioferrite tordus et utilise en son cœur un éclat archotech pour entretenir et suralimenter les archites de résurrection présentes dans le corps de l'utilisateur.</DeadlifeCollar.description>
 
   <!-- EN: deadlife coil -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DeadlifeCollar.labelNoun>bobine de vie-morte</DeadlifeCollar.labelNoun>
+  <DeadlifeCollar.labelNoun>bobine de résurrection</DeadlifeCollar.labelNoun>
 
   <!-- EN: greater shambler -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
@@ -148,7 +148,7 @@
 
   <!-- EN: This dead creature has been re-animated by corrupted archites. Greater shamblers are mindless but stronger, faster and tougher than they were in life. Due to the influence of the deadlife coil supercharging and maintaining the shambler's archites, greater shamblers will not die from metabolic exhaustion. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LTS_SuperShambler.description>Cette créature morte a été réanimée par des archites corrompues. Les grands zombies sont dénués d'esprit, mais plus forts, plus rapides et plus résistants qu'ils ne l'étaient de leur vivant. Grâce à l'influence de la bobine de vie-morte qui suralimente et entretient les archites du zombie, les grands zombies ne meurent pas d'épuisement métabolique.</LTS_SuperShambler.description>
+  <LTS_SuperShambler.description>Cette créature morte a été réanimée par des archites corrompues. Les grands zombies sont dénués d'esprit, mais plus forts, plus rapides et plus résistants qu'ils ne l'étaient de leur vivant. Grâce à l'influence de la bobine de résurrection qui suralimente et entretient les archites du zombie, les grands zombies ne meurent pas d'épuisement métabolique.</LTS_SuperShambler.description>
 
   <!-- EN: greater shambler -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

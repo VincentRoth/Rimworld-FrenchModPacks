@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Who should be credited with [asker_faction_royalFavorLabel] for fulfilling the trade request? -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
+  <!-- Auto (mémoire de traduction, autre mod : automatic.traderships) : à relire -->
+  <BTG_TradeRequest.LetterTextFavorReceiver.slateRef>Qui doit recevoir la faveur [asker_faction_royalFavorLabel] pour avoir satisfait cette commande ?</BTG_TradeRequest.LetterTextFavorReceiver.slateRef>
+
+</LanguageData>

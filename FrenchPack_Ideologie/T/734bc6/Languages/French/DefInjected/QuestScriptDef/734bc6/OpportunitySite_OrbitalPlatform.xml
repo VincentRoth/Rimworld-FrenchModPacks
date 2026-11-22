@@ -217,4 +217,10 @@
     <li>detected-&gt;Scanné</li>
   </OpportunitySite_OrbitalPlatform.questNameRules.rulesStrings>
 
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.10.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_OrbitalPlatform.root.nodes.10.node.nodes.0.label.slateRef>
+
 </LanguageData>

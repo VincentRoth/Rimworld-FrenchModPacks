@@ -41,10 +41,21 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.genie) : à relire -->
   <Rpt_Act_Aid_3>importante</Rpt_Act_Aid_3>
 
+  <!-- EN: Conversion: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <Rpt_LetterConvertOkLabel>Conversion : {0}</Rpt_LetterConvertOkLabel>
+
   <!-- EN: {0} silver -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <Rpt_War_PaidSilver>{0} d'argent</Rpt_War_PaidSilver>
+
+  <!-- EN: Fight -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Rpt_WarDeclared_Fight>combat</Rpt_WarDeclared_Fight>
 
   <!-- EN: absorbed -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->
@@ -76,17 +87,42 @@
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <Rpt_UI_SilverAmount>{0} d'argent</Rpt_UI_SilverAmount>
 
+  <!-- EN: Dismiss -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesshospitality) : à relire -->
+  <Rpt_UI_CourtDismiss>Renvoyer</Rpt_UI_CourtDismiss>
+
   <!-- EN: steady -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.hussar) : à relire -->
   <Rpt_Eco_Normal>posé</Rpt_Eco_Normal>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <Rpt_Exile_ColFaction>Faction</Rpt_Exile_ColFaction>
 
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <Rpt_Exile_Drop>Retirer</Rpt_Exile_Drop>
 
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <Rpt_Chron_All>Tout</Rpt_Chron_All>
+
+  <!-- EN: {0} entries -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <Rpt_Chron_Count>{0} entrées</Rpt_Chron_Count>
+
+  <!-- EN: World -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Rpt_Chron_Cat6>monde</Rpt_Chron_Cat6>
+
   <!-- EN: Economy -->
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <Rpt_Chron_Cat8>Économie</Rpt_Chron_Cat8>
+
+  <!-- EN: Enabled -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
+  <Rpt_UI_AutoOn>Activé</Rpt_UI_AutoOn>
 
   <!-- EN: Enable all -->
   <!-- Auto (mémoire de traduction, autre mod : rhodacordex.enemy.mobiledragoon.restored) : à relire -->
@@ -100,9 +136,17 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <Rpt_UI_ColAuto>Auto</Rpt_UI_ColAuto>
 
+  <!-- EN: Standard -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <Rpt_UI_Policy1>Standard</Rpt_UI_Policy1>
+
   <!-- EN: None -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <Rpt_Doctrine0_Name>Aucune</Rpt_Doctrine0_Name>
+
+  <!-- EN: Size -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <Rpt_Puppet_Ees_EliteN>Taille</Rpt_Puppet_Ees_EliteN>
 
   <!-- EN: None -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -116,6 +160,26 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <Rpt_WW_Stage_None>Aucune</Rpt_WW_Stage_None>
 
+  <!-- EN: Activate -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <Rpt_WW_Dec_TurnOn>Activer</Rpt_WW_Dec_TurnOn>
+
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Rpt_WW_Dec_ExpiredClose>Fermer</Rpt_WW_Dec_ExpiredClose>
+
+  <!-- EN: Manage -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Rpt_PC_Tab_Manage>gestion</Rpt_PC_Tab_Manage>
+
+  <!-- EN: Culture -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Rpt_PC_Tab_Culture>culture</Rpt_PC_Tab_Culture>
+
+  <!-- EN: Default -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Rpt_PC_Stance0>Par défaut</Rpt_PC_Stance0>
+
   <!-- EN: Archotech -->
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <Rpt_PC_Tech_Archotech>Archotech</Rpt_PC_Tech_Archotech>
@@ -128,6 +192,11 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Rpt_PC_None>aucun</Rpt_PC_None>
 
+  <!-- EN: {0} - {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <Rpt_PC_Culture_Line>{0} - {1}</Rpt_PC_Culture_Line>
+
   <!-- EN: Name -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <Rpt_MC_FoundName>Nom</Rpt_MC_FoundName>
@@ -135,6 +204,12 @@
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <Rpt_MC_BlockReset>Réinitialiser</Rpt_MC_BlockReset>
+
+  <!-- EN: Ready -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <Rpt_MC_OvStateOk>Prêts</Rpt_MC_OvStateOk>
 
   <!-- EN: Rename -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -145,6 +220,10 @@
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <Rpt_MC_PromoteCost>{0} d'argent</Rpt_MC_PromoteCost>
 
+  <!-- EN: Steady -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <Rpt_MC_Morale_Band2>stable</Rpt_MC_Morale_Band2>
+
   <!-- EN: Veteran -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <Rpt_MC_Rank3>Vétéran</Rpt_MC_Rank3>
@@ -152,6 +231,10 @@
   <!-- EN: Normal -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <Rpt_MC_Stance_Normal>Normal</Rpt_MC_Stance_Normal>
+
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <Rpt_MC_Renown_B0>Inconnue</Rpt_MC_Renown_B0>
 
   <!-- EN: none -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
@@ -164,6 +247,10 @@
   <!-- EN: Sniper -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Rpt_MC_Trait_Sniper>Sniper</Rpt_MC_Trait_Sniper>
+
+  <!-- EN: Cloak -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <Rpt_MC_Trait_Cloak>Cape</Rpt_MC_Trait_Cloak>
 
   <!-- EN: General -->
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->

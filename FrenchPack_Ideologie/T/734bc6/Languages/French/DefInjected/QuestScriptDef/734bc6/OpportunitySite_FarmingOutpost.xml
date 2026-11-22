@@ -207,4 +207,10 @@
     <li>detected-&gt;Trouvé</li>
   </OpportunitySite_FarmingOutpost.questNameRules.rulesStrings>
 
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <OpportunitySite_FarmingOutpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_FarmingOutpost.root.nodes.9.node.nodes.0.label.slateRef>
+
 </LanguageData>

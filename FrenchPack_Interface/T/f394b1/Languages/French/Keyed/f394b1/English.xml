@@ -1,13 +1,42 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Default -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <GS_DefaultPreset>Par défaut</GS_DefaultPreset>
+
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <GS_Reset>Réinitialiser</GS_Reset>
 
+  <!-- EN: Continue -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <GS_CacheContinue>Continuer</GS_CacheContinue>
+
+  <!-- EN: Interface -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <GS_InterfaceGroup>Interface</GS_InterfaceGroup>
+
+  <!-- EN: Quality -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <GS_MipMapQualityMode>Qualité</GS_MipMapQualityMode>
+
   <!-- EN: Reset to defaults -->
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <GS_ResetToDefaults>Rétablir les valeurs par défaut</GS_ResetToDefaults>
+
+  <!-- EN: Apply -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <GS_ApplySettings>Appliquer</GS_ApplySettings>
+
+  <!-- EN: Default -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <GS_PreviewDefault>Par défaut</GS_PreviewDefault>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <GS_ClearSearch>Effacer</GS_ClearSearch>
 
   <!-- EN: {0} -->
   <!-- Conserver tels quels : {0} -->

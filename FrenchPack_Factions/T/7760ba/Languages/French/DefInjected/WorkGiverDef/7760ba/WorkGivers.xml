@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stand by -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.gastronomy) : à relire -->
+  <Storefront_StandBy.label>se tenir prêt</Storefront_StandBy.label>
+
+  <!-- EN: stand by -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.gastronomy) : à relire -->
+  <Storefront_StandBy.verb>se tenir prêt</Storefront_StandBy.verb>
+
+  <!-- EN: standing by -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.gastronomy) : à relire -->
+  <Storefront_StandBy.gerund>se tient prêt</Storefront_StandBy.gerund>
+
+</LanguageData>

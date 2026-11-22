@@ -160,28 +160,28 @@
   <!-- EN: install deadlife coil -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <InstallDeadlifeCollar.label>installer une bobine de vie-morte</InstallDeadlifeCollar.label>
+  <InstallDeadlifeCollar.label>installer une bobine de résurrection</InstallDeadlifeCollar.label>
 
   <!-- EN: Install deadlife coil. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallDeadlifeCollar.description>Installe une bobine de vie-morte.</InstallDeadlifeCollar.description>
+  <InstallDeadlifeCollar.description>Installe une bobine de résurrection.</InstallDeadlifeCollar.description>
 
   <!-- EN: Installing deadlife coil. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallDeadlifeCollar.jobString>Installe la bobine de vie-morte.</InstallDeadlifeCollar.jobString>
+  <InstallDeadlifeCollar.jobString>Installe la bobine de résurrection.</InstallDeadlifeCollar.jobString>
 
   <!-- EN: remove deadlife coil -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <RemoveDeadlifeCollar.label>retirer une bobine de vie-morte</RemoveDeadlifeCollar.label>
+  <RemoveDeadlifeCollar.label>retirer une bobine de résurrection</RemoveDeadlifeCollar.label>
 
   <!-- EN: Remove deadlife coil. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <RemoveDeadlifeCollar.description>Retire une bobine de vie-morte.</RemoveDeadlifeCollar.description>
+  <RemoveDeadlifeCollar.description>Retire une bobine de résurrection.</RemoveDeadlifeCollar.description>
 
   <!-- EN: Removing deadlife coil. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <RemoveDeadlifeCollar.jobString>Retire la bobine de vie-morte.</RemoveDeadlifeCollar.jobString>
+  <RemoveDeadlifeCollar.jobString>Retire la bobine de résurrection.</RemoveDeadlifeCollar.jobString>
 
   <!-- EN: install retributive impaler -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

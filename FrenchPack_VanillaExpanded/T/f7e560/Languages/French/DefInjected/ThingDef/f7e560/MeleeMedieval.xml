@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: heavy mace -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEM2_MeleeWeapon_HeavyMace.label>masse lourde</VFEM2_MeleeWeapon_HeavyMace.label>
+
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -13,6 +19,12 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEM2_MeleeWeapon_HeavyMace.tools.head.label>tête</VFEM2_MeleeWeapon_HeavyMace.tools.head.label>
 
+  <!-- EN: dane axe -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEM2_MeleeWeapon_DaneAxe.label>hache danoise</VFEM2_MeleeWeapon_DaneAxe.label>
+
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -24,6 +36,12 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEM2_MeleeWeapon_DaneAxe.tools.edge.label>tranchant</VFEM2_MeleeWeapon_DaneAxe.tools.edge.label>
+
+  <!-- EN: claymore -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEM2_MeleeWeapon_Claymore.label>claymore</VFEM2_MeleeWeapon_Claymore.label>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -43,6 +61,12 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEM2_MeleeWeapon_Claymore.tools.edge.label>tranchant</VFEM2_MeleeWeapon_Claymore.tools.edge.label>
 
+  <!-- EN: halberd -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEM2_MeleeWeapon_Halberd.label>hallebarde</VFEM2_MeleeWeapon_Halberd.label>
+
   <!-- EN: point -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -54,6 +78,12 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEM2_MeleeWeapon_Halberd.tools.edge.label>tranchant</VFEM2_MeleeWeapon_Halberd.tools.edge.label>
+
+  <!-- EN: pike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEM2_MeleeWeapon_Pike.label>pique</VFEM2_MeleeWeapon_Pike.label>
 
   <!-- EN: point -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -78,6 +108,12 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEM2_MeleeWeapon_Shortsword.tools.edge.label>tranchant</VFEM2_MeleeWeapon_Shortsword.tools.edge.label>
+
+  <!-- EN: flail -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VFEM2_MeleeWeapon_Flail.label>fléau</VFEM2_MeleeWeapon_Flail.label>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

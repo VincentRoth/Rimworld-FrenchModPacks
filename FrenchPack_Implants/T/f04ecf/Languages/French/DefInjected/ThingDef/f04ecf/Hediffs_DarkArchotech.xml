@@ -58,11 +58,11 @@
   <!-- EN: deadlife coil -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <DeadlifeCollar.label>bobine de vie-morte</DeadlifeCollar.label>
+  <DeadlifeCollar.label>bobine de résurrection</DeadlifeCollar.label>
 
   <!-- EN: An implant that makes the user far stronger as a shambler, and revives them as one upon death. The implant consists of a strange archo-organ surrounded by twisting bioferrite pipes and uses an archotech shard at it's core to maintain and supercharge any deadlife archites present in the user’s body. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DeadlifeCollar.description>Un implant qui rend l'utilisateur bien plus fort sous forme de zombie et le ranime comme tel à sa mort. L'implant se compose d'un étrange archo-organe entouré de conduits de bioferrite tordus et utilise en son cœur un éclat archotech pour entretenir et suralimenter les archites de vie-morte présentes dans le corps de l'utilisateur.</DeadlifeCollar.description>
+  <DeadlifeCollar.description>Un implant qui rend l'utilisateur bien plus fort sous forme de zombie et le ranime comme tel à sa mort. L'implant se compose d'un étrange archo-organe entouré de conduits de bioferrite tordus et utilise en son cœur un éclat archotech pour entretenir et suralimenter les archites de résurrection présentes dans le corps de l'utilisateur.</DeadlifeCollar.description>
 
   <!-- EN: retributive impaler -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

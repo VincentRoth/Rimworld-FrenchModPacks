@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Ranged -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PrimaryWeaponMode_option_Ranged>Distance</PrimaryWeaponMode_option_Ranged>
+
+  <!-- EN: Melee -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PrimaryWeaponMode_option_Melee>Mêlée</PrimaryWeaponMode_option_Melee>
+
   <!-- EN: Never -->
   <!-- Contexte: Option / entrée de menu -->
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
@@ -17,6 +27,12 @@
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <PresetCustom_title>Personnalisée</PresetCustom_title>
 
+  <!-- EN: Excessive -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <Preset4_title>Démesurée</Preset4_title>
+
   <!-- EN: None -->
   <!-- Contexte: Option / entrée de menu -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -26,5 +42,20 @@
   <!-- Contexte: Option / entrée de menu -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <Preset_option_Custom>Personnalisée</Preset_option_Custom>
+
+  <!-- EN: Excessive -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <Preset_option_Excessive>Démesurée</Preset_option_Excessive>
+
+  <!-- EN: Melee -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <WeaponListKind_option_Melee>Mêlée</WeaponListKind_option_Melee>
+
+  <!-- EN: Ranged -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <WeaponListKind_option_Ranged>Distance</WeaponListKind_option_Ranged>
 
 </LanguageData>

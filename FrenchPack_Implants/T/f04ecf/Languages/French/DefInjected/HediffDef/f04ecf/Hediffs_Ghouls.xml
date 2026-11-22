@@ -22,25 +22,25 @@
   <!-- EN: deadlife venom claw -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <DeadlifeVenomClaw.label>griffe au venin de vie-morte</DeadlifeVenomClaw.label>
+  <DeadlifeVenomClaw.label>griffe au venin de résurrection</DeadlifeVenomClaw.label>
 
   <!-- EN: a deadlife venom claw -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <DeadlifeVenomClaw.labelNoun>une griffe au venin de vie-morte</DeadlifeVenomClaw.labelNoun>
+  <DeadlifeVenomClaw.labelNoun>une griffe au venin de résurrection</DeadlifeVenomClaw.labelNoun>
 
   <!-- EN: A bioferrite power claw has been surgically implanted on this ghoul. It's jagged bioferrite digits are coated in a deadlife venom. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DeadlifeVenomClaw.description>Une griffe motorisée en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de vie-morte.</DeadlifeVenomClaw.description>
+  <DeadlifeVenomClaw.description>Une griffe motorisée en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de résurrection.</DeadlifeVenomClaw.description>
 
   <!-- EN: deadlife venom claw -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <DeadlifeVenomClaw.comps.HediffComp_VerbGiver.tools.deadlife_venom_claw.label>griffe au venin de vie-morte</DeadlifeVenomClaw.comps.HediffComp_VerbGiver.tools.deadlife_venom_claw.label>
+  <DeadlifeVenomClaw.comps.HediffComp_VerbGiver.tools.deadlife_venom_claw.label>griffe au venin de résurrection</DeadlifeVenomClaw.comps.HediffComp_VerbGiver.tools.deadlife_venom_claw.label>
 
   <!-- EN: deadlife venom -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <DeadlifeVenom.label>venin de vie-morte</DeadlifeVenom.label>
+  <DeadlifeVenom.label>venin de résurrection</DeadlifeVenom.label>
 
   <!-- EN: This creature has corrupt archites in their bloodstream. While this doesn't inherently harm them, they will immediately begin to raise as a shambler upon death. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
@@ -50,7 +50,7 @@
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DeadlifeVenom.labelNoun>venin de vie-morte</DeadlifeVenom.labelNoun>
+  <DeadlifeVenom.labelNoun>venin de résurrection</DeadlifeVenom.labelNoun>
 
   <!-- EN: metabolic engine -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->

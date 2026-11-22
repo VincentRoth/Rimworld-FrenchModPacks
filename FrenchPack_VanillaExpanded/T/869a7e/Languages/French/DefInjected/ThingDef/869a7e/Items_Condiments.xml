@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: agave nectar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
+  <VCE_AgaveNectar.label>nectar d'agave</VCE_AgaveNectar.label>
+
+  <!-- EN: mayo -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
+  <VCE_Mayo.label>mayonnaise</VCE_Mayo.label>
+
+  <!-- EN: smokeleaf butter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
+  <VCE_SmokeleafButter.label>beurre de smokeleaf</VCE_SmokeleafButter.label>
+
+  <!-- EN: chocolate syrup -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
+  <VCE_ChocolateSyrup.label>sirop de chocolat</VCE_ChocolateSyrup.label>
+
+</LanguageData>

@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Appearance -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <MN_AppearanceHeader>Apparence</MN_AppearanceHeader>
+
+  <!-- EN: Active conditions -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <MN_RowConditions>Conditions d'activation</MN_RowConditions>
+
+  <!-- EN: Quests -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.pacingmanager) : à relire -->
+  <MN_CatL_Quest>Quêtes</MN_CatL_Quest>
+
+  <!-- EN: Caravans -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <MN_CatL_Caravan>Caravanes</MN_CatL_Caravan>
+
+  <!-- EN: Research -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
+  <MN_CatL_Research>Recherche</MN_CatL_Research>
+
+  <!-- EN: Research -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
+  <MN_CatS_Research>Recherche</MN_CatS_Research>
+
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <MN_Sev_Info>Infos</MN_Sev_Info>
@@ -22,5 +48,18 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <MN_BtnDelete>Supprimer</MN_BtnDelete>
+
+  <!-- EN: Health -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MN_VitHealth>Santé</MN_VitHealth>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <MN_VitFood>nourriture</MN_VitFood>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <MN_ILE_Upcoming>{0} : {1}</MN_ILE_Upcoming>
 
 </LanguageData>

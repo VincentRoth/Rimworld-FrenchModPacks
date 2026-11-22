@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Art -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Marker_Art>art</Marker_Art>
+
   <!-- EN: Bomb -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->
   <Marker_Bomb>Bombe</Marker_Bomb>
@@ -13,12 +17,48 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Marker_Grenadier>Grenadier</Marker_Grenadier>
 
+  <!-- EN: Fight -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Marker_Fight>combat</Marker_Fight>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Marker_Food>nourriture</Marker_Food>
+
+  <!-- EN: Gear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Marker_Gear>équipement</Marker_Gear>
+
   <!-- EN: Load -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <Marker_Haul>Charger</Marker_Haul>
 
+  <!-- EN: Medicine -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <Marker_Med>médecine</Marker_Med>
+
   <!-- EN: Miner -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Marker_Miner>Mineur</Marker_Miner>
+
+  <!-- EN: No -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <Marker_No>Non</Marker_No>
+
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <Marker_Unknown>Inconnue</Marker_Unknown>
+
+  <!-- EN: Meditation -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Marker_Meditation>méditation</Marker_Meditation>
+
+  <!-- EN: Implants -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <Marker_Augmented>implants</Marker_Augmented>
+
+  <!-- EN: Bionics -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
+  <Marker_ArmPlus>bioniques</Marker_ArmPlus>
 
 </LanguageData>

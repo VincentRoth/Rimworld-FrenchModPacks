@@ -236,7 +236,9 @@ foreach ($id in $choix.Keys) {
 foreach ($r in $inv) { $ex = $existing[$r.packageId]; if ($ex -and $ex -ne $assign[$r.packageId]) { $reason[$r.packageId] += " (était dans $ex)" } }
 
 $rows = foreach ($r in $inv) {
-    if ($r.auteurs -match 'Dibolic' -or (Is-Trad $r)) { continue }
+    # a manual choice (Choix_familles.csv) keeps a mod the detection takes for a translation mod
+    # (ex. Room Quality Colors: only Languages, re-labels Core room stats, its own French is poor)
+    if ($r.auteurs -match 'Dibolic' -or ((Is-Trad $r) -and -not $choix[$r.packageId])) { continue }
     $active = $r.actif -eq '1'
     $sameAuthor = $false
     if ($central[$r.packageId]) {

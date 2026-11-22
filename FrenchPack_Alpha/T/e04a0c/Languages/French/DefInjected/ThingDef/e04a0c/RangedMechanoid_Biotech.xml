@@ -7,6 +7,12 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_Gun_HellsphereOrbital.tools.barrel.label>canon</AM_Gun_HellsphereOrbital.tools.barrel.label>
 
+  <!-- EN: coil lance -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <AM_Gun_CoilLance.label>lance électromagnétique</AM_Gun_CoilLance.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -19,6 +25,12 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_Gun_CoilLance.tools.barrel.label>canon</AM_Gun_CoilLance.tools.barrel.label>
 
+  <!-- EN: coil lance -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <AM_Gun_CoilLance.verbs.Verb_Shoot.label>lance électromagnétique</AM_Gun_CoilLance.verbs.Verb_Shoot.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -30,6 +42,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_Gun_AcidSpewer.tools.barrel.label>canon</AM_Gun_AcidSpewer.tools.barrel.label>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <AM_Gun_HeavyLaser.verbs.Standard.label>Standard</AM_Gun_HeavyLaser.verbs.Standard.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -91,10 +109,22 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_Gun_MiniNeedle.tools.barrel.label>canon</AM_Gun_MiniNeedle.tools.barrel.label>
 
+  <!-- EN: mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial) : à relire -->
+  <AM_MechanoidMortar.label>mortier</AM_MechanoidMortar.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_MechanoidMortar.tools.barrel.label>canon</AM_MechanoidMortar.tools.barrel.label>
+
+  <!-- EN: mortar -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial) : à relire -->
+  <AM_MechanoidMortar.verbs.Verb_Shoot.label>mortier</AM_MechanoidMortar.verbs.Verb_Shoot.label>
 
 </LanguageData>

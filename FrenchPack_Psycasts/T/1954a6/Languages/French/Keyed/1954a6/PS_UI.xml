@@ -10,8 +10,59 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <PS_Cancel>Annuler</PS_Cancel>
 
+  <!-- EN: Any -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <PS_PilgrimUnbound>Toutes</PS_PilgrimUnbound>
+
+  <!-- EN: Reset all -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <PS_SpecResetAll>Tout rétablir</PS_SpecResetAll>
+
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <PS_SpecApply>Appliquer</PS_SpecApply>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <PS_SpecClear>Effacer</PS_SpecClear>
+
+  <!-- EN: Undiscovered -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <PS_Undiscovered>Non découvert</PS_Undiscovered>
+
+  <!-- EN: Selected: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <PS_RosterSelected>Sélection : {0}</PS_RosterSelected>
+
+  <!-- EN: Meditation -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <PS_ColMeditation>méditation</PS_ColMeditation>
+
   <!-- EN: None -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <PS_BarComaOff>Aucune</PS_BarComaOff>
+
+  <!-- EN: Damage -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PS_Stat_Power>Dégâts</PS_Stat_Power>
+
+  <!-- EN: Range -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PS_Stat_Range>Portée</PS_Stat_Range>
+
+  <!-- EN: Cooldown -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <PS_Stat_Cooldown>Récupération</PS_Stat_Cooldown>
+
+  <!-- EN: Radius -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <PS_FxRadius>Rayon</PS_FxRadius>
 
 </LanguageData>

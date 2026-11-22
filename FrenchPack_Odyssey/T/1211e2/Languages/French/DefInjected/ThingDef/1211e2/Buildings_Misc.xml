@@ -7,4 +7,16 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <SOA_HeavyDropship.comps.CompLaunchable.cooldownEndedMessage>{0} est de nouveau prêt à décoller.</SOA_HeavyDropship.comps.CompLaunchable.cooldownEndedMessage>
 
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <SOA_HeavyDropship.comps.CompRefuelable.fuelLabel>astrocarburant</SOA_HeavyDropship.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Astrofuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <SOA_HeavyDropship.comps.CompRefuelable.fuelGizmoLabel>astrocarburant</SOA_HeavyDropship.comps.CompRefuelable.fuelGizmoLabel>
+
 </LanguageData>

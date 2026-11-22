@@ -13,6 +13,12 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_Autocannon.tools.barrel.label>canon</VWE_Gun_Autocannon.tools.barrel.label>
 
+  <!-- EN: handheld mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_HandheldMortar.label>mortier portatif</VWE_Gun_HandheldMortar.label>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -24,6 +30,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_HandheldMortar.tools.barrel.label>canon</VWE_Gun_HandheldMortar.tools.barrel.label>
+
+  <!-- EN: handheld mortar -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_HandheldMortar.verbs.Verb_Shoot.label>mortier portatif</VWE_Gun_HandheldMortar.verbs.Verb_Shoot.label>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -37,6 +49,12 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_HeavyFlamer.tools.barrel.label>canon</VWE_Gun_HeavyFlamer.tools.barrel.label>
 
+  <!-- EN: swarm missile launcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_SwarmMissileLauncher.label>lance-missiles en essaim</VWE_Gun_SwarmMissileLauncher.label>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -49,11 +67,23 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_SwarmMissileLauncher.tools.barrel.label>canon</VWE_Gun_SwarmMissileLauncher.tools.barrel.label>
 
+  <!-- EN: swarm missile launcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_SwarmMissileLauncher.verbs.Verb_Shoot.label>lance-missiles en essaim</VWE_Gun_SwarmMissileLauncher.verbs.Verb_Shoot.label>
+
   <!-- EN: swarm rocket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
   <VWE_Bullet_SwarmRocket.label>roquette en essaim</VWE_Bullet_SwarmRocket.label>
+
+  <!-- EN: uranium slug rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_UraniumSlugRifle.label>fusil à balles d'uranium</VWE_Gun_UraniumSlugRifle.label>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -66,5 +96,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_UraniumSlugRifle.tools.barrel.label>canon</VWE_Gun_UraniumSlugRifle.tools.barrel.label>
+
+  <!-- EN: uranium slug rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_UraniumSlugRifle.verbs.Verb_Shoot.label>fusil à balles d'uranium</VWE_Gun_UraniumSlugRifle.verbs.Verb_Shoot.label>
 
 </LanguageData>

@@ -1,8 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Plants -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <NPM_Plants>plantes</NPM_Plants>
+
+  <!-- EN: Pollution -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <NPM_Pollution>pollution</NPM_Pollution>
+
+  <!-- EN: Market value -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <NPM_MarketValueShort>Valeur marchande</NPM_MarketValueShort>
+
   <!-- EN: None -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <NPM_None>Aucune</NPM_None>
+
+  <!-- EN: darkness -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <NPM_DateCalcTip_Darkness>obscurité</NPM_DateCalcTip_Darkness>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <NPM_Filter_Category_Food>nourriture</NPM_Filter_Category_Food>
+
+  <!-- EN: Animals -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <NPM_Filter_Category_Animals>animaux</NPM_Filter_Category_Animals>
+
+  <!-- EN: Medicine -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <NPM_Filter_Category_Medicine>médecine</NPM_Filter_Category_Medicine>
+
+  <!-- EN: Drugs -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <NPM_Filter_Category_Drug>drogues</NPM_Filter_Category_Drug>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <NPM_Filter_Category_Misc>Autres</NPM_Filter_Category_Misc>
+
+  <!-- EN: Trees -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <NPM_Filter_Category_Tree>Arbres</NPM_Filter_Category_Tree>
+
+  <!-- EN: Pollution -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <NPM_Filter_Category_Pollution>pollution</NPM_Filter_Category_Pollution>
 
 </LanguageData>

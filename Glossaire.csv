@@ -140,3 +140,14 @@ belt (apparel layer);utilitaire;interface;couche de vêtement et emplacement d'i
 sway (weapon);balancement;statistique;balancement de l'arme (CE), à ne pas confondre avec le recul;WeaponStats;;validé;21/11/2026;
 trader ship / space trader;vaisseau marchand / marchand spatial;objet;vaisseau qui se pose sur la carte pour commercer;Trader ships;;validé;21/11/2026;
 projector (small / large / grand);petit / grand projecteur, projecteur monumental;bâtiment;projecteurs holographiques (projections et trônes projecteurs suivent la même échelle);EGI Holograms and Projectors;;validé;21/11/2026;
+vehicle caravan;caravane motorisée;interface;caravane formée avec des véhicules;Vehicle Framework;;validé;22/11/2026;
+stash vehicles;laisser les véhicules;interface;continuer à pied en laissant les véhicules sur la carte du monde;Vehicle Framework;;validé;22/11/2026;
+(mech) shutdown;mise en veille;mécanique;mécanoïde qui s'arrête au repos (zones, modes de travail);WVC - Work Modes;s'est désactivé (self-shutdown);validé;22/11/2026;l'officiel dit « veille d'auto-recharge » pour dormant self-charging
+overmind (mech hive);supra-esprit collectif;lore;esprit collectif des ruches mécanoïdes;Mechanitor Encounters;;validé;22/11/2026;
+array node;nœud de réseau;bâtiment;émetteur qui ajoute de la bande passante;Mechanitor Encounters;band node = nœud de bande;validé;22/11/2026;
+carpet (JF);moquette;sol;tapis de sol coloré ou doré;[JF] Geometric Floors, [JF] Royal Carpets;carpet = moquette;validé;22/11/2026;terme officiel, déjà employé pour Royal Carpets
+gilded tile;carrelage doré;sol;carrelage de pierre à motifs dorés;[JF] Geometric Floors;gold tile = carrelage en or;validé;22/11/2026;
+reverse engineering;rétro-ingénierie;recherche;catégorie d'opportunité de recherche;Research Reinvented;;validé;22/11/2026;
+field research kit;kit de recherche de terrain;objet;kit portable de recherche;Research Reinvented;;validé;22/11/2026;
+lover (Romance On The Rim);l'être aimé / ma moitié;colon;partenaire amoureux, sans accord de genre;Romance On The Rim;;validé;22/11/2026;« ma moitié » dans les libellés courts, « l'être aimé » dans les phrases
+canister (CE ammo);mitraille;munition;type de munition CE à plombs;Ancient mining industry;;validé;22/11/2026;

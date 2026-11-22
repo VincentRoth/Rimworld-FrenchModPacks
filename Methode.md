@@ -63,6 +63,7 @@ Pour que l'utilisateur puisse désactiver un mod `[Fr]` d'un autre auteur, tous 
 2. **Traduction** du mod cible, selon les étapes d'une famille. La traduction tierce reste une référence : on ne la lit qu'après.
 3. **Comparaison** clé par clé avec la traduction tierce : `extract.cmd --compare-ref <packageId> --ref <ID Workshop de la traduction>` (détail dans `out\<packageId>\compare-ref.csv`) :
    - clés qu'elle seule traduit : vérifier dans le mod (dossiers de version, DLL) si ce sont d'anciennes versions ou un texte que notre extraction a manqué ;
+   - `extraction ?` dans le CSV : le champ existe dans la def actuelle ; à vérifier dans le mod (22/11 : 40 textes de Research Reinvented réellement manqués, corrigé dans l'extracteur) ;
    - termes différents : relire les libellés courts. Ils révèlent les contextes manqués (21/11 : *sway* = balancement et non recul ; *belt* = « utilitaire », comme l'officiel).
 4. **Bilan** : le mod de traduction est désactivable quand toutes ses cibles actives sont à 100 % (colonne `desactivable` de `Inventaire\Traductions_tierces.csv`, après `New-Inventaire.ps1 -SkipScan -SkipMeasure` ; vérifier aussi la colonne `autresApports`). Une entrée vide en anglais est laissée vide et comptée comme traduite (depuis le 21/11/2026).
 

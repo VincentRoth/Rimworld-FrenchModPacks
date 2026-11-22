@@ -205,4 +205,10 @@
     <li>detected-&gt;Mis au jour</li>
   </OpportunitySite_BlackMarketOutpost.questNameRules.rulesStrings>
 
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
+  <OpportunitySite_BlackMarketOutpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_BlackMarketOutpost.root.nodes.9.node.nodes.0.label.slateRef>
+
 </LanguageData>

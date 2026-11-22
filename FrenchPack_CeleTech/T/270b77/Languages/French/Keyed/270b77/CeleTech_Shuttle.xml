@@ -5,23 +5,69 @@
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_UI_Launch>Décoller</CT_Shuttle_UI_Launch>
 
+  <!-- EN: Medical -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Page_Medical>médical</CT_Shuttle_Page_Medical>
+
+  <!-- EN: Cooldown -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Main_Cooldown>Récupération</CT_Shuttle_Main_Cooldown>
+
+  <!-- EN: Range -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Main_Range>Portée</CT_Shuttle_Main_Range>
+
+  <!-- EN: Default -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Main_Default>Par défaut</CT_Shuttle_Main_Default>
+
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_Main_Remove>Retirer</CT_Shuttle_Main_Remove>
+
+  <!-- EN: Manage -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Main_Manage>gestion</CT_Shuttle_Main_Manage>
 
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Main_Module>Module</CT_Shuttle_Main_Module>
 
+  <!-- EN: Locked -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Main_Locked>Verrouillés</CT_Shuttle_Main_Locked>
+
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Main_Cancel>Annuler</CT_Shuttle_Main_Cancel>
+
+  <!-- EN: Enabled -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
+  <CT_Shuttle_Main_Enabled>Activé</CT_Shuttle_Main_Enabled>
 
   <!-- EN: Module -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Medical_ModuleStatus>Module</CT_Shuttle_Medical_ModuleStatus>
+
+  <!-- EN: Power -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Medical_PowerStatus>énergie</CT_Shuttle_Medical_PowerStatus>
+
+  <!-- EN: Beds -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfurniture) : à relire -->
+  <CT_Shuttle_Medical_BedStatus>lits</CT_Shuttle_Medical_BedStatus>
+
+  <!-- EN: Medicine -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Medical_MedicineStatus>médecine</CT_Shuttle_Medical_MedicineStatus>
 
   <!-- EN: Doctor -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
@@ -31,23 +77,102 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Medical_AdmissionMode_Pending>En attente</CT_Shuttle_Medical_AdmissionMode_Pending>
 
+  <!-- EN: Beds -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfurniture) : à relire -->
+  <CT_Shuttle_Medical_Metric_Beds>lits</CT_Shuttle_Medical_Metric_Beds>
+
   <!-- EN: Pending -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Medical_Metric_Pending>En attente</CT_Shuttle_Medical_Metric_Pending>
+
+  <!-- EN: Medicine -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Medical_Metric_Medicine>médecine</CT_Shuttle_Medical_Metric_Medicine>
+
+  <!-- EN: Power -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Medical_Vital_Power>énergie</CT_Shuttle_Medical_Vital_Power>
+
+  <!-- EN: Damage -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Defense_Damage>Dégâts</CT_Shuttle_Defense_Damage>
+
+  <!-- EN: Cooldown -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Defense_Cooldown>Récupération</CT_Shuttle_Defense_Cooldown>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_Defense_InfoFieldFormat>{0} : {1}</CT_Shuttle_Defense_InfoFieldFormat>
+
+  <!-- EN: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <CT_Shuttle_Defense_AmmoMeterCountFormat>{0} / {1}</CT_Shuttle_Defense_AmmoMeterCountFormat>
+
+  <!-- EN: standby -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_Defense_CardReloadStandby>veille</CT_Shuttle_Defense_CardReloadStandby>
+
+  <!-- EN: Weapons -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Defense_Metric_OnlineWeapons_Short>armes</CT_Shuttle_Defense_Metric_OnlineWeapons_Short>
+
+  <!-- EN: Shield -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <CT_Shuttle_Defense_Metric_Shield_Short>Bouclier</CT_Shuttle_Defense_Metric_Shield_Short>
+
+  <!-- EN: Dining -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.gastronomy) : à relire -->
+  <CT_Shuttle_Crew_Activity_Dining>Restaurant</CT_Shuttle_Crew_Activity_Dining>
+
+  <!-- EN: Standing by -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_Crew_Activity_Standby>En attente</CT_Shuttle_Crew_Activity_Standby>
 
   <!-- EN: Colonist -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_Crew_Colonist>colon</CT_Shuttle_Crew_Colonist>
 
+  <!-- EN: Yes -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_Yes>Oui</CT_Shuttle_Yes>
+
+  <!-- EN: No -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_No>Non</CT_Shuttle_No>
+
+  <!-- EN: Shield -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <CT_Shuttle_ShieldSection>Bouclier</CT_Shuttle_ShieldSection>
+
   <!-- EN: none -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CT_Shuttle_ShieldInterceptNone>aucun</CT_Shuttle_ShieldInterceptNone>
+
+  <!-- EN: Radius -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <CT_Shuttle_ShieldRadiusLabel>Rayon</CT_Shuttle_ShieldRadiusLabel>
 
   <!-- EN: active -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_ShieldStatusActive>actif</CT_Shuttle_ShieldStatusActive>
+
+  <!-- EN: Status: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <CT_Shuttle_ShieldStatusLine>État : {0}</CT_Shuttle_ShieldStatusLine>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_WeaponClearTarget>Effacer</CT_Shuttle_WeaponClearTarget>
 
   <!-- EN: none -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
@@ -57,6 +182,10 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_WeaponRole_Rocket>Roquette</CT_Shuttle_WeaponRole_Rocket>
 
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_WeaponRole_Unknown>Inconnue</CT_Shuttle_WeaponRole_Unknown>
+
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_UI_RemoveModule>Retirer</CT_Shuttle_UI_RemoveModule>
@@ -65,13 +194,65 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_UI_ModuleReplace_Cancel>Annuler</CT_Shuttle_UI_ModuleReplace_Cancel>
 
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_UI_ModuleReplace_Close>Fermer</CT_Shuttle_UI_ModuleReplace_Close>
+
+  <!-- EN: Locked -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_UI_ModuleReplace_Status_Locked>Verrouillés</CT_Shuttle_UI_ModuleReplace_Status_Locked>
+
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_UI_SegmentInstall_Close>Fermer</CT_Shuttle_UI_SegmentInstall_Close>
+
+  <!-- EN: Locked -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_UI_SegmentInstall_Status_Locked>Verrouillés</CT_Shuttle_UI_SegmentInstall_Status_Locked>
+
   <!-- EN: active -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_UI_RefrigeratedCargoActiveShort>actif</CT_Shuttle_UI_RefrigeratedCargoActiveShort>
 
+  <!-- EN: inactive -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_UI_RefrigeratedCargoInactiveShort>inactive</CT_Shuttle_UI_RefrigeratedCargoInactiveShort>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_UI_ClearFilter>Effacer</CT_Shuttle_UI_ClearFilter>
+
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_UI_Close>Fermer</CT_Shuttle_UI_Close>
+
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_UI_Cancel>Annuler</CT_Shuttle_UI_Cancel>
+
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_UI_Apply>Appliquer</CT_Shuttle_UI_Apply>
+
+  <!-- EN: Loaded -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <CT_Shuttle_Cargo_Loaded>Fortunée</CT_Shuttle_Cargo_Loaded>
+
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Cargo_Unknown>Inconnue</CT_Shuttle_Cargo_Unknown>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Cargo_Other>Autres</CT_Shuttle_Cargo_Other>
+
+  <!-- EN: Animals -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Cargo_Animals>animaux</CT_Shuttle_Cargo_Animals>
 
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -83,6 +264,10 @@
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->
   <CT_Shuttle_Command_ExternalRuntimeOwnerUnknown>inconnu</CT_Shuttle_Command_ExternalRuntimeOwnerUnknown>
 
+  <!-- EN: Add -->
+  <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
+  <CT_Shuttle_Cargo_AddCount>Ajouter</CT_Shuttle_Cargo_AddCount>
+
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_Cargo_RemoveCount>Retirer</CT_Shuttle_Cargo_RemoveCount>
@@ -91,15 +276,80 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Cargo_CancelPartial>Annuler</CT_Shuttle_Cargo_CancelPartial>
 
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Cargo_Action_All>Tout</CT_Shuttle_Cargo_Action_All>
+
+  <!-- EN: Source -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Cargo_Source>Source</CT_Shuttle_Cargo_Source>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Cargo_Category_Food>nourriture</CT_Shuttle_Cargo_Category_Food>
+
+  <!-- EN: Weapons -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Cargo_Category_Weapons>armes</CT_Shuttle_Cargo_Category_Weapons>
+
+  <!-- EN: Apparel -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Cargo_Category_Apparel>Vêtements</CT_Shuttle_Cargo_Category_Apparel>
+
+  <!-- EN: Chunks -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_Cargo_Category_Chunks>Blocs</CT_Shuttle_Cargo_Category_Chunks>
+
+  <!-- EN: Plants -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Cargo_Category_Plants>plantes</CT_Shuttle_Cargo_Category_Plants>
+
+  <!-- EN: Corpses -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Cargo_Category_Corpses>Cadavres</CT_Shuttle_Cargo_Category_Corpses>
+
+  <!-- EN: Mechanoids -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Crew_Mechanoids>mécanoïdes</CT_Shuttle_Crew_Mechanoids>
+
+  <!-- EN: Animals -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Crew_Animals>animaux</CT_Shuttle_Crew_Animals>
+
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_QuickAction_Launch>Décoller</CT_Shuttle_QuickAction_Launch>
+
+  <!-- EN: Return -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_ShuttleCrew_DetailsClose>Retour</CT_ShuttleCrew_DetailsClose>
+
+  <!-- EN: Yes -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_ShuttleCrew_Yes>Oui</CT_ShuttleCrew_Yes>
+
+  <!-- EN: No -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_ShuttleCrew_No>Non</CT_ShuttleCrew_No>
 
   <!-- EN: Pending -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_UI_Status_Pending>En attente</CT_Shuttle_UI_Status_Pending>
+
+  <!-- EN: Dining -->
+  <!-- Auto (mémoire de traduction, autre mod : orion.gastronomy) : à relire -->
+  <CT_Shuttle_HabitatPanel_Dining>Restaurant</CT_Shuttle_HabitatPanel_Dining>
+
+  <!-- EN: {0}: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_HabitatPanel_UrgentNeed>{0} : {1}</CT_Shuttle_HabitatPanel_UrgentNeed>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_HabitatPanel_FoodNeed>nourriture</CT_Shuttle_HabitatPanel_FoodNeed>
 
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -125,6 +375,10 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_HabitatJoyConfig_Module>Module</CT_Shuttle_HabitatJoyConfig_Module>
 
+  <!-- EN: Medicine -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_MedicalBay_TendPatientWithMedicine>médecine</CT_Shuttle_MedicalBay_TendPatientWithMedicine>
+
   <!-- EN: Select -->
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <CT_Shuttle_MedicalSurgery_Select>Sélectionner</CT_Shuttle_MedicalSurgery_Select>
@@ -135,25 +389,76 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_MedicalBay_StatusActive>actif</CT_Shuttle_MedicalBay_StatusActive>
 
+  <!-- EN: inactive -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_MedicalBay_StatusInactive>inactive</CT_Shuttle_MedicalBay_StatusInactive>
+
+  <!-- EN: Power -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Type_Segment_Power>énergie</CT_Shuttle_Type_Segment_Power>
+
   <!-- EN: Weapon -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Type_Segment_Weapon>Arme</CT_Shuttle_Type_Segment_Weapon>
+
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Type_Segment_Unknown>Inconnue</CT_Shuttle_Type_Segment_Unknown>
 
   <!-- EN: Battery -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CT_Shuttle_Type_Module_Battery>batterie</CT_Shuttle_Type_Module_Battery>
 
+  <!-- EN: Shield -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <CT_Shuttle_Type_Module_Shield>Bouclier</CT_Shuttle_Type_Module_Shield>
+
   <!-- EN: Weapon -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Type_Module_Weapon>Arme</CT_Shuttle_Type_Module_Weapon>
+
+  <!-- EN: Production -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Type_Module_Production>production</CT_Shuttle_Type_Module_Production>
+
+  <!-- EN: Feed -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_PrisonCell_Mode_Feed>alimentation</CT_Shuttle_PrisonCell_Mode_Feed>
 
   <!-- EN: Capacity -->
   <!-- Auto (mémoire de traduction, autre mod : petre27.biotechbalancedcapacitorgenes) : à relire -->
   <CT_Shuttle_PrisonCell_Capacity>capacité</CT_Shuttle_PrisonCell_Capacity>
 
+  <!-- EN: Feed -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_PrisonCell_Feed>alimentation</CT_Shuttle_PrisonCell_Feed>
+
   <!-- EN: Doctor -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CT_Shuttle_PrisonCell_SelectedDoctor>Docteur</CT_Shuttle_PrisonCell_SelectedDoctor>
+
+  <!-- EN: Faction -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_PrisonCell_Faction>Faction</CT_Shuttle_PrisonCell_Faction>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_PrisonCell_Food>nourriture</CT_Shuttle_PrisonCell_Food>
+
+  <!-- EN: Health -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_PrisonCell_Health>Santé</CT_Shuttle_PrisonCell_Health>
+
+  <!-- EN: Unknown -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Type_Module_Unknown>Inconnue</CT_Shuttle_Type_Module_Unknown>
+
+  <!-- EN: {0} ({1}) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_AutoWorkTable_ModuleLine>{0} ({1})</CT_Shuttle_AutoWorkTable_ModuleLine>
 
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -162,6 +467,14 @@
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <CT_Shuttle_AutoWorkTable_ResetPolicy>Réinitialiser</CT_Shuttle_AutoWorkTable_ResetPolicy>
+
+  <!-- EN: Workbench -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionproduction) : à relire -->
+  <CT_Shuttle_AutoWorkTable_Workbench>établi</CT_Shuttle_AutoWorkTable_Workbench>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_Processing_SearchClear>Effacer</CT_Shuttle_Processing_SearchClear>
 
   <!-- EN: Select -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
@@ -173,23 +486,93 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Processing_None>Aucune</CT_Shuttle_Processing_None>
 
+  <!-- EN: Recipe -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
+  <CT_Shuttle_Processing_Metric_Recipe>Recette</CT_Shuttle_Processing_Metric_Recipe>
+
+  <!-- EN: Ready -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Processing_Status_Executable>Prêts</CT_Shuttle_Processing_Status_Executable>
+
+  <!-- EN: Ready -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Processing_Status_Standby>Prêts</CT_Shuttle_Processing_Status_Standby>
+
   <!-- EN: Normal -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Processing_Status_Normal>Normal</CT_Shuttle_Processing_Status_Normal>
 
+  <!-- EN: Ready -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Processing_Ingredient_Ready>Prêts</CT_Shuttle_Processing_Ingredient_Ready>
+
   <!-- EN: work -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_Processing_Unit_WorkLower>travailler</CT_Shuttle_Processing_Unit_WorkLower>
+
+  <!-- EN: Cooling -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Cargo_Config_Cooling>refroidissement</CT_Shuttle_Cargo_Config_Cooling>
 
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <CT_Shuttle_Cargo_Config_Reset>Réinitialiser</CT_Shuttle_Cargo_Config_Reset>
 
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_LoadCargo_SearchClear>Effacer</CT_Shuttle_LoadCargo_SearchClear>
+
+  <!-- EN: {0} ({1}) -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterOptionCount>{0} ({1})</CT_Shuttle_LoadCargo_FilterOptionCount>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterAll>Tout</CT_Shuttle_LoadCargo_FilterAll>
+
+  <!-- EN: Animals -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterAnimals>animaux</CT_Shuttle_LoadCargo_FilterAnimals>
+
+  <!-- EN: Mechanoids -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterMechanoids>mécanoïdes</CT_Shuttle_LoadCargo_FilterMechanoids>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterFood>nourriture</CT_Shuttle_LoadCargo_FilterFood>
+
+  <!-- EN: Weapons -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterWeapons>armes</CT_Shuttle_LoadCargo_FilterWeapons>
+
+  <!-- EN: Apparel -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterApparel>Vêtements</CT_Shuttle_LoadCargo_FilterApparel>
+
+  <!-- EN: Corpses -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterCorpses>Cadavres</CT_Shuttle_LoadCargo_FilterCorpses>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_LoadCargo_FilterOther>Autres</CT_Shuttle_LoadCargo_FilterOther>
+
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_LoadCargo_Remove>Retirer</CT_Shuttle_LoadCargo_Remove>
+
+  <!-- EN: Ready -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_LoadCargo_Ready>Prêts</CT_Shuttle_LoadCargo_Ready>
 
   <!-- EN: Normal -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -199,15 +582,38 @@
   <!-- Auto (mémoire de traduction, autre mod : redmattis.geneextractor) : à relire -->
   <CT_Shuttle_SurfaceShield_RechargeSpeedOverdrive>Surcharge</CT_Shuttle_SurfaceShield_RechargeSpeedOverdrive>
 
+  <!-- EN: Power -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Header_Status_Power>énergie</CT_Shuttle_Header_Status_Power>
+
+  <!-- EN: Shield -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <CT_Shuttle_Header_Status_ShieldValue>Bouclier</CT_Shuttle_Header_Status_ShieldValue>
+
   <!-- EN: Battery -->
   <!-- Contexte: En-tête de section -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CT_Shuttle_Header_Status_StoredPower>batterie</CT_Shuttle_Header_Status_StoredPower>
 
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_SurfaceShield_RechargeApply>Appliquer</CT_Shuttle_SurfaceShield_RechargeApply>
+
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <CT_Shuttle_SurfaceShield_RechargeReset>Réinitialiser</CT_Shuttle_SurfaceShield_RechargeReset>
+
+  <!-- EN: Status: {0} -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
+  <CT_Shuttle_Hull_StatusLabel>État : {0}</CT_Shuttle_Hull_StatusLabel>
 
   <!-- EN: Normal -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -215,10 +621,40 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Hull_Status_Nominal>Normal</CT_Shuttle_Hull_Status_Nominal>
 
+  <!-- EN: Unknown -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_Settings_Unknown>Inconnue</CT_Shuttle_Settings_Unknown>
+
+  <!-- EN: Appearance -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_Settings_Category_Appearance>Apparence</CT_Shuttle_Settings_Category_Appearance>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_Settings_Preset_Standard>Standard</CT_Shuttle_Settings_Preset_Standard>
+
+  <!-- EN: Standard -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_PerformanceSettings_Preset_Standard>Standard</CT_Shuttle_PerformanceSettings_Preset_Standard>
+
   <!-- EN: Custom -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_PerformanceSettings_Preset_Custom>Personnalisée</CT_Shuttle_PerformanceSettings_Preset_Custom>
+
+  <!-- EN: Close -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Settings_Close>Fermer</CT_Shuttle_Settings_Close>
+
+  <!-- EN: Appearance -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_Settings_ConfigLog_Appearance>Apparence</CT_Shuttle_Settings_ConfigLog_Appearance>
 
   <!-- EN: Primary color -->
   <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
@@ -240,6 +676,22 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Paint_Blue>Bleu</CT_Shuttle_Paint_Blue>
 
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_Paint_Apply>Appliquer</CT_Shuttle_Paint_Apply>
+
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Paint_Close>Fermer</CT_Shuttle_Paint_Close>
+
+  <!-- EN: White -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
+  <CT_Shuttle_Paint_ColorWhite>Blanc</CT_Shuttle_Paint_ColorWhite>
+
+  <!-- EN: Black -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
+  <CT_Shuttle_Paint_ColorBlack>Noir</CT_Shuttle_Paint_ColorBlack>
+
   <!-- EN: Red -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Paint_ColorRed>Rouge</CT_Shuttle_Paint_ColorRed>
@@ -248,14 +700,34 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Paint_ColorBlue>Bleu</CT_Shuttle_Paint_ColorBlue>
 
+  <!-- EN: Cyan -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
+  <CT_Shuttle_Paint_ColorCyan>Cyan</CT_Shuttle_Paint_ColorCyan>
+
   <!-- EN: Weapon -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_CombatTuning_Category_Weapon>Arme</CT_Shuttle_CombatTuning_Category_Weapon>
+
+  <!-- EN: Shield -->
+  <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
+  <CT_Shuttle_CombatTuning_Category_Shield>Bouclier</CT_Shuttle_CombatTuning_Category_Shield>
 
   <!-- EN: {0} -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_CombatTuning_BonusFormat>{0}</CT_Shuttle_CombatTuning_BonusFormat>
+
+  <!-- EN: Close -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_InfoCard_Close>Fermer</CT_Shuttle_InfoCard_Close>
+
+  <!-- EN: Yes -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_Common_Yes>Oui</CT_Shuttle_Common_Yes>
+
+  <!-- EN: No -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_Common_No>Non</CT_Shuttle_Common_No>
 
   <!-- EN: None -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -265,6 +737,14 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Common_Normal>Normal</CT_Shuttle_Common_Normal>
 
+  <!-- EN: Enabled -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Enabled>Activé</CT_Shuttle_ExternalRuntime_Enabled>
+
+  <!-- EN: Other -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Category_Other>Autres</CT_Shuttle_ExternalRuntime_Category_Other>
+
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_ExternalRuntime_Module>Module</CT_Shuttle_ExternalRuntime_Module>
@@ -273,6 +753,16 @@
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <CT_Shuttle_ExternalRuntime_Segment>segment</CT_Shuttle_ExternalRuntime_Segment>
 
+  <!-- EN: Loaded -->
+  <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
+  <CT_Shuttle_WeaponAmmo_Loaded>Fortunée</CT_Shuttle_WeaponAmmo_Loaded>
+
+  <!-- EN: {0} - {1} -->
+  <!-- Contexte: Option / entrée de menu -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <CT_Shuttle_UI_OptionUnavailableFormat>{0} - {1}</CT_Shuttle_UI_OptionUnavailableFormat>
+
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_InfoPanel_Severity_Info>Infos</CT_Shuttle_InfoPanel_Severity_Info>
@@ -280,6 +770,22 @@
   <!-- EN: Segment -->
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <CT_Shuttle_InfoPanel_Category_Segment>segment</CT_Shuttle_InfoPanel_Category_Segment>
+
+  <!-- EN: Power -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Power>énergie</CT_Shuttle_InfoPanel_Category_Power>
+
+  <!-- EN: Medical -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Medical>médical</CT_Shuttle_InfoPanel_Category_Medical>
+
+  <!-- EN: Environment -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Environment>environnement</CT_Shuttle_InfoPanel_Category_Environment>
+
+  <!-- EN: Food -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Food>nourriture</CT_Shuttle_InfoPanel_Category_Food>
 
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
@@ -293,6 +799,14 @@
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_Issue_Category_Launch>Décoller</CT_Shuttle_Issue_Category_Launch>
 
+  <!-- EN: Power -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Issue_Category_Power>énergie</CT_Shuttle_Issue_Category_Power>
+
+  <!-- EN: Medical -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
+  <CT_Shuttle_Issue_Category_Medical>médical</CT_Shuttle_Issue_Category_Medical>
+
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_InfoPanel_Summary_Info>Infos</CT_Shuttle_InfoPanel_Summary_Info>
@@ -300,6 +814,10 @@
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_InfoPanel_Summary_Launch>Décoller</CT_Shuttle_InfoPanel_Summary_Launch>
+
+  <!-- EN: Ready -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <CT_Shuttle_InfoPanel_Summary_Ready>Prêts</CT_Shuttle_InfoPanel_Summary_Ready>
 
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
@@ -310,6 +828,11 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_InfoPanel_NamedSlot>{0}</CT_Shuttle_InfoPanel_NamedSlot>
 
+  <!-- EN: {0} / {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <CT_Shuttle_InfoPanel_SegmentModuleSlot>{0} / {1}</CT_Shuttle_InfoPanel_SegmentModuleSlot>
+
   <!-- EN: Capacity -->
   <!-- Auto (mémoire de traduction, autre mod : petre27.biotechbalancedcapacitorgenes) : à relire -->
   <CT_Shuttle_Issue_Evidence_Capacity>capacité</CT_Shuttle_Issue_Evidence_Capacity>
@@ -318,13 +841,30 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Issue_Evidence_Module>Module</CT_Shuttle_Issue_Evidence_Module>
 
+  <!-- EN: Prisoners -->
+  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
+  <CT_Shuttle_Issue_Evidence_PrisonerCount>prisonniers</CT_Shuttle_Issue_Evidence_PrisonerCount>
+
   <!-- EN: engine -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <CT_Shuttle_Slot_EngineShort>moteur</CT_Shuttle_Slot_EngineShort>
 
+  <!-- EN: weapon -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <CT_Shuttle_Slot_WeaponShort>arme</CT_Shuttle_Slot_WeaponShort>
+
+  <!-- EN: weapon -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
+  <CT_Shuttle_ModuleSlot_WeaponShort>arme</CT_Shuttle_ModuleSlot_WeaponShort>
+
   <!-- EN: processing -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CT_Shuttle_ModuleSlot_ProcessingShort>traitement de</CT_Shuttle_ModuleSlot_ProcessingShort>
+
+  <!-- EN: Gameplay settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
+  <CT_Shuttle_OtherSettings_GameplaySection>Paramètres de jeu</CT_Shuttle_OtherSettings_GameplaySection>
 
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->

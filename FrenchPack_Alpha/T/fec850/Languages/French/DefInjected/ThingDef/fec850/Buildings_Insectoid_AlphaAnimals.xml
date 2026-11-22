@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: black hive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <VFEI2_AA_BlackHive.label>ruche noire</VFEI2_AA_BlackHive.label>
+
+  <!-- EN: black jelly morpher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackJellyMorpher.label>transformeur de gelée noire</AA_BlackJellyMorpher.label>
+
+  <!-- EN: freeze pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_FreezePod.label>cosse givrante</AA_FreezePod.label>
+
+  <!-- EN: black defiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackDefiler.label>souilleur noir</AA_BlackDefiler.label>
+
+  <!-- EN: black defiler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackDefiler_Gun.label>souilleur noir</AA_BlackDefiler_Gun.label>
+
+  <!-- EN: black defiler -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackDefiler_Gun.verbs.Verb_Shoot.label>souilleur noir</AA_BlackDefiler_Gun.verbs.Verb_Shoot.label>
+
+  <!-- EN: black jelly wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackJellyWall.label>mur de gelée noire</AA_BlackJellyWall.label>
+
+  <!-- EN: foam belcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_FoamBelcher.label>cracheur de mousse</AA_FoamBelcher.label>
+
+  <!-- EN: foam belcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_FoamBelcher_Gun.label>cracheur de mousse</AA_FoamBelcher_Gun.label>
+
+  <!-- EN: foam belcher -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_FoamBelcher_Gun.verbs.Verb_ArcSprayProjectile.label>cracheur de mousse</AA_FoamBelcher_Gun.verbs.Verb_ArcSprayProjectile.label>
+
+  <!-- EN: bio mech disruptor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BioMechDisruptor.label>bio-perturbateur mech</AA_BioMechDisruptor.label>
+
+  <!-- EN: black creeper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
+  <AA_BlackCreeper.label>glande à mucus noir</AA_BlackCreeper.label>
+
+</LanguageData>

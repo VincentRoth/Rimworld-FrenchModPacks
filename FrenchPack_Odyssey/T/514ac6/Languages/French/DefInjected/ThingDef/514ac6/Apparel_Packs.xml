@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: oxygen u³ -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : kilo.lifesuppack) : à relire -->
+  <VGE_Apparel_Astrorig.comps.CompApparelOxygenProvider.chargeNoun>oxygène u³</VGE_Apparel_Astrorig.comps.CompApparelOxygenProvider.chargeNoun>
+
   <!-- EN: jump -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
@@ -11,5 +16,10 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <VGE_Apparel_Astrorig.verbs.jump.label>saut</VGE_Apparel_Astrorig.verbs.jump.label>
+
+  <!-- EN: oxygen u³ -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : kilo.lifesuppack) : à relire -->
+  <VGE_Apparel_DisposableOxygenPack.comps.CompApparelOxygenProvider.chargeNoun>oxygène u³</VGE_Apparel_DisposableOxygenPack.comps.CompApparelOxygenProvider.chargeNoun>
 
 </LanguageData>

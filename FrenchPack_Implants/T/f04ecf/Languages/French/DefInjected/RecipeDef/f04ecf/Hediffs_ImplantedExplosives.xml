@@ -186,27 +186,27 @@
   <!-- EN: implant deadlife bomb -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <LTS_InstallImplantedDeadlife.label>implanter une bombe de vie-morte</LTS_InstallImplantedDeadlife.label>
+  <LTS_InstallImplantedDeadlife.label>implanter une bombe de résurrection</LTS_InstallImplantedDeadlife.label>
 
   <!-- EN: An implanted deadlife bomb. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <LTS_InstallImplantedDeadlife.description>Une bombe de vie-morte implantée.</LTS_InstallImplantedDeadlife.description>
+  <LTS_InstallImplantedDeadlife.description>Une bombe de résurrection implantée.</LTS_InstallImplantedDeadlife.description>
 
   <!-- EN: Implanting deadlife bomb. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <LTS_InstallImplantedDeadlife.jobString>Implante la bombe de vie-morte.</LTS_InstallImplantedDeadlife.jobString>
+  <LTS_InstallImplantedDeadlife.jobString>Implante la bombe de résurrection.</LTS_InstallImplantedDeadlife.jobString>
 
   <!-- EN: remove deadlife bomb -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <LTS_RemoveImplantedDeadlife.label>retirer une bombe de vie-morte</LTS_RemoveImplantedDeadlife.label>
+  <LTS_RemoveImplantedDeadlife.label>retirer une bombe de résurrection</LTS_RemoveImplantedDeadlife.label>
 
   <!-- EN: Remove deadlife bomb. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <LTS_RemoveImplantedDeadlife.description>Retire une bombe de vie-morte.</LTS_RemoveImplantedDeadlife.description>
+  <LTS_RemoveImplantedDeadlife.description>Retire une bombe de résurrection.</LTS_RemoveImplantedDeadlife.description>
 
   <!-- EN: Removing deadlife bomb. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <LTS_RemoveImplantedDeadlife.jobString>Retire la bombe de vie-morte.</LTS_RemoveImplantedDeadlife.jobString>
+  <LTS_RemoveImplantedDeadlife.jobString>Retire la bombe de résurrection.</LTS_RemoveImplantedDeadlife.jobString>
 
 </LanguageData>

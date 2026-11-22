@@ -9,6 +9,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_AutomaticPistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_AutomaticPistol_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: lightweight pistol -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_AutomaticPistol_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet léger</VWE_Gun_AutomaticPistol_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -26,6 +31,16 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_BullpupRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_BullpupRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: bullpup rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_BullpupRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil bullpup</VWE_Gun_BullpupRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: fusil -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VWE_Gun_BullpupRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_BullpupRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -45,6 +60,16 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_BullpupDMR_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_BullpupDMR_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: bullpup DMR -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
+  <VWE_Gun_BullpupDMR_Unique.comps.CompUniqueWeapon.namerLabels.0>DMR bullpup</VWE_Gun_BullpupDMR_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: marksman rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
+  <VWE_Gun_BullpupDMR_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de tireur d'élite</VWE_Gun_BullpupDMR_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -62,6 +87,11 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_PDW_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_PDW_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: PDW -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <VWE_Gun_PDW_Unique.comps.CompUniqueWeapon.namerLabels.0>PDW</VWE_Gun_PDW_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
