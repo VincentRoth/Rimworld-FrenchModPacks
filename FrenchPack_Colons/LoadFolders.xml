@@ -21,6 +21,8 @@
     <li IfModActive="lovelydovey.recreation.witheuterpe">T/b3fb2e</li>
     <!-- krafs.levelup -->
     <li IfModActive="krafs.levelup">T/85f1d3</li>
+    <!-- oracle.erin.tattoos -->
+    <li IfModActive="oracle.erin.tattoos">T/a809e6</li>
     <!-- telardo.romanceontherim -->
     <li IfModActive="telardo.romanceontherim">T/89a026</li>
     <!-- memegoddess.runandgun -->
@@ -35,8 +37,12 @@
     <li IfModActive="divinederivative.romance">T/107153</li>
     <!-- cn.youaresobeautiful -->
     <li IfModActive="cn.youaresobeautiful">T/671512</li>
+    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">T/02fa49</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlessbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlessbionics">T/3e31c0</li>
+    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/4a85eb</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim">T/54cbff</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionbionics -->
@@ -45,6 +51,12 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesshospitality">T/6d293d</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressiontemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressiontemperature">T/87626d</li>
+    <!-- dubwise.dubsbadhygiene sans ferny.betterarchitect -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="ferny.betterarchitect">T/957342</li>
+    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesstemperature + cruesoe.progressionlesswater + ferny.progressiontemperature -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,cruesoe.progressionlesswater,ferny.progressiontemperature">T/b1f1de</li>
+    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesstemperature + ferny.progressiontemperature -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,ferny.progressiontemperature">T/b57436</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionhospitality -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionhospitality">T/b7f99a</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesswater -->

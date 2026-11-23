@@ -9,6 +9,8 @@
     <li IfModActive="redmattis.dryads.greater">T/486824</li>
     <!-- notdvd.eventide -->
     <li IfModActive="notdvd.eventide">T/d9e229</li>
+    <!-- gm.cannibal.style -->
+    <li IfModActive="gm.cannibal.style">T/e0a411</li>
     <!-- gmmp.dungeon -->
     <li IfModActive="gmmp.dungeon">T/8696b7</li>
     <!-- gmmp.graveyard -->
@@ -227,6 +229,8 @@
     <li IfModActive="zal.vfeieq">T/183a5e</li>
     <!-- sk.vfetribalsearch -->
     <li IfModActive="sk.vfetribalsearch">T/bc977b</li>
+    <!-- mosi.vfec.doubletents -->
+    <li IfModActive="mosi.vfec.doubletents">T/66f584</li>
     <!-- gogatio.dronefactory.addon -->
     <li IfModActive="gogatio.dronefactory.addon">T/0bcff7</li>
     <!-- scorpio.vqeancientscraftable -->
@@ -265,6 +269,8 @@
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule" IfModActiveAll="ferny.progressionattire">T/18b65d</li>
     <!-- vanillaexpanded.vgeneticse sans ferny.progressiongenetics -->
     <li IfModActive="vanillaexpanded.vgeneticse" IfModNotActive="ferny.progressiongenetics">T/18ebad</li>
+    <!-- oskarpotocki.vfe.empire avec nightmare.museums -->
+    <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="nightmare.museums">T/19ff6a</li>
     <!-- oskarpotocki.vfe.classical sans aoba.fortress.industrial -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="aoba.fortress.industrial">T/1b3228</li>
     <!-- vanillaexpanded.vfespacer avec cruesoe.progressionlessfurniture -->

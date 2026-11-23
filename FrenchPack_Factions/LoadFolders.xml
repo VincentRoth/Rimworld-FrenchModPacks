@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- tradingpost.programmerlily.com -->
+    <li IfModActive="tradingpost.programmerlily.com">T/3938b3</li>
+    <!-- rh2.cpers.arrest.here -->
+    <li IfModActive="rh2.cpers.arrest.here">T/06b931</li>
     <!-- maxpaynes.autofactionroads -->
     <li IfModActive="maxpaynes.autofactionroads">T/ca96b7</li>
     <!-- mlie.betterbeggars -->
@@ -11,6 +15,8 @@
     <li IfModActive="azravos.factioncustomizer">T/662961</li>
     <!-- orion.gastronomy -->
     <li IfModActive="orion.gastronomy">T/4f3621</li>
+    <!-- albion.goexplore -->
+    <li IfModActive="albion.goexplore">T/d65f75</li>
     <!-- adamas.hospital -->
     <li IfModActive="adamas.hospital">T/b7f990</li>
     <!-- orion.hospitality -->
@@ -31,14 +37,14 @@
     <li IfModActive="dame.ignorance">T/177a35</li>
     <!-- zal.jointbattles -->
     <li IfModActive="zal.jointbattles">T/051241</li>
+    <!-- ninagoblin.nooneleftbehind -->
+    <li IfModActive="ninagoblin.nooneleftbehind">T/1d9989</li>
     <!-- radio14.prisonermanagementpanel -->
     <li IfModActive="radio14.prisonermanagementpanel">T/024ad3</li>
     <!-- ogliss.rescueejoinsplus -->
     <li IfModActive="ogliss.rescueejoinsplus">T/8b4a30</li>
     <!-- mrk.researchcommission -->
     <li IfModActive="mrk.researchcommission">T/db168c</li>
-    <!-- wowgag.rimpacts -->
-    <li IfModActive="wowgag.rimpacts">T/cc6d00</li>
     <!-- hoxise.sellofminerals -->
     <li IfModActive="hoxise.sellofminerals">T/48846d</li>
     <!-- ocarina.sanguophage.faction -->
@@ -59,12 +65,18 @@
     <li IfModActive="joseasoler.tradingoptions">T/68693f</li>
     <!-- fuu.uncompromisingtribalfaction -->
     <li IfModActive="fuu.uncompromisingtribalfaction">T/c39ad5</li>
+    <!-- ninagoblin.visitsettlements -->
+    <li IfModActive="ninagoblin.visitsettlements">T/5a9074</li>
     <!-- ogliss.wanderjoinsplus -->
     <li IfModActive="ogliss.wanderjoinsplus">T/8fa175</li>
     <!-- adamas.vendingmachines avec cruesoe.progressionlesshospitality -->
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="cruesoe.progressionlesshospitality">T/408fd8</li>
+    <!-- adamas.hospital sans ferny.betterarchitect -->
+    <li IfModActive="adamas.hospital" IfModNotActive="ferny.betterarchitect">T/656ff3</li>
     <!-- adamas.vendingmachines avec ferny.progressionhospitality -->
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="ferny.progressionhospitality">T/7c3e95</li>
+    <!-- commun adamas.storefront + orion.hospitality -->
+    <li IfModActive="adamas.storefront,orion.hospitality">T/8d8aeb</li>
     <!-- adamas.hospital avec ferny.betterarchitect -->
     <li IfModActive="adamas.hospital" IfModActiveAll="ferny.betterarchitect">T/abafc9</li>
     <!-- adamas.vendingmachines sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->

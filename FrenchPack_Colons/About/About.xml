@@ -8,6 +8,7 @@
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
+* [DG]Lovly Animal Cuddling
 * [FM] DBH Addon: Expanded Pack
 * [NL] Facial Animation - WIP
 * [XND] Visible Pants
@@ -51,6 +52,7 @@ Mods couverts :
     <li>1.6</li>
   </supportedVersions>
   <loadAfter>
+    <li>local.animalcuddling</li>
     <li>farxmai2.dbh.expanded</li>
     <li>nals.facialanimation</li>
     <li>xeonovadan.visiblepants</li>

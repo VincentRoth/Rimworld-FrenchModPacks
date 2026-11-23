@@ -25,8 +25,14 @@
     <li IfModActive="regrowth.botr.core">T/dced3c</li>
     <!-- mlie.royalthrumbos -->
     <li IfModActive="mlie.royalthrumbos">T/2b990b</li>
+    <!-- owlchemist.scatteredstones -->
+    <li IfModActive="owlchemist.scatteredstones">T/d7263f</li>
     <!-- biomesteam.biomesfossils avec ferny.progressionhospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModActiveAll="ferny.progressionhospitality">T/08bdcd</li>
+    <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">T/445301</li>
+    <!-- biomesteam.biomesfossils sans cruesoe.progressionlesshospitality -->
+    <li IfModActive="biomesteam.biomesfossils" IfModNotActive="cruesoe.progressionlesshospitality">T/86f7c5</li>
     <!-- biomesteam.biomesfossils avec cruesoe.progressionlesshospitality -->
     <li IfModActive="biomesteam.biomesfossils" IfModActiveAll="cruesoe.progressionlesshospitality">T/cb1534</li>
   </v1.6>

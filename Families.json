@@ -1646,14 +1646,6 @@
                          "name":  "Trystan Traveller\u0027s Shuttle Schematics"
                      },
                      {
-                         "packageId":  "shunter.uniquemeleeweapons",
-                         "name":  "Unique Melee Weapons"
-                     },
-                     {
-                         "packageId":  "shunter.uniqueweaponsunbound",
-                         "name":  "Unique Weapons Unbound"
-                     },
-                     {
                          "packageId":  "kilo.vacslipsuit",
                          "name":  "VacSlipsuit"
                      },
@@ -2076,6 +2068,10 @@
                      {
                          "packageId":  "aoba.rimthunder.mobileinfantry",
                          "name":  "RimThunder - Mobile Infantry"
+                     },
+                     {
+                         "packageId":  "yaroslav.slingframework",
+                         "name":  "Sling Framework"
                      },
                      {
                          "packageId":  "zal.spacervehicleshal",
@@ -2986,10 +2982,6 @@
                          "name":  "Research Commission"
                      },
                      {
-                         "packageId":  "wowgag.rimpacts",
-                         "name":  "RimPacts - Diplomacy Overhaul"
-                     },
-                     {
                          "packageId":  "mobius.royaltytweaks",
                          "name":  "Royalty Tweaks"
                      },
@@ -3077,6 +3069,10 @@
         "name":  "Traductions françaises - colons",
         "summary":  "French translations for colonist mods: romance, hygiene, appearance, skills, combat behaviour.",
         "mods":  [
+                     {
+                         "packageId":  "local.animalcuddling",
+                         "name":  "[DG]Lovly Animal Cuddling"
+                     },
                      {
                          "packageId":  "farxmai2.dbh.expanded",
                          "name":  "[FM] DBH Addon: Expanded Pack"
@@ -3478,6 +3474,10 @@
                          "name":  "Giddy-Up 2 - Continued"
                      },
                      {
+                         "packageId":  "koth.infestationsspawnindarkness",
+                         "name":  "Infestations Spawn in Darkness (Continued)"
+                     },
+                     {
                          "packageId":  "wcb.landingzone",
                          "name":  "LandingZone"
                      },
@@ -3740,6 +3740,10 @@
                      {
                          "packageId":  "mehni.pickupandhaul",
                          "name":  "Pick Up And Haul"
+                     },
+                     {
+                         "packageId":  "zzyxzz.pickupandhaulreworked",
+                         "name":  "Pick Up and Haul - Continued"
                      },
                      {
                          "packageId":  "astryl.pillarplanner",

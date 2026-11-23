@@ -218,6 +218,10 @@ foreach ($r in $inv) {
 }
 # choix manuels (Choix_familles.csv : packageId;famille;nom) : seulement là où les règles, après propagation
 # aux add-ons, ne donnent pas la bonne famille ; la raison rappelle ce que les règles seules auraient donné
+$exclus = @{}  # exclusions décidées à la main (Exclusions.csv : packageId;nom;raison)
+$exclCsv = Join-Path $here 'Exclusions.csv'
+if (Test-Path $exclCsv) { foreach ($x in Import-Csv $exclCsv -Delimiter ';' -Encoding UTF8) { $exclus[$x.packageId.Trim().ToLowerInvariant()] = $true } }
+
 $choix = @{}
 $choixCsv = Join-Path $here 'Choix_familles.csv'
 if (Test-Path $choixCsv) {
@@ -264,6 +268,7 @@ $rows = foreach ($r in $inv) {
     }
     elseif ($n -eq 0) { $statut = 'rien à traduire' }
     else { $statut = 'à traduire' }
+    if ($exclus[$r.packageId]) { $statut = 'FR embarqué relu : exclu' }
     if (-not $active) { $statut = "inactif (série) : $statut" }
     [pscustomobject]@{
         famille = $assign[$r.packageId]; raison = $reason[$r.packageId]; actif = if ($active) { 'oui' } else { 'non' }

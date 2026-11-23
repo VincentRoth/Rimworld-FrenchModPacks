@@ -15,12 +15,18 @@
     <li IfModActive="sbz.neatstorage">T/d9b614</li>
     <!-- sbz.neatstorageworkbenchshelf -->
     <li IfModActive="sbz.neatstorageworkbenchshelf">T/e0f368</li>
+    <!-- adaptive.ideology.storage -->
+    <li IfModActive="adaptive.ideology.storage">T/eb639c</li>
     <!-- adaptive.primitivestorage -->
     <li IfModActive="adaptive.primitivestorage">T/dc0377</li>
+    <!-- adaptive.simplestorage -->
+    <li IfModActive="adaptive.simplestorage">T/1b9e6f</li>
     <!-- nuanki.adaptivestorageglobalsettings -->
     <li IfModActive="nuanki.adaptivestorageglobalsettings">T/bfbd65</li>
     <!-- adaptive.storage.framework -->
     <li IfModActive="adaptive.storage.framework">T/168e90</li>
+    <!-- cixwow.advancedmoisturepump -->
+    <li IfModActive="cixwow.advancedmoisturepump">T/41f080</li>
     <!-- nightmare.aquariums -->
     <li IfModActive="nightmare.aquariums">T/9f4810</li>
     <!-- jdgg.adaptive.cargoholds -->
@@ -47,6 +53,8 @@
     <li IfModActive="asf.deepstorage">T/de79c0</li>
     <!-- nightmare.museums -->
     <li IfModActive="nightmare.museums">T/3e295b</li>
+    <!-- khamenman.outfitstandsplus -->
+    <li IfModActive="khamenman.outfitstandsplus">T/571192</li>
     <!-- owlchemist.perspectivepaths -->
     <li IfModActive="owlchemist.perspectivepaths">T/1acd3b</li>
     <!-- aelanna.pouredconcrete -->
@@ -75,14 +83,24 @@
     <li IfModActive="victor.wallsaresolid">T/11251d</li>
     <!-- adaptive.primitivestorage avec ferny.progressionstorage -->
     <li IfModActive="adaptive.primitivestorage" IfModActiveAll="ferny.progressionstorage">T/0007c5</li>
+    <!-- adaptive.primitivestorage sans cruesoe.progressionlessstorage + ferny.progressionstorage -->
+    <li IfModActive="adaptive.primitivestorage" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">T/057e40</li>
+    <!-- oskarpotocki.vfe.empire avec nightmare.museums -->
+    <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="nightmare.museums" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/19ff6a</li>
     <!-- talias.vfehardleatherconcrete avec cruesoe.progressionlesskitchen -->
     <li IfModActive="talias.vfehardleatherconcrete" IfModActiveAll="cruesoe.progressionlesskitchen">T/1b3016</li>
+    <!-- nightmare.museums sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="nightmare.museums" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">T/39eece</li>
     <!-- commun echocrosscat.repairhubsforked + lts.i -->
     <li IfModActive="echocrosscat.repairhubsforked,lts.i">T/677f32</li>
     <!-- commun sbz.gravshipstorage + sbz.neatstorage sans ferny.betterarchitect -->
     <li IfModActive="sbz.gravshipstorage,sbz.neatstorage" IfModNotActive="ferny.betterarchitect">T/6dfa84</li>
+    <!-- nightmare.museums sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
+    <li IfModActive="nightmare.museums" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">T/71e8a5</li>
     <!-- rooboid.paintings.ex avec cruesoe.progressionlessattire -->
     <li IfModActive="rooboid.paintings.ex" IfModActiveAll="cruesoe.progressionlessattire">T/79a2b9</li>
+    <!-- rebuild.cotr.doorsandcorners sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
+    <li IfModActive="rebuild.cotr.doorsandcorners" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">T/7ab049</li>
     <!-- meat.thezoneguitar avec amegakull.amelutereplacer -->
     <li IfModActive="meat.thezoneguitar" IfModActiveAll="amegakull.amelutereplacer">T/7c9a0a</li>
     <!-- rooboid.paintings.ex avec ferny.progressionattire -->
@@ -95,12 +113,16 @@
     <li IfModActive="nightmare.museums" IfModActiveAll="ferny.progressionfurniture">T/b4d29a</li>
     <!-- commun vanillaexpanded.vfeart + vesper.egihologramsandprojectors -->
     <li IfModActive="vanillaexpanded.vfeart,vesper.egihologramsandprojectors">T/b99beb</li>
+    <!-- rebuild.cotr.doorsandcorners sans ferny.progressionfurniture -->
+    <li IfModActive="rebuild.cotr.doorsandcorners" IfModNotActive="ferny.progressionfurniture">T/bc27e7</li>
     <!-- sbz.neatstorage sans cruesoe.progressionlessstorage + ferny.progressionstorage -->
     <li IfModActive="sbz.neatstorage" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">T/c310f8</li>
     <!-- nightmare.museums avec cruesoe.progressionlesshospitality -->
     <li IfModActive="nightmare.museums" IfModActiveAll="cruesoe.progressionlesshospitality">T/c4e09a</li>
     <!-- nightmare.museums avec cruesoe.progressionlessfurniture -->
     <li IfModActive="nightmare.museums" IfModActiveAll="cruesoe.progressionlessfurniture">T/d10e08</li>
+    <!-- rooboid.paintings.ex sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="rooboid.paintings.ex" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">T/d238d7</li>
     <!-- nightmare.museums avec ferny.progressionhospitality -->
     <li IfModActive="nightmare.museums" IfModActiveAll="ferny.progressionhospitality">T/ec137f</li>
     <!-- rebuild.cotr.doorsandcorners avec cruesoe.progressionlessfurniture -->

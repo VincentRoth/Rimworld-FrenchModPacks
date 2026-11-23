@@ -4,7 +4,10 @@
   <!-- EN: medicine -->
   <!-- Contexte: MainButtonDef : bouton de la barre du bas (très court) -->
   <!-- Limite: ~14 car. (EN: 8) max=14 -->
-  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <CYM_Medicine.label>médicaments</CYM_Medicine.label>
+
+  <!-- EN: Set which type of medicine to use for each hediff and patient type. -->
+  <!-- Contexte: MainButtonDef : infobulle du bouton principal -->
+  <CYM_Medicine.description>Choisir les médicaments à utiliser pour chaque état de santé et chaque type de patient.</CYM_Medicine.description>
 
 </LanguageData>

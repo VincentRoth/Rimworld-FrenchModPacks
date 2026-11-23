@@ -101,6 +101,8 @@
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch">T/1080c7</li>
     <!-- xmb.ancientthreat.mo sans cruesoe.progressionlessattire + ferny.progressionattire -->
     <li IfModActive="xmb.ancientthreat.mo" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">T/15eaff</li>
+    <!-- commun sarg.alphamemes + xmb.ancienturbanruins.mo -->
+    <li IfModActive="sarg.alphamemes,xmb.ancienturbanruins.mo" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/270acd</li>
     <!-- xmb.ancientthreat.mo avec ferny.progressionattire -->
     <li IfModActive="xmb.ancientthreat.mo" IfModActiveAll="ferny.progressionattire">T/2773c3</li>
     <!-- aoba.deadmanswitch.mobiledragoon avec aoba.deadmanswitch.core -->
