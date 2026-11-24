@@ -17,7 +17,7 @@ Traductions françaises de 949 mods RimWorld, réparties en 20 mods (un par fami
 | `FrenchPack_Implants` | implants et médecine | 35 | Integrated Implants, Medical Expansion - Vaccines, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued)… |
 | `FrenchPack_Equipement` | armes et équipement | 36 | Sunset Technology 3, More Persona Traits, Ushankas Hacking Expansion, Simple sidearms… |
 | `FrenchPack_Construction` | construction et mobilier | 71 | Flooring Floors, Flooring floor patches, Ultimate Concrete Patcher, RimForge… |
-| `FrenchPack_Production` | production et travail | 26 | Persona Bond Forge, More Useful Materials, Recipes of the Rim, Axen's Power Priority… |
+| `FrenchPack_Production` | production et travail | 25 | More Useful Materials, Recipes of the Rim, Axen's Power Priority… |
 | `FrenchPack_Factions` | factions, quêtes et commerce | 59 | RimPacts - Diplomacy Overhaul, Research Commission, Hospitality (Continued), Don't Trash This… |
 | `FrenchPack_Colons` | colons | 39 | Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance… |
 | `FrenchPack_Ideologie` | idéologie | 45 | Worksites Expanded, Breeding Ritual, ATH's styles Norse, ATH's style Draconic… |

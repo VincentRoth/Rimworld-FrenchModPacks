@@ -86,6 +86,8 @@ Plan :
 
 - **Remplissages automatiques du 24/11/2026** (étape 0 du plan) : 3 504 entrées par `--fill-official`, 1 898 par `--fill-tm all` rendu sensible au contexte, 290 mods ; textes courts relus en liste, textes à éviter dans `Remplissage_exclusions.csv`. Reliquat de la réextraction : moquettes de Flooring Floors (20), EPOE Forked (5), fermes hydroponiques (6) ; Some More Jobs (Traire, Nettoyer, Art). Contrôle : 0 écart au relevé, calibrage inchangé, non vu en jeu. Le rapport anglais de `Informant_Occupied_ancient_cotton_farm` et `…_devilstrand_…` parle à tort de ferme céréalière : corrigé en français.
 - **Synchro sensible à la casse** (24/11/2026) : deux defs dont le nom ne diffère que par la casse (`AM_AncientRazorWire` d'Ancient urban ruins, `AM_AncientRazorwire` d'Alpha Memes) étaient prises pour la même clé, et l'une n'était plus copiée ; corrigé, synchronisation complète, aucune clé perdue.
+- **24/11/2026, suite** : Some More Jobs traduit (sauf *Tamer*), petits de ReGrowth 2 (30 entrées) ; l'extracteur ignore les valeurs `{Clé.SousClé}` d'XML Extensions (textes saisis par le joueur), 185 entrées de moins ; Persona Bond Forge et Mighty Persona Bond Forge Patch retirés du pack (`Exclusions.csv`, « Retiré du pack ») : leurs traductions restent dans `out`. « Traire », « Pêche », « Minage », « Nettoyage » du menu remis en anglais : ce sont des noms techniques.
+- **24/11/2026, fin** : Walls are solid traduit (23 entrées, termes au glossaire) et *Tamer* de Some More Jobs (« apprivoiseur ») : les deux mods sont à 100 %.
 
 ## 3. Historique des vérifications en jeu
 
