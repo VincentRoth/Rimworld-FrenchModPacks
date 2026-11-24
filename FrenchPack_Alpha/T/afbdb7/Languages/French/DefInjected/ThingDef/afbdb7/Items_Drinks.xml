@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AC_Sake.ingestible.ingestCommandString>Boire {0}</AC_Sake.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AC_Sake.ingestible.ingestReportString>Boit {0}.</AC_Sake.ingestible.ingestReportString>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AC_ChocolateLiquor.ingestible.ingestCommandString>Boire {0}</AC_ChocolateLiquor.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <AC_ChocolateLiquor.ingestible.ingestReportString>Boit {0}.</AC_ChocolateLiquor.ingestible.ingestReportString>
+
+</LanguageData>

@@ -6,6 +6,18 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VFEE_NewFamily.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEE_NewFamily.messageDefendersAttacking>
 
+  <!-- EN: imperial -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEE_NewFamily.pawnSingular>impérial</VFEE_NewFamily.pawnSingular>
+
+  <!-- EN: imperials -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEE_NewFamily.pawnsPlural>impériaux</VFEE_NewFamily.pawnsPlural>
+
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VFEE_NewFamily.leaderTitle>chef</VFEE_NewFamily.leaderTitle>

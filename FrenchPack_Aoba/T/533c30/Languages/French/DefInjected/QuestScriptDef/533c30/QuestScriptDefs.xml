@@ -119,13 +119,11 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de AbandonedSteelMineSite.root.nodes.8.node.nodes.0.label.slateRef) : à relire -->
   <AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: The minerals in the mine have been completely mined, and only useless stones remain. The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de AbandonedSteelMineSite.root.nodes.8.node.nodes.0.text.slateRef) : à relire -->
   <AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le minerai de la mine est entièrement extrait : il ne reste que des pierres sans valeur. La quête [resolvedQuestName] est terminée.</AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
@@ -157,13 +155,11 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de AbandonedSteelMineSite.root.nodes.8.node.nodes.0.label.slateRef) : à relire -->
   <Scan_AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Scan_AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: The minerals in the mine have been completely mined, and only useless stones remain.The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de Scan_AbandonedSteelMineSite.root.nodes.8.node.nodes.0.text.slateRef) : à relire -->
   <Scan_AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le minerai de la mine est entièrement extrait : il ne reste que des pierres sans valeur. La quête [resolvedQuestName] est terminée.</Scan_AbandonedSteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
@@ -196,13 +192,11 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de AbandonedSteelMineSite.root.nodes.8.node.nodes.0.label.slateRef) : à relire -->
   <AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: The minerals in the mine have been completely mined, and only useless stones remain.The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de Scan_AbandonedSteelMineSite.root.nodes.8.node.nodes.0.text.slateRef) : à relire -->
   <AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le minerai de la mine est entièrement extrait : il ne reste que des pierres sans valeur. La quête [resolvedQuestName] est terminée.</AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
@@ -234,13 +228,11 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de AbandonedSteelMineSite.root.nodes.8.node.nodes.0.label.slateRef) : à relire -->
   <Scan_AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Scan_AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: The minerals in the mine have been completely mined, and only useless stones remain.The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de Scan_AbandonedSteelMineSite.root.nodes.8.node.nodes.0.text.slateRef) : à relire -->
   <Scan_AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le minerai de la mine est entièrement extrait : il ne reste que des pierres sans valeur. La quête [resolvedQuestName] est terminée.</Scan_AbandonedPlasteelMineSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
@@ -273,13 +265,11 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de AbandonedSteelMineSite.root.nodes.8.node.nodes.0.label.slateRef) : à relire -->
   <AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: The minerals in the mine have been completely mined, and only useless stones remain.The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de Scan_AbandonedSteelMineSite.root.nodes.8.node.nodes.0.text.slateRef) : à relire -->
   <AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le minerai de la mine est entièrement extrait : il ne reste que des pierres sans valeur. La quête [resolvedQuestName] est terminée.</AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
@@ -312,13 +302,11 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de AbandonedSteelMineSite.root.nodes.8.node.nodes.0.label.slateRef) : à relire -->
   <Scan_AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</Scan_AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: The minerals in the mine have been completely mined, and only useless stones remain.The quest [resolvedQuestName] has ended. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de Scan_AbandonedSteelMineSite.root.nodes.8.node.nodes.0.text.slateRef) : à relire -->
   <Scan_AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le minerai de la mine est entièrement extrait : il ne reste que des pierres sans valeur. La quête [resolvedQuestName] est terminée.</Scan_AbandonedUraniumMiningSite.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->

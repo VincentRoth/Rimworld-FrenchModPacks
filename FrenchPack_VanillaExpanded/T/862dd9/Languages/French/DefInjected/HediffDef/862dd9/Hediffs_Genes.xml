@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: advanced -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <VQEA_HemocollapseSyndrome.stages.advanced.label>avancée</VQEA_HemocollapseSyndrome.stages.advanced.label>
+
   <!-- EN: invisibility -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->

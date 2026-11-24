@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: crashed shuttle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VEE_Shuttle.label>navette écrasée</VEE_Shuttle.label>
+
+  <!-- EN: crashed shuttle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VEE_Shuttle_Combat.label>navette écrasée</VEE_Shuttle_Combat.label>
+
+  <!-- EN: crashed shuttle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VEE_Shuttle_Heavy.label>navette écrasée</VEE_Shuttle_Heavy.label>
+
+</LanguageData>

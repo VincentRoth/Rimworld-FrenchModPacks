@@ -7,4 +7,15 @@
   <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
   <UV_Hediff_GoldenCanary.stages.Filling.label>remplissage</UV_Hediff_GoldenCanary.stages.Filling.label>
 
+  <!-- EN: rage speed -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <UV_RageSpeed.label>vitesse enragée</UV_RageSpeed.label>
+
+  <!-- EN: This creature has been enraged by its wounds and is moving faster. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (officiel) : à relire -->
+  <UV_RageSpeed.description>Furieuse d'avoir été blessée, cette créature se déplace plus rapidement.</UV_RageSpeed.description>
+
 </LanguageData>

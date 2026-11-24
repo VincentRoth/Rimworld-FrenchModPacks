@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Jump to a distant location using special ultrafast mechanoid muscles. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (officiel) : à relire -->
+  <LongjumpLeg_cy.description>Sauter vers un endroit éloigné en utilisant des muscles mécanoïdes spéciaux ultra-rapides.</LongjumpLeg_cy.description>
+
   <!-- EN: jump -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
   <LongjumpLeg_cy.verbProperties.label>saut</LongjumpLeg_cy.verbProperties.label>

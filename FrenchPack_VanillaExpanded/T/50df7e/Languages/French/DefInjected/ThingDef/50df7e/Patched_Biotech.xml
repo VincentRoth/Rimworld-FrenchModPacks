@@ -6,4 +6,10 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <VWE_Apparel_GrenadeToxicBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeToxicBelt.comps.CompApparelReloadable.cooldownGerund>
 
+  <!-- EN: throw tox grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Apparel_GrenadeToxicBelt.verbs.throw_tox_grenade.label>jeter une grenade tox</VWE_Apparel_GrenadeToxicBelt.verbs.throw_tox_grenade.label>
+
 </LanguageData>

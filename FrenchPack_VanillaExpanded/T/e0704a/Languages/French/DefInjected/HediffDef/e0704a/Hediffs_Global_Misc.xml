@@ -56,6 +56,42 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <GR_Kamikaze.stages.critical.label>critique</GR_Kamikaze.stages.critical.label>
 
+  <!-- EN: recovering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GR_InsectClouds.stages.recovering.label>rétablissement</GR_InsectClouds.stages.recovering.label>
+
+  <!-- EN: recovering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GR_Burrowing.stages.recovering.label>rétablissement</GR_Burrowing.stages.recovering.label>
+
+  <!-- EN: recovering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GR_Stampeding.stages.recovering.label>rétablissement</GR_Stampeding.stages.recovering.label>
+
+  <!-- EN: recovering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GR_CausedPoisonCloud.stages.recovering.label>rétablissement</GR_CausedPoisonCloud.stages.recovering.label>
+
+  <!-- EN: recovering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GR_CausedHorror.stages.recovering.label>rétablissement</GR_CausedHorror.stages.recovering.label>
+
+  <!-- EN: recovering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GR_VentedExhaust.stages.recovering.label>rétablissement</GR_VentedExhaust.stages.recovering.label>
+
   <!-- EN: {0} in the {1} -->
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -65,6 +101,11 @@
   <!-- EN: bandaged -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <GR_DistortionHediff.comps.HediffComp_TendDuration.labelTendedWell>bandé</GR_DistortionHediff.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_DistortionHediff.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</GR_DistortionHediff.comps.HediffComp_TendDuration.labelTendedWellInner>
 
   <!-- EN: {0} in the {1} -->
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->

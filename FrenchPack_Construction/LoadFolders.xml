@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- wallmounted.functionfurniture -->
+    <li IfModActive="wallmounted.functionfurniture">T/2c29ba</li>
     <!-- jf.geometricfloors -->
     <li IfModActive="jf.geometricfloors">T/800a79</li>
     <!-- jf.royalcarpets -->
@@ -51,8 +53,14 @@
     <li IfModActive="oels.nanamewalls">T/a1eda9</li>
     <!-- asf.deepstorage -->
     <li IfModActive="asf.deepstorage">T/de79c0</li>
+    <!-- animal.bedsnew -->
+    <li IfModActive="animal.bedsnew">T/b3c11a</li>
     <!-- nightmare.museums -->
     <li IfModActive="nightmare.museums">T/3e295b</li>
+    <!-- oels.nanamefloors -->
+    <li IfModActive="oels.nanamefloors">T/a17d7f</li>
+    <!-- onimods.electrictorches -->
+    <li IfModActive="onimods.electrictorches">T/9892ab</li>
     <!-- khamenman.outfitstandsplus -->
     <li IfModActive="khamenman.outfitstandsplus">T/571192</li>
     <!-- owlchemist.perspectivepaths -->
@@ -85,6 +93,8 @@
     <li IfModActive="adaptive.primitivestorage" IfModActiveAll="ferny.progressionstorage">T/0007c5</li>
     <!-- adaptive.primitivestorage sans cruesoe.progressionlessstorage + ferny.progressionstorage -->
     <li IfModActive="adaptive.primitivestorage" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">T/057e40</li>
+    <!-- aoba.fortress.industrial.concrete avec daniangione.ultimatepatcher.concrete -->
+    <li IfModActive="aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete" IfModNotActive="dibolic.FrenchModsPack.Aoba">T/158581</li>
     <!-- oskarpotocki.vfe.empire avec nightmare.museums -->
     <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="nightmare.museums" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/19ff6a</li>
     <!-- talias.vfehardleatherconcrete avec cruesoe.progressionlesskitchen -->

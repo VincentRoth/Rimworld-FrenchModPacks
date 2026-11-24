@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: sickly child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_SicklyChild.title>enfant maladif</ZCB_SicklyChild.title>
+
   <!-- EN: sickly -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.genie) : à relire -->
@@ -10,5 +15,20 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.genie) : à relire -->
   <ZCB_SicklyChild.titleShortFemale>maladif</ZCB_SicklyChild.titleShortFemale>
+
+  <!-- EN: brawler -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_Brawler.titleShort>bagarreur</ZCB_Brawler.titleShort>
+
+  <!-- EN: bully -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_Bully.title>brute</ZCB_Bully.title>
+
+  <!-- EN: bully -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_Bully.titleShort>brute</ZCB_Bully.titleShort>
 
 </LanguageData>

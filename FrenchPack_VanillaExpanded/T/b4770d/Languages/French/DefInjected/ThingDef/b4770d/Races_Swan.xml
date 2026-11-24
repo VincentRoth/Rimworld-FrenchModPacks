@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: swan -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VAERoy_Swan.label>cygne</VAERoy_Swan.label>
+
   <!-- EN: claws -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->

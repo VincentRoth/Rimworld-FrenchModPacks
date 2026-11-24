@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechSword_Bond.tools.handle.label>manche</AW_ArchotechSword_Bond.tools.handle.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechSword_Bond.tools.point.label>pointe</AW_ArchotechSword_Bond.tools.point.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechSword_Bond.tools.blade.label>lame</AW_ArchotechSword_Bond.tools.blade.label>
+
+  <!-- EN: handle -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechHeavySword_Bond.tools.handle.label>manche</AW_ArchotechHeavySword_Bond.tools.handle.label>
+
+  <!-- EN: point -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechHeavySword_Bond.tools.point.label>pointe</AW_ArchotechHeavySword_Bond.tools.point.label>
+
+  <!-- EN: blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechHeavySword_Bond.tools.blade.label>lame</AW_ArchotechHeavySword_Bond.tools.blade.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechMinigun_Bond.tools.stock.label>crosse</AW_ArchotechMinigun_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechMinigun_Bond.tools.barrel.label>canon</AW_ArchotechMinigun_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechShotgun_Bond.tools.stock.label>crosse</AW_ArchotechShotgun_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechShotgun_Bond.tools.barrel.label>canon</AW_ArchotechShotgun_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechLMG_Bond.tools.stock.label>crosse</AW_ArchotechLMG_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechLMG_Bond.tools.barrel.label>canon</AW_ArchotechLMG_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechPistol_Bond.tools.stock.label>crosse</AW_ArchotechPistol_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechPistol_Bond.tools.barrel.label>canon</AW_ArchotechPistol_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechVoidlauncher_Bond.tools.stock.label>crosse</AW_ArchotechVoidlauncher_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechVoidlauncher_Bond.tools.barrel.label>canon</AW_ArchotechVoidlauncher_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechCrossbow_Bond.tools.stock.label>crosse</AW_ArchotechCrossbow_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechCrossbow_Bond.tools.barrel.label>canon</AW_ArchotechCrossbow_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechBow_Bond.tools.stock.label>crosse</AW_ArchotechBow_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechBow_Bond.tools.barrel.label>canon</AW_ArchotechBow_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechSMG_Bond.tools.stock.label>crosse</AW_ArchotechSMG_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechSMG_Bond.tools.barrel.label>canon</AW_ArchotechSMG_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechSniper_Bond.tools.stock.label>crosse</AW_ArchotechSniper_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechSniper_Bond.tools.barrel.label>canon</AW_ArchotechSniper_Bond.tools.barrel.label>
+
+  <!-- EN: stock -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
+  <AW_ArchotechRifle_Bond.tools.stock.label>crosse</AW_ArchotechRifle_Bond.tools.stock.label>
+
+  <!-- EN: barrel -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AW_ArchotechRifle_Bond.tools.barrel.label>canon</AW_ArchotechRifle_Bond.tools.barrel.label>
+
+  <!-- EN: bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
+  <AW_Bullet_ArchotechSMG_Bond.label>balle</AW_Bullet_ArchotechSMG_Bond.label>
+
+</LanguageData>

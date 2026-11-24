@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: delinquent -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_JuvenileDelinquent.titleShort>délinquant</ZCB_JuvenileDelinquent.titleShort>
+
+  <!-- EN: sole survivor -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_SoleSurvivor.title>dernier survivant</ZCB_SoleSurvivor.title>
+
   <!-- EN: survivor -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
@@ -10,6 +20,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
   <ZCB_SoleSurvivor.titleShortFemale>survivant</ZCB_SoleSurvivor.titleShortFemale>
+
+  <!-- EN: killer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_SerialKiller.titleShort>meurtrier</ZCB_SerialKiller.titleShort>
+
+  <!-- EN: bookworm -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_BulliedBookworm.titleShort>rat de bibliothèque</ZCB_BulliedBookworm.titleShort>
 
   <!-- EN: victim -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->

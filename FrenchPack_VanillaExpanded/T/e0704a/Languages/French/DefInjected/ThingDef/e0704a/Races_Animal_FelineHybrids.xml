@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Catbear.tools.left_claw.label>griffe gauche</GR_Catbear.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Catbear.tools.right_claw.label>griffe droite</GR_Catbear.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -31,10 +43,34 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <GR_Catffalo.tools.right_hoof.label>sabot droit</GR_Catffalo.tools.right_hoof.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Catrabbit.tools.left_claw.label>griffe gauche</GR_Catrabbit.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Catrabbit.tools.right_claw.label>griffe droite</GR_Catrabbit.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <GR_Catrabbit.tools.head.label>tête</GR_Catrabbit.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Catwolf.tools.left_claw.label>griffe gauche</GR_Catwolf.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Catwolf.tools.right_claw.label>griffe droite</GR_Catwolf.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

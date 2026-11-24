@@ -28,6 +28,11 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial) : à relire -->
   <VFEArch_CobblestoneFloorPC_Concrete.label>sol pavé en béton</VFEArch_CobblestoneFloorPC_Concrete.label>
 
+  <!-- EN: Stone Bridges are structures that can be built on water. Bridges allow more rapid movement across water. Once built, they can support many structures, including heavy structures and any type of wall. Bridges allow for easier building in swampy biomes.\n	\nCan be made out of any stone blocks. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.concrete) : à relire -->
+  <VFEArch_BridgePC_Concrete.description>Les ponts de pierre sont des structures qui se construisent sur l'eau. Ils permettent de traverser l'eau plus vite. Une fois construits, ils peuvent porter de nombreuses structures, y compris des structures lourdes et tous les types de murs. Les ponts facilitent la construction dans les biomes marécageux.\n\nPeut être construit avec n'importe quels blocs de pierre.</VFEArch_BridgePC_Concrete.description>
+
   <!-- EN: concrete bridge -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->

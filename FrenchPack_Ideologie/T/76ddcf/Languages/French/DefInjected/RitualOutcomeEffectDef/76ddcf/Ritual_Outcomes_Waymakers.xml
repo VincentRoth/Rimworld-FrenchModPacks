@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <WM_GroundbreakingCeremony.comps.0.label>nombre de participants</WM_GroundbreakingCeremony.comps.0.label>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <WM_GroundbreakingCeremony.outcomeChances.0.label>Désastreux</WM_GroundbreakingCeremony.outcomeChances.0.label>
+
+  <!-- EN: Lackluster -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <WM_GroundbreakingCeremony.outcomeChances.1.label>Terne</WM_GroundbreakingCeremony.outcomeChances.1.label>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <WM_OpeningOfTheLine.comps.0.label>nombre de participants</WM_OpeningOfTheLine.comps.0.label>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <WM_OpeningOfTheLine.outcomeChances.0.label>Désastreux</WM_OpeningOfTheLine.outcomeChances.0.label>
+
+  <!-- EN: Lackluster -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <WM_OpeningOfTheLine.outcomeChances.1.label>Terne</WM_OpeningOfTheLine.outcomeChances.1.label>
+
+</LanguageData>

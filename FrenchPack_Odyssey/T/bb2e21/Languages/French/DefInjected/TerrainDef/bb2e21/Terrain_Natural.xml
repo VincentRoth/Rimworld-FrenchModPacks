@@ -7,11 +7,41 @@
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <VEE_VolcanicSoilRich.tools.dirt.label>terre</VEE_VolcanicSoilRich.tools.dirt.label>
 
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_Salt.tools.sand.label>sable</VEE_Salt.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_SaltySand.tools.sand.label>sable</VEE_SaltySand.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_DryRiverBed.tools.sand.label>sable</VEE_DryRiverBed.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_DryRiverBank.tools.sand.label>sable</VEE_DryRiverBank.tools.sand.label>
+
   <!-- EN: dirt -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <VEE_FertileRiverbank.tools.dirt.label>terre</VEE_FertileRiverbank.tools.dirt.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_IrradiatedSoil.tools.sand.label>sable</VEE_IrradiatedSoil.tools.sand.label>
 
   <!-- EN: dirt -->
   <!-- Contexte: Libellé (interface) -->
@@ -25,10 +55,58 @@
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <VEE_AnimaSoilRich.tools.dirt.label>terre</VEE_AnimaSoilRich.tools.dirt.label>
 
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_AnimaSand.tools.sand.label>sable</VEE_AnimaSand.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_AnimaSoftSand.tools.sand.label>sable</VEE_AnimaSoftSand.tools.sand.label>
+
   <!-- EN: basalt -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VEE_Basalt.label>basalte</VEE_Basalt.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_RedSand.tools.sand.label>sable</VEE_RedSand.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_RedSoftSand.tools.sand.label>sable</VEE_RedSoftSand.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_VolcanicSand.tools.sand.label>sable</VEE_VolcanicSand.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_SoftVolcanicSand.tools.sand.label>sable</VEE_SoftVolcanicSand.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_LittoralDuneSand.tools.sand.label>sable</VEE_LittoralDuneSand.tools.sand.label>
+
+  <!-- EN: sand -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VEE_TropicalBeachSand.tools.sand.label>sable</VEE_TropicalBeachSand.tools.sand.label>
 
 </LanguageData>

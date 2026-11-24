@@ -1,10 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Molebear.tools.left_claw.label>griffe gauche</GR_Molebear.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Molebear.tools.right_claw.label>griffe droite</GR_Molebear.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <GR_Molebear.tools.head.label>tête</GR_Molebear.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Squirralope.tools.left_claw.label>griffe gauche</GR_Squirralope.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Squirralope.tools.right_claw.label>griffe droite</GR_Squirralope.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -21,10 +45,46 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <GR_Ratffalo.tools.head.label>tête</GR_Ratffalo.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Beaverwolf.tools.left_claw.label>griffe gauche</GR_Beaverwolf.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Beaverwolf.tools.right_claw.label>griffe droite</GR_Beaverwolf.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <GR_Beaverwolf.tools.head.label>tête</GR_Beaverwolf.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Rabbitcat.tools.left_claw.label>griffe gauche</GR_Rabbitcat.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Rabbitcat.tools.right_claw.label>griffe droite</GR_Rabbitcat.tools.right_claw.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Moleman.tools.left_claw.label>griffe gauche</GR_Moleman.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Moleman.tools.right_claw.label>griffe droite</GR_Moleman.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

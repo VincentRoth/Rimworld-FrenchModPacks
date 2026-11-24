@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <USH_DataCenter.comps.CompHackable.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</USH_DataCenter.comps.CompHackable.hackedMessage>
+
+</LanguageData>

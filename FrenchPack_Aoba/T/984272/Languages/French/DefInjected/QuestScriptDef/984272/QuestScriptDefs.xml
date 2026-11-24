@@ -229,6 +229,13 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <Request_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Request_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
 
+  <!-- EN: You have defeated the grain farm!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <Request_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les occupants de la ferme céréalière !
+
+Le paiement de [asker_faction_name] est arrivé.</Request_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
   <!-- EN: 
     <li>questName->Occupied ancient grain farm</li>
    -->
@@ -258,6 +265,12 @@
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <Informant_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Informant_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the grain farm!\n\nThe payment has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Informant_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les occupants de la ferme céréalière !
+
+Le paiement est arrivé.</Informant_Occupied_ancient_grain_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
 
   <!-- EN: 
     <li>questName->Occupied ancient cotton farm</li>
@@ -290,6 +303,13 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <Request_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Request_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
 
+  <!-- EN: You have defeated the ancient cotton farm!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <Request_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les occupants de l'ancienne ferme cotonnière !
+
+Le paiement de [asker_faction_name] est arrivé.</Request_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
   <!-- EN: 
     <li>questName->Occupied ancient cotton farm</li>
    -->
@@ -319,6 +339,12 @@
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <Informant_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Informant_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the grain farm!\n\nThe payment has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Informant_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les occupants de l'ancienne ferme cotonnière !
+
+Le paiement est arrivé.</Informant_Occupied_ancient_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
 
   <!-- EN: 
     <li>questName->Occupied devilstrand cotton farm</li>
@@ -351,6 +377,13 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <Request_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Request_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
 
+  <!-- EN: You have defeated the devilstrand cotton farm!\n\nThe payment from [asker_faction_name] has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] -->
+  <Request_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les occupants de la ferme de diabétoffe !
+
+Le paiement de [asker_faction_name] est arrivé.</Request_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
+
   <!-- EN: 
     <li>questName->Occupied devilstrand cotton farm</li>
    -->
@@ -380,5 +413,11 @@
   <!-- EN: Payment arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <Informant_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>Paiement arrivé</Informant_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterLabel.slateRef>
+
+  <!-- EN: You have defeated the grain farm!\n\nThe payment has arrived. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <Informant_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>Vous avez vaincu les occupants de la ferme de diabétoffe !
+
+Le paiement est arrivé.</Informant_Occupied_devilstrand_cotton_farm.root.nodes.siteAllEnemiesDefeated.node.nodes.GiveRewards.customLetterText.slateRef>
 
 </LanguageData>

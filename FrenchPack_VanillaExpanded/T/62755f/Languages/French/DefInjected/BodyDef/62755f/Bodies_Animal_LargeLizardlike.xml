@@ -43,11 +43,47 @@
   <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
   <AEXP_LargeLizardlike.corePart.parts.front_left_leg.customLabel>patte avant gauche</AEXP_LargeLizardlike.corePart.parts.front_left_leg.customLabel>
 
+  <!-- EN: front left leg first claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.front_left_leg.parts.front_left_leg_first_claw.customLabel>première griffe de la patte avant gauche</AEXP_LargeLizardlike.corePart.parts.front_left_leg.parts.front_left_leg_first_claw.customLabel>
+
+  <!-- EN: front left leg second claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.front_left_leg.parts.front_left_leg_second_claw.customLabel>deuxième griffe de la patte avant gauche</AEXP_LargeLizardlike.corePart.parts.front_left_leg.parts.front_left_leg_second_claw.customLabel>
+
+  <!-- EN: front left leg third claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.front_left_leg.parts.front_left_leg_third_claw.customLabel>troisième griffe de la patte avant gauche</AEXP_LargeLizardlike.corePart.parts.front_left_leg.parts.front_left_leg_third_claw.customLabel>
+
   <!-- EN: front right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
   <AEXP_LargeLizardlike.corePart.parts.front_right_leg.customLabel>patte avant droite</AEXP_LargeLizardlike.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: front right leg first claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.front_right_leg.parts.front_right_leg_first_claw.customLabel>première griffe de la patte avant droite</AEXP_LargeLizardlike.corePart.parts.front_right_leg.parts.front_right_leg_first_claw.customLabel>
+
+  <!-- EN: front right leg second claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.front_right_leg.parts.front_right_leg_second_claw.customLabel>deuxième griffe de la patte avant droite</AEXP_LargeLizardlike.corePart.parts.front_right_leg.parts.front_right_leg_second_claw.customLabel>
+
+  <!-- EN: front right leg third claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.front_right_leg.parts.front_right_leg_third_claw.customLabel>troisième griffe de la patte avant droite</AEXP_LargeLizardlike.corePart.parts.front_right_leg.parts.front_right_leg_third_claw.customLabel>
 
   <!-- EN: rear left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
@@ -55,10 +91,46 @@
   <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
   <AEXP_LargeLizardlike.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</AEXP_LargeLizardlike.corePart.parts.rear_left_leg.customLabel>
 
+  <!-- EN: rear left leg first claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.rear_left_leg.parts.rear_left_leg_first_claw.customLabel>première griffe de la patte arrière gauche</AEXP_LargeLizardlike.corePart.parts.rear_left_leg.parts.rear_left_leg_first_claw.customLabel>
+
+  <!-- EN: rear left leg second claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.rear_left_leg.parts.rear_left_leg_second_claw.customLabel>deuxième griffe de la patte arrière gauche</AEXP_LargeLizardlike.corePart.parts.rear_left_leg.parts.rear_left_leg_second_claw.customLabel>
+
+  <!-- EN: rear left leg third claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.rear_left_leg.parts.rear_left_leg_third_claw.customLabel>troisième griffe de la patte arrière gauche</AEXP_LargeLizardlike.corePart.parts.rear_left_leg.parts.rear_left_leg_third_claw.customLabel>
+
   <!-- EN: rear right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
   <AEXP_LargeLizardlike.corePart.parts.rear_right_leg.customLabel>patte arrière droite</AEXP_LargeLizardlike.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: rear right leg first claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.rear_right_leg.parts.rear_right_leg_first_claw.customLabel>première griffe de la patte arrière droite</AEXP_LargeLizardlike.corePart.parts.rear_right_leg.parts.rear_right_leg_first_claw.customLabel>
+
+  <!-- EN: rear right leg second claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.rear_right_leg.parts.rear_right_leg_second_claw.customLabel>deuxième griffe de la patte arrière droite</AEXP_LargeLizardlike.corePart.parts.rear_right_leg.parts.rear_right_leg_second_claw.customLabel>
+
+  <!-- EN: rear right leg third claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_LargeLizardlike.corePart.parts.rear_right_leg.parts.rear_right_leg_third_claw.customLabel>troisième griffe de la patte arrière droite</AEXP_LargeLizardlike.corePart.parts.rear_right_leg.parts.rear_right_leg_third_claw.customLabel>
 
 </LanguageData>

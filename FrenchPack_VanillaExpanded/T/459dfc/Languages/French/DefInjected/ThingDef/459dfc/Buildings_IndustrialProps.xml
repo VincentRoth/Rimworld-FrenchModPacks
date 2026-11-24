@@ -7,10 +7,28 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEPD_BarrelGreen.label>canon</VFEPD_BarrelGreen.label>
 
+  <!-- EN: pallet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sbz.neatstorage) : à relire -->
+  <VFEPD_Pallet.label>palette</VFEPD_Pallet.label>
+
   <!-- EN: cargo container -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
   <VFEPD_ContainerGreen.label>conteneur de fret</VFEPD_ContainerGreen.label>
+
+  <!-- EN: cone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <VFEPD_Cone.label>cône</VFEPD_Cone.label>
+
+  <!-- EN: water tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <VFEPD_WaterTank.label>réservoir d'eau</VFEPD_WaterTank.label>
 
 </LanguageData>

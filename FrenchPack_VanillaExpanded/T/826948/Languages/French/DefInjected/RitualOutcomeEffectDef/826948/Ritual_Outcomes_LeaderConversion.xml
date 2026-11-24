@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_LeaderConversionOutcome.comps.1.label>nombre de participants</VME_LeaderConversionOutcome.comps.1.label>
+
+  <!-- EN: {PAWN_labelShort}'s expectations -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_LeaderConversionOutcome.comps.3.label>attentes de {PAWN_labelShort}</VME_LeaderConversionOutcome.comps.3.label>
+
+  <!-- EN: convertee's expectations -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_LeaderConversionOutcome.comps.3.labelAbstract>attentes des convertis</VME_LeaderConversionOutcome.comps.3.labelAbstract>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <VME_LeaderConversionOutcome.outcomeChances.0.label>Désastreux</VME_LeaderConversionOutcome.outcomeChances.0.label>
+
+  <!-- EN: Ineffective -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_LeaderConversionOutcome.outcomeChances.1.label>Inefficace</VME_LeaderConversionOutcome.outcomeChances.1.label>
+
+  <!-- EN: Effective -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_LeaderConversionOutcome.outcomeChances.2.label>Efficace</VME_LeaderConversionOutcome.outcomeChances.2.label>
+
+  <!-- EN: Masterful -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_LeaderConversionOutcome.outcomeChances.3.label>Magistral</VME_LeaderConversionOutcome.outcomeChances.3.label>
+
+</LanguageData>

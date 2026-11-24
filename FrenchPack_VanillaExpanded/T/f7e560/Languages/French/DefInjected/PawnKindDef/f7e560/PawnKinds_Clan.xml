@@ -61,6 +61,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEM2_Raider.labelFemalePlural>pillardes</VFEM2_Raider.labelFemalePlural>
 
+  <!-- EN: berserker -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_Berserker.label>berserker</VFEM2_Berserker.label>
+
   <!-- EN: merchant -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->

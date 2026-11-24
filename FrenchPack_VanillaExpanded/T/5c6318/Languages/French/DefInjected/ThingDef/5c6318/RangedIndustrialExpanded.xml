@@ -72,6 +72,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_SawedOffShotgun.tools.barrel.label>canon</VWE_SawedOffShotgun.tools.barrel.label>
 
+  <!-- EN: frag grenade -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Bullet_GrenadeLauncher.label>grenade à fragmentation</VWE_Bullet_GrenadeLauncher.label>
+
   <!-- EN: grenade launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->

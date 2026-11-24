@@ -1,10 +1,28 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: large chemfuel tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_ChemfuelTank.label>grand réservoir de chemfuel</VFEPD_ChemfuelTank.label>
+
+  <!-- EN: battery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_Battery.label>batterie</VFEPD_Battery.label>
+
   <!-- EN: exhaust -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <VFEPD_Exhaust.label>épuisement</VFEPD_Exhaust.label>
+
+  <!-- EN: power pole -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial) : à relire -->
+  <VFEPD_PowerPole.label>poteau électrique</VFEPD_PowerPole.label>
 
 </LanguageData>

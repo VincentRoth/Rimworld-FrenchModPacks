@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Hack to open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DamagedEscapePod.comps.CompHackableEscapePod.notHackedInspectString>Pirater pour ouvrir.</VGE_DamagedEscapePod.comps.CompHackableEscapePod.notHackedInspectString>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</VGE_DamagedEscapePod.comps.CompHackableEscapePod.hackedMessage>
+
+</LanguageData>

@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <VQEA_Days>{0} jours</VQEA_Days>
+
   <!-- EN: Contains: {0} -->
   <!-- Conserver tels quels : {0} -->
   <VQEA_WonderdocContains>Contient : {0}</VQEA_WonderdocContains>
+
+  <!-- EN: Time remaining: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VQEA_WonderdocTimeRemaining>Temps restant : {0}</VQEA_WonderdocTimeRemaining>
 
 </LanguageData>

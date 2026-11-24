@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bisexual -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <Bisexual.degreeDatas.0.label>bisexuel</Bisexual.degreeDatas.0.label>
+
+  <!-- EN: gay -->
+  <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gay.degreeDatas.0.label>homosexuel</Gay.degreeDatas.0.label>
+
+</LanguageData>

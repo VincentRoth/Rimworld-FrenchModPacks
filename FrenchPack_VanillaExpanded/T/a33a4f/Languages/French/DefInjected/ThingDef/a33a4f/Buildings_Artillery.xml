@@ -13,6 +13,11 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>Durabilité du canon</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.fuelGizmoLabel>
 
+  <!-- EN: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>Nécessite un nouveau canon renforcé</VFES_Turret_AutomatedMortar.comps.CompRefuelable_DualFuel.outOfFuelMessage>
+
   <!-- EN: Ammunition -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
@@ -35,5 +40,10 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</VFES_Turret_Artillery.comps.CompRefuelable.fuelGizmoLabel>
+
+  <!-- EN: Needs new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</VFES_Turret_Artillery.comps.CompRefuelable.outOfFuelMessage>
 
 </LanguageData>

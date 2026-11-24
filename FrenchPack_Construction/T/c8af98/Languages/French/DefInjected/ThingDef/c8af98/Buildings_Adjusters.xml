@@ -7,11 +7,23 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Mote_Reverse_Engineered_ClimateAdjuster.label>Particule</Mote_Reverse_Engineered_ClimateAdjuster.label>
 
+  <!-- EN: climate adjuster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Reverse_Engineered_ClimateAdjuster.label>terraformeur</Reverse_Engineered_ClimateAdjuster.label>
+
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Mote_Reverse_Engineered_WeatherController.label>Particule</Mote_Reverse_Engineered_WeatherController.label>
+
+  <!-- EN: weather controller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Reverse_Engineered_WeatherController.label>contrôleur météo</Reverse_Engineered_WeatherController.label>
 
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -19,11 +31,23 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Mote_Reverse_Engineered_ToxicSpewer.label>Particule</Mote_Reverse_Engineered_ToxicSpewer.label>
 
+  <!-- EN: toxic spewer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Reverse_Engineered_ToxicSpewer.label>cracheur toxique</Reverse_Engineered_ToxicSpewer.label>
+
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Mote_Reverse_Engineered_EMI.label>Particule</Mote_Reverse_Engineered_EMI.label>
+
+  <!-- EN: EMI dynamo -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Reverse_Engineered_EMI.label>dynamo IEM</Reverse_Engineered_EMI.label>
 
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -31,16 +55,34 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Mote_Reverse_Engineered_SunBlocker.label>Particule</Mote_Reverse_Engineered_SunBlocker.label>
 
+  <!-- EN: sun blocker -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Reverse_Engineered_SunBlocker.label>occultateur solaire</Reverse_Engineered_SunBlocker.label>
+
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Mote_Reverse_Engineered_SmokeSpewer.label>Particule</Mote_Reverse_Engineered_SmokeSpewer.label>
 
+  <!-- EN: smoke spewer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Reverse_Engineered_SmokeSpewer.label>cracheur de fumée</Reverse_Engineered_SmokeSpewer.label>
+
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Mote_Reverse_Engineered_Defoliator.label>Particule</Mote_Reverse_Engineered_Defoliator.label>
+
+  <!-- EN: defoliator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Reverse_Engineered_Defoliator.label>défoliateur</Reverse_Engineered_Defoliator.label>
 
 </LanguageData>

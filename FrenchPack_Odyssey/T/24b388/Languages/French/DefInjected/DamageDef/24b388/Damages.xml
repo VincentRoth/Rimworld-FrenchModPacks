@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: extinguish -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_ExtinguishAstrofire.label>extinction</VGE_ExtinguishAstrofire.label>
+
   <!-- EN: beam -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->

@@ -194,7 +194,8 @@ function Get-En($el) {
     }
     return $null
 }
-$index = @{}   # "Type|key" -> list of @{ pkg; patch; en; tr; val }
+$index = New-Object System.Collections.Hashtable ([StringComparer]::Ordinal)  # case-sensitive, like the game (defs that only differ by case)
+# "Type|key" -> list of @{ pkg; patch; en; tr; val }
 foreach ($fam in $families) {
     foreach ($m in $fam.mods) {
         $pkg = $m.packageId.ToLowerInvariant()
@@ -220,7 +221,7 @@ foreach ($fam in $families) {
 #   - keys defined by several mods with different English texts: left in each mod (listed in the CSV for a decision)
 # A bucket used by several families is written in each of them; the copy in the i-th family is skipped
 # (IfModNotActive) when the pack of an earlier family is active, so the entry is loaded once whatever packs are used.
-$plan = @{}
+$plan = New-Object System.Collections.Hashtable ([StringComparer]::Ordinal)
 $conflicts = 0; $sharedKeys = 0; $diffRows = @(); $harmonize = @()
 
 # Which translation wins when several mods define the same key with different English texts (read-only:

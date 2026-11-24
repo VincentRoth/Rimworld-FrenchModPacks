@@ -1,9 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Load Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_UI_LoadCargo>Charger la cargaison</CT_Shuttle_UI_LoadCargo>
+
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_UI_Launch>Décoller</CT_Shuttle_UI_Launch>
+
+  <!-- EN: Main -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Page_Main>Principal</CT_Shuttle_Page_Main>
+
+  <!-- EN: Crew -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Page_Crew>Équipage</CT_Shuttle_Page_Crew>
 
   <!-- EN: Medical -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
@@ -17,6 +29,18 @@
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <CT_Shuttle_Main_Range>Portée</CT_Shuttle_Main_Range>
 
+  <!-- EN: Crew -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Main_InternalCrew>Équipage</CT_Shuttle_Main_InternalCrew>
+
+  <!-- EN: Crew -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Main_CrewShort>Équipage</CT_Shuttle_Main_CrewShort>
+
+  <!-- EN: tiles -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Main_Tiles>cases</CT_Shuttle_Main_Tiles>
+
   <!-- EN: Default -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Main_Default>Par défaut</CT_Shuttle_Main_Default>
@@ -25,6 +49,10 @@
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_Main_Remove>Retirer</CT_Shuttle_Main_Remove>
 
+  <!-- EN: Enable -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <CT_Shuttle_Main_Enable>Activer</CT_Shuttle_Main_Enable>
+
   <!-- EN: Manage -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Main_Manage>gestion</CT_Shuttle_Main_Manage>
@@ -32,6 +60,10 @@
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Main_Module>Module</CT_Shuttle_Main_Module>
+
+  <!-- EN: Required -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
+  <CT_Shuttle_Main_Required>Requis</CT_Shuttle_Main_Required>
 
   <!-- EN: Locked -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
@@ -44,6 +76,24 @@
   <!-- EN: Enabled -->
   <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
   <CT_Shuttle_Main_Enabled>Activé</CT_Shuttle_Main_Enabled>
+
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_Main_Disabled>Désactivé</CT_Shuttle_Main_Disabled>
+
+  <!-- EN: Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Main_Cargo>Cargaison</CT_Shuttle_Main_Cargo>
+
+  <!-- EN: Disabled -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_Logistics_StatusDisabled>Désactivé</CT_Shuttle_Logistics_StatusDisabled>
+
+  <!-- EN: OK -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <CT_Shuttle_Logistics_CapabilityOn>OK</CT_Shuttle_Logistics_CapabilityOn>
 
   <!-- EN: Module -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -73,13 +123,29 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CT_Shuttle_Medical_Doctor>Docteur</CT_Shuttle_Medical_Doctor>
 
+  <!-- EN: Prioritize -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Medical_Prioritize>Privilégier</CT_Shuttle_Medical_Prioritize>
+
+  <!-- EN: Critical -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <CT_Shuttle_Medical_Triage_Critical>Critique</CT_Shuttle_Medical_Triage_Critical>
+
   <!-- EN: Pending -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Medical_AdmissionMode_Pending>En attente</CT_Shuttle_Medical_AdmissionMode_Pending>
 
+  <!-- EN: Patients -->
+  <!-- Auto (mémoire de traduction, autre mod : adamas.hospital) : à relire -->
+  <CT_Shuttle_Medical_Metric_Patients>Patients</CT_Shuttle_Medical_Metric_Patients>
+
   <!-- EN: Beds -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfurniture) : à relire -->
   <CT_Shuttle_Medical_Metric_Beds>lits</CT_Shuttle_Medical_Metric_Beds>
+
+  <!-- EN: Critical -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <CT_Shuttle_Medical_Metric_Critical>Critique</CT_Shuttle_Medical_Metric_Critical>
 
   <!-- EN: Pending -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -101,6 +167,14 @@
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <CT_Shuttle_Defense_Cooldown>Récupération</CT_Shuttle_Defense_Cooldown>
 
+  <!-- EN: Fire rate -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
+  <CT_Shuttle_Defense_WeaponFireRate>Cadence de tir</CT_Shuttle_Defense_WeaponFireRate>
+
+  <!-- EN: Preview -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Defense_Preview>Aperçu</CT_Shuttle_Defense_Preview>
+
   <!-- EN: {0}: {1} -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
@@ -111,9 +185,22 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
   <CT_Shuttle_Defense_AmmoMeterCountFormat>{0} / {1}</CT_Shuttle_Defense_AmmoMeterCountFormat>
 
+  <!-- EN: Fire -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Defense_OpenFire>Feu</CT_Shuttle_Defense_OpenFire>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <CT_Shuttle_Defense_Settings>Réglages</CT_Shuttle_Defense_Settings>
+
   <!-- EN: standby -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_Defense_CardReloadStandby>veille</CT_Shuttle_Defense_CardReloadStandby>
+
+  <!-- EN: tiles -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Defense_Tiles>cases</CT_Shuttle_Defense_Tiles>
 
   <!-- EN: Weapons -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
@@ -123,6 +210,10 @@
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
   <CT_Shuttle_Defense_Metric_Shield_Short>Bouclier</CT_Shuttle_Defense_Metric_Shield_Short>
 
+  <!-- EN: Energy -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Crew_Need_Energy>Énergie</CT_Shuttle_Crew_Need_Energy>
+
   <!-- EN: Dining -->
   <!-- Auto (mémoire de traduction, autre mod : orion.gastronomy) : à relire -->
   <CT_Shuttle_Crew_Activity_Dining>Restaurant</CT_Shuttle_Crew_Activity_Dining>
@@ -130,6 +221,14 @@
   <!-- EN: Standing by -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_Crew_Activity_Standby>En attente</CT_Shuttle_Crew_Activity_Standby>
+
+  <!-- EN: Prisoner -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Crew_Prisoner>Prisonnier</CT_Shuttle_Crew_Prisoner>
+
+  <!-- EN: Slave -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <CT_Shuttle_Crew_Slave>Esclave</CT_Shuttle_Crew_Slave>
 
   <!-- EN: Colonist -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
@@ -214,6 +313,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_UI_SegmentInstall_Status_Locked>Verrouillés</CT_Shuttle_UI_SegmentInstall_Status_Locked>
 
+  <!-- EN: Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_UI_Cargo>Cargaison</CT_Shuttle_UI_Cargo>
+
   <!-- EN: active -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_UI_RefrigeratedCargoActiveShort>actif</CT_Shuttle_UI_RefrigeratedCargoActiveShort>
@@ -242,6 +345,10 @@
   <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
   <CT_Shuttle_Cargo_Loaded>Fortunée</CT_Shuttle_Cargo_Loaded>
 
+  <!-- EN: Queued -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <CT_Shuttle_Cargo_Queued>En attente</CT_Shuttle_Cargo_Queued>
+
   <!-- EN: Unknown -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Cargo_Unknown>Inconnue</CT_Shuttle_Cargo_Unknown>
@@ -253,6 +360,10 @@
   <!-- EN: Animals -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Cargo_Animals>animaux</CT_Shuttle_Cargo_Animals>
+
+  <!-- EN: Items -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
+  <CT_Shuttle_Cargo_Items>Objets</CT_Shuttle_Cargo_Items>
 
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -280,6 +391,22 @@
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <CT_Shuttle_Cargo_Action_All>Tout</CT_Shuttle_Cargo_Action_All>
 
+  <!-- EN: C -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <CT_Shuttle_Cargo_Action_ColdShort>C</CT_Shuttle_Cargo_Action_ColdShort>
+
+  <!-- EN: Details -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <CT_Shuttle_Cargo_Action_Details>Détails</CT_Shuttle_Cargo_Action_Details>
+
+  <!-- EN: Cold -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Cargo_Cold>Froid</CT_Shuttle_Cargo_Cold>
+
+  <!-- EN: Category -->
+  <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <CT_Shuttle_Cargo_Category>Catégorie</CT_Shuttle_Cargo_Category>
+
   <!-- EN: Source -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Cargo_Source>Source</CT_Shuttle_Cargo_Source>
@@ -287,6 +414,14 @@
   <!-- EN: Food -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Cargo_Category_Food>nourriture</CT_Shuttle_Cargo_Category_Food>
+
+  <!-- EN: Manufactured -->
+  <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <CT_Shuttle_Cargo_Category_Manufactured>Manufacturés</CT_Shuttle_Cargo_Category_Manufactured>
+
+  <!-- EN: Items -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
+  <CT_Shuttle_Cargo_Category_Items>Objets</CT_Shuttle_Cargo_Category_Items>
 
   <!-- EN: Weapons -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
@@ -316,6 +451,14 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Crew_Animals>animaux</CT_Shuttle_Crew_Animals>
 
+  <!-- EN: Entities -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <CT_Shuttle_Crew_Entities>Entités</CT_Shuttle_Crew_Entities>
+
+  <!-- EN: Animal -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Crew_Animal>Animal</CT_Shuttle_Crew_Animal>
+
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_QuickAction_Launch>Décoller</CT_Shuttle_QuickAction_Launch>
@@ -323,6 +466,10 @@
   <!-- EN: Return -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_ShuttleCrew_DetailsClose>Retour</CT_ShuttleCrew_DetailsClose>
+
+  <!-- EN: Needs -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <CT_ShuttleCrew_NeedsSection>Besoins</CT_ShuttleCrew_NeedsSection>
 
   <!-- EN: Yes -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
@@ -399,6 +546,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Type_Segment_Power>énergie</CT_Shuttle_Type_Segment_Power>
 
+  <!-- EN: Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Type_Segment_Cargo>Cargaison</CT_Shuttle_Type_Segment_Cargo>
+
   <!-- EN: Weapon -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Type_Segment_Weapon>Arme</CT_Shuttle_Type_Segment_Weapon>
@@ -410,6 +561,14 @@
   <!-- EN: Battery -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CT_Shuttle_Type_Module_Battery>batterie</CT_Shuttle_Type_Module_Battery>
+
+  <!-- EN: Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Type_Module_Cargo>Cargaison</CT_Shuttle_Type_Module_Cargo>
+
+  <!-- EN: Navigation -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Type_Module_Navigation>Navigation</CT_Shuttle_Type_Module_Navigation>
 
   <!-- EN: Shield -->
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
@@ -451,6 +610,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_PrisonCell_Health>Santé</CT_Shuttle_PrisonCell_Health>
 
+  <!-- EN: Prisoner -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_PrisonCell_SelectedCandidate>Prisonnier</CT_Shuttle_PrisonCell_SelectedCandidate>
+
   <!-- EN: Unknown -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Type_Module_Unknown>Inconnue</CT_Shuttle_Type_Module_Unknown>
@@ -459,6 +622,14 @@
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_AutoWorkTable_ModuleLine>{0} ({1})</CT_Shuttle_AutoWorkTable_ModuleLine>
+
+  <!-- EN: Pause -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <CT_Shuttle_AutoWorkTable_Pause>Pause</CT_Shuttle_AutoWorkTable_Pause>
+
+  <!-- EN: Resume -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <CT_Shuttle_AutoWorkTable_Resume>Reprendre</CT_Shuttle_AutoWorkTable_Resume>
 
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -476,6 +647,18 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CT_Shuttle_Processing_SearchClear>Effacer</CT_Shuttle_Processing_SearchClear>
 
+  <!-- EN: Product -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
+  <CT_Shuttle_Processing_Label_Product>Produit</CT_Shuttle_Processing_Label_Product>
+
+  <!-- EN: Current -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsmintmenus) : à relire -->
+  <CT_Shuttle_Processing_Button_Current>Actuel</CT_Shuttle_Processing_Button_Current>
+
   <!-- EN: Select -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -490,6 +673,12 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
   <CT_Shuttle_Processing_Metric_Recipe>Recette</CT_Shuttle_Processing_Metric_Recipe>
 
+  <!-- EN: Queued -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <CT_Shuttle_Processing_Status_Queued>En attente</CT_Shuttle_Processing_Status_Queued>
+
   <!-- EN: Ready -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -501,6 +690,12 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Processing_Status_Standby>Prêts</CT_Shuttle_Processing_Status_Standby>
+
+  <!-- EN: Disabled -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_Processing_Status_Disabled>Désactivé</CT_Shuttle_Processing_Status_Disabled>
 
   <!-- EN: Normal -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -574,6 +769,20 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_LoadCargo_Ready>Prêts</CT_Shuttle_LoadCargo_Ready>
 
+  <!-- EN: Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_QueuedLoad_Cargo>Cargaison</CT_Shuttle_QueuedLoad_Cargo>
+
+  <!-- EN: Waiting -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_QueuedLoad_Waiting>Attente</CT_Shuttle_QueuedLoad_Waiting>
+
+  <!-- EN: Disabled -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_SurfaceShield_Status_Disabled>Désactivé</CT_Shuttle_SurfaceShield_Status_Disabled>
+
   <!-- EN: Normal -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_SurfaceShield_RechargeSpeedNormal>Normal</CT_Shuttle_SurfaceShield_RechargeSpeedNormal>
@@ -608,6 +817,34 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <CT_Shuttle_SurfaceShield_RechargeReset>Réinitialiser</CT_Shuttle_SurfaceShield_RechargeReset>
 
+  <!-- EN: Mode -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <CT_Shuttle_FireControl_ModeButton>Mode</CT_Shuttle_FireControl_ModeButton>
+
+  <!-- EN: Priority -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_FireControl_PriorityButton>Priorité</CT_Shuttle_FireControl_PriorityButton>
+
+  <!-- EN: Armor -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Hull_MetricShortLabel>Armure</CT_Shuttle_Hull_MetricShortLabel>
+
+  <!-- EN: Armor -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Hull_ArmorMetricShortLabel>Armure</CT_Shuttle_Hull_ArmorMetricShortLabel>
+
+  <!-- EN: Armor -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Type_Module_Armor>Armure</CT_Shuttle_Type_Module_Armor>
+
   <!-- EN: Status: {0} -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
@@ -621,6 +858,23 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Hull_Status_Nominal>Normal</CT_Shuttle_Hull_Status_Nominal>
 
+  <!-- EN: Critical -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <CT_Shuttle_Hull_Status_Critical>Critique</CT_Shuttle_Hull_Status_Critical>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <CT_Shuttle_Settings_PageTitle>Réglages</CT_Shuttle_Settings_PageTitle>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <CT_Shuttle_Settings_Settings>Réglages</CT_Shuttle_Settings_Settings>
+
   <!-- EN: Unknown -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
@@ -631,10 +885,25 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CT_Shuttle_Settings_Category_Appearance>Apparence</CT_Shuttle_Settings_Category_Appearance>
 
+  <!-- EN: Advanced -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <CT_Shuttle_Settings_Category_Advanced>Avancé</CT_Shuttle_Settings_Category_Advanced>
+
+  <!-- EN: Performance -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Settings_Preset_Performance>Performances</CT_Shuttle_Settings_Preset_Performance>
+
   <!-- EN: Standard -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_Settings_Preset_Standard>Standard</CT_Shuttle_Settings_Preset_Standard>
+
+  <!-- EN: Advanced -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <CT_Shuttle_Settings_Summary_Advanced>Avancé</CT_Shuttle_Settings_Summary_Advanced>
 
   <!-- EN: Standard -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -646,6 +915,11 @@
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_PerformanceSettings_Preset_Custom>Personnalisée</CT_Shuttle_PerformanceSettings_Preset_Custom>
 
+  <!-- EN: Current settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <CT_Shuttle_Settings_CurrentEffectiveSettings>Réglages actuels</CT_Shuttle_Settings_CurrentEffectiveSettings>
+
   <!-- EN: Close -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
@@ -655,6 +929,11 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CT_Shuttle_Settings_ConfigLog_Appearance>Apparence</CT_Shuttle_Settings_ConfigLog_Appearance>
+
+  <!-- EN: Advanced -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <CT_Shuttle_Settings_ConfigLog_Advanced>Avancé</CT_Shuttle_Settings_ConfigLog_Advanced>
 
   <!-- EN: Primary color -->
   <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
@@ -684,6 +963,14 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Paint_Close>Fermer</CT_Shuttle_Paint_Close>
 
+  <!-- EN: Preview -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Paint_Preview>Aperçu</CT_Shuttle_Paint_Preview>
+
+  <!-- EN: Presets -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_Paint_Presets>Préréglages</CT_Shuttle_Paint_Presets>
+
   <!-- EN: White -->
   <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
   <CT_Shuttle_Paint_ColorWhite>Blanc</CT_Shuttle_Paint_ColorWhite>
@@ -712,6 +999,14 @@
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
   <CT_Shuttle_CombatTuning_Category_Shield>Bouclier</CT_Shuttle_CombatTuning_Category_Shield>
 
+  <!-- EN: Armor -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <CT_Shuttle_CombatTuning_Category_Armor>Armure</CT_Shuttle_CombatTuning_Category_Armor>
+
+  <!-- EN: Advanced -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <CT_Shuttle_CombatTuning_Category_Advanced>Avancé</CT_Shuttle_CombatTuning_Category_Advanced>
+
   <!-- EN: {0} -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -720,6 +1015,12 @@
   <!-- EN: Close -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_InfoCard_Close>Fermer</CT_Shuttle_InfoCard_Close>
+
+  <!-- EN: Performance -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_ReleaseNotes_Section_Performance_Title>Performances</CT_Shuttle_ReleaseNotes_Section_Performance_Title>
 
   <!-- EN: Yes -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
@@ -737,13 +1038,37 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Common_Normal>Normal</CT_Shuttle_Common_Normal>
 
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_Common_Disabled>Désactivé</CT_Shuttle_Common_Disabled>
+
+  <!-- EN: Details -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <CT_Shuttle_ExternalModule_OpenDetails>Détails</CT_Shuttle_ExternalModule_OpenDetails>
+
+  <!-- EN: Enable -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <CT_Shuttle_ExternalModule_EnableModule>Activer</CT_Shuttle_ExternalModule_EnableModule>
+
   <!-- EN: Enabled -->
   <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
   <CT_Shuttle_ExternalRuntime_Enabled>Activé</CT_Shuttle_ExternalRuntime_Enabled>
 
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Disabled>Désactivé</CT_Shuttle_ExternalRuntime_Disabled>
+
   <!-- EN: Other -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <CT_Shuttle_ExternalRuntime_Category_Other>Autres</CT_Shuttle_ExternalRuntime_Category_Other>
+
+  <!-- EN: Enable -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Enable>Activer</CT_Shuttle_ExternalRuntime_Enable>
+
+  <!-- EN: Stop -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Stop>Arrêter</CT_Shuttle_ExternalRuntime_Stop>
 
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -752,6 +1077,28 @@
   <!-- EN: Segment -->
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <CT_Shuttle_ExternalRuntime_Segment>segment</CT_Shuttle_ExternalRuntime_Segment>
+
+  <!-- EN: Enable -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <CT_Shuttle_ExternalRuntime_EnableRuntime>Activer</CT_Shuttle_ExternalRuntime_EnableRuntime>
+
+  <!-- EN: Details -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <CT_Shuttle_ExternalRuntime_OpenPanel>Détails</CT_Shuttle_ExternalRuntime_OpenPanel>
+
+  <!-- EN: Panel -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <CT_Shuttle_ExternalRuntime_PanelShort>Panneau</CT_Shuttle_ExternalRuntime_PanelShort>
+
+  <!-- EN: Disabled -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Status_Disabled>Désactivé</CT_Shuttle_ExternalRuntime_Status_Disabled>
+
+  <!-- EN: Reload -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_WeaponAmmo_Reload>Recharger</CT_Shuttle_WeaponAmmo_Reload>
 
   <!-- EN: Loaded -->
   <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
@@ -763,13 +1110,33 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_UI_OptionUnavailableFormat>{0} - {1}</CT_Shuttle_UI_OptionUnavailableFormat>
 
+  <!-- EN: Collapse -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_InfoPanel_Collapse>Replier</CT_Shuttle_InfoPanel_Collapse>
+
+  <!-- EN: Expand -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <CT_Shuttle_InfoPanel_Expand>Déplier</CT_Shuttle_InfoPanel_Expand>
+
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_InfoPanel_Severity_Info>Infos</CT_Shuttle_InfoPanel_Severity_Info>
 
+  <!-- EN: OK -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <CT_Shuttle_InfoPanel_Severity_OK>OK</CT_Shuttle_InfoPanel_Severity_OK>
+
   <!-- EN: Segment -->
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <CT_Shuttle_InfoPanel_Category_Segment>segment</CT_Shuttle_InfoPanel_Category_Segment>
+
+  <!-- EN: Crew -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Crew>Équipage</CT_Shuttle_InfoPanel_Category_Crew>
+
+  <!-- EN: Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Cargo>Cargaison</CT_Shuttle_InfoPanel_Category_Cargo>
 
   <!-- EN: Power -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
@@ -795,9 +1162,17 @@
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
   <CT_Shuttle_Issue_Category_General>Général</CT_Shuttle_Issue_Category_General>
 
+  <!-- EN: Cargo -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Issue_Category_Cargo>Cargaison</CT_Shuttle_Issue_Category_Cargo>
+
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_Issue_Category_Launch>Décoller</CT_Shuttle_Issue_Category_Launch>
+
+  <!-- EN: Crew -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Issue_Category_Crew>Équipage</CT_Shuttle_Issue_Category_Crew>
 
   <!-- EN: Power -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
@@ -837,9 +1212,21 @@
   <!-- Auto (mémoire de traduction, autre mod : petre27.biotechbalancedcapacitorgenes) : à relire -->
   <CT_Shuttle_Issue_Evidence_Capacity>capacité</CT_Shuttle_Issue_Evidence_Capacity>
 
+  <!-- EN: Required -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
+  <CT_Shuttle_Issue_Evidence_Requirement>Requis</CT_Shuttle_Issue_Evidence_Requirement>
+
+  <!-- EN: Items -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
+  <CT_Shuttle_Issue_Evidence_ItemCount>Objets</CT_Shuttle_Issue_Evidence_ItemCount>
+
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Issue_Evidence_Module>Module</CT_Shuttle_Issue_Evidence_Module>
+
+  <!-- EN: Patients -->
+  <!-- Auto (mémoire de traduction, autre mod : adamas.hospital) : à relire -->
+  <CT_Shuttle_Issue_Evidence_PatientCount>Patients</CT_Shuttle_Issue_Evidence_PatientCount>
 
   <!-- EN: Prisoners -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
@@ -853,6 +1240,10 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
   <CT_Shuttle_Slot_WeaponShort>arme</CT_Shuttle_Slot_WeaponShort>
 
+  <!-- EN: medical -->
+  <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
+  <CT_Shuttle_ModuleSlot_MedicalShort>médical</CT_Shuttle_ModuleSlot_MedicalShort>
+
   <!-- EN: weapon -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
   <CT_Shuttle_ModuleSlot_WeaponShort>arme</CT_Shuttle_ModuleSlot_WeaponShort>
@@ -865,6 +1256,16 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CT_Shuttle_OtherSettings_GameplaySection>Paramètres de jeu</CT_Shuttle_OtherSettings_GameplaySection>
+
+  <!-- EN: {0} tiles -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <CT_Shuttle_ShuttleDefenseSettings_RangeValueFormat>{0} cases</CT_Shuttle_ShuttleDefenseSettings_RangeValueFormat>
+
+  <!-- EN: Select category -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
+  <CT_Shuttle_Unload_BatchByCategory>Choisir une catégorie</CT_Shuttle_Unload_BatchByCategory>
 
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->

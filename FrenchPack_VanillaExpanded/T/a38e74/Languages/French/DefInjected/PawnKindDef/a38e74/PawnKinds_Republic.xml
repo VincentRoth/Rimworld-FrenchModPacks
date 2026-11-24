@@ -109,4 +109,46 @@
   <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
   <VFEC_TownGuard.labelFemalePlural>gardes de la ville</VFEC_TownGuard.labelFemalePlural>
 
+  <!-- EN: archer -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEC_RepublicArcher.label>archer</VFEC_RepublicArcher.label>
+
+  <!-- EN: centurion -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEC_Centurion.label>centurion</VFEC_Centurion.label>
+
+  <!-- EN: centurion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : makinglovetomy.warqueenmechwife.allnightlong) : à relire -->
+  <VFEC_Centurion.labelPlural>centurions</VFEC_Centurion.labelPlural>
+
+  <!-- EN: centurion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : makinglovetomy.warqueenmechwife.allnightlong) : à relire -->
+  <VFEC_Centurion.labelMale>centurion</VFEC_Centurion.labelMale>
+
+  <!-- EN: centurion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : makinglovetomy.warqueenmechwife.allnightlong) : à relire -->
+  <VFEC_Centurion.labelMalePlural>centurions</VFEC_Centurion.labelMalePlural>
+
+  <!-- EN: centurion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : makinglovetomy.warqueenmechwife.allnightlong) : à relire -->
+  <VFEC_Centurion.labelFemale>centurion</VFEC_Centurion.labelFemale>
+
+  <!-- EN: centurion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : makinglovetomy.warqueenmechwife.allnightlong) : à relire -->
+  <VFEC_Centurion.labelFemalePlural>centurions</VFEC_Centurion.labelFemalePlural>
+
 </LanguageData>

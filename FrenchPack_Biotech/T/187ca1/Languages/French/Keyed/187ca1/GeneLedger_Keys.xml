@@ -5,6 +5,14 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <GeneLedger_LegendColonist>colon</GeneLedger_LegendColonist>
 
+  <!-- EN: Slave -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <GeneLedger_LegendSlave>Esclave</GeneLedger_LegendSlave>
+
+  <!-- EN: Prisoner -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <GeneLedger_LegendPrisoner>Prisonnier</GeneLedger_LegendPrisoner>
+
   <!-- EN: Other -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <GeneLedger_GroupOther>Autres</GeneLedger_GroupOther>
@@ -13,6 +21,10 @@
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <GeneLedger_GroupColonists>Colons</GeneLedger_GroupColonists>
 
+  <!-- EN: Slaves -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <GeneLedger_GroupSlaves>Esclaves</GeneLedger_GroupSlaves>
+
   <!-- EN: Prisoners -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <GeneLedger_GroupPrisoners>prisonniers</GeneLedger_GroupPrisoners>
@@ -20,6 +32,10 @@
   <!-- EN: Corpses -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <GeneLedger_GroupCorpses>Cadavres</GeneLedger_GroupCorpses>
+
+  <!-- EN: Enemies -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <GeneLedger_GroupEnemies>Ennemis</GeneLedger_GroupEnemies>
 
   <!-- EN: {0} ({1}) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->

@@ -22,7 +22,7 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
    - présenter le tout à l'utilisateur sous forme de tableau : terme, contexte, proposition, alternatives ;
    - inscrire les termes validés dans le glossaire avant de traduire.
 5. **Traduction** :
-   - remplir d'abord par la mémoire de traduction : `extract.cmd --fill-tm <packageId>` (ou `--fill-tm all`) ;
+   - remplir d'abord par l'officiel, `extract.cmd --fill-official <packageId>` (ou `all` ; `--dry-run --to <rapport.csv>` pour relire avant), puis par la mémoire de traduction, `extract.cmd --fill-tm <packageId>` (ou `all`). Relire les valeurs ; un texte à ne pas reprendre hors de son contexte va dans `Remplissage_exclusions.csv` (`source` = `officiel` ou `memoire`) ;
    - traduire le reste par lots, en suivant les conventions : `extract.cmd --export-todo <id1,id2>` écrit une feuille (une ligne par entrée, anglais et contexte au-dessus), `extract.cmd --import <feuille>` la recopie dans `out\` ;
    - accorder à la main les formes de PawnKind au pluriel et au féminin ;
    - accorder au genre du colon avec `{PAWN_gender ? … }`.

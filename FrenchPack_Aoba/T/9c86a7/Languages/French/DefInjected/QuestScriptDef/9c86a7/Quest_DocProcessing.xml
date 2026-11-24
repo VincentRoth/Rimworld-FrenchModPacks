@@ -28,22 +28,18 @@
 
   <!-- EN: Documents destroyed -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Auto (clé renommée par le mod, reprise de DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.0.label.slateRef) : à relire -->
   <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>Documents détruits</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.label.slateRef>
 
   <!-- EN: Because the documents were destroyed, the quest has failed. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Auto (clé renommée par le mod, reprise de DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.0.text.slateRef) : à relire -->
   <DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>Les documents ayant été détruits, la quête a échoué.</DMS_ProcessDocumentQuest.root.nodes.DMS_DocTargetDestroyed.node.nodes.Letter.text.slateRef>
 
   <!-- EN: Documents processed -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Auto (clé renommée par le mod, reprise de DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.0.label.slateRef) : à relire -->
   <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>Documents traités</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.label.slateRef>
 
   <!-- EN: You have successfully processed all the fleet documents. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
-  <!-- Auto (clé renommée par le mod, reprise de DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.0.text.slateRef) : à relire -->
   <DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>Vous avez traité tous les documents de la flotte.</DMS_ProcessDocumentQuest.root.nodes.AllDocsProcessed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

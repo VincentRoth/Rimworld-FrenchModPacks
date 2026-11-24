@@ -9,7 +9,35 @@
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <AG_Regeneration.label>régénération</AG_Regeneration.label>
 
+  <!-- EN: hot -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_HeatImmunity.symbolPack.prefixSymbols.0.symbol>chaud</AG_HeatImmunity.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: heat -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_HeatImmunity.symbolPack.prefixSymbols.1.symbol>chaleur</AG_HeatImmunity.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: sun -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_HeatImmunity.symbolPack.prefixSymbols.2.symbol>soleil</AG_HeatImmunity.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: sweat -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_HeatImmunity.symbolPack.prefixSymbols.3.symbol>sueur</AG_HeatImmunity.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: bake -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_HeatImmunity.symbolPack.prefixSymbols.4.symbol>cuire</AG_HeatImmunity.symbolPack.prefixSymbols.4.symbol>
+
+  <!-- EN: cold -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_ColdImmunity.symbolPack.prefixSymbols.0.symbol>froid</AG_ColdImmunity.symbolPack.prefixSymbols.0.symbol>
+
   <!-- EN: cool -->
   <AG_ColdImmunity.symbolPack.prefixSymbols.1.symbol>frais</AG_ColdImmunity.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: ice -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_ColdImmunity.symbolPack.prefixSymbols.2.symbol>glace</AG_ColdImmunity.symbolPack.prefixSymbols.2.symbol>
 
 </LanguageData>

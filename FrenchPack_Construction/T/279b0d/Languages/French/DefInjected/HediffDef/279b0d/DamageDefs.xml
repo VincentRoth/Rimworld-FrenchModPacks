@@ -8,10 +8,32 @@
   <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <RF_ElectricalBurn.labelNounPretty>{0} dans {1}</RF_ElectricalBurn.labelNounPretty>
 
+  <!-- EN: electrical burn -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <RF_ElectricalBurn.label>brûlure électrique</RF_ElectricalBurn.label>
+
+  <!-- EN: an electrical burn -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <RF_ElectricalBurn.labelNoun>une brûlure électrique</RF_ElectricalBurn.labelNoun>
+
   <!-- EN: bandaged -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <RF_ElectricalBurn.comps.HediffComp_TendDuration.labelTendedWell>bandé</RF_ElectricalBurn.comps.HediffComp_TendDuration.labelTendedWell>
+
+  <!-- EN: tended -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <RF_ElectricalBurn.comps.HediffComp_TendDuration.labelTendedWellInner>soignée</RF_ElectricalBurn.comps.HediffComp_TendDuration.labelTendedWellInner>
+
+  <!-- EN: electrical burn scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <RF_ElectricalBurn.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de brûlure électrique</RF_ElectricalBurn.comps.HediffComp_GetsPermanent.permanentLabel>
 
   <!-- EN: {0} in the {1} -->
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->

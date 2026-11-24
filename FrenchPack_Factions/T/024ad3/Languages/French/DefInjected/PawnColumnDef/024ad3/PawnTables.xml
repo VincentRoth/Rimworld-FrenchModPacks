@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Prisoner interaction -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
+  <PrisonerInteraction.label>interaction avec le prisonnier</PrisonerInteraction.label>
+
+  <!-- EN: Strip -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
+  <Strip.label>déshabiller</Strip.label>
+
   <!-- EN: Surgery -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->

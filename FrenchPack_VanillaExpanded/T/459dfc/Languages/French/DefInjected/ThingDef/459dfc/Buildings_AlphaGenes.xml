@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient band node -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AlphaGenesAncientBandNode.label>ancien nœud de bande</VFEPD_AlphaGenesAncientBandNode.label>
+
+  <!-- EN: ancient mech gestator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AlphaGenesAncientMechGestator.label>ancien gestator</VFEPD_AlphaGenesAncientMechGestator.label>
+
+  <!-- EN: ancient large mech gestator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AlphaGenesAncientLargeMechGestator.label>ancien et grand gestator</VFEPD_AlphaGenesAncientLargeMechGestator.label>
+
+  <!-- EN: ancient shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AlphaGenesAncientShelf.label>ancienne étagère</VFEPD_AlphaGenesAncientShelf.label>
+
+</LanguageData>

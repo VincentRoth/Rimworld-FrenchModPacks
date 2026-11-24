@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Make a component. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (officiel) : à relire -->
+  <Make_ComponentIndustrialGF.description>Fabriquer un composant.</Make_ComponentIndustrialGF.description>
+
   <!-- EN: Making component. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <Make_ComponentIndustrialGF.jobString>fabrique un composant.</Make_ComponentIndustrialGF.jobString>

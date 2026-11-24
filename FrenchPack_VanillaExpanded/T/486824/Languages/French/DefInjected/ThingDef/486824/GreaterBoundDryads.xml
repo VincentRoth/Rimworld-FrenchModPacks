@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Clawer.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Clawer.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Clawer.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Clawer.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Clawer.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Clawer.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -19,17 +31,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Clawer.tools.head-0.label>tête</DVE_GreaterDryad_Clawer.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Clawer.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Clawer.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Clawer.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Clawer.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Clawer.tools.head-1.label>tête</DVE_GreaterDryad_Clawer.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Barkskin.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Barkskin.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Barkskin.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Barkskin.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Barkskin.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Barkskin.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -43,17 +79,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Barkskin.tools.head-0.label>tête</DVE_GreaterDryad_Barkskin.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Barkskin.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Barkskin.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Barkskin.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Barkskin.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Barkskin.tools.head-1.label>tête</DVE_GreaterDryad_Barkskin.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Woodmaker.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Woodmaker.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Woodmaker.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Woodmaker.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Woodmaker.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Woodmaker.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -67,17 +127,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Woodmaker.tools.head-0.label>tête</DVE_GreaterDryad_Woodmaker.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Woodmaker.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Woodmaker.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Woodmaker.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Woodmaker.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Woodmaker.tools.head-1.label>tête</DVE_GreaterDryad_Woodmaker.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Medicinemaker.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Medicinemaker.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Medicinemaker.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Medicinemaker.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Medicinemaker.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Medicinemaker.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -91,17 +175,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Medicinemaker.tools.head-0.label>tête</DVE_GreaterDryad_Medicinemaker.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Medicinemaker.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Medicinemaker.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Medicinemaker.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Medicinemaker.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Medicinemaker.tools.head-1.label>tête</DVE_GreaterDryad_Medicinemaker.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Berrymaker.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Berrymaker.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Berrymaker.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Berrymaker.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Berrymaker.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Berrymaker.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -115,17 +223,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Berrymaker.tools.head-0.label>tête</DVE_GreaterDryad_Berrymaker.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Berrymaker.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Berrymaker.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Berrymaker.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Berrymaker.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Berrymaker.tools.head-1.label>tête</DVE_GreaterDryad_Berrymaker.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Stonedigger.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Stonedigger.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Stonedigger.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Stonedigger.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Stonedigger.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Stonedigger.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -139,17 +271,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Stonedigger.tools.head-0.label>tête</DVE_GreaterDryad_Stonedigger.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Stonedigger.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Stonedigger.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Stonedigger.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Stonedigger.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Stonedigger.tools.head-1.label>tête</DVE_GreaterDryad_Stonedigger.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Nectarmaker.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Nectarmaker.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Nectarmaker.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Nectarmaker.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Nectarmaker.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Nectarmaker.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -163,17 +319,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Nectarmaker.tools.head-0.label>tête</DVE_GreaterDryad_Nectarmaker.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Nectarmaker.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Nectarmaker.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Nectarmaker.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Nectarmaker.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Nectarmaker.tools.head-1.label>tête</DVE_GreaterDryad_Nectarmaker.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Spitter.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Spitter.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Spitter.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Spitter.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Spitter.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Spitter.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -187,17 +367,41 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Spitter.tools.head-0.label>tête</DVE_GreaterDryad_Spitter.tools.head-0.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Spitter.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Spitter.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Spitter.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Spitter.tools.right_claw-1.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Spitter.tools.head-1.label>tête</DVE_GreaterDryad_Spitter.tools.head-1.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Gaubricmaker.tools.left_claw-0.label>griffe gauche</DVE_GreaterDryad_Gaubricmaker.tools.left_claw-0.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <DVE_GreaterDryad_Gaubricmaker.tools.left_claw-0.labelNoLocation>griffe</DVE_GreaterDryad_Gaubricmaker.tools.left_claw-0.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Gaubricmaker.tools.right_claw-0.label>griffe droite</DVE_GreaterDryad_Gaubricmaker.tools.right_claw-0.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -210,6 +414,18 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DVE_GreaterDryad_Gaubricmaker.tools.head-0.label>tête</DVE_GreaterDryad_Gaubricmaker.tools.head-0.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Gaubricmaker.tools.left_claw-1.label>griffe gauche</DVE_GreaterDryad_Gaubricmaker.tools.left_claw-1.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <DVE_GreaterDryad_Gaubricmaker.tools.right_claw-1.label>griffe droite</DVE_GreaterDryad_Gaubricmaker.tools.right_claw-1.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

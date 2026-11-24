@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: moral guide present -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.comps.2.label>guide moral présent</VME_PlagueFestivalRitualOutcome.comps.2.label>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.comps.3.label>nombre de participants</VME_PlagueFestivalRitualOutcome.comps.3.label>
+
+  <!-- EN: started at altar -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.comps.4.label>commencé à l'autel</VME_PlagueFestivalRitualOutcome.comps.4.label>
+
+  <!-- EN: an altar -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.comps.4.expectedThingLabelTip>un autel</VME_PlagueFestivalRitualOutcome.comps.4.expectedThingLabelTip>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.outcomeChances.0.label>Désastreux</VME_PlagueFestivalRitualOutcome.outcomeChances.0.label>
+
+  <!-- EN: Boring -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.outcomeChances.1.label>Ennuyant</VME_PlagueFestivalRitualOutcome.outcomeChances.1.label>
+
+  <!-- EN: Satisfying -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.outcomeChances.2.label>Satisfaisant</VME_PlagueFestivalRitualOutcome.outcomeChances.2.label>
+
+  <!-- EN: Spectacular -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_PlagueFestivalRitualOutcome.outcomeChances.3.label>Spectaculaire</VME_PlagueFestivalRitualOutcome.outcomeChances.3.label>
+
+</LanguageData>

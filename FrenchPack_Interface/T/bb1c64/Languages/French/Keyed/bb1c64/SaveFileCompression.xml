@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.bubbles) : à relire -->
+  <SFC.Config.LogLevel.Off>Désactivé</SFC.Config.LogLevel.Off>
+
+  <!-- EN: Critical -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <SFC.Config.LogLevel.Critical>Critique</SFC.Config.LogLevel.Critical>
+
   <!-- EN: Information -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <SFC.Config.LogLevel.Information>information</SFC.Config.LogLevel.Information>

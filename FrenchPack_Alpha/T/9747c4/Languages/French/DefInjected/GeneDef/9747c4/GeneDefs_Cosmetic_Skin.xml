@@ -18,6 +18,10 @@
   <!-- EN: jade -->
   <AG_Skin_DeepGreen.symbolPack.prefixSymbols.2.symbol>jade</AG_Skin_DeepGreen.symbolPack.prefixSymbols.2.symbol>
 
+  <!-- EN: leaf -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeepGreen.symbolPack.prefixSymbols.3.symbol>feuille</AG_Skin_DeepGreen.symbolPack.prefixSymbols.3.symbol>
+
   <!-- EN: green -->
   <!-- Contexte: GeneDef : adjectif court du gène -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -29,6 +33,42 @@
   <!-- EN: green -->
   <AG_Skin_PlantGreen.symbolPack.prefixSymbols.0.symbol>vert</AG_Skin_PlantGreen.symbolPack.prefixSymbols.0.symbol>
 
+  <!-- EN: leaf -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_PlantGreen.symbolPack.prefixSymbols.3.symbol>feuille</AG_Skin_PlantGreen.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: red -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeeperRed.labelShortAdj>rouge</AG_Skin_DeeperRed.labelShortAdj>
+
+  <!-- EN: red -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeeperRed.symbolPack.prefixSymbols.0.symbol>rouge</AG_Skin_DeeperRed.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: crim -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeeperRed.symbolPack.prefixSymbols.1.symbol>carmin</AG_Skin_DeeperRed.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: fire -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeeperRed.symbolPack.prefixSymbols.2.symbol>feu</AG_Skin_DeeperRed.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: wine -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeeperRed.symbolPack.prefixSymbols.4.symbol>vin</AG_Skin_DeeperRed.symbolPack.prefixSymbols.4.symbol>
+
+  <!-- EN: purple -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeepPurple.labelShortAdj>violet</AG_Skin_DeepPurple.labelShortAdj>
+
+  <!-- EN: purp -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeepPurple.symbolPack.prefixSymbols.0.symbol>pourpre</AG_Skin_DeepPurple.symbolPack.prefixSymbols.0.symbol>
+
   <!-- EN: blue -->
   <!-- Contexte: GeneDef : adjectif court du gène -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -37,7 +77,27 @@
   <!-- EN: blue -->
   <AG_Skin_DeepBlue.symbolPack.prefixSymbols.0.symbol>bleu</AG_Skin_DeepBlue.symbolPack.prefixSymbols.0.symbol>
 
+  <!-- EN: ice -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeepBlue.symbolPack.prefixSymbols.1.symbol>glace</AG_Skin_DeepBlue.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: sky -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_DeepBlue.symbolPack.prefixSymbols.2.symbol>ciel</AG_Skin_DeepBlue.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: gold -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_Gold.symbolPack.prefixSymbols.1.symbol>dorée</AG_Skin_Gold.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: coal -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_TrueBlack.symbolPack.prefixSymbols.0.symbol>charbon</AG_Skin_TrueBlack.symbolPack.prefixSymbols.0.symbol>
+
   <!-- EN: void -->
   <AG_Skin_TrueBlack.symbolPack.prefixSymbols.1.symbol>vide</AG_Skin_TrueBlack.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: pitch -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Skin_TrueBlack.symbolPack.prefixSymbols.2.symbol>poix</AG_Skin_TrueBlack.symbolPack.prefixSymbols.2.symbol>
 
 </LanguageData>

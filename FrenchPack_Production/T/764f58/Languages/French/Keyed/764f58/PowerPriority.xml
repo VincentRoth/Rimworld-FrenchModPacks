@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Critical -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <PowerPriority_Level_Critical>Critique</PowerPriority_Level_Critical>
+
   <!-- EN: Normal -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <PowerPriority_Level_Normal>Normal</PowerPriority_Level_Normal>
+
+  <!-- EN: Priority -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <PowerPriority_Gizmo_Label>Priorité</PowerPriority_Gizmo_Label>
 
   <!-- EN: Source -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->

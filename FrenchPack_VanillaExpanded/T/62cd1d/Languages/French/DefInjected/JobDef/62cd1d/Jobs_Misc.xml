@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: taking TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <VSIE_TakingBeer.reportString>prend TargetA.</VSIE_TakingBeer.reportString>
+
+  <!-- EN: talking to TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <VSIE_TalkToSecondPawn.reportString>parle à TargetA.</VSIE_TalkToSecondPawn.reportString>
+
+  <!-- EN: skygazing with TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <VSIE_Skygaze.reportString>contemple le ciel avec TargetB.</VSIE_Skygaze.reportString>
+
+  <!-- EN: lovin'. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <VSIE_OneStandLovin.reportString>fait l'amour.</VSIE_OneStandLovin.reportString>
+
+  <!-- EN: watching television. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <VSIE_WatchTelevisionTogether.reportString>regarde la télévision.</VSIE_WatchTelevisionTogether.reportString>
+
+</LanguageData>

@@ -1,11 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: wearing off -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <APT_HypnoticShock.stages.wearing_off.label>se dissipe</APT_HypnoticShock.stages.wearing_off.label>
+
+  <!-- EN: wearing off -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <APT_ExtremeHypnoticShock.stages.wearing_off.label>se dissipe</APT_ExtremeHypnoticShock.stages.wearing_off.label>
+
   <!-- EN: agony pulse -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <APT_ExtremeAgonyPulse.label>impulsion d'agonie</APT_ExtremeAgonyPulse.label>
+
+  <!-- EN: acute -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <APT_ExtremeAgonyPulse.stages.acute.label>aiguë</APT_ExtremeAgonyPulse.stages.acute.label>
+
+  <!-- EN: lingering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <APT_ExtremeAgonyPulse.stages.lingering.label>persistante</APT_ExtremeAgonyPulse.stages.lingering.label>
 
   <!-- EN: agony pulse -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -18,6 +42,18 @@
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <APT_SevereAgonyPulse.label>impulsion d'agonie</APT_SevereAgonyPulse.label>
+
+  <!-- EN: acute -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <APT_SevereAgonyPulse.stages.acute.label>aiguë</APT_SevereAgonyPulse.stages.acute.label>
+
+  <!-- EN: lingering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <APT_SevereAgonyPulse.stages.lingering.label>persistante</APT_SevereAgonyPulse.stages.lingering.label>
 
   <!-- EN: agony pulse -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -36,6 +72,12 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <APT_MildAgonyPulse.stages.serious.label>grave</APT_MildAgonyPulse.stages.serious.label>
+
+  <!-- EN: lingering -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <APT_MildAgonyPulse.stages.lingering.label>persistante</APT_MildAgonyPulse.stages.lingering.label>
 
   <!-- EN: agony pulse -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

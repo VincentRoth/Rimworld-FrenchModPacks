@@ -11,6 +11,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
   <VAP_VehicleSearch_Label>Rechercher</VAP_VehicleSearch_Label>
 
+  <!-- EN: Speed -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <VAP_Column_Speed>Vitesse</VAP_Column_Speed>
+
   <!-- EN: {0} c/s -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -20,8 +24,20 @@
   <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
   <VAP_Result_Enabled>Activé</VAP_Result_Enabled>
 
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <VAP_Result_Disabled>Désactivé</VAP_Result_Disabled>
+
   <!-- EN: Auto -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <VAP_Override_Auto>Auto</VAP_Override_Auto>
+
+  <!-- EN: On -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VAP_Override_On>Activé</VAP_Override_On>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.bubbles) : à relire -->
+  <VAP_Override_Off>Désactivé</VAP_Override_Off>
 
 </LanguageData>

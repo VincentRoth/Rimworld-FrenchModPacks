@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Body tattoo -->
+  <!-- Contexte: Libellé (interface) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <USAC_HumanlikeMech.root.children.0.children.0.debugLabel>Tatouage corporel</USAC_HumanlikeMech.root.children.0.children.0.debugLabel>
+
   <!-- EN: Wounds - pre apparel -->
   <!-- Contexte: Libellé (interface) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
@@ -25,6 +31,12 @@
   <!-- Contexte: Libellé (interface) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <USAC_HumanlikeMech.root.children.1.debugLabel>Moignon de tête</USAC_HumanlikeMech.root.children.1.debugLabel>
+
+  <!-- EN: Head tattoo -->
+  <!-- Contexte: Libellé (interface) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <USAC_HumanlikeMech.root.children.2.children.0.debugLabel>Tatouage de tête</USAC_HumanlikeMech.root.children.2.children.0.debugLabel>
 
   <!-- EN: Head wounds -->
   <!-- Contexte: Libellé (interface) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->

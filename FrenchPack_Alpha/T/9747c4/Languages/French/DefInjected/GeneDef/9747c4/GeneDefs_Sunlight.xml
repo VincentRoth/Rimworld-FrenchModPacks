@@ -1,8 +1,34 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: UV-sensitive -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_UVSensitivity_Minor.labelShortAdj>Sensible aux UV</AG_UVSensitivity_Minor.labelShortAdj>
+
   <!-- EN: dark -->
   <AG_UVSensitivity_Minor.symbolPack.prefixSymbols.0.symbol>sombre</AG_UVSensitivity_Minor.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: tunnel -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_UVSensitivity_Minor.symbolPack.prefixSymbols.1.symbol>tunnel</AG_UVSensitivity_Minor.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: under -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_UVSensitivity_Minor.symbolPack.prefixSymbols.2.symbol>dessous</AG_UVSensitivity_Minor.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: cave -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_UVSensitivity_Minor.symbolPack.prefixSymbols.3.symbol>grotte</AG_UVSensitivity_Minor.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: crypt -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_UVSensitivity_Minor.symbolPack.prefixSymbols.4.symbol>crypte</AG_UVSensitivity_Minor.symbolPack.prefixSymbols.4.symbol>
+
+  <!-- EN: dim -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_UVSensitivity_Minor.symbolPack.prefixSymbols.5.symbol>sombre</AG_UVSensitivity_Minor.symbolPack.prefixSymbols.5.symbol>
 
   <!-- EN: night -->
   <AG_UVSensitivity_Minor.symbolPack.prefixSymbols.6.symbol>nuit</AG_UVSensitivity_Minor.symbolPack.prefixSymbols.6.symbol>
@@ -10,11 +36,51 @@
   <!-- EN: dark -->
   <AG_Sensitivity_Vicious.symbolPack.prefixSymbols.0.symbol>sombre</AG_Sensitivity_Vicious.symbolPack.prefixSymbols.0.symbol>
 
+  <!-- EN: tunnel -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Vicious.symbolPack.prefixSymbols.1.symbol>tunnel</AG_Sensitivity_Vicious.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: under -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Vicious.symbolPack.prefixSymbols.2.symbol>dessous</AG_Sensitivity_Vicious.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: cave -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Vicious.symbolPack.prefixSymbols.3.symbol>grotte</AG_Sensitivity_Vicious.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: crypt -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Vicious.symbolPack.prefixSymbols.4.symbol>crypte</AG_Sensitivity_Vicious.symbolPack.prefixSymbols.4.symbol>
+
+  <!-- EN: dim -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Vicious.symbolPack.prefixSymbols.5.symbol>sombre</AG_Sensitivity_Vicious.symbolPack.prefixSymbols.5.symbol>
+
   <!-- EN: night -->
   <AG_Sensitivity_Vicious.symbolPack.prefixSymbols.6.symbol>nuit</AG_Sensitivity_Vicious.symbolPack.prefixSymbols.6.symbol>
 
   <!-- EN: dark -->
   <AG_Sensitivity_Lethal.symbolPack.prefixSymbols.0.symbol>sombre</AG_Sensitivity_Lethal.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: tunnel -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Lethal.symbolPack.prefixSymbols.1.symbol>tunnel</AG_Sensitivity_Lethal.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: under -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Lethal.symbolPack.prefixSymbols.2.symbol>dessous</AG_Sensitivity_Lethal.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: cave -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Lethal.symbolPack.prefixSymbols.3.symbol>grotte</AG_Sensitivity_Lethal.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: crypt -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Lethal.symbolPack.prefixSymbols.4.symbol>crypte</AG_Sensitivity_Lethal.symbolPack.prefixSymbols.4.symbol>
+
+  <!-- EN: dim -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_Sensitivity_Lethal.symbolPack.prefixSymbols.5.symbol>sombre</AG_Sensitivity_Lethal.symbolPack.prefixSymbols.5.symbol>
 
   <!-- EN: night -->
   <AG_Sensitivity_Lethal.symbolPack.prefixSymbols.6.symbol>nuit</AG_Sensitivity_Lethal.symbolPack.prefixSymbols.6.symbol>

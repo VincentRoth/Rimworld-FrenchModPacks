@@ -13,6 +13,11 @@
   <!-- Auto (mémoire de traduction, autre mod : nephlite.orbitaltradecolumn) : à relire -->
   <VGE_WallFirefoamPopper.comps.CompUsable.useLabel>Déclencher : {0_label}</VGE_WallFirefoamPopper.comps.CompUsable.useLabel>
 
+  <!-- EN: Summon diabolus threat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_CommsTerminal.comps.CompUsable.useLabel>Invoque une menace diabolus</VGE_CommsTerminal.comps.CompUsable.useLabel>
+
   <!-- EN: Trigger {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {0_label} -->

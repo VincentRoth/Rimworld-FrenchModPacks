@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: archer -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_Archer.label>archer</VFEM2_Archer.label>
+
   <!-- EN: hunter -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -60,6 +66,18 @@
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VFEM2_Trader.labelFemalePlural>marchandes</VFEM2_Trader.labelFemalePlural>
+
+  <!-- EN: heavy archer -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_HeavyArcher.label>archer lourd</VFEM2_HeavyArcher.label>
+
+  <!-- EN: knight -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_Knight.label>chevalier</VFEM2_Knight.label>
 
   <!-- EN: greatsword -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->

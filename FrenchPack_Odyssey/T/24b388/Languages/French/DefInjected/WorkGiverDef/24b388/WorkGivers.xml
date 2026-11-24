@@ -1,6 +1,33 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: cooking at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsCook.gerund>cuisine</VGE_DoBillsCook.gerund>
+
+  <!-- EN: synthesize drugs -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsProduceDrugs.label>produire de la drogue</VGE_DoBillsProduceDrugs.label>
+
+  <!-- EN: produce drugs at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsProduceDrugs.verb>produire de la drogue à</VGE_DoBillsProduceDrugs.verb>
+
+  <!-- EN: producing drugs at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsProduceDrugs.gerund>produit de la drogue à</VGE_DoBillsProduceDrugs.gerund>
+
+  <!-- EN: make things at machining table -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsMachiningTable.label>travailler à l'établi d'assemblage</VGE_DoBillsMachiningTable.label>
+
   <!-- EN: work at -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <VGE_DoBillsMachiningTable.verb>travailler à</VGE_DoBillsMachiningTable.verb>
@@ -8,6 +35,75 @@
   <!-- EN: working at -->
   <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
   <VGE_DoBillsMachiningTable.gerund>travail à</VGE_DoBillsMachiningTable.gerund>
+
+  <!-- EN: make weapons -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsMakeWeapons.label>fabriquer des armes</VGE_DoBillsMakeWeapons.label>
+
+  <!-- EN: smith at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsMakeWeapons.verb>forger à</VGE_DoBillsMakeWeapons.verb>
+
+  <!-- EN: smithing at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsMakeWeapons.gerund>forge à</VGE_DoBillsMakeWeapons.gerund>
+
+  <!-- EN: make apparel -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsMakeApparel.label>coudre des vêtements</VGE_DoBillsMakeApparel.label>
+
+  <!-- EN: tailor at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsMakeApparel.verb>coudre à</VGE_DoBillsMakeApparel.verb>
+
+  <!-- EN: tailoring at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsMakeApparel.gerund>coud</VGE_DoBillsMakeApparel.gerund>
+
+  <!-- EN: work at refinery -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsRefinery.label>travailler à la raffinerie</VGE_DoBillsRefinery.label>
+
+  <!-- EN: refine chemicals at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsRefinery.verb>raffiner des produits chimiques à</VGE_DoBillsRefinery.verb>
+
+  <!-- EN: refining chemicals at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsRefinery.gerund>raffine des produits chimiques à</VGE_DoBillsRefinery.gerund>
+
+  <!-- EN: fabricate things -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsFabricationBench.label>fabriquer des objets</VGE_DoBillsFabricationBench.label>
+
+  <!-- EN: fabricate things at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsFabricationBench.verb>fabriquer à</VGE_DoBillsFabricationBench.verb>
+
+  <!-- EN: fabricating things at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_DoBillsFabricationBench.gerund>fabrique un objet à</VGE_DoBillsFabricationBench.gerund>
+
+  <!-- EN: scan at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_OperateScannerCluster.verb>analyser à</VGE_OperateScannerCluster.verb>
 
   <!-- EN: scanning at -->
   <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->

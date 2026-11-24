@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: quail egg (unfert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VAERoy_EggQuailUnfertilized.label>œuf de caille (non fécondé)</VAERoy_EggQuailUnfertilized.label>
+
+  <!-- EN: quail egg (fert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VAERoy_EggQuailFertilized.label>œuf de caille (fécondé)</VAERoy_EggQuailFertilized.label>
+
+  <!-- EN: swan egg (unfert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VAERoy_EggSwanUnfertilized.label>œuf de cygne (non fécondé)</VAERoy_EggSwanUnfertilized.label>
+
+  <!-- EN: swan egg (fert.) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VAERoy_EggSwanFertilized.label>œuf de cygne (fécondé)</VAERoy_EggSwanFertilized.label>
+
+</LanguageData>

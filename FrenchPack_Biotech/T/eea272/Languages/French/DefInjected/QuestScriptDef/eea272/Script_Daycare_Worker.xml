@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Guest captured: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité capturé : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelGuestCapture.slateRef>Invité capturé : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelGuestCapture.slateRef>
+
+  <!-- EN: Prisoner recruited: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Prisonnier recruté : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LabelLabelPrisonerRecruited.slateRef>Prisonnier recruté : {SUBJECT_definite}</Hospitality_Util_Worker.LabelLabelPrisonerRecruited.slateRef>
+
+  <!-- EN: Prisoner enslaved: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Prisonnier réduit en esclavage: {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LabelLabelPrisonerEnslaved.slateRef>Prisonnier réduit en esclavage : {SUBJECT_definite}</Hospitality_Util_Worker.LabelLabelPrisonerEnslaved.slateRef>
+
+  <!-- EN: Unauthorized surgery: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Chirurgie non autorisée : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelUnauthorizedSurgery.slateRef>Chirurgie non autorisée : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelUnauthorizedSurgery.slateRef>
+
+  <!-- EN: Xenogerm absorbed: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Xénogerme absorbé : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>Xénogerme absorbé : {SUBJECT_definite}</Hospitality_Util_Worker.root.nodes.lodgersXenogermAbsorbed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité perdu : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelGuestLost.slateRef>Invité perdu : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelGuestLost.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité perdu : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelLodgerRanWild.slateRef>Invité perdu : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelLodgerRanWild.slateRef>
+
+  <!-- EN: Guest lost: {SUBJECT_definite} -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {SUBJECT_definite} -->
+  <!-- FR du jeu de base : Invité perdu : {SUBJECT_definite} -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelGuestJoinedOtherFaction.slateRef>Invité perdu : {SUBJECT_definite}</Hospitality_Util_Worker.LetterLabelGuestJoinedOtherFaction.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- FR du jeu de base : Échec de la quête : [resolvedQuestName] -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterLabelAskerFactionHostile.slateRef>Échec de la quête : [resolvedQuestName]</Hospitality_Util_Worker.LetterLabelAskerFactionHostile.slateRef>
+
+  <!-- EN: [asker_faction_name] are now hostile towards you. [failLetterEndingQuest] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [asker_faction_name] [failLetterEndingQuest] -->
+  <!-- FR du jeu de base : [asker_faction_name] sont maintenant hostiles envers vous. [failLetterEndingQuest] -->
+  <!-- Auto (officiel) : à relire -->
+  <Hospitality_Util_Worker.LetterTextAskerFactionHostile.slateRef>[asker_faction_name] sont maintenant hostiles envers vous. [failLetterEndingQuest]</Hospitality_Util_Worker.LetterTextAskerFactionHostile.slateRef>
+
+</LanguageData>

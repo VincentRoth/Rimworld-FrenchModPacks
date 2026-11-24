@@ -6,9 +6,21 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <dvd_MechanicalHeadFray.label>tête</dvd_MechanicalHeadFray.label>
 
+  <!-- EN: neck -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <dvd_MechanicalNeckFray.label>cou</dvd_MechanicalNeckFray.label>
+
   <!-- EN: horn -->
   <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <dvd_MechanicalHornFray.label>corne</dvd_MechanicalHornFray.label>
+
+  <!-- EN: hand -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <dvd_MechanicalHandFray.label>main</dvd_MechanicalHandFray.label>
 
 </LanguageData>

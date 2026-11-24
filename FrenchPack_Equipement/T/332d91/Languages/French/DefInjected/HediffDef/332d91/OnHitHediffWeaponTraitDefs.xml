@@ -6,6 +6,12 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <MPT_Hediff_PsychicPain.stages.minor.label>mineur</MPT_Hediff_PsychicPain.stages.minor.label>
 
+  <!-- EN: slight -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <MPT_Hediff_PsychicPain.stages.slight.label>légère</MPT_Hediff_PsychicPain.stages.slight.label>
+
   <!-- EN: moderate -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->

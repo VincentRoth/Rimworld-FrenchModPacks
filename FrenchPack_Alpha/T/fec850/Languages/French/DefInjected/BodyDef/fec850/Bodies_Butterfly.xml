@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: left antenna -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <AA_Butterfly.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>antenne gauche</AA_Butterfly.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+
+  <!-- EN: right antenna -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <AA_Butterfly.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>antenne droite</AA_Butterfly.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+
+</LanguageData>

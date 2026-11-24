@@ -6,4 +6,19 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
   <Aqua_CleanTank.verb>propre</Aqua_CleanTank.verb>
 
+  <!-- EN: cleaning -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <Aqua_CleanTank.gerund>nettoie</Aqua_CleanTank.gerund>
+
+  <!-- EN: feed -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <Aqua_FeedFish.verb>nourrir</Aqua_FeedFish.verb>
+
+  <!-- EN: feeding -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <Aqua_FeedFish.gerund>nourrit</Aqua_FeedFish.gerund>
+
 </LanguageData>

@@ -21,6 +21,18 @@
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <AA_NightMuleBody.corePart.parts.right_kidney.customLabel>rein droit</AA_NightMuleBody.corePart.parts.right_kidney.customLabel>
 
+  <!-- EN: left horn -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AA_NightMuleBody.corePart.parts.Neck.parts.Head.parts.left_horn.customLabel>corne gauche</AA_NightMuleBody.corePart.parts.Neck.parts.Head.parts.left_horn.customLabel>
+
+  <!-- EN: right horn -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AA_NightMuleBody.corePart.parts.Neck.parts.Head.parts.right_horn.customLabel>corne droite</AA_NightMuleBody.corePart.parts.Neck.parts.Head.parts.right_horn.customLabel>
+
   <!-- EN: left ear -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->

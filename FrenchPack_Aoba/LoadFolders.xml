@@ -95,10 +95,14 @@
     <li IfModActive="aoba.warcasket">T/dfc276</li>
     <!-- commun aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete.teddy.extension.patch">T/014996</li>
+    <!-- commun aoba.fortress.industrial.concrete + aoba.fortress.industrial.concrete.teddy.extension.patch sans daniangione.ultimatepatcher.concrete -->
+    <li IfModActive="aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch" IfModNotActive="daniangione.ultimatepatcher.concrete">T/0998fe</li>
     <!-- aoba.fortress.industrial sans daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial" IfModNotActive="daniangione.ultimatepatcher.concrete">T/0de815</li>
     <!-- commun aoba.fortress.industrial + aoba.fortress.industrial.concrete + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch">T/1080c7</li>
+    <!-- aoba.fortress.industrial.concrete avec daniangione.ultimatepatcher.concrete -->
+    <li IfModActive="aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete">T/158581</li>
     <!-- xmb.ancientthreat.mo sans cruesoe.progressionlessattire + ferny.progressionattire -->
     <li IfModActive="xmb.ancientthreat.mo" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">T/15eaff</li>
     <!-- commun sarg.alphamemes + xmb.ancienturbanruins.mo -->

@@ -1,11 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatAbyssinian.tools.left_claw.label>griffe gauche</AEXP_CatAbyssinian.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatAbyssinian.tools.right_claw.label>griffe droite</AEXP_CatAbyssinian.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatAbyssinian.tools.head.label>tête</AEXP_CatAbyssinian.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatBengal.tools.left_claw.label>griffe gauche</AEXP_CatBengal.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatBengal.tools.right_claw.label>griffe droite</AEXP_CatBengal.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -13,11 +37,35 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatBengal.tools.head.label>tête</AEXP_CatBengal.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatBritishShorthair.tools.left_claw.label>griffe gauche</AEXP_CatBritishShorthair.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatBritishShorthair.tools.right_claw.label>griffe droite</AEXP_CatBritishShorthair.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatBritishShorthair.tools.head.label>tête</AEXP_CatBritishShorthair.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatMaineCoon.tools.left_claw.label>griffe gauche</AEXP_CatMaineCoon.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatMaineCoon.tools.right_claw.label>griffe droite</AEXP_CatMaineCoon.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -25,11 +73,35 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatMaineCoon.tools.head.label>tête</AEXP_CatMaineCoon.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatMunchkin.tools.left_claw.label>griffe gauche</AEXP_CatMunchkin.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatMunchkin.tools.right_claw.label>griffe droite</AEXP_CatMunchkin.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatMunchkin.tools.head.label>tête</AEXP_CatMunchkin.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatNorwegianForest.tools.left_claw.label>griffe gauche</AEXP_CatNorwegianForest.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatNorwegianForest.tools.right_claw.label>griffe droite</AEXP_CatNorwegianForest.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -37,11 +109,35 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatNorwegianForest.tools.head.label>tête</AEXP_CatNorwegianForest.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatPersian.tools.left_claw.label>griffe gauche</AEXP_CatPersian.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatPersian.tools.right_claw.label>griffe droite</AEXP_CatPersian.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatPersian.tools.head.label>tête</AEXP_CatPersian.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatSiamese.tools.left_claw.label>griffe gauche</AEXP_CatSiamese.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatSiamese.tools.right_claw.label>griffe droite</AEXP_CatSiamese.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -49,11 +145,35 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatSiamese.tools.head.label>tête</AEXP_CatSiamese.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatSomali.tools.left_claw.label>griffe gauche</AEXP_CatSomali.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatSomali.tools.right_claw.label>griffe droite</AEXP_CatSomali.tools.right_claw.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AEXP_CatSomali.tools.head.label>tête</AEXP_CatSomali.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatSphynx.tools.left_claw.label>griffe gauche</AEXP_CatSphynx.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AEXP_CatSphynx.tools.right_claw.label>griffe droite</AEXP_CatSphynx.tools.right_claw.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

@@ -19,4 +19,10 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEPD_TentacleThree.label>tentacule</VFEPD_TentacleThree.label>
 
+  <!-- EN: statue -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_Statue.label>statue</VFEPD_Statue.label>
+
 </LanguageData>

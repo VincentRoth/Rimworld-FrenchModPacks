@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Jump to a distant location using special ultrafast mechanoid muscles. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_LongjumpMech.description>Sauter vers un endroit éloigné en utilisant des muscles mécanoïdes spéciaux ultra-rapides.</AM_LongjumpMech.description>
+
   <!-- EN: jump -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->

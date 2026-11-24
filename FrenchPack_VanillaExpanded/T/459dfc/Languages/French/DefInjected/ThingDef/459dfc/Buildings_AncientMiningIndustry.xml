@@ -1,6 +1,106 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: ancient excavator power system -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientExcavatorPowerFacilities.label>ancien système moteur d'excavateur</VFEPD_AncientExcavatorPowerFacilities.label>
+
+  <!-- EN: ancient excavator bucket wheel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientExcavatorBucketWheel.label>ancienne roue-pelle d'excavateur</VFEPD_AncientExcavatorBucketWheel.label>
+
+  <!-- EN: ancient electrical appliances -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientElectricalEquipment.label>anciens appareils électriques</VFEPD_AncientElectricalEquipment.label>
+
+  <!-- EN: ancient mineral conveyor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientMineralConveyor.label>ancien convoyeur de minerai</VFEPD_AncientMineralConveyor.label>
+
+  <!-- EN: ancient structural support -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientTunnelStructuralSupport_a.label>ancien soutènement</VFEPD_AncientTunnelStructuralSupport_a.label>
+
+  <!-- EN: ancient structural support -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientTunnelStructuralSupport_b.label>ancien soutènement</VFEPD_AncientTunnelStructuralSupport_b.label>
+
+  <!-- EN: ancient mineral outlet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientMineralExports.label>ancienne sortie de minerai</VFEPD_AncientMineralExports.label>
+
+  <!-- EN: ancient mud carriage -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientMudCarriage.label>ancien wagonnet de boue</VFEPD_AncientMudCarriage.label>
+
+  <!-- EN: ancient indoor fire hydrants -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientIndoorFireHydrants.label>ancien poste d'incendie</VFEPD_AncientIndoorFireHydrants.label>
+
+  <!-- EN: An ancient fire hydrant with no water left inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientIndoorFireHydrants.description>Un ancien poste d'incendie, sans plus une goutte d'eau.</VFEPD_AncientIndoorFireHydrants.description>
+
+  <!-- EN: ancient barrier gate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientBarrierGate.label>ancienne barrière levante</VFEPD_AncientBarrierGate.label>
+
+  <!-- EN: An ancient barrier gate that's no longer functioning properly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientBarrierGate.description>Une ancienne barrière levante qui ne fonctionne plus correctement.</VFEPD_AncientBarrierGate.description>
+
+  <!-- EN: ancient truck compartment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientTruckCompartment.label>ancienne benne de camion</VFEPD_AncientTruckCompartment.label>
+
+  <!-- EN: ancient semi trailer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientSemiTrailer.label>ancienne semi-remorque</VFEPD_AncientSemiTrailer.label>
+
+  <!-- EN: ancient rusted truck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientRustedTruckMining.label>ancien camion rouillé</VFEPD_AncientRustedTruckMining.label>
+
+  <!-- EN: warning board -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_WarningBoard.label>panneau d'avertissement</VFEPD_WarningBoard.label>
+
+  <!-- EN: discarded radiation suit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_DiscardedRadiationSuit.label>combinaison antiradiation abandonnée</VFEPD_DiscardedRadiationSuit.label>
+
   <!-- EN: pickaxe -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
@@ -12,5 +112,27 @@
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEPD_Shovel.label>pelle</VFEPD_Shovel.label>
+
+  <!-- EN: ancient broken turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_AncientBrokenTurret.label>ancienne tourelle cassée</VFEPD_AncientBrokenTurret.label>
+
+  <!-- EN: Common, rather rusty railway track. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_FakeRail.description>Une voie ferrée ordinaire, plutôt rouillée.</VFEPD_FakeRail.description>
+
+  <!-- EN: crosstie -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_Crosstie.label>traverse</VFEPD_Crosstie.label>
+
+  <!-- EN: A rail road crosstie placed under the railroad tracks. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
+  <VFEPD_Crosstie.description>Une traverse de chemin de fer, posée sous les rails.</VFEPD_Crosstie.description>
 
 </LanguageData>

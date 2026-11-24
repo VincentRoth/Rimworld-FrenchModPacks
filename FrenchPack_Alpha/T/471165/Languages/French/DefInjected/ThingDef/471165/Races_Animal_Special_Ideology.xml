@@ -1,10 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Ocular.tools.left_claw.label>griffe gauche</AM_Dryad_Ocular.tools.left_claw.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Ocular.tools.left_claw.labelNoLocation>griffe</AM_Dryad_Ocular.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Ocular.tools.right_claw.label>griffe droite</AM_Dryad_Ocular.tools.right_claw.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -16,10 +28,22 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Ocular.tools.head.label>tête</AM_Dryad_Ocular.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Spitter.tools.left_claw.label>griffe gauche</AM_Dryad_Spitter.tools.left_claw.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Spitter.tools.left_claw.labelNoLocation>griffe</AM_Dryad_Spitter.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Spitter.tools.right_claw.label>griffe droite</AM_Dryad_Spitter.tools.right_claw.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -31,10 +55,22 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Spitter.tools.head.label>tête</AM_Dryad_Spitter.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Corruptor.tools.left_claw.label>griffe gauche</AM_Dryad_Corruptor.tools.left_claw.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Corruptor.tools.left_claw.labelNoLocation>griffe</AM_Dryad_Corruptor.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Corruptor.tools.right_claw.label>griffe droite</AM_Dryad_Corruptor.tools.right_claw.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -46,10 +82,22 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Corruptor.tools.head.label>tête</AM_Dryad_Corruptor.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Unstable.tools.left_claw.label>griffe gauche</AM_Dryad_Unstable.tools.left_claw.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Unstable.tools.left_claw.labelNoLocation>griffe</AM_Dryad_Unstable.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Unstable.tools.right_claw.label>griffe droite</AM_Dryad_Unstable.tools.right_claw.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -61,10 +109,22 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Unstable.tools.head.label>tête</AM_Dryad_Unstable.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Tumorous.tools.left_claw.label>griffe gauche</AM_Dryad_Tumorous.tools.left_claw.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <AM_Dryad_Tumorous.tools.left_claw.labelNoLocation>griffe</AM_Dryad_Tumorous.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <AM_Dryad_Tumorous.tools.right_claw.label>griffe droite</AM_Dryad_Tumorous.tools.right_claw.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->

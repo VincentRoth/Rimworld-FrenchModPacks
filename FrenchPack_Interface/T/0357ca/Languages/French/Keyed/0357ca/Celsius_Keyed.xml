@@ -1,10 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Vanilla -->
+  <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <Celsius_MountainTemperatureMode_Vanilla>Jeu de base</Celsius_MountainTemperatureMode_Vanilla>
+
+  <!-- EN: Manual -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <Celsius_MountainTemperatureMode_Manual>Manuel</Celsius_MountainTemperatureMode_Manual>
+
   <!-- EN: Reset to default -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.chesterchoose) : à relire -->
   <Celsius_Settings_ResetDefault>Réinitialiser</Celsius_Settings_ResetDefault>
+
+  <!-- EN: Terrain: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <Celsius_MapTempOverlay_Terrain>Terrain : {0}</Celsius_MapTempOverlay_Terrain>
 
   <!-- EN: Terrain -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->

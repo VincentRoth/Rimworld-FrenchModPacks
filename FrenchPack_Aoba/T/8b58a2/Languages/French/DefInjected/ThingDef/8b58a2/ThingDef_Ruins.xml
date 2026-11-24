@@ -41,6 +41,11 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <AM_AncientPipes.description>Un tas de vieux tuyaux rouillés. Il est difficile de dire comment ceux-ci se sont retrouvés ici.</AM_AncientPipes.description>
 
+  <!-- EN: ancient razor wire -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <AM_AncientRazorWire.label>ancien fil barbelé</AM_AncientRazorWire.label>
+
   <!-- EN: A piece of ancient razor wire. It has been deteriorating for many years and no longer poses any danger. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <AM_AncientRazorWire.description>Un morceau de fil barbelé ancien. Il se dégrade depuis de nombreuses années et ne présente plus aucun danger.</AM_AncientRazorWire.description>

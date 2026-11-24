@@ -11,6 +11,26 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <MN_RowConditions>Conditions d'activation</MN_RowConditions>
 
+  <!-- EN: Vanilla -->
+  <!-- Auto (mémoire de traduction, autre mod : ogre.ogrestack) : à relire -->
+  <MN_ModeVanilla>Jeu de base</MN_ModeVanilla>
+
+  <!-- EN: Pause -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <MN_SpeedPause>Pause</MN_SpeedPause>
+
+  <!-- EN: Left -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <MN_AlignLeft>Gauche</MN_AlignLeft>
+
+  <!-- EN: Right -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <MN_AlignRight>Droite</MN_AlignRight>
+
+  <!-- EN: C -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <MN_TempUnit_C>C</MN_TempUnit_C>
+
   <!-- EN: Quests -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.pacingmanager) : à relire -->
   <MN_CatL_Quest>Quêtes</MN_CatL_Quest>
@@ -23,6 +43,14 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
   <MN_CatL_Research>Recherche</MN_CatL_Research>
 
+  <!-- EN: Quest -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <MN_CatS_Quest>Quêtes</MN_CatS_Quest>
+
+  <!-- EN: Caravan -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <MN_CatS_Caravan>Caravane</MN_CatS_Caravan>
+
   <!-- EN: Research -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
   <MN_CatS_Research>Recherche</MN_CatS_Research>
@@ -30,6 +58,18 @@
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <MN_Sev_Info>Infos</MN_Sev_Info>
+
+  <!-- EN: Grid -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsmintmenus) : à relire -->
+  <MN_CalGrid>Grille</MN_CalGrid>
+
+  <!-- EN: Show -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <MN_CalShow>Afficher</MN_CalShow>
+
+  <!-- EN: Severity -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <MN_RemSeverity>Sévérité</MN_RemSeverity>
 
   <!-- EN: Save -->
   <!-- Contexte: Texte de bouton - très court -->
@@ -57,9 +97,24 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <MN_VitFood>nourriture</MN_VitFood>
 
+  <!-- EN: OK -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <MN_VitOK>OK</MN_VitOK>
+
+  <!-- EN: {0} colonists -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
+  <MN_VitColonists>{0} colons</MN_VitColonists>
+
   <!-- EN: {0}: {1} -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <MN_ILE_Upcoming>{0} : {1}</MN_ILE_Upcoming>
+
+  <!-- EN: {0} for {1} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <MN_ILE_Tip>{0} pendant {1}</MN_ILE_Tip>
 
 </LanguageData>

@@ -1,6 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: noble ward -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_NobleWard141.title>pupille de nobles</VFEM_NobleWard141.title>
+
+  <!-- EN: ward -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_NobleWard141.titleShort>pupille</VFEM_NobleWard141.titleShort>
+
+  <!-- EN: page -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_Page142.titleShort>page</VFEM_Page142.titleShort>
+
+  <!-- EN: scholar -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_YoungScholar143.titleShort>savant</VFEM_YoungScholar143.titleShort>
+
+  <!-- EN: knight -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_AspiringKnight145.titleShort>chevalier</VFEM_AspiringKnight145.titleShort>
+
+  <!-- EN: heir -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_HeirToTheEstate146.titleShort>héritier</VFEM_HeirToTheEstate146.titleShort>
+
   <!-- EN: scribe -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VFEM_ScribeInTraining147.titleShort>scribe</VFEM_ScribeInTraining147.titleShort>
@@ -8,5 +38,70 @@
   <!-- EN: scribe -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_ScribeInTraining147.titleShortFemale>scribe</VFEM_ScribeInTraining147.titleShortFemale>
+
+  <!-- EN: diplomat -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_AspiringDiplomat150.titleShort>diplomate</VFEM_AspiringDiplomat150.titleShort>
+
+  <!-- EN: squire -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_Squire151.titleShort>écuyer</VFEM_Squire151.titleShort>
+
+  <!-- EN: archer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_ArcherTrainee155.titleShort>archer</VFEM_ArcherTrainee155.titleShort>
+
+  <!-- EN: heir -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_EstateHeir157.titleShort>héritier</VFEM_EstateHeir157.titleShort>
+
+  <!-- EN: patron -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_PatronOfTheArts159.titleShort>mécène</VFEM_PatronOfTheArts159.titleShort>
+
+  <!-- EN: scholar -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_PrivilegedScholar160.titleShort>savant</VFEM_PrivilegedScholar160.titleShort>
+
+  <!-- EN: outcast -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_ShadowedOutcast161.titleShort>rejeté</VFEM_ShadowedOutcast161.titleShort>
+
+  <!-- EN: wanderer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_GraveyardWanderer163.titleShort>vagabond</VFEM_GraveyardWanderer163.titleShort>
+
+  <!-- EN: cursed -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_VillageCurseBearer164.titleShort>maudit</VFEM_VillageCurseBearer164.titleShort>
+
+  <!-- EN: diplomat -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_YoungDiplomat166.titleShort>diplomate</VFEM_YoungDiplomat166.titleShort>
+
+  <!-- EN: tactician -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_ProdigiousTactician167.titleShort>tacticien</VFEM_ProdigiousTactician167.titleShort>
+
+  <!-- EN: architect -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_YoungArchitect168.titleShort>architecte</VFEM_YoungArchitect168.titleShort>
+
+  <!-- EN: archer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_PrizeArcher169.titleShort>archer</VFEM_PrizeArcher169.titleShort>
 
 </LanguageData>

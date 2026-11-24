@@ -26,9 +26,17 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LandingZone_Cancel>Annuler</LandingZone_Cancel>
 
+  <!-- EN: Advanced -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <LandingZone_Advanced>Avancé</LandingZone_Advanced>
+
   <!-- EN: None -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LandingZone_None>Aucune</LandingZone_None>
+
+  <!-- EN: Critical -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <LandingZone_ImportanceCritical>Critique</LandingZone_ImportanceCritical>
 
   <!-- EN: Search... -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
@@ -52,6 +60,12 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LandingZone_Delete>Supprimer</LandingZone_Delete>
 
+  <!-- EN: Stop -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <LandingZone_StopButton>Arrêter</LandingZone_StopButton>
+
   <!-- EN: Climate -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <LandingZone_TabClimate>Climat</LandingZone_TabClimate>
@@ -59,6 +73,10 @@
   <!-- EN: Resources -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <LandingZone_TabResources>ressources</LandingZone_TabResources>
+
+  <!-- EN: Temperature -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <LandingZone_SortByTemperature>Température</LandingZone_SortByTemperature>
 
   <!-- EN: All -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
@@ -76,17 +94,33 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <LandingZone_Road>Route</LandingZone_Road>
 
+  <!-- EN: Temperature -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <LandingZone_Temperature>Température</LandingZone_Temperature>
+
   <!-- EN: Pollution -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <LandingZone_Pollution>pollution</LandingZone_Pollution>
+
+  <!-- EN: Caves -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
+  <LandingZone_Caves>Grottes</LandingZone_Caves>
 
   <!-- EN: Elevation -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <LandingZone_Elevation>niveaux</LandingZone_Elevation>
 
+  <!-- EN: Biome -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <LandingZone_Biome>Biome</LandingZone_Biome>
+
   <!-- EN: Pollution -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <LandingZone_FilterPollution>pollution</LandingZone_FilterPollution>
+
+  <!-- EN: Forageability -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <LandingZone_FilterForageability>Possibilité de cueillette</LandingZone_FilterForageability>
 
   <!-- EN: Elevation -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
@@ -116,14 +150,33 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <LandingZone_Filter_ResourcesGroup>ressources</LandingZone_Filter_ResourcesGroup>
 
+  <!-- EN: Forageability -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <LandingZone_Filter_Forageability>Possibilité de cueillette</LandingZone_Filter_Forageability>
+
+  <!-- EN: Priority -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <LandingZone_ImportanceState_Priority>Priorité</LandingZone_ImportanceState_Priority>
+
   <!-- EN: Climate -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <LandingZone_Workspace_Category_Climate>Climat</LandingZone_Workspace_Category_Climate>
+
+  <!-- EN: Priority -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <LandingZone_Workspace_Bucket_Priority>Priorité</LandingZone_Workspace_Bucket_Priority>
 
   <!-- EN: Confirm -->
   <!-- Contexte: Dialogue de confirmation -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <LandingZone_Confirm>Confirmer</LandingZone_Confirm>
+
+  <!-- EN: Reset All -->
+  <!-- Contexte: Texte de dialogue -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsmintmenus) : à relire -->
+  <LandingZone_MutatorDialog_ResetAll>Tout réinitialiser</LandingZone_MutatorDialog_ResetAll>
 
   <!-- EN: Climate -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->

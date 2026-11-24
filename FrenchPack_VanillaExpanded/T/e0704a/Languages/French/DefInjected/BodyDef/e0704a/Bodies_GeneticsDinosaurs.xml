@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: theropod -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Theropod.label>théropode</VGE_Theropod.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -51,6 +57,12 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <VGE_Theropod.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</VGE_Theropod.corePart.parts.right_leg.parts.right_foot.customLabel>
 
+  <!-- EN: theropod -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_TheropodWithClaws.label>théropode</VGE_TheropodWithClaws.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -91,6 +103,12 @@
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <VGE_TheropodWithClaws.corePart.parts.left_leg.parts.left_foot.customLabel>pied gauche</VGE_TheropodWithClaws.corePart.parts.left_leg.parts.left_foot.customLabel>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.left_leg.parts.left_claw.customLabel>pince gauche</VGE_TheropodWithClaws.corePart.parts.left_leg.parts.left_claw.customLabel>
+
   <!-- EN: right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -100,6 +118,12 @@
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_claw.customLabel>pince droite</VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_claw.customLabel>
 
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
@@ -206,20 +230,44 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <VGE_Sauropod.corePart.parts.front_left_leg.customLabel>patte avant gauche</VGE_Sauropod.corePart.parts.front_left_leg.customLabel>
 
+  <!-- EN: front left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Sauropod.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>pied avant gauche</VGE_Sauropod.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+
   <!-- EN: front right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <VGE_Sauropod.corePart.parts.front_right_leg.customLabel>patte avant droite</VGE_Sauropod.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: front right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Sauropod.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>pied avant droit</VGE_Sauropod.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
 
   <!-- EN: rear left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <VGE_Sauropod.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</VGE_Sauropod.corePart.parts.rear_left_leg.customLabel>
 
+  <!-- EN: rear left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Sauropod.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>pied arrière gauche</VGE_Sauropod.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+
   <!-- EN: rear right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <VGE_Sauropod.corePart.parts.rear_right_leg.customLabel>patte arrière droite</VGE_Sauropod.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: rear right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Sauropod.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>pied arrière droit</VGE_Sauropod.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
 
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
@@ -251,25 +299,61 @@
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>œil droit</VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_eye.customLabel>
 
+  <!-- EN: left horn -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.left_horn.customLabel>corne gauche</VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.left_horn.customLabel>
+
+  <!-- EN: right horn -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_horn.customLabel>corne droite</VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_horn.customLabel>
+
   <!-- EN: front left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <VGE_Ceratopsid.corePart.parts.front_left_leg.customLabel>patte avant gauche</VGE_Ceratopsid.corePart.parts.front_left_leg.customLabel>
+
+  <!-- EN: front left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>pied avant gauche</VGE_Ceratopsid.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
 
   <!-- EN: front right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <VGE_Ceratopsid.corePart.parts.front_right_leg.customLabel>patte avant droite</VGE_Ceratopsid.corePart.parts.front_right_leg.customLabel>
 
+  <!-- EN: front right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>pied avant droit</VGE_Ceratopsid.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
+
   <!-- EN: rear left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <VGE_Ceratopsid.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</VGE_Ceratopsid.corePart.parts.rear_left_leg.customLabel>
 
+  <!-- EN: rear left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>pied arrière gauche</VGE_Ceratopsid.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+
   <!-- EN: rear right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <VGE_Ceratopsid.corePart.parts.rear_right_leg.customLabel>patte arrière droite</VGE_Ceratopsid.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: rear right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_Ceratopsid.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>pied arrière droit</VGE_Ceratopsid.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
 
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
@@ -306,19 +390,43 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <VGE_ThyreophoraeWithSpikes.corePart.parts.front_left_leg.customLabel>patte avant gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.front_left_leg.customLabel>
 
+  <!-- EN: front left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>pied avant gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.front_left_leg.parts.front_left_foot.customLabel>
+
   <!-- EN: front right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <VGE_ThyreophoraeWithSpikes.corePart.parts.front_right_leg.customLabel>patte avant droite</VGE_ThyreophoraeWithSpikes.corePart.parts.front_right_leg.customLabel>
+
+  <!-- EN: front right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>pied avant droit</VGE_ThyreophoraeWithSpikes.corePart.parts.front_right_leg.parts.front_right_foot.customLabel>
 
   <!-- EN: rear left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <VGE_ThyreophoraeWithSpikes.corePart.parts.rear_left_leg.customLabel>patte arrière gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.rear_left_leg.customLabel>
 
+  <!-- EN: rear left foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>pied arrière gauche</VGE_ThyreophoraeWithSpikes.corePart.parts.rear_left_leg.parts.rear_left_foot.customLabel>
+
   <!-- EN: rear right leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <VGE_ThyreophoraeWithSpikes.corePart.parts.rear_right_leg.customLabel>patte arrière droite</VGE_ThyreophoraeWithSpikes.corePart.parts.rear_right_leg.customLabel>
+
+  <!-- EN: rear right foot -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <VGE_ThyreophoraeWithSpikes.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>pied arrière droit</VGE_ThyreophoraeWithSpikes.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
 
 </LanguageData>

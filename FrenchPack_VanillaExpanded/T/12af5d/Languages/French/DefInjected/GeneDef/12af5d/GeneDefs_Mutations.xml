@@ -6,4 +6,10 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <VREW_Mutation_Randomizer.label>aléatoire</VREW_Mutation_Randomizer.label>
 
+  <!-- EN: pollution stimulus -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <VREW_PollutionRush.label>stimulus à la pollution</VREW_PollutionRush.label>
+
 </LanguageData>

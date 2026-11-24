@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: burner charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VWEB_Gun_FlarestrikeRifle.comps.CompEquippableAbilityReloadable.chargeNoun>charge de brûleur</VWEB_Gun_FlarestrikeRifle.comps.CompEquippableAbilityReloadable.chargeNoun>
+
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
@@ -18,6 +23,11 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWEB_Gun_FlarestrikeRifle.tools.barrel.label>canon</VWEB_Gun_FlarestrikeRifle.tools.barrel.label>
 
+  <!-- EN: burner charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VWEB_Gun_FirestormShotgun.comps.CompEquippableAbilityReloadable.chargeNoun>charge de brûleur</VWEB_Gun_FirestormShotgun.comps.CompEquippableAbilityReloadable.chargeNoun>
+
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
@@ -34,6 +44,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWEB_Gun_FirestormShotgun.tools.barrel.label>canon</VWEB_Gun_FirestormShotgun.tools.barrel.label>
+
+  <!-- EN: burner charge -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VWEB_Gun_CycloneMinigun.comps.CompEquippableAbilityReloadable.chargeNoun>charge de brûleur</VWEB_Gun_CycloneMinigun.comps.CompEquippableAbilityReloadable.chargeNoun>
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

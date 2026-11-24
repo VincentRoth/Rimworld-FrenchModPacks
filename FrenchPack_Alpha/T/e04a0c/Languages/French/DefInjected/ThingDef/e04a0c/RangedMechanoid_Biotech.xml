@@ -37,11 +37,23 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_Gun_SuperHeavyChargeBlaster.tools.barrel.label>canon</AM_Gun_SuperHeavyChargeBlaster.tools.barrel.label>
 
+  <!-- EN: charge blaster shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_Bullet_ChargeBlasterHeavy_Red.label>charge de blaster lourd</AM_Bullet_ChargeBlasterHeavy_Red.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_Gun_AcidSpewer.tools.barrel.label>canon</AM_Gun_AcidSpewer.tools.barrel.label>
+
+  <!-- EN: acid -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_Bullet_AcidSpewer.label>acide</AM_Bullet_AcidSpewer.label>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -66,6 +78,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_SiegemelterTurret.tools.barrel.label>canon</AM_SiegemelterTurret.tools.barrel.label>
+
+  <!-- EN: fire -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_Bullet_Firethrower.label>feu</AM_Bullet_Firethrower.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -102,6 +120,12 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <AM_MechanoidGunRotaryNeedle.tools.barrel.label>canon</AM_MechanoidGunRotaryNeedle.tools.barrel.label>
+
+  <!-- EN: needle shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_Bullet_NeedleGun.label>balle de canon à aiguille</AM_Bullet_NeedleGun.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

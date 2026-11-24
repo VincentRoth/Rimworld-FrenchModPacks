@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Conserver tels quels : {MINMOOD} {MAXMOOD} {MOODDAYS} -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <GR_ExtractorFuneralOutcome.description>Selon la qualité du rituel, les participants recevront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.</GR_ExtractorFuneralOutcome.description>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <GR_ExtractorFuneralOutcome.outcomeChances.0.label>Désastreux</GR_ExtractorFuneralOutcome.outcomeChances.0.label>
+
+  <!-- EN: Lackluster -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_ExtractorFuneralOutcome.outcomeChances.1.label>Terne</GR_ExtractorFuneralOutcome.outcomeChances.1.label>
+
+  <!-- EN: moral guide present -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_ExtractorFuneralOutcome.comps.0.label>guide moral présent</GR_ExtractorFuneralOutcome.comps.0.label>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_ExtractorFuneralOutcome.comps.1.label>nombre de participants</GR_ExtractorFuneralOutcome.comps.1.label>
+
+</LanguageData>

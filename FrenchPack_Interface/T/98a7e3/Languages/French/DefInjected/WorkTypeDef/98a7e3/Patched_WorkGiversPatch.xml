@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: smithing -->
+  <!-- Contexte: WorkTypeDef : action en cours dans la barre d'info (gérondif) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <SMJ_Mech.gerundLabel>forgeage</SMJ_Mech.gerundLabel>
+
+  <!-- EN: Smith at -->
+  <!-- Contexte: WorkTypeDef : verbe d'activité (« Faire de l'art à ») -->
+  <!-- Auto (officiel) : à relire -->
+  <SMJ_Mech.verb>Forger</SMJ_Mech.verb>
+
+</LanguageData>

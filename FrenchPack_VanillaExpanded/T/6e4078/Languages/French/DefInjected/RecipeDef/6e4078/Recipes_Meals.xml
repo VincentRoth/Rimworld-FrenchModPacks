@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Cooking simple meal. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <FFE_CookMealSimple_Veg.jobString>Cuisine un plat simple.</FFE_CookMealSimple_Veg.jobString>
+
+  <!-- EN: Cooking 4 simple meals. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (officiel) : à relire -->
+  <FFE_CookMealSimpleBulk_Veg.jobString>Cuisine quatre plats simples.</FFE_CookMealSimpleBulk_Veg.jobString>
+
+</LanguageData>

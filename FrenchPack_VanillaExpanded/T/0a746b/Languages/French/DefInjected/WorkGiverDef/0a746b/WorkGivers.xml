@@ -1,6 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: haul to -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VRecyclingE_HaulToCompactor.verb>transporter vers</VRecyclingE_HaulToCompactor.verb>
+
+  <!-- EN: hauling to -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VRecyclingE_HaulToCompactor.gerund>transporte vers</VRecyclingE_HaulToCompactor.gerund>
+
+  <!-- EN: haul to -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <VRecyclingE_HaulToAlloySplitter.verb>transporter vers</VRecyclingE_HaulToAlloySplitter.verb>
+
+  <!-- EN: hauling to -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <VRecyclingE_HaulToAlloySplitter.gerund>transporte vers</VRecyclingE_HaulToAlloySplitter.gerund>
+
   <!-- EN: work -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->

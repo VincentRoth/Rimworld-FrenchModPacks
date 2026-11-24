@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Conserver tels quels : {MINMOOD} {MAXMOOD} {MOODDAYS} -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <Breeding.description>Selon la qualité du rituel, les participants recevront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.</Breeding.description>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <Breeding.outcomeChances.0.label>Désastreux</Breeding.outcomeChances.0.label>
+
+  <!-- EN: Uninspiring -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Breeding.outcomeChances.1.label>Sans intérêt</Breeding.outcomeChances.1.label>
+
+  <!-- EN: Encouraging -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Breeding.outcomeChances.2.label>Encourageant</Breeding.outcomeChances.2.label>
+
+  <!-- EN: Inspirational -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <Breeding.outcomeChances.3.label>Inspirant</Breeding.outcomeChances.3.label>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Conserver tels quels : {MINMOOD} {MAXMOOD} {MOODDAYS} -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <Psybreeding.description>Selon la qualité du rituel, les participants recevront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.</Psybreeding.description>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <Psybreeding.outcomeChances.0.label>Désastreux</Psybreeding.outcomeChances.0.label>
+
+  <!-- EN: Uninspiring -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Psybreeding.outcomeChances.1.label>Sans intérêt</Psybreeding.outcomeChances.1.label>
+
+  <!-- EN: Encouraging -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Psybreeding.outcomeChances.2.label>Encourageant</Psybreeding.outcomeChances.2.label>
+
+  <!-- EN: Inspirational -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <Psybreeding.outcomeChances.3.label>Inspirant</Psybreeding.outcomeChances.3.label>
+
+  <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Conserver tels quels : {MINMOOD} {MAXMOOD} {MOODDAYS} -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <Animabreeding.description>Selon la qualité du rituel, les participants recevront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.</Animabreeding.description>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <Animabreeding.outcomeChances.0.label>Désastreux</Animabreeding.outcomeChances.0.label>
+
+  <!-- EN: Uninspiring -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Animabreeding.outcomeChances.1.label>Sans intérêt</Animabreeding.outcomeChances.1.label>
+
+  <!-- EN: Encouraging -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <Animabreeding.outcomeChances.2.label>Encourageant</Animabreeding.outcomeChances.2.label>
+
+  <!-- EN: Inspirational -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <Animabreeding.outcomeChances.3.label>Inspirant</Animabreeding.outcomeChances.3.label>
+
+</LanguageData>

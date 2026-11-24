@@ -19,4 +19,13 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <TableOrgans.description>Un poste de fabrication équipé d'une imprimante 3D pour fabriquer des organes et des implants complexes. Cet établi avancé peut assister certains postes de travail en partageant une partie de son système de fabrication spécialisé lorsqu'il est placé à proximité.\n\nPlacé près d'un établi de prothèses, d'un établi de bionique ou de l'atelier de fabrication, cet établi peut augmenter leur vitesse de production. Ils ne peuvent se connecter qu'à une seule nano-imprimante synthétique au maximum.</TableOrgans.description>
 
+  <!-- EN: prosthetic workbench -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <TableSimpleProsthetic.label>établi de prothèses</TableSimpleProsthetic.label>
+
+  <!-- EN: A workbench equipped for production of prosthesis. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <TableSimpleProsthetic.description>Un établi équipé pour la production de prothèses.</TableSimpleProsthetic.description>
+
 </LanguageData>

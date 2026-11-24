@@ -16,7 +16,7 @@ Plan :
 
 - **Some More Jobs** (`yoann.somemorejobs`) : valeurs de la mémoire de traduction fausses dans le menu XML Extensions, à corriger : *Milk* « lait » (traire), *Clean* « Propre » (ménage) ; à revoir aussi : *Art* « art » (casse).
 
-Aucun autre écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historique.md`) ; relevé complet relancé le 24/11 après la réextraction : 0 écart (973 mods, 65 111 entrées). Détections à relancer après un lot ou un changement de règle : point 5.
+Aucun autre écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historique.md`) ; relevé complet relancé le 24/11 après les remplissages automatiques : 0 écart (973 mods, 70 543 entrées). Détections à relancer après un lot ou un changement de règle : point 5.
 
 ## 2. Décisions en attente
 
@@ -32,8 +32,8 @@ Aucun autre écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_his
 ### Traductions
 
 - **Walls are solid** (`victor.wallsaresolid`) : 20 textes sur 21, reporté par l'utilisateur le 24/11. Termes proposés, **non validés** : « Tranchant (mêlée) », « Perforant (à distance) », « Contondant », « contre solide », « Par défaut », « nids », « groupes de mécanoïdes », « hache de brèche » ; titre gardé en anglais ; defNames et `{…}` inchangés.
-- **Some More Jobs** (`yoann.somemorejobs`) : 466 `TODO` (menu XML Extensions en Keyed, types de travail).
-- **Nouveaux textes de la réextraction du 24/11/2026** : surtout `daria40k.mightypersonabondforgepatch` (+8 261, variantes « Bond » créées par `XmlExtensions.FindMod`), `frozensnowfox.frozensnowfoxtweaks` (+135), `ks.flooringfloors` (+40), `regrowth.botr.core` (+30), `vat.epoeforked` (+11), `xmb.ancienthydroponicfarmfacilities.mo` (+6). Les mods qui ont des `TODO` : `Status-Translations.ps1 -Detail`.
+- **Some More Jobs** (`yoann.somemorejobs`) : `TODO` restants : menu XML Extensions en Keyed (surtout des noms techniques `DoBillsCook`…, à garder ou traduire : à décider) et types de travail. Les valeurs `{SMJ_Textbox_…}` (types `SMJ_Art1`…, 175 entrées environ) sont les textes saisis par le joueur dans les réglages : ne pas les traduire, une traduction les remplacerait. Elles restent à `TODO` ; les faire ignorer par l'extracteur est à prévoir.
+- **Nouveaux textes de la réextraction du 24/11/2026** : reste `daria40k.mightypersonabondforgepatch` (+8 261, variantes « Bond » créées par `XmlExtensions.FindMod`), `frozensnowfox.frozensnowfoxtweaks` (+135), `regrowth.botr.core` (+30, noms de petits d'animaux : termes à valider). Les mods qui ont des `TODO` : `Status-Translations.ps1 -Detail`.
 
 ### Images et fichiers de mots
 

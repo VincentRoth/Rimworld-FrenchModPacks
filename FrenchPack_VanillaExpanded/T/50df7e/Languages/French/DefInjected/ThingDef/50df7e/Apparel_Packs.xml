@@ -11,10 +11,22 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <VWE_Apparel_GrenadeFragBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeFragBelt.comps.CompApparelReloadable.cooldownGerund>
 
+  <!-- EN: throw frag grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Apparel_GrenadeFragBelt.verbs.throw_frag_grenade.label>jeter une grenade à fragmentation</VWE_Apparel_GrenadeFragBelt.verbs.throw_frag_grenade.label>
+
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <VWE_Apparel_GrenadeMolotovBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeMolotovBelt.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: throw molotov -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Apparel_GrenadeMolotovBelt.verbs.throw_molotov.label>jeter un cocktail Molotov</VWE_Apparel_GrenadeMolotovBelt.verbs.throw_molotov.label>
 
   <!-- EN: EMP -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -25,5 +37,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <VWE_Apparel_GrenadeEMPBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VWE_Apparel_GrenadeEMPBelt.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: throw EMP grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Apparel_GrenadeEMPBelt.verbs.throw_EMP_grenade.label>jeter une grenade IEM</VWE_Apparel_GrenadeEMPBelt.verbs.throw_EMP_grenade.label>
 
 </LanguageData>

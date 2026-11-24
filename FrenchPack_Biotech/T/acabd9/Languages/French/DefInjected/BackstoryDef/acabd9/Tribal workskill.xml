@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: shaman -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_ShamanApprentice.titleShort>chaman</ZCB_ShamanApprentice.titleShort>
+
   <!-- EN: hunter -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
@@ -31,6 +36,36 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
   <ZCB_Gatherer.titleShortFemale>collecteur</ZCB_Gatherer.titleShortFemale>
 
+  <!-- EN: storyteller -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_Storyteller.title>conteur</ZCB_Storyteller.title>
+
+  <!-- EN: artist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_TribalArtist.titleShort>artiste</ZCB_TribalArtist.titleShort>
+
+  <!-- EN: crafter -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_TribalCrafter.titleShort>artisan</ZCB_TribalCrafter.titleShort>
+
+  <!-- EN: cook -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_TribalCook.titleShort>cuisinier</ZCB_TribalCook.titleShort>
+
+  <!-- EN: builder -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_TribalBuilder.title>bâtisseur</ZCB_TribalBuilder.title>
+
+  <!-- EN: nurse -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_ChildShaman.titleShort>infirmier</ZCB_ChildShaman.titleShort>
+
   <!-- EN: healer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
@@ -40,5 +75,10 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
   <ZCB_Healer.titleShortFemale>guérisseur</ZCB_Healer.titleShortFemale>
+
+  <!-- EN: artist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <ZCB_TribalArtist2.titleShort>artiste</ZCB_TribalArtist2.titleShort>
 
 </LanguageData>

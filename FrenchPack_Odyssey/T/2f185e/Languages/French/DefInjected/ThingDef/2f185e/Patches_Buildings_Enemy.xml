@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</VGE_EnemyGravjumperEngine.comps.CompFleetCapturableEngine.hackedMessage>
+
+  <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</VGE_EnemyGravEngine.comps.CompFleetCapturableEngine.hackedMessage>
+
+</LanguageData>

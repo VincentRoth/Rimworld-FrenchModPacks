@@ -64,7 +64,6 @@
   <!-- EN: Who should be credited with [asker_faction_royalFavorLabel] for fulfilling the trade request? -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [asker_faction_royalFavorLabel] -->
-  <!-- Auto (clé renommée par le mod, reprise de TraderShipsTradeRequest.root.nodes.8.nodeIfChosenPawnSignalUsed.text.slateRef) : à relire -->
   <TraderShipsTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>Qui doit recevoir la faveur [asker_faction_royalFavorLabel] pour avoir satisfait cette commande ?</TraderShipsTradeRequest.root.nodes.GiveRewards.nodeIfChosenPawnSignalUsed.text.slateRef>
 
 </LanguageData>

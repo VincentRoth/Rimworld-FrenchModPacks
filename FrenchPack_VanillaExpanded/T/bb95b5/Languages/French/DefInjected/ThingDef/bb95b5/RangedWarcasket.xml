@@ -45,6 +45,12 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_WarcasketGun_UraniumSlugRifle.verbs.Verb_Shoot.label>fusil à balles d'uranium de sarcophage de guerre</VFEP_WarcasketGun_UraniumSlugRifle.verbs.Verb_Shoot.label>
 
+  <!-- EN: uranium slug -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEP_Bullet_WarcasketUraniumSlugRifle.label>obus en uranium</VFEP_Bullet_WarcasketUraniumSlugRifle.label>
+
   <!-- EN: warcasket slugthrower -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->

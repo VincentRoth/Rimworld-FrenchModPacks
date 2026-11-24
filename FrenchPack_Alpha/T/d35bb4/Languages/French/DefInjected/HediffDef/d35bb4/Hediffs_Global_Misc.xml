@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: toxic buildup -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <MM_ToxicBite.label>accumulation toxique</MM_ToxicBite.label>
+
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
@@ -64,6 +70,16 @@
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <MM_OpenWound.comps.HediffComp_TendDuration.labelSolidTendedWell>réduit</MM_OpenWound.comps.HediffComp_TendDuration.labelSolidTendedWell>
+
+  <!-- EN: stab scar -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <MM_OpenWound.comps.HediffComp_GetsPermanent.permanentLabel>cicatrice de perforation</MM_OpenWound.comps.HediffComp_GetsPermanent.permanentLabel>
+
+  <!-- EN: Cut out -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <MM_OpenWound.injuryProps.destroyedOutLabel>Sectionné(e)</MM_OpenWound.injuryProps.destroyedOutLabel>
 
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->

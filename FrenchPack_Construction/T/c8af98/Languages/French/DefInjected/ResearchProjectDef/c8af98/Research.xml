@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: smoke spewer -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AdjusterSmoke.label>cracheur de fumée</AdjusterSmoke.label>
+
+  <!-- EN: toxic spewer -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AdjusterToxic.label>cracheur toxique</AdjusterToxic.label>
+
+  <!-- EN: defoliator -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AdjusterDefoliator.label>défoliateur</AdjusterDefoliator.label>
+
+  <!-- EN: EMI dynamo -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AdjusterEMI.label>dynamo IEM</AdjusterEMI.label>
+
+  <!-- EN: sun blocker -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AdjusterSunblocker.label>occultateur solaire</AdjusterSunblocker.label>
+
+  <!-- EN: weather controller -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AdjusterWeatherController.label>contrôleur météo</AdjusterWeatherController.label>
+
+  <!-- EN: climate adjuster -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AdjusterClimate.label>terraformeur</AdjusterClimate.label>
+
+</LanguageData>

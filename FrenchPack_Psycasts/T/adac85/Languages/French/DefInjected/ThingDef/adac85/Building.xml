@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <MetalhorrorBSTNL.tools.left_claw.label>griffe gauche</MetalhorrorBSTNL.tools.left_claw.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <MetalhorrorBSTNL.tools.left_claw.labelNoLocation>griffe</MetalhorrorBSTNL.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <MetalhorrorBSTNL.tools.right_claw.label>griffe droite</MetalhorrorBSTNL.tools.right_claw.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -19,11 +31,53 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorBSTNL.tools.head.label>tête</MetalhorrorBSTNL.tools.head.label>
 
+  <!-- EN: revenant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <RevenantSTNL.label>revenant</RevenantSTNL.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <RevenantSTNL.tools.head.label>tête</RevenantSTNL.tools.head.label>
+
+  <!-- EN: void metal wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VoidmetalWallSTNL.label>mur métallique du néant</VoidmetalWallSTNL.label>
+
+  <!-- EN: void metal mass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VoidmetalMassSmallSTNL.label>masse métallique du néant</VoidmetalMassSmallSTNL.label>
+
+  <!-- EN: void metal mass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VoidmetalMassMediumSTNL.label>masse métallique du néant</VoidmetalMassMediumSTNL.label>
+
+  <!-- EN: void metal mass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VoidmetalMassLargeSTNL.label>masse métallique du néant</VoidmetalMassLargeSTNL.label>
+
+  <!-- EN: void structure -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VoidStructureSTNL.label>structure du néant</VoidStructureSTNL.label>
+
+  <!-- EN: left blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorBSTNL.tools.left_blade-0.label>lame gauche</MetalhorrorBSTNL.tools.left_blade-0.label>
 
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -31,17 +85,35 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorBSTNL.tools.left_blade-0.labelNoLocation>lame</MetalhorrorBSTNL.tools.left_blade-0.labelNoLocation>
 
+  <!-- EN: left blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorBSTNL.tools.left_blade-1.label>lame gauche</MetalhorrorBSTNL.tools.left_blade-1.label>
+
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorBSTNL.tools.left_blade-1.labelNoLocation>lame</MetalhorrorBSTNL.tools.left_blade-1.labelNoLocation>
 
+  <!-- EN: right blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorBSTNL.tools.right_blade-0.label>lame droite</MetalhorrorBSTNL.tools.right_blade-0.label>
+
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorBSTNL.tools.right_blade-0.labelNoLocation>lame</MetalhorrorBSTNL.tools.right_blade-0.labelNoLocation>
+
+  <!-- EN: right blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorBSTNL.tools.right_blade-1.label>lame droite</MetalhorrorBSTNL.tools.right_blade-1.label>
 
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->

@@ -1,9 +1,26 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Advanced -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <LandingZone_ModeAdvanced>Avancé</LandingZone_ModeAdvanced>
+
   <!-- EN: Simple -->
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
   <LandingZone_ModeSimple>Simple</LandingZone_ModeSimple>
+
+  <!-- EN: OR -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <LandingZone_OperatorOr>OU</LandingZone_OperatorOr>
+
+  <!-- EN: AND -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <LandingZone_OperatorAnd>ET</LandingZone_OperatorAnd>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <LandingZone_TilesCount>{0} cases</LandingZone_TilesCount>
 
   <!-- EN: {0} results -->
   <!-- Conserver tels quels : {0} -->

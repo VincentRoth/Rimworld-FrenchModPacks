@@ -5,4 +5,26 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.guiLabelString>Choisir qui doit le faire</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.guiLabelString>
 
+  <!-- EN: Force this door open -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.jobString>Forcer la porte</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.jobString>
+
+  <!-- EN: forcing door open -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingStringPending>forçage de la porte</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingStringPending>
+
+  <!-- EN: forcing door open: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingString>forçage de la porte : {1} s</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully forced the door open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.messageCompletedString>{PAWN_nameDef} a forcé la porte.</VQEA_LockedVaultDoor.comps.CompLockedVaultDoor.messageCompletedString>
+
 </LanguageData>

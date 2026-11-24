@@ -37,6 +37,12 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <AM_Mech_WarEmpress.corePart.parts.left_shoulder.parts.left_arm.customLabel>bras gauche</AM_Mech_WarEmpress.corePart.parts.left_shoulder.parts.left_arm.customLabel>
 
+  <!-- EN: left power claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_Mech_WarEmpress.corePart.parts.left_shoulder.parts.left_arm.parts.left_power_claw.customLabel>griffe énergétique gauche</AM_Mech_WarEmpress.corePart.parts.left_shoulder.parts.left_arm.parts.left_power_claw.customLabel>
+
   <!-- EN: right shoulder -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
@@ -48,5 +54,17 @@
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <AM_Mech_WarEmpress.corePart.parts.right_shoulder.parts.right_arm.customLabel>bras droit</AM_Mech_WarEmpress.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right power claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_Mech_WarEmpress.corePart.parts.right_shoulder.parts.right_arm.parts.right_power_claw.customLabel>griffe énergétique droite</AM_Mech_WarEmpress.corePart.parts.right_shoulder.parts.right_arm.parts.right_power_claw.customLabel>
+
+  <!-- EN: bulb turret -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_Mech_WarEmpress.corePart.parts.bulb_turret.customLabel>tourelle à bulbe</AM_Mech_WarEmpress.corePart.parts.bulb_turret.customLabel>
 
 </LanguageData>

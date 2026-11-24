@@ -1,0 +1,61 @@
+﻿source;type;anglais;raison
+officiel;JobDef;filling TargetA.;l'officiel parle du baril de fermentation
+officiel;JobDef;drilling at TargetA.;l'officiel parle de la machine de forage en profondeur
+officiel;BackstoryDef;scarred;l'officiel dit « pyrophobe » (historique précis)
+officiel;BackstoryDef;guardian;l'officiel dit « tuteur », le mot veut souvent dire gardien
+officiel;HediffDef;recovering;l'officiel dit « récupéré » pour un état en cours
+officiel;HediffDef;anesthetic;l'officiel dit « anesthésié »
+officiel;MemeDef;sufferist;l'officiel met un nom à la place de l'adjectif
+officiel;MemeDef;painist;adjectif officiel inexact (« douloureux »)
+officiel;MemeDef;agonist;« agonisant » pour l'adjectif, « agoniste » pour le membre
+officiel;ThingDef;ancient ruined APC;l'officiel dit « ancien tank »
+officiel;ThingDef;ancient equipment blocks;faute d'accord de l'officiel
+officiel;ThingDef;Gene complexity increase;faute de l'officiel (« Augment »)
+officiel;ThingDef;repressurizing;forme officielle fausse (infinitif pour un état)
+officiel;RitualOutcomeEffectDef;Failed;accent manquant dans l'officiel
+officiel;RitualOutcomeEffectDef;crew count;l'officiel dit « nombre d'équipages »
+officiel;ThingDef;fibercorn;l'officiel dit « fibre de bois »
+officiel;WorkGiverDef;extinguish;l'officiel ajoute l'article (« éteindre le »)
+officiel;WorkGiverDef;extinguishing;l'officiel ajoute l'article (« éteindre le »)
+officiel;WorkGiverDef;enter;l'officiel dit « lancer »
+officiel;WorkGiverDef;entering;l'officiel dit « lance »
+officiel;WorkGiverDef;work on;l'officiel dit « apporter à »
+officiel;WorkGiverDef;working on;l'officiel dit « apporte à »
+officiel;WorkGiverDef;construct;l'officiel dit « terminer »
+officiel;WorkGiverDef;constructing;l'officiel dit « termine »
+officiel;WorkGiverDef;capturing;forme officielle « en capturant », règle : 3e personne
+officiel;WorkGiverDef;interrogating;forme officielle « en interrogeant », règle : 3e personne
+officiel;WorkGiverDef;extracting;l'officiel dit « déracine »
+officiel;ThingDef;launch incendiary;l'officiel dit « enflammer »
+officiel;ThingDef;toxfish;majuscule de l'officiel
+officiel;TerrainDef;gravel;l'officiel met l'article (« du gravier »)
+officiel;ThoughtDef;alcohol warmth;l'officiel dit « ébriété (cachée) »
+officiel;ThoughtDef;sweaty;l'officiel dit « chaud »
+officiel;MemeDef;torturist;majuscule de l'officiel
+memoire;Keyed;Assign;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Hard;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;G;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Focus;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Queue;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;{0} {1};mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Area;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Miscellaneous;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Weapons;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Upgrade;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Low;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;None;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Preferred;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;allied;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Undefined;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Important;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Layer;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Free;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Strength;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;Keyed;Basic;mot d'interface qui change de sens, de genre ou de casse selon l'écran
+memoire;PawnKindDef;kit;petit de plusieurs animaux (lapin, renard…)
+memoire;ThingDef;kit;petit de plusieurs animaux (lapin, renard…)
+memoire;ThingDef;floor lamp;« lampe encastrée » ne vaut que pour un mod
+memoire;ThingDef;ship part;« morceau de navire » ne vaut que pour un mod
+memoire;HediffDef;slime;« vase » vient de la créature
+memoire;RitualOutcomeEffectDef;room impressiveness;tournure officielle maladroite
+memoire;TraitDef;slob;« crasse » ne vaut que pour un mod

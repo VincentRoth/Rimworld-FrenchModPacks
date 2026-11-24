@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: coagulate -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_Coagulate_SingleUse.label>coaguler</VRE_Coagulate_SingleUse.label>
+
+  <!-- EN: Use special glands in the wrists to quickly tend someone's wounds. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_Coagulate_SingleUse.description>Utiliser des glandes spéciales dans les poignets pour soigner rapidement les blessures de quelqu'un.</VRE_Coagulate_SingleUse.description>
+
+  <!-- EN: piercing spine -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_PiercingSpine_SingleUse.label>épine perçante</VRE_PiercingSpine_SingleUse.label>
+
+  <!-- EN: acid spray -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_AcidSpray_SingleUse.label>pulvérisation d'acide</VRE_AcidSpray_SingleUse.label>
+
+</LanguageData>

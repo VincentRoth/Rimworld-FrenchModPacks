@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: extinguish -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <Extinguish_cy.label>extinction</Extinguish_cy.label>
+
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <BombOrange_HEAT_cy.label>bombe</BombOrange_HEAT_cy.label>
@@ -55,6 +60,11 @@
   <!-- Conserver tels quels : {0} -->
   <BombGW_Hediff_cy.deathMessage>{0} est mort dans une explosion.</BombGW_Hediff_cy.deathMessage>
 
+  <!-- EN: flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <BombGW_Flame_cy.label>immolation</BombGW_Flame_cy.label>
+
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <BombNormal_cy.label>bombe</BombNormal_cy.label>
@@ -72,6 +82,26 @@
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <BombNormal_Wave_cy.deathMessage>{0} est mort dans une explosion.</BombNormal_Wave_cy.deathMessage>
+
+  <!-- EN: flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <Bomb_DS_cy.label>immolation</Bomb_DS_cy.label>
+
+  <!-- EN: flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <Bomb_DS_Hediff_cy.label>immolation</Bomb_DS_Hediff_cy.label>
+
+  <!-- EN: flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <FlameNormal_cy.label>immolation</FlameNormal_cy.label>
+
+  <!-- EN: flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <FlameRed_cy.label>immolation</FlameRed_cy.label>
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

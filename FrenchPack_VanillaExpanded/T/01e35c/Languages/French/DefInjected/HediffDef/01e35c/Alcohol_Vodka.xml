@@ -7,4 +7,28 @@
   <!-- Auto (mémoire de traduction, autre mod : scurvyez.fabledcervidae) : à relire -->
   <VBE_VodkaHigh.stages.warm.label>chaud</VBE_VodkaHigh.stages.warm.label>
 
+  <!-- EN: tipsy -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VBE_VodkaHigh.stages.tipsy.label>éméché</VBE_VodkaHigh.stages.tipsy.label>
+
+  <!-- EN: drunk -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VBE_VodkaHigh.stages.drunk.label>pompette</VBE_VodkaHigh.stages.drunk.label>
+
+  <!-- EN: hammered -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <VBE_VodkaHigh.stages.hammered.label>ivre</VBE_VodkaHigh.stages.hammered.label>
+
+  <!-- EN: blackout -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <VBE_VodkaHigh.stages.blackout.label>ivre mort</VBE_VodkaHigh.stages.blackout.label>
+
 </LanguageData>

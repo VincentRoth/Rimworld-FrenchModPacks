@@ -51,6 +51,11 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VQE_OssuaryGuard9.titleShortFemale>gardien</VQE_OssuaryGuard9.titleShortFemale>
 
+  <!-- EN: technician -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQE_DoorTechnician14.titleShort>technicien</VQE_DoorTechnician14.titleShort>
+
   <!-- EN: gunner -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
@@ -61,6 +66,11 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <VQE_DockGunner19.titleShortFemale>tireur</VQE_DockGunner19.titleShortFemale>
 
+  <!-- EN: mechanic -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQE_FilterMechanic20.titleShort>mécanicien</VQE_FilterMechanic20.titleShort>
+
   <!-- EN: scribe -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
@@ -70,5 +80,15 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionscenarios) : à relire -->
   <VQE_DoctrineScribe27.titleShortFemale>scribe</VQE_DoctrineScribe27.titleShortFemale>
+
+  <!-- EN: architect -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQE_DustDoctrineArchitect36.titleShort>architecte</VQE_DustDoctrineArchitect36.titleShort>
+
+  <!-- EN: commissar -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQE_VaultCommissar37.titleShort>commissaire</VQE_VaultCommissar37.titleShort>
 
 </LanguageData>

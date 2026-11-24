@@ -6,4 +6,28 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <VFEM2_MeadAlcoholHigh.stages.warm.label>chaud</VFEM2_MeadAlcoholHigh.stages.warm.label>
 
+  <!-- EN: tipsy -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeadAlcoholHigh.stages.tipsy.label>éméché</VFEM2_MeadAlcoholHigh.stages.tipsy.label>
+
+  <!-- EN: drunk -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeadAlcoholHigh.stages.drunk.label>pompette</VFEM2_MeadAlcoholHigh.stages.drunk.label>
+
+  <!-- EN: hammered -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeadAlcoholHigh.stages.hammered.label>ivre</VFEM2_MeadAlcoholHigh.stages.hammered.label>
+
+  <!-- EN: blackout -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeadAlcoholHigh.stages.blackout.label>ivre mort</VFEM2_MeadAlcoholHigh.stages.blackout.label>
+
 </LanguageData>

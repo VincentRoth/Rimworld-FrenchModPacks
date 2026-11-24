@@ -6,6 +6,18 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VFEP_PlayerPirate.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEP_PlayerPirate.messageDefendersAttacking>
 
+  <!-- EN: pirate -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEP_PlayerPirate.pawnSingular>pirate</VFEP_PlayerPirate.pawnSingular>
+
+  <!-- EN: pirates -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEP_PlayerPirate.pawnsPlural>pirates</VFEP_PlayerPirate.pawnsPlural>
+
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VFEP_PlayerPirate.leaderTitle>chef</VFEP_PlayerPirate.leaderTitle>

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: inefficient -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <VVE_FuelEfficiency_Inefficient.label>inefficace</VVE_FuelEfficiency_Inefficient.label>
+
   <!-- EN: efficient -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <VVE_FuelEfficiency_Efficient.label>efficace</VVE_FuelEfficiency_Efficient.label>

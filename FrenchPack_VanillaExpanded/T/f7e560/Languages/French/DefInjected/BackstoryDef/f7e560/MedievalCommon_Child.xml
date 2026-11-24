@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: apprentice -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_BlacksmithsApprentice103.titleShort>apprenti</VFEM_BlacksmithsApprentice103.titleShort>
+
   <!-- EN: hunter -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VFEM_HuntersChild108.titleShort>chasseur</VFEM_HuntersChild108.titleShort>
@@ -8,6 +13,16 @@
   <!-- EN: hunter -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_HuntersChild108.titleShortFemale>chasseur</VFEM_HuntersChild108.titleShortFemale>
+
+  <!-- EN: outcast -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_Outcast122.titleShort>rejeté</VFEM_Outcast122.titleShort>
+
+  <!-- EN: thief -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_Pickpocket123.titleShort>voleur</VFEM_Pickpocket123.titleShort>
 
   <!-- EN: hoarder -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -24,6 +39,11 @@
   <!-- EN: worker -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_FieldWorker131.titleShortFemale>travailleur</VFEM_FieldWorker131.titleShortFemale>
+
+  <!-- EN: keeper -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_HearthKeeper134.titleShort>gardien</VFEM_HearthKeeper134.titleShort>
 
   <!-- EN: gatherer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->

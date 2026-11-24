@@ -6,6 +6,12 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
   <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef> EN: Quest expired: [resolvedQuestName] -->
 
 </LanguageData>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: talking with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <GR_HumanoidHybridTalk.reportString>discute avec TargetA.</GR_HumanoidHybridTalk.reportString>
+
+  <!-- EN: hunting TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_AnimalHuntJob.reportString>chasse TargetA.</GR_AnimalHuntJob.reportString>
+
+  <!-- EN: harvesting TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_AnimalHarvestJob.reportString>récolte TargetA.</GR_AnimalHarvestJob.reportString>
+
+  <!-- EN: carrying TargetA to TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_ArchotechDNAExtractionJob.reportString>porte TargetA à TargetB.</GR_ArchotechDNAExtractionJob.reportString>
+
+  <!-- EN: carrying TargetA to TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_ParagonConversionJob.reportString>porte TargetA à TargetB.</GR_ParagonConversionJob.reportString>
+
+</LanguageData>

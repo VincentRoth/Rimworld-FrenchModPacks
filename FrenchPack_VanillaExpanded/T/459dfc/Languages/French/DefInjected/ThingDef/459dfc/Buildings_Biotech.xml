@@ -1,10 +1,147 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: ancient mech gestator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientMechGestator.label>ancien gestator</VFEPD_AncientMechGestator.label>
+
+  <!-- EN: ancient large mech gestator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientLargeMechGestator.label>ancien et grand gestator</VFEPD_AncientLargeMechGestator.label>
+
+  <!-- EN: ancient basic recharger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientBasicRecharger.label>ancien chargeur de base</VFEPD_AncientBasicRecharger.label>
+
+  <!-- EN: ancient standard recharger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientStandardRecharger.label>ancien chargeur standard</VFEPD_AncientStandardRecharger.label>
+
+  <!-- EN: ancient toxifier generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientToxifierGenerator.label>ancien générateur toxique</VFEPD_AncientToxifierGenerator.label>
+
+  <!-- EN: ancient band node -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientBandNode.label>ancien nœud de bande</VFEPD_AncientBandNode.label>
+
+  <!-- EN: The remains of the leg of a massive, ancient exostrider mechanoid. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientExostriderLeg.description>Les restes de la jambe d'un ancien et massif mécanoïde exoplanétaire.</VFEPD_AncientExostriderLeg.description>
+
+  <!-- EN: gene assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_GeneAssembler_WorkingEffect.label>assembleur de gènes</VFEPD_GeneAssembler_WorkingEffect.label>
+
+  <!-- EN: wastepack atomizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_WastepackAtomizer_OperatingEffect.label>atomiseur de déchets</VFEPD_WastepackAtomizer_OperatingEffect.label>
+
+  <!-- EN: toxipotato plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_ToxiPotato.label>plant de toxipatates</VFEPD_ToxiPotato.label>
+
+  <!-- EN: gray grass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_GrayGrass.label>herbe grise</VFEPD_GrayGrass.label>
+
+  <!-- EN: ripthorn -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_Ripthorn.label>ripépine</VFEPD_Ripthorn.label>
+
+  <!-- EN: pebble cactus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_PebbleCactus.label>cactus caillou</VFEPD_PebbleCactus.label>
+
+  <!-- EN: gray pine tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_TreeGrayPine.label>pin gris</VFEPD_TreeGrayPine.label>
+
+  <!-- EN: witchwood tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_Witchwood.label>arbre de sorcière</VFEPD_Witchwood.label>
+
+  <!-- EN: rat palm tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_RatPalm.label>palmier à rats</VFEPD_RatPalm.label>
+
   <!-- EN: mechanitor ship -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : toshtaru.odyssey.transport.shuttle) : à relire -->
   <VFEPD_MechanitorShip.label>vaisseau de mechanitor</VFEPD_MechanitorShip.label>
+
+  <!-- EN: mechband antenna -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_MechbandAntenna.label>antenne mechbande</VFEPD_MechbandAntenna.label>
+
+  <!-- EN: mechband dish -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_MechbandDish.label>parabole mechbande</VFEPD_MechbandDish.label>
+
+  <!-- EN: megaspider cocoon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_CocoonMegaspider.label>cocon de mégaraignée</VFEPD_CocoonMegaspider.label>
+
+  <!-- EN: megascarab cocoon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_CocoonMegascarab.label>cocon de mégascarabée</VFEPD_CocoonMegascarab.label>
+
+  <!-- EN: spelopede cocoon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_CocoonSpelopede.label>cocon de spélopède</VFEPD_CocoonSpelopede.label>
+
+  <!-- EN: acid -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_FilthAcid.label>acide</VFEPD_FilthAcid.label>
+
+  <!-- EN: flammable bile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_FlammableBile.label>bile inflammable</VFEPD_FlammableBile.label>
 
 </LanguageData>

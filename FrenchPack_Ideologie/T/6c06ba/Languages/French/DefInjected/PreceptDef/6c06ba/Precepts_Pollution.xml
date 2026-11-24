@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: preferred -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <MI_Pollution_Preferred.label>préféré</MI_Pollution_Preferred.label>
+
   <!-- EN: abhorrent -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <MI_ToxicWasteDumping_Abhorrent.label>abject</MI_ToxicWasteDumping_Abhorrent.label>
+
+  <!-- EN: respected -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <MI_ToxicWasteDumping_Respected.label>respecté</MI_ToxicWasteDumping_Respected.label>
 
 </LanguageData>

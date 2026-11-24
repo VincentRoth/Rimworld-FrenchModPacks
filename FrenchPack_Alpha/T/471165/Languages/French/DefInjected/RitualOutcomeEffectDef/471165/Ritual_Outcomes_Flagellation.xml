@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: started at altar -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_FlagellationOutcome.comps.0.label>commencé à l'autel</AM_FlagellationOutcome.comps.0.label>
+
+  <!-- EN: an altar -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_FlagellationOutcome.comps.0.expectedThingLabelTip>un autel</AM_FlagellationOutcome.comps.0.expectedThingLabelTip>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_FlagellationOutcome.comps.1.label>nombre de participants</AM_FlagellationOutcome.comps.1.label>
+
+  <!-- EN: Satisfying -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <AM_FlagellationOutcome.outcomeChances.2.label>Satisfaisant</AM_FlagellationOutcome.outcomeChances.2.label>
+
+</LanguageData>

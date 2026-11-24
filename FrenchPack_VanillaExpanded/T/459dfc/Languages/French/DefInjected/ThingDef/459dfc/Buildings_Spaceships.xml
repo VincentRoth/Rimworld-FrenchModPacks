@@ -7,4 +7,16 @@
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <VFEPD_SpacerShuttle.label>navette</VFEPD_SpacerShuttle.label>
 
+  <!-- EN: sensor cluster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_ShipPart_Ship_SensorCluster.label>capteur</VFEPD_ShipPart_Ship_SensorCluster.label>
+
+  <!-- EN: ship reactor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_ShipPart_ShipReactor.label>réacteur de vaisseau</VFEPD_ShipPart_ShipReactor.label>
+
 </LanguageData>

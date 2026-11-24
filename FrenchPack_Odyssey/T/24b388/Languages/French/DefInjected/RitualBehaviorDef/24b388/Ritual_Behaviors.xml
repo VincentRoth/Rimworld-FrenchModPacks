@@ -1,10 +1,46 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Crew -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_GravjumperLaunch.spectatorsLabel>Équipage</VGE_GravjumperLaunch.spectatorsLabel>
+
   <!-- EN: crew -->
   <VGE_GravjumperLaunch.spectatorGerund>équipier</VGE_GravjumperLaunch.spectatorGerund>
 
+  <!-- EN: pilot -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_GravjumperLaunch.roles.0.label>pilote</VGE_GravjumperLaunch.roles.0.label>
+
+  <!-- EN: copilot -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_GravjumperLaunch.roles.1.label>copilote</VGE_GravjumperLaunch.roles.1.label>
+
+  <!-- EN: Crew -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_GravhulkLaunch.spectatorsLabel>Équipage</VGE_GravhulkLaunch.spectatorsLabel>
+
   <!-- EN: crew -->
   <VGE_GravhulkLaunch.spectatorGerund>équipier</VGE_GravhulkLaunch.spectatorGerund>
+
+  <!-- EN: pilot -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_GravhulkLaunch.roles.0.label>pilote</VGE_GravhulkLaunch.roles.0.label>
+
+  <!-- EN: copilot -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_GravhulkLaunch.roles.1.label>copilote</VGE_GravhulkLaunch.roles.1.label>
 
 </LanguageData>

@@ -87,4 +87,10 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VREA_Overheating.stages.extreme.label>extrême</VREA_Overheating.stages.extreme.label>
 
+  <!-- EN: Scanning sickness -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <VREA_ScanningSickness.label>maladie de la numérisation</VREA_ScanningSickness.label>
+
 </LanguageData>

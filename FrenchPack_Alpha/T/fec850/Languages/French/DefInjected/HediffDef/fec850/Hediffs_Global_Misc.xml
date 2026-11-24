@@ -17,6 +17,12 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <AA_Electric.stages.initial.label>initial</AA_Electric.stages.initial.label>
 
+  <!-- EN: toxic buildup -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <AA_ToxicBuildup.label>accumulation toxique</AA_ToxicBuildup.label>
+
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->

@@ -10,4 +10,9 @@
   <!-- Conserver tels quels : {0} -->
   <BombBase_cy.deathMessage>{0} est mort dans une explosion.</BombBase_cy.deathMessage>
 
+  <!-- EN: flame -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <FlameBase_cy.label>immolation</FlameBase_cy.label>
+
 </LanguageData>

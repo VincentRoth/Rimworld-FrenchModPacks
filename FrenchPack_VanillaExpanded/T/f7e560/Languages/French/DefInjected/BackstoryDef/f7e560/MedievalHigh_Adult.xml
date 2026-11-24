@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: knight -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_Knight51.titleShort>chevalier</VFEM_Knight51.titleShort>
+
   <!-- EN: merchant -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VFEM_Merchant52.title>marchand</VFEM_Merchant52.title>
@@ -17,6 +22,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_Merchant52.titleShortFemale>marchand</VFEM_Merchant52.titleShortFemale>
 
+  <!-- EN: noble -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_NobleHeir53.titleShort>noble</VFEM_NobleHeir53.titleShort>
+
+  <!-- EN: diplomat -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_Diplomat58.titleShort>diplomate</VFEM_Diplomat58.titleShort>
+
   <!-- EN: commander -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VFEM_KnightCommander61.titleShort>commandant</VFEM_KnightCommander61.titleShort>
@@ -24,6 +39,11 @@
   <!-- EN: commander -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_KnightCommander61.titleShortFemale>commandant</VFEM_KnightCommander61.titleShortFemale>
+
+  <!-- EN: royal guard -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_RoyalGuard64.title>garde royal</VFEM_RoyalGuard64.title>
 
   <!-- EN: guard -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -33,6 +53,26 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_RoyalGuard64.titleShortFemale>gardien</VFEM_RoyalGuard64.titleShortFemale>
 
+  <!-- EN: heir -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_LordsHeir66.titleShort>héritier</VFEM_LordsHeir66.titleShort>
+
+  <!-- EN: noble -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_HighNoble68.titleShort>noble</VFEM_HighNoble68.titleShort>
+
+  <!-- EN: diplomat -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_NobleDiplomat69.titleShort>diplomate</VFEM_NobleDiplomat69.titleShort>
+
+  <!-- EN: spymaster -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_MasterOfWhispers72.titleShort>maître espion</VFEM_MasterOfWhispers72.titleShort>
+
   <!-- EN: commander -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VFEM_CommanderOfTheWatch73.titleShort>commandant</VFEM_CommanderOfTheWatch73.titleShort>
@@ -41,6 +81,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_CommanderOfTheWatch73.titleShortFemale>commandant</VFEM_CommanderOfTheWatch73.titleShortFemale>
 
+  <!-- EN: knight -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_LandedKnight87.titleShort>chevalier</VFEM_LandedKnight87.titleShort>
+
+  <!-- EN: patron -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_VillagePatron95.titleShort>mécène</VFEM_VillagePatron95.titleShort>
+
   <!-- EN: priest -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VFEM_HighPriest96.titleShort>prêtre</VFEM_HighPriest96.titleShort>
@@ -48,5 +98,15 @@
   <!-- EN: priest -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_HighPriest96.titleShortFemale>prêtre</VFEM_HighPriest96.titleShortFemale>
+
+  <!-- EN: scholar -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_IdeologicalScholar97.titleShort>savant</VFEM_IdeologicalScholar97.titleShort>
+
+  <!-- EN: keeper -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM_KeeperOfRelics98.titleShort>gardien</VFEM_KeeperOfRelics98.titleShort>
 
 </LanguageData>

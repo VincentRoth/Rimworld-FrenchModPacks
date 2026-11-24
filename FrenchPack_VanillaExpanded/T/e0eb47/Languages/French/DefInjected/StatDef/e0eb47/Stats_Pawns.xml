@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} kg -->
+  <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <VEF_MassCarryCapacity.formatString>{0} kg</VEF_MassCarryCapacity.formatString>
+
+</LanguageData>

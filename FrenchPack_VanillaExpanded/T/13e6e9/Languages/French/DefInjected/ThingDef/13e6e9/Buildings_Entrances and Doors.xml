@@ -6,6 +6,33 @@
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <VQED_LockedSiloHatch.comps.CompJammedAirlock.guiLabelString>Choisir qui doit le faire</VQED_LockedSiloHatch.comps.CompJammedAirlock.guiLabelString>
 
+  <!-- EN: Force this door open -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQED_LockedSiloHatch.comps.CompJammedAirlock.jobString>Forcer la porte</VQED_LockedSiloHatch.comps.CompJammedAirlock.jobString>
+
+  <!-- EN: forcing door open -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingStringPending>forçage de la porte</VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingStringPending>
+
+  <!-- EN: forcing door open: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingString>forçage de la porte : {1} s</VQED_LockedSiloHatch.comps.CompJammedAirlock.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully forced the door open. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <VQED_LockedSiloHatch.comps.CompJammedAirlock.messageCompletedString>{PAWN_nameDef} a forcé la porte.</VQED_LockedSiloHatch.comps.CompJammedAirlock.messageCompletedString>
+
+  <!-- EN: Force open... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activateLabelString>Forcer la porte...</VQED_StuckAncientSiloDoor.comps.CompJammedAirlock.activateLabelString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->

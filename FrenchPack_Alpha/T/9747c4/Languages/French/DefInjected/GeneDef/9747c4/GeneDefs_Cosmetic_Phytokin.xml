@@ -5,4 +5,10 @@
   <!-- Contexte: GeneDef : infobulle du gène -->
   <VRE_HairColor_Ocular.description>Les porteurs de ce gène ont une couleur de cheveux particulière. Avec plusieurs gènes de couleur de cheveux, l'un est choisi au hasard.</VRE_HairColor_Ocular.description>
 
+  <!-- EN: red -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_SkinColor_OcularBark.labelShortAdj>rouge</VRE_SkinColor_OcularBark.labelShortAdj>
+
 </LanguageData>

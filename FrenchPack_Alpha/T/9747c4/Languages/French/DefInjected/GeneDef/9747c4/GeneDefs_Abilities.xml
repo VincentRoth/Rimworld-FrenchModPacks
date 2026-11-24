@@ -1,10 +1,110 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: burner -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.wholeNameSymbols.0.symbol>brûleur</AG_GreaterFireSpew.symbolPack.wholeNameSymbols.0.symbol>
+
+  <!-- EN: igniter -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.wholeNameSymbols.1.symbol>incendiaire</AG_GreaterFireSpew.symbolPack.wholeNameSymbols.1.symbol>
+
+  <!-- EN: fire -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.0.symbol>feu</AG_GreaterFireSpew.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: flame -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.1.symbol>flamme</AG_GreaterFireSpew.symbolPack.prefixSymbols.1.symbol>
+
   <!-- EN: pyre -->
   <AG_GreaterFireSpew.symbolPack.prefixSymbols.2.symbol>brasier</AG_GreaterFireSpew.symbolPack.prefixSymbols.2.symbol>
 
+  <!-- EN: pyro -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.3.symbol>pyro</AG_GreaterFireSpew.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: spark -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.4.symbol>étincelle</AG_GreaterFireSpew.symbolPack.prefixSymbols.4.symbol>
+
+  <!-- EN: ember -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.5.symbol>braise</AG_GreaterFireSpew.symbolPack.prefixSymbols.5.symbol>
+
+  <!-- EN: spew -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.6.symbol>vomi</AG_GreaterFireSpew.symbolPack.prefixSymbols.6.symbol>
+
+  <!-- EN: burn -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.7.symbol>brûlure</AG_GreaterFireSpew.symbolPack.prefixSymbols.7.symbol>
+
+  <!-- EN: incendi -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.8.symbol>incendie</AG_GreaterFireSpew.symbolPack.prefixSymbols.8.symbol>
+
   <!-- EN: cinder -->
   <AG_GreaterFireSpew.symbolPack.prefixSymbols.9.symbol>cendre</AG_GreaterFireSpew.symbolPack.prefixSymbols.9.symbol>
+
+  <!-- EN: ash -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.prefixSymbols.10.symbol>cendre</AG_GreaterFireSpew.symbolPack.prefixSymbols.10.symbol>
+
+  <!-- EN: light -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.suffixSymbols.0.symbol>lumière</AG_GreaterFireSpew.symbolPack.suffixSymbols.0.symbol>
+
+  <!-- EN: burner -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.suffixSymbols.1.symbol>brûleur</AG_GreaterFireSpew.symbolPack.suffixSymbols.1.symbol>
+
+  <!-- EN: pyro -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.suffixSymbols.2.symbol>pyro</AG_GreaterFireSpew.symbolPack.suffixSymbols.2.symbol>
+
+  <!-- EN: ash -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterFireSpew.symbolPack.suffixSymbols.3.symbol>cendre</AG_GreaterFireSpew.symbolPack.suffixSymbols.3.symbol>
+
+  <!-- EN: acid -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterAcidicVomit.symbolPack.prefixSymbols.0.symbol>acide</AG_GreaterAcidicVomit.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: acer -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterAcidicVomit.symbolPack.prefixSymbols.1.symbol>acer</AG_GreaterAcidicVomit.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: acri -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterAcidicVomit.symbolPack.prefixSymbols.2.symbol>acri</AG_GreaterAcidicVomit.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: oxo -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterAcidicVomit.symbolPack.prefixSymbols.3.symbol>oxo</AG_GreaterAcidicVomit.symbolPack.prefixSymbols.3.symbol>
+
+  <!-- EN: sprayer -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterAcidicVomit.symbolPack.suffixSymbols.0.symbol>pulvérisateur</AG_GreaterAcidicVomit.symbolPack.suffixSymbols.0.symbol>
+
+  <!-- EN: spitter -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_GreaterAcidicVomit.symbolPack.suffixSymbols.1.symbol>cracheur</AG_GreaterAcidicVomit.symbolPack.suffixSymbols.1.symbol>
+
+  <!-- EN: acid -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_AcidicDetonation.symbolPack.prefixSymbols.1.symbol>acide</AG_AcidicDetonation.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: cold -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_FreezingBreath.symbolPack.prefixSymbols.0.symbol>froid</AG_FreezingBreath.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: ice -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_FreezingBreath.symbolPack.prefixSymbols.1.symbol>glace</AG_FreezingBreath.symbolPack.prefixSymbols.1.symbol>
+
+  <!-- EN: tox -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_NoxiousBreath.symbolPack.prefixSymbols.0.symbol>tox</AG_NoxiousBreath.symbolPack.prefixSymbols.0.symbol>
 
 </LanguageData>

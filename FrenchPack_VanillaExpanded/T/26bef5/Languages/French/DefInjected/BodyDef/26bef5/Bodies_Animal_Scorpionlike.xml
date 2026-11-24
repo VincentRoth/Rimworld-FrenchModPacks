@@ -13,6 +13,18 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VAEWaste_ScorpionLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>œil droit</VAEWaste_ScorpionLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_eye.customLabel>
 
+  <!-- EN: left antenna -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <VAEWaste_ScorpionLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>antenne gauche</VAEWaste_ScorpionLike.corePart.parts.Pronotum.parts.InsectHead.parts.left_antenna.customLabel>
+
+  <!-- EN: right antenna -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <VAEWaste_ScorpionLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>antenne droite</VAEWaste_ScorpionLike.corePart.parts.Pronotum.parts.InsectHead.parts.right_antenna.customLabel>
+
   <!-- EN: front left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->

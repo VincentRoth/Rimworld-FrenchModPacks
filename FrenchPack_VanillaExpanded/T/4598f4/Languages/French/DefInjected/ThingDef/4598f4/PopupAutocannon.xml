@@ -24,4 +24,21 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Turret_FloorTurretAutoCannon.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: autocannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutocannonTurretPopup.label>canon automatique</Gun_AutocannonTurretPopup.label>
+
+  <!-- EN: A self-loading large-bore cannon designed to attach to a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutocannonTurretPopup.description>Un canon de gros calibre à chargement automatique conçu pour être fixé sur une tourelle.</Gun_AutocannonTurretPopup.description>
+
+  <!-- EN: autocannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <Gun_AutocannonTurretPopup.verbs.Verb_Shoot.label>canon automatique</Gun_AutocannonTurretPopup.verbs.Verb_Shoot.label>
+
 </LanguageData>

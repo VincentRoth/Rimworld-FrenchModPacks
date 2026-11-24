@@ -16,9 +16,43 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <ABooks_TransmuteSteel_Charges.label>transmutation de l'acier</ABooks_TransmuteSteel_Charges.label>
 
+  <!-- EN: Must target steel, steel slag chunks, steel buildings, or steel items. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <ABooks_TransmuteSteel_Charges.comps.CompAbilityEffect_Transmute.failedMessage>Doit cibler de l'acier, des débris d'acier, des bâtiments en acier ou des objets en acier.</ABooks_TransmuteSteel_Charges.comps.CompAbilityEffect_Transmute.failedMessage>
+
   <!-- EN: psychic slaughter -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 17) max=22 -->
   <ABooks_PsychicSlaughter_Charges.label>massacre psychique</ABooks_PsychicSlaughter_Charges.label>
+
+  <!-- EN: release deadlife dust -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 21) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <ABooks_ReleaseDeadlifeDust_Charges.label>poussière de résurrection</ABooks_ReleaseDeadlifeDust_Charges.label>
+
+  <!-- EN: release deadlife dust -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <ABooks_ReleaseDeadlifeDust_Charges.verbProperties.label>poussière de résurrection</ABooks_ReleaseDeadlifeDust_Charges.verbProperties.label>
+
+  <!-- EN: corrosive spray -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <ABooks_CorrosiveSpray_Charges.label>jet corrosif</ABooks_CorrosiveSpray_Charges.label>
+
+  <!-- EN: metalblood injection -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 20) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <ABooks_MetalbloodInjection_Charges.label>injection de ferrosang</ABooks_MetalbloodInjection_Charges.label>
+
+  <!-- EN: void terror -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 11) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <ABooks_VoidTerror_Charges.label>terreur du néant</ABooks_VoidTerror_Charges.label>
 
 </LanguageData>

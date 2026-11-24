@@ -9,6 +9,11 @@
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <VVE_Marshal.properties.roles.1.label>tireur</VVE_Marshal.properties.roles.1.label>
 
+  <!-- EN: smokepop -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VVE_Marshal.comps.CompReloadableWithVerbs.chargeNoun>fumigène</VVE_Marshal.comps.CompReloadableWithVerbs.chargeNoun>
+
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VVE_Marshal.comps.CompReloadableWithVerbs.cooldownGerund>en recharge</VVE_Marshal.comps.CompReloadableWithVerbs.cooldownGerund>

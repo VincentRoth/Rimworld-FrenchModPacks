@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: incendiary -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <Apparel_ArmorPhoenixPrestige.comps.CompApparelReloadable.chargeNoun>incendiaire</Apparel_ArmorPhoenixPrestige.comps.CompApparelReloadable.chargeNoun>
+
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
@@ -31,5 +36,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <Apparel_ArmorGrenadierPrestige.comps.CompApparelReloadable.cooldownGerund>en recharge</Apparel_ArmorGrenadierPrestige.comps.CompApparelReloadable.cooldownGerund>
+
+  <!-- EN: launch frag grenade -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <Apparel_ArmorGrenadierPrestige.verbs.launch_frag_grenade.label>lancer une grenade frag</Apparel_ArmorGrenadierPrestige.verbs.launch_frag_grenade.label>
 
 </LanguageData>

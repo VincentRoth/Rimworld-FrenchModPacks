@@ -18,6 +18,12 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VQE_AncientShieldedTurret.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VQE_AncientShieldedTurret.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: mini-turret bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VQE_AncientShieldedTurret_Bullet.label>balle de mini-tourelle</VQE_AncientShieldedTurret_Bullet.label>
+
   <!-- EN: A simple automatic gun made to be mounted on a turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->

@@ -84,6 +84,9 @@ Plan :
   - CeleTech Arsenal Expanded : clés `x` refusées (libellés chinois) ;
   - Some More Jobs, Anima Bionics, Walls are solid : menu en Keyed + patch `tKey`.
 
+- **Remplissages automatiques du 24/11/2026** (étape 0 du plan) : 3 504 entrées par `--fill-official`, 1 898 par `--fill-tm all` rendu sensible au contexte, 290 mods ; textes courts relus en liste, textes à éviter dans `Remplissage_exclusions.csv`. Reliquat de la réextraction : moquettes de Flooring Floors (20), EPOE Forked (5), fermes hydroponiques (6) ; Some More Jobs (Traire, Nettoyer, Art). Contrôle : 0 écart au relevé, calibrage inchangé, non vu en jeu. Le rapport anglais de `Informant_Occupied_ancient_cotton_farm` et `…_devilstrand_…` parle à tort de ferme céréalière : corrigé en français.
+- **Synchro sensible à la casse** (24/11/2026) : deux defs dont le nom ne diffère que par la casse (`AM_AncientRazorWire` d'Ancient urban ruins, `AM_AncientRazorwire` d'Alpha Memes) étaient prises pour la même clé, et l'une n'était plus copiée ; corrigé, synchronisation complète, aucune clé perdue.
+
 ## 3. Historique des vérifications en jeu
 
 **21/11/2026** (utilisateur, 20 packs déployés, rapport `mods_audit\TranslationReport.txt`) :

@@ -6,4 +6,10 @@
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <GR_Fangs.label>crocs</GR_Fangs.label>
 
+  <!-- EN: body -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_JellyfishMainBody.label>corps</GR_JellyfishMainBody.label>
+
 </LanguageData>

@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Expand -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <SurgeryPolicy_List_Expand>Déplier</SurgeryPolicy_List_Expand>
+
+  <!-- EN: Collapse -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <SurgeryPolicy_List_Collapse>Replier</SurgeryPolicy_List_Collapse>
+
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <GeneExtraction_Save>Enregistrer</GeneExtraction_Save>
@@ -12,5 +20,10 @@
   <!-- EN: Confirm -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <GeneExtraction_Info_AText>Confirmer</GeneExtraction_Info_AText>
+
+  <!-- EN: Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
+  <PrisonerInteraction_DefaultSettings>Réglages</PrisonerInteraction_DefaultSettings>
 
 </LanguageData>

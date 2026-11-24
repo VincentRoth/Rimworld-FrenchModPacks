@@ -1,13 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: ghoul -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <GhoulWork.label>goule</GhoulWork.label>
+
+  <!-- EN: One of your ghouls has died. -->
+  <!-- Auto (officiel) : à relire -->
+  <GhoulWork.deathLetter>L'une de vos goules est morte.</GhoulWork.deathLetter>
+
   <!-- EN: teeth -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <GhoulWork.tools.teeth.label>dents</GhoulWork.tools.teeth.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <GhoulWork.tools.left_claw.label>griffe gauche</GhoulWork.tools.left_claw.label>
+
   <!-- EN: claw -->
   <GhoulWork.tools.left_claw.labelNoLocation>griffe</GhoulWork.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <GhoulWork.tools.right_claw.label>griffe droite</GhoulWork.tools.right_claw.label>
 
   <!-- EN: claw -->
   <GhoulWork.tools.right_claw.labelNoLocation>griffe</GhoulWork.tools.right_claw.labelNoLocation>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_BonfireOutcome.comps.1.label>nombre de participants</VME_BonfireOutcome.comps.1.label>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <VME_BonfireOutcome.outcomeChances.0.label>Désastreux</VME_BonfireOutcome.outcomeChances.0.label>
+
+  <!-- EN: Lackluster -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_BonfireOutcome.outcomeChances.1.label>Terne</VME_BonfireOutcome.outcomeChances.1.label>
+
+</LanguageData>

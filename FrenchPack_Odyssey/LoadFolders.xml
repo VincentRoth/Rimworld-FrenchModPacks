@@ -15,6 +15,8 @@
     <li IfModActive="broms.asteroidmineralscanner">T/a2c375</li>
     <!-- als.biotechgravship -->
     <li IfModActive="als.biotechgravship">T/a5261a</li>
+    <!-- zoarak.bugasteroid -->
+    <li IfModActive="zoarak.bugasteroid">T/da7ef0</li>
     <!-- cerebrexnodeunleashed.sentinel -->
     <li IfModActive="cerebrexnodeunleashed.sentinel">T/cbe197</li>
     <!-- mrhydralisk.complementaryodyssey -->
@@ -27,8 +29,12 @@
     <li IfModActive="asunib.gravshipcutscenespeed">T/c98420</li>
     <!-- asunib.gravshipfleet -->
     <li IfModActive="asunib.gravshipfleet">T/2f185e</li>
+    <!-- sk.gravshipraids -->
+    <li IfModActive="sk.gravshipraids">T/963bcc</li>
     <!-- asunib.gravshipvoyage -->
     <li IfModActive="asunib.gravshipvoyage">T/af5b48</li>
+    <!-- tefnut.gravship.water.systems -->
+    <li IfModActive="tefnut.gravship.water.systems">T/246af1</li>
     <!-- als.gravtech -->
     <li IfModActive="als.gravtech">T/23e8d7</li>
     <!-- als.gravtech.bc -->
@@ -47,6 +53,8 @@
     <li IfModActive="chrisb.craftablegravcoremechhips">T/b85c08</li>
     <!-- amro.psychicanchormod -->
     <li IfModActive="amro.psychicanchormod">T/377545</li>
+    <!-- zoarak.salvagerplat -->
+    <li IfModActive="zoarak.salvagerplat">T/21d2e7</li>
     <!-- chibi.shipholoai -->
     <li IfModActive="chibi.shipholoai">T/e445bd</li>
     <!-- sarg.smartodyssey -->
@@ -67,6 +75,8 @@
     <li IfModActive="soa.compactworkbenches">T/1211e2</li>
     <!-- vanillaexpanded.vexploratione -->
     <li IfModActive="vanillaexpanded.vexploratione">T/bb2e21</li>
+    <!-- vanillaexpanded.gravship2 sans ferny.progressionscenarios -->
+    <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="ferny.progressionscenarios">T/11d6d3</li>
     <!-- vanillaexpanded.gravship avec ferny.betterarchitect -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">T/221c4d</li>
     <!-- vanillaexpanded.gravship avec ferny.progressiongravship -->

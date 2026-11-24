@@ -153,6 +153,16 @@
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
   <TurretUpgrade_Cost_Free>libre</TurretUpgrade_Cost_Free>
 
+  <!-- EN: Queued -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <TurretUpgrade_Status_Queued>En attente</TurretUpgrade_Status_Queued>
+
+  <!-- EN: Use -->
+  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
+  <CMC_MortarAmmo_Use>Utiliser</CMC_MortarAmmo_Use>
+
   <!-- EN: Single -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <CMC_MortarAmmo_FireMode_Single>Coup par coup</CMC_MortarAmmo_FireMode_Single>

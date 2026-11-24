@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Priority -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <BWT_Priority>Priorité</BWT_Priority>
+
+  <!-- EN: Disabled -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
+  <BWT_Disabled>Désactivé</BWT_Disabled>
+
+  <!-- EN: Conditions -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <BWT_Conditions>Conditions</BWT_Conditions>
+
   <!-- EN: Yes -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <BWT_Yes>Oui</BWT_Yes>
@@ -16,5 +28,9 @@
   <!-- EN: Major -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <BWT_Major>Commandant</BWT_Major>
+
+  <!-- EN: Relevant skills -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <BWT_RelevantSkills>Compétences utiles</BWT_RelevantSkills>
 
 </LanguageData>

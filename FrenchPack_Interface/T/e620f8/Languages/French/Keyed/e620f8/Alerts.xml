@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Enemies -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <AlertEnemies>Ennemis</AlertEnemies>
+
   <!-- EN: Animals -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
@@ -10,5 +15,10 @@
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <ExtraAlerts_Misc>Autres</ExtraAlerts_Misc>
+
+  <!-- EN: Trader -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <AlertTradeCaravan>Marchand</AlertTradeCaravan>
 
 </LanguageData>

@@ -15,6 +15,11 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <VFED_Turret_Kontarion.comps.CompRefuelable.outOfFuelMessage>Plus de balles</VFED_Turret_Kontarion.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: A self-loading uranium slug cannon designed to attach to a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <VFED_Gun_Kontarion.description>Un canon de précision auto-chargeant conçu pour être fixé sur une tourelle. Précis de loin, il ne permet pas de viser les cibles proches.</VFED_Gun_Kontarion.description>
+
   <!-- EN: Shots until rearm -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->

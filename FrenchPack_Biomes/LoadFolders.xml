@@ -1,8 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- zal.animawood -->
+    <li IfModActive="zal.animawood">T/c33429</li>
     <!-- fluffy.animaltab -->
     <li IfModActive="fluffy.animaltab">T/363492</li>
+    <!-- kopp.biomecompatibilityproject -->
+    <li IfModActive="kopp.biomecompatibilityproject">T/aa01e7</li>
     <!-- biomesteam.biomesfossils -->
     <li IfModActive="biomesteam.biomesfossils">T/ab19bc</li>
     <!-- kopp.caravanitemselectionenhanced -->
@@ -13,6 +17,8 @@
     <li IfModActive="scurvyez.fabledcervidae">T/bfbf9e</li>
     <!-- memegoddess.giddyup -->
     <li IfModActive="memegoddess.giddyup">T/1a3323</li>
+    <!-- koth.infestationsspawnindarkness -->
+    <li IfModActive="koth.infestationsspawnindarkness">T/790267</li>
     <!-- wcb.landingzone -->
     <li IfModActive="wcb.landingzone">T/cab0ed</li>
     <!-- cain.mapexpander -->

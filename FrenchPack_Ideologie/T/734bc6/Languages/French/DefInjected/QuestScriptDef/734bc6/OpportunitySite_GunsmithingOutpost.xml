@@ -208,7 +208,12 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_GunsmithingOutpost.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
   <OpportunitySite_GunsmithingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_GunsmithingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <OpportunitySite_GunsmithingOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_GunsmithingOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

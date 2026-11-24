@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Stop -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <TD.StopGizmo>Arrêter</TD.StopGizmo>
+
+  <!-- EN: Mouse clicks in pawn tables select them. (Alt-click to work as before) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
+  <TD.SettingPawnTableClickSelect>Cliquer dans un tableau de personnages les sélectionne (Alt-clic pour l'ancien comportement)</TD.SettingPawnTableClickSelect>
+
+</LanguageData>

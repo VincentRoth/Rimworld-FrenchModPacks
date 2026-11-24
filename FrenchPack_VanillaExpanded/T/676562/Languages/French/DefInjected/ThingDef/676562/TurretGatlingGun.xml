@@ -20,4 +20,9 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <Turret_GatlingGun.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</Turret_GatlingGun.comps.CompRefuelable.fuelGizmoLabel>
 
+  <!-- EN: Cannot shoot: Needs new barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial) : à relire -->
+  <Turret_GatlingGun.comps.CompRefuelable.outOfFuelMessage>Tir impossible : nouveau canon nécessaire</Turret_GatlingGun.comps.CompRefuelable.outOfFuelMessage>
+
 </LanguageData>

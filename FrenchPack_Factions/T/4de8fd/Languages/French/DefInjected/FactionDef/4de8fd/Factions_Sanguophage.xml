@@ -7,4 +7,16 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <OCARINA_SanguophageFaction.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</OCARINA_SanguophageFaction.messageDefendersAttacking>
 
+  <!-- EN: sanguophage -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <OCARINA_SanguophageFaction.pawnSingular>sanguophage</OCARINA_SanguophageFaction.pawnSingular>
+
+  <!-- EN: sanguophages -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <OCARINA_SanguophageFaction.pawnsPlural>sanguophages</OCARINA_SanguophageFaction.pawnsPlural>
+
 </LanguageData>

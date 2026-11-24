@@ -1,8 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: P -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
+  <BedOwnershipTools.PinnedAbbrev>P</BedOwnershipTools.PinnedAbbrev>
+
   <!-- EN: Default -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <BedOwnershipTools.Default>Par défaut</BedOwnershipTools.Default>
+
+  <!-- EN: Manual -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <BedOwnershipTools.ScheduleManual>Manuel</BedOwnershipTools.ScheduleManual>
 
 </LanguageData>

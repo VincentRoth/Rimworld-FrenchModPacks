@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: piercing spine -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 14) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <AI_AnimalPiercingSpine.label>épine perçante</AI_AnimalPiercingSpine.label>
+
+  <!-- EN: acid spray -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <AI_AnimalAcidSpray.label>pulvérisation d'acide</AI_AnimalAcidSpray.label>
+
+  <!-- EN: foam spray -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 10) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <AI_AnimalFoamSpray.label>jet de mousse</AI_AnimalFoamSpray.label>
+
+  <!-- EN: fire spew -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <AI_AnimalFireSpew.label>crache feu</AI_AnimalFireSpew.label>
+
+</LanguageData>

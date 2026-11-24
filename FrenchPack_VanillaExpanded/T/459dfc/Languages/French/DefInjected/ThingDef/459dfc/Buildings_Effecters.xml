@@ -19,10 +19,22 @@
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <VFEPD_DrillEffect.label>foreuse</VFEPD_DrillEffect.label>
 
+  <!-- EN: vomit -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_VomitEffect.label>vomi</VFEPD_VomitEffect.label>
+
   <!-- EN: repair -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <VFEPD_RepairEffect.label>réparer</VFEPD_RepairEffect.label>
+
+  <!-- EN: smoke -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <VFEPD_Smoke_JointEffect.label>fumée</VFEPD_Smoke_JointEffect.label>
 
 </LanguageData>

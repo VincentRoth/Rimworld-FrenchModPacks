@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Load Cargo -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Tutorial_Main_LoadCargo_Title>Charger la cargaison</CT_Shuttle_Tutorial_Main_LoadCargo_Title>
+
   <!-- EN: Mechanoids -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
@@ -12,5 +18,11 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Tutorial_Crew_AnimalsEntities_Title>animaux</CT_Shuttle_Tutorial_Crew_AnimalsEntities_Title>
+
+  <!-- EN: Load Cargo -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <CT_Shuttle_Tutorial_LoadDialog_Overview_Title>Charger la cargaison</CT_Shuttle_Tutorial_LoadDialog_Overview_Title>
 
 </LanguageData>

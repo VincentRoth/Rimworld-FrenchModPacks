@@ -1,0 +1,283 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient small crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientSmallCrate.label>ancienne petite caisse</IGha_AncientSmallCrate.label>
+
+  <!-- EN: ancient long crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientLongCrate.label>ancienne caisse longue</IGha_AncientLongCrate.label>
+
+  <!-- EN: ancient large crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientLargeCrate.label>ancienne caisse</IGha_AncientLargeCrate.label>
+
+  <!-- EN: A large crate which was abandoned ages ago. It's too rusted to store anything. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientLargeCrate.description>Une grande caisse qui a été abandonnée il y a longtemps. C'est trop rouillé pour y ranger quoi que ce soit.</IGha_AncientLargeCrate.description>
+
+  <!-- EN: ancient car -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientRustedCar.label>ancienne voiture</IGha_AncientRustedCar.label>
+
+  <!-- EN: An ancient, broken car. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientRustedCar.description>Une vieille voiture cassée. Tout ce qui n'est pas rouillé a été pillé il y a longtemps.</IGha_AncientRustedCar.description>
+
+  <!-- EN: ancient truck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientRustedTruck.label>ancien camion</IGha_AncientRustedTruck.label>
+
+  <!-- EN: An ancient, broken truck. Everything useful either rusted away or was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientRustedTruck.description>Un ancien camion cassé. Tout ce qui était utile est rouillé ou a été pillé il y a longtemps.</IGha_AncientRustedTruck.description>
+
+  <!-- EN: ancient troop carrier -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientRustedJeep.label>ancien transporteur de troupes</IGha_AncientRustedJeep.label>
+
+  <!-- EN: An ancient, broken troop carrier. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientRustedJeep.description>Un vieux transporteur de troupes cassé. Tout ce qui n'est pas rouillé a été pillé il y a longtemps.</IGha_AncientRustedJeep.description>
+
+  <!-- EN: ancient car frame -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientRustedCarFrame.label>ancien cadre de voiture</IGha_AncientRustedCarFrame.label>
+
+  <!-- EN: An ancient, rusted car frame. The body shell has long since rusted away to nothing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientRustedCarFrame.description>Un cadre de voiture ancien et rouillé. La carrosserie a rouillé depuis longtemps.</IGha_AncientRustedCarFrame.description>
+
+  <!-- EN: ancient pipeline section -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientPipelineSection.label>ancien tronçon de canalisation</IGha_AncientPipelineSection.label>
+
+  <!-- EN: A section from an ancient pipeline. It once carried some valuable fluid over long distances. Now it's been looted and deteriorated to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientPipelineSection.description>Une section d'une ancienne canalisation. Elle transportait autrefois un fluide précieux sur de longues distances. Maintenant, elle a été pillée et détériorée jusqu'à devenir inutile.</IGha_AncientPipelineSection.description>
+
+  <!-- EN: ancient ruined tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientTank.label>ancien tank</IGha_AncientTank.label>
+
+  <!-- EN: ancient tank trap -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientTankTrap.label>ancien piège à chars</IGha_AncientTankTrap.label>
+
+  <!-- EN: An defensive fortification for stopping vehicles. It's been deteriorating for many years. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientTankTrap.description>Une fortification défensive pour arrêter les véhicules. Se dégrade depuis de nombreuses années.</IGha_AncientTankTrap.description>
+
+  <!-- EN: ancient fence -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientFence.label>ancienne clôture</IGha_AncientFence.label>
+
+  <!-- EN: An ancient fence made of reinforced concrete posts joined by concrete panels. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientFence.description>Une ancienne clôture faite de poteaux en béton armé reliés par des panneaux en béton.</IGha_AncientFence.description>
+
+  <!-- EN: ancient razor wire -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientRazorWire.label>ancien fil barbelé</IGha_AncientRazorWire.label>
+
+  <!-- EN: A piece of ancient razor wire. It has been deteriorating for many years and no longer poses any danger. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientRazorWire.description>Un morceau de fil barbelé ancien. Il se dégrade depuis de nombreuses années et ne présente plus aucun danger.</IGha_AncientRazorWire.description>
+
+  <!-- EN: ancient mega-cannon platform -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientMegaCannonTripod.label>ancienne plateforme de canon</IGha_AncientMegaCannonTripod.label>
+
+  <!-- EN: ancient mega-cannon barrel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientMegaCannonBarrel.label>ancien canon longue portée</IGha_AncientMegaCannonBarrel.label>
+
+  <!-- EN: ancient container -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientContainer.label>ancien conteneur</IGha_AncientContainer.label>
+
+  <!-- EN: A shipping container from some ancient freight-carrying vehicle. It has long since deteriorated into uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientContainer.description>Un conteneur d'un ancien véhicule de fret. Il s'est détérioré depuis longtemps jusqu'à devenir inutile.</IGha_AncientContainer.description>
+
+  <!-- EN: ancient mech drop beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientMechDropBeacon.label>ancienne balise mécanoïde</IGha_AncientMechDropBeacon.label>
+
+  <!-- EN: ancient security turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientSecurityTurret.label>ancienne tourelle de sécurité</IGha_AncientSecurityTurret.label>
+
+  <!-- EN: An ancient, broken security turret. The valuable parts have all been looted or smashed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientSecurityTurret.description>Une ancienne tourelle de sécurité cassée. Les pièces de valeur ont toutes été pillées ou détruites.</IGha_AncientSecurityTurret.description>
+
+  <!-- EN: ancient nav beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientShipBeacon.label>ancienne balise de navigation</IGha_AncientShipBeacon.label>
+
+  <!-- EN: ancient equipment blocks -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientEquipmentBlocks.label>anciens blocs d'équipement</IGha_AncientEquipmentBlocks.label>
+
+  <!-- EN: A collection of ancient equipment blocks of unknown function. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientEquipmentBlocks.description>Une collection d'anciens blocs d'équipement de fonction inconnue. Des pièces de valeur manquent et tout le reste est dégradé et inutile.</IGha_AncientEquipmentBlocks.description>
+
+  <!-- EN: ancient machine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientMachine.label>ancienne machine</IGha_AncientMachine.label>
+
+  <!-- EN: A large ancient machine case filled with unknown machinery. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientMachine.description>Une grande machine ancienne remplie de machineries inconnues. Des pièces de valeur manquent et tout le reste est dégradé et inutile.</IGha_AncientMachine.description>
+
+  <!-- EN: ancient storage cylinder -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientStorageCylinder.label>ancien cylindre de stockage</IGha_AncientStorageCylinder.label>
+
+  <!-- EN: ancient bed -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientBed.label>ancien lit</IGha_AncientBed.label>
+
+  <!-- EN: An old, rotted mattress on a rusty frame. Though uncomfortable, it can still be used, but it's too dilapidated to restore. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientBed.description>Un vieux matelas pourri sur un cadre rouillé. Bien qu'inconfortable, il peut toujours être utilisé, mais il est trop délabré pour être restauré.</IGha_AncientBed.description>
+
+  <!-- EN: ancient display bank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientDisplayBank.label>ancienne banque d'affichage</IGha_AncientDisplayBank.label>
+
+  <!-- EN: An ancient computer interface. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientDisplayBank.description>Une ancienne interface informatique. Des pièces de valeur manquent et tout le reste est dégradé et inutile.</IGha_AncientDisplayBank.description>
+
+  <!-- EN: ancient locker bank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientLockerBank.label>anciens casiers de consigne</IGha_AncientLockerBank.label>
+
+  <!-- EN: An ancient, rusted bank of lockers. All of the lockers have been forced open with nothing valuable left behind. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientLockerBank.description>Des anciens casiers de consigne rouillés. Ils ont tous été forcés et rien de valeur n'a été laissé derrière.</IGha_AncientLockerBank.description>
+
+  <!-- EN: ancient crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientCrate.label>ancienne caisse</IGha_AncientCrate.label>
+
+  <!-- EN: An ancient, broken crate. Any valuables it once contained have degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientCrate.description>Une ancienne caisse cassée. Tous les objets de valeur qu'elle contenait autrefois sont devenus inutiles.</IGha_AncientCrate.description>
+
+  <!-- EN: ancient military crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientMilitaryCrate.label>ancienne caisse militaire</IGha_AncientMilitaryCrate.label>
+
+  <!-- EN: An ancient, military-looking crate. It was broken long ago and any valuables it once contained were looted. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientMilitaryCrate.description>Une ancienne caisse d'aspect militaire. Elle a été fracturée il y a longtemps, et tous les objets de valeur qu'elle contenait ont été pillés.</IGha_AncientMilitaryCrate.description>
+
+  <!-- EN: ancient barrel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientBarrel.label>ancien tonneau</IGha_AncientBarrel.label>
+
+  <!-- EN: An ancient, broken barrel that looks like it once contained waste of some sort. The only thing it contains now is a smear of dried sludge. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientBarrel.description>Un ancien tonneau cassé qui semble avoir contenu autrefois des déchets. La seule chose qu'il contient maintenant est une flaque de boue séchée.</IGha_AncientBarrel.description>
+
+  <!-- EN: ancient generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientGenerator.label>ancien générateur</IGha_AncientGenerator.label>
+
+  <!-- EN: An ancient electrical generator. Its usable parts were smashed or looted long ago, and the rest has rusted into uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientGenerator.description>Un ancien générateur électrique. Ses parties utilisables ont été brisées ou pillées il y a longtemps, et le reste est devenu inutile.</IGha_AncientGenerator.description>
+
+  <!-- EN: ancient operating table -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <IGha_AncientOperatingTable.label>ancienne table d'opération</IGha_AncientOperatingTable.label>
+
+  <!-- EN: A table once used for surgical operations. It has long since deteriorated into uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienturbanruins.mo) : à relire -->
+  <IGha_AncientOperatingTable.description>Une table autrefois utilisée pour les opérations chirurgicales. Elle est depuis longtemps devenue inutile.</IGha_AncientOperatingTable.description>
+
+</LanguageData>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} has been crushed to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_RangedBlunt.deathMessage>{0} s'est fait écraser.</AG_RangedBlunt.deathMessage>
+
+  <!-- EN: {0} has succumbed to frostbite. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <AG_FreezingBreath.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} à cause de ses engelures.</AG_FreezingBreath.deathMessage>
+
+</LanguageData>

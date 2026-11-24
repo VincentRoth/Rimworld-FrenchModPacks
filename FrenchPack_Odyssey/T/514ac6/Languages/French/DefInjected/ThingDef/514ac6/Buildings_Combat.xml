@@ -36,6 +36,12 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>uranium</VGE_GravshipUraniumSlugTurret.comps.CompRefuelable.fuelGizmoLabel>
 
+  <!-- EN: uranium slug -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_Bullet_GravshipUraniumSlug.label>obus en uranium</VGE_Bullet_GravshipUraniumSlug.label>
+
   <!-- EN: Uranium slugs -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->

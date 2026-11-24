@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: body -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AA_Body.label>corps</AA_Body.label>
+  <!-- EN: mouth -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <AA_Mouth.label>bouche</AA_Mouth.label>
   <!-- EN: blade -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -17,4 +27,9 @@
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- FR du jeu de base : défenses -->
-  <TuskAttackTool.label>défense</TuskAttackTool.label></LanguageData>
+  <TuskAttackTool.label>défense</TuskAttackTool.label>
+  <!-- EN: tail -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <AA_Tail.label>queue</AA_Tail.label></LanguageData>

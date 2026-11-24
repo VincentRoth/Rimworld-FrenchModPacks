@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: solar flare -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_SpaceSolarFlare.label>éruption solaire</VGE_SpaceSolarFlare.label>
+
+  <!-- EN: Solar flare -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_SpaceSolarFlare.letterLabel>Éruption solaire</VGE_SpaceSolarFlare.letterLabel>
+
+</LanguageData>

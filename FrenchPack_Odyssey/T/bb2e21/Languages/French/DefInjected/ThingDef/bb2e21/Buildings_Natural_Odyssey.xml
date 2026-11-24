@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pit gate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VEE_InertPitGate.label>fosse</VEE_InertPitGate.label>
+
+  <!-- EN: Fleshbeast lair -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (officiel) : à relire -->
+  <VEE_InertPitGate.portal.enteredLetterLabel>Repaire du monstre de chair</VEE_InertPitGate.portal.enteredLetterLabel>
+
+</LanguageData>

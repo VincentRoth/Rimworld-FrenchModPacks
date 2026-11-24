@@ -165,7 +165,7 @@ foreach ($md in $mods) {
             if (-not $isAoba -and $v -match '(?i)\bméchas?\b') { Add-Finding '« mécha » hors série Aoba' 'mécha hors famille Aoba (mécanoïde)' $mod $type $rel $k $v }
             if ($field -eq 'cooldownEndedMessage' -and $v -match 'prêt') { Add-Finding 'Termes' 'navette : tournure neutre « peut de nouveau décoller »' $mod $type $rel $k $v }
             # capitals
-            if ($field -eq 'label' -and -not $capsTypes[$type] -and $type -ne 'Keyed' -and $v -ne 'Particule' -and $v -cmatch '^\p{Lu}\P{Lu}') {
+            if ($field -eq 'label' -and -not $capsTypes[$type] -and -not ($type -eq 'RitualOutcomeEffectDef' -and $k -match 'outcomeChances') -and $type -ne 'Keyed' -and $v -ne 'Particule' -and $v -cmatch '^\p{Lu}\P{Lu}') {
                 Add-Finding 'Majuscules des libellés' 'libellé en majuscule' $mod $type $rel $k $v
             }
             # research descriptions, recipe job strings

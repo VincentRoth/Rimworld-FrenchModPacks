@@ -67,6 +67,12 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_ChargeSMG.verbs.Verb_Shoot.label>pistolet-mitrailleur à impulsion</VWE_Gun_ChargeSMG.verbs.Verb_Shoot.label>
 
+  <!-- EN: charge blaster shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Bullet_ChargeLMG.label>charge de blaster lourd</VWE_Bullet_ChargeLMG.label>
+
   <!-- EN: charge blaster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->

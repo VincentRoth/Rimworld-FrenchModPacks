@@ -31,6 +31,24 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>main gauche</BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.customLabel>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_claw-0.customLabel>pince gauche</BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_claw-0.customLabel>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_claw-1.customLabel>pince gauche</BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_claw-1.customLabel>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_claw-2.customLabel>pince gauche</BfG_Mech_Fidget.corePart.parts.left_shoulder.parts.left_arm.parts.left_hand.parts.left_claw-2.customLabel>
+
   <!-- EN: right shoulder -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
@@ -48,5 +66,23 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>main droite</BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.customLabel>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_claw-0.customLabel>pince droite</BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_claw-0.customLabel>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_claw-1.customLabel>pince droite</BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_claw-1.customLabel>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_claw-2.customLabel>pince droite</BfG_Mech_Fidget.corePart.parts.right_shoulder.parts.right_arm.parts.right_hand.parts.right_claw-2.customLabel>
 
 </LanguageData>

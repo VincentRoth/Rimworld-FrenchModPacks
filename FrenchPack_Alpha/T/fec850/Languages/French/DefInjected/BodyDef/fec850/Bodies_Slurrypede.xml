@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: mechanical centipede -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (officiel) : à relire -->
+  <AA_SlurrypedeBody.label>centipède mécanoïde</AA_SlurrypedeBody.label>
+
   <!-- EN: left sight sensor -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->

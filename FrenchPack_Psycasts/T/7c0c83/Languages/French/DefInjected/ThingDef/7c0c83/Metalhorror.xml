@@ -1,11 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <MetalhorrorSTNL.tools.left_claw.label>griffe gauche</MetalhorrorSTNL.tools.left_claw.label>
+
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.powerloader) : à relire -->
   <MetalhorrorSTNL.tools.left_claw.labelNoLocation>griffe</MetalhorrorSTNL.tools.left_claw.labelNoLocation>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <MetalhorrorSTNL.tools.right_claw.label>griffe droite</MetalhorrorSTNL.tools.right_claw.label>
 
   <!-- EN: claw -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -19,11 +31,23 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorSTNL.tools.head.label>tête</MetalhorrorSTNL.tools.head.label>
 
+  <!-- EN: left blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorSTNL.tools.left_blade-0.label>lame gauche</MetalhorrorSTNL.tools.left_blade-0.label>
+
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorSTNL.tools.left_blade-0.labelNoLocation>lame</MetalhorrorSTNL.tools.left_blade-0.labelNoLocation>
+
+  <!-- EN: left blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorSTNL.tools.left_blade-1.label>lame gauche</MetalhorrorSTNL.tools.left_blade-1.label>
 
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
@@ -31,11 +55,23 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorSTNL.tools.left_blade-1.labelNoLocation>lame</MetalhorrorSTNL.tools.left_blade-1.labelNoLocation>
 
+  <!-- EN: right blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorSTNL.tools.right_blade-0.label>lame droite</MetalhorrorSTNL.tools.right_blade-0.label>
+
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <MetalhorrorSTNL.tools.right_blade-0.labelNoLocation>lame</MetalhorrorSTNL.tools.right_blade-0.labelNoLocation>
+
+  <!-- EN: right blade -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <MetalhorrorSTNL.tools.right_blade-1.label>lame droite</MetalhorrorSTNL.tools.right_blade-1.label>
 
   <!-- EN: blade -->
   <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->

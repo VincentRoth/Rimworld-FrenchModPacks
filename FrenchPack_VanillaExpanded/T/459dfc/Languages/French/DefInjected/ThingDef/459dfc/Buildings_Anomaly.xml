@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: atmospheric heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AtmosphericHeater.label>radiateur atmosphérique</VFEPD_AtmosphericHeater.label>
+
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_DecorativeCubeSculture_Dirt.description>Une sculpture grossière évoquant un cube.</VFEPD_DecorativeCubeSculture_Dirt.description>
+
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_DecorativeCubeSculture_Stone.description>Une sculpture grossière évoquant un cube.</VFEPD_DecorativeCubeSculture_Stone.description>
+
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_DecorativeCubeSculture_Sand.description>Une sculpture grossière évoquant un cube.</VFEPD_DecorativeCubeSculture_Sand.description>
+
+  <!-- EN: A hastily constructed sculpture resembling a cube. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_DecorativeCubeSculture_Scrap.description>Une sculpture grossière évoquant un cube.</VFEPD_DecorativeCubeSculture_Scrap.description>
+
+  <!-- EN: gray box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_GrayBox.label>boîte grise</VFEPD_GrayBox.label>
+
+  <!-- EN: noctolith -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_Noctolith.label>noctolithe</VFEPD_Noctolith.label>
+
+  <!-- EN: pit gate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_PitGate.label>fosse</VFEPD_PitGate.label>
+
+  <!-- EN: void structure -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_VoidStructure.label>structure du néant</VFEPD_VoidStructure.label>
+
+  <!-- EN: fleshmass debris -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_Fleshmassfilth.label>vestiges de masse de chair</VFEPD_Fleshmassfilth.label>
+
+  <!-- EN: revenant smear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_RevenantSmear.label>trace de revenant</VFEPD_RevenantSmear.label>
+
+  <!-- EN: revenant gore pool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_RevenantGorePool.label>mare de viscères de revenant</VFEPD_RevenantGorePool.label>
+
+  <!-- EN: loose ground -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_LooseGround.label>sol meuble</VFEPD_LooseGround.label>
+
+  <!-- EN: twisted flesh -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_TwistedFlesh.label>chair difforme</VFEPD_TwistedFlesh.label>
+
+  <!-- EN: metalhorror debris -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_MetalhorrorDebris.label>vestiges d'horreur métallique</VFEPD_MetalhorrorDebris.label>
+
+</LanguageData>

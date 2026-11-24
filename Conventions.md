@@ -52,6 +52,7 @@ Le jeu met lui-même la majuscule à l'affichage (`LabelCap`). Les libellés s'�
 | `ThoughtDef.label` (humeurs) | 1 173 / 63 | minuscules |
 | `StatDef.label` | 212 / 31 | minuscules |
 | `WorkTypeDef.label`, `StatCategoryDef`, `ConceptDef`, `ScenarioDef` | majuscules | majuscule initiale (titres) |
+| `RitualOutcomeEffectDef.outcomeChances` (résultat d'un rituel) | 11 / 77 | majuscule initiale (relevé du 24/11/2026) |
 | `StorytellerDef.label` | — | nom propre + qualificatif traduit, voir §5 |
 
 Noms propres qui gardent leur majuscule :

@@ -1,10 +1,47 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Mutation cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.onCooldownString>Mutation en cours de recharge</WarpedObelisk_Mutator.comps.CompControlledTrigger.onCooldownString>
+
+  <!-- EN: Mutate... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.activateLabelString>Déclencher la mutation...</WarpedObelisk_Mutator.comps.CompControlledTrigger.activateLabelString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <WarpedObelisk_Mutator.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Trigger mutation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.jobString>Déclencher la mutation</WarpedObelisk_Mutator.comps.CompControlledTrigger.jobString>
+
+  <!-- EN: triggering obelisk mutation -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingStringPending>déclenchement de la mutation</WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingStringPending>
+
+  <!-- EN: triggering obelisk mutation: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingString>déclenchement de la mutation : {1} s</WarpedObelisk_Mutator.comps.CompControlledTrigger.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk mutation. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCompletedString>{PAWN_nameDef} a déclenché la mutation de l'obélisque.</WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCompletedString>
+
+  <!-- EN: The twisted obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCooldownEnded>L'obélisque difforme peut à nouveau être utilisé.</WarpedObelisk_Mutator.comps.CompControlledTrigger.messageCooldownEnded>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -16,10 +53,46 @@
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <WarpedObelisk_Mutator.comps.CompObeliskAction-1.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Mutator.comps.CompObeliskAction-1.guiLabelString>
 
+  <!-- EN: Duplication cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.onCooldownString>Clonage en cours de recharge</WarpedObelisk_Duplicator.comps.CompControlledTrigger.onCooldownString>
+
+  <!-- EN: Duplicate... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateLabelString>Cloner...</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateLabelString>
+
+  <!-- EN: Provoke the obelisk into duplicating a willing person. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateDescString>Poussez l'obélisque à cloner un ou une volontaire.</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activateDescString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <WarpedObelisk_Duplicator.comps.CompControlledTrigger.guiLabelString>Choisir qui doit le faire</WarpedObelisk_Duplicator.comps.CompControlledTrigger.guiLabelString>
+
+  <!-- EN: Trigger duplication -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.jobString>Déclencher le clonage</WarpedObelisk_Duplicator.comps.CompControlledTrigger.jobString>
+
+  <!-- EN: triggering obelisk duplication -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingStringPending>déclenchement du clonage</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingStringPending>
+
+  <!-- EN: triggering obelisk duplication: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingString>déclenchement du clonage : {1} s</WarpedObelisk_Duplicator.comps.CompControlledTrigger.activatingString>
+
+  <!-- EN: The corrupted obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <WarpedObelisk_Duplicator.comps.CompControlledTrigger.messageCooldownEnded>L'obélisque corrompu peut à nouveau être utilisé.</WarpedObelisk_Duplicator.comps.CompControlledTrigger.messageCooldownEnded>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

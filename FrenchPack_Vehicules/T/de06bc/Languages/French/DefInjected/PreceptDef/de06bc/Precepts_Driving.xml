@@ -1,8 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: forbidden -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <VVE_Driving_Forbidden.label>interdite</VVE_Driving_Forbidden.label>
+
   <!-- EN: horrible -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <VVE_Driving_Horrible.label>horrible</VVE_Driving_Horrible.label>
+
+  <!-- EN: approved -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <VVE_Driving_Approved.label>approuvé</VVE_Driving_Approved.label>
 
 </LanguageData>

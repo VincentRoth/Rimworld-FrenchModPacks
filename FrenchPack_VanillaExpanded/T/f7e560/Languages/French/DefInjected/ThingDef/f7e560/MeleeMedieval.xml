@@ -56,6 +56,18 @@
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <VFEM2_MeleeWeapon_Halberd.label>hallebarde</VFEM2_MeleeWeapon_Halberd.label>
 
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeleeWeapon_Halberd.tools.shaft-0.label>hampe</VFEM2_MeleeWeapon_Halberd.tools.shaft-0.label>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeleeWeapon_Halberd.tools.shaft-1.label>hampe</VFEM2_MeleeWeapon_Halberd.tools.shaft-1.label>
+
   <!-- EN: point -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -66,10 +78,34 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <VFEM2_MeleeWeapon_Halberd.tools.edge.label>tranchant</VFEM2_MeleeWeapon_Halberd.tools.edge.label>
 
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeleeWeapon_Standard.tools.shaft-0.label>hampe</VFEM2_MeleeWeapon_Standard.tools.shaft-0.label>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeleeWeapon_Standard.tools.shaft-1.label>hampe</VFEM2_MeleeWeapon_Standard.tools.shaft-1.label>
+
   <!-- EN: pike -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <VFEM2_MeleeWeapon_Pike.label>pique</VFEM2_MeleeWeapon_Pike.label>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeleeWeapon_Pike.tools.shaft-0.label>hampe</VFEM2_MeleeWeapon_Pike.tools.shaft-0.label>
+
+  <!-- EN: shaft -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEM2_MeleeWeapon_Pike.tools.shaft-1.label>hampe</VFEM2_MeleeWeapon_Pike.tools.shaft-1.label>
 
   <!-- EN: point -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

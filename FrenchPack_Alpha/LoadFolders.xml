@@ -79,6 +79,8 @@
     <li IfModActive="sarg.alphagenes" IfModActiveAll="ferny.progressionscenarios">T/bc97cd</li>
     <!-- sarg.alphacrafts avec ferny.progressionproduction -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionproduction">T/eaa20d</li>
+    <!-- sarg.alphamechs sans sarg.alphamemes -->
+    <li IfModActive="sarg.alphamechs" IfModNotActive="sarg.alphamemes">T/f43aa5</li>
     <!-- sarg.alphaimplants avec ferny.progressionbionics -->
     <li IfModActive="sarg.alphaimplants" IfModActiveAll="ferny.progressionbionics">T/faa0f5</li>
   </v1.6>

@@ -1,9 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: smith at -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <MUM_DoBillsMaterialsWorkshop_Smith.verb>forger à</MUM_DoBillsMaterialsWorkshop_Smith.verb>
+
+  <!-- EN: smithing at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <MUM_DoBillsMaterialsWorkshop_Smith.gerund>forge à</MUM_DoBillsMaterialsWorkshop_Smith.gerund>
+
+  <!-- EN: synthesizing at -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial) : à relire -->
+  <MUM_DoBillsMaterialsWorkshop_Research.gerund>synthétise à</MUM_DoBillsMaterialsWorkshop_Research.gerund>
+
   <!-- EN: load -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <MUM_DoBillsAutoSynthesizer.verb>charger</MUM_DoBillsAutoSynthesizer.verb>
+
+  <!-- EN: loading -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <MUM_DoBillsAutoSynthesizer.gerund>charge</MUM_DoBillsAutoSynthesizer.gerund>
 
 </LanguageData>

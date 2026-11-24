@@ -6,4 +6,10 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <DiscoverReward_EnemyCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DiscoverReward_EnemyCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: Quest failed: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
+  <DiscoverReward_EnemyCamp.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</DiscoverReward_EnemyCamp.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
 </LanguageData>

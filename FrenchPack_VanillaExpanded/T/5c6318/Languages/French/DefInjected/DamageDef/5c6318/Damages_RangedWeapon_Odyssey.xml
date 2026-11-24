@@ -6,9 +6,21 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionammunition) : à relire -->
   <VWE_Arrow_TraitIncendiary.label>flèche</VWE_Arrow_TraitIncendiary.label>
 
+  <!-- EN: {0} has been shot to death by an arrow. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Arrow_TraitIncendiary.deathMessage>{0} a été tu{PAWN_gender ? é : ée : é(e)} par une flèche.</VWE_Arrow_TraitIncendiary.deathMessage>
+
   <!-- EN: arrow -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionammunition) : à relire -->
   <VWE_Arrow_Painful.label>flèche</VWE_Arrow_Painful.label>
+
+  <!-- EN: {0} has been shot to death by an arrow. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
+  <VWE_Arrow_Painful.deathMessage>{0} a été tu{PAWN_gender ? é : ée : é(e)} par une flèche.</VWE_Arrow_Painful.deathMessage>
 
 </LanguageData>

@@ -13,6 +13,11 @@
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <VVE_Badger.properties.roles.2.label>passager</VVE_Badger.properties.roles.2.label>
 
+  <!-- EN: smokepop -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
+  <VVE_Badger.comps.CompReloadableWithVerbs.chargeNoun>fumigène</VVE_Badger.comps.CompReloadableWithVerbs.chargeNoun>
+
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VVE_Badger.comps.CompReloadableWithVerbs.cooldownGerund>en recharge</VVE_Badger.comps.CompReloadableWithVerbs.cooldownGerund>

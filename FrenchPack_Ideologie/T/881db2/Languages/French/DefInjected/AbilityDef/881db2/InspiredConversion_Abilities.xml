@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {INITIATOR_labelShort} has converted {RECIPIENT_labelShort} to {IDEO}. -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Conserver tels quels : {INITIATOR_labelShort} {RECIPIENT_labelShort} {IDEO} -->
+  <!-- Auto (officiel) : à relire -->
+  <ConvertAuto.comps.CompAbilityEffect_Convert.successMessage>{INITIATOR_labelShort} a converti {RECIPIENT_labelShort} en {IDEO}</ConvertAuto.comps.CompAbilityEffect_Convert.successMessage>
+
+</LanguageData>

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: dinosaur meat -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Spinobear.race.meatLabel>viande de dinosaure</GR_Spinobear.race.meatLabel>
+
   <!-- EN: left leg -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
@@ -21,10 +26,28 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <GR_Parasaurolope.tools.head.label>tête</GR_Parasaurolope.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Chickennathus.tools.left_claw.label>griffe gauche</GR_Chickennathus.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Chickennathus.tools.right_claw.label>griffe droite</GR_Chickennathus.tools.right_claw.label>
+
   <!-- EN: teeth -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <GR_Chickennathus.tools.teeth.label>dents</GR_Chickennathus.tools.teeth.label>
+
+  <!-- EN: tail -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Diplobeetle.tools.tail.label>queue</GR_Diplobeetle.tools.tail.label>
 
   <!-- EN: left leg -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -41,15 +64,45 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <GR_Triceraffalo.tools.head.label>tête</GR_Triceraffalo.tools.head.label>
 
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Raptortoise.tools.left_claw.label>griffe gauche</GR_Raptortoise.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Raptortoise.tools.right_claw.label>griffe droite</GR_Raptortoise.tools.right_claw.label>
+
   <!-- EN: teeth -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <GR_Raptortoise.tools.teeth.label>dents</GR_Raptortoise.tools.teeth.label>
 
+  <!-- EN: tail -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Stegothrumbo.tools.tail.label>queue</GR_Stegothrumbo.tools.tail.label>
+
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <GR_Stegothrumbo.tools.head.label>tête</GR_Stegothrumbo.tools.head.label>
+
+  <!-- EN: left claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Velociwolf.tools.left_claw.label>griffe gauche</GR_Velociwolf.tools.left_claw.label>
+
+  <!-- EN: right claw -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
+  <GR_Velociwolf.tools.right_claw.label>griffe droite</GR_Velociwolf.tools.right_claw.label>
 
   <!-- EN: teeth -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

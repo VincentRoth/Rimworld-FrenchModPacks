@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Open -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : imranfish.xmlextensions) : à relire -->
+  <RT_OpenGarageDoorLabel>Ouvrir</RT_OpenGarageDoorLabel>
+
   <!-- EN: Close -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->

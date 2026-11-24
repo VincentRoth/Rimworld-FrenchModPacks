@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: soaking wet -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <VTE_SoakingWetChildOfTheSea.stages.soaking_wet.label>trempé{PAWN_gender ? : e} jusqu'aux os</VTE_SoakingWetChildOfTheSea.stages.soaking_wet.label>
+
   <!-- EN: darkness -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
