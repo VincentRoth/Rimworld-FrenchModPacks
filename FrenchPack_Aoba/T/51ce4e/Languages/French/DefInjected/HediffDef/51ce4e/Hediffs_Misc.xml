@@ -4,7 +4,6 @@
   <!-- EN: camouflage -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <FFF_Camouflage.label>camouflage</FFF_Camouflage.label>
 
   <!-- EN: This mech is invisible. -->
@@ -19,7 +18,6 @@
   <!-- EN: camouflage -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <FFF_Camouflage.labelNoun>camouflage</FFF_Camouflage.labelNoun>
 
 </LanguageData>

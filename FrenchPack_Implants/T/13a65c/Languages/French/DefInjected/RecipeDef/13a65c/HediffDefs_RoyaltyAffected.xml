@@ -7,10 +7,10 @@
   <CreatePowerArm.label>assembler un bras motorisé</CreatePowerArm.label>
   <!-- EN: Upgrade power claw into power arm. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <CreatePowerArm.description>Améliore une griffe motorisée en bras motorisé.</CreatePowerArm.description>
+  <CreatePowerArm.description>Améliore une griffe énergétique en bras motorisé.</CreatePowerArm.description>
   <!-- EN: Upgrading power claw. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <CreatePowerArm.jobString>Améliore la griffe motorisée.</CreatePowerArm.jobString>
+  <CreatePowerArm.jobString>Améliore la griffe énergétique.</CreatePowerArm.jobString>
   <!-- EN: install power arm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->

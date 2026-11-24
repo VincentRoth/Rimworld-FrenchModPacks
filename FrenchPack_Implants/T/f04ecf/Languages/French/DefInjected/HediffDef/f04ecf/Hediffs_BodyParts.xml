@@ -50,16 +50,16 @@
   <!-- EN: archotech spine -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <LTS_ArchotechSpine.label>colonne archotech</LTS_ArchotechSpine.label>
+  <LTS_ArchotechSpine.label>colonne vertébrale archotech</LTS_ArchotechSpine.label>
 
   <!-- EN: an archotech spine -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <LTS_ArchotechSpine.labelNoun>une colonne archotech</LTS_ArchotechSpine.labelNoun>
+  <LTS_ArchotechSpine.labelNoun>une colonne vertébrale archotech</LTS_ArchotechSpine.labelNoun>
 
   <!-- EN: An installed archotech spine. It looks and feels like natural bone, but can bear the weight of most cars, and it's harder to damage than plasteel. Its internal workings are a mystery to human minds. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LTS_ArchotechSpine.description>Une colonne archotech installée. Elle ressemble à de l'os naturel et en a le toucher, mais peut supporter le poids de la plupart des voitures et est plus difficile à endommager que le plastacier. Son fonctionnement interne reste un mystère pour les esprits humains.</LTS_ArchotechSpine.description>
+  <LTS_ArchotechSpine.description>Une colonne vertébrale archotech installée. Elle ressemble à de l'os naturel et en a le toucher, mais peut supporter le poids de la plupart des voitures et est plus difficile à endommager que le plastacier. Son fonctionnement interne reste un mystère pour les esprits humains.</LTS_ArchotechSpine.description>
 
   <!-- EN: archotech nose -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
@@ -143,7 +143,7 @@
 
   <!-- EN: An installed bionic nose. With its biogel nerve-link, ultradense chemical receptors and lattice-dust healing system, it is better than a biological nose in almost every way. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LTS_BionicNose.description>Un nez bionique installé. Avec sa liaison nerveuse en biogel, ses récepteurs chimiques ultradenses et son système de guérison à poussière de réseau, il est meilleur qu'un nez biologique de presque toutes les façons.</LTS_BionicNose.description>
+  <LTS_BionicNose.description>Un nez bionique installé. Avec sa liaison nerveuse en biogel, ses récepteurs chimiques ultradenses et son système d'autoréparation, il est meilleur qu'un nez biologique dans presque tous les domaines.</LTS_BionicNose.description>
 
   <!-- EN: bionic kidney -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
@@ -157,7 +157,7 @@
 
   <!-- EN: An installed bionic kidney. With its self-cleaning filters, synthetic glands and lattice-dust healing system, it is better than a biological kidney in almost every way. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LTS_BionicKidney.description>Un rein bionique installé. Avec ses filtres autonettoyants, ses glandes synthétiques et son système de guérison à poussière de réseau, il est meilleur qu'un rein biologique de presque toutes les façons.</LTS_BionicKidney.description>
+  <LTS_BionicKidney.description>Un rein bionique installé. Avec ses filtres autonettoyants, ses glandes synthétiques et son système d'autoréparation, il est meilleur qu'un rein biologique dans presque tous les domaines.</LTS_BionicKidney.description>
 
   <!-- EN: bionic lung -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
@@ -171,7 +171,7 @@
 
   <!-- EN: An installed bionic lung. It has synthetic muscle fibers for a realistic breathing, plus fractal diffusion chambers for higher oxygen absorbtion. It is better than a biological lung in almost every way. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LTS_BionicLung.description>Un poumon bionique installé. Il possède des fibres musculaires synthétiques pour une respiration réaliste, ainsi que des chambres de diffusion fractales pour une meilleure absorption de l'oxygène. Il est meilleur qu'un poumon biologique de presque toutes les façons.</LTS_BionicLung.description>
+  <LTS_BionicLung.description>Un poumon bionique installé. Il possède des fibres musculaires synthétiques pour une respiration réaliste, ainsi que des chambres de diffusion fractales pour une meilleure absorption de l'oxygène. Il est meilleur qu'un poumon biologique dans presque tous les domaines.</LTS_BionicLung.description>
 
   <!-- EN: bionic liver -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
@@ -185,6 +185,6 @@
 
   <!-- EN: An installed bionic liver. With its self-cleaning filters and lattice-dust healing system capable of repairing chemical damage, it is better than a biological liver in almost every way. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LTS_BionicLiver.description>Un foie bionique installé. Avec ses filtres autonettoyants et son système de guérison à poussière de réseau capable de réparer les dégâts chimiques, il est meilleur qu'un foie biologique de presque toutes les façons.</LTS_BionicLiver.description>
+  <LTS_BionicLiver.description>Un foie bionique installé. Avec ses filtres autonettoyants et son système d'autoréparation capable de réparer les dégâts chimiques, il est meilleur qu'un foie biologique dans presque tous les domaines.</LTS_BionicLiver.description>
 
 </LanguageData>

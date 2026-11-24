@@ -23,7 +23,6 @@
   <!-- EN: Bolt Cannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SniperCannon.verbs.Verb_Shoot.label>canon à verrou</DMS_SniperCannon.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -48,7 +47,6 @@
   <!-- EN: Mech HMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_HeavyMachineGun.verbs.Verb_Shoot.label>mitrailleuse lourde de mécha</DMS_HeavyMachineGun.verbs.Verb_Shoot.label>
 
   <!-- EN: heavy machine gun bullet -->
@@ -78,7 +76,6 @@
   <!-- EN: Mech Autocannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Autocannon.verbs.Verb_Shoot.label>canon automatique de mécha</DMS_Autocannon.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -103,7 +100,6 @@
   <!-- EN: Recoilless Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Recoilless.verbs.Verb_Shoot.label>canon sans recul</DMS_Gun_Recoilless.verbs.Verb_Shoot.label>
 
   <!-- EN: Shape-charged Grenade -->
@@ -133,7 +129,6 @@
   <!-- EN: MK44 BushMasterII AutoCannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~39 car. (EN: 28) max=39 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>canon automatique MK44 BushMaster II</DMS_Gun_MK44_Autocannon.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -158,7 +153,6 @@
   <!-- EN: 2A38M -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_2A38M.verbs.Verb_Shoot.label>2A38M</DMS_Gun_2A38M.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -183,7 +177,6 @@
   <!-- EN: Mech Anti-Tank Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>fusil antichar de mécha</DMS_Gun_DragoonRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: Armor Piercing Shell -->
@@ -213,7 +206,6 @@
   <!-- EN: Mech Heavy Grenade Launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>lance-grenades lourd de mécha</DMS_Gun_DragoonGrenade.verbs.Verb_Shoot.label>
 
   <!-- EN: heavy grenade round -->
@@ -243,223 +235,141 @@
   <!-- EN: MPQFS-85M "Dawnblade" -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_DawnbladeM.verbs.Verb_Shoot.label>MPQFS-85M « Dawnblade »</DMS_Gun_DawnbladeM.verbs.Verb_Shoot.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_SniperCannon.tools.barrel-0.label>canon</DMS_SniperCannon.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_SniperCannon.tools.muzzle-0.label>bouche</DMS_SniperCannon.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SniperCannon.tools.barrel-1.label>canon</DMS_SniperCannon.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_SniperCannon.tools.muzzle-1.label>bouche</DMS_SniperCannon.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_HeavyMachineGun.tools.barrel-0.label>canon</DMS_HeavyMachineGun.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_HeavyMachineGun.tools.muzzle-0.label>bouche</DMS_HeavyMachineGun.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_HeavyMachineGun.tools.barrel-1.label>canon</DMS_HeavyMachineGun.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_HeavyMachineGun.tools.muzzle-1.label>bouche</DMS_HeavyMachineGun.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Autocannon.tools.barrel-0.label>canon</DMS_Autocannon.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Autocannon.tools.muzzle-0.label>bouche</DMS_Autocannon.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Autocannon.tools.barrel-1.label>canon</DMS_Autocannon.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Autocannon.tools.muzzle-1.label>bouche</DMS_Autocannon.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_Recoilless.tools.barrel-0.label>canon</DMS_Gun_Recoilless.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_Recoilless.tools.muzzle-0.label>bouche</DMS_Gun_Recoilless.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Recoilless.tools.barrel-1.label>canon</DMS_Gun_Recoilless.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_Recoilless.tools.muzzle-1.label>bouche</DMS_Gun_Recoilless.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_MK44_Autocannon.tools.barrel-0.label>canon</DMS_Gun_MK44_Autocannon.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_MK44_Autocannon.tools.muzzle-0.label>bouche</DMS_Gun_MK44_Autocannon.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_MK44_Autocannon.tools.barrel-1.label>canon</DMS_Gun_MK44_Autocannon.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_MK44_Autocannon.tools.muzzle-1.label>bouche</DMS_Gun_MK44_Autocannon.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_2A38M.tools.barrel-0.label>canon</DMS_Gun_2A38M.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_2A38M.tools.muzzle-0.label>bouche</DMS_Gun_2A38M.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_2A38M.tools.barrel-1.label>canon</DMS_Gun_2A38M.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_2A38M.tools.muzzle-1.label>bouche</DMS_Gun_2A38M.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_DragoonRifle.tools.barrel-0.label>canon</DMS_Gun_DragoonRifle.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_DragoonRifle.tools.muzzle-0.label>bouche</DMS_Gun_DragoonRifle.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_DragoonRifle.tools.barrel-1.label>canon</DMS_Gun_DragoonRifle.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_DragoonRifle.tools.muzzle-1.label>bouche</DMS_Gun_DragoonRifle.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_DragoonGrenade.tools.barrel-0.label>canon</DMS_Gun_DragoonGrenade.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_DragoonGrenade.tools.muzzle-0.label>bouche</DMS_Gun_DragoonGrenade.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_DragoonGrenade.tools.barrel-1.label>canon</DMS_Gun_DragoonGrenade.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_DragoonGrenade.tools.muzzle-1.label>bouche</DMS_Gun_DragoonGrenade.tools.muzzle-1.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_DawnbladeM.tools.barrel-0.label>canon</DMS_Gun_DawnbladeM.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_DawnbladeM.tools.muzzle-0.label>bouche</DMS_Gun_DawnbladeM.tools.muzzle-0.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_DawnbladeM.tools.barrel-1.label>canon</DMS_Gun_DawnbladeM.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Gun_DawnbladeM.tools.muzzle-1.label>bouche</DMS_Gun_DawnbladeM.tools.muzzle-1.label>
 
   <!-- EN: mech autocannon -->
@@ -470,13 +380,11 @@
   <!-- EN: 2A38M -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_2A38M.verbs.Verb_ShootCE.label>2A38M</DMS_Gun_2A38M.verbs.Verb_ShootCE.label>
 
   <!-- EN: MPQFS-85M "Dawnblade" -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_DawnbladeM.verbs.Verb_ShootCE.label>MPQFS-85M « Dawnblade »</DMS_Gun_DawnbladeM.verbs.Verb_ShootCE.label>
 
   <!-- EN: mech heavy grenade launcher -->
@@ -503,5 +411,23 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <DMS_SniperCannon.verbs.Verb_ShootCE.label>canon de précision</DMS_SniperCannon.verbs.Verb_ShootCE.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_SniperCannon.tools.barrel-0.label>canon</DMS_SniperCannon.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_HeavyMachineGun.tools.barrel-0.label>canon</DMS_HeavyMachineGun.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Autocannon.tools.barrel-0.label>canon</DMS_Autocannon.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_Recoilless.tools.barrel-0.label>canon</DMS_Gun_Recoilless.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_MK44_Autocannon.tools.barrel-0.label>canon</DMS_Gun_MK44_Autocannon.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_2A38M.tools.barrel-0.label>canon</DMS_Gun_2A38M.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_DragoonRifle.tools.barrel-0.label>canon</DMS_Gun_DragoonRifle.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_DragoonGrenade.tools.barrel-0.label>canon</DMS_Gun_DragoonGrenade.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_DawnbladeM.tools.barrel-0.label>canon</DMS_Gun_DawnbladeM.tools.barrel-0.label> EN: barrel -->
 
 </LanguageData>

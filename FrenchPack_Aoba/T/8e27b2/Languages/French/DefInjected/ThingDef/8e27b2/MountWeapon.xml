@@ -18,7 +18,6 @@
   <!-- EN: ECM system -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Krepost_ECMSystem.label>système ECM</DMS_Krepost_ECMSystem.label>
 
   <!-- EN: A mounted energy weapon that disables electronic equipment through directional electromagnetic interference. When working, it will generate high temperature on the target, so it can also kill the enemy by igniting it. -->
@@ -28,7 +27,6 @@
   <!-- EN: ECM system -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Krepost_ECMSystem.verbs.Verb_Shoot.label>système ECM</DMS_Krepost_ECMSystem.verbs.Verb_Shoot.label>
 
 </LanguageData>

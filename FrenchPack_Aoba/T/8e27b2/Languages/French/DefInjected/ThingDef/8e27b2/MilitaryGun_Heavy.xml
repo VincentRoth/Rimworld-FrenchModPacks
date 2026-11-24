@@ -23,7 +23,6 @@
   <!-- EN: Kord Machinegun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_KordMachineGun.verbs.Verb_Shoot.label>mitrailleuse Kord</DMS_KordMachineGun.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -48,7 +47,6 @@
   <!-- EN: Vladimirov HMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_VladimirovMachineGun.verbs.Verb_Shoot.label>mitrailleuse lourde Vladimirov</DMS_VladimirovMachineGun.verbs.Verb_Shoot.label>
 
   <!-- EN: vladimirov HMG bullet -->
@@ -78,7 +76,6 @@
   <!-- EN: Aerial autocannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_AerialAutocannon.verbs.Verb_Shoot.label>canon automatique aérien</DMS_AerialAutocannon.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -103,7 +100,6 @@
   <!-- EN: Gsh30-6 "Flogger" -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gsh30Gatlinggun.verbs.Verb_ArcSprayProjectile.label>Gsh30-6 « Flogger »</DMS_Gsh30Gatlinggun.verbs.Verb_ArcSprayProjectile.label>
 
   <!-- EN: stock -->
@@ -123,12 +119,11 @@
 
   <!-- EN: A semi-automatic anti-tank cannon carried by ultra-heavy automatrons, known for its simple and reliable structure. It is widely used on various armored platforms to engage heavily armed and armored targets such as tanks and heavy mechs. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMS_Gun_JusticeGavel.description>Un canon antichar semi-automatique porté par des automatrons ultra-lourds, réputé pour sa structure simple et fiable. Il est largement utilisé sur diverses plateformes blindées pour engager des cibles lourdement armées et blindées comme des chars et des méchas lourds.</DMS_Gun_JusticeGavel.description>
+  <DMS_Gun_JusticeGavel.description>Un canon antichar semi-automatique porté par des automatroïdes ultra-lourds, réputé pour sa structure simple et fiable. Il est largement utilisé sur diverses plateformes blindées pour engager des cibles lourdement armées et blindées comme des chars et des méchas lourds.</DMS_Gun_JusticeGavel.description>
 
   <!-- EN: 2A46M "Justice Gavel" -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_JusticeGavel.verbs.Verb_Shoot.label>2A46M « Marteau de justice »</DMS_Gun_JusticeGavel.verbs.Verb_Shoot.label>
 
   <!-- EN: armor piercing sabot -->
@@ -139,7 +134,16 @@
   <!-- EN: Gsh30-6 "Flogger" -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gsh30Gatlinggun.verbs.Verb_ShootCE.label>Gsh30-6 « Flogger »</DMS_Gsh30Gatlinggun.verbs.Verb_ShootCE.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_KordMachineGun.tools.barrel-0.label>canon</DMS_KordMachineGun.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_VladimirovMachineGun.tools.barrel-0.label>canon</DMS_VladimirovMachineGun.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_AerialAutocannon.tools.barrel-0.label>canon</DMS_AerialAutocannon.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gsh30Gatlinggun.tools.barrel-0.label>canon</DMS_Gsh30Gatlinggun.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Gun_JusticeGavel.tools.barrel-0.label>canon</DMS_Gun_JusticeGavel.tools.barrel-0.label> EN: barrel -->
 
 </LanguageData>

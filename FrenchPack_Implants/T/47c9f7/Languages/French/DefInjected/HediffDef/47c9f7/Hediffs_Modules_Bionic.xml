@@ -33,18 +33,18 @@
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <!-- FR du jeu de base : griffe énergétique -->
-  <PowerClaw.label>module de griffe motorisée</PowerClaw.label>
+  <PowerClaw.label>module de griffe énergétique</PowerClaw.label>
 
   <!-- EN: a power claw -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <!-- FR du jeu de base : une griffe énergétique -->
-  <PowerClaw.labelNoun>une griffe motorisée</PowerClaw.labelNoun>
+  <PowerClaw.labelNoun>une griffe énergétique</PowerClaw.labelNoun>
 
   <!-- EN: An installed power claw module. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
   <!-- FR du jeu de base : Une griffe énergétique installée. -->
-  <PowerClaw.description>Un module de griffe motorisée installé.</PowerClaw.description>
+  <PowerClaw.description>Un module de griffe énergétique installé.</PowerClaw.description>
 
   <!-- EN: advanced processing module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->

@@ -4,7 +4,7 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.8.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.8.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.8.node.nodes.0.label.slateRef) : à relire -->
+  <AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AGI_OpportunitySite_AbandonedBiotechLab_Giver.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

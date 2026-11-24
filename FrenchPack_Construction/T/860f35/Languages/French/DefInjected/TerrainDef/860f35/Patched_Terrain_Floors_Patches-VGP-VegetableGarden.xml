@@ -8,7 +8,6 @@
   <!-- EN: H bamboo plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooPlankH.label>plancher à planches en bambou (H)</KS_WoodVGPBambooPlankH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -18,7 +17,6 @@
   <!-- EN: H bamboo plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinPlankH.label>plancher à planches en bambou (H, fin)</KS_WoodVGPBambooThinPlankH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -28,7 +26,6 @@
   <!-- EN: H bamboo plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooPlankMixedH.label>plancher à planches en bambou (H, panaché)</KS_WoodVGPBambooPlankMixedH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -38,7 +35,6 @@
   <!-- EN: H bamboo plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinPlankMixedH.label>plancher à planches en bambou (H, fin, panaché)</KS_WoodVGPBambooThinPlankMixedH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -48,7 +44,6 @@
   <!-- EN: H bamboo strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooStripH.label>plancher à lames en bambou (H)</KS_WoodVGPBambooStripH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -58,7 +53,6 @@
   <!-- EN: H bamboo strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinStripH.label>plancher à lames en bambou (H, fin)</KS_WoodVGPBambooThinStripH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -68,7 +62,6 @@
   <!-- EN: H bamboo strip floor thin rough -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin rough », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinplankRoughH.label>plancher à lames en bambou (H, fin, abîmé)</KS_WoodVGPBambooThinplankRoughH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -78,7 +71,6 @@
   <!-- EN: H bamboo strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooStripMixedH.label>plancher à lames en bambou (H, panaché)</KS_WoodVGPBambooStripMixedH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -88,7 +80,6 @@
   <!-- EN: H bamboo strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinStripMixedH.label>plancher à lames en bambou (H, fin, panaché)</KS_WoodVGPBambooThinStripMixedH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -98,7 +89,6 @@
   <!-- EN: H bamboo brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooBrickBondH.label>plancher à joints décalés en bambou (H)</KS_WoodVGPBambooBrickBondH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -108,7 +98,6 @@
   <!-- EN: H bamboo brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinBrickBondH.label>plancher à joints décalés en bambou (H, fin)</KS_WoodVGPBambooThinBrickBondH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -118,7 +107,6 @@
   <!-- EN: H bamboo brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooBrickBondMixedH.label>plancher à joints décalés en bambou (H, panaché)</KS_WoodVGPBambooBrickBondMixedH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -128,7 +116,6 @@
   <!-- EN: H bamboo brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinBrickBondMixedH.label>plancher à joints décalés en bambou (H, fin, panaché)</KS_WoodVGPBambooThinBrickBondMixedH.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -138,7 +125,6 @@
   <!-- EN: V bamboo plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooPlankV.label>plancher à planches en bambou (V)</KS_WoodVGPBambooPlankV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -148,7 +134,6 @@
   <!-- EN: V bamboo plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinPlankV.label>plancher à planches en bambou (V, fin)</KS_WoodVGPBambooThinPlankV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -158,7 +143,6 @@
   <!-- EN: V bamboo plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooPlankMixedV.label>plancher à planches en bambou (V, panaché)</KS_WoodVGPBambooPlankMixedV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -168,7 +152,6 @@
   <!-- EN: V bamboo plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinPlankMixedV.label>plancher à planches en bambou (V, fin, panaché)</KS_WoodVGPBambooThinPlankMixedV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -178,7 +161,6 @@
   <!-- EN: V bamboo strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooStripV.label>plancher à lames en bambou (V)</KS_WoodVGPBambooStripV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -188,7 +170,6 @@
   <!-- EN: V bamboo strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinStripV.label>plancher à lames en bambou (V, fin)</KS_WoodVGPBambooThinStripV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -198,7 +179,6 @@
   <!-- EN: V bamboo strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooStripMixedV.label>plancher à lames en bambou (V, panaché)</KS_WoodVGPBambooStripMixedV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -208,7 +188,6 @@
   <!-- EN: V bamboo strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinStripMixedV.label>plancher à lames en bambou (V, fin, panaché)</KS_WoodVGPBambooThinStripMixedV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -218,7 +197,6 @@
   <!-- EN: V bamboo brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooBrickBondV.label>plancher à joints décalés en bambou (V)</KS_WoodVGPBambooBrickBondV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -228,7 +206,6 @@
   <!-- EN: V bamboo brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinBrickBondV.label>plancher à joints décalés en bambou (V, fin)</KS_WoodVGPBambooThinBrickBondV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -238,7 +215,6 @@
   <!-- EN: V bamboo brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooBrickBondMixedV.label>plancher à joints décalés en bambou (V, panaché)</KS_WoodVGPBambooBrickBondMixedV.label>
 
   <!-- EN: Bamboo flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -248,7 +224,6 @@
   <!-- EN: V bamboo brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed thin », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooThinBrickBondMixedV.label>plancher à joints décalés en bambou (V, fin, panaché)</KS_WoodVGPBambooThinBrickBondMixedV.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -258,7 +233,6 @@
   <!-- EN: Bamboo chevron parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooChevron.label>parquet à chevrons en bambou</KS_WoodVGPBambooChevron.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -268,7 +242,6 @@
   <!-- EN: Bamboo chevron parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooChevronMixed.label>parquet à chevrons en bambou (panaché)</KS_WoodVGPBambooChevronMixed.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -278,7 +251,6 @@
   <!-- EN: Bamboo herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooHerringbone.label>parquet à bâtons rompus en bambou</KS_WoodVGPBambooHerringbone.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -288,7 +260,6 @@
   <!-- EN: Bamboo herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooHerringboneMixed.label>parquet à bâtons rompus en bambou (panaché)</KS_WoodVGPBambooHerringboneMixed.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -298,7 +269,6 @@
   <!-- EN: Bamboo double herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « {M} double Herringbone Parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooHerringboneDouble.label>parquet à doubles bâtons rompus en bambou</KS_WoodVGPBambooHerringboneDouble.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -308,7 +278,6 @@
   <!-- EN: Bamboo double herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet mixed », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooHerringboneDoubleMixed.label>parquet à doubles bâtons rompus en bambou (panaché)</KS_WoodVGPBambooHerringboneDoubleMixed.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -318,7 +287,6 @@
   <!-- EN: Bamboo basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooBasketWeave.label>parquet à vannerie en bambou</KS_WoodVGPBambooBasketWeave.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -328,7 +296,6 @@
   <!-- EN: Bamboo double basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « {M} double basket weave parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooBasketWeaveDouble.label>parquet à double vannerie en bambou</KS_WoodVGPBambooBasketWeaveDouble.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -338,7 +305,6 @@
   <!-- EN: Bamboo chateau parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} chateau parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooChateau.label>parquet château en bambou</KS_WoodVGPBambooChateau.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -348,7 +314,6 @@
   <!-- EN: Bamboo chocolat parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} chocolat parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooChocolateBar.label>parquet chocolat en bambou</KS_WoodVGPBambooChocolateBar.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -358,7 +323,6 @@
   <!-- EN: Bamboo crosshatch parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooCrosshatch.label>parquet croisé en bambou</KS_WoodVGPBambooCrosshatch.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -368,7 +332,6 @@
   <!-- EN: Bamboo diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} diamond parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooDiamond.label>parquet à losange en bambou</KS_WoodVGPBambooDiamond.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -378,7 +341,6 @@
   <!-- EN: Bamboo interlocked diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « {M} interlocked diamond parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooInterlockedDiamond.label>parquet à losanges entrelacés en bambou</KS_WoodVGPBambooInterlockedDiamond.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -388,7 +350,6 @@
   <!-- EN: Bamboo evora parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} evora parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooEvora.label>parquet Évora en bambou</KS_WoodVGPBambooEvora.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -398,7 +359,6 @@
   <!-- EN: Bamboo monticello parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} monticello parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooMonticello.label>parquet Monticello en bambou</KS_WoodVGPBambooMonticello.label>
 
   <!-- EN: Bamboo parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -408,7 +368,6 @@
   <!-- EN: Bamboo versailles parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} versailles parquet », matériau « bamboo ») : à relire -->
   <KS_WoodVGPBambooVersailles.label>parquet Versailles en bambou</KS_WoodVGPBambooVersailles.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -418,7 +377,6 @@
   <!-- EN: H ironwod plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodPlankH.label>plancher à planches en bois de fer (H)</KS_WoodVGPIronwoodPlankH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -428,7 +386,6 @@
   <!-- EN: H ironwod plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinPlankH.label>plancher à planches en bois de fer (H, fin)</KS_WoodVGPIronwoodThinPlankH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -438,7 +395,6 @@
   <!-- EN: H ironwod plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodPlankMixedH.label>plancher à planches en bois de fer (H, panaché)</KS_WoodVGPIronwoodPlankMixedH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -448,7 +404,6 @@
   <!-- EN: H ironwod plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinPlankMixedH.label>plancher à planches en bois de fer (H, fin, panaché)</KS_WoodVGPIronwoodThinPlankMixedH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -458,7 +413,6 @@
   <!-- EN: H ironwod strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodStripH.label>plancher à lames en bois de fer (H)</KS_WoodVGPIronwoodStripH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -468,7 +422,6 @@
   <!-- EN: H ironwod strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinStripH.label>plancher à lames en bois de fer (H, fin)</KS_WoodVGPIronwoodThinStripH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -478,7 +431,6 @@
   <!-- EN: H ironwod strip floor thin rough -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin rough », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinplankRoughH.label>plancher à lames en bois de fer (H, fin, abîmé)</KS_WoodVGPIronwoodThinplankRoughH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -488,7 +440,6 @@
   <!-- EN: H ironwod strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodStripMixedH.label>plancher à lames en bois de fer (H, panaché)</KS_WoodVGPIronwoodStripMixedH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -498,7 +449,6 @@
   <!-- EN: H ironwod strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinStripMixedH.label>plancher à lames en bois de fer (H, fin, panaché)</KS_WoodVGPIronwoodThinStripMixedH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -508,7 +458,6 @@
   <!-- EN: H ironwod brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodBrickBondH.label>plancher à joints décalés en bois de fer (H)</KS_WoodVGPIronwoodBrickBondH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -518,7 +467,6 @@
   <!-- EN: H ironwod brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinBrickBondH.label>plancher à joints décalés en bois de fer (H, fin)</KS_WoodVGPIronwoodThinBrickBondH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -528,7 +476,6 @@
   <!-- EN: H ironwod brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodBrickBondMixedH.label>plancher à joints décalés en bois de fer (H, panaché)</KS_WoodVGPIronwoodBrickBondMixedH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -538,7 +485,6 @@
   <!-- EN: H ironwod brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinBrickBondMixedH.label>plancher à joints décalés en bois de fer (H, fin, panaché)</KS_WoodVGPIronwoodThinBrickBondMixedH.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -548,7 +494,6 @@
   <!-- EN: V ironwod plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodPlankV.label>plancher à planches en bois de fer (V)</KS_WoodVGPIronwoodPlankV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -558,7 +503,6 @@
   <!-- EN: V ironwod plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinPlankV.label>plancher à planches en bois de fer (V, fin)</KS_WoodVGPIronwoodThinPlankV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -568,7 +512,6 @@
   <!-- EN: V ironwod plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodPlankMixedV.label>plancher à planches en bois de fer (V, panaché)</KS_WoodVGPIronwoodPlankMixedV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -578,7 +521,6 @@
   <!-- EN: V ironwod plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinPlankMixedV.label>plancher à planches en bois de fer (V, fin, panaché)</KS_WoodVGPIronwoodThinPlankMixedV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -588,7 +530,6 @@
   <!-- EN: V ironwod strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodStripV.label>plancher à lames en bois de fer (V)</KS_WoodVGPIronwoodStripV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -598,7 +539,6 @@
   <!-- EN: V ironwod strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinStripV.label>plancher à lames en bois de fer (V, fin)</KS_WoodVGPIronwoodThinStripV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -608,7 +548,6 @@
   <!-- EN: V ironwod strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodStripMixedV.label>plancher à lames en bois de fer (V, panaché)</KS_WoodVGPIronwoodStripMixedV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -618,7 +557,6 @@
   <!-- EN: V ironwod strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinStripMixedV.label>plancher à lames en bois de fer (V, fin, panaché)</KS_WoodVGPIronwoodThinStripMixedV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -628,7 +566,6 @@
   <!-- EN: V ironwod brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodBrickBondV.label>plancher à joints décalés en bois de fer (V)</KS_WoodVGPIronwoodBrickBondV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -638,7 +575,6 @@
   <!-- EN: V ironwod brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinBrickBondV.label>plancher à joints décalés en bois de fer (V, fin)</KS_WoodVGPIronwoodThinBrickBondV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -648,7 +584,6 @@
   <!-- EN: V ironwod brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodBrickBondMixedV.label>plancher à joints décalés en bois de fer (V, panaché)</KS_WoodVGPIronwoodBrickBondMixedV.label>
 
   <!-- EN: Ironwood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -658,7 +593,6 @@
   <!-- EN: V ironwod brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed thin », matériau « ironwod ») : à relire -->
   <KS_WoodVGPIronwoodThinBrickBondMixedV.label>plancher à joints décalés en bois de fer (V, fin, panaché)</KS_WoodVGPIronwoodThinBrickBondMixedV.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -668,7 +602,6 @@
   <!-- EN: ironwood chevron parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodChevron.label>parquet à chevrons en bois de fer</KS_WoodVGPIronwoodChevron.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -678,7 +611,6 @@
   <!-- EN: ironwood chevron parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet mixed », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodChevronMixed.label>parquet à chevrons en bois de fer (panaché)</KS_WoodVGPIronwoodChevronMixed.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -688,7 +620,6 @@
   <!-- EN: ironwood herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodHerringbone.label>parquet à bâtons rompus en bois de fer</KS_WoodVGPIronwoodHerringbone.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -698,7 +629,6 @@
   <!-- EN: ironwood herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet mixed », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodHerringboneMixed.label>parquet à bâtons rompus en bois de fer (panaché)</KS_WoodVGPIronwoodHerringboneMixed.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -708,7 +638,6 @@
   <!-- EN: ironwood double herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodHerringboneDouble.label>parquet à doubles bâtons rompus en bois de fer</KS_WoodVGPIronwoodHerringboneDouble.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -718,7 +647,6 @@
   <!-- EN: ironwood double herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet mixed », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodHerringboneDoubleMixed.label>parquet à doubles bâtons rompus en bois de fer (panaché)</KS_WoodVGPIronwoodHerringboneDoubleMixed.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -728,7 +656,6 @@
   <!-- EN: ironwood basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodBasketWeave.label>parquet à vannerie en bois de fer</KS_WoodVGPIronwoodBasketWeave.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -738,7 +665,6 @@
   <!-- EN: ironwood double basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
-  <!-- Auto (libellé généré : motif « {M} double basket weave parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodBasketWeaveDouble.label>parquet à double vannerie en bois de fer</KS_WoodVGPIronwoodBasketWeaveDouble.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -748,7 +674,6 @@
   <!-- EN: ironwood chateau parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} chateau parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodChateau.label>parquet château en bois de fer</KS_WoodVGPIronwoodChateau.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -758,7 +683,6 @@
   <!-- EN: ironwood chocolat parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} chocolat parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodChocolateBar.label>parquet chocolat en bois de fer</KS_WoodVGPIronwoodChocolateBar.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -768,7 +692,6 @@
   <!-- EN: ironwood crosshatch parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodCrosshatch.label>parquet croisé en bois de fer</KS_WoodVGPIronwoodCrosshatch.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -787,7 +710,6 @@
   <!-- EN: ironwood interlocked diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
-  <!-- Auto (libellé généré : motif « {M} interlocked diamond parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodInterlockedDiamond.label>parquet à losanges entrelacés en bois de fer</KS_WoodVGPIronwoodInterlockedDiamond.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -797,7 +719,6 @@
   <!-- EN: ironwood evora parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} evora parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodEvora.label>parquet Évora en bois de fer</KS_WoodVGPIronwoodEvora.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -807,7 +728,6 @@
   <!-- EN: ironwood monticello parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} monticello parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodMonticello.label>parquet Monticello en bois de fer</KS_WoodVGPIronwoodMonticello.label>
 
   <!-- EN: Ironwood parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -817,7 +737,6 @@
   <!-- EN: ironwood versailles parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} versailles parquet », matériau « ironwood ») : à relire -->
   <KS_WoodVGPIronwoodVersailles.label>parquet Versailles en bois de fer</KS_WoodVGPIronwoodVersailles.label>
 
 </LanguageData>

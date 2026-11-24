@@ -94,12 +94,12 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_Graveyard.LetterLabelQuestExpired.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_Graveyard.LetterLabelQuestExpired.slateRef>
+  <DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: Intercepted communications indicate the facility has moved position or being claimed by others. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_Graveyard.LetterTextQuestExpired.slateRef>Des communications interceptées indiquent que l'installation s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_Graveyard.LetterTextQuestExpired.slateRef>
+  <DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que l'installation s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_Graveyard.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
   <!-- EN: 
     <li>questName(priority=1)->[asker_nameDef]'s [stash] of [treasure]</li>
@@ -146,11 +146,11 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_LogisticTerminal.LetterLabelQuestExpired.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_LogisticTerminal.LetterLabelQuestExpired.slateRef>
+  <DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: Intercepted communications indicate the station has moved position or being claimed by others. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <DMSAC_OpportunitySite_LogisticTerminal.LetterTextQuestExpired.slateRef>Des communications interceptées indiquent que la station s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_LogisticTerminal.LetterTextQuestExpired.slateRef>
+  <DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que la station s'est déplacée ou a été revendiquée par d'autres. La quête [resolvedQuestName] a expiré.</DMSAC_OpportunitySite_LogisticTerminal.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

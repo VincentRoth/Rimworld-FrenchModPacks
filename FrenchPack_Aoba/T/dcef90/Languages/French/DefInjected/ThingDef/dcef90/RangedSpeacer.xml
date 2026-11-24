@@ -4,7 +4,7 @@
   <!-- EN: caseless bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <Cinder_Bullet_FGS.label>balle sans étui</Cinder_Bullet_FGS.label>
+  <Cinder_Bullet_FGS.label>balle sans douille</Cinder_Bullet_FGS.label>
 
   <!-- EN: greatsword -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -29,7 +29,7 @@
 
   <!-- EN: A comprehensive weapon platform designed for combat in space environments. It utilizes specialized caseless ammunition and features a rudimentary targeting system within the weapon body, driven by amorphous polymer, which automatically aligns the weapon with targets. Tentacles near the muzzle can activate to transform the entire weapon into a large sword for use. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Cinder_FumeGreatsword.description>Une plateforme d'armement complète conçue pour le combat en milieu spatial. Elle utilise des munitions spéciales sans étui et possède un système de visée rudimentaire intégré au corps de l'arme, animé par du polymère amorphe, qui aligne automatiquement l'arme sur les cibles. Les tentacules près de la bouche du canon peuvent s'activer pour transformer toute l'arme en une grande épée.</Cinder_FumeGreatsword.description>
+  <Cinder_FumeGreatsword.description>Une plateforme d'armement complète conçue pour le combat en milieu spatial. Elle utilise des munitions spéciales sans douille et possède un système de visée rudimentaire intégré au corps de l'arme, animé par du polymère amorphe, qui aligne automatiquement l'arme sur les cibles. Les tentacules près de la bouche du canon peuvent s'activer pour transformer toute l'arme en une grande épée.</Cinder_FumeGreatsword.description>
 
   <!-- EN: tentacle blade -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

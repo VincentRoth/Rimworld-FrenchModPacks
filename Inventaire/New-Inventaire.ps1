@@ -308,7 +308,7 @@ foreach ($d in Get-ChildItem $outRoot -Directory -ErrorAction SilentlyContinue) 
         try { [xml]$xd = Get-Content $f.FullName -Raw -Encoding UTF8 } catch { continue }
         foreach ($e in @($xd.LanguageData.ChildNodes | Where-Object { $_.NodeType -eq 'Element' })) {
             $n++
-            if ($e.InnerText.Trim() -eq 'TODO' -or @($e.ChildNodes | Where-Object { $_.Name -eq 'li' -and $_.InnerText.Trim() -eq 'TODO' }).Count) { $todoN++ }
+            if ($e.InnerText.Trim() -eq 'TODO' -or ($e.Name -eq 'rep' -and $e.SelectSingleNode('trans').InnerText.Trim() -eq 'TODO') -or @($e.ChildNodes | Where-Object { $_.Name -eq 'li' -and $_.InnerText.Trim() -eq 'TODO' }).Count) { $todoN++ }
         }
     }
     $progress[$d.Name.ToLower()] = [pscustomobject]@{ total = $n; faites = $n - $todoN }

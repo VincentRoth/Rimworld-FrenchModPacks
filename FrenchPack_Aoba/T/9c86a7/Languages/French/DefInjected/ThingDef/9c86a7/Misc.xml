@@ -7,7 +7,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <DMS_Apparel_PackHound.comps.CompApparelReloadable.cooldownGerund>en recharge</DMS_Apparel_PackHound.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: hound drone pack -->
@@ -22,7 +21,6 @@
   <!-- EN: hound drone pack -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Apparel_PackHound.verbs.Verb_Deploy.label>sac de drones limiers</DMS_Apparel_PackHound.verbs.Verb_Deploy.label>
 
   <!-- EN: drone -->
@@ -31,7 +29,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <DMS_Apparel_PackVerling.comps.CompApparelReloadable.cooldownGerund>en recharge</DMS_Apparel_PackVerling.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: verlingbrid drone belt -->
@@ -46,12 +43,10 @@
   <!-- EN: verlingbrid drone belt -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Apparel_PackVerling.verbs.Verb_Deploy.label>ceinture de drones verlingbrid</DMS_Apparel_PackVerling.verbs.Verb_Deploy.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Apparel_PackScanner.comps.CompApparelVerbOwner_Charged.chargeNoun>charge</DMS_Apparel_PackScanner.comps.CompApparelVerbOwner_Charged.chargeNoun>
 
   <!-- EN: scanner pack -->

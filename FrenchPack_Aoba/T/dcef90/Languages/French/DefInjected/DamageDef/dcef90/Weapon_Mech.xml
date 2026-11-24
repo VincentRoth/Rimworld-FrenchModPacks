@@ -8,7 +8,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cinder_Bomb.deathMessage>{0} est mort dans une explosion.</Cinder_Bomb.deathMessage>
+  <Cinder_Bomb.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Cinder_Bomb.deathMessage>
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -17,7 +17,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cinder_BombB.deathMessage>{0} est mort dans une explosion.</Cinder_BombB.deathMessage>
+  <Cinder_BombB.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Cinder_BombB.deathMessage>
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -26,7 +26,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cinder_BombC.deathMessage>{0} est mort dans une explosion.</Cinder_BombC.deathMessage>
+  <Cinder_BombC.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Cinder_BombC.deathMessage>
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -35,7 +35,7 @@
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cinder_BombD.deathMessage>{0} est mort dans une explosion.</Cinder_BombD.deathMessage>
+  <Cinder_BombD.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} dans une explosion.</Cinder_BombD.deathMessage>
 
   <!-- EN: bullet -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -44,7 +44,7 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cider_ErosionBullet.deathMessage>{0} a été abattu.</Cider_ErosionBullet.deathMessage>
+  <Cider_ErosionBullet.deathMessage>{0} a été abatt{PAWN_gender ? u : ue : u(e)}.</Cider_ErosionBullet.deathMessage>
 
   <!-- EN: cut -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -53,7 +53,7 @@
   <!-- EN: {0} has been cut to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cider_Cut.deathMessage>{0} a été tailladé à mort.</Cider_Cut.deathMessage>
+  <Cider_Cut.deathMessage>{0} a été taillad{PAWN_gender ? é : ée : é(e)} à mort.</Cider_Cut.deathMessage>
 
   <!-- EN: cut -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -62,6 +62,6 @@
   <!-- EN: {0} has been cut to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cider_CutB.deathMessage>{0} a été tailladé à mort.</Cider_CutB.deathMessage>
+  <Cider_CutB.deathMessage>{0} a été taillad{PAWN_gender ? é : ée : é(e)} à mort.</Cider_CutB.deathMessage>
 
 </LanguageData>

@@ -316,15 +316,15 @@
   <!-- EN: remove death acidifier -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <LTS_RemoveDeathAcidifier.label>retirer un acidificateur de mort</LTS_RemoveDeathAcidifier.label>
+  <LTS_RemoveDeathAcidifier.label>retirer un dispositif dissolvant post-mortem</LTS_RemoveDeathAcidifier.label>
 
   <!-- EN: Remove death acidifier. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <LTS_RemoveDeathAcidifier.description>Retire un acidificateur de mort.</LTS_RemoveDeathAcidifier.description>
+  <LTS_RemoveDeathAcidifier.description>Retire un dispositif dissolvant post-mortem.</LTS_RemoveDeathAcidifier.description>
 
   <!-- EN: Removing death acidifier. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <LTS_RemoveDeathAcidifier.jobString>Retire l'acidificateur de mort.</LTS_RemoveDeathAcidifier.jobString>
+  <LTS_RemoveDeathAcidifier.jobString>Retire le dispositif dissolvant post-mortem.</LTS_RemoveDeathAcidifier.jobString>
 
   <!-- EN: install psychic levitator -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -485,28 +485,28 @@
   <!-- EN: install cryptosleep adaptor -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <InstallCryptoWakeImplant.label>installer un adaptateur de cryptosommeil</InstallCryptoWakeImplant.label>
+  <InstallCryptoWakeImplant.label>installer un adaptateur d'hypersommeil</InstallCryptoWakeImplant.label>
 
   <!-- EN: Install a cryptosleep adaptor. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallCryptoWakeImplant.description>Installe un adaptateur de cryptosommeil.</InstallCryptoWakeImplant.description>
+  <InstallCryptoWakeImplant.description>Installe un adaptateur d'hypersommeil.</InstallCryptoWakeImplant.description>
 
   <!-- EN: Installing cryptosleep adaptor. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallCryptoWakeImplant.jobString>Installe l'adaptateur de cryptosommeil.</InstallCryptoWakeImplant.jobString>
+  <InstallCryptoWakeImplant.jobString>Installe l'adaptateur d'hypersommeil.</InstallCryptoWakeImplant.jobString>
 
   <!-- EN: remove cryptosleep adaptor -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <RemoveCryptoWakeImplant.label>retirer un adaptateur de cryptosommeil</RemoveCryptoWakeImplant.label>
+  <RemoveCryptoWakeImplant.label>retirer un adaptateur d'hypersommeil</RemoveCryptoWakeImplant.label>
 
   <!-- EN: Remove cryptosleep adaptor. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <RemoveCryptoWakeImplant.description>Retire un adaptateur de cryptosommeil.</RemoveCryptoWakeImplant.description>
+  <RemoveCryptoWakeImplant.description>Retire un adaptateur d'hypersommeil.</RemoveCryptoWakeImplant.description>
 
   <!-- EN: Removing cryptosleep adaptor. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <RemoveCryptoWakeImplant.jobString>Retire l'adaptateur de cryptosommeil.</RemoveCryptoWakeImplant.jobString>
+  <RemoveCryptoWakeImplant.jobString>Retire l'adaptateur d'hypersommeil.</RemoveCryptoWakeImplant.jobString>
 
   <!-- EN: install skeletal bracing -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

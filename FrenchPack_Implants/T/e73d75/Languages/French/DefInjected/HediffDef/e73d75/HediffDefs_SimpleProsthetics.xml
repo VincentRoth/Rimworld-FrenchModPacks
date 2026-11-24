@@ -20,18 +20,18 @@
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <!-- FR du jeu de base : prothèse auditive -->
-  <CochlearImplant.label>implant cochléaire</CochlearImplant.label>
+  <CochlearImplant.label>prothèse auditive</CochlearImplant.label>
 
   <!-- EN: a cochlear implant -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
   <!-- FR du jeu de base : une prothèse auditive -->
-  <CochlearImplant.labelNoun>un implant cochléaire</CochlearImplant.labelNoun>
+  <CochlearImplant.labelNoun>une prothèse auditive</CochlearImplant.labelNoun>
 
   <!-- EN: An installed cochlear implant. An external microphone transmits a sound signal to electrodes wrapped around the inner ear's auditory sensing nerves. The electrodes stimulate the nerves according to the sound, creating a sensation of hearing. It's not as good as a natural ear, but it's a lot better than being deaf. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
   <!-- FR du jeu de base : Un implant auditif installé. -->
-  <CochlearImplant.description>Un implant cochléaire installé. Un microphone externe transmet un signal sonore à des électrodes enroulées autour des nerfs auditifs de l'oreille interne. Les électrodes stimulent les nerfs selon le son, créant une sensation d'audition. Ce n'est pas aussi bien qu'une oreille naturelle, mais c'est bien mieux que d'être sourd.</CochlearImplant.description>
+  <CochlearImplant.description>Une prothèse auditive installée. Un microphone externe transmet un signal sonore à des électrodes enroulées autour des nerfs auditifs de l'oreille interne. Les électrodes stimulent les nerfs selon le son, créant une sensation d'audition. Ce n'est pas aussi bien qu'une oreille naturelle, mais c'est bien mieux que d'être sourd.</CochlearImplant.description>
 
   <!-- EN: golden eye -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->

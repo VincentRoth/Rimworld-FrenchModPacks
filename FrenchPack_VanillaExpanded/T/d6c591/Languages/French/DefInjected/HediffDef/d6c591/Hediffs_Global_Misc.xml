@@ -27,11 +27,11 @@
   <!-- EN: deficiency -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <VREH_GeneticDrugNeed_Luci.stages.deficiency.label>manque</VREH_GeneticDrugNeed_Luci.stages.deficiency.label>
+  <VREH_GeneticDrugNeed_Luci.stages.deficiency.label>carence</VREH_GeneticDrugNeed_Luci.stages.deficiency.label>
 
   <!-- EN: deficiency coma -->
   <!-- Contexte: HediffDef : texte d'un stade de gravité (infobulle Santé / lettre) -->
-  <VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel>coma de manque</VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel>
+  <VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel>coma de carence</VREH_GeneticDrugNeed_Luci.stages.2.overrideLabel>
 
   <!-- EN: chemical dependency -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

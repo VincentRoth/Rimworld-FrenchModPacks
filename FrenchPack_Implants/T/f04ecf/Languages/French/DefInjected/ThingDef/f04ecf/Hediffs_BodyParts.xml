@@ -31,7 +31,7 @@
   <!-- EN: archotech spine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <LTS_ArchotechSpine.label>colonne archotech</LTS_ArchotechSpine.label>
+  <LTS_ArchotechSpine.label>colonne vertébrale archotech</LTS_ArchotechSpine.label>
 
   <!-- EN: An artificial spine built by an archotech. It looks and feels like natural bone, but can bear the weight of most cars, and it's harder to damage than plasteel. Its internal workings are a mystery to human minds. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -89,7 +89,7 @@
 
   <!-- EN: An advanced artificial nose. With its biogel nerve-link, ultradense chemical receptors and lattice-dust healing system, it is better than a biological nose in almost every way. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <LTS_BionicNose.description>Un nez artificiel avancé. Avec sa liaison nerveuse en biogel, ses récepteurs chimiques ultradenses et son système de guérison à poussière de réseau, il est meilleur qu'un nez biologique de presque toutes les façons.</LTS_BionicNose.description>
+  <LTS_BionicNose.description>Un nez artificiel avancé. Avec sa liaison nerveuse en biogel, ses récepteurs chimiques ultradenses et son système d'autoréparation, il est meilleur qu'un nez biologique dans presque tous les domaines.</LTS_BionicNose.description>
 
   <!-- EN: bionic kidney -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -98,7 +98,7 @@
 
   <!-- EN: An advanced artificial kidney. With its self-cleaning filters, synthetic glands and lattice-dust healing system, it is better than a biological kidney in almost every way. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <LTS_BionicKidney.description>Un rein artificiel avancé. Avec ses filtres autonettoyants, ses glandes synthétiques et son système de guérison à poussière de réseau, il est meilleur qu'un rein biologique de presque toutes les façons.</LTS_BionicKidney.description>
+  <LTS_BionicKidney.description>Un rein artificiel avancé. Avec ses filtres autonettoyants, ses glandes synthétiques et son système d'autoréparation, il est meilleur qu'un rein biologique dans presque tous les domaines.</LTS_BionicKidney.description>
 
   <!-- EN: bionic lung -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -107,7 +107,7 @@
 
   <!-- EN: An advanced artificial lung. It has synthetic muscle fibers for a realistic breathing, plus fractal diffusion chambers for higher oxygen absorbtion. It is better than a biological lung in almost every way. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <LTS_BionicLung.description>Un poumon artificiel avancé. Il possède des fibres musculaires synthétiques pour une respiration réaliste, ainsi que des chambres de diffusion fractales pour une meilleure absorption de l'oxygène. Il est meilleur qu'un poumon biologique de presque toutes les façons.</LTS_BionicLung.description>
+  <LTS_BionicLung.description>Un poumon artificiel avancé. Il possède des fibres musculaires synthétiques pour une respiration réaliste, ainsi que des chambres de diffusion fractales pour une meilleure absorption de l'oxygène. Il est meilleur qu'un poumon biologique dans presque tous les domaines.</LTS_BionicLung.description>
 
   <!-- EN: bionic liver -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -116,6 +116,6 @@
 
   <!-- EN: An advanced artificial liver. With its self-cleaning filters and lattice-dust healing system capable of repairing chemical damage, it is better than a biological liver in almost every way. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <LTS_BionicLiver.description>Un foie artificiel avancé. Avec ses filtres autonettoyants et son système de guérison à poussière de réseau capable de réparer les dégâts chimiques, il est meilleur qu'un foie biologique de presque toutes les façons.</LTS_BionicLiver.description>
+  <LTS_BionicLiver.description>Un foie artificiel avancé. Avec ses filtres autonettoyants et son système d'autoréparation capable de réparer les dégâts chimiques, il est meilleur qu'un foie biologique dans presque tous les domaines.</LTS_BionicLiver.description>
 
 </LanguageData>

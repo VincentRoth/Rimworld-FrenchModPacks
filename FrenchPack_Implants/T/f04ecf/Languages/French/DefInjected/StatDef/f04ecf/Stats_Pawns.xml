@@ -67,11 +67,11 @@
   <!-- EN: psyfocus on kill -->
   <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
   <!-- Limite: ~22 car. (EN: 16) max=22 -->
-  <PsyfocusPerKill.label>psyfocus par meurtre</PsyfocusPerKill.label>
+  <PsyfocusPerKill.label>concentration psychique par meurtre</PsyfocusPerKill.label>
 
   <!-- EN: How much psyfocus this person regains upon killing a humanoid. -->
   <!-- Contexte: StatDef : infobulle de la statistique (survol), longueur libre -->
-  <PsyfocusPerKill.description>La quantité de psyfocus que cette personne regagne en tuant un humanoïde.</PsyfocusPerKill.description>
+  <PsyfocusPerKill.description>La quantité de concentration psychique que cette personne regagne en tuant un humanoïde.</PsyfocusPerKill.description>
 
   <!-- EN: EMP resistance -->
   <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->

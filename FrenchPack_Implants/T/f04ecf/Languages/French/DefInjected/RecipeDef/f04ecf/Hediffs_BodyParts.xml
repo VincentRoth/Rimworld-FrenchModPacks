@@ -43,15 +43,15 @@
   <!-- EN: install archotech spine -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <LTS_InstallArchotechSpine.label>installer une colonne archotech</LTS_InstallArchotechSpine.label>
+  <LTS_InstallArchotechSpine.label>installer une colonne vertébrale archotech</LTS_InstallArchotechSpine.label>
 
   <!-- EN: Install an archotech spine. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <LTS_InstallArchotechSpine.description>Installe une colonne archotech.</LTS_InstallArchotechSpine.description>
+  <LTS_InstallArchotechSpine.description>Installe une colonne vertébrale archotech.</LTS_InstallArchotechSpine.description>
 
   <!-- EN: Installing archotech spine. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <LTS_InstallArchotechSpine.jobString>Installe la colonne archotech.</LTS_InstallArchotechSpine.jobString>
+  <LTS_InstallArchotechSpine.jobString>Installe la colonne vertébrale archotech.</LTS_InstallArchotechSpine.jobString>
 
   <!-- EN: install archotech nose -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

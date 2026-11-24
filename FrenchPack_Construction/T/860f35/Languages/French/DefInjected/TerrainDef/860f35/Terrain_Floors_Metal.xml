@@ -8,7 +8,6 @@
   <!-- EN: steel plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} plate », matériau « steel ») : à relire -->
   <KS_MetalIndustrialSteel.label>plaque en acier</KS_MetalIndustrialSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -18,7 +17,6 @@
   <!-- EN: plasteel plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} plate », matériau « plasteel ») : à relire -->
   <KS_MetalIndustrialPlasteel.label>plaque en plastacier</KS_MetalIndustrialPlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -28,7 +26,6 @@
   <!-- EN: silver plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <!-- Auto (libellé généré : motif « {M} plate », matériau « silver ») : à relire -->
   <KS_MetalIndustrialSilver.label>plaque en argent</KS_MetalIndustrialSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -38,7 +35,6 @@
   <!-- EN: gold plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <!-- Auto (libellé généré : motif « {M} plate », matériau « gold ») : à relire -->
   <KS_MetalIndustrialGold.label>plaque en or</KS_MetalIndustrialGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -48,7 +44,6 @@
   <!-- EN: steel polished plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} polished plate », matériau « steel ») : à relire -->
   <KS_MetalPolishedSteel.label>plaque polie en acier</KS_MetalPolishedSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -58,7 +53,6 @@
   <!-- EN: plasteel polished plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} polished plate », matériau « plasteel ») : à relire -->
   <KS_MetalPolishedPlasteel.label>plaque polie en plastacier</KS_MetalPolishedPlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -68,7 +62,6 @@
   <!-- EN: silver polished plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} polished plate », matériau « silver ») : à relire -->
   <KS_MetalPolishedSilver.label>plaque polie en argent</KS_MetalPolishedSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -78,7 +71,6 @@
   <!-- EN: gold polished plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} polished plate », matériau « gold ») : à relire -->
   <KS_MetalPolishedGold.label>plaque polie en or</KS_MetalPolishedGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -88,7 +80,6 @@
   <!-- EN: steel grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate », matériau « steel ») : à relire -->
   <KS_MetalGrateSteel.label>grille en acier</KS_MetalGrateSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -98,7 +89,6 @@
   <!-- EN: plasteel grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate », matériau « plasteel ») : à relire -->
   <KS_MetalGratePlasteel.label>grille en plastacier</KS_MetalGratePlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -108,7 +98,6 @@
   <!-- EN: silver grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate », matériau « silver ») : à relire -->
   <KS_MetalGrateSilver.label>grille en argent</KS_MetalGrateSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -118,7 +107,6 @@
   <!-- EN: gold grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate », matériau « gold ») : à relire -->
   <KS_MetalGrateGold.label>grille en or</KS_MetalGrateGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -128,7 +116,6 @@
   <!-- EN: steel grate plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate plate », matériau « steel ») : à relire -->
   <KS_MetalGratePlateSteel.label>plaque ajourée en acier</KS_MetalGratePlateSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -138,7 +125,6 @@
   <!-- EN: plasteel grate plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate plate », matériau « plasteel ») : à relire -->
   <KS_MetalGratePlatePlasteel.label>plaque ajourée en plastacier</KS_MetalGratePlatePlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -148,7 +134,6 @@
   <!-- EN: silver grate plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate plate », matériau « silver ») : à relire -->
   <KS_MetalGratePanelSilver.label>plaque ajourée en argent</KS_MetalGratePanelSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -158,7 +143,6 @@
   <!-- EN: gold grate plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate plate », matériau « gold ») : à relire -->
   <KS_MetalGratePlateGold.label>plaque ajourée en or</KS_MetalGratePlateGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -168,7 +152,6 @@
   <!-- EN: steel hexa grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexa grate », matériau « steel ») : à relire -->
   <KS_MetalHexaGrateSteel.label>grille hexagonale en acier</KS_MetalHexaGrateSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -178,7 +161,6 @@
   <!-- EN: plasteel hexa grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexa grate », matériau « plasteel ») : à relire -->
   <KS_MetalHexaGratePlasteel.label>grille hexagonale en plastacier</KS_MetalHexaGratePlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -188,7 +170,6 @@
   <!-- EN: silver hexa grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexa grate », matériau « silver ») : à relire -->
   <KS_MetalHexaGrateSilver.label>grille hexagonale en argent</KS_MetalHexaGrateSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -198,7 +179,6 @@
   <!-- EN: gold hexa grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexa grate », matériau « gold ») : à relire -->
   <KS_MetalHexaGrateGold.label>grille hexagonale en or</KS_MetalHexaGrateGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -208,7 +188,6 @@
   <!-- EN: steel vent plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} vent plate », matériau « steel ») : à relire -->
   <KS_MetalVentSteel.label>plaque d'aération en acier</KS_MetalVentSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -218,7 +197,6 @@
   <!-- EN: plasteel vent plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} vent plate », matériau « plasteel ») : à relire -->
   <KS_MetalVentPlasteel.label>plaque d'aération en plastacier</KS_MetalVentPlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -228,7 +206,6 @@
   <!-- EN: silver vent plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} vent plate », matériau « silver ») : à relire -->
   <KS_MetalVentSilver.label>plaque d'aération en argent</KS_MetalVentSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -238,7 +215,6 @@
   <!-- EN: gold vent plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} vent plate », matériau « gold ») : à relire -->
   <KS_MetalVentGold.label>plaque d'aération en or</KS_MetalVentGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -248,7 +224,6 @@
   <!-- EN: steel tread sheet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} tread sheet », matériau « steel ») : à relire -->
   <KS_MetalTreadSteel.label>tôle striée en acier</KS_MetalTreadSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -258,7 +233,6 @@
   <!-- EN: plasteel tread sheet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} tread sheet », matériau « plasteel ») : à relire -->
   <KS_MetalTreadPlasteel.label>tôle striée en plastacier</KS_MetalTreadPlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -268,7 +242,6 @@
   <!-- EN: silver tread sheet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} tread sheet », matériau « silver ») : à relire -->
   <KS_MetalTreadSilver.label>tôle striée en argent</KS_MetalTreadSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -278,7 +251,6 @@
   <!-- EN: gold tread sheet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} tread sheet », matériau « gold ») : à relire -->
   <KS_MetalTreadGold.label>tôle striée en or</KS_MetalTreadGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -288,7 +260,6 @@
   <!-- EN: steel cross tread plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} cross tread plate », matériau « steel ») : à relire -->
   <KS_MetalCrossTreadSteel.label>plaque à relief croisé en acier</KS_MetalCrossTreadSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -298,7 +269,6 @@
   <!-- EN: plasteel cross tread plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} cross tread plate », matériau « plasteel ») : à relire -->
   <KS_MetalCrossTreadPlasteel.label>plaque à relief croisé en plastacier</KS_MetalCrossTreadPlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -308,7 +278,6 @@
   <!-- EN: silver cross tread plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} cross tread plate », matériau « silver ») : à relire -->
   <KS_MetalCrossTreadSilver.label>plaque à relief croisé en argent</KS_MetalCrossTreadSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -318,7 +287,6 @@
   <!-- EN: gold cross tread plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} cross tread plate », matériau « gold ») : à relire -->
   <KS_MetalCrossTreadGold.label>plaque à relief croisé en or</KS_MetalCrossTreadGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -328,7 +296,6 @@
   <!-- EN: steel pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} pad plate », matériau « steel ») : à relire -->
   <KS_MetalPadSteel.label>plaque antidérapante en acier</KS_MetalPadSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -338,7 +305,6 @@
   <!-- EN: plasteel pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} pad plate », matériau « plasteel ») : à relire -->
   <KS_MetalPadPlasteel.label>plaque antidérapante en plastacier</KS_MetalPadPlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -348,7 +314,6 @@
   <!-- EN: silver pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} pad plate », matériau « silver ») : à relire -->
   <KS_MetalPadSilver.label>plaque antidérapante en argent</KS_MetalPadSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -358,7 +323,6 @@
   <!-- EN: gold pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} pad plate », matériau « gold ») : à relire -->
   <KS_MetalPadGold.label>plaque antidérapante en or</KS_MetalPadGold.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -368,7 +332,6 @@
   <!-- EN: steel framed pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed pad plate », matériau « steel ») : à relire -->
   <KS_MetalFramedPadSteel.label>plaque antidérapante encadrée en acier</KS_MetalFramedPadSteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -378,7 +341,6 @@
   <!-- EN: plasteel framed pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed pad plate », matériau « plasteel ») : à relire -->
   <KS_MetalFramedPadPlasteel.label>plaque antidérapante encadrée en plastacier</KS_MetalFramedPadPlasteel.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -388,7 +350,6 @@
   <!-- EN: silver framed pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed pad plate », matériau « silver ») : à relire -->
   <KS_MetalFramedPadSilver.label>plaque antidérapante encadrée en argent</KS_MetalFramedPadSilver.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -398,7 +359,6 @@
   <!-- EN: gold framed pad plate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed pad plate », matériau « gold ») : à relire -->
   <KS_MetalFramedPadGold.label>plaque antidérapante encadrée en or</KS_MetalFramedPadGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -408,7 +368,6 @@
   <!-- EN: steel framed tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed tile », matériau « steel ») : à relire -->
   <KS_MetalFramedSteel.label>carrelage encadré en acier</KS_MetalFramedSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -418,7 +377,6 @@
   <!-- EN: plasteel framed tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed tile », matériau « plasteel ») : à relire -->
   <KS_MetalFramedPlasteel.label>carrelage encadré en plastacier</KS_MetalFramedPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -428,7 +386,6 @@
   <!-- EN: silver framed tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed tile », matériau « silver ») : à relire -->
   <KS_MetalFramedSilver.label>carrelage encadré en argent</KS_MetalFramedSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -438,7 +395,6 @@
   <!-- EN: gold framed tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed tile », matériau « gold ») : à relire -->
   <KS_MetalFramedGold.label>carrelage encadré en or</KS_MetalFramedGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -448,7 +404,6 @@
   <!-- EN: steel arx tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} arx tile », matériau « steel ») : à relire -->
   <KS_MetalArxSteel.label>carrelage arx en acier</KS_MetalArxSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -458,7 +413,6 @@
   <!-- EN: plasteel arx tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} arx tile », matériau « plasteel ») : à relire -->
   <KS_MetalArxPlasteel.label>carrelage arx en plastacier</KS_MetalArxPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -468,7 +422,6 @@
   <!-- EN: silver arx tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} arx tile », matériau « silver ») : à relire -->
   <KS_MetalArxSilver.label>carrelage arx en argent</KS_MetalArxSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -478,7 +431,6 @@
   <!-- EN: gold arx tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} arx tile », matériau « gold ») : à relire -->
   <KS_MetalArxGold.label>carrelage arx en or</KS_MetalArxGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -488,7 +440,6 @@
   <!-- EN: steel durus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} durus tile », matériau « steel ») : à relire -->
   <KS_MetalDurusSteel.label>carrelage durus en acier</KS_MetalDurusSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -498,7 +449,6 @@
   <!-- EN: plasteel durus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} durus tile », matériau « plasteel ») : à relire -->
   <KS_MetalDurusPlasteel.label>carrelage durus en plastacier</KS_MetalDurusPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -508,7 +458,6 @@
   <!-- EN: silver durus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} durus tile », matériau « silver ») : à relire -->
   <KS_MetalDovaSilver.label>carrelage durus en argent</KS_MetalDovaSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -518,7 +467,6 @@
   <!-- EN: gold durus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} durus tile », matériau « gold ») : à relire -->
   <KS_MetalDurusGold.label>carrelage durus en or</KS_MetalDurusGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -528,7 +476,6 @@
   <!-- EN: steel digital tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} digital tile », matériau « steel ») : à relire -->
   <KS_MetalDigitalSteel.label>carrelage numérique en acier</KS_MetalDigitalSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -538,7 +485,6 @@
   <!-- EN: plasteel digital tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} digital tile », matériau « plasteel ») : à relire -->
   <KS_MetalDigitalPlasteel.label>carrelage numérique en plastacier</KS_MetalDigitalPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -548,7 +494,6 @@
   <!-- EN: silver digital tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} digital tile », matériau « silver ») : à relire -->
   <KS_MetalDigitalSilver.label>carrelage numérique en argent</KS_MetalDigitalSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -558,7 +503,6 @@
   <!-- EN: gold digital tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} digital tile », matériau « gold ») : à relire -->
   <KS_MetalDigitalGold.label>carrelage numérique en or</KS_MetalDigitalGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -568,7 +512,6 @@
   <!-- EN: steel exo tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} exo tile », matériau « steel ») : à relire -->
   <KS_MetalExoSteel.label>carrelage exo en acier</KS_MetalExoSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -578,7 +521,6 @@
   <!-- EN: plasteel exo tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} exo tile », matériau « plasteel ») : à relire -->
   <KS_MetalExoPlasteel.label>carrelage exo en plastacier</KS_MetalExoPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -588,7 +530,6 @@
   <!-- EN: silver exo tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} exo tile », matériau « silver ») : à relire -->
   <KS_MetalExoSilver.label>carrelage exo en argent</KS_MetalExoSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -598,7 +539,6 @@
   <!-- EN: gold exo tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} exo tile », matériau « gold ») : à relire -->
   <KS_MetalExoGold.label>carrelage exo en or</KS_MetalExoGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -608,7 +548,6 @@
   <!-- EN: steel modular tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} modular tile », matériau « steel ») : à relire -->
   <KS_MetalModularSteel.label>carrelage modulaire en acier</KS_MetalModularSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -618,7 +557,6 @@
   <!-- EN: plasteel modular tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} modular tile », matériau « plasteel ») : à relire -->
   <KS_MetalModularPlasteel.label>carrelage modulaire en plastacier</KS_MetalModularPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -628,7 +566,6 @@
   <!-- EN: silver modular tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} modular tile », matériau « silver ») : à relire -->
   <KS_MetalModularSilver.label>carrelage modulaire en argent</KS_MetalModularSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -638,7 +575,6 @@
   <!-- EN: gold modular tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} modular tile », matériau « gold ») : à relire -->
   <KS_MetalModularGold.label>carrelage modulaire en or</KS_MetalModularGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -648,7 +584,6 @@
   <!-- EN: steel novis tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} novis tile », matériau « steel ») : à relire -->
   <KS_MetalNovisSteel.label>carrelage novis en acier</KS_MetalNovisSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -658,7 +593,6 @@
   <!-- EN: plasteel novis tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} novis tile », matériau « plasteel ») : à relire -->
   <KS_MetalNovisPlasteel.label>carrelage novis en plastacier</KS_MetalNovisPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -668,7 +602,6 @@
   <!-- EN: silver novis tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} novis tile », matériau « silver ») : à relire -->
   <KS_MetalNovisSilver.label>carrelage novis en argent</KS_MetalNovisSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -678,7 +611,6 @@
   <!-- EN: gold novis tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} novis tile », matériau « gold ») : à relire -->
   <KS_MetalNovisGold.label>carrelage novis en or</KS_MetalNovisGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -688,7 +620,6 @@
   <!-- EN: steel trigon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} trigon tile », matériau « steel ») : à relire -->
   <KS_MetalTrigonSteel.label>carrelage trigon en acier</KS_MetalTrigonSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -698,7 +629,6 @@
   <!-- EN: plasteel trigon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} trigon tile », matériau « plasteel ») : à relire -->
   <KS_MetalTrigonPlasteel.label>carrelage trigon en plastacier</KS_MetalTrigonPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -708,7 +638,6 @@
   <!-- EN: silver trigon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} trigon tile », matériau « silver ») : à relire -->
   <KS_MetalTrigonSilver.label>carrelage trigon en argent</KS_MetalTrigonSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -718,7 +647,6 @@
   <!-- EN: gold trigon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} trigon tile », matériau « gold ») : à relire -->
   <KS_MetalTrigonGold.label>carrelage trigon en or</KS_MetalTrigonGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -728,7 +656,6 @@
   <!-- EN: steel spatium tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} spatium tile », matériau « steel ») : à relire -->
   <KS_MetalSpatiumSteel.label>carrelage spatium en acier</KS_MetalSpatiumSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -738,7 +665,6 @@
   <!-- EN: plasteel spatium tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} spatium tile », matériau « plasteel ») : à relire -->
   <KS_MetalSpatiumPlasteel.label>carrelage spatium en plastacier</KS_MetalSpatiumPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -748,7 +674,6 @@
   <!-- EN: silver spatium tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} spatium tile », matériau « silver ») : à relire -->
   <KS_MetalSpatiumSilver.label>carrelage spatium en argent</KS_MetalSpatiumSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -758,7 +683,6 @@
   <!-- EN: gold spatium tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} spatium tile », matériau « gold ») : à relire -->
   <KS_MetalSpatiumGold.label>carrelage spatium en or</KS_MetalSpatiumGold.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -768,7 +692,6 @@
   <!-- EN: steel locus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} locus tile », matériau « steel ») : à relire -->
   <KS_MetalLocusSteel.label>carrelage locus en acier</KS_MetalLocusSteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -778,7 +701,6 @@
   <!-- EN: plasteel locus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} locus tile », matériau « plasteel ») : à relire -->
   <KS_MetalLocusPlasteel.label>carrelage locus en plastacier</KS_MetalLocusPlasteel.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -788,7 +710,6 @@
   <!-- EN: silver locus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} locus tile », matériau « silver ») : à relire -->
   <KS_MetalLocusSilver.label>carrelage locus en argent</KS_MetalLocusSilver.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -798,7 +719,6 @@
   <!-- EN: gold locus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} locus tile », matériau « gold ») : à relire -->
   <KS_MetalLocusGold.label>carrelage locus en or</KS_MetalLocusGold.label>
 
 </LanguageData>

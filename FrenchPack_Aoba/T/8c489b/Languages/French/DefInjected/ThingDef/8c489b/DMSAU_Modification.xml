@@ -51,7 +51,7 @@
   <!-- EN: Integrated fire control system -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <DMSAU_FireControlSystem.label>système de contrôle de tir intégré</DMSAU_FireControlSystem.label>
+  <DMSAU_FireControlSystem.label>système de conduite de tir intégré</DMSAU_FireControlSystem.label>
 
   <!-- EN: An integrated FCS can rapidly calculate firing solutions, allowing the Automatroid to fire faster and with more precision. The massive power draw shortens battery life and makes the Automatroid redirect energy from maneuvering systems, slowing movement. The increased data load also forces the Mechanitor to allocate more bandwidth to the unit.\n\n Mutually exclusive with advanced coprocessors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -69,7 +69,7 @@
 
   <!-- EN: An installation kit for state-of-the-art wetware coprocessors. Massively increases computational power, but the increased data load forces the Mechanitor to allocate more bandwidth to the unit. \n\n Mutually exclusive with integrated fire control systems. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSAU_AdvProcessor.description>Un kit d'installation de coprocesseurs wetware de pointe. Augmente massivement la puissance de calcul, mais la charge de données accrue oblige le mechanitor à allouer plus de bande passante à l'unité. \n\n Incompatible avec les systèmes de contrôle de tir intégrés.</DMSAU_AdvProcessor.description>
+  <DMSAU_AdvProcessor.description>Un kit d'installation de coprocesseurs wetware de pointe. Augmente massivement la puissance de calcul, mais la charge de données accrue oblige le mechanitor à allouer plus de bande passante à l'unité. \n\n Incompatible avec les systèmes de conduite de tir intégrés.</DMSAU_AdvProcessor.description>
 
   <!-- EN: Use {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -97,7 +97,7 @@
 
   <!-- EN: An augment that tweaks the behavior of an Arquebusier. It will rapidly calculate firing solutions and movements to maximise rate of fire at the cost of all else, including accuracy. This allows the unit to put more rounds down range, making it ideal for laying down suppessive fire. \n\nNot compatible with integrated fire control systems or advanced coprocessors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSAU_ArquebusierSuppresser.description>Une augmentation qui modifie le comportement d'un Arquebusier. Elle calcule rapidement des solutions de tir et de déplacement pour maximiser la cadence de tir au détriment de tout le reste, précision comprise. L'unité peut ainsi tirer davantage de munitions vers la cible, ce qui en fait un choix idéal pour le tir de suppression. \n\nIncompatible avec les systèmes de contrôle de tir intégrés et les coprocesseurs avancés.</DMSAU_ArquebusierSuppresser.description>
+  <DMSAU_ArquebusierSuppresser.description>Une augmentation qui modifie le comportement d'un Arquebusier. Elle calcule rapidement des solutions de tir et de déplacement pour maximiser la cadence de tir au détriment de tout le reste, précision comprise. L'unité peut ainsi tirer davantage de munitions vers la cible, ce qui en fait un choix idéal pour le tir de suppression. \n\nIncompatible avec les systèmes de conduite de tir intégrés et les coprocesseurs avancés.</DMSAU_ArquebusierSuppresser.description>
 
   <!-- EN: Use {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -153,7 +153,7 @@
 
   <!-- EN: An augment and upgrade package for Killdozers that allows them to activate 'Fortress Mode'. This reroutes all power from maneuvering systems to the newly installed FCS, massively boosting ranged performance but slowing the unit down to a crawl. The new FCS does not run on full power until activated, so the passive effects are smaller than an Integrated Fire Control System.\n\nNot compatible with integrated fire control systems or advanced coprocessors. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <DMSAU_FortressAugment.description>Une augmentation et un kit d'amélioration pour Killdozers qui leur permettent d'activer le « mode forteresse ». Il détourne toute l'énergie des systèmes de manœuvre vers le nouveau SCT, ce qui augmente massivement les performances à distance mais ralentit l'unité à une vitesse d'escargot. Le nouveau SCT ne fonctionne pas à pleine puissance tant qu'il n'est pas activé, donc les effets passifs sont plus faibles que ceux d'un système de contrôle de tir intégré.\n\nIncompatible avec les systèmes de contrôle de tir intégrés et les coprocesseurs avancés.</DMSAU_FortressAugment.description>
+  <DMSAU_FortressAugment.description>Une augmentation et un kit d'amélioration pour Killdozers qui leur permettent d'activer le « mode forteresse ». Il détourne toute l'énergie des systèmes de manœuvre vers le nouveau SCT, ce qui augmente massivement les performances à distance mais ralentit l'unité à une vitesse d'escargot. Le nouveau SCT ne fonctionne pas à pleine puissance tant qu'il n'est pas activé, donc les effets passifs sont plus faibles que ceux d'un système de conduite de tir intégré.\n\nIncompatible avec les systèmes de conduite de tir intégrés et les coprocesseurs avancés.</DMSAU_FortressAugment.description>
 
   <!-- EN: Use {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

@@ -4,31 +4,26 @@
   <!-- EN: oil press workshop -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessproduction) : à relire -->
   <AC_OilPressWorkshop.label>atelier de pressage d'huile</AC_OilPressWorkshop.label>
 
   <!-- EN: dairy processing station -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesskitchen) : à relire -->
   <AC_DairyProcessingStation.label>poste de transformation laitière</AC_DairyProcessingStation.label>
 
   <!-- EN: artisan fermenter -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesskitchen) : à relire -->
   <AC_VinegarCask.label>fermenteur artisanal</AC_VinegarCask.label>
 
   <!-- EN: artisanal grinder -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesskitchen) : à relire -->
   <AC_ArtisanalGrinder.label>moulin artisanal</AC_ArtisanalGrinder.label>
 
   <!-- EN: bottling station -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessproduction) : à relire -->
   <AC_BottlingStation.label>poste d'embouteillage</AC_BottlingStation.label>
 
 </LanguageData>

@@ -4,13 +4,11 @@
   <!-- EN: flying -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VPE_JumpingPawn.label>en vol</VPE_JumpingPawn.label>
 
   <!-- EN: darkness -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <VPE_Darkness.label>obscurité</VPE_Darkness.label>
 
 </LanguageData>

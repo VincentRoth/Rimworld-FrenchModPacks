@@ -4,19 +4,16 @@
   <!-- EN: Take {0} -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <FOF_Vitaminf.ingestible.ingestCommandString>Prendre {0}</FOF_Vitaminf.ingestible.ingestCommandString>
 
   <!-- EN: Taking {0}. -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <FOF_Vitaminf.ingestible.ingestReportString>Prend {0}.</FOF_Vitaminf.ingestible.ingestReportString>
 
   <!-- EN: vitamin f -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessdrugs) : à relire -->
   <FOF_Vitaminf.label>vitamine F</FOF_Vitaminf.label>
 
 </LanguageData>

@@ -20,7 +20,7 @@
   <!-- EN: install prosthetic forearm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <InstallSimpleProstheticForearm.label>installer une prothèse de avant-bras</InstallSimpleProstheticForearm.label>
+  <InstallSimpleProstheticForearm.label>installer une prothèse d'avant-bras</InstallSimpleProstheticForearm.label>
 
   <!-- EN: Installs a prosthetic forearm. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -28,7 +28,7 @@
 
   <!-- EN: Installing prosthetic forearm. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallSimpleProstheticForearm.jobString>Installe la prothèse de avant-bras.</InstallSimpleProstheticForearm.jobString>
+  <InstallSimpleProstheticForearm.jobString>Installe la prothèse d'avant-bras.</InstallSimpleProstheticForearm.jobString>
 
   <!-- EN: install prosthetic leg -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

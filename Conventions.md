@@ -90,7 +90,9 @@ L'officiel nomme les onglets par des **noms**, en minuscules : « structures »,
 | `JobDef.reportString` | 3e personne du présent, minuscule, point final | « apporte TargetB à TargetA. » |
 | `WorkGiverDef.verb` / `.gerund` | infinitif / 3e personne, **minuscules** (inséré dans une phrase du menu) | « relâcher » / « relâche », « construire un toit » / « construit un toit » |
 | `WorkTypeDef.verb` / `.label` | majuscule (titres de l'onglet Travail) | « Nettoyer », « Construire » |
-| `ResearchProjectDef.description` | **comme l'officiel** (décision du 19/11/2026) : « Vous apprend… » (49) ou « Vous permet de… » (44), parfois l'impératif pour une action à mener (« Construisez… », « Accomplissez un rituel… »). Pas d'infinitif en tête (2 sur 161 dans l'officiel). L'anglais « Build turrets… » devient « Vous permet de construire des tourelles… ». L'existant a été repris le 21/11/2026 (`Dette.md`). | « Vous permet de fabriquer des moquettes pour améliorer la qualité de l'environnement. » |
+| `ResearchProjectDef.description` | **comme l'officiel** (décision du 19/11/2026) : « Vous apprend… » (49) ou « Vous permet de… » (44), parfois l'impératif pour une action à mener (« Construisez… », « Accomplissez un rituel… »). Pas d'infinitif en tête (2 sur 161 dans l'officiel). L'anglais « Build turrets… » devient « Vous permet de construire des tourelles… ». L'existant a été repris le 21/11/2026 (`Dette_historique.md`). | « Vous permet de fabriquer des moquettes pour améliorer la qualité de l'environnement. » |
+| `subject_gerund` (règles de livres) | « en » + participe présent, ou un nom avec son article (« la », « l' ») ; jamais l'infinitif ni le participe seul (relevé du 24/11/2026 : 116 noms en « la », 80 « en ») | « en chauffant à la bioferrite » |
+| `RecipeDef.label` de gestation | « produire un X », comme Biotech | « produire un militoïde » |
 | `ThoughtDef` (description) | 1re personne, accordée au genre du colon | « Je me sens un peu plus détendu{PAWN_gender ? : e} après ce verre. » |
 | `ScenarioDef`, `GameStartDialog` | traduction fidèle, pas de limite stricte | |
 

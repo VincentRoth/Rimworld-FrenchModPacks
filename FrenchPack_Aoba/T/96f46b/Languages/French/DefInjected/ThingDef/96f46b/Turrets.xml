@@ -4,7 +4,7 @@
   <!-- EN: eroded autocannon turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <AT_ErodedAutocannonBase_B.label>tourelle d'autocanon érodée</AT_ErodedAutocannonBase_B.label>
+  <AT_ErodedAutocannonBase_B.label>tourelle de canon automatique érodée</AT_ErodedAutocannonBase_B.label>
 
   <!-- EN: An eroded heavy automatic turret.There are many strange tentacles wrapped around the turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -13,7 +13,7 @@
   <!-- EN: eroded autocannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <AT_ErodedAutocannon_B.label>autocanon érodé</AT_ErodedAutocannon_B.label>
+  <AT_ErodedAutocannon_B.label>canon automatique érodé</AT_ErodedAutocannon_B.label>
 
   <!-- EN: An eroded self-loading large-bore cannon designed to attach to a turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -22,12 +22,12 @@
   <!-- EN: eroded autocannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <AT_ErodedAutocannon_B.verbs.Verb_ShootCE.label>autocanon érodé</AT_ErodedAutocannon_B.verbs.Verb_ShootCE.label>
+  <AT_ErodedAutocannon_B.verbs.Verb_ShootCE.label>canon automatique érodé</AT_ErodedAutocannon_B.verbs.Verb_ShootCE.label>
 
   <!-- EN: eroded uranium slug turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <AT_ErodedSniperBase_B.label>tourelle à balle d'uranium érodée</AT_ErodedSniperBase_B.label>
+  <AT_ErodedSniperBase_B.label>tourelle de précision érodée</AT_ErodedSniperBase_B.label>
 
   <!-- EN: An eroded armor-piercing turret. There are many strange tentacles wrapped around the turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -36,16 +36,16 @@
   <!-- EN: eroded uranium slug cannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <AT_ErodedSniper_B.label>canon à balle d'uranium érodé</AT_ErodedSniper_B.label>
+  <AT_ErodedSniper_B.label>canon de précision érodé</AT_ErodedSniper_B.label>
 
   <!-- EN: An eroded self-loading uranium slug cannon designed to attach to a turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AT_ErodedSniper_B.description>Un canon à balle d'uranium à chargement automatique, érodé, conçu pour être monté sur une tourelle.</AT_ErodedSniper_B.description>
+  <AT_ErodedSniper_B.description>Un canon de précision à chargement automatique, érodé, conçu pour être monté sur une tourelle.</AT_ErodedSniper_B.description>
 
   <!-- EN: eroded uranium slug cannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <AT_ErodedSniper_B.verbs.Verb_ShootCE.label>canon à balle d'uranium érodé</AT_ErodedSniper_B.verbs.Verb_ShootCE.label>
+  <AT_ErodedSniper_B.verbs.Verb_ShootCE.label>canon de précision érodé</AT_ErodedSniper_B.verbs.Verb_ShootCE.label>
 
   <!-- EN: eroded rapidcannon turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

@@ -3,27 +3,27 @@
 
   <!-- EN: entering mecha suit -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <WG_GetInWalkerCore.reportString>monte dans l'exosuit</WG_GetInWalkerCore.reportString>
+  <WG_GetInWalkerCore.reportString>monte dans l'exosuit.</WG_GetInWalkerCore.reportString>
 
   <!-- EN: entering mecha suit -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <WG_GetInWalkerCore_NonDrafted.reportString>monte dans l'exosuit</WG_GetInWalkerCore_NonDrafted.reportString>
+  <WG_GetInWalkerCore_NonDrafted.reportString>monte dans l'exosuit.</WG_GetInWalkerCore_NonDrafted.reportString>
 
   <!-- EN: heading back to bay -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <WG_GetOffWalkerCore.reportString>retourne à la baie</WG_GetOffWalkerCore.reportString>
+  <WG_GetOffWalkerCore.reportString>retourne à la baie.</WG_GetOffWalkerCore.reportString>
 
   <!-- EN: heading back to bay -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <WG_TakeToMaintenanceBay.reportString>retourne à la baie</WG_TakeToMaintenanceBay.reportString>
+  <WG_TakeToMaintenanceBay.reportString>retourne à la baie.</WG_TakeToMaintenanceBay.reportString>
 
   <!-- EN: heading back to bay -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <WG_ReturnToBay.reportString>retourne à la baie</WG_ReturnToBay.reportString>
+  <WG_ReturnToBay.reportString>retourne à la baie.</WG_ReturnToBay.reportString>
 
   <!-- EN: disassembling -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <WG_DisassembleWalkerCore.reportString>démonte</WG_DisassembleWalkerCore.reportString>
+  <WG_DisassembleWalkerCore.reportString>démonte.</WG_DisassembleWalkerCore.reportString>
 
   <!-- EN: repairing TargetA. -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
@@ -39,7 +39,7 @@
 
   <!-- EN: sleeping in mecha suit -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
-  <WG_SleepInWalkerCore.reportString>dort dans l'exosuit</WG_SleepInWalkerCore.reportString>
+  <WG_SleepInWalkerCore.reportString>dort dans l'exosuit.</WG_SleepInWalkerCore.reportString>
 
   <!-- EN: installing module on TargetA. -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->

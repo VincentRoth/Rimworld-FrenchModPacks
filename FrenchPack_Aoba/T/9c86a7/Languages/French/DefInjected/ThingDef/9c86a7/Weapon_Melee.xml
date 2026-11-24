@@ -71,7 +71,6 @@
   <!-- EN: Door Buster -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_DoorBreaker.verbs.Verb_Shoot.label>brise-porte</DMS_DoorBreaker.verbs.Verb_Shoot.label>
 
 </LanguageData>

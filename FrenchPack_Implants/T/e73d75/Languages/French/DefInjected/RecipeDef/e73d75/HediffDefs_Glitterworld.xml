@@ -277,14 +277,14 @@
   <!-- EN: install AI persona core -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <InstallAIPersonaCore.label>installer un noyau de personnalité d'IA</InstallAIPersonaCore.label>
+  <InstallAIPersonaCore.label>installer un noyau IA de personnalité</InstallAIPersonaCore.label>
 
   <!-- EN: Installs AI persona core. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallAIPersonaCore.description>Installe un noyau de personnalité d'IA.</InstallAIPersonaCore.description>
+  <InstallAIPersonaCore.description>Installe un noyau IA de personnalité.</InstallAIPersonaCore.description>
 
   <!-- EN: Installing AI persona core. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAIPersonaCore.jobString>Installe le noyau de personnalité d'IA.</InstallAIPersonaCore.jobString>
+  <InstallAIPersonaCore.jobString>Installe le noyau IA de personnalité.</InstallAIPersonaCore.jobString>
 
 </LanguageData>

@@ -5,22 +5,18 @@
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <VFEM2_Sting.labelNounPretty>{0} dans {1}</VFEM2_Sting.labelNounPretty>
 
   <!-- EN: bandaged -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <VFEM2_Sting.comps.HediffComp_TendDuration.labelTendedWell>bandé</VFEM2_Sting.comps.HediffComp_TendDuration.labelTendedWell>
 
   <!-- EN: bandaged -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <VFEM2_Sting.comps.HediffComp_TendDuration.labelTendedWellInner>bandé</VFEM2_Sting.comps.HediffComp_TendDuration.labelTendedWellInner>
 
   <!-- EN: bandaged -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <VFEM2_Sting.comps.HediffComp_TendDuration.labelSolidTendedWell>bandé</VFEM2_Sting.comps.HediffComp_TendDuration.labelSolidTendedWell>
 
 </LanguageData>

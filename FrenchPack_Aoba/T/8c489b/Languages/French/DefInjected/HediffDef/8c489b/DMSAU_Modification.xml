@@ -116,7 +116,7 @@
   <!-- EN: Antigrain IED augment -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <DMSAU_AntigrainRoomba.label>augmentation EEI antigrain</DMSAU_AntigrainRoomba.label>
+  <DMSAU_AntigrainRoomba.label>augmentation EEI à antimatière</DMSAU_AntigrainRoomba.label>
 
   <!-- EN: Explosives have been installed in the unit, allowing it to self destruct. It will also explode when killed. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
@@ -125,7 +125,7 @@
   <!-- EN: Antigrain IED augment -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <DMSAU_AntigrainRoomba.labelNoun>Augmentation EEI antigrain</DMSAU_AntigrainRoomba.labelNoun>
+  <DMSAU_AntigrainRoomba.labelNoun>Augmentation EEI à antimatière</DMSAU_AntigrainRoomba.labelNoun>
 
   <!-- EN: Applique armor -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->

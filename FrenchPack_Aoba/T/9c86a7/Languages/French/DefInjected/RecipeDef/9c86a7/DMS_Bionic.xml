@@ -8,11 +8,11 @@
 
   <!-- EN: Install a neuromechanical visual sensor. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_InstallProstheticEye.description>Installe un capteur visuel neuromécanique.</DMS_InstallProstheticEye.description>
+  <DMS_InstallProstheticEye.description>Installe un capteur visuel mécanoneural.</DMS_InstallProstheticEye.description>
 
   <!-- EN: Installing bionic eye. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallProstheticEye.jobString>installe un œil bionique.</DMS_InstallProstheticEye.jobString>
+  <DMS_InstallProstheticEye.jobString>Installe un œil bionique.</DMS_InstallProstheticEye.jobString>
 
   <!-- EN: Install mechaneural arm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -21,11 +21,11 @@
 
   <!-- EN: Install a neural-mechanical arm. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_InstallProstheticArm.description>Installe un bras neuromécanique.</DMS_InstallProstheticArm.description>
+  <DMS_InstallProstheticArm.description>Installe un bras mécanoneural.</DMS_InstallProstheticArm.description>
 
   <!-- EN: Installing neural-mechanical arm. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallProstheticArm.jobString>installe un bras neuromécanique.</DMS_InstallProstheticArm.jobString>
+  <DMS_InstallProstheticArm.jobString>Installe un bras mécanoneural.</DMS_InstallProstheticArm.jobString>
 
   <!-- EN: Install mechaneural leg -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -34,11 +34,11 @@
 
   <!-- EN: Install a neural-mechanical leg. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_InstallProstheticLeg.description>Installe une jambe neuromécanique.</DMS_InstallProstheticLeg.description>
+  <DMS_InstallProstheticLeg.description>Installe une jambe mécanoneurale.</DMS_InstallProstheticLeg.description>
 
   <!-- EN: Installing neural-mechanical leg. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallProstheticLeg.jobString>installe une jambe neuromécanique.</DMS_InstallProstheticLeg.jobString>
+  <DMS_InstallProstheticLeg.jobString>Installe une jambe mécanoneurale.</DMS_InstallProstheticLeg.jobString>
 
   <!-- EN: Install mechaneural lung -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -47,11 +47,11 @@
 
   <!-- EN: Install a neural-mechanical lung. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_InstallProstheticLung.description>Installe un poumon neuromécanique.</DMS_InstallProstheticLung.description>
+  <DMS_InstallProstheticLung.description>Installe un poumon mécanoneural.</DMS_InstallProstheticLung.description>
 
   <!-- EN: Installing neural-mechanical lung. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallProstheticLung.jobString>installe un poumon neuromécanique.</DMS_InstallProstheticLung.jobString>
+  <DMS_InstallProstheticLung.jobString>Installe un poumon mécanoneural.</DMS_InstallProstheticLung.jobString>
 
   <!-- EN: Install mechaneural kidney -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -60,11 +60,11 @@
 
   <!-- EN: Install a neural-mechanical kidney. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_InstallProstheticKidney.description>Installe un rein neuromécanique.</DMS_InstallProstheticKidney.description>
+  <DMS_InstallProstheticKidney.description>Installe un rein mécanoneural.</DMS_InstallProstheticKidney.description>
 
   <!-- EN: Installing neural-mechanical kidney. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallProstheticKidney.jobString>installe un rein neuromécanique.</DMS_InstallProstheticKidney.jobString>
+  <DMS_InstallProstheticKidney.jobString>Installe un rein mécanoneural.</DMS_InstallProstheticKidney.jobString>
 
   <!-- EN: Install Emotional Neutralizer -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -77,7 +77,7 @@
 
   <!-- EN: Installing sensory filter. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallSensoryFilter.jobString>installe un filtre sensoriel.</DMS_InstallSensoryFilter.jobString>
+  <DMS_InstallSensoryFilter.jobString>Installe un filtre sensoriel.</DMS_InstallSensoryFilter.jobString>
 
   <!-- EN: Remove Emotional Neutralizer. -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -90,7 +90,7 @@
 
   <!-- EN: Removing sensory filter. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_RemoveSensoryFilter.jobString>retire un filtre sensoriel.</DMS_RemoveSensoryFilter.jobString>
+  <DMS_RemoveSensoryFilter.jobString>Retire un filtre sensoriel.</DMS_RemoveSensoryFilter.jobString>
 
   <!-- EN: Install nutrition port -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -103,7 +103,7 @@
 
   <!-- EN: Installing nutrition port. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallNutrientPort.jobString>installe un port nutritif.</DMS_InstallNutrientPort.jobString>
+  <DMS_InstallNutrientPort.jobString>Installe un port nutritif.</DMS_InstallNutrientPort.jobString>
 
   <!-- EN: Install biosynthetic arm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -116,7 +116,7 @@
 
   <!-- EN: Installing biosynthetic arm. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallSyntheticArm.jobString>installe un bras biosynthétique.</DMS_InstallSyntheticArm.jobString>
+  <DMS_InstallSyntheticArm.jobString>Installe un bras biosynthétique.</DMS_InstallSyntheticArm.jobString>
 
   <!-- EN: Install biosynthetic leg -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -129,6 +129,6 @@
 
   <!-- EN: Installing neural-mechanical leg. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_InstallSyntheticLeg.jobString>installe une jambe biosynthétique.</DMS_InstallSyntheticLeg.jobString>
+  <DMS_InstallSyntheticLeg.jobString>Installe une jambe biosynthétique.</DMS_InstallSyntheticLeg.jobString>
 
 </LanguageData>

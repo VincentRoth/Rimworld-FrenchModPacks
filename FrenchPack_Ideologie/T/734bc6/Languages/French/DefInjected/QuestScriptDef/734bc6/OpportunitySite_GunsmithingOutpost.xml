@@ -182,13 +182,13 @@
     <li>questName(isFirstQuest==false)-&gt;[gunType] de [enemyFaction_name]</li>
     <li>questName(isFirstQuest==false)-&gt;[camp] d'armes [adjective]</li>
     <li>questName(isFirstQuest==false)-&gt;[gunType] de [enemyFaction_name]</li>
-    <li>adjective-&gt;Fortifié</li>
-    <li>adjective-&gt;Caché</li>
-    <li>adjective-&gt;Défendu</li>
-    <li>adjective-&gt;Reculé</li>
-    <li>adjective-&gt;Industriel</li>
-    <li>adjective-&gt;Enfumé</li>
-    <li>adjective-&gt;Armé</li>
+    <li>adjective-&gt;imprenable</li>
+    <li>adjective-&gt;introuvable</li>
+    <li>adjective-&gt;sous bonne garde</li>
+    <li>adjective-&gt;difficile d'accès</li>
+    <li>adjective-&gt;à grande échelle</li>
+    <li>adjective-&gt;sous la fumée</li>
+    <li>adjective-&gt;en armes</li>
     <li>gunType-&gt;Armurier</li>
     <li>gunType-&gt;Armurerie</li>
     <li>gunType-&gt;Fabrique d'armes</li>
@@ -198,17 +198,17 @@
     <li>camp-&gt;Dépôt</li>
     <li>camp-&gt;Cache</li>
     <li>camp-&gt;Stock</li>
-    <li>detected-&gt;Détecté</li>
-    <li>detected-&gt;Découvert</li>
-    <li>detected-&gt;Repéré</li>
-    <li>detected-&gt;Localisé</li>
-    <li>detected-&gt;Identifié</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Repérage</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;Identification</li>
   </OpportunitySite_GunsmithingOutpost.questNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_GunsmithingOutpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_GunsmithingOutpost.root.nodes.9.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_GunsmithingOutpost.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
+  <OpportunitySite_GunsmithingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_GunsmithingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

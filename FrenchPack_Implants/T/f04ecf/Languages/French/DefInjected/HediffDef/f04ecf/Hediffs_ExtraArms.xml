@@ -53,7 +53,7 @@
 
   <!-- EN: An installed extra bionic arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LeftExtraBionicArm.description>Un bras bionique supplémentaire installé. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la liaison nerveuse en biogel offre un contrôle exquis. Un système de guérison à poussière de réseau lui permet de se remettre de ses dégâts. Il est meilleur qu'un bras biologique de presque toutes les façons.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraBionicArm.description>
+  <LeftExtraBionicArm.description>Un bras bionique supplémentaire installé. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la liaison nerveuse en biogel offre un contrôle exquis. Un système d'autoréparation lui permet de se remettre de ses dégâts. Il est meilleur qu'un bras biologique dans presque tous les domaines.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraBionicArm.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -91,7 +91,7 @@
 
   <!-- EN: An installed extra bionic arm. Silenced mini-servos give great strength, while the biogel nerve-link gives exquisite control. A lattice-dust healing system allows it to recover from damage. It is better than a biological arm in almost every way.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <RightExtraBionicArm.description>Un bras bionique supplémentaire installé. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la liaison nerveuse en biogel offre un contrôle exquis. Un système de guérison à poussière de réseau lui permet de se remettre de ses dégâts. Il est meilleur qu'un bras biologique de presque toutes les façons.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraBionicArm.description>
+  <RightExtraBionicArm.description>Un bras bionique supplémentaire installé. Des mini-servomoteurs silencieux lui donnent une grande force, tandis que la liaison nerveuse en biogel offre un contrôle exquis. Un système d'autoréparation lui permet de se remettre de ses dégâts. Il est meilleur qu'un bras biologique dans presque tous les domaines.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraBionicArm.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -120,16 +120,16 @@
   <!-- EN: extra power claw (left) -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <LeftExtraPowerClaw.label>griffe motorisée supplémentaire (gauche)</LeftExtraPowerClaw.label>
+  <LeftExtraPowerClaw.label>griffe énergétique supplémentaire (gauche)</LeftExtraPowerClaw.label>
 
   <!-- EN: an extra power claw (left) -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <LeftExtraPowerClaw.labelNoun>une griffe motorisée supplémentaire (gauche)</LeftExtraPowerClaw.labelNoun>
+  <LeftExtraPowerClaw.labelNoun>une griffe énergétique supplémentaire (gauche)</LeftExtraPowerClaw.labelNoun>
 
   <!-- EN: An installed extra power claw consisting of a mechanical hand with a hooked claw on each finger. It cuts deep, and it is strong enough to crush a skull like a hand crushes an egg. The claws can be retracted, making it as useful as a natural hand for non-combat tasks, however its overall ungainliness slows down movement slightly.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LeftExtraPowerClaw.description>Une griffe motorisée supplémentaire installée, composée d'une main mécanique avec une griffe crochue sur chaque doigt. Elle entaille profondément et est assez forte pour écraser un crâne comme une main écrase un œuf. Les griffes sont rétractables, ce qui la rend aussi utile qu'une main naturelle pour les tâches non martiales, mais son encombrement général ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraPowerClaw.description>
+  <LeftExtraPowerClaw.description>Une griffe énergétique supplémentaire installée, composée d'une main mécanique avec une griffe crochue sur chaque doigt. Elle entaille profondément et est assez forte pour écraser un crâne comme une main écrase un œuf. Les griffes sont rétractables, ce qui la rend aussi utile qu'une main naturelle pour les tâches non martiales, mais son encombrement général ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraPowerClaw.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -158,16 +158,16 @@
   <!-- EN: extra power claw (right) -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
-  <RightExtraPowerClaw.label>griffe motorisée supplémentaire (droite)</RightExtraPowerClaw.label>
+  <RightExtraPowerClaw.label>griffe énergétique supplémentaire (droite)</RightExtraPowerClaw.label>
 
   <!-- EN: an extra power claw (right) -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
-  <RightExtraPowerClaw.labelNoun>une griffe motorisée supplémentaire (droite)</RightExtraPowerClaw.labelNoun>
+  <RightExtraPowerClaw.labelNoun>une griffe énergétique supplémentaire (droite)</RightExtraPowerClaw.labelNoun>
 
   <!-- EN: An installed extra power claw consisting of a mechanical hand with a hooked claw on each finger. It cuts deep, and it is strong enough to crush a skull like a hand crushes an egg. The claws can be retracted, making it as useful as a natural hand for non-combat tasks, however its overall ungainliness slows down movement slightly.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <RightExtraPowerClaw.description>Une griffe motorisée supplémentaire installée, composée d'une main mécanique avec une griffe crochue sur chaque doigt. Elle entaille profondément et est assez forte pour écraser un crâne comme une main écrase un œuf. Les griffes sont rétractables, ce qui la rend aussi utile qu'une main naturelle pour les tâches non martiales, mais son encombrement général ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraPowerClaw.description>
+  <RightExtraPowerClaw.description>Une griffe énergétique supplémentaire installée, composée d'une main mécanique avec une griffe crochue sur chaque doigt. Elle entaille profondément et est assez forte pour écraser un crâne comme une main écrase un œuf. Les griffes sont rétractables, ce qui la rend aussi utile qu'une main naturelle pour les tâches non martiales, mais son encombrement général ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraPowerClaw.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -196,16 +196,16 @@
   <!-- EN: extra drill arm (left) -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <LeftExtraDrillArm.label>bras-foreuse supplémentaire (gauche)</LeftExtraDrillArm.label>
+  <LeftExtraDrillArm.label>bras de forage supplémentaire (gauche)</LeftExtraDrillArm.label>
 
   <!-- EN: an extra drill arm (left) -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <LeftExtraDrillArm.labelNoun>un bras-foreuse supplémentaire (gauche)</LeftExtraDrillArm.labelNoun>
+  <LeftExtraDrillArm.labelNoun>un bras de forage supplémentaire (gauche)</LeftExtraDrillArm.labelNoun>
 
   <!-- EN: An installed extra drill arm. Allows the miner to rapidly find and exploit weak lines in the rock. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LeftExtraDrillArm.description>Un bras-foreuse supplémentaire installé. Permet au mineur de repérer et d'exploiter rapidement les lignes de faiblesse de la roche. Il possède aussi un manipulateur polyvalent. Il est un peu encombrant, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraDrillArm.description>
+  <LeftExtraDrillArm.description>Un bras de forage supplémentaire installé. Permet au mineur de repérer et d'exploiter rapidement les lignes de faiblesse de la roche. Il possède aussi un manipulateur polyvalent. Il est un peu encombrant, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraDrillArm.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -234,16 +234,16 @@
   <!-- EN: extra drill arm (right) -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <RightExtraDrillArm.label>bras-foreuse supplémentaire (droit)</RightExtraDrillArm.label>
+  <RightExtraDrillArm.label>bras de forage supplémentaire (droit)</RightExtraDrillArm.label>
 
   <!-- EN: an extra drill arm (right) -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <RightExtraDrillArm.labelNoun>un bras-foreuse supplémentaire (droit)</RightExtraDrillArm.labelNoun>
+  <RightExtraDrillArm.labelNoun>un bras de forage supplémentaire (droit)</RightExtraDrillArm.labelNoun>
 
   <!-- EN: An installed extra drill arm. Allows the miner to rapidly find and exploit weak lines in the rock. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <RightExtraDrillArm.description>Un bras-foreuse supplémentaire installé. Permet au mineur de repérer et d'exploiter rapidement les lignes de faiblesse de la roche. Il possède aussi un manipulateur polyvalent. Il est un peu encombrant, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraDrillArm.description>
+  <RightExtraDrillArm.description>Un bras de forage supplémentaire installé. Permet au mineur de repérer et d'exploiter rapidement les lignes de faiblesse de la roche. Il possède aussi un manipulateur polyvalent. Il est un peu encombrant, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraDrillArm.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -272,16 +272,16 @@
   <!-- EN: extra field hand (left) -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <LeftExtraFieldHand.label>main de champ supplémentaire (gauche)</LeftExtraFieldHand.label>
+  <LeftExtraFieldHand.label>main verte supplémentaire (gauche)</LeftExtraFieldHand.label>
 
   <!-- EN: an extra field hand (left) -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <LeftExtraFieldHand.labelNoun>une main de champ supplémentaire (gauche)</LeftExtraFieldHand.labelNoun>
+  <LeftExtraFieldHand.labelNoun>une main verte supplémentaire (gauche)</LeftExtraFieldHand.labelNoun>
 
   <!-- EN: An installed extra field hand. Made to speed up the sowing and harvesting tasks of a farmer. Multiple telescoping finger-like protrusions can simultaneously harvest from several points on the same plant, or precisely sow several holes at once. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LeftExtraFieldHand.description>Une main de champ supplémentaire installée. Conçue pour accélérer les semis et les récoltes d'un cultivateur. De multiples excroissances télescopiques en forme de doigts peuvent récolter simultanément en plusieurs points d'une même plante, ou semer précisément plusieurs trous à la fois. Elle possède aussi un manipulateur polyvalent. Elle est un peu encombrante, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraFieldHand.description>
+  <LeftExtraFieldHand.description>Une main verte supplémentaire installée. Conçue pour accélérer les semis et les récoltes d'un cultivateur. De multiples excroissances télescopiques en forme de doigts peuvent récolter simultanément en plusieurs points d'une même plante, ou semer précisément plusieurs trous à la fois. Elle possède aussi un manipulateur polyvalent. Elle est un peu encombrante, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraFieldHand.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -310,16 +310,16 @@
   <!-- EN: extra field hand (right) -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
-  <RightExtraFieldHand.label>main de champ supplémentaire (droite)</RightExtraFieldHand.label>
+  <RightExtraFieldHand.label>main verte supplémentaire (droite)</RightExtraFieldHand.label>
 
   <!-- EN: an extra field hand (right) -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
-  <RightExtraFieldHand.labelNoun>une main de champ supplémentaire (droite)</RightExtraFieldHand.labelNoun>
+  <RightExtraFieldHand.labelNoun>une main verte supplémentaire (droite)</RightExtraFieldHand.labelNoun>
 
   <!-- EN: An installed extra field hand. Made to speed up the sowing and harvesting tasks of a farmer. Multiple telescoping finger-like protrusions can simultaneously harvest from several points on the same plant, or precisely sow several holes at once. It also has a general-purpose manipulator. It is somewhat ungainly, which slows down movement slightly.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <RightExtraFieldHand.description>Une main de champ supplémentaire installée. Conçue pour accélérer les semis et les récoltes d'un cultivateur. De multiples excroissances télescopiques en forme de doigts peuvent récolter simultanément en plusieurs points d'une même plante, ou semer précisément plusieurs trous à la fois. Elle possède aussi un manipulateur polyvalent. Elle est un peu encombrante, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraFieldHand.description>
+  <RightExtraFieldHand.description>Une main verte supplémentaire installée. Conçue pour accélérer les semis et les récoltes d'un cultivateur. De multiples excroissances télescopiques en forme de doigts peuvent récolter simultanément en plusieurs points d'une même plante, ou semer précisément plusieurs trous à la fois. Elle possède aussi un manipulateur polyvalent. Elle est un peu encombrante, ce qui ralentit légèrement les déplacements.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraFieldHand.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -357,7 +357,7 @@
 
   <!-- EN: An extra bioferrite power claw has been surgically implanted on this ghoul. It's jagged bioferrite digits are coated in a paralytic biotoxin.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LeftExtraNerveShredderClaw.description>Une griffe motorisée supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'une biotoxine paralysante.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraNerveShredderClaw.description>
+  <LeftExtraNerveShredderClaw.description>Une griffe énergétique supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'une biotoxine paralysante.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraNerveShredderClaw.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -395,7 +395,7 @@
 
   <!-- EN: An extra bioferrite power claw has been surgically implanted on this ghoul. It's jagged bioferrite digits are coated in a paralytic biotoxin.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <RightExtraNerveShredderClaw.description>Une griffe motorisée supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'une biotoxine paralysante.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraNerveShredderClaw.description>
+  <RightExtraNerveShredderClaw.description>Une griffe énergétique supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'une biotoxine paralysante.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraNerveShredderClaw.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -433,7 +433,7 @@
 
   <!-- EN: An extra bioferrite power claw has been surgically implanted on this ghoul. It's jagged bioferrite digits are coated in a deadlife venom.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <LeftExtraDeadlifeVenomClaw.description>Une griffe motorisée supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de résurrection.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraDeadlifeVenomClaw.description>
+  <LeftExtraDeadlifeVenomClaw.description>Une griffe énergétique supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de résurrection.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</LeftExtraDeadlifeVenomClaw.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
@@ -471,7 +471,7 @@
 
   <!-- EN: An extra bioferrite power claw has been surgically implanted on this ghoul. It's jagged bioferrite digits are coated in a deadlife venom.\n\nAs humans tend to lack experience using more than 2 arms, extra limbs start off as more of a hinderence than anything. They will incrementally improve over time. It takes up to a year to fully master them. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <RightExtraDeadlifeVenomClaw.description>Une griffe motorisée supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de résurrection.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraDeadlifeVenomClaw.description>
+  <RightExtraDeadlifeVenomClaw.description>Une griffe énergétique supplémentaire en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de résurrection.\n\nComme les humains manquent d'expérience pour utiliser plus de 2 bras, les membres supplémentaires sont au départ plus une gêne qu'autre chose. Ils s'améliorent progressivement avec le temps. Il faut jusqu'à un an pour les maîtriser pleinement.</RightExtraDeadlifeVenomClaw.description>
 
   <!-- EN: unwieldy -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->

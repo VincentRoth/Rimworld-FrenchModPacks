@@ -47,10 +47,10 @@
   <RC_Board_NoCapacity>Cette caravane n'a plus de place pour du fret.</RC_Board_NoCapacity>
 
   <!-- EN: No friendly or neutral settlement is within reach of this caravan. -->
-  <RC_Board_NoDestinations>Aucun établissement amical ou neutre n'est à portée de cette caravane.</RC_Board_NoDestinations>
+  <RC_Board_NoDestinations>Aucune colonie amicale ou neutre n'est à portée de cette caravane.</RC_Board_NoDestinations>
 
   <!-- EN: This settlement has nothing to ship right now. -->
-  <RC_Board_NoCargo>Cet établissement n'a rien à expédier pour le moment.</RC_Board_NoCargo>
+  <RC_Board_NoCargo>Cette colonie n'a rien à expédier pour le moment.</RC_Board_NoCargo>
 
   <!-- EN: No delivery job this caravan could complete in time. -->
   <RC_Board_NoFeasible>Aucune livraison que cette caravane pourrait mener à bien à temps.</RC_Board_NoFeasible>
@@ -83,7 +83,7 @@
   <RC_Accept>Accepter</RC_Accept>
 
   <!-- EN: The caravan is no longer at this settlement. -->
-  <RC_Accept_NotHere>La caravane n'est plus dans cet établissement.</RC_Accept_NotHere>
+  <RC_Accept_NotHere>La caravane n'est plus dans cette colonie.</RC_Accept_NotHere>
 
   <!-- EN: Someone has already taken this job. -->
   <RC_Accept_Taken>Quelqu'un a déjà pris cette mission.</RC_Accept_Taken>
@@ -101,11 +101,11 @@
 
   <!-- EN: {0} chemfuel -->
   <!-- Conserver tels quels : {0} -->
-  <RC_RewardChemfuel>{0} de carburant chimique</RC_RewardChemfuel>
+  <RC_RewardChemfuel>{0} de chemfuel</RC_RewardChemfuel>
 
   <!-- EN: {0} goodwill with {1} -->
   <!-- Conserver tels quels : {0} {1} -->
-  <RC_RewardGoodwill>{0} de bonne volonté avec {1}</RC_RewardGoodwill>
+  <RC_RewardGoodwill>{0} de relations avec {1}</RC_RewardGoodwill>
 
   <!-- EN: {0} honor -->
   <!-- Conserver tels quels : {0} -->
@@ -136,7 +136,7 @@
 
   <!-- EN: Failure costs goodwill with the sender: {0} if you break the seal or miss the deadline, {1} if the cargo is destroyed. -->
   <!-- Conserver tels quels : {0} {1} -->
-  <RC_TipFailure>L'échec coûte de la bonne volonté auprès de l'expéditeur : {0} si vous brisez le sceau ou ratez l'échéance, {1} si la cargaison est détruite.</RC_TipFailure>
+  <RC_TipFailure>L'échec dégrade vos relations avec l'expéditeur : {0} si vous brisez le sceau ou ratez l'échéance, {1} si la cargaison est détruite.</RC_TipFailure>
 
   <!-- EN: courier crate ({0}) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -168,7 +168,7 @@
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~57 car. (EN: 42) max=57 -->
-  <RC_StatusReturning>Retourner dans un établissement de {0} sous {1}</RC_StatusReturning>
+  <RC_StatusReturning>Retourner dans une colonie de {0} sous {1}</RC_StatusReturning>
 
   <!-- EN: Delivered -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -233,7 +233,7 @@
   <!-- EN: Break the seal on {0}?\n\nThe contract with {1} fails immediately and you lose {2} goodwill with them. This cannot be undone. -->
   <!-- Contexte: Dialogue de confirmation -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <RC_ConfirmBreakSeal>Briser le sceau de {0} ?\n\nLe contrat avec {1} échoue immédiatement et vous perdez {2} de bonne volonté auprès d'eux. Cette action est irréversible.</RC_ConfirmBreakSeal>
+  <RC_ConfirmBreakSeal>Briser le sceau de {0} ?\n\nLe contrat avec {1} échoue immédiatement et vous perdez {2} de relations avec eux. Cette action est irréversible.</RC_ConfirmBreakSeal>
 
   <!-- EN: Open this crate of {0}? It is no longer bound to a delivery contract. -->
   <!-- Contexte: Dialogue de confirmation -->
@@ -247,20 +247,20 @@
   <!-- EN: {1}\n\n{0} has hired you as their courier.\n\nCargo: {2} ({3}, worth {4}), sealed in a refrigerated courier crate.\nDestination: {5} ({6}).\nPayment on delivery: {7}.\n\nTake the crate to {5} and use the "Deliver" command there. If the seal is broken or the deadline passes, the contract fails and {0} will be displeased (up to -{8} goodwill). -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {1} {0} {2} {3} {4} {5} {6} {7} {8} -->
-  <RC_QuestDescription>{1}\n\n{0} vous a engagé comme coursier.\n\nCargaison : {2} ({3}, d'une valeur de {4}), scellée dans une caisse de coursier réfrigérée.\nDestination : {5} ({6}).\nPaiement à la livraison : {7}.\n\nApportez la caisse à {5} et utilisez-y la commande « Livrer ». Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et {0} sera mécontent (jusqu'à -{8} de bonne volonté).</RC_QuestDescription>
+  <RC_QuestDescription>{1}\n\n{0} vous a engagé comme coursier.\n\nCargaison : {2} ({3}, d'une valeur de {4}), scellée dans une caisse de coursier réfrigérée.\nDestination : {5} ({6}).\nPaiement à la livraison : {7}.\n\nApportez la caisse à {5} et utilisez-y la commande « Livrer ». Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et {0} sera mécontent (jusqu'à -{8} de relations).</RC_QuestDescription>
 
   <!-- EN: Update: the delivery can no longer be completed. Return the sealed crate to any settlement of {0} to close the contract without a penalty. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <RC_QuestDescriptionReturning>Mise à jour : la livraison ne peut plus être menée à bien. Rendez la caisse scellée à n'importe quel établissement de {0} pour clore le contrat sans pénalité.</RC_QuestDescriptionReturning>
+  <RC_QuestDescriptionReturning>Mise à jour : la livraison ne peut plus être menée à bien. Rendez la caisse scellée à n'importe quelle colonie de {0} pour clore le contrat sans pénalité.</RC_QuestDescriptionReturning>
 
   <!-- EN: {0} is sending {1} to {2}, a settlement of {3}, {4}. -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
-  <RC_Story_OtherFaction>{0} envoie {1} à {2}, un établissement de {3}, {4}.</RC_Story_OtherFaction>
+  <RC_Story_OtherFaction>{0} envoie {1} à {2}, une colonie de {3}, {4}.</RC_Story_OtherFaction>
 
   <!-- EN: {0} is sending {1} to {2}, one of their own settlements, {4}. -->
   <!-- Conserver tels quels : {0} {1} {2} {4} -->
-  <RC_Story_SameFaction>{0} envoie {1} à {2}, l'un de ses propres établissements, {4}.</RC_Story_SameFaction>
+  <RC_Story_SameFaction>{0} envoie {1} à {2}, l'une de ses propres colonies, {4}.</RC_Story_SameFaction>
 
   <!-- EN: as part of a regular shipment -->
   <RC_Story_DefaultClause>dans le cadre d'un envoi régulier</RC_Story_DefaultClause>
@@ -336,17 +336,17 @@
   <!-- EN: {0} is now hostile to you, but the courier contract for {1} still stands.\n\nYou can still deliver the crate to {2} ({3}) within {5} and collect the payment. If the seal is broken or the deadline passes, the contract fails and relations with {0} get worse (-{4} goodwill). -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {5} {4} -->
-  <RC_LetterClientHostileDeliver>{0} vous est désormais hostile, mais le contrat de coursier pour {1} tient toujours.\n\nVous pouvez encore livrer la caisse à {2} ({3}) sous {5} et toucher le paiement. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de bonne volonté).</RC_LetterClientHostileDeliver>
+  <RC_LetterClientHostileDeliver>{0} vous est désormais hostile, mais le contrat de coursier pour {1} tient toujours.\n\nVous pouvez encore livrer la caisse à {2} ({3}) sous {5} et toucher le paiement. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de relations).</RC_LetterClientHostileDeliver>
 
   <!-- EN: {0} is now hostile to you, but the courier contract for {1} still stands.\n\n{2} belongs to {0} too: you can only deliver the crate if relations improve within {5}. If the seal is broken or the deadline passes, the contract fails and relations with {0} get worse (-{4} goodwill). -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} {5} {4} -->
-  <RC_LetterClientHostileWait>{0} vous est désormais hostile, mais le contrat de coursier pour {1} tient toujours.\n\n{2} appartient aussi à {0} : vous ne pourrez livrer la caisse que si les relations s'améliorent sous {5}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de bonne volonté).</RC_LetterClientHostileWait>
+  <RC_LetterClientHostileWait>{0} vous est désormais hostile, mais le contrat de coursier pour {1} tient toujours.\n\n{2} appartient aussi à {0} : vous ne pourrez livrer la caisse que si les relations s'améliorent sous {5}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de relations).</RC_LetterClientHostileWait>
 
   <!-- EN: {0} is now hostile to you, but they still expect their cargo back ({1}).\n\nYou can only return the crate to one of their settlements if relations improve within {5}. If the seal is broken or the deadline passes, the contract fails and relations with {0} get worse (-{4} goodwill). -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {5} {4} -->
-  <RC_LetterClientHostileReturn>{0} vous est désormais hostile, mais attend toujours qu'on lui rende sa cargaison ({1}).\n\nVous ne pourrez rendre la caisse à l'un de ses établissements que si les relations s'améliorent sous {5}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de bonne volonté).</RC_LetterClientHostileReturn>
+  <RC_LetterClientHostileReturn>{0} vous est désormais hostile, mais attend toujours qu'on lui rende sa cargaison ({1}).\n\nVous ne pourrez rendre la caisse à l'une de ses colonies que si les relations s'améliorent sous {5}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {0} se dégradent (-{4} de relations).</RC_LetterClientHostileReturn>
 
   <!-- EN: Courier contract failed -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
@@ -356,7 +356,7 @@
   <!-- EN: The delivery of {0} for {1} has failed: {2}\n\nGoodwill with {1}: -{3}. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} -->
-  <RC_LetterFailedText>La livraison de {0} pour {1} a échoué : {2}\n\nBonne volonté avec {1} : -{3}.</RC_LetterFailedText>
+  <RC_LetterFailedText>La livraison de {0} pour {1} a échoué : {2}\n\nRelations avec {1} : -{3}.</RC_LetterFailedText>
 
   <!-- EN: the deadline passed before the cargo was delivered. -->
   <RC_FailReason_Expired>l'échéance est passée avant que la cargaison ne soit livrée.</RC_FailReason_Expired>
@@ -378,12 +378,12 @@
   <!-- EN: The delivery of {0} to {1} cannot be completed: {2}\n\nReturn the sealed crate to any settlement of {3} within {4} to close the contract without a penalty. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} -->
-  <RC_LetterReturnText>La livraison de {0} à {1} ne peut pas être menée à bien : {2}\n\nRendez la caisse scellée à n'importe quel établissement de {3} sous {4} pour clore le contrat sans pénalité.</RC_LetterReturnText>
+  <RC_LetterReturnText>La livraison de {0} à {1} ne peut pas être menée à bien : {2}\n\nRendez la caisse scellée à n'importe quelle colonie de {3} sous {4} pour clore le contrat sans pénalité.</RC_LetterReturnText>
 
   <!-- EN: The delivery of {0} to {1} cannot be completed: {2}\n\nThe cargo must go back to {3}, but they are hostile to you: you can only return it to one of their settlements if relations improve within {4}. If the seal is broken or the deadline passes, the contract fails and relations with {3} get worse (-{5} goodwill). -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {0} {1} {2} {3} {4} {5} -->
-  <RC_LetterReturnHostileText>La livraison de {0} à {1} ne peut pas être menée à bien : {2}\n\nLa cargaison doit retourner chez {3}, mais ils vous sont hostiles : vous ne pourrez la rendre à l'un de leurs établissements que si les relations s'améliorent sous {4}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {3} se dégradent (-{5} de bonne volonté).</RC_LetterReturnHostileText>
+  <RC_LetterReturnHostileText>La livraison de {0} à {1} ne peut pas être menée à bien : {2}\n\nLa cargaison doit retourner chez {3}, mais ils vous sont hostiles : vous ne pourrez la rendre à l'une de leurs colonies que si les relations s'améliorent sous {4}. Si le sceau est brisé ou si l'échéance est dépassée, le contrat échoue et les relations avec {3} se dégradent (-{5} de relations).</RC_LetterReturnHostileText>
 
   <!-- EN: the recipient no longer exists. -->
   <RC_ReturnWhy_Gone>le destinataire n'existe plus.</RC_ReturnWhy_Gone>
@@ -460,12 +460,12 @@
   <!-- EN: Base goodwill penalty: {0} -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <RC_Settings_FailureBase>Pénalité de base de bonne volonté : {0}</RC_Settings_FailureBase>
+  <RC_Settings_FailureBase>Pénalité de base sur les relations : {0}</RC_Settings_FailureBase>
 
   <!-- EN: Extra -1 goodwill per {0} silver of cargo value -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Conserver tels quels : {0} -->
-  <RC_Settings_FailurePerSilver>-1 de bonne volonté supplémentaire par tranche de {0} d'argent de valeur de cargaison</RC_Settings_FailurePerSilver>
+  <RC_Settings_FailurePerSilver>-1 de relations supplémentaire par tranche de {0} d'argent de valeur de cargaison</RC_Settings_FailurePerSilver>
 
   <!-- EN: Time to return undeliverable cargo: {0} days -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->

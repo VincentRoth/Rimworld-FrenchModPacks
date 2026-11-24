@@ -54,11 +54,11 @@
   <!-- EN: Uranium slugs -->
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <Cinder_ErodedSniperBase.comps.CompRefuelable.fuelGizmoLabel>Balles d'uranium</Cinder_ErodedSniperBase.comps.CompRefuelable.fuelGizmoLabel>
+  <Cinder_ErodedSniperBase.comps.CompRefuelable.fuelGizmoLabel>Obus en uranium</Cinder_ErodedSniperBase.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: No slugs -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <Cinder_ErodedSniperBase.comps.CompRefuelable.outOfFuelMessage>Plus de balles</Cinder_ErodedSniperBase.comps.CompRefuelable.outOfFuelMessage>
+  <Cinder_ErodedSniperBase.comps.CompRefuelable.outOfFuelMessage>Pas d'obus</Cinder_ErodedSniperBase.comps.CompRefuelable.outOfFuelMessage>
 
   <!-- EN: Change to walking mode -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -71,7 +71,7 @@
   <!-- EN: walker uranium slug turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <Cinder_ErodedSniperBase.label>tourelle à balles d'uranium marcheuse</Cinder_ErodedSniperBase.label>
+  <Cinder_ErodedSniperBase.label>tourelle de précision marcheuse</Cinder_ErodedSniperBase.label>
 
   <!-- EN: A movable armor-piercing turret. There are many strange tentacles wrapped around the turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -80,21 +80,21 @@
   <!-- EN: eroded uranium slug cannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <Cinder_GunErodedSniper.label>canon à balles d'uranium érodé</Cinder_GunErodedSniper.label>
+  <Cinder_GunErodedSniper.label>canon de précision érodé</Cinder_GunErodedSniper.label>
 
   <!-- EN: An eroded self-loading uranium slug cannon designed to attach to a turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Cinder_GunErodedSniper.description>Un canon à balles d'uranium érodé, à chargement automatique, conçu pour se fixer sur une tourelle.</Cinder_GunErodedSniper.description>
+  <Cinder_GunErodedSniper.description>Un canon de précision érodé, à chargement automatique, conçu pour se fixer sur une tourelle.</Cinder_GunErodedSniper.description>
 
   <!-- EN: eroded uranium slug cannon -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <Cinder_GunErodedSniper.verbs.Verb_Shoot.label>canon à balles d'uranium érodé</Cinder_GunErodedSniper.verbs.Verb_Shoot.label>
+  <Cinder_GunErodedSniper.verbs.Verb_Shoot.label>canon de précision érodé</Cinder_GunErodedSniper.verbs.Verb_Shoot.label>
 
   <!-- EN: walker rocketswarm launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <Cinder_RocketswarmLauncher.label>lanceur d'essaim de roquettes marcheur</Cinder_RocketswarmLauncher.label>
+  <Cinder_RocketswarmLauncher.label>lance-roquettes multiples marcheur</Cinder_RocketswarmLauncher.label>
 
   <!-- EN: A movable emergency-defense launcher that fires a single barrage of rockets covering a large area. The turret does not fire until someone activates it. It is very effective against large groups of weaker combatants, but less effective against small numbers of armored targets. Once fired, it must cool off for hours and be reloaded to fire again. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -133,16 +133,16 @@
   <!-- EN: rocketswarm tube -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <Cinder_GunRocketswarmLauncher.label>tube d'essaim de roquettes</Cinder_GunRocketswarmLauncher.label>
+  <Cinder_GunRocketswarmLauncher.label>tube lance-roquettes multiples</Cinder_GunRocketswarmLauncher.label>
 
   <!-- EN: A rocketswarm tube of the type usually mounted on a rocketswarm launcher turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Cinder_GunRocketswarmLauncher.description>Un tube d'essaim de roquettes du type habituellement monté sur une tourelle lanceur d'essaim de roquettes.</Cinder_GunRocketswarmLauncher.description>
+  <Cinder_GunRocketswarmLauncher.description>Un tube lance-roquettes multiples du type habituellement monté sur une tourelle lance-roquettes multiples.</Cinder_GunRocketswarmLauncher.description>
 
   <!-- EN: rocketswarm tube -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <Cinder_GunRocketswarmLauncher.verbs.Verb_Shoot.label>tube d'essaim de roquettes</Cinder_GunRocketswarmLauncher.verbs.Verb_Shoot.label>
+  <Cinder_GunRocketswarmLauncher.verbs.Verb_Shoot.label>tube lance-roquettes multiples</Cinder_GunRocketswarmLauncher.verbs.Verb_Shoot.label>
 
   <!-- EN: walker tactical turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -178,7 +178,7 @@
   <!-- EN: tactical turret gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <Cinder_TacticalTurretGun.label>fusil de tourelle tactique</Cinder_TacticalTurretGun.label>
+  <Cinder_TacticalTurretGun.label>canon de tourelle tactique</Cinder_TacticalTurretGun.label>
 
   <!-- EN: A simple automatic gun made to be mounted on a turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -187,7 +187,7 @@
   <!-- EN: tactical turret gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <Cinder_TacticalTurretGun.verbs.Verb_Shoot.label>fusil de tourelle tactique</Cinder_TacticalTurretGun.verbs.Verb_Shoot.label>
+  <Cinder_TacticalTurretGun.verbs.Verb_Shoot.label>canon de tourelle tactique</Cinder_TacticalTurretGun.verbs.Verb_Shoot.label>
 
   <!-- EN: tactical turret bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -221,7 +221,7 @@
   <!-- EN: rocketswarm tube -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <Cinder_GunRocketswarmLauncher.verbs.Verb_ShootMortarCE.label>tube d'essaim de roquettes</Cinder_GunRocketswarmLauncher.verbs.Verb_ShootMortarCE.label>
+  <Cinder_GunRocketswarmLauncher.verbs.Verb_ShootMortarCE.label>tube lance-roquettes multiples</Cinder_GunRocketswarmLauncher.verbs.Verb_ShootMortarCE.label>
 
   <!-- EN: Change to walking mode -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

@@ -182,35 +182,35 @@
     <li>questName(isFirstQuest==false)-&gt;[farmType] [adjective]</li>
     <li>questName(isFirstQuest==false)-&gt;[detected] : [farmType]</li>
     <li>questName(isFirstQuest==false)-&gt;[farmType] de [enemyFaction_name]</li>
-    <li>questName(isFirstQuest==false)-&gt;Ferme de [cropType]</li>
-    <li>adjective-&gt;Fertile</li>
-    <li>adjective-&gt;Prospère</li>
-    <li>adjective-&gt;Reculé</li>
-    <li>adjective-&gt;Caché</li>
-    <li>adjective-&gt;Défendu</li>
-    <li>adjective-&gt;Généreux</li>
-    <li>adjective-&gt;Luxuriant</li>
+    <li>questName(isFirstQuest==false)-&gt;Ferme [cropType]</li>
+    <li>adjective-&gt;fertile</li>
+    <li>adjective-&gt;prospère</li>
+    <li>adjective-&gt;difficile d'accès</li>
+    <li>adjective-&gt;introuvable</li>
+    <li>adjective-&gt;sous bonne garde</li>
+    <li>adjective-&gt;aux récoltes généreuses</li>
+    <li>adjective-&gt;en pleine floraison</li>
     <li>farmType-&gt;Ferme</li>
     <li>farmType-&gt;Métairie</li>
     <li>farmType-&gt;Colonie agricole</li>
     <li>farmType-&gt;Avant-poste agricole</li>
     <li>farmType-&gt;Plantation</li>
     <li>farmType-&gt;Ranch</li>
-    <li>cropType-&gt;maïs</li>
-    <li>cropType-&gt;riz</li>
-    <li>cropType-&gt;pommes de terre</li>
-    <li>cropType-&gt;herbe à foin</li>
-    <li>detected-&gt;Détecté</li>
-    <li>detected-&gt;Découvert</li>
+    <li>cropType-&gt;de maïs</li>
+    <li>cropType-&gt;de riz</li>
+    <li>cropType-&gt;de pommes de terre</li>
+    <li>cropType-&gt;d'herbe à foin</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
     <li>detected-&gt;À proximité</li>
-    <li>detected-&gt;Localisé</li>
-    <li>detected-&gt;Trouvé</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;En vue</li>
   </OpportunitySite_FarmingOutpost.questNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_FarmingOutpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_FarmingOutpost.root.nodes.9.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_FarmingOutpost.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
+  <OpportunitySite_FarmingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_FarmingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

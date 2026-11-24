@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: 
+    <li>place_end->WordParts/PlaceEndings</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesFiles>
+    <li>place_end-&gt;WordParts/PlaceEndings</li>
+  </OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesFiles>
+
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_AbandonedHussarPlatform.LetterLabelQuestExpired.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_AbandonedHussarPlatform.LetterLabelQuestExpired.slateRef>
+  <OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_AbandonedHussarPlatform.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

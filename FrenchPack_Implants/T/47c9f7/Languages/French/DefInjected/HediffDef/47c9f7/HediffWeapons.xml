@@ -4,16 +4,16 @@
   <!-- EN: hand talon module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <HandTalonModule.label>module de serre de main</HandTalonModule.label>
+  <HandTalonModule.label>module de main griffue</HandTalonModule.label>
 
   <!-- EN: a hand talon module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <HandTalonModule.labelNoun>un module de serre de main</HandTalonModule.labelNoun>
+  <HandTalonModule.labelNoun>un module de main griffue</HandTalonModule.labelNoun>
 
   <!-- EN: An installed hand talon module. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <HandTalonModule.description>Un module de serre de main installé.</HandTalonModule.description>
+  <HandTalonModule.description>Un module de main griffue installé.</HandTalonModule.description>
 
   <!-- EN: elbow blade module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
@@ -32,29 +32,29 @@
   <!-- EN: knee spike module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <KneeSpikeModule.label>module de pointe de genou</KneeSpikeModule.label>
+  <KneeSpikeModule.label>module de pic de genou</KneeSpikeModule.label>
 
   <!-- EN: a knee spike module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <KneeSpikeModule.labelNoun>un module de pointe de genou</KneeSpikeModule.labelNoun>
+  <KneeSpikeModule.labelNoun>un module de pic de genou</KneeSpikeModule.labelNoun>
 
   <!-- EN: An installed knee spike module. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <KneeSpikeModule.description>Un module de pointe de genou installé.</KneeSpikeModule.description>
+  <KneeSpikeModule.description>Un module de pic de genou installé.</KneeSpikeModule.description>
 
   <!-- EN: venom talon module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <VenomTalonModule.label>module de serre venimeuse</VenomTalonModule.label>
+  <VenomTalonModule.label>module de griffe venimeuse</VenomTalonModule.label>
 
   <!-- EN: a venom talon module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <VenomTalonModule.labelNoun>un module de serre venimeuse</VenomTalonModule.labelNoun>
+  <VenomTalonModule.labelNoun>un module de griffe venimeuse</VenomTalonModule.labelNoun>
 
   <!-- EN: An installed venom talon module. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <VenomTalonModule.description>Un module de serre venimeuse installé.</VenomTalonModule.description>
+  <VenomTalonModule.description>Un module de griffe venimeuse installé.</VenomTalonModule.description>
 
 </LanguageData>

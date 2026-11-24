@@ -23,7 +23,6 @@
   <!-- EN: Zlobin Revolver -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ZlobinRevolver.verbs.Verb_Shoot.label>revolver Zlobin</DMS_ZlobinRevolver.verbs.Verb_Shoot.label>
 
   <!-- EN: subsonic bullet -->
@@ -37,7 +36,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <DMS_ZlobinRifle.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</DMS_ZlobinRifle.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
   <!-- EN: stock -->
@@ -62,7 +60,6 @@
   <!-- EN: Zlobin rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ZlobinRifle.verbs.Verb_Shoot.label>fusil Zlobin</DMS_ZlobinRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: subsonic bullet -->
@@ -92,7 +89,6 @@
   <!-- EN: Vykhlop rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_VykhlopRifle.verbs.Verb_Shoot.label>fusil Vykhlop</DMS_VykhlopRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: subsonic bullet -->
@@ -122,7 +118,6 @@
   <!-- EN: Mikhail Machinegun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_PKM.verbs.Verb_Shoot.label>mitrailleuse Mikhaïl</DMS_PKM.verbs.Verb_Shoot.label>
 
   <!-- EN: Barrikada slug -->
@@ -170,7 +165,7 @@
   <!-- EN: Tula combat shotgun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <DMS_KS23K.label>fusil de combat Toula</DMS_KS23K.label>
+  <DMS_KS23K.label>fusil à pompe de combat Toula</DMS_KS23K.label>
 
   <!-- EN: A modernized large-caliber shotgun, fed by detachable box magazines to deliver sustained fire suppression. The metal slugs it uses are remarkably effective even against heavily armored targets. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -179,8 +174,7 @@
   <!-- EN: Tula combat shotgun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_KS23K.verbs.Verb_Shoot_AmmoSwitch.label>fusil de combat Toula</DMS_KS23K.verbs.Verb_Shoot_AmmoSwitch.label>
+  <DMS_KS23K.verbs.Verb_Shoot_AmmoSwitch.label>fusil à pompe de combat Toula</DMS_KS23K.verbs.Verb_Shoot_AmmoSwitch.label>
 
   <!-- EN: solid slug -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -240,7 +234,6 @@
   <!-- EN: Yekaterin Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_YekaterinRifle.verbs.Verb_Shoot.label>fusil Yekaterin</DMS_YekaterinRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -265,7 +258,6 @@
   <!-- EN: Atlant Grenade Launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_AtlantGrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades Atlant</DMS_AtlantGrenadeLauncher.verbs.Verb_Shoot.label>
 
   <!-- EN: grenade round -->

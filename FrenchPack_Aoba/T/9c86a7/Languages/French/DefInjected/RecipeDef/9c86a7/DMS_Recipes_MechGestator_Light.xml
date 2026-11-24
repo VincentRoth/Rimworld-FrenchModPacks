@@ -8,11 +8,11 @@
   <!-- EN: gestate hyrax -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <DMS_Make_Hyrax.label>gestation de daman</DMS_Make_Hyrax.label>
+  <DMS_Make_Hyrax.label>produire un daman</DMS_Make_Hyrax.label>
 
   <!-- EN: Gestate a hyrax Automatroid. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Hyrax.description>Gestation d'un automatroïde daman.</DMS_Make_Hyrax.description>
+  <DMS_Make_Hyrax.description>Produit un automatroïde daman.</DMS_Make_Hyrax.description>
 
   <!-- EN: Gestating mech. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
@@ -21,11 +21,11 @@
   <!-- EN: gestate falcon -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <DMS_Make_Falcon.label>gestation de faucon</DMS_Make_Falcon.label>
+  <DMS_Make_Falcon.label>produire un faucon</DMS_Make_Falcon.label>
 
   <!-- EN: Gestate a Falcon Automatroid. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Falcon.description>Gestation d'un automatroïde faucon.</DMS_Make_Falcon.description>
+  <DMS_Make_Falcon.description>Produit un automatroïde faucon.</DMS_Make_Falcon.description>
 
   <!-- EN: Gestating mech. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
@@ -34,11 +34,11 @@
   <!-- EN: Gestate Noctula -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <DMS_Make_Noctula.label>gestation de noctule</DMS_Make_Noctula.label>
+  <DMS_Make_Noctula.label>produire une noctule</DMS_Make_Noctula.label>
 
   <!-- EN: Gestate a Noctula Automatroid. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Noctula.description>Gestation d'un automatroïde noctule.</DMS_Make_Noctula.description>
+  <DMS_Make_Noctula.description>Produit un automatroïde noctule.</DMS_Make_Noctula.description>
 
   <!-- EN: Gestating mech. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
@@ -47,11 +47,11 @@
   <!-- EN: Gestate Dogge -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <DMS_Make_Dogge.label>gestation de dogge</DMS_Make_Dogge.label>
+  <DMS_Make_Dogge.label>produire un dogge</DMS_Make_Dogge.label>
 
   <!-- EN: Gestate a Dogge Automatroid. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Dogge.description>Gestation d'un automatroïde dogge.</DMS_Make_Dogge.description>
+  <DMS_Make_Dogge.description>Produit un automatroïde dogge.</DMS_Make_Dogge.description>
 
   <!-- EN: Gestating mech. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
@@ -60,11 +60,11 @@
   <!-- EN: Gestate Soldat -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <DMS_Make_Soldat.label>gestation de soldat</DMS_Make_Soldat.label>
+  <DMS_Make_Soldat.label>produire un soldat</DMS_Make_Soldat.label>
 
   <!-- EN: Gestate a Soldat Automatroid. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Soldat.description>Gestation d'un automatroïde soldat.</DMS_Make_Soldat.description>
+  <DMS_Make_Soldat.description>Produit un automatroïde soldat.</DMS_Make_Soldat.description>
 
   <!-- EN: Gestating mech. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
@@ -73,11 +73,11 @@
   <!-- EN: Gestate Grenadier -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <DMS_Make_Grenadier.label>gestation de grenadier</DMS_Make_Grenadier.label>
+  <DMS_Make_Grenadier.label>produire un grenadier</DMS_Make_Grenadier.label>
 
   <!-- EN: Gestate a Grenadier Automatroid. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Grenadier.description>Gestation d'un automatroïde grenadier.</DMS_Make_Grenadier.description>
+  <DMS_Make_Grenadier.description>Produit un automatroïde grenadier.</DMS_Make_Grenadier.description>
 
   <!-- EN: Gestating mech. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
@@ -86,10 +86,10 @@
   <!-- EN: Gestate Sergeant -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <DMS_Make_Sergeant.label>gestation de sergent</DMS_Make_Sergeant.label>
+  <DMS_Make_Sergeant.label>produire un sergent</DMS_Make_Sergeant.label>
 
   <!-- EN: Gestate a sergeant Automatroid. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Sergeant.description>Gestation d'un automatroïde sergent.</DMS_Make_Sergeant.description>
+  <DMS_Make_Sergeant.description>Produit un automatroïde sergent.</DMS_Make_Sergeant.description>
 
 </LanguageData>

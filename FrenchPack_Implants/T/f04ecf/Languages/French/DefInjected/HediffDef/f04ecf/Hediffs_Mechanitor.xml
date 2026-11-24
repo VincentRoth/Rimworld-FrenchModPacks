@@ -13,7 +13,6 @@
   <!-- EN: signal booster -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <SignalBoosterImplant.labelNoun>amplificateur de signal</SignalBoosterImplant.labelNoun>
 
   <!-- EN: warprogrammer interface -->
@@ -28,7 +27,6 @@
   <!-- EN: warprogrammer interface -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <WarprogrammerInterfaceImplant.labelNoun>interface de warprogrammeur</WarprogrammerInterfaceImplant.labelNoun>
 
   <!-- EN: remote resurrector -->
@@ -38,12 +36,11 @@
 
   <!-- EN: An implant which allows the mechanitor to externally supercharging a recently-killed, allied mechanoid's self-repair processes, provided they have enough bandwidth to take that mech under their control.\n\nThis implant can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its range. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <RemoteResurrectorImplant.description>Un implant qui permet au mechanitor de suralimenter à distance les processus d'autoréparation d'un mécanoïde allié récemment tué, à condition de disposer de assez de bande passante pour le prendre sous son contrôle.\n\nCet implant peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour en accroître la portée.</RemoteResurrectorImplant.description>
+  <RemoteResurrectorImplant.description>Un implant qui permet au mechanitor de suralimenter à distance les processus d'autoréparation d'un mécanoïde allié récemment tué, à condition de disposer d'assez de bande passante pour le prendre sous son contrôle.\n\nCet implant peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour en accroître la portée.</RemoteResurrectorImplant.description>
 
   <!-- EN: remote resurrector -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <RemoteResurrectorImplant.labelNoun>résurrecteur à distance</RemoteResurrectorImplant.labelNoun>
 
   <!-- EN: remote dominator -->
@@ -58,7 +55,6 @@
   <!-- EN: remote dominator -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <RemoteDominatorImplant.labelNoun>dominateur à distance</RemoteDominatorImplant.labelNoun>
 
   <!-- EN: mechwomb -->
@@ -73,7 +69,6 @@
   <!-- EN: mechwomb -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <MechwombImplant.labelNoun>utérus mécanoïde</MechwombImplant.labelNoun>
 
 </LanguageData>

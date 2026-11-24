@@ -8,7 +8,6 @@
   <!-- EN: basalt slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « basalt ») : à relire -->
   <KS_StoneSlabsMashedBasalt.label>dalle en basalte</KS_StoneSlabsMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -18,7 +17,6 @@
   <!-- EN: basalt R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « basalt ») : à relire -->
   <KS_StoneSlabsRoughMashedBasalt.label>dalle brute en basalte</KS_StoneSlabsRoughMashedBasalt.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -28,7 +26,6 @@
   <!-- EN: basalt T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « basalt ») : à relire -->
   <KS_StoneSlabsTexMashedBasalt.label>dalle texturée en basalte</KS_StoneSlabsTexMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -38,7 +35,6 @@
   <!-- EN: basalt random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomMashedBasalt.label>carrelage irrégulier en basalte</KS_StoneRandomMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -48,7 +44,6 @@
   <!-- EN: basalt random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomMixedMashedBasalt.label>carrelage irrégulier en basalte (panaché)</KS_StoneRandomMixedMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -58,7 +53,6 @@
   <!-- EN: basalt random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomRoughMashedBasalt.label>carrelage irrégulier en basalte (brut)</KS_StoneRandomRoughMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -68,7 +62,6 @@
   <!-- EN: basalt random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomRoughMixedMashedBasalt.label>carrelage irrégulier en basalte (brut, panaché)</KS_StoneRandomRoughMixedMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -78,7 +71,6 @@
   <!-- EN: basalt random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomLengthsMashedBasalt.label>carrelage à longueurs variées en basalte</KS_StoneRandomLengthsMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -88,7 +80,6 @@
   <!-- EN: basalt random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomLengthsMixedMashedBasalt.label>carrelage à longueurs variées en basalte (panaché)</KS_StoneRandomLengthsMixedMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -98,7 +89,6 @@
   <!-- EN: basalt random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomLengthsRoughMashedBasalt.label>carrelage à longueurs variées en basalte (brut)</KS_StoneRandomLengthsRoughMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -108,7 +98,6 @@
   <!-- EN: basalt random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « basalt ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedMashedBasalt.label>carrelage à longueurs variées en basalte (brut, panaché)</KS_StoneRandomLengthsRoughMixedMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -118,7 +107,6 @@
   <!-- EN: basalt herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « basalt ») : à relire -->
   <KS_StoneHerringboneMashedBasalt.label>carrelage à bâtons rompus en basalte</KS_StoneHerringboneMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -128,7 +116,6 @@
   <!-- EN: basalt pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « basalt ») : à relire -->
   <KS_StonePinwheelMashedBasalt.label>carrelage à moulinets en basalte</KS_StonePinwheelMashedBasalt.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -138,7 +125,6 @@
   <!-- EN: basalt hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « basalt ») : à relire -->
   <KS_StoneHexagonMashedBasalt.label>carrelage hexagonal en basalte</KS_StoneHexagonMashedBasalt.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -148,7 +134,6 @@
   <!-- EN: basalt hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « basalt ») : à relire -->
   <KS_StoneHexagonMixedMashedBasalt.label>carrelage hexagonal en basalte (panaché)</KS_StoneHexagonMixedMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -158,7 +143,6 @@
   <!-- EN: basalt hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « basalt ») : à relire -->
   <KS_StoneHexagonRoughMashedBasalt.label>carrelage hexagonal en basalte (brut)</KS_StoneHexagonRoughMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -168,7 +152,6 @@
   <!-- EN: basalt hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « basalt ») : à relire -->
   <KS_StoneHexagonRoughMixedMashedBasalt.label>carrelage hexagonal en basalte (brut, panaché)</KS_StoneHexagonRoughMixedMashedBasalt.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -178,7 +161,6 @@
   <!-- EN: basalt braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « basalt ») : à relire -->
   <KS_StoneBraidedOctagonMashedBasalt.label>carrelage à octogones tressés en basalte</KS_StoneBraidedOctagonMashedBasalt.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -188,7 +170,6 @@
   <!-- EN: basalt C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « basalt ») : à relire -->
   <KS_CStoneBraidedMashedBasalt.label>carrelage tressé en basalte (carré)</KS_CStoneBraidedMashedBasalt.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -198,7 +179,6 @@
   <!-- EN: basalt I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « basalt ») : à relire -->
   <KS_IStoneBraidedMashedBasalt.label>carrelage tressé en basalte (croisement)</KS_IStoneBraidedMashedBasalt.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -208,7 +188,6 @@
   <!-- EN: basalt H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « basalt ») : à relire -->
   <KS_HStoneBraidedMashedBasalt.label>carrelage tressé en basalte (H)</KS_HStoneBraidedMashedBasalt.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -218,7 +197,6 @@
   <!-- EN: basalt V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « basalt ») : à relire -->
   <KS_VStoneBraidedMashedBasalt.label>carrelage tressé en basalte (V)</KS_VStoneBraidedMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -228,7 +206,6 @@
   <!-- EN: basalt basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « basalt ») : à relire -->
   <KS_StoneBasketWeaveMashedBasalt.label>carrelage à vannerie en basalte</KS_StoneBasketWeaveMashedBasalt.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -238,7 +215,6 @@
   <!-- EN: basalt ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « basalt ») : à relire -->
   <KS_StoneRibbonMashedBasalt.label>pavage à ruban en basalte</KS_StoneRibbonMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -248,7 +224,6 @@
   <!-- EN: basalt octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « basalt ») : à relire -->
   <KS_StoneOctasquareMashedBasalt.label>carrelage octocarré en basalte</KS_StoneOctasquareMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -258,7 +233,6 @@
   <!-- EN: basalt windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « basalt ») : à relire -->
   <KS_StoneWindowpaneMashedBasalt.label>carrelage à croisillons en basalte</KS_StoneWindowpaneMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -268,7 +242,6 @@
   <!-- EN: basalt grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « basalt ») : à relire -->
   <KS_StoneGridSimpleMashedBasalt.label>carrelage quadrillé en basalte</KS_StoneGridSimpleMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -278,7 +251,6 @@
   <!-- EN: basalt grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « basalt ») : à relire -->
   <KS_StoneSimpleMosaicMashedBasalt.label>carrelage quadrillé en basalte (panaché)</KS_StoneSimpleMosaicMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -288,7 +260,6 @@
   <!-- EN: basalt tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « basalt ») : à relire -->
   <KS_StoneTinySimpleMosaicMashedBasalt.label>carrelage à petits carreaux en basalte (panaché)</KS_StoneTinySimpleMosaicMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -298,7 +269,6 @@
   <!-- EN: basalt grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « basalt ») : à relire -->
   <KS_StoneGridRoughMashedBasalt.label>carrelage quadrillé en basalte (brut)</KS_StoneGridRoughMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -308,7 +278,6 @@
   <!-- EN: basalt crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « basalt ») : à relire -->
   <KS_StoneCrosshatchMashedBasalt.label>carrelage croisé en basalte</KS_StoneCrosshatchMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -318,7 +287,6 @@
   <!-- EN: basalt crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « basalt ») : à relire -->
   <KS_StoneCrosshatchMixedMashedBasalt.label>carrelage croisé en basalte (panaché)</KS_StoneCrosshatchMixedMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -328,7 +296,6 @@
   <!-- EN: basalt crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « basalt ») : à relire -->
   <KS_StoneCrosshatchRoughMashedBasalt.label>carrelage croisé en basalte (brut)</KS_StoneCrosshatchRoughMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -338,7 +305,6 @@
   <!-- EN: basalt crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « basalt ») : à relire -->
   <KS_StoneCrosshatchRoughMixedMashedBasalt.label>carrelage croisé en basalte (brut, panaché)</KS_StoneCrosshatchRoughMixedMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -348,7 +314,6 @@
   <!-- EN: basalt staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « basalt ») : à relire -->
   <KS_StoneStaggeredMashedBasalt.label>carrelage à joints décalés en basalte</KS_StoneStaggeredMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -358,7 +323,6 @@
   <!-- EN: basalt staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « basalt ») : à relire -->
   <KS_StoneStaggeredMixedMashedBasalt.label>carrelage à joints décalés en basalte (panaché)</KS_StoneStaggeredMixedMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -368,7 +332,6 @@
   <!-- EN: basalt staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « basalt ») : à relire -->
   <KS_StoneStaggeredRoughMashedBasalt.label>carrelage à joints décalés en basalte (brut)</KS_StoneStaggeredRoughMashedBasalt.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -378,7 +341,6 @@
   <!-- EN: basalt staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « basalt ») : à relire -->
   <KS_StoneStaggeredRoughMixedMashedBasalt.label>carrelage à joints décalés en basalte (brut, panaché)</KS_StoneStaggeredRoughMixedMashedBasalt.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -388,7 +350,6 @@
   <!-- EN: basalt double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « basalt ») : à relire -->
   <KS_StoneDoubleDiamondMashedBasalt.label>carrelage à double losange en basalte</KS_StoneDoubleDiamondMashedBasalt.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -398,7 +359,6 @@
   <!-- EN: basalt fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « basalt ») : à relire -->
   <KS_StoneFishScaleMashedBasalt.label>pavage à écailles en basalte</KS_StoneFishScaleMashedBasalt.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -408,7 +368,6 @@
   <!-- EN: basalt circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « basalt ») : à relire -->
   <KS_StoneCircularRoughMashedBasalt.label>pavage circulaire en basalte</KS_StoneCircularRoughMashedBasalt.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -418,7 +377,6 @@
   <!-- EN: basalt gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « basalt ») : à relire -->
   <KS_StoneGravelMashedBasalt.label>pavage de gravier en basalte</KS_StoneGravelMashedBasalt.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -428,7 +386,6 @@
   <!-- EN: basalt checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « basalt ») : à relire -->
   <KS_StoneChequeredMashedBasalt.label>carrelage à damier en basalte</KS_StoneChequeredMashedBasalt.label>
 
 </LanguageData>

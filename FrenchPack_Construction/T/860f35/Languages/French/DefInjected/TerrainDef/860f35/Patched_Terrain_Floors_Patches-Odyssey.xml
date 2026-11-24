@@ -8,7 +8,6 @@
   <!-- EN: vacstone slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « vacstone ») : à relire -->
   <KS_StoneSlabsVacstone.label>dalle en vaccolithe</KS_StoneSlabsVacstone.label>
 
   <!-- EN: Simple flooring made with stone slabs. Pretty but takes some time to lay. -->
@@ -18,7 +17,6 @@
   <!-- EN: obsidian slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « obsidian ») : à relire -->
   <KS_StoneSlabsObsidian.label>dalle en obsidienne</KS_StoneSlabsObsidian.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -28,7 +26,6 @@
   <!-- EN: vacstone R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « vacstone ») : à relire -->
   <KS_StoneSlabsRoughVacstone.label>dalle brute en vaccolithe</KS_StoneSlabsRoughVacstone.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -38,7 +35,6 @@
   <!-- EN: obsidian R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « obsidian ») : à relire -->
   <KS_StoneSlabsRoughObsidian.label>dalle brute en obsidienne</KS_StoneSlabsRoughObsidian.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -48,7 +44,6 @@
   <!-- EN: vacstone T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « vacstone ») : à relire -->
   <KS_StoneSlabsTexVacstone.label>dalle texturée en vaccolithe</KS_StoneSlabsTexVacstone.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -58,7 +53,6 @@
   <!-- EN: obsidian T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « obsidian ») : à relire -->
   <KS_StoneSlabsTexObsidian.label>dalle texturée en obsidienne</KS_StoneSlabsTexObsidian.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -68,7 +62,6 @@
   <!-- EN: vacstone random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomVacstone.label>carrelage irrégulier en vaccolithe</KS_StoneRandomVacstone.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -78,7 +71,6 @@
   <!-- EN: obsidian random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « obsidian ») : à relire -->
   <KS_StoneRandomObsidian.label>carrelage irrégulier en obsidienne</KS_StoneRandomObsidian.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -88,7 +80,6 @@
   <!-- EN: vacstone random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomMixedVacstone.label>carrelage irrégulier en vaccolithe (panaché)</KS_StoneRandomMixedVacstone.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -98,7 +89,6 @@
   <!-- EN: obsidian random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « obsidian ») : à relire -->
   <KS_StoneRandomMixedObsidian.label>carrelage irrégulier en obsidienne (panaché)</KS_StoneRandomMixedObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -108,7 +98,6 @@
   <!-- EN: vacstone random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomRoughVacstone.label>carrelage irrégulier en vaccolithe (brut)</KS_StoneRandomRoughVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -118,7 +107,6 @@
   <!-- EN: obsidian random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « obsidian ») : à relire -->
   <KS_StoneRandomRoughObsidian.label>carrelage irrégulier en obsidienne (brut)</KS_StoneRandomRoughObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -128,7 +116,6 @@
   <!-- EN: vacstone random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomRoughMixedVacstone.label>carrelage irrégulier en vaccolithe (brut, panaché)</KS_StoneRandomRoughMixedVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -138,7 +125,6 @@
   <!-- EN: obsidian random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « obsidian ») : à relire -->
   <KS_StoneRandomRoughMixedObsidian.label>carrelage irrégulier en obsidienne (brut, panaché)</KS_StoneRandomRoughMixedObsidian.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -148,7 +134,6 @@
   <!-- EN: vacstone random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomLengthsVacstone.label>carrelage à longueurs variées en vaccolithe</KS_StoneRandomLengthsVacstone.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -158,7 +143,6 @@
   <!-- EN: obsidian random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « obsidian ») : à relire -->
   <KS_StoneRandomLengthsObsidian.label>carrelage à longueurs variées en obsidienne</KS_StoneRandomLengthsObsidian.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -168,7 +152,6 @@
   <!-- EN: vacstone random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomLengthsMixedVacstone.label>carrelage à longueurs variées en vaccolithe (panaché)</KS_StoneRandomLengthsMixedVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -178,7 +161,6 @@
   <!-- EN: vacstone random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomLengthsRoughVacstone.label>carrelage à longueurs variées en vaccolithe (brut)</KS_StoneRandomLengthsRoughVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -188,7 +170,6 @@
   <!-- EN: obsidian random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « obsidian ») : à relire -->
   <KS_StoneRandomLengthsRoughObsidian.label>carrelage à longueurs variées en obsidienne (brut)</KS_StoneRandomLengthsRoughObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -198,7 +179,6 @@
   <!-- EN: vacstone random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « vacstone ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedVacstone.label>carrelage à longueurs variées en vaccolithe (brut, panaché)</KS_StoneRandomLengthsRoughMixedVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -208,7 +188,6 @@
   <!-- EN: obsidian random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « obsidian ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedObsidian.label>carrelage à longueurs variées en obsidienne (brut, panaché)</KS_StoneRandomLengthsRoughMixedObsidian.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -218,7 +197,6 @@
   <!-- EN: vacstone herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « vacstone ») : à relire -->
   <KS_StoneHerringboneVacstone.label>carrelage à bâtons rompus en vaccolithe</KS_StoneHerringboneVacstone.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -228,7 +206,6 @@
   <!-- EN: obsidian herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « obsidian ») : à relire -->
   <KS_StoneHerringboneObsidian.label>carrelage à bâtons rompus en obsidienne</KS_StoneHerringboneObsidian.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -238,7 +215,6 @@
   <!-- EN: vacstone pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « vacstone ») : à relire -->
   <KS_StonePinwheelVacstone.label>carrelage à moulinets en vaccolithe</KS_StonePinwheelVacstone.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -248,7 +224,6 @@
   <!-- EN: obsidian pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « obsidian ») : à relire -->
   <KS_StonePinwheelObsidian.label>carrelage à moulinets en obsidienne</KS_StonePinwheelObsidian.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -258,7 +233,6 @@
   <!-- EN: vacstone hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « vacstone ») : à relire -->
   <KS_StoneHexagonVacstone.label>carrelage hexagonal en vaccolithe</KS_StoneHexagonVacstone.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -268,7 +242,6 @@
   <!-- EN: obsidian hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « obsidian ») : à relire -->
   <KS_StoneHexagonObsidian.label>carrelage hexagonal en obsidienne</KS_StoneHexagonObsidian.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -278,7 +251,6 @@
   <!-- EN: vacstone hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « vacstone ») : à relire -->
   <KS_StoneHexagonMixedVacstone.label>carrelage hexagonal en vaccolithe (panaché)</KS_StoneHexagonMixedVacstone.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -288,7 +260,6 @@
   <!-- EN: obsidian hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « obsidian ») : à relire -->
   <KS_StoneHexagonMixedObsidian.label>carrelage hexagonal en obsidienne (panaché)</KS_StoneHexagonMixedObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -298,7 +269,6 @@
   <!-- EN: vacstone hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « vacstone ») : à relire -->
   <KS_StoneHexagonRoughVacstone.label>carrelage hexagonal en vaccolithe (brut)</KS_StoneHexagonRoughVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -308,7 +278,6 @@
   <!-- EN: obsidian hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « obsidian ») : à relire -->
   <KS_StoneHexagonRoughObsidian.label>carrelage hexagonal en obsidienne (brut)</KS_StoneHexagonRoughObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -318,7 +287,6 @@
   <!-- EN: vacstone hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « vacstone ») : à relire -->
   <KS_StoneHexagonRoughMixedVacstone.label>carrelage hexagonal en vaccolithe (brut, panaché)</KS_StoneHexagonRoughMixedVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -328,7 +296,6 @@
   <!-- EN: obsidian hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « obsidian ») : à relire -->
   <KS_StoneHexagonRoughMixedObsidian.label>carrelage hexagonal en obsidienne (brut, panaché)</KS_StoneHexagonRoughMixedObsidian.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -338,7 +305,6 @@
   <!-- EN: vacstone braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « vacstone ») : à relire -->
   <KS_StoneBraidedOctagonVacstone.label>carrelage à octogones tressés en vaccolithe</KS_StoneBraidedOctagonVacstone.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -348,7 +314,6 @@
   <!-- EN: obsidian braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « obsidian ») : à relire -->
   <KS_StoneBraidedOctagonObsidian.label>carrelage à octogones tressés en obsidienne</KS_StoneBraidedOctagonObsidian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -358,7 +323,6 @@
   <!-- EN: vacstone C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « vacstone ») : à relire -->
   <KS_CStoneBraidedVacstone.label>carrelage tressé en vaccolithe (carré)</KS_CStoneBraidedVacstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -368,7 +332,6 @@
   <!-- EN: vacstone I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « vacstone ») : à relire -->
   <KS_IStoneBraidedVacstone.label>carrelage tressé en vaccolithe (croisement)</KS_IStoneBraidedVacstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -378,7 +341,6 @@
   <!-- EN: vacstone H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « vacstone ») : à relire -->
   <KS_HStoneBraidedVacstone.label>carrelage tressé en vaccolithe (H)</KS_HStoneBraidedVacstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -388,7 +350,6 @@
   <!-- EN: vacstone V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « vacstone ») : à relire -->
   <KS_VStoneBraidedVacstone.label>carrelage tressé en vaccolithe (V)</KS_VStoneBraidedVacstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -398,7 +359,6 @@
   <!-- EN: obsidian C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « obsidian ») : à relire -->
   <KS_CStoneBraidedObsidian.label>carrelage tressé en obsidienne (carré)</KS_CStoneBraidedObsidian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -408,7 +368,6 @@
   <!-- EN: obsidian I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « obsidian ») : à relire -->
   <KS_IStoneBraidedObsidian.label>carrelage tressé en obsidienne (croisement)</KS_IStoneBraidedObsidian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -418,7 +377,6 @@
   <!-- EN: obsidian H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « obsidian ») : à relire -->
   <KS_HStoneBraidedObsidian.label>carrelage tressé en obsidienne (H)</KS_HStoneBraidedObsidian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -428,7 +386,6 @@
   <!-- EN: obsidian V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « obsidian ») : à relire -->
   <KS_VStoneBraidedObsidian.label>carrelage tressé en obsidienne (V)</KS_VStoneBraidedObsidian.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -438,7 +395,6 @@
   <!-- EN: vacstone basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « vacstone ») : à relire -->
   <KS_StoneBasketWeaveVacstone.label>carrelage à vannerie en vaccolithe</KS_StoneBasketWeaveVacstone.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -448,7 +404,6 @@
   <!-- EN: obsidian basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « obsidian ») : à relire -->
   <KS_StoneBasketWeaveObsidian.label>carrelage à vannerie en obsidienne</KS_StoneBasketWeaveObsidian.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -458,7 +413,6 @@
   <!-- EN: vacstone ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « vacstone ») : à relire -->
   <KS_StoneRibbonVacstone.label>pavage à ruban en vaccolithe</KS_StoneRibbonVacstone.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -468,7 +422,6 @@
   <!-- EN: obsidian ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « obsidian ») : à relire -->
   <KS_StoneRibbonObsidian.label>pavage à ruban en obsidienne</KS_StoneRibbonObsidian.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -478,7 +431,6 @@
   <!-- EN: vacstone octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « vacstone ») : à relire -->
   <KS_StoneOctasquareVacstone.label>carrelage octocarré en vaccolithe</KS_StoneOctasquareVacstone.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -488,7 +440,6 @@
   <!-- EN: obsidian octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « obsidian ») : à relire -->
   <KS_StoneOctasquareObsidian.label>carrelage octocarré en obsidienne</KS_StoneOctasquareObsidian.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -498,7 +449,6 @@
   <!-- EN: vacstone windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « vacstone ») : à relire -->
   <KS_StoneWindowpaneVacstone.label>carrelage à croisillons en vaccolithe</KS_StoneWindowpaneVacstone.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -508,7 +458,6 @@
   <!-- EN: obsidian windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « obsidian ») : à relire -->
   <KS_StoneWindowpaneObsidian.label>carrelage à croisillons en obsidienne</KS_StoneWindowpaneObsidian.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -518,7 +467,6 @@
   <!-- EN: vacstone grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « vacstone ») : à relire -->
   <KS_StoneGridSimpleVacstone.label>carrelage quadrillé en vaccolithe</KS_StoneGridSimpleVacstone.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -537,7 +485,6 @@
   <!-- EN: vacstone grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « vacstone ») : à relire -->
   <KS_StoneSimpleMosaicVacstone.label>carrelage quadrillé en vaccolithe (panaché)</KS_StoneSimpleMosaicVacstone.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -547,7 +494,6 @@
   <!-- EN: obsidian grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « obsidian ») : à relire -->
   <KS_StoneSimpleMosaicObsidian.label>carrelage quadrillé en obsidienne (panaché)</KS_StoneSimpleMosaicObsidian.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -557,7 +503,6 @@
   <!-- EN: vacstone tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « vacstone ») : à relire -->
   <KS_StoneTinySimpleMosaicVacstone.label>carrelage à petits carreaux en vaccolithe (panaché)</KS_StoneTinySimpleMosaicVacstone.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -567,7 +512,6 @@
   <!-- EN: obsidian tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « obsidian ») : à relire -->
   <KS_StoneTinySimpleMosaicObsidian.label>carrelage à petits carreaux en obsidienne (panaché)</KS_StoneTinySimpleMosaicObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -577,7 +521,6 @@
   <!-- EN: vacstone grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « vacstone ») : à relire -->
   <KS_StoneGridRoughVacstone.label>carrelage quadrillé en vaccolithe (brut)</KS_StoneGridRoughVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -587,7 +530,6 @@
   <!-- EN: obsidian grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « obsidian ») : à relire -->
   <KS_StoneGridRoughObsidian.label>carrelage quadrillé en obsidienne (brut)</KS_StoneGridRoughObsidian.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -597,7 +539,6 @@
   <!-- EN: vacstone crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « vacstone ») : à relire -->
   <KS_StoneCrosshatchVacstone.label>carrelage croisé en vaccolithe</KS_StoneCrosshatchVacstone.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -607,7 +548,6 @@
   <!-- EN: obsidian crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « obsidian ») : à relire -->
   <KS_StoneCrosshatchObsidian.label>carrelage croisé en obsidienne</KS_StoneCrosshatchObsidian.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -617,7 +557,6 @@
   <!-- EN: vacstone crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « vacstone ») : à relire -->
   <KS_StoneCrosshatchMixedVacstone.label>carrelage croisé en vaccolithe (panaché)</KS_StoneCrosshatchMixedVacstone.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -627,7 +566,6 @@
   <!-- EN: obsidian crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « obsidian ») : à relire -->
   <KS_StoneCrosshatchMixedObsidian.label>carrelage croisé en obsidienne (panaché)</KS_StoneCrosshatchMixedObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -637,7 +575,6 @@
   <!-- EN: vacstone crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « vacstone ») : à relire -->
   <KS_StoneCrosshatchRoughVacstone.label>carrelage croisé en vaccolithe (brut)</KS_StoneCrosshatchRoughVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -647,7 +584,6 @@
   <!-- EN: obsidian crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « obsidian ») : à relire -->
   <KS_StoneCrosshatchRoughObsidian.label>carrelage croisé en obsidienne (brut)</KS_StoneCrosshatchRoughObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -657,7 +593,6 @@
   <!-- EN: vacstone crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « vacstone ») : à relire -->
   <KS_StoneCrosshatchRoughMixedVacstone.label>carrelage croisé en vaccolithe (brut, panaché)</KS_StoneCrosshatchRoughMixedVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -667,7 +602,6 @@
   <!-- EN: obsidian crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « obsidian ») : à relire -->
   <KS_StoneCrosshatchRoughMixedObsidian.label>carrelage croisé en obsidienne (brut, panaché)</KS_StoneCrosshatchRoughMixedObsidian.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -677,7 +611,6 @@
   <!-- EN: vacstone staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « vacstone ») : à relire -->
   <KS_StoneStaggeredVacstone.label>carrelage à joints décalés en vaccolithe</KS_StoneStaggeredVacstone.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -687,7 +620,6 @@
   <!-- EN: obsidian staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « obsidian ») : à relire -->
   <KS_StoneStaggeredObsidian.label>carrelage à joints décalés en obsidienne</KS_StoneStaggeredObsidian.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -697,7 +629,6 @@
   <!-- EN: vacstone staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « vacstone ») : à relire -->
   <KS_StoneStaggeredMixedVacstone.label>carrelage à joints décalés en vaccolithe (panaché)</KS_StoneStaggeredMixedVacstone.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -707,7 +638,6 @@
   <!-- EN: obsidian staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « obsidian ») : à relire -->
   <KS_StoneStaggeredMixedObsidian.label>carrelage à joints décalés en obsidienne (panaché)</KS_StoneStaggeredMixedObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -717,7 +647,6 @@
   <!-- EN: vacstone staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « vacstone ») : à relire -->
   <KS_StoneStaggeredRoughVacstone.label>carrelage à joints décalés en vaccolithe (brut)</KS_StoneStaggeredRoughVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -727,7 +656,6 @@
   <!-- EN: obsidian staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « obsidian ») : à relire -->
   <KS_StoneStaggeredRoughObsidian.label>carrelage à joints décalés en obsidienne (brut)</KS_StoneStaggeredRoughObsidian.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -737,7 +665,6 @@
   <!-- EN: vacstone staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « vacstone ») : à relire -->
   <KS_StoneStaggeredRoughMixedVacstone.label>carrelage à joints décalés en vaccolithe (brut, panaché)</KS_StoneStaggeredRoughMixedVacstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -747,7 +674,6 @@
   <!-- EN: obsidian staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « obsidian ») : à relire -->
   <KS_StoneStaggeredRoughMixedObsidian.label>carrelage à joints décalés en obsidienne (brut, panaché)</KS_StoneStaggeredRoughMixedObsidian.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -757,7 +683,6 @@
   <!-- EN: vacstone double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « vacstone ») : à relire -->
   <KS_StoneDoubleDiamondVacstone.label>carrelage à double losange en vaccolithe</KS_StoneDoubleDiamondVacstone.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -767,7 +692,6 @@
   <!-- EN: obsidian double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « obsidian ») : à relire -->
   <KS_StoneDoubleDiamondObsidian.label>carrelage à double losange en obsidienne</KS_StoneDoubleDiamondObsidian.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -777,7 +701,6 @@
   <!-- EN: vacstone fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « vacstone ») : à relire -->
   <KS_StoneFishScaleVacstone.label>pavage à écailles en vaccolithe</KS_StoneFishScaleVacstone.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -787,7 +710,6 @@
   <!-- EN: obsidian fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « obsidian ») : à relire -->
   <KS_StoneFishScaleObsidian.label>pavage à écailles en obsidienne</KS_StoneFishScaleObsidian.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -797,7 +719,6 @@
   <!-- EN: vacstone circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « vacstone ») : à relire -->
   <KS_StoneCircularRoughVacstone.label>pavage circulaire en vaccolithe</KS_StoneCircularRoughVacstone.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -807,7 +728,6 @@
   <!-- EN: obsidian circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « obsidian ») : à relire -->
   <KS_StoneCircularRoughObsidian.label>pavage circulaire en obsidienne</KS_StoneCircularRoughObsidian.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -817,7 +737,6 @@
   <!-- EN: vacstone gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « vacstone ») : à relire -->
   <KS_StoneGravelVacstone.label>pavage de gravier en vaccolithe</KS_StoneGravelVacstone.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -827,7 +746,6 @@
   <!-- EN: obsidian gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « obsidian ») : à relire -->
   <KS_StoneGravelObsidian.label>pavage de gravier en obsidienne</KS_StoneGravelObsidian.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -837,7 +755,6 @@
   <!-- EN: vacstone checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « vacstone ») : à relire -->
   <KS_StoneChequeredVacstone.label>carrelage à damier en vaccolithe</KS_StoneChequeredVacstone.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -847,7 +764,6 @@
   <!-- EN: obsidian checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « obsidian ») : à relire -->
   <KS_StoneChequeredObsidian.label>carrelage à damier en obsidienne</KS_StoneChequeredObsidian.label>
 
   <!-- EN: Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive. -->
@@ -857,7 +773,6 @@
   <!-- EN: obsidian akri tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} akri tile », matériau « obsidian ») : à relire -->
   <KS_PreciousAkriObsidian.label>carrelage akri en obsidienne</KS_PreciousAkriObsidian.label>
 
 </LanguageData>

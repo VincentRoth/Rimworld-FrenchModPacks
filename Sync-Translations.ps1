@@ -34,6 +34,13 @@
     A file with a line still at the placeholder is NOT copied (the English list stays in use). Two mods of
     one family with the same relative path: only the first is copied (the game reads a path once per mod).
 
+    Patches: <OutRoot>\<packageId>\Patches\*.xml (written by the extractor for the XML Extensions menus whose defName
+    has a dot: they add tKey fields, the texts are Keyed entries) is copied to <family folder>\T\<code>\Patches\<code>\**
+    when the mod has at least one translated entry.
+
+    A key that is not a valid XML name is written <rep><path>key</path><trans>text</trans></rep> by the extractor
+    (form read by the game); it is handled like any other entry.
+
     Unique file paths: a family is ONE RimWorld mod, and the game loads a given relative file path
     only once per mod (LoadedLanguage.TryRegisterFileIfNew), whatever the load folder. Each load folder
     therefore writes its files under a sub-folder named after itself (the game reads DefInjected\<Type>
@@ -134,7 +141,11 @@ function Test-EmptyEnglish($el) {
     }
     return $false
 }
+# Key and value element of an entry, including the <rep><path>key</path><trans>text</trans></rep> form.
+function Get-Key($el) { if ($el.Name -eq 'rep' -and $el.SelectSingleNode('path')) { return $el.SelectSingleNode('path').InnerText.Trim() } return $el.Name }
+function Get-ValueNode($el) { if ($el.Name -eq 'rep' -and $el.SelectSingleNode('trans')) { return $el.SelectSingleNode('trans') } return $el }
 function Test-Todo($el) {
+    if ($el.Name -eq 'rep') { $v = (Get-ValueNode $el).InnerText.Trim(); return ($v -eq $Placeholder) -or ($v -eq '' -and -not (Test-EmptyEnglish $el)) }
     $lis = @($el.ChildNodes | Where-Object { $_.NodeType -eq 'Element' -and $_.Name -eq 'li' })
     if ($lis.Count -gt 0) { return @($lis | Where-Object { $_.InnerText.Trim() -eq $Placeholder }).Count -gt 0 }
     return ($el.InnerText.Trim() -eq $Placeholder) -or ($el.InnerText.Trim() -eq '' -and -not (Test-EmptyEnglish $el))
@@ -194,10 +205,10 @@ foreach ($fam in $families) {
             try { $doc.Load($f.FullName) } catch { continue }
             $type = $f.Directory.Name
             foreach ($el in @($doc.DocumentElement.ChildNodes | Where-Object { $_.NodeType -eq 'Element' })) {
-                $k = "$type|$($el.Name)"
+                $k = "$type|$(Get-Key $el)"
                 if (-not $index.ContainsKey($k)) { $index[$k] = New-Object System.Collections.Generic.List[object] }
                 $tr = -not (Test-Todo $el)
-                $index[$k].Add(@{ pkg = $pkg; patch = $f.Name.StartsWith('Patches_'); en = (Get-En $el); tr = $tr; val = $(if ($tr) { $el.InnerXml.Trim() } else { '' }) })
+                $index[$k].Add(@{ pkg = $pkg; patch = $f.Name.StartsWith('Patches_'); en = (Get-En $el); tr = $tr; val = $(if ($tr) { (Get-ValueNode $el).InnerXml.Trim() } else { '' }) })
             }
         }
     }
@@ -404,7 +415,7 @@ function Filter-File([string]$src, [string]$rel, [string]$pkg, [string]$trDir) {
             $rootEl.RemoveChild($el) | Out-Null
             $dropped++; continue
         }
-        $b = if ($type) { $plan["$pkg|$type|$($el.Name)"] } else { $null }
+        $b = if ($type) { $plan["$pkg|$type|$(Get-Key $el)"] } else { $null }
         if ($b -and $b.drop) {
             # same key and same English in another mod: its translation goes to the shared folder
             foreach ($n in $lead) { $rootEl.RemoveChild($n) | Out-Null }
@@ -481,6 +492,15 @@ foreach ($fam in $families) {
                     Copy-Item -LiteralPath $f.FullName -Destination $dst -Force
                 }
                 $tex++
+            }
+        }
+        # patches (tKey of XML Extensions menus): only useful with translated Keyed entries
+        $srcPat = Join-Path $OutRoot "$pkg\Patches"
+        if ($kept -gt 0 -and (Test-Path $srcPat) -and -not $WhatIf -and (Test-Selected $pkg)) {
+            foreach ($f in Get-ChildItem $srcPat -File -Filter *.xml) {
+                $dst = Join-Path $trDir "$(Get-Short $pkg)\Patches\$(Get-Short $pkg)\$($f.Name)"
+                New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
+                Copy-Item -LiteralPath $f.FullName -Destination $dst -Force
             }
         }
         # word files (Strings\**\*.txt): copied at the same relative path (the game looks them up by that path, in the

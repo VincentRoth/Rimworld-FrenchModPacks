@@ -182,13 +182,13 @@
     <li>questName(isFirstQuest==false)-&gt;[clothType] de [enemyFaction_name]</li>
     <li>questName(isFirstQuest==false)-&gt;[clothType] de [fabricType]</li>
     <li>questName(isFirstQuest==false)-&gt;[clothType] de [enemyFaction_name]</li>
-    <li>adjective-&gt;Raffiné</li>
-    <li>adjective-&gt;Caché</li>
-    <li>adjective-&gt;Prospère</li>
-    <li>adjective-&gt;Reculé</li>
-    <li>adjective-&gt;Défendu</li>
-    <li>adjective-&gt;Animé</li>
-    <li>adjective-&gt;Élégant</li>
+    <li>adjective-&gt;de luxe</li>
+    <li>adjective-&gt;introuvable</li>
+    <li>adjective-&gt;prospère</li>
+    <li>adjective-&gt;difficile d'accès</li>
+    <li>adjective-&gt;sous bonne garde</li>
+    <li>adjective-&gt;en pleine activité</li>
+    <li>adjective-&gt;chic</li>
     <li>clothType-&gt;Boutique de tailleur</li>
     <li>clothType-&gt;Manufacture textile</li>
     <li>clothType-&gt;Confectionneur</li>
@@ -198,17 +198,17 @@
     <li>fabricType-&gt;soie</li>
     <li>fabricType-&gt;cuir</li>
     <li>fabricType-&gt;diabledeau</li>
-    <li>detected-&gt;Détecté</li>
-    <li>detected-&gt;Découvert</li>
-    <li>detected-&gt;Repéré</li>
-    <li>detected-&gt;Localisé</li>
-    <li>detected-&gt;Trouvé</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Repérage</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;En vue</li>
   </OpportunitySite_ClothesMakingOutpost.questNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_ClothesMakingOutpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_ClothesMakingOutpost.root.nodes.9.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_ClothesMakingOutpost.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
+  <OpportunitySite_ClothesMakingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_ClothesMakingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

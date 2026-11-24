@@ -88,17 +88,17 @@
   <!-- EN: {PAWN} was resurrected from a fatal situation and was put into a 2 day coma as a result. -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <!-- Conserver tels quels : {PAWN} -->
-  <BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationGeneral>{PAWN} a été ressuscité(e) après une situation mortelle et plongé(e) dans un coma de 2 jours.</BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationGeneral>
+  <BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationGeneral>{PAWN} a été ressuscit{PAWN_gender ? é : ée : é(e)} après une situation mortelle et plong{PAWN_gender ? é : ée : é(e)} dans un coma de 2 jours.</BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationGeneral>
 
   <!-- EN: {PAWN} was resurrected from a fatal attack from {WEAPON} and was put into a 2 day coma as a result. -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <!-- Conserver tels quels : {PAWN} {WEAPON} -->
-  <BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByWeapon>{PAWN} a été ressuscité(e) après une attaque mortelle de {WEAPON} et plongé(e) dans un coma de 2 jours.</BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByWeapon>
+  <BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByWeapon>{PAWN} a été ressuscit{PAWN_gender ? é : ée : é(e)} après une attaque mortelle de {WEAPON} et plong{PAWN_gender ? é : ée : é(e)} dans un coma de 2 jours.</BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByWeapon>
 
   <!-- EN: {PAWN} was resurrected from a fatal {HEDIFF} and was put into a 2 day coma as a result. -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <!-- Conserver tels quels : {PAWN} {HEDIFF} -->
-  <BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByHediff>{PAWN} a été ressuscité(e) après {HEDIFF} mortel(le) et plongé(e) dans un coma de 2 jours.</BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByHediff>
+  <BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByHediff>{PAWN} a été ressuscit{PAWN_gender ? é : ée : é(e)} après {HEDIFF} mortel(le) et plong{PAWN_gender ? é : ée : é(e)} dans un coma de 2 jours.</BreadMo_AAT_Resurrect.comps.HediffComp_Resurrect.notificationByHediff>
 
   <!-- EN: immortality -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->

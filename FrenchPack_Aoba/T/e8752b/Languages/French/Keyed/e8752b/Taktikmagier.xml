@@ -11,7 +11,7 @@
 
   <!-- EN: Not enough neural heat capacity: this construct would occupy {0}. -->
   <!-- Conserver tels quels : {0} -->
-  <DMST_ConstructNoCapacity>Capacité de chaleur neurale insuffisante : cette construction occuperait {0}.</DMST_ConstructNoCapacity>
+  <DMST_ConstructNoCapacity>Capacité d'échauffement neuronal insuffisante : cette construction occuperait {0}.</DMST_ConstructNoCapacity>
 
   <!-- EN: Break link -->
   <DMST_BreakLink>Rompre le lien</DMST_BreakLink>
@@ -19,7 +19,7 @@
   <!-- EN: Release this construct. {CASTER_labelShort} gets back the neural heat capacity it occupies. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {CASTER_labelShort} -->
-  <DMST_BreakLinkDesc>Libérer cette construction. {CASTER_labelShort} récupère la capacité de chaleur neurale qu'elle occupe.</DMST_BreakLinkDesc>
+  <DMST_BreakLinkDesc>Libérer cette construction. {CASTER_labelShort} récupère la capacité d'échauffement neuronal qu'elle occupe.</DMST_BreakLinkDesc>
 
   <!-- EN: Sustained constructs -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -32,7 +32,7 @@
   <DMST_PsychicLiftStat>Lévitation psychique</DMST_PsychicLiftStat>
 
   <!-- EN: only a psycaster (a psylink and psychic sensitivity) can wield it -->
-  <DMST_PsychicLiftCannotEquip>seul un psylanceur (avec un psylien et une sensibilité psychique) peut la manier</DMST_PsychicLiftCannotEquip>
+  <DMST_PsychicLiftCannotEquip>seul un psycho-sensible (avec un lien psychique et une sensibilité psychique) peut la manier</DMST_PsychicLiftCannotEquip>
 
   <!-- EN: {PAWN_labelShort} is not psychically sensitive. -->
   <!-- Conserver tels quels : {PAWN_labelShort} -->
@@ -47,7 +47,7 @@
 
   <!-- EN: Teaches {SPELL} (psylink level {LEVEL} needed). About {HOURS} hours of reading. -->
   <!-- Conserver tels quels : {SPELL} {LEVEL} {HOURS} -->
-  <DMST_ManualTeaches>Enseigne {SPELL} (psylien de niveau {LEVEL} requis). Environ {HOURS} heures de lecture.</DMST_ManualTeaches>
+  <DMST_ManualTeaches>Enseigne {SPELL} (lien psychique de niveau {LEVEL} requis). Environ {HOURS} heures de lecture.</DMST_ManualTeaches>
 
   <!-- EN: {PAWN_labelShort}'s magier sigil folded space and carried {PAWN_objective} back to the colony. -->
   <!-- Conserver tels quels : {PAWN_labelShort} {PAWN_objective} -->
@@ -78,16 +78,16 @@
 
   <!-- EN: {PAWN_labelShort}'s neural heat is too high to hold the psychic camouflage. It stays down until the heat falls below {1}. -->
   <!-- Conserver tels quels : {PAWN_labelShort} {1} -->
-  <DMST_CamouflageOverheated>La chaleur neurale de {PAWN_labelShort} est trop élevée pour maintenir le camouflage psychique. Il reste désactivé jusqu'à ce qu'elle passe sous {1}.</DMST_CamouflageOverheated>
+  <DMST_CamouflageOverheated>L'échauffement neuronal de {PAWN_labelShort} est trop élevé pour maintenir le camouflage psychique. Il reste désactivé jusqu'à ce qu'il passe sous {1}.</DMST_CamouflageOverheated>
 
   <!-- EN: Overheated: the camouflage stays down until neural heat falls below {0} of the limit. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <DMST_CamouflageOverheatedDesc>Surchauffe : le camouflage reste désactivé jusqu'à ce que la chaleur neurale passe sous {0} de la limite.</DMST_CamouflageOverheatedDesc>
+  <DMST_CamouflageOverheatedDesc>Surchauffe : le camouflage reste désactivé jusqu'à ce que l'échauffement neuronal passe sous {0} de la limite.</DMST_CamouflageOverheatedDesc>
 
   <!-- EN: Other clothing on the torso makes hiding build up {0} neural heat per second. The camouflage fails at {1} of the limit. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} {1} -->
-  <DMST_CamouflageHeatDesc>D'autres vêtements sur le torse font monter la chaleur neurale de {0} par seconde pendant le camouflage. Il échoue à {1} de la limite.</DMST_CamouflageHeatDesc>
+  <DMST_CamouflageHeatDesc>D'autres vêtements sur le torse font monter l'échauffement neuronal de {0} par seconde pendant le camouflage. Il échoue à {1} de la limite.</DMST_CamouflageHeatDesc>
 
 </LanguageData>

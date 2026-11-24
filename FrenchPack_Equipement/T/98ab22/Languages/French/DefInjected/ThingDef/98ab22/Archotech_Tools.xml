@@ -4,73 +4,55 @@
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechHeavyTool.tools.handle.label>manche</ArchotechHeavyTool.tools.handle.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechHeavyTool.tools.head.label>tête</ArchotechHeavyTool.tools.head.label>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechBioTool.tools.handle.label>manche</ArchotechBioTool.tools.handle.label>
 
   <!-- EN: head -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechBioTool.tools.head.label>tête</ArchotechBioTool.tools.head.label>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
-  <ArchotechHeavyTool.tools.handle-0.label>manche</ArchotechHeavyTool.tools.handle-0.label>
-
-  <!-- EN: handle -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechHeavyTool.tools.handle-1.label>manche</ArchotechHeavyTool.tools.handle-1.label>
 
   <!-- EN: blade -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechHeavyTool.tools.blade.label>lame</ArchotechHeavyTool.tools.blade.label>
 
   <!-- EN: point -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <ArchotechHeavyTool.tools.point.label>pointe</ArchotechHeavyTool.tools.point.label>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
-  <ArchotechBioTool.tools.handle-0.label>manche</ArchotechBioTool.tools.handle-0.label>
-
-  <!-- EN: handle -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechBioTool.tools.handle-1.label>manche</ArchotechBioTool.tools.handle-1.label>
 
   <!-- EN: blade -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ArchotechBioTool.tools.blade.label>lame</ArchotechBioTool.tools.blade.label>
 
   <!-- EN: point -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <ArchotechBioTool.tools.point.label>pointe</ArchotechBioTool.tools.point.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <ArchotechHeavyTool.tools.handle-0.label>manche</ArchotechHeavyTool.tools.handle-0.label> EN: handle -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <ArchotechBioTool.tools.handle-0.label>manche</ArchotechBioTool.tools.handle-0.label> EN: handle -->
 
 </LanguageData>

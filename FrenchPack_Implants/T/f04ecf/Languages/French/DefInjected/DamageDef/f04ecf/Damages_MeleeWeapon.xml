@@ -8,7 +8,7 @@
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <HemoBite.deathMessage>{0} a été mordu à mort.</HemoBite.deathMessage>
+  <HemoBite.deathMessage>{0} a été mord{PAWN_gender ? u : ue : u(e)} à mort.</HemoBite.deathMessage>
 
   <!-- EN: toxic stab -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -17,6 +17,6 @@
   <!-- EN: {0} has been stabbed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <StabToxic.deathMessage>{0} a été poignardé à mort.</StabToxic.deathMessage>
+  <StabToxic.deathMessage>{0} a été poignard{PAWN_gender ? é : ée : é(e)} à mort.</StabToxic.deathMessage>
 
 </LanguageData>

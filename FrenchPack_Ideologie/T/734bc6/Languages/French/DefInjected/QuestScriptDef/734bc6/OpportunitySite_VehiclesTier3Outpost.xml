@@ -141,7 +141,7 @@
     <li>intelReport-&gt;Des mécaniciens spécialisés de [enemyFaction_name] ont été vus allant et venant sur ce site. Ils entretiennent quelque chose qui a un moteur.</li>
     <li>intelReport-&gt;Les renseignements indiquent que [enemyFaction_name] exploite un garage de véhicules à cet endroit. Des pièces spécialisées et du carburant y arrivent sous escorte.</li>
     <li>rewardHint-&gt;Vaincre les mercenaires présents sur le site rapporterait des pièces, du carburant et le véhicule lui-même.</li>
-    <li>rewardHint-&gt;Un raid réussi rapporterait probablement un véhicule en état de marche, avec les pièces détachées et le carburant chimique nécessaires pour le faire rouler.</li>
+    <li>rewardHint-&gt;Un raid réussi rapporterait probablement un véhicule en état de marche, avec les pièces détachées et le chemfuel nécessaires pour le faire rouler.</li>
     <li>rewardHint-&gt;Leurs entrepôts contiennent probablement des outils et un stock utile de composants de véhicules.</li>
     <li>rewardHint-&gt;Le butin de ce site sera probablement sur roues. Ses pièces seules constitueraient des marchandises de valeur.</li>
   </OpportunitySite_VehiclesTier3Outpost.questDescriptionRules.rulesStrings>
@@ -182,13 +182,13 @@
     <li>questName(isFirstQuest==false)-&gt;[detected] : [vehType]</li>
     <li>questName(isFirstQuest==false)-&gt;[vehType] de [enemyFaction_name]</li>
     <li>questName(isFirstQuest==false)-&gt;[vehType] de [enemyFaction_name]</li>
-    <li>adjective-&gt;Exclusif</li>
-    <li>adjective-&gt;Fortifié</li>
-    <li>adjective-&gt;Gardé</li>
-    <li>adjective-&gt;De grande valeur</li>
-    <li>adjective-&gt;Convoité</li>
-    <li>adjective-&gt;Sécurisé</li>
-    <li>adjective-&gt;Bien défendu</li>
+    <li>adjective-&gt;à accès réservé</li>
+    <li>adjective-&gt;imprenable</li>
+    <li>adjective-&gt;sous bonne garde</li>
+    <li>adjective-&gt;de grande valeur</li>
+    <li>adjective-&gt;très en vue</li>
+    <li>adjective-&gt;sous haute sécurité</li>
+    <li>adjective-&gt;sous haute garde</li>
     <li>vehType-&gt;Enceinte</li>
     <li>vehType-&gt;Dépôt</li>
     <li>vehType-&gt;Hangar</li>
@@ -197,18 +197,18 @@
     <li>vehType-&gt;Enceinte de stockage</li>
     <li>vehType-&gt;Cache de véhicules</li>
     <li>vehType-&gt;Chambre forte à véhicules</li>
-    <li>detected-&gt;Détecté</li>
-    <li>detected-&gt;Découvert</li>
-    <li>detected-&gt;Identifié</li>
-    <li>detected-&gt;Localisé</li>
-    <li>detected-&gt;Pisté</li>
-    <li>detected-&gt;Mis au jour</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Identification</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;Piste</li>
+    <li>detected-&gt;Révélation</li>
   </OpportunitySite_VehiclesTier3Outpost.questNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_VehiclesTier3Outpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_VehiclesTier3Outpost.root.nodes.9.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_VehiclesTier3Outpost.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
+  <OpportunitySite_VehiclesTier3Outpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_VehiclesTier3Outpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

@@ -47,7 +47,7 @@
     <li>BrigadeType-&gt;de débarquement</li>
     <li>BrigadeType-&gt;d'intervention</li>
     <li>BrigadeType-&gt;de frappe</li>
-    <li>BrigadeType-&gt;automatron</li>
+    <li>BrigadeType-&gt;automatroïde</li>
     <li>BrigadeType-&gt;interarmes</li>
     <li>BrigadeNum0-&gt;1</li>
     <li>BrigadeNum0-&gt;2</li>
@@ -144,6 +144,14 @@
     <li>Code-&gt;yezi</li>
     <li>Code-&gt;zulu</li>
   </DMS_AncientArmy.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>namefile->Names/Mech_Unisex</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DMS_AncientArmy.rulePack.rulesFiles>
+    <li>namefile-&gt;Names/Mech_Unisex</li>
+  </DMS_AncientArmy.rulePack.rulesFiles>
 
   <!-- EN: 
     <li>r_name->[MechType] [BrigadeNum0]-[BrigadeNum1] "[Callsign][Code]"</li>

@@ -4,23 +4,19 @@
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ForsakenPlayerColony.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</ForsakenPlayerColony.messageDefendersAttacking>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ForsakenPlayerColony.leaderTitle>chef</ForsakenPlayerColony.leaderTitle>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <ForsakenPlayerColony.leaderTitleFemale>chef</ForsakenPlayerColony.leaderTitleFemale>
 
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <Forsaken.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</Forsaken.messageDefendersAttacking>
 
 </LanguageData>

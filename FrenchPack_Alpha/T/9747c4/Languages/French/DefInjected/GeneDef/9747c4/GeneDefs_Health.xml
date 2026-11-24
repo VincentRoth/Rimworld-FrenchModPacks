@@ -4,13 +4,11 @@
   <!-- EN: clean -->
   <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
   <AG_Clean.label>propre</AG_Clean.label>
 
   <!-- EN: filthy -->
   <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
   <AG_Filthy.label>crasseux</AG_Filthy.label>
 
   <!-- EN: sickly -->
@@ -27,7 +25,6 @@
   <!-- EN: stinky -->
   <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
   <AG_Stinky.label>malodorant</AG_Stinky.label>
 
 </LanguageData>

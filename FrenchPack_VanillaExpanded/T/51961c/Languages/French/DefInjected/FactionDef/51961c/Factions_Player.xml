@@ -4,17 +4,14 @@
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEE_NewFamily.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEE_NewFamily.messageDefendersAttacking>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEE_NewFamily.leaderTitle>chef</VFEE_NewFamily.leaderTitle>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEE_NewFamily.leaderTitleFemale>chef</VFEE_NewFamily.leaderTitleFemale>
 
 </LanguageData>

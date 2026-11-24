@@ -13,13 +13,12 @@
   <!-- EN: 2B9MS vasilek -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_MobileMortar.verbs.Verb_Shoot.label>2B9MS Vasilek</DMS_Gun_MobileMortar.verbs.Verb_Shoot.label>
 
   <!-- EN: Kord HMG -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <DMS_Gun_KordTurret.label>Kord lourde</DMS_Gun_KordTurret.label>
+  <DMS_Gun_KordTurret.label>mitrailleuse lourde Kord</DMS_Gun_KordTurret.label>
 
   <!-- EN: A reliable standard-issue machine gun, capable of effectively penetrating the armor of most small to medium-sized targets and inflicting suppression during long-range engagements. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -28,8 +27,7 @@
   <!-- EN: Kord HMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_Gun_KordTurret.verbs.Verb_Shoot.label>Kord lourde</DMS_Gun_KordTurret.verbs.Verb_Shoot.label>
+  <DMS_Gun_KordTurret.verbs.Verb_Shoot.label>mitrailleuse lourde Kord</DMS_Gun_KordTurret.verbs.Verb_Shoot.label>
 
   <!-- EN: ECM system -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -43,7 +41,6 @@
   <!-- EN: ECM system -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_ECMSystem.verbs.Verb_Shoot.label>système ECM</DMS_Gun_ECMSystem.verbs.Verb_Shoot.label>
 
   <!-- EN: electronic jamming -->
@@ -63,7 +60,6 @@
   <!-- EN: 2S3M2 "Empero" -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Empero.verbs.Verb_Shoot.label>2S3M2 « Empero »</DMS_Gun_Empero.verbs.Verb_Shoot.label>
 
 </LanguageData>

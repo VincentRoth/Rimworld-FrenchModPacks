@@ -4,7 +4,6 @@
   <!-- EN: camouflage -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <FFF_Info_Camouflage.label>camouflage</FFF_Info_Camouflage.label>
 
   <!-- EN: Can toggle a camouflage mode that renders it invisible to enemies. Enemies that get close enough, or firing while camouflaged, each carry a chance of revealing it; once detected the camouflage drops and needs time to reset before it can be used again. -->
@@ -14,7 +13,6 @@
   <!-- EN: perimeter scanner -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <FFF_Info_PerimeterScanner.label>scanner de périmètre</FFF_Info_PerimeterScanner.label>
 
   <!-- EN: Watches the area around it for invisible or camouflaged creatures and raises a warning when one is detected. -->
@@ -249,7 +247,6 @@
   <!-- EN: intimidating presence -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, autre mod : neronix17.archotech.genetics) : à relire -->
   <FFF_Info_CausePanic.label>présence intimidante</FFF_Info_CausePanic.label>
 
   <!-- EN: Its presence unsettles nearby pawns. Every so often, those within range may break into a mental state — smaller pawns and pawns already close to breaking are the most vulnerable. The effect lapses while it is stunned. -->

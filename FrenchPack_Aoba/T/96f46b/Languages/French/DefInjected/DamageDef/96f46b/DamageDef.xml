@@ -8,7 +8,7 @@
   <!-- EN: {0} has been cut to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <BreadMo_AAT_Cut.deathMessage>{0} a été tailladé à mort.</BreadMo_AAT_Cut.deathMessage>
+  <BreadMo_AAT_Cut.deathMessage>{0} a été taillad{PAWN_gender ? é : ée : é(e)} à mort.</BreadMo_AAT_Cut.deathMessage>
 
   <!-- EN: stab -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -17,6 +17,6 @@
   <!-- EN: {0} has been stabbed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <BreadMo_AAT_Stab.deathMessage>{0} a été poignardé à mort.</BreadMo_AAT_Stab.deathMessage>
+  <BreadMo_AAT_Stab.deathMessage>{0} a été poignard{PAWN_gender ? é : ée : é(e)} à mort.</BreadMo_AAT_Stab.deathMessage>
 
 </LanguageData>

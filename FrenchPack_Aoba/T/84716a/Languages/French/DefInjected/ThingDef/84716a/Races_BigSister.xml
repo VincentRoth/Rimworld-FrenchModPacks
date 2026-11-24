@@ -28,21 +28,15 @@
   <!-- EN: left fist -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <DMS_Mech_BigSister.tools.left_fist-0.label>poing gauche</DMS_Mech_BigSister.tools.left_fist-0.label>
-
-  <!-- EN: right fist -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <DMS_Mech_BigSister.tools.right_fist-0.label>poing droit</DMS_Mech_BigSister.tools.right_fist-0.label>
-
-  <!-- EN: left fist -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <DMS_Mech_BigSister.tools.left_fist-1.label>poing gauche</DMS_Mech_BigSister.tools.left_fist-1.label>
 
   <!-- EN: right fist -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <DMS_Mech_BigSister.tools.right_fist-1.label>poing droit</DMS_Mech_BigSister.tools.right_fist-1.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_BigSister.tools.left_fist-0.label>poing gauche</DMS_Mech_BigSister.tools.left_fist-0.label> EN: left fist -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Mech_BigSister.tools.right_fist-0.label>poing droit</DMS_Mech_BigSister.tools.right_fist-0.label> EN: right fist -->
 
 </LanguageData>

@@ -3,18 +3,15 @@
 
   <!-- EN: torch -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfurniture) : à relire -->
   <VFEM2_Apparel_TorchBelt.comps.CompApparelReloadable.chargeNoun>torche</VFEM2_Apparel_TorchBelt.comps.CompApparelReloadable.chargeNoun>
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <VFEM2_Apparel_TorchBelt.comps.CompApparelReloadable.cooldownGerund>en recharge</VFEM2_Apparel_TorchBelt.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: torch belt -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEM2_Apparel_TorchBelt.label>ceinture de torches</VFEM2_Apparel_TorchBelt.label>
 
 </LanguageData>

@@ -51,7 +51,6 @@
   <!-- EN: War declared -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
   <FFF_Readiness_WarLabel>Guerre déclarée</FFF_Readiness_WarLabel>
 
   <!-- EN: {0} has declared war on {1} and will send its forces against {1}'s settlements. -->
@@ -61,7 +60,6 @@
   <!-- EN: War ended -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
   <FFF_Readiness_WarOverLabel>Fin de la guerre</FFF_Readiness_WarOverLabel>
 
   <!-- EN: {0} has announced the end of its campaign against {1}, and its forces are returning to their usual posture. -->
@@ -91,7 +89,6 @@
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
   <FFF_Company_RaidLabel>Attaque : {0}</FFF_Company_RaidLabel>
 
   <!-- EN: The {1} of {0} is moving on your colony, and its platoons will attack from several directions. -->

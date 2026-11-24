@@ -34,7 +34,7 @@
   <!-- Conserver tels quels : [PAWN_nameDef] [PAWN_nameFull] [circumstance_group] [PAWN_possessive] [PAWN_pronoun] [Animal] -->
   <CoreTakeover.rulePack.rulesStrings>
     <li>tale_noun-&gt;[PAWN_nameDef] submergé{PAWN_gender ? : e} par l'IA</li>
-    <li>image-&gt;[PAWN_nameFull] entrant dans une rage berserk [circumstance_group]</li>
+    <li>image-&gt;[PAWN_nameFull] entrant dans une folie furieuse [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] sombrant dans une folie furieuse et violente [circumstance_group]</li>
     <li>image-&gt;[PAWN_nameFull] avançant en titubant, un regard psychotique sur le visage [circumstance_group]</li>
     <li>circumstance_phrase-&gt;en tentant de se déshabiller</li>
@@ -46,7 +46,7 @@
     <li>desc_sentence-&gt;[PAWN_pronoun] perd le contrôle de l'IA dans sa tête.</li>
     <li>desc_sentence-&gt;Ses dents sont découvertes en un grognement mortel.</li>
     <li>desc_sentence-&gt;Ses yeux brillent d'un rouge vif.</li>
-    <li>desc_sentence-&gt;De la salive jaillit de sa bouche tandis qu'il hurle de rage folle et de douleur.</li>
+    <li>desc_sentence-&gt;De la salive jaillit de sa bouche tandis qu'{PAWN_gender ? il : elle} hurle de rage folle et de douleur.</li>
     <li>desc_sentence-&gt;[PAWN_pronoun] a perdu une partie de ses vêtements.</li>
     <li>desc_sentence-&gt;[PAWN_pronoun] grimace de souffrance.</li>
     <li>desc_sentence-&gt;[PAWN_pronoun] a perdu le contrôle de son corps.</li>

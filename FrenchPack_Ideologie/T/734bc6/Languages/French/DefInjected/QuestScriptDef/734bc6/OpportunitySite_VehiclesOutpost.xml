@@ -143,7 +143,7 @@
     <li>intelReport-&gt;Des ouvriers aux mains pleines de graisse, venus de [enemyFaction_name], ont été vus allant et venant sur ce site. Ils entretiennent quelque chose qui a un moteur.</li>
     <li>intelReport-&gt;Les renseignements indiquent qu'il s'agit d'un garage tenu par [enemyFaction_name]. Fûts de carburant, outils et au moins un véhicule en état de marche.</li>
     <li>rewardHint-&gt;Vaincre les mercenaires présents sur le site rapporterait des pièces, du carburant et leur véhicule.</li>
-    <li>rewardHint-&gt;Un raid réussi rapporterait probablement un véhicule en état de marche, avec les pièces détachées et le carburant chimique nécessaires pour le faire rouler.</li>
+    <li>rewardHint-&gt;Un raid réussi rapporterait probablement un véhicule en état de marche, avec les pièces détachées et le chemfuel nécessaires pour le faire rouler.</li>
     <li>rewardHint-&gt;Leurs entrepôts contiennent probablement des outils et un stock utile de composants de véhicules.</li>
     <li>rewardHint-&gt;Le butin de ce site sera probablement sur roues. Ses pièces seules constitueraient des marchandises de valeur.</li>
   </OpportunitySite_VehiclesOutpost.questDescriptionRules.rulesStrings>
@@ -184,11 +184,11 @@
     <li>questName(isFirstQuest==false)-&gt;[detected] : [vehType]</li>
     <li>questName(isFirstQuest==false)-&gt;[vehType] de [enemyFaction_name]</li>
     <li>questName(isFirstQuest==false)-&gt;[vehType] de [enemyFaction_name]</li>
-    <li>adjective-&gt;Animé</li>
-    <li>adjective-&gt;Caché</li>
-    <li>adjective-&gt;De fortune</li>
-    <li>adjective-&gt;Reculé</li>
-    <li>adjective-&gt;Dissimulé</li>
+    <li>adjective-&gt;en pleine activité</li>
+    <li>adjective-&gt;introuvable</li>
+    <li>adjective-&gt;de fortune</li>
+    <li>adjective-&gt;difficile d'accès</li>
+    <li>adjective-&gt;sous camouflage</li>
     <li>vehType-&gt;Atelier de démontage</li>
     <li>vehType-&gt;Garage</li>
     <li>vehType-&gt;Fourrière</li>
@@ -199,18 +199,18 @@
     <li>vehType-&gt;Cache de véhicules</li>
     <li>vehType-&gt;Planque de véhicules</li>
     <li>vehType-&gt;Atelier</li>
-    <li>detected-&gt;Détecté</li>
-    <li>detected-&gt;Découvert</li>
-    <li>detected-&gt;Identifié</li>
-    <li>detected-&gt;Localisé</li>
-    <li>detected-&gt;Repéré</li>
-    <li>detected-&gt;Mis au jour</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Identification</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;Repérage</li>
+    <li>detected-&gt;Révélation</li>
   </OpportunitySite_VehiclesOutpost.questNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_VehiclesOutpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_VehiclesOutpost.root.nodes.9.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_VehiclesOutpost.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
+  <OpportunitySite_VehiclesOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_VehiclesOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

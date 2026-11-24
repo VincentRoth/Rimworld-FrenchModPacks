@@ -4,16 +4,16 @@
   <!-- EN: metalblood stimulant -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <AM_Metalblood.label>stimulant sang-métal</AM_Metalblood.label>
+  <AM_Metalblood.label>stimulant au ferrosang</AM_Metalblood.label>
 
   <!-- EN: The metal blood stimulant used in combat does not cause discoloration of the skin at a special concentration dose, which improves the ability of muscle tissue to withstand impact damage and to some extent increases movement speed. However, it is also more susceptible to fire damage and metabolism becomes higher. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AM_Metalblood.description>Un stimulant sang-métal employé au combat. À une concentration particulière, il ne colore pas la peau, aide les muscles à supporter les chocs et augmente un peu la vitesse de déplacement. En revanche, il rend plus vulnérable au feu et accélère le métabolisme.</AM_Metalblood.description>
+  <AM_Metalblood.description>Un stimulant au ferrosang employé au combat. À une concentration particulière, il ne colore pas la peau, aide les muscles à supporter les chocs et augmente un peu la vitesse de déplacement. En revanche, il rend plus vulnérable au feu et accélère le métabolisme.</AM_Metalblood.description>
 
   <!-- EN: metalblood stimulant -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <AM_Metalblood.labelNoun>stimulant sang-métal</AM_Metalblood.labelNoun>
+  <AM_Metalblood.labelNoun>stimulant au ferrosang</AM_Metalblood.labelNoun>
 
   <!-- EN: Analgesic Regeneration -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->

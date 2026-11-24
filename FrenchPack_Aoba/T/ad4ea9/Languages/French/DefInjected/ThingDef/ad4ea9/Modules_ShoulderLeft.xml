@@ -22,7 +22,7 @@
   <!-- EN: Smoke launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <DMS_Module_SmokeLauncher.label>lanceur de fumée</DMS_Module_SmokeLauncher.label>
+  <DMS_Module_SmokeLauncher.label>lanceur de fumigène</DMS_Module_SmokeLauncher.label>
 
   <!-- EN: A simple remote-controlled launcher capable of loading smoke shells and providing accurate cover. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -39,7 +39,7 @@
   <!-- EN: Smoke launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <DMS_Apparel_SmokeLauncher.label>lanceur de fumée</DMS_Apparel_SmokeLauncher.label>
+  <DMS_Apparel_SmokeLauncher.label>lanceur de fumigène</DMS_Apparel_SmokeLauncher.label>
 
   <!-- EN: A simple remote-controlled launcher capable of loading smoke shells and providing accurate cover. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -146,7 +146,7 @@
   <!-- EN: hellfire missile -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <DMS_Bullet_HellFire.label>missile hellfire</DMS_Bullet_HellFire.label>
+  <DMS_Bullet_HellFire.label>missile Hellfire</DMS_Bullet_HellFire.label>
 
   <!-- EN: Active protection system -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

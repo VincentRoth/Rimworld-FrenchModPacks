@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>political_union_medieval->Words/Nouns/PoliticalUnions_Medieval</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEM2_NamerFactionMedieval.rulePack.rulesFiles>
+    <li>political_union_medieval-&gt;Words/Nouns/PoliticalUnions_Medieval</li>
+  </VFEM2_NamerFactionMedieval.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>medievalSettlementEnd->Words/Nouns/PlaceEnd_Medieval</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEM2_NamerSettlementMedieval.rulePack.rulesFiles>
+    <li>medievalSettlementEnd-&gt;Words/Nouns/PlaceEnd_Medieval</li>
+  </VFEM2_NamerSettlementMedieval.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>Medieval_First_Male->Names/Medieval_First_Male</li>
+    <li>Medieval_First_Female->Names/Medieval_First_Female</li>
+    <li>Medieval_Last->Names/Medieval_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEM2_NamerPersonMedievalUtility.rulePack.rulesFiles>
+    <li>Medieval_First_Male-&gt;Names/Medieval_First_Male</li>
+    <li>Medieval_First_Female-&gt;Names/Medieval_First_Female</li>
+    <li>Medieval_Last-&gt;Names/Medieval_Last</li>
+  </VFEM2_NamerPersonMedievalUtility.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>AnimalNordic->Words/Nouns/AnimalsNordic</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEM2_NamerFactionViking.rulePack.rulesFiles>
+    <li>AnimalNordic-&gt;Words/Nouns/AnimalsNordic</li>
+  </VFEM2_NamerFactionViking.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>NorseNames->Words/Names/NorseNames</li>
+    <li>AnimalNordic->Words/Nouns/AnimalsNordic</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEM2_NamerPersonVikingUtility.rulePack.rulesFiles>
+    <li>NorseNames-&gt;Words/Names/NorseNames</li>
+    <li>AnimalNordic-&gt;Words/Nouns/AnimalsNordic</li>
+  </VFEM2_NamerPersonVikingUtility.rulePack.rulesFiles>
+
+</LanguageData>

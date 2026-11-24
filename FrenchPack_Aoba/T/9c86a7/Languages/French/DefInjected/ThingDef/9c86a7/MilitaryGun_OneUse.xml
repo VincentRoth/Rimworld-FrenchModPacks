@@ -7,7 +7,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <DMS_DeposableRocketLauncher.comps.CompApparelReloadable.cooldownGerund>en recharge</DMS_DeposableRocketLauncher.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: Disposable Launcher -->
@@ -22,7 +21,6 @@
   <!-- EN: Disposable Launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectile.label>lanceur jetable</DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectile.label>
 
   <!-- EN: Demolisher rocket round -->
@@ -33,13 +31,11 @@
   <!-- EN: Disposable Launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectileStaticCE.label>lanceur jetable</DMS_DeposableRocketLauncher.verbs.Verb_LaunchProjectileStaticCE.label>
 
   <!-- EN: Disposable Launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_DeposableRocketLauncher.verbs.Verb_Shoot.label>lanceur jetable</DMS_DeposableRocketLauncher.verbs.Verb_Shoot.label>
 
 </LanguageData>

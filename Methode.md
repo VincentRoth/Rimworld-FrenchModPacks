@@ -14,7 +14,7 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 ## Étapes pour une famille
 
 1. **État** : `Status-Translations.ps1 -Only <Famille> -Detail` donne les mods restants et leur volume.
-2. **Extraction**, si un mod manque ou a changé : `TranslationExtractTool\extract.cmd <packageId>`. Relancer fusionne avec l'existant, ne jamais utiliser `--fresh` sans demande. Vérifier si le mod embarque déjà du français (`report.txt`).
+2. **Extraction**, si un mod manque ou a changé : `TranslationExtractTool\extract.cmd <packageId>`. Relancer fusionne avec l'existant, ne jamais utiliser `--fresh` sans demande. Vérifier si le mod embarque déjà du français (`report.txt`). Après une réextraction : relire les entrées `Auto (clé renommée…` et `ATTENTION`, puis retirer les commentaires `Auto` relus (ils sont sinon retirés à l'extraction suivante). Ne pas réextraire pendant qu'une autre session modifie `out\`.
 3. **Famille** : un mod isolé (hors série, hors auteur, hors add-on) dont les textes relèvent d'une autre famille est **proposé** au déplacement. Il n'est déplacé qu'après confirmation (voir `Inventaire\README.md`).
 4. **Termes** (`Conventions.md` §0) :
    - relever les termes nouveaux du mod ;

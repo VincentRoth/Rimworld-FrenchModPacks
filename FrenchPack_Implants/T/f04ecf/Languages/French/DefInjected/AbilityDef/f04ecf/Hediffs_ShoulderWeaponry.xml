@@ -8,11 +8,10 @@
 
   <!-- EN: Fire a rocket from a shoulder mounted pod.\n\nMust be reloaded with 25 chemfuel per rocket after use. -->
   <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
-  <LTS_ShoulderRocketPod.description>Tire une roquette depuis une nacelle montée sur l'épaule.\n\nDoit être rechargée avec 25 carburant chimique par roquette après usage.</LTS_ShoulderRocketPod.description>
+  <LTS_ShoulderRocketPod.description>Tire une roquette depuis une nacelle montée sur l'épaule.\n\nDoit être rechargée avec 25 chemfuel par roquette après usage.</LTS_ShoulderRocketPod.description>
 
   <!-- EN: on cooldown -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <LTS_ShoulderRocketPod.comps.LTS_CompAbilityEffect_Reloadable.cooldownGerund>en recharge</LTS_ShoulderRocketPod.comps.LTS_CompAbilityEffect_Reloadable.cooldownGerund>
 
   <!-- EN: fire mortar -->
@@ -26,25 +25,21 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <LTS_ShoulderMortar.comps.LTS_CompAbilityEffect_Reloadable.cooldownGerund>en recharge</LTS_ShoulderMortar.comps.LTS_CompAbilityEffect_Reloadable.cooldownGerund>
 
   <!-- EN: toggle turret -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LTS_ToggleShoulderTurret.label>basculer tourelle</LTS_ToggleShoulderTurret.label>
 
   <!-- EN: toggle turret -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LTS_ToggleShoulderChargeTurret.label>basculer tourelle</LTS_ToggleShoulderChargeTurret.label>
 
   <!-- EN: toggle turret -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 13) max=22 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <LTS_ToggleShoulderBeamTurret.label>basculer tourelle</LTS_ToggleShoulderBeamTurret.label>
 
 </LanguageData>

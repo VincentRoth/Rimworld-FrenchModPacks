@@ -28,7 +28,6 @@
   <!-- EN: Knuckleduster Revolver -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_KnuckledusterRevolver.verbs.Verb_Shoot.label>revolver coup-de-poing</DMS_KnuckledusterRevolver.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -53,7 +52,6 @@
   <!-- EN: Riot LMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_MiniMachineGun.verbs.Verb_Shoot.label>FM antiémeute</DMS_MiniMachineGun.verbs.Verb_Shoot.label>
 
   <!-- EN: Riot machinegun bullet -->
@@ -83,7 +81,6 @@
   <!-- EN: Survival rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SurvivalRifle.verbs.Verb_Shoot.label>fusil de survie</DMS_SurvivalRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: grip -->
@@ -108,7 +105,6 @@
   <!-- EN: Riot Revolver -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Revolver.verbs.Verb_Shoot.label>revolver antiémeute</DMS_Revolver.verbs.Verb_Shoot.label>
 
   <!-- EN: 20 gauge beanbag -->
@@ -138,7 +134,6 @@
   <!-- EN: Rifled slug gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_RiotShotgun.verbs.Verb_Shoot.label>fusil à balles</DMS_RiotShotgun.verbs.Verb_Shoot.label>
 
   <!-- EN: 4 gauge bean bag -->
@@ -168,7 +163,6 @@
   <!-- EN: Elephant Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ElephantGun.verbs.Verb_Shoot.label>fusil à éléphant</DMS_ElephantGun.verbs.Verb_Shoot.label>
 
   <!-- EN: heavy rifle bullet -->
@@ -179,163 +173,121 @@
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_KnuckledusterRevolver.tools.stock.label>crosse</DMS_KnuckledusterRevolver.tools.stock.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_KnuckledusterRevolver.tools.barrel.label>canon</DMS_KnuckledusterRevolver.tools.barrel.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_KnuckledusterRevolver.tools.muzzle.label>bouche</DMS_KnuckledusterRevolver.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_MiniMachineGun.tools.muzzle.label>bouche</DMS_MiniMachineGun.tools.muzzle.label>
-
-  <!-- EN: stock -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_SurvivalRifle.tools.stock-0.label>crosse</DMS_SurvivalRifle.tools.stock-0.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_SurvivalRifle.tools.barrel-0.label>canon</DMS_SurvivalRifle.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_SurvivalRifle.tools.muzzle-0.label>bouche</DMS_SurvivalRifle.tools.muzzle-0.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SurvivalRifle.tools.stock-1.label>crosse</DMS_SurvivalRifle.tools.stock-1.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SurvivalRifle.tools.barrel-1.label>canon</DMS_SurvivalRifle.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_SurvivalRifle.tools.muzzle-1.label>bouche</DMS_SurvivalRifle.tools.muzzle-1.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Revolver.tools.stock.label>crosse</DMS_Revolver.tools.stock.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Revolver.tools.muzzle-0.label>bouche</DMS_Revolver.tools.muzzle-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_Revolver.tools.muzzle-1.label>bouche</DMS_Revolver.tools.muzzle-1.label>
-
-  <!-- EN: stock -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_RiotShotgun.tools.stock-0.label>crosse</DMS_RiotShotgun.tools.stock-0.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_RiotShotgun.tools.barrel-0.label>canon</DMS_RiotShotgun.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_RiotShotgun.tools.muzzle-0.label>bouche</DMS_RiotShotgun.tools.muzzle-0.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_RiotShotgun.tools.stock-1.label>crosse</DMS_RiotShotgun.tools.stock-1.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_RiotShotgun.tools.barrel-1.label>canon</DMS_RiotShotgun.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_RiotShotgun.tools.muzzle-1.label>bouche</DMS_RiotShotgun.tools.muzzle-1.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ElephantGun.tools.stock-0.label>crosse</DMS_ElephantGun.tools.stock-0.label>
-
-  <!-- EN: barrel -->
-  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
-  <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
-  <DMS_ElephantGun.tools.barrel-0.label>canon</DMS_ElephantGun.tools.barrel-0.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_ElephantGun.tools.muzzle-0.label>bouche</DMS_ElephantGun.tools.muzzle-0.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ElephantGun.tools.stock-1.label>crosse</DMS_ElephantGun.tools.stock-1.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ElephantGun.tools.barrel-1.label>canon</DMS_ElephantGun.tools.barrel-1.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_ElephantGun.tools.muzzle-1.label>bouche</DMS_ElephantGun.tools.muzzle-1.label>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ElephantGun.tools.stock.label>crosse</DMS_ElephantGun.tools.stock.label>
 
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Revolver.tools.barrel-1.label>canon</DMS_Revolver.tools.barrel-1.label>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_SurvivalRifle.tools.stock-0.label>crosse</DMS_SurvivalRifle.tools.stock-0.label> EN: stock -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_SurvivalRifle.tools.barrel-0.label>canon</DMS_SurvivalRifle.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_RiotShotgun.tools.stock-0.label>crosse</DMS_RiotShotgun.tools.stock-0.label> EN: stock -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_RiotShotgun.tools.barrel-0.label>canon</DMS_RiotShotgun.tools.barrel-0.label> EN: barrel -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_ElephantGun.tools.barrel-0.label>canon</DMS_ElephantGun.tools.barrel-0.label> EN: barrel -->
 
 </LanguageData>

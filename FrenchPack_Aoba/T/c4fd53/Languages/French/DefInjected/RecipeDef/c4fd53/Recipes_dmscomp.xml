@@ -4,15 +4,15 @@
   <!-- EN: Fabricate Fire Control System -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <Craftable_FCS.label>fabriquer un système de contrôle de tir</Craftable_FCS.label>
+  <Craftable_FCS.label>fabriquer un système de conduite de tir</Craftable_FCS.label>
 
   <!-- EN: Fabricate Fire Control System -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <Craftable_FCS.description>Fabriquer un système de contrôle de tir</Craftable_FCS.description>
+  <Craftable_FCS.description>Fabriquer un système de conduite de tir</Craftable_FCS.description>
 
   <!-- EN: Fabricating Fire Control System. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <Craftable_FCS.jobString>Fabrique un système de contrôle de tir.</Craftable_FCS.jobString>
+  <Craftable_FCS.jobString>Fabrique un système de conduite de tir.</Craftable_FCS.jobString>
 
   <!-- EN: Make T/R Component -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -43,14 +43,14 @@
   <!-- EN: Fabricate Cluster control chipset -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <Craftable_CCC.label>fabriquer un chipset de contrôle de grappe</Craftable_CCC.label>
+  <Craftable_CCC.label>fabriquer des puces de contrôle de grappe</Craftable_CCC.label>
 
   <!-- EN: Fabricate Cluster control chipset -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <Craftable_CCC.description>Fabriquer un chipset de contrôle de grappe</Craftable_CCC.description>
+  <Craftable_CCC.description>Fabriquer des puces de contrôle de grappe</Craftable_CCC.description>
 
   <!-- EN: Fabricating Cluster control chipset. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <Craftable_CCC.jobString>Fabrique un chipset de contrôle de grappe.</Craftable_CCC.jobString>
+  <Craftable_CCC.jobString>Fabrique des puces de contrôle de grappe.</Craftable_CCC.jobString>
 
 </LanguageData>

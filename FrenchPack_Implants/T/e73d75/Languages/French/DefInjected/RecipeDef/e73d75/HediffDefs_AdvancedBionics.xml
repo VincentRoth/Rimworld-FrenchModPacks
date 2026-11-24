@@ -30,28 +30,28 @@
   <!-- EN: assemble advanced bionic spine -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <CreateAdvancedBionicSpine.label>assembler une colonne bionique avancée</CreateAdvancedBionicSpine.label>
+  <CreateAdvancedBionicSpine.label>assembler une colonne vertébrale bionique avancée</CreateAdvancedBionicSpine.label>
 
   <!-- EN: Upgrade bionic spine into advanced bionic spine. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <CreateAdvancedBionicSpine.description>Améliore une colonne bionique en colonne bionique avancée.</CreateAdvancedBionicSpine.description>
+  <CreateAdvancedBionicSpine.description>Améliore une colonne vertébrale bionique en colonne vertébrale bionique avancée.</CreateAdvancedBionicSpine.description>
 
   <!-- EN: Upgrading bionic spine. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <CreateAdvancedBionicSpine.jobString>Améliore la colonne bionique.</CreateAdvancedBionicSpine.jobString>
+  <CreateAdvancedBionicSpine.jobString>Améliore la colonne vertébrale bionique.</CreateAdvancedBionicSpine.jobString>
 
   <!-- EN: install advanced bionic spine -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <InstallAdvancedBionicSpine.label>installer une colonne bionique avancée</InstallAdvancedBionicSpine.label>
+  <InstallAdvancedBionicSpine.label>installer une colonne vertébrale bionique avancée</InstallAdvancedBionicSpine.label>
 
   <!-- EN: Installs advanced bionic spine. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallAdvancedBionicSpine.description>Installe une colonne bionique avancée.</InstallAdvancedBionicSpine.description>
+  <InstallAdvancedBionicSpine.description>Installe une colonne vertébrale bionique avancée.</InstallAdvancedBionicSpine.description>
 
   <!-- EN: Installing advanced bionic spine. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAdvancedBionicSpine.jobString>Installe la colonne bionique avancée.</InstallAdvancedBionicSpine.jobString>
+  <InstallAdvancedBionicSpine.jobString>Installe la colonne vertébrale bionique avancée.</InstallAdvancedBionicSpine.jobString>
 
   <!-- EN: assemble advanced bionic ear -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

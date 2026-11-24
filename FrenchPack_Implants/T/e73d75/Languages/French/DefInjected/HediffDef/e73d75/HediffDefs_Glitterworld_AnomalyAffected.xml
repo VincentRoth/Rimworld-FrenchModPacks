@@ -22,7 +22,7 @@
 
   <!-- EN: An installed auxiliary AI that aids with general and skilled production labor such as stone blocks, making chemfuel at a refinery, burning items, tailoring clothes, creating art, smithing armor and weapons or smelting slag. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <EPIA_AuxiliaryAI_Artisan.description>Une IA auxiliaire installée qui aide aux travaux de production généraux et qualifiés, comme les blocs de pierre, la fabrication de carburant chimique à la raffinerie, l'incinération d'objets, la couture de vêtements, la création artistique, la forge d'armures et d'armes ou la fonte de scories.</EPIA_AuxiliaryAI_Artisan.description>
+  <EPIA_AuxiliaryAI_Artisan.description>Une IA auxiliaire installée qui aide aux travaux de production généraux et qualifiés, comme les blocs de pierre, la fabrication de chemfuel à la raffinerie, l'incinération d'objets, la couture de vêtements, la création artistique, la forge d'armures et d'armes ou la fonte de scories.</EPIA_AuxiliaryAI_Artisan.description>
 
   <!-- EN: auxiliary AI: artisan -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
@@ -130,16 +130,16 @@
   <!-- EN: AI persona core -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <AIPersonaCore.label>noyau de personnalité d'IA</AIPersonaCore.label>
+  <AIPersonaCore.label>noyau IA de personnalité</AIPersonaCore.label>
 
   <!-- EN: an AI persona core -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <AIPersonaCore.labelNoun>un noyau de personnalité d'IA</AIPersonaCore.labelNoun>
+  <AIPersonaCore.labelNoun>un noyau IA de personnalité</AIPersonaCore.labelNoun>
 
   <!-- EN: An installed AI persona core. Requires minimum 60% medical tending as maintenance to prevent the AI persona core from going rogue. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AIPersonaCore.description>Un noyau de personnalité d'IA installé. Nécessite des soins médicaux d'au moins 60 % à titre d'entretien pour empêcher le noyau de personnalité d'IA de devenir incontrôlable.</AIPersonaCore.description>
+  <AIPersonaCore.description>Un noyau IA de personnalité installé. Nécessite des soins médicaux d'au moins 60 % à titre d'entretien pour empêcher le noyau IA de personnalité de devenir incontrôlable.</AIPersonaCore.description>
 
   <!-- EN: Unmaintained -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->

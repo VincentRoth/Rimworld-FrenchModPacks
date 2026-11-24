@@ -4,11 +4,8 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef>
-
-  <!-- EN: Quest expired: [resolvedQuestName] -->
-  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Conserver tels quels : [resolvedQuestName] -->
   <USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef>Quête expirée : [resolvedQuestName]</USAC_OpportunitySite_OutpostRaid.USAC_LetterLabelOutpostExpired.slateRef> EN: Quest expired: [resolvedQuestName] -->
 
 </LanguageData>

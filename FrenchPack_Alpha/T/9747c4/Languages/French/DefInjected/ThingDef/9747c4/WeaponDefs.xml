@@ -4,7 +4,6 @@
   <!-- EN: forsaken sniper rifle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenSniper.label>fusil de précision des Délaissés</AG_ForsakenSniper.label>
 
   <!-- EN: barrel -->
@@ -15,13 +14,11 @@
   <!-- EN: forsaken sniper rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenSniper.verbs.Verb_Shoot.label>fusil de précision des Délaissés</AG_ForsakenSniper.verbs.Verb_Shoot.label>
 
   <!-- EN: forsaken shotgun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenShotgun.label>fusil de chasse des Délaissés</AG_ForsakenShotgun.label>
 
   <!-- EN: stock -->
@@ -37,13 +34,11 @@
   <!-- EN: forsaken shotgun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenShotgun.verbs.Verb_Shoot.label>fusil de chasse des Délaissés</AG_ForsakenShotgun.verbs.Verb_Shoot.label>
 
   <!-- EN: forsaken assault rifle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenAssaultRifle.label>fusil d'assaut des Délaissés</AG_ForsakenAssaultRifle.label>
 
   <!-- EN: stock -->
@@ -59,13 +54,11 @@
   <!-- EN: forsaken assault rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenAssaultRifle.verbs.Verb_Shoot.label>fusil d'assaut des Délaissés</AG_ForsakenAssaultRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: forsaken long blade -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenLongBlade.label>longue lame des Délaissés</AG_ForsakenLongBlade.label>
 
   <!-- EN: handle -->
@@ -86,7 +79,6 @@
   <!-- EN: forsaken battle axe -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenBattleAxe.label>hache de bataille des Délaissés</AG_ForsakenBattleAxe.label>
 
   <!-- EN: handle -->
@@ -97,7 +89,6 @@
   <!-- EN: axe -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenBattleAxe.tools.axe.label>hache</AG_ForsakenBattleAxe.tools.axe.label>
 
   <!-- EN: edge -->
@@ -108,7 +99,6 @@
   <!-- EN: forsaken bulk sword -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenBulkSword.label>épée massive des Délaissés</AG_ForsakenBulkSword.label>
 
   <!-- EN: handle -->
@@ -119,7 +109,6 @@
   <!-- EN: axe -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenBulkSword.tools.axe.label>hache</AG_ForsakenBulkSword.tools.axe.label>
 
   <!-- EN: edge -->
@@ -135,7 +124,6 @@
   <!-- EN: forsaken bow -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenBow.label>arc des Délaissés</AG_ForsakenBow.label>
 
   <!-- EN: limb -->
@@ -146,19 +134,16 @@
   <!-- EN: forsaken bow -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenBow.verbs.Verb_Shoot.label>arc des Délaissés</AG_ForsakenBow.verbs.Verb_Shoot.label>
 
   <!-- EN: forsaken black hydra -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenHydra.label>hydre noire des Délaissés</AG_ForsakenHydra.label>
 
   <!-- EN: forsaken black hydra -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AG_ForsakenHydra.verbs.Verb_Shoot.label>hydre noire des Délaissés</AG_ForsakenHydra.verbs.Verb_Shoot.label>
 
 </LanguageData>

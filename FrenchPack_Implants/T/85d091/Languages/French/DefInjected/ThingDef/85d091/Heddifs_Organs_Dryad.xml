@@ -8,7 +8,7 @@
 
   <!-- EN: A thick bark-like hide covering the entire body. Helps at releasing neural heat, but is susceptible to fire. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AnimaPlate.description>Une épaisse peau semblable à de l'écorce, qui couvre tout le corps. Aide à libérer la chaleur neurale, mais est sensible au feu.</AnimaPlate.description>
+  <AnimaPlate.description>Une épaisse peau semblable à de l'écorce, qui couvre tout le corps. Aide à libérer l'échauffement neuronal, mais est sensible au feu.</AnimaPlate.description>
 
   <!-- EN: anima liver -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -35,7 +35,7 @@
 
   <!-- EN: Roots spreading through the body, this one goes into the lungs. Allows the owner to meditate better and massively strenghtens neural heat dissipation. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <AnimaLung.description>Des racines qui se propagent dans le corps ; celle-ci va dans les poumons. Permet à son porteur de mieux méditer et renforce massivement la dissipation de la chaleur neurale.</AnimaLung.description>
+  <AnimaLung.description>Des racines qui se propagent dans le corps ; celle-ci va dans les poumons. Permet à son porteur de mieux méditer et renforce massivement la dissipation de l'échauffement neuronal.</AnimaLung.description>
 
   <!-- EN: anima eye -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -58,7 +58,7 @@
   <!-- EN: anima spine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <AnimaSpine.label>colonne anima</AnimaSpine.label>
+  <AnimaSpine.label>colonne vertébrale anima</AnimaSpine.label>
 
   <!-- EN: An anima trunk holding the body together, sending roots all over the body, strengthening it. The roots are less sensitive to pain. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

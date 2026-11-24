@@ -30,28 +30,28 @@
   <!-- EN: implant antigrain bomb -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <LTS_InstallImplantedAntigrainWarhead.label>implanter une bombe antigrain</LTS_InstallImplantedAntigrainWarhead.label>
+  <LTS_InstallImplantedAntigrainWarhead.label>implanter une bombe à antimatière</LTS_InstallImplantedAntigrainWarhead.label>
 
   <!-- EN: An implanted antigrain bomb. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <LTS_InstallImplantedAntigrainWarhead.description>Une bombe antigrain implantée.</LTS_InstallImplantedAntigrainWarhead.description>
+  <LTS_InstallImplantedAntigrainWarhead.description>Une bombe à antimatière implantée.</LTS_InstallImplantedAntigrainWarhead.description>
 
   <!-- EN: Implanting antigrain bomb. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <LTS_InstallImplantedAntigrainWarhead.jobString>Implante la bombe antigrain.</LTS_InstallImplantedAntigrainWarhead.jobString>
+  <LTS_InstallImplantedAntigrainWarhead.jobString>Implante la bombe à antimatière.</LTS_InstallImplantedAntigrainWarhead.jobString>
 
   <!-- EN: remove antigrain bomb -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <LTS_RemoveImplantedAntigrainWarhead.label>retirer une bombe antigrain</LTS_RemoveImplantedAntigrainWarhead.label>
+  <LTS_RemoveImplantedAntigrainWarhead.label>retirer une bombe à antimatière</LTS_RemoveImplantedAntigrainWarhead.label>
 
   <!-- EN: Remove antigrain bomb. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <LTS_RemoveImplantedAntigrainWarhead.description>Retire une bombe antigrain.</LTS_RemoveImplantedAntigrainWarhead.description>
+  <LTS_RemoveImplantedAntigrainWarhead.description>Retire une bombe à antimatière.</LTS_RemoveImplantedAntigrainWarhead.description>
 
   <!-- EN: Removing antigrain bomb. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <LTS_RemoveImplantedAntigrainWarhead.jobString>Retire la bombe antigrain.</LTS_RemoveImplantedAntigrainWarhead.jobString>
+  <LTS_RemoveImplantedAntigrainWarhead.jobString>Retire la bombe à antimatière.</LTS_RemoveImplantedAntigrainWarhead.jobString>
 
   <!-- EN: implant incendiary bomb -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

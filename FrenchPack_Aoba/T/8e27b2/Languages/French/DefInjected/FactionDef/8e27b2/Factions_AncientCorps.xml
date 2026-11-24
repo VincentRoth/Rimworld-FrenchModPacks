@@ -27,12 +27,10 @@
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DMS_AncientCorps.leaderTitle>chef</DMS_AncientCorps.leaderTitle>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <DMS_AncientCorps.leaderTitleFemale>chef</DMS_AncientCorps.leaderTitleFemale>
 
 </LanguageData>

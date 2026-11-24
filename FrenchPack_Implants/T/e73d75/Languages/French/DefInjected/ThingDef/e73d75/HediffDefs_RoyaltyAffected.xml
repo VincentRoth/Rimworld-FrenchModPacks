@@ -10,13 +10,13 @@
   <!-- EN: A brain implant that stimulates the brain's pleasure centers. While it dramatically improves a user's mood, the blanket of happiness makes it hard to concentrate on anything real. Joywires are illegal on many worlds, and are known for destroying whole cultures. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- FR du jeu de base : Un implant cérébral qui stimule les centres du plaisir du cerveau. Cela améliore considérablement l'humeur de l'utilisateur, mais la stimulation du bonheur rend difficile de se concentrer sur quelque chose de réel. Ces implants sont illégaux sur de nombreux mondes, et sont connus pour détruire des cultures entières. -->
-  <Joywire.description>Un implant cérébral qui stimule les centres du plaisir du cerveau. S'il améliore considérablement l'humeur de l'utilisateur, ce voile de bonheur rend difficile la concentration sur quoi que ce soit de réel. Les joywires sont illégaux sur de nombreux mondes et connus pour détruire des cultures entières.</Joywire.description>
+  <Joywire.description>Un implant cérébral qui stimule les centres du plaisir du cerveau. S'il améliore considérablement l'humeur de l'utilisateur, ce voile de bonheur rend difficile la concentration sur quoi que ce soit de réel. Ces implants sont illégaux sur de nombreux mondes et connus pour détruire des cultures entières.</Joywire.description>
 
   <!-- EN: painstopper -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
   <!-- FR du jeu de base : implant analgésique -->
-  <Painstopper.label>implant antidouleur</Painstopper.label>
+  <Painstopper.label>implant analgésique</Painstopper.label>
 
   <!-- EN: A brain implant which inhibits nociception, or pain sensation. While it does allow the user to accomplish more, it turns out pain has a purpose. When you don't feel it, you can get hurt really bad really easily. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -27,7 +27,7 @@
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <!-- FR du jeu de base : griffe énergétique -->
-  <PowerClaw.label>griffe motorisée</PowerClaw.label>
+  <PowerClaw.label>griffe énergétique</PowerClaw.label>
 
   <!-- EN: A combat-oriented hand replacement consisting of a mechanical hand with a hooked claw on each finger. It cuts deep, and it is strong enough to crush a skull like a hand crushes an egg. The claws can be retracted, making it as useful as a natural hand for non-combat tasks, however its overall ungainlyness slows down movement slightly. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

@@ -27,12 +27,12 @@
   <!-- EN: Chemfuel -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <DMS_Shuttle_Player.comps.CompRefuelable.fuelLabel>Carburant</DMS_Shuttle_Player.comps.CompRefuelable.fuelLabel>
+  <DMS_Shuttle_Player.comps.CompRefuelable.fuelLabel>Chemfuel</DMS_Shuttle_Player.comps.CompRefuelable.fuelLabel>
 
   <!-- EN: Chemfuel -->
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <DMS_Shuttle_Player.comps.CompRefuelable.fuelGizmoLabel>Carburant</DMS_Shuttle_Player.comps.CompRefuelable.fuelGizmoLabel>
+  <DMS_Shuttle_Player.comps.CompRefuelable.fuelGizmoLabel>Chemfuel</DMS_Shuttle_Player.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: orbital transport lifter (incoming) -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

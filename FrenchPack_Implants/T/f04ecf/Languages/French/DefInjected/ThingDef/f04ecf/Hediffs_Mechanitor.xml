@@ -65,7 +65,7 @@
 
   <!-- EN: An implant which allows the mechanitor to externally supercharging a recently-killed, allied mechanoid's self-repair processes, provided they have enough bandwidth to take that mech under their control. The mechanoid will come back with some but not all of its wounds healed.\n\nThis implant can be self-installed without surgery.\n\nThis implant can be installed up to 3 times to increase its range. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <RemoteResurrector.description>Un implant qui permet au mechanitor de suralimenter à distance les processus d'autoréparation d'un mécanoïde allié récemment tué, à condition de disposer de assez de bande passante pour le prendre sous son contrôle. Le mécanoïde reviendra avec une partie, mais pas la totalité, de ses blessures soignées.\n\nCet implant peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour en accroître la portée.</RemoteResurrector.description>
+  <RemoteResurrector.description>Un implant qui permet au mechanitor de suralimenter à distance les processus d'autoréparation d'un mécanoïde allié récemment tué, à condition de disposer d'assez de bande passante pour le prendre sous son contrôle. Le mécanoïde reviendra avec une partie, mais pas la totalité, de ses blessures soignées.\n\nCet implant peut être auto-installé sans chirurgie.\n\nCet implant peut être installé jusqu'à 3 fois pour en accroître la portée.</RemoteResurrector.description>
 
   <!-- EN: Implant {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

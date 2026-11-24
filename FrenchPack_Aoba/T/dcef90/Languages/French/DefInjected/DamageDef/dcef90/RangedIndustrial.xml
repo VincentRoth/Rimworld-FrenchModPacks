@@ -8,6 +8,6 @@
   <!-- EN: {0} has been shot to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <Cinder_ExtraBullet.deathMessage>{0} a été abattu.</Cinder_ExtraBullet.deathMessage>
+  <Cinder_ExtraBullet.deathMessage>{0} a été abatt{PAWN_gender ? u : ue : u(e)}.</Cinder_ExtraBullet.deathMessage>
 
 </LanguageData>

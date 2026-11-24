@@ -8,7 +8,6 @@
   <!-- EN: nanostone slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « nanostone ») : à relire -->
   <KS_StoneSlabsNanostone.label>dalle en nanopierre</KS_StoneSlabsNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -18,7 +17,6 @@
   <!-- EN: nanostone R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « nanostone ») : à relire -->
   <KS_StoneSlabsRoughNanostone.label>dalle brute en nanopierre</KS_StoneSlabsRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -28,7 +26,6 @@
   <!-- EN: nanostone T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « nanostone ») : à relire -->
   <KS_StoneSlabsTexNanostone.label>dalle texturée en nanopierre</KS_StoneSlabsTexNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -38,7 +35,6 @@
   <!-- EN: nanostone random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomNanostone.label>carrelage irrégulier en nanopierre</KS_StoneRandomNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -48,7 +44,6 @@
   <!-- EN: nanostone random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomMIxedNanostone.label>carrelage irrégulier en nanopierre (panaché)</KS_StoneRandomMIxedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -58,7 +53,6 @@
   <!-- EN: nanostone random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomRoughNanostone.label>carrelage irrégulier en nanopierre (brut)</KS_StoneRandomRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -68,7 +62,6 @@
   <!-- EN: nanostone random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomRoughMixedNanostone.label>carrelage irrégulier en nanopierre (brut, panaché)</KS_StoneRandomRoughMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -78,7 +71,6 @@
   <!-- EN: nanostone random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomLengthsNanostone.label>carrelage à longueurs variées en nanopierre</KS_StoneRandomLengthsNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -88,7 +80,6 @@
   <!-- EN: nanostone random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomLengthsMixedNanostone.label>carrelage à longueurs variées en nanopierre (panaché)</KS_StoneRandomLengthsMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -98,7 +89,6 @@
   <!-- EN: nanostone random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomLengthsRoughNanostone.label>carrelage à longueurs variées en nanopierre (brut)</KS_StoneRandomLengthsRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -108,7 +98,6 @@
   <!-- EN: nanostone random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « nanostone ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedNanostone.label>carrelage à longueurs variées en nanopierre (brut, panaché)</KS_StoneRandomLengthsRoughMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -118,7 +107,6 @@
   <!-- EN: nanostone herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « nanostone ») : à relire -->
   <KS_StoneHerringboneNanostone.label>carrelage à bâtons rompus en nanopierre</KS_StoneHerringboneNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -128,7 +116,6 @@
   <!-- EN: nanostone pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « nanostone ») : à relire -->
   <KS_StonePinwheelNanostone.label>carrelage à moulinets en nanopierre</KS_StonePinwheelNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -138,7 +125,6 @@
   <!-- EN: nanostone hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « nanostone ») : à relire -->
   <KS_StoneHexagonNanostone.label>carrelage hexagonal en nanopierre</KS_StoneHexagonNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -148,7 +134,6 @@
   <!-- EN: nanostone hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « nanostone ») : à relire -->
   <KS_StoneHexagonMixedNanostone.label>carrelage hexagonal en nanopierre (panaché)</KS_StoneHexagonMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -158,7 +143,6 @@
   <!-- EN: nanostone hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « nanostone ») : à relire -->
   <KS_StoneHexagonRoughNanostone.label>carrelage hexagonal en nanopierre (brut)</KS_StoneHexagonRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -168,7 +152,6 @@
   <!-- EN: nanostone hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « nanostone ») : à relire -->
   <KS_StoneHexagonRoughMixedNanostone.label>carrelage hexagonal en nanopierre (brut, panaché)</KS_StoneHexagonRoughMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -178,7 +161,6 @@
   <!-- EN: nanostone braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « nanostone ») : à relire -->
   <KS_StoneBraidedOctagonNanostone.label>carrelage à octogones tressés en nanopierre</KS_StoneBraidedOctagonNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -188,7 +170,6 @@
   <!-- EN: nanostone C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « nanostone ») : à relire -->
   <KS_CStoneBraidedNanostone.label>carrelage tressé en nanopierre (carré)</KS_CStoneBraidedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -198,7 +179,6 @@
   <!-- EN: nanostone I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « nanostone ») : à relire -->
   <KS_IStoneBraidedNanostone.label>carrelage tressé en nanopierre (croisement)</KS_IStoneBraidedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -208,7 +188,6 @@
   <!-- EN: nanostone H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « nanostone ») : à relire -->
   <KS_HStoneBraidedNanostone.label>carrelage tressé en nanopierre (H)</KS_HStoneBraidedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -218,7 +197,6 @@
   <!-- EN: nanostone V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « nanostone ») : à relire -->
   <KS_VStoneBraidedNanostone.label>carrelage tressé en nanopierre (V)</KS_VStoneBraidedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -228,7 +206,6 @@
   <!-- EN: nanostone basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « nanostone ») : à relire -->
   <KS_StoneBasketWeaveNanostone.label>carrelage à vannerie en nanopierre</KS_StoneBasketWeaveNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -238,7 +215,6 @@
   <!-- EN: nanostone ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « nanostone ») : à relire -->
   <KS_StoneRibbonNanostone.label>pavage à ruban en nanopierre</KS_StoneRibbonNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -248,7 +224,6 @@
   <!-- EN: nanostone octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « nanostone ») : à relire -->
   <KS_StoneOctasquareNanostone.label>carrelage octocarré en nanopierre</KS_StoneOctasquareNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -258,7 +233,6 @@
   <!-- EN: nanostone windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « nanostone ») : à relire -->
   <KS_StoneWindowpaneNanostone.label>carrelage à croisillons en nanopierre</KS_StoneWindowpaneNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -268,7 +242,6 @@
   <!-- EN: nanostone grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « nanostone ») : à relire -->
   <KS_StoneGridSimpleNanostone.label>carrelage quadrillé en nanopierre</KS_StoneGridSimpleNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -278,7 +251,6 @@
   <!-- EN: nanostone grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « nanostone ») : à relire -->
   <KS_StoneSimpleMosaicNanostone.label>carrelage quadrillé en nanopierre (panaché)</KS_StoneSimpleMosaicNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -288,7 +260,6 @@
   <!-- EN: nanostone tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « nanostone ») : à relire -->
   <KS_StoneTinySimpleMosaicNanostone.label>carrelage à petits carreaux en nanopierre (panaché)</KS_StoneTinySimpleMosaicNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -298,7 +269,6 @@
   <!-- EN: nanostone grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « nanostone ») : à relire -->
   <KS_StoneGridRoughNanostone.label>carrelage quadrillé en nanopierre (brut)</KS_StoneGridRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -308,7 +278,6 @@
   <!-- EN: nanostone crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « nanostone ») : à relire -->
   <KS_StoneCrosshatchNanostone.label>carrelage croisé en nanopierre</KS_StoneCrosshatchNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -318,7 +287,6 @@
   <!-- EN: nanostone crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « nanostone ») : à relire -->
   <KS_StoneCrosshatchMixedNanostone.label>carrelage croisé en nanopierre (panaché)</KS_StoneCrosshatchMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -328,7 +296,6 @@
   <!-- EN: nanostone crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « nanostone ») : à relire -->
   <KS_StoneCrosshatchRoughNanostone.label>carrelage croisé en nanopierre (brut)</KS_StoneCrosshatchRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -338,7 +305,6 @@
   <!-- EN: nanostone crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « nanostone ») : à relire -->
   <KS_StoneCrosshatchRoughMixedNanostone.label>carrelage croisé en nanopierre (brut, panaché)</KS_StoneCrosshatchRoughMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -348,7 +314,6 @@
   <!-- EN: nanostone staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « nanostone ») : à relire -->
   <KS_StoneStaggeredNanostone.label>carrelage à joints décalés en nanopierre</KS_StoneStaggeredNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -358,7 +323,6 @@
   <!-- EN: nanostone staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « nanostone ») : à relire -->
   <KS_StoneStaggeredMixedNanostone.label>carrelage à joints décalés en nanopierre (panaché)</KS_StoneStaggeredMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -368,7 +332,6 @@
   <!-- EN: nanostone staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « nanostone ») : à relire -->
   <KS_StoneStaggeredRoughNanostone.label>carrelage à joints décalés en nanopierre (brut)</KS_StoneStaggeredRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -378,7 +341,6 @@
   <!-- EN: nanostone staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « nanostone ») : à relire -->
   <KS_StoneStaggeredRoughMixedNanostone.label>carrelage à joints décalés en nanopierre (brut, panaché)</KS_StoneStaggeredRoughMixedNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -388,7 +350,6 @@
   <!-- EN: nanostone double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « nanostone ») : à relire -->
   <KS_StoneDoubleDiamondNanostone.label>carrelage à double losange en nanopierre</KS_StoneDoubleDiamondNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -398,7 +359,6 @@
   <!-- EN: nanostone fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « nanostone ») : à relire -->
   <KS_StoneFishScaleNanostone.label>pavage à écailles en nanopierre</KS_StoneFishScaleNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -408,7 +368,6 @@
   <!-- EN: nanostone circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « nanostone ») : à relire -->
   <KS_StoneCircularRoughNanostone.label>pavage circulaire en nanopierre</KS_StoneCircularRoughNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -418,7 +377,6 @@
   <!-- EN: nanostone gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « nanostone ») : à relire -->
   <KS_StoneGravelNanostone.label>pavage de gravier en nanopierre</KS_StoneGravelNanostone.label>
 
   <!-- EN: Walking tiles made of nanobots. Extremely beautiful and pristine. -->
@@ -428,7 +386,6 @@
   <!-- EN: nanostone checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « nanostone ») : à relire -->
   <KS_StoneChequeredNanostone.label>carrelage à damier en nanopierre</KS_StoneChequeredNanostone.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -438,7 +395,6 @@
   <!-- EN: H nanowood plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoPlankH.label>plancher à planches en nanobois (H)</KS_WoodNTNanoPlankH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -448,7 +404,6 @@
   <!-- EN: H nanowood plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinPlankH.label>plancher à planches en nanobois (H, fin)</KS_WoodNTNanoThinPlankH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -458,7 +413,6 @@
   <!-- EN: H nanowood plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoPlankMixedH.label>plancher à planches en nanobois (H, panaché)</KS_WoodNTNanoPlankMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -468,7 +422,6 @@
   <!-- EN: H nanowood plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinPlankMixedH.label>plancher à planches en nanobois (H, fin, panaché)</KS_WoodNTNanoThinPlankMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -478,7 +431,6 @@
   <!-- EN: H nanowood strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoStripH.label>plancher à lames en nanobois (H)</KS_WoodNTNanoStripH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -488,7 +440,6 @@
   <!-- EN: H nanowood strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinStripH.label>plancher à lames en nanobois (H, fin)</KS_WoodNTNanoThinStripH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -498,7 +449,6 @@
   <!-- EN: H nanowood strip floor thin rough -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin rough », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinplankRoughH.label>plancher à lames en nanobois (H, fin, abîmé)</KS_WoodNTNanoThinplankRoughH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -508,7 +458,6 @@
   <!-- EN: H nanowood strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoStripMixedH.label>plancher à lames en nanobois (H, panaché)</KS_WoodNTNanoStripMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -518,7 +467,6 @@
   <!-- EN: H nanowood strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinStripMixedH.label>plancher à lames en nanobois (H, fin, panaché)</KS_WoodNTNanoThinStripMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -528,7 +476,6 @@
   <!-- EN: H nanowood brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoBrickBondH.label>plancher à joints décalés en nanobois (H)</KS_WoodNTNanoBrickBondH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -538,7 +485,6 @@
   <!-- EN: H nanowood brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinBrickBondH.label>plancher à joints décalés en nanobois (H, fin)</KS_WoodNTNanoThinBrickBondH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -548,7 +494,6 @@
   <!-- EN: H nanowood brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoBrickBondMixedH.label>plancher à joints décalés en nanobois (H, panaché)</KS_WoodNTNanoBrickBondMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -558,7 +503,6 @@
   <!-- EN: H nanowood brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinBrickBondMixedH.label>plancher à joints décalés en nanobois (H, fin, panaché)</KS_WoodNTNanoThinBrickBondMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -568,7 +512,6 @@
   <!-- EN: V nanowood plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoPlankV.label>plancher à planches en nanobois (V)</KS_WoodNTNanoPlankV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -578,7 +521,6 @@
   <!-- EN: V nanowood plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinPlankV.label>plancher à planches en nanobois (V, fin)</KS_WoodNTNanoThinPlankV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -588,7 +530,6 @@
   <!-- EN: V nanowood plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoPlankMixedV.label>plancher à planches en nanobois (V, panaché)</KS_WoodNTNanoPlankMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -598,7 +539,6 @@
   <!-- EN: V nanowood plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinPlankMixedV.label>plancher à planches en nanobois (V, fin, panaché)</KS_WoodNTNanoThinPlankMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -608,7 +548,6 @@
   <!-- EN: V nanowood strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoStripV.label>plancher à lames en nanobois (V)</KS_WoodNTNanoStripV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -618,7 +557,6 @@
   <!-- EN: V nanowood strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinStripV.label>plancher à lames en nanobois (V, fin)</KS_WoodNTNanoThinStripV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -628,7 +566,6 @@
   <!-- EN: V nanowood strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoStripMixedV.label>plancher à lames en nanobois (V, panaché)</KS_WoodNTNanoStripMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -638,7 +575,6 @@
   <!-- EN: V nanowood strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinStripMixedV.label>plancher à lames en nanobois (V, fin, panaché)</KS_WoodNTNanoThinStripMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -648,7 +584,6 @@
   <!-- EN: V nanowood brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoBrickBondV.label>plancher à joints décalés en nanobois (V)</KS_WoodNTNanoBrickBondV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -658,7 +593,6 @@
   <!-- EN: V nanowood brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinBrickBondV.label>plancher à joints décalés en nanobois (V, fin)</KS_WoodNTNanoThinBrickBondV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -668,7 +602,6 @@
   <!-- EN: V nanowood brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoBrickBondMixedV.label>plancher à joints décalés en nanobois (V, panaché)</KS_WoodNTNanoBrickBondMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots. Extremely beautiful and pristine. -->
@@ -678,7 +611,6 @@
   <!-- EN: V nanowood brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed thin », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoThinBrickBondMixedV.label>plancher à joints décalés en nanobois (V, fin, panaché)</KS_WoodNTNanoThinBrickBondMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -688,7 +620,6 @@
   <!-- EN: nanowood chevron parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoChevron.label>parquet à chevrons en nanobois</KS_WoodNTNanoChevron.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -698,7 +629,6 @@
   <!-- EN: nanowood chevron parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoChevronMixed.label>parquet à chevrons en nanobois (panaché)</KS_WoodNTNanoChevronMixed.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -708,7 +638,6 @@
   <!-- EN: nanowood herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoHerringbone.label>parquet à bâtons rompus en nanobois</KS_WoodNTNanoHerringbone.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -718,7 +647,6 @@
   <!-- EN: nanowood herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoHerringboneMixed.label>parquet à bâtons rompus en nanobois (panaché)</KS_WoodNTNanoHerringboneMixed.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -728,7 +656,6 @@
   <!-- EN: nanowood double herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoHerringboneDouble.label>parquet à doubles bâtons rompus en nanobois</KS_WoodNTNanoHerringboneDouble.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -738,7 +665,6 @@
   <!-- EN: nanowood double herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet mixed », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoHerringboneDoubleMixed.label>parquet à doubles bâtons rompus en nanobois (panaché)</KS_WoodNTNanoHerringboneDoubleMixed.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -748,7 +674,6 @@
   <!-- EN: nanowood basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoBasketWeave.label>parquet à vannerie en nanobois</KS_WoodNTNanoBasketWeave.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -758,7 +683,6 @@
   <!-- EN: nanowood double basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
-  <!-- Auto (libellé généré : motif « {M} double basket weave parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoBasketWeaveDouble.label>parquet à double vannerie en nanobois</KS_WoodNTNanoBasketWeaveDouble.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -768,7 +692,6 @@
   <!-- EN: nanowood chateau parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} chateau parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoChateau.label>parquet château en nanobois</KS_WoodNTNanoChateau.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -778,7 +701,6 @@
   <!-- EN: nanowood chocolat parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} chocolat parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoChocolateBar.label>parquet chocolat en nanobois</KS_WoodNTNanoChocolateBar.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -788,7 +710,6 @@
   <!-- EN: nanowood crosshatch parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoCrosshatch.label>parquet croisé en nanobois</KS_WoodNTNanoCrosshatch.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -798,7 +719,6 @@
   <!-- EN: nanowood diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} diamond parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoDiamond.label>parquet à losange en nanobois</KS_WoodNTNanoDiamond.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -808,7 +728,6 @@
   <!-- EN: nanowood interlocked diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~49 car. (EN: 36) max=49 soft -->
-  <!-- Auto (libellé généré : motif « {M} interlocked diamond parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoInterlockedDiamond.label>parquet à losanges entrelacés en nanobois</KS_WoodNTNanoInterlockedDiamond.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -818,7 +737,6 @@
   <!-- EN: nanowood evora parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} evora parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoEvora.label>parquet Évora en nanobois</KS_WoodNTNanoEvora.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -828,7 +746,6 @@
   <!-- EN: nanowood monticello parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} monticello parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoMonticello.label>parquet Monticello en nanobois</KS_WoodNTNanoMonticello.label>
 
   <!-- EN: A pseudo-wooden floor made out of nanobots laid in a stylish pattern, for expressing economic status. -->
@@ -838,7 +755,6 @@
   <!-- EN: nanowood versailles parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} versailles parquet », matériau « nanowood ») : à relire -->
   <KS_WoodNTNanoVersailles.label>parquet Versailles en nanobois</KS_WoodNTNanoVersailles.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -866,7 +782,6 @@
   <!-- EN: nanometal grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate », matériau « nanometal ») : à relire -->
   <KS_MetalGrateNTNano.label>grille en nanométal</KS_MetalGrateNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -885,7 +800,6 @@
   <!-- EN: nanometal hexa grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexa grate », matériau « nanometal ») : à relire -->
   <KS_MetalHexaGrateNTNano.label>grille hexagonale en nanométal</KS_MetalHexaGrateNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -904,7 +818,6 @@
   <!-- EN: nanometal tread sheet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} tread sheet », matériau « nanometal ») : à relire -->
   <KS_MetalTreadNTNano.label>tôle striée en nanométal</KS_MetalTreadNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -941,7 +854,6 @@
   <!-- EN: nanometal framed tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed tile », matériau « nanometal ») : à relire -->
   <KS_MetalFramedNTNano.label>carrelage encadré en nanométal</KS_MetalFramedNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -951,7 +863,6 @@
   <!-- EN: nanometal arx tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} arx tile », matériau « nanometal ») : à relire -->
   <KS_MetalArxNTNano.label>carrelage arx en nanométal</KS_MetalArxNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -961,7 +872,6 @@
   <!-- EN: nanometal durus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} durus tile », matériau « nanometal ») : à relire -->
   <KS_MetalDurusNTNano.label>carrelage durus en nanométal</KS_MetalDurusNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -971,7 +881,6 @@
   <!-- EN: nanometal digital tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} digital tile », matériau « nanometal ») : à relire -->
   <KS_MetalDigitalNTNano.label>carrelage numérique en nanométal</KS_MetalDigitalNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -981,7 +890,6 @@
   <!-- EN: nanometal exo tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} exo tile », matériau « nanometal ») : à relire -->
   <KS_MetalExoNTNano.label>carrelage exo en nanométal</KS_MetalExoNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -991,7 +899,6 @@
   <!-- EN: nanometal modular tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} modular tile », matériau « nanometal ») : à relire -->
   <KS_MetalModularNTNano.label>carrelage modulaire en nanométal</KS_MetalModularNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1001,7 +908,6 @@
   <!-- EN: nanometal novis tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} novis tile », matériau « nanometal ») : à relire -->
   <KS_MetalNovisNTNano.label>carrelage novis en nanométal</KS_MetalNovisNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1011,7 +917,6 @@
   <!-- EN: nanometal trigon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} trigon tile », matériau « nanometal ») : à relire -->
   <KS_MetalTrigonNTNano.label>carrelage trigon en nanométal</KS_MetalTrigonNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1021,7 +926,6 @@
   <!-- EN: nanometal spatium tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} spatium tile », matériau « nanometal ») : à relire -->
   <KS_MetalSpatiumNTNano.label>carrelage spatium en nanométal</KS_MetalSpatiumNTNano.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1031,7 +935,6 @@
   <!-- EN: nanometal locus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} locus tile », matériau « nanometal ») : à relire -->
   <KS_MetalLocusNTNano.label>carrelage locus en nanométal</KS_MetalLocusNTNano.label>
 
   <!-- EN: Luxurious flooring made made of nanobots. Exceedingly beautiful and pristine, but costly. -->

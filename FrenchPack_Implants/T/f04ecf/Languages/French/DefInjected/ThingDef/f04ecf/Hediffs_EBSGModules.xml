@@ -4,85 +4,71 @@
   <!-- EN: arm blade module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_ArmBlade.label>module lame de bras</LTS_ModuleArm_ArmBlade.label>
 
   <!-- EN: bionic claw module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_BionicClaw.label>module griffes bioniques</LTS_ModuleArm_BionicClaw.label>
 
   <!-- EN: monowire whip module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Monowire.label>module fouet monofil</LTS_ModuleArm_Monowire.label>
 
   <!-- EN: crypto claw module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_CryptoClaw.label>module griffes crypto</LTS_ModuleArm_CryptoClaw.label>
 
   <!-- EN: arm shotgun module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Shotgun.label>module fusil de chasse de bras</LTS_ModuleArm_Shotgun.label>
 
   <!-- EN: arm SMG module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_SMG.label>module pistolet-mitrailleur de bras</LTS_ModuleArm_SMG.label>
 
   <!-- EN: arm gauss lance module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Gauss.label>module lance gauss de bras</LTS_ModuleArm_Gauss.label>
 
   <!-- EN: arm incinerator module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_Incinerator.label>module incinérateur de bras</LTS_ModuleArm_Incinerator.label>
 
   <!-- EN: arm dart gun module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_DartGun.label>module lance-fléchettes de bras</LTS_ModuleArm_DartGun.label>
 
   <!-- EN: foot blade module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_FootBlade.label>module lame de pied</LTS_ModuleLeg_FootBlade.label>
 
   <!-- EN: venom foot blade module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_VenomFootBlade.label>module lame de pied venimeuse</LTS_ModuleLeg_VenomFootBlade.label>
 
   <!-- EN: grav kick module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_GravKick.label>module coup de pied grav</LTS_ModuleLeg_GravKick.label>
 
   <!-- EN: venom fangs module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleJaw_VenomFangs.label>module crocs à venin</LTS_ModuleJaw_VenomFangs.label>
 
   <!-- EN: revenant vertebrae module -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleSpine_RevenantVertebrae.label>module vertèbres de revenant</LTS_ModuleSpine_RevenantVertebrae.label>
 
 </LanguageData>

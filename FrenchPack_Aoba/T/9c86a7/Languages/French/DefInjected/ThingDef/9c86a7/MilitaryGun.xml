@@ -23,7 +23,6 @@
   <!-- EN: Mech Assault Shotgun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_AssaultShotgun.verbs.Verb_Shoot.label>fusil à pompe d'assaut de mécha</DMS_AssaultShotgun.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -48,7 +47,6 @@
   <!-- EN: Mech Assault Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_AssaultRifle.verbs.Verb_Shoot.label>fusil d'assaut de mécha</DMS_AssaultRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -73,7 +71,6 @@
   <!-- EN: Mech Semiauto Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SemiAutoRifle.verbs.Verb_Shoot.label>fusil semi-automatique de mécha</DMS_SemiAutoRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -98,7 +95,6 @@
   <!-- EN: Mech Battle Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_BattleRifle.verbs.Verb_Shoot.label>fusil de combat de mécha</DMS_BattleRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -123,7 +119,6 @@
   <!-- EN: Mech Marksman Rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_MarksmanRifle.verbs.Verb_Shoot.label>fusil de précision de mécha</DMS_MarksmanRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -148,7 +143,6 @@
   <!-- EN: anti-material rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_AntiMaterialRifle.verbs.Verb_Shoot.label>fusil antimatériel</DMS_AntiMaterialRifle.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -173,7 +167,6 @@
   <!-- EN: Sniper grenade launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SniperGrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades de sniper</DMS_SniperGrenadeLauncher.verbs.Verb_Shoot.label>
 
   <!-- EN: stock -->
@@ -198,7 +191,6 @@
   <!-- EN: Mech Grenade Launcher -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_AutomaticGrenadeLauncher.verbs.Verb_Shoot.label>lance-grenades de mécha</DMS_AutomaticGrenadeLauncher.verbs.Verb_Shoot.label>
 
   <!-- EN: grenade round -->
@@ -228,7 +220,6 @@
   <!-- EN: Mech LMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_LightMachineGun.verbs.Verb_Shoot.label>FM de mécha</DMS_LightMachineGun.verbs.Verb_Shoot.label>
 
   <!-- EN: full-power rifle bullet -->
@@ -239,55 +230,46 @@
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_AssaultShotgun.tools.muzzle.label>bouche</DMS_AssaultShotgun.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_AssaultRifle.tools.muzzle.label>bouche</DMS_AssaultRifle.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_SemiAutoRifle.tools.muzzle.label>bouche</DMS_SemiAutoRifle.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_BattleRifle.tools.muzzle.label>bouche</DMS_BattleRifle.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_MarksmanRifle.tools.muzzle.label>bouche</DMS_MarksmanRifle.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_AntiMaterialRifle.tools.muzzle.label>bouche</DMS_AntiMaterialRifle.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_SniperGrenadeLauncher.tools.muzzle.label>bouche</DMS_SniperGrenadeLauncher.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_AutomaticGrenadeLauncher.tools.muzzle.label>bouche</DMS_AutomaticGrenadeLauncher.tools.muzzle.label>
 
   <!-- EN: muzzle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <DMS_LightMachineGun.tools.muzzle.label>bouche</DMS_LightMachineGun.tools.muzzle.label>
 
 </LanguageData>

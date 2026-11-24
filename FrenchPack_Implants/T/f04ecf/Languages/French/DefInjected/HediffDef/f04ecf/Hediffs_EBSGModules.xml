@@ -4,194 +4,161 @@
   <!-- EN: arm blade module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_ArmBlade.label>module lame de bras</LTS_ModuleArm_ArmBlade.label>
 
   <!-- EN: arm blade module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_ArmBlade.labelNoun>module lame de bras</LTS_ModuleArm_ArmBlade.labelNoun>
 
   <!-- EN: bionic claw module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_BionicClaw.label>module griffes bioniques</LTS_ModuleArm_BionicClaw.label>
 
   <!-- EN: bionic claw module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_BionicClaw.labelNoun>module griffes bioniques</LTS_ModuleArm_BionicClaw.labelNoun>
 
   <!-- EN: monowire whip module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Monowire.label>module fouet monofil</LTS_ModuleArm_Monowire.label>
 
   <!-- EN: monowire whip module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Monowire.labelNoun>module fouet monofil</LTS_ModuleArm_Monowire.labelNoun>
 
   <!-- EN: knuckle -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <LTS_ModuleArm_FieldHand.comps.HediffComp_VerbGiver.tools.knuckle.label>jointure</LTS_ModuleArm_FieldHand.comps.HediffComp_VerbGiver.tools.knuckle.label>
 
   <!-- EN: knuckle -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <LTS_ModuleArm_DrillHand.comps.HediffComp_VerbGiver.tools.knuckle.label>jointure</LTS_ModuleArm_DrillHand.comps.HediffComp_VerbGiver.tools.knuckle.label>
 
   <!-- EN: crypto claw module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_CryptoClaw.label>module griffes crypto</LTS_ModuleArm_CryptoClaw.label>
 
   <!-- EN: crypto claw -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, autre mod : echotidefish.cryptobionicsforked) : à relire -->
   <LTS_ModuleArm_CryptoClaw.comps.HediffComp_VerbGiver.tools.crypto_claw.label>griffe crypto</LTS_ModuleArm_CryptoClaw.comps.HediffComp_VerbGiver.tools.crypto_claw.label>
 
   <!-- EN: crypto claw module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_CryptoClaw.labelNoun>module griffes crypto</LTS_ModuleArm_CryptoClaw.labelNoun>
 
   <!-- EN: arm shotgun module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Shotgun.label>module fusil de chasse de bras</LTS_ModuleArm_Shotgun.label>
 
   <!-- EN: arm shotgun module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Shotgun.labelNoun>module fusil de chasse de bras</LTS_ModuleArm_Shotgun.labelNoun>
 
   <!-- EN: arm SMG module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_SMG.label>module pistolet-mitrailleur de bras</LTS_ModuleArm_SMG.label>
 
   <!-- EN: arm SMG module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_SMG.labelNoun>module pistolet-mitrailleur de bras</LTS_ModuleArm_SMG.labelNoun>
 
   <!-- EN: arm gauss lance module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Gauss.label>module lance gauss de bras</LTS_ModuleArm_Gauss.label>
 
   <!-- EN: arm gauss lance module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_Gauss.labelNoun>module lance gauss de bras</LTS_ModuleArm_Gauss.labelNoun>
 
   <!-- EN: arm incinerator module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_Incinerator.label>module incinérateur de bras</LTS_ModuleArm_Incinerator.label>
 
   <!-- EN: arm incinerator module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <LTS_ModuleArm_Incinerator.labelNoun>module incinérateur de bras</LTS_ModuleArm_Incinerator.labelNoun>
 
   <!-- EN: arm dart gun module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_DartGun.label>module lance-fléchettes de bras</LTS_ModuleArm_DartGun.label>
 
   <!-- EN: arm dart gun module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleArm_DartGun.labelNoun>module lance-fléchettes de bras</LTS_ModuleArm_DartGun.labelNoun>
 
   <!-- EN: foot blade module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_FootBlade.label>module lame de pied</LTS_ModuleLeg_FootBlade.label>
 
   <!-- EN: foot blade module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_FootBlade.labelNoun>module lame de pied</LTS_ModuleLeg_FootBlade.labelNoun>
 
   <!-- EN: venom foot blade module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_VenomFootBlade.label>module lame de pied venimeuse</LTS_ModuleLeg_VenomFootBlade.label>
 
   <!-- EN: venom foot blade module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_VenomFootBlade.labelNoun>module lame de pied venimeuse</LTS_ModuleLeg_VenomFootBlade.labelNoun>
 
   <!-- EN: grav kick module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_GravKick.label>module coup de pied grav</LTS_ModuleLeg_GravKick.label>
 
   <!-- EN: grav kick module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleLeg_GravKick.labelNoun>module coup de pied grav</LTS_ModuleLeg_GravKick.labelNoun>
 
   <!-- EN: venom fangs module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleJaw_VenomFangs.label>module crocs à venin</LTS_ModuleJaw_VenomFangs.label>
 
   <!-- EN: venom fangs -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleJaw_VenomFangs.comps.HediffComp_VerbGiver.tools.venom_fangs.label>crocs à venin</LTS_ModuleJaw_VenomFangs.comps.HediffComp_VerbGiver.tools.venom_fangs.label>
 
   <!-- EN: venom fangs module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleJaw_VenomFangs.labelNoun>module crocs à venin</LTS_ModuleJaw_VenomFangs.labelNoun>
 
   <!-- EN: hemo-fangs -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <LTS_ModuleJaw_HemoFangs.comps.HediffComp_VerbGiver.tools.hemofangs.label>hémo-crocs</LTS_ModuleJaw_HemoFangs.comps.HediffComp_VerbGiver.tools.hemofangs.label>
 
   <!-- EN: revenant vertebrae module -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleSpine_RevenantVertebrae.label>module vertèbres de revenant</LTS_ModuleSpine_RevenantVertebrae.label>
 
   <!-- EN: revenant vertebrae module -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionbionics) : à relire -->
   <LTS_ModuleSpine_RevenantVertebrae.labelNoun>module vertèbres de revenant</LTS_ModuleSpine_RevenantVertebrae.labelNoun>
 
 </LanguageData>

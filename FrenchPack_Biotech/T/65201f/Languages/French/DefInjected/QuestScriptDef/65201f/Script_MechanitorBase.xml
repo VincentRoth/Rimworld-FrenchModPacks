@@ -44,11 +44,13 @@
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <SEX_OpportunitySite_MechanitorBase.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</SEX_OpportunitySite_MechanitorBase.root.nodes.9.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de SEX_OpportunitySite_MechanitorBase.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
+  <SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
 
   <!-- EN: The distant, faint signal fizzles out. Whatever it was, it's gone now. The quest [resolvedQuestName] has expired. -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <SEX_OpportunitySite_MechanitorBase.root.nodes.9.node.nodes.0.text.slateRef>Le signal lointain et faible s'éteint. Quoi que ce fût, c'est fini. La quête [resolvedQuestName] a expiré.</SEX_OpportunitySite_MechanitorBase.root.nodes.9.node.nodes.0.text.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de SEX_OpportunitySite_MechanitorBase.root.nodes.9.node.nodes.0.text.slateRef) : à relire -->
+  <SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le signal lointain et faible s'éteint. Quoi que ce fût, c'est fini. La quête [resolvedQuestName] a expiré.</SEX_OpportunitySite_MechanitorBase.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

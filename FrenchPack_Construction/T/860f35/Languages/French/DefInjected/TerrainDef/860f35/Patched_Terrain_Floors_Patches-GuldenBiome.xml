@@ -8,7 +8,6 @@
   <!-- EN: aurelian slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « aurelian ») : à relire -->
   <KS_StoneSlabsAurelian.label>dalle en aurélien</KS_StoneSlabsAurelian.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -18,7 +17,6 @@
   <!-- EN: aurelian R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « aurelian ») : à relire -->
   <KS_StoneSlabsRoughAurelian.label>dalle brute en aurélien</KS_StoneSlabsRoughAurelian.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -28,7 +26,6 @@
   <!-- EN: aurelian T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « aurelian ») : à relire -->
   <KS_StoneSlabsTexAurelian.label>dalle texturée en aurélien</KS_StoneSlabsTexAurelian.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -38,7 +35,6 @@
   <!-- EN: aurelian random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomAurelian.label>carrelage irrégulier en aurélien</KS_StoneRandomAurelian.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -48,7 +44,6 @@
   <!-- EN: aurelian random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomMixedAurelian.label>carrelage irrégulier en aurélien (panaché)</KS_StoneRandomMixedAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -58,7 +53,6 @@
   <!-- EN: aurelian random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomRoughAurelian.label>carrelage irrégulier en aurélien (brut)</KS_StoneRandomRoughAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -68,7 +62,6 @@
   <!-- EN: aurelian random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomRoughMixedAurelian.label>carrelage irrégulier en aurélien (brut, panaché)</KS_StoneRandomRoughMixedAurelian.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -78,7 +71,6 @@
   <!-- EN: aurelian random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomLengthsAurelian.label>carrelage à longueurs variées en aurélien</KS_StoneRandomLengthsAurelian.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -88,7 +80,6 @@
   <!-- EN: aurelian random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomLengthsMixedAurelian.label>carrelage à longueurs variées en aurélien (panaché)</KS_StoneRandomLengthsMixedAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -98,7 +89,6 @@
   <!-- EN: aurelian random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomLengthsRoughAurelian.label>carrelage à longueurs variées en aurélien (brut)</KS_StoneRandomLengthsRoughAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -108,7 +98,6 @@
   <!-- EN: aurelian random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « aurelian ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedAurelian.label>carrelage à longueurs variées en aurélien (brut, panaché)</KS_StoneRandomLengthsRoughMixedAurelian.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -118,7 +107,6 @@
   <!-- EN: aurelian herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « aurelian ») : à relire -->
   <KS_StoneHerringboneAurelian.label>carrelage à bâtons rompus en aurélien</KS_StoneHerringboneAurelian.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -128,7 +116,6 @@
   <!-- EN: aurelian pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « aurelian ») : à relire -->
   <KS_StonePinwheelAurelian.label>carrelage à moulinets en aurélien</KS_StonePinwheelAurelian.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -138,7 +125,6 @@
   <!-- EN: aurelian hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « aurelian ») : à relire -->
   <KS_StoneHexagonAurelian.label>carrelage hexagonal en aurélien</KS_StoneHexagonAurelian.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -148,7 +134,6 @@
   <!-- EN: aurelian hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « aurelian ») : à relire -->
   <KS_StoneHexagonMixedAurelian.label>carrelage hexagonal en aurélien (panaché)</KS_StoneHexagonMixedAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -158,7 +143,6 @@
   <!-- EN: aurelian hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « aurelian ») : à relire -->
   <KS_StoneHexagonRoughAurelian.label>carrelage hexagonal en aurélien (brut)</KS_StoneHexagonRoughAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -168,7 +152,6 @@
   <!-- EN: aurelian hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « aurelian ») : à relire -->
   <KS_StoneHexagonRoughMixedAurelian.label>carrelage hexagonal en aurélien (brut, panaché)</KS_StoneHexagonRoughMixedAurelian.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -178,7 +161,6 @@
   <!-- EN: aurelian braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « aurelian ») : à relire -->
   <KS_StoneBraidedOctagonAurelian.label>carrelage à octogones tressés en aurélien</KS_StoneBraidedOctagonAurelian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -188,7 +170,6 @@
   <!-- EN: aurelian C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « aurelian ») : à relire -->
   <KS_CStoneBraidedAurelian.label>carrelage tressé en aurélien (carré)</KS_CStoneBraidedAurelian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -198,7 +179,6 @@
   <!-- EN: aurelian I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « aurelian ») : à relire -->
   <KS_IStoneBraidedAurelian.label>carrelage tressé en aurélien (croisement)</KS_IStoneBraidedAurelian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -208,7 +188,6 @@
   <!-- EN: aurelian H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « aurelian ») : à relire -->
   <KS_HStoneBraidedAurelian.label>carrelage tressé en aurélien (H)</KS_HStoneBraidedAurelian.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -218,7 +197,6 @@
   <!-- EN: aurelian V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « aurelian ») : à relire -->
   <KS_VStoneBraidedAurelian.label>carrelage tressé en aurélien (V)</KS_VStoneBraidedAurelian.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -228,7 +206,6 @@
   <!-- EN: aurelian basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « aurelian ») : à relire -->
   <KS_StoneBasketWeaveAurelian.label>carrelage à vannerie en aurélien</KS_StoneBasketWeaveAurelian.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -238,7 +215,6 @@
   <!-- EN: aurelian ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « aurelian ») : à relire -->
   <KS_StoneRibbonAurelian.label>pavage à ruban en aurélien</KS_StoneRibbonAurelian.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -248,7 +224,6 @@
   <!-- EN: aurelian octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « aurelian ») : à relire -->
   <KS_StoneOctasquareAurelian.label>carrelage octocarré en aurélien</KS_StoneOctasquareAurelian.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -258,7 +233,6 @@
   <!-- EN: aurelian windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « aurelian ») : à relire -->
   <KS_StoneWindowpaneAurelian.label>carrelage à croisillons en aurélien</KS_StoneWindowpaneAurelian.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -268,7 +242,6 @@
   <!-- EN: aurelian grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « aurelian ») : à relire -->
   <KS_StoneGridSimpleAurelian.label>carrelage quadrillé en aurélien</KS_StoneGridSimpleAurelian.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -278,7 +251,6 @@
   <!-- EN: aurelian grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « aurelian ») : à relire -->
   <KS_StoneSimpleMosaicAurelian.label>carrelage quadrillé en aurélien (panaché)</KS_StoneSimpleMosaicAurelian.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -288,7 +260,6 @@
   <!-- EN: aurelian tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « aurelian ») : à relire -->
   <KS_StoneTinySimpleMosaicAurelian.label>carrelage à petits carreaux en aurélien (panaché)</KS_StoneTinySimpleMosaicAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -298,7 +269,6 @@
   <!-- EN: aurelian grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « aurelian ») : à relire -->
   <KS_StoneGridRoughAurelian.label>carrelage quadrillé en aurélien (brut)</KS_StoneGridRoughAurelian.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -308,7 +278,6 @@
   <!-- EN: aurelian crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « aurelian ») : à relire -->
   <KS_StoneCrosshatchAurelian.label>carrelage croisé en aurélien</KS_StoneCrosshatchAurelian.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -318,7 +287,6 @@
   <!-- EN: aurelian crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « aurelian ») : à relire -->
   <KS_StoneCrosshatchMixedAurelian.label>carrelage croisé en aurélien (panaché)</KS_StoneCrosshatchMixedAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -328,7 +296,6 @@
   <!-- EN: aurelian crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « aurelian ») : à relire -->
   <KS_StoneCrosshatchRoughAurelian.label>carrelage croisé en aurélien (brut)</KS_StoneCrosshatchRoughAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -338,7 +305,6 @@
   <!-- EN: aurelian crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « aurelian ») : à relire -->
   <KS_StoneCrosshatchRoughMixedAurelian.label>carrelage croisé en aurélien (brut, panaché)</KS_StoneCrosshatchRoughMixedAurelian.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -348,7 +314,6 @@
   <!-- EN: aurelian staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « aurelian ») : à relire -->
   <KS_StoneStaggeredAurelian.label>carrelage à joints décalés en aurélien</KS_StoneStaggeredAurelian.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -358,7 +323,6 @@
   <!-- EN: aurelian staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « aurelian ») : à relire -->
   <KS_StoneStaggeredMixedAurelian.label>carrelage à joints décalés en aurélien (panaché)</KS_StoneStaggeredMixedAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -368,7 +332,6 @@
   <!-- EN: aurelian staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « aurelian ») : à relire -->
   <KS_StoneStaggeredRoughAurelian.label>carrelage à joints décalés en aurélien (brut)</KS_StoneStaggeredRoughAurelian.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -378,7 +341,6 @@
   <!-- EN: aurelian staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « aurelian ») : à relire -->
   <KS_StoneStaggeredRoughMixedAurelian.label>carrelage à joints décalés en aurélien (brut, panaché)</KS_StoneStaggeredRoughMixedAurelian.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -388,7 +350,6 @@
   <!-- EN: aurelian double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « aurelian ») : à relire -->
   <KS_StoneDoubleDiamondAurelian.label>carrelage à double losange en aurélien</KS_StoneDoubleDiamondAurelian.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -398,7 +359,6 @@
   <!-- EN: aurelian fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « aurelian ») : à relire -->
   <KS_StoneFishScaleAurelian.label>pavage à écailles en aurélien</KS_StoneFishScaleAurelian.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -408,7 +368,6 @@
   <!-- EN: aurelian circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « aurelian ») : à relire -->
   <KS_StoneCircularRoughAurelian.label>pavage circulaire en aurélien</KS_StoneCircularRoughAurelian.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -418,7 +377,6 @@
   <!-- EN: aurelian gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « aurelian ») : à relire -->
   <KS_StoneGravelAurelian.label>pavage de gravier en aurélien</KS_StoneGravelAurelian.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -428,7 +386,6 @@
   <!-- EN: aurelian checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « aurelian ») : à relire -->
   <KS_StoneChequeredAurelian.label>carrelage à damier en aurélien</KS_StoneChequeredAurelian.label>
 
   <!-- EN: Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive. -->
@@ -438,7 +395,6 @@
   <!-- EN: aurelian akri tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} akri tile », matériau « aurelian ») : à relire -->
   <KS_PreciousAkriAurelian.label>carrelage akri en aurélien</KS_PreciousAkriAurelian.label>
 
 </LanguageData>

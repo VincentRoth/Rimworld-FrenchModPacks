@@ -70,8 +70,8 @@
     <li>worshiptactic-&gt;narrant un conte sur [TalkTopicAny]</li>
     <li>worshiptactic-&gt;plaisantant sur [TalkTopicAny]</li>
     <li>worshiptactic-&gt;faisant une remarque sur [TalkTopicAny]</li>
-    <li>worshiptactic-&gt;le comparant à [romantic_noun] [romantic_adj]</li>
-    <li>worshiptactic-&gt;le décrivant comme [romantic_noun] [romantic_adj]</li>
+    <li>worshiptactic-&gt;{RECIPIENT_gender ? le : la} comparant à [romantic_noun] [romantic_adj]</li>
+    <li>worshiptactic-&gt;{RECIPIENT_gender ? le : la} décrivant comme [romantic_noun] [romantic_adj]</li>
     <li>complimenting(p=3)-&gt;en complimentant</li>
     <li>complimenting-&gt;en complimentant subtilement</li>
     <li>complimenting-&gt;en louant</li>

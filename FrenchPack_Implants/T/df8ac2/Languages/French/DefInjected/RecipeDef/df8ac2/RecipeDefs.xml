@@ -69,59 +69,59 @@
   <!-- EN: make psychic animal pulser -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <MakeArchotechAnimalPulser.label>fabriquer pulseur psychique d'animaux</MakeArchotechAnimalPulser.label>
+  <MakeArchotechAnimalPulser.label>fabriquer un artefact d'impulsion animale</MakeArchotechAnimalPulser.label>
 
   <!-- EN: Makes psychic animal pulser. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <MakeArchotechAnimalPulser.description>Fabrique un pulseur psychique d'animaux.</MakeArchotechAnimalPulser.description>
+  <MakeArchotechAnimalPulser.description>Fabrique un artefact d'impulsion animale.</MakeArchotechAnimalPulser.description>
 
   <!-- EN: Making psychic animal pulser. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <MakeArchotechAnimalPulser.jobString>Fabrique le pulseur psychique d'animaux.</MakeArchotechAnimalPulser.jobString>
+  <MakeArchotechAnimalPulser.jobString>Fabrique l'artefact d'impulsion animale.</MakeArchotechAnimalPulser.jobString>
 
   <!-- EN: make psychic soothe pulser -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <MakeArchotechSoothie.label>fabriquer pulseur d'apaisement psychique</MakeArchotechSoothie.label>
+  <MakeArchotechSoothie.label>fabriquer un artefact d'impulsion calmante</MakeArchotechSoothie.label>
 
   <!-- EN: Makes psychic soothe pulser. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <MakeArchotechSoothie.description>Fabrique un pulseur d'apaisement psychique.</MakeArchotechSoothie.description>
+  <MakeArchotechSoothie.description>Fabrique un artefact d'impulsion calmante.</MakeArchotechSoothie.description>
 
   <!-- EN: Making psychic soothe pulser. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <MakeArchotechSoothie.jobString>Fabrique le pulseur d'apaisement psychique.</MakeArchotechSoothie.jobString>
+  <MakeArchotechSoothie.jobString>Fabrique l'artefact d'impulsion calmante.</MakeArchotechSoothie.jobString>
 
   <!-- EN: make psychic shock lance -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <MakeArchotechShockLance.label>fabriquer lance de choc psychique</MakeArchotechShockLance.label>
+  <MakeArchotechShockLance.label>fabriquer un artefact de perturbation psychique</MakeArchotechShockLance.label>
 
   <!-- EN: Makes psychic shock lance. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <MakeArchotechShockLance.description>Fabrique une lance de choc psychique.</MakeArchotechShockLance.description>
+  <MakeArchotechShockLance.description>Fabrique un artefact de perturbation psychique.</MakeArchotechShockLance.description>
 
   <!-- EN: Making psychic shock lance. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <MakeArchotechShockLance.jobString>Fabrique la lance de choc psychique.</MakeArchotechShockLance.jobString>
+  <MakeArchotechShockLance.jobString>Fabrique l'artefact de perturbation psychique.</MakeArchotechShockLance.jobString>
 
   <!-- EN: make psychic insanity lance -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <MakeArchotechInsanityLance.label>fabriquer lance de folie psychique</MakeArchotechInsanityLance.label>
+  <MakeArchotechInsanityLance.label>fabriquer un artefact de folie psychique</MakeArchotechInsanityLance.label>
 
   <!-- EN: Makes psychic insanity lance. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <MakeArchotechInsanityLance.description>Fabrique une lance de folie psychique.</MakeArchotechInsanityLance.description>
+  <MakeArchotechInsanityLance.description>Fabrique un artefact de folie psychique.</MakeArchotechInsanityLance.description>
 
   <!-- EN: Making psychic insanity lance. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <MakeArchotechInsanityLance.jobString>Fabrique la lance de folie psychique.</MakeArchotechInsanityLance.jobString>
+  <MakeArchotechInsanityLance.jobString>Fabrique l'artefact de folie psychique.</MakeArchotechInsanityLance.jobString>
 
   <!-- EN: make psychic emanator -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <MakeArchotechPsychicEmanator.label>fabriquer émanateur psychique</MakeArchotechPsychicEmanator.label>
+  <MakeArchotechPsychicEmanator.label>fabriquer un émanateur psychique</MakeArchotechPsychicEmanator.label>
 
   <!-- EN: Makes psychic emanator. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -134,20 +134,20 @@
   <!-- EN: make vanometric power cell -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <MakeArchotechVanometricCellBasic.label>fabriquer cellule d'énergie vanométrique</MakeArchotechVanometricCellBasic.label>
+  <MakeArchotechVanometricCellBasic.label>fabriquer une pile vanométrique</MakeArchotechVanometricCellBasic.label>
 
   <!-- EN: Makes vanometric power cell. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <MakeArchotechVanometricCellBasic.description>Fabrique une cellule d'énergie vanométrique.</MakeArchotechVanometricCellBasic.description>
+  <MakeArchotechVanometricCellBasic.description>Fabrique une pile vanométrique.</MakeArchotechVanometricCellBasic.description>
 
   <!-- EN: Making vanometric power cell. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <MakeArchotechVanometricCellBasic.jobString>Fabrique la cellule d'énergie vanométrique.</MakeArchotechVanometricCellBasic.jobString>
+  <MakeArchotechVanometricCellBasic.jobString>Fabrique la pile vanométrique.</MakeArchotechVanometricCellBasic.jobString>
 
   <!-- EN: make archotech resurrector -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <MakeArchotechResurrector.label>fabriquer résurrecteur archotech</MakeArchotechResurrector.label>
+  <MakeArchotechResurrector.label>fabriquer un résurrecteur archotech</MakeArchotechResurrector.label>
 
   <!-- EN: Makes archotech resurrector. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -160,7 +160,7 @@
   <!-- EN: make psychic recruiter -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <MakeArchotechRecruiter.label>fabriquer recruteur psychique</MakeArchotechRecruiter.label>
+  <MakeArchotechRecruiter.label>fabriquer un recruteur psychique</MakeArchotechRecruiter.label>
 
   <!-- EN: Makes psychic recruiter. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -173,7 +173,7 @@
   <!-- EN: make psychic kill switch -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <MakeArchotechDeathThingy.label>fabriquer coupe-circuit psychique</MakeArchotechDeathThingy.label>
+  <MakeArchotechDeathThingy.label>fabriquer un coupe-circuit psychique</MakeArchotechDeathThingy.label>
 
   <!-- EN: Makes psychic kill switch. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -186,7 +186,7 @@
   <!-- EN: make psychic inspirator -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <MakeArchotechInspirator.label>fabriquer inspirateur psychique</MakeArchotechInspirator.label>
+  <MakeArchotechInspirator.label>fabriquer un inspirateur psychique</MakeArchotechInspirator.label>
 
   <!-- EN: Makes psychic inspirator. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -199,7 +199,7 @@
   <!-- EN: make archotech eye -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <MakeArchotechyEye.label>fabriquer œil archotech</MakeArchotechyEye.label>
+  <MakeArchotechyEye.label>fabriquer un œil archotech</MakeArchotechyEye.label>
 
   <!-- EN: Makes archotech eye. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -212,7 +212,7 @@
   <!-- EN: make archotech arm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <MakeArchotechyArm.label>fabriquer bras archotech</MakeArchotechyArm.label>
+  <MakeArchotechyArm.label>fabriquer un bras archotech</MakeArchotechyArm.label>
 
   <!-- EN: Makes archotech arm. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -225,7 +225,7 @@
   <!-- EN: make archotech leg -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <MakeArchotechyLeg.label>fabriquer jambe archotech</MakeArchotechyLeg.label>
+  <MakeArchotechyLeg.label>fabriquer une jambe archotech</MakeArchotechyLeg.label>
 
   <!-- EN: Makes archotech leg. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -238,7 +238,7 @@
   <!-- EN: make psychic stasis lance -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <MakeArchotechStasisArtifact.label>fabriquer lance de stase psychique</MakeArchotechStasisArtifact.label>
+  <MakeArchotechStasisArtifact.label>fabriquer une lance de stase psychique</MakeArchotechStasisArtifact.label>
 
   <!-- EN: Makes psychic stasis lance. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -251,7 +251,7 @@
   <!-- EN: make psychic terror pulser -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <MakeArchotechPsychicSpookPulser.label>fabriquer pulseur de terreur psychique</MakeArchotechPsychicSpookPulser.label>
+  <MakeArchotechPsychicSpookPulser.label>fabriquer un pulseur de terreur psychique</MakeArchotechPsychicSpookPulser.label>
 
   <!-- EN: Makes psychic terror pulser. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -264,7 +264,7 @@
   <!-- EN: make psychic mass terror pulser -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <MakeArchotechPsychicMassTerrorPulser.label>fabriquer pulseur de terreur de masse psychique</MakeArchotechPsychicMassTerrorPulser.label>
+  <MakeArchotechPsychicMassTerrorPulser.label>fabriquer un pulseur de terreur de masse psychique</MakeArchotechPsychicMassTerrorPulser.label>
 
   <!-- EN: Makes psychic mass terror pulser. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -277,7 +277,7 @@
   <!-- EN: make psychic animal trainer -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <MakeArchotechTrainingArtifact.label>fabriquer dresseur d'animaux psychique</MakeArchotechTrainingArtifact.label>
+  <MakeArchotechTrainingArtifact.label>fabriquer un dresseur d'animaux psychique</MakeArchotechTrainingArtifact.label>
 
   <!-- EN: Makes psychic animal trainer. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -290,7 +290,7 @@
   <!-- EN: make psychic tranquility lance -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <MakeArchotechMentalResetArtifact.label>fabriquer lance de tranquillité psychique</MakeArchotechMentalResetArtifact.label>
+  <MakeArchotechMentalResetArtifact.label>fabriquer une lance de tranquillité psychique</MakeArchotechMentalResetArtifact.label>
 
   <!-- EN: Makes psychic tranquility lance. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -303,7 +303,7 @@
   <!-- EN: make psychic healer lance -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <MakeArchotechHealAndStuffArtifact.label>fabriquer lance de soin psychique</MakeArchotechHealAndStuffArtifact.label>
+  <MakeArchotechHealAndStuffArtifact.label>fabriquer une lance de soin psychique</MakeArchotechHealAndStuffArtifact.label>
 
   <!-- EN: Makes psychic healer lance. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -316,15 +316,15 @@
   <!-- EN: make archotech medicine -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <MakeArchotechMedicineowo.label>fabriquer médecine archotech</MakeArchotechMedicineowo.label>
+  <MakeArchotechMedicineowo.label>fabriquer un médicament archotech</MakeArchotechMedicineowo.label>
 
   <!-- EN: Makes archotech medicine. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <MakeArchotechMedicineowo.description>Fabrique une médecine archotech.</MakeArchotechMedicineowo.description>
+  <MakeArchotechMedicineowo.description>Fabrique un médicament archotech.</MakeArchotechMedicineowo.description>
 
   <!-- EN: Making archotech medicine. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <MakeArchotechMedicineowo.jobString>Fabrique la médecine archotech.</MakeArchotechMedicineowo.jobString>
+  <MakeArchotechMedicineowo.jobString>Fabrique le médicament archotech.</MakeArchotechMedicineowo.jobString>
 
   <!-- EN: convert archotech fragments -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

@@ -179,7 +179,7 @@
   <!-- EN: {PAWN} was released from enthrallment, but it seems that some changes caused by it still remain. -->
   <!-- Contexte: Message affiché en haut à gauche -->
   <!-- Conserver tels quels : {PAWN} -->
-  <RS.EnthrallmentTraitChangesMessage>{PAWN} a été libéré de l'asservissement, mais il semble que certains changements causés par celui-ci subsistent.</RS.EnthrallmentTraitChangesMessage>
+  <RS.EnthrallmentTraitChangesMessage>{PAWN} a été libér{PAWN_gender ? é : ée : é(e)} de l'asservissement, mais il semble que certains changements causés par celui-ci subsistent.</RS.EnthrallmentTraitChangesMessage>
 
   <!-- EN: {PAWN_labelShort} has decided to change {PAWN_possessive} enthrallment target to {TARGET_label}. -->
   <!-- Contexte: Message affiché en haut à gauche -->

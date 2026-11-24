@@ -17,7 +17,6 @@
   <!-- EN: clay R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « clay ») : à relire -->
   <KS_StoneSlabsRoughFTclay.label>dalle brute en argile</KS_StoneSlabsRoughFTclay.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -27,7 +26,6 @@
   <!-- EN: clay T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « clay ») : à relire -->
   <KS_StoneSlabsTexFTclay.label>dalle texturée en argile</KS_StoneSlabsTexFTclay.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -37,7 +35,6 @@
   <!-- EN: clay random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « clay ») : à relire -->
   <KS_StoneRandomFTclay.label>carrelage irrégulier en argile</KS_StoneRandomFTclay.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -47,7 +44,6 @@
   <!-- EN: clay random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomMixedFTclay.label>carrelage irrégulier en argile (panaché)</KS_StoneRandomMixedFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -57,7 +53,6 @@
   <!-- EN: clay random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « clay ») : à relire -->
   <KS_StoneRandomRoughFTclay.label>carrelage irrégulier en argile (brut)</KS_StoneRandomRoughFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -67,7 +62,6 @@
   <!-- EN: clay random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomRoughMixedFTclay.label>carrelage irrégulier en argile (brut, panaché)</KS_StoneRandomRoughMixedFTclay.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -77,7 +71,6 @@
   <!-- EN: clay random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsFTclay.label>carrelage à longueurs variées en argile</KS_StoneRandomLengthsFTclay.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -87,7 +80,6 @@
   <!-- EN: clay random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsMixedFTclay.label>carrelage à longueurs variées en argile (panaché)</KS_StoneRandomLengthsMixedFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -97,7 +89,6 @@
   <!-- EN: clay random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsRoughFTclay.label>carrelage à longueurs variées en argile (brut)</KS_StoneRandomLengthsRoughFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -107,7 +98,6 @@
   <!-- EN: clay random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedFTclay.label>carrelage à longueurs variées en argile (brut, panaché)</KS_StoneRandomLengthsRoughMixedFTclay.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -117,7 +107,6 @@
   <!-- EN: clay herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « clay ») : à relire -->
   <KS_StoneHerringboneFTclay.label>carrelage à bâtons rompus en argile</KS_StoneHerringboneFTclay.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -127,7 +116,6 @@
   <!-- EN: clay pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « clay ») : à relire -->
   <KS_StonePinwheelFTclay.label>carrelage à moulinets en argile</KS_StonePinwheelFTclay.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -137,7 +125,6 @@
   <!-- EN: clay hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonFTclay.label>carrelage hexagonal en argile</KS_StoneHexagonFTclay.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -147,7 +134,6 @@
   <!-- EN: clay hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonMixedFTclay.label>carrelage hexagonal en argile (panaché)</KS_StoneHexagonMixedFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -157,7 +143,6 @@
   <!-- EN: clay hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonRoughFTclay.label>carrelage hexagonal en argile (brut)</KS_StoneHexagonRoughFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -167,7 +152,6 @@
   <!-- EN: clay hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonRoughMixedFTclay.label>carrelage hexagonal en argile (brut, panaché)</KS_StoneHexagonRoughMixedFTclay.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -177,7 +161,6 @@
   <!-- EN: clay braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « clay ») : à relire -->
   <KS_StoneBraidedOctagonFTclay.label>carrelage à octogones tressés en argile</KS_StoneBraidedOctagonFTclay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -187,7 +170,6 @@
   <!-- EN: clay C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « clay ») : à relire -->
   <KS_CStoneBraidedFTclay.label>carrelage tressé en argile (carré)</KS_CStoneBraidedFTclay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -197,7 +179,6 @@
   <!-- EN: clay I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « clay ») : à relire -->
   <KS_IStoneBraidedFTclay.label>carrelage tressé en argile (croisement)</KS_IStoneBraidedFTclay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -207,7 +188,6 @@
   <!-- EN: clay H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « clay ») : à relire -->
   <KS_HStoneBraidedFTclay.label>carrelage tressé en argile (H)</KS_HStoneBraidedFTclay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -217,7 +197,6 @@
   <!-- EN: clay V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « clay ») : à relire -->
   <KS_VStoneBraidedFTclay.label>carrelage tressé en argile (V)</KS_VStoneBraidedFTclay.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -227,7 +206,6 @@
   <!-- EN: clay basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « clay ») : à relire -->
   <KS_StoneBasketWeaveFTclay.label>carrelage à vannerie en argile</KS_StoneBasketWeaveFTclay.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -237,7 +215,6 @@
   <!-- EN: clay ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « clay ») : à relire -->
   <KS_StoneRibbonFTclay.label>pavage à ruban en argile</KS_StoneRibbonFTclay.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -247,7 +224,6 @@
   <!-- EN: clay octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « clay ») : à relire -->
   <KS_StoneOctasquareFTclay.label>carrelage octocarré en argile</KS_StoneOctasquareFTclay.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -257,7 +233,6 @@
   <!-- EN: clay windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « clay ») : à relire -->
   <KS_StoneWindowpaneFTclay.label>carrelage à croisillons en argile</KS_StoneWindowpaneFTclay.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -267,7 +242,6 @@
   <!-- EN: clay grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « clay ») : à relire -->
   <KS_StoneGridSimpleFTclay.label>carrelage quadrillé en argile</KS_StoneGridSimpleFTclay.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -277,7 +251,6 @@
   <!-- EN: clay grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « clay ») : à relire -->
   <KS_StoneSimpleMosaicFTclay.label>carrelage quadrillé en argile (panaché)</KS_StoneSimpleMosaicFTclay.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -287,7 +260,6 @@
   <!-- EN: clay tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « clay ») : à relire -->
   <KS_StoneTinySimpleMosaicFTclay.label>carrelage à petits carreaux en argile (panaché)</KS_StoneTinySimpleMosaicFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -297,7 +269,6 @@
   <!-- EN: clay grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « clay ») : à relire -->
   <KS_StoneGridRoughFTclay.label>carrelage quadrillé en argile (brut)</KS_StoneGridRoughFTclay.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -307,7 +278,6 @@
   <!-- EN: clay crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchFTclay.label>carrelage croisé en argile</KS_StoneCrosshatchFTclay.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -317,7 +287,6 @@
   <!-- EN: clay crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchMixedFTclay.label>carrelage croisé en argile (panaché)</KS_StoneCrosshatchMixedFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -327,7 +296,6 @@
   <!-- EN: clay crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchRoughFTclay.label>carrelage croisé en argile (brut)</KS_StoneCrosshatchRoughFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -337,7 +305,6 @@
   <!-- EN: clay crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchRoughMixedFTclay.label>carrelage croisé en argile (brut, panaché)</KS_StoneCrosshatchRoughMixedFTclay.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -347,7 +314,6 @@
   <!-- EN: clay staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredFTclay.label>carrelage à joints décalés en argile</KS_StoneStaggeredFTclay.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -357,7 +323,6 @@
   <!-- EN: clay staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredMixedFTclay.label>carrelage à joints décalés en argile (panaché)</KS_StoneStaggeredMixedFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -367,7 +332,6 @@
   <!-- EN: clay staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredRoughFTclay.label>carrelage à joints décalés en argile (brut)</KS_StoneStaggeredRoughFTclay.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -377,7 +341,6 @@
   <!-- EN: clay staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredRoughMixedFTclay.label>carrelage à joints décalés en argile (brut, panaché)</KS_StoneStaggeredRoughMixedFTclay.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -387,7 +350,6 @@
   <!-- EN: clay double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « clay ») : à relire -->
   <KS_StoneDoubleDiamondFTclay.label>carrelage à double losange en argile</KS_StoneDoubleDiamondFTclay.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -397,7 +359,6 @@
   <!-- EN: clay fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « clay ») : à relire -->
   <KS_StoneFishScaleFTclay.label>pavage à écailles en argile</KS_StoneFishScaleFTclay.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -407,7 +368,6 @@
   <!-- EN: clay circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « clay ») : à relire -->
   <KS_StoneCircularRoughFTclay.label>pavage circulaire en argile</KS_StoneCircularRoughFTclay.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -417,7 +377,6 @@
   <!-- EN: clay gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « clay ») : à relire -->
   <KS_StoneGravelFTclay.label>pavage de gravier en argile</KS_StoneGravelFTclay.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -427,7 +386,6 @@
   <!-- EN: clay checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « clay ») : à relire -->
   <KS_StoneChequeredFTclay.label>carrelage à damier en argile</KS_StoneChequeredFTclay.label>
 
 </LanguageData>

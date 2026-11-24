@@ -192,13 +192,13 @@
     <li>questName(isFirstQuest==false)-&gt;[platformType] de [enemyFaction_name]</li>
     <li>questName(isFirstQuest==false)-&gt;[hubType] orbital [adjective]</li>
     <li>questName(isFirstQuest==false)-&gt;[platformType] de [enemyFaction_name]</li>
-    <li>adjective-&gt;À la dérive</li>
-    <li>adjective-&gt;Contesté</li>
-    <li>adjective-&gt;Non enregistré</li>
-    <li>adjective-&gt;Libre</li>
-    <li>adjective-&gt;Indépendant</li>
-    <li>adjective-&gt;Orbital</li>
-    <li>adjective-&gt;Surpeuplé</li>
+    <li>adjective-&gt;à la dérive</li>
+    <li>adjective-&gt;en litige</li>
+    <li>adjective-&gt;hors registre</li>
+    <li>adjective-&gt;libre</li>
+    <li>adjective-&gt;autonome</li>
+    <li>adjective-&gt;en orbite</li>
+    <li>adjective-&gt;comble</li>
     <li>platformType-&gt;Plateforme orbitale</li>
     <li>platformType-&gt;Soute</li>
     <li>platformType-&gt;Hub de transit</li>
@@ -210,17 +210,17 @@
     <li>hubType-&gt;Port franc</li>
     <li>hubType-&gt;Relais</li>
     <li>hubType-&gt;Poste d'amarrage</li>
-    <li>detected-&gt;Détecté</li>
-    <li>detected-&gt;Découvert</li>
-    <li>detected-&gt;Localisé</li>
-    <li>detected-&gt;Cartographié</li>
-    <li>detected-&gt;Scanné</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;Cartographie</li>
+    <li>detected-&gt;Scan</li>
   </OpportunitySite_OrbitalPlatform.questNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_OrbitalPlatform.root.nodes.10.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_OrbitalPlatform.root.nodes.10.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_OrbitalPlatform.root.nodes.10.node.nodes.0.label.slateRef) : à relire -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

@@ -56,27 +56,27 @@
   <!-- EN: install neural heatsink -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <InstallNeuralHeatsink.label>installer un dissipateur de chaleur neurale</InstallNeuralHeatsink.label>
+  <InstallNeuralHeatsink.label>installer un dissipateur d'échauffement neuronal</InstallNeuralHeatsink.label>
 
   <!-- EN: Install neural heatsink. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <InstallNeuralHeatsink.description>Installe un dissipateur de chaleur neurale.</InstallNeuralHeatsink.description>
+  <InstallNeuralHeatsink.description>Installe un dissipateur d'échauffement neuronal.</InstallNeuralHeatsink.description>
 
   <!-- EN: Installing neural heatsink. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallNeuralHeatsink.jobString>Installe le dissipateur de chaleur neurale.</InstallNeuralHeatsink.jobString>
+  <InstallNeuralHeatsink.jobString>Installe le dissipateur d'échauffement neuronal.</InstallNeuralHeatsink.jobString>
 
   <!-- EN: remove neural heatsink -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <RemoveNeuralHeatsink.label>retirer un dissipateur de chaleur neurale</RemoveNeuralHeatsink.label>
+  <RemoveNeuralHeatsink.label>retirer un dissipateur d'échauffement neuronal</RemoveNeuralHeatsink.label>
 
   <!-- EN: Remove neural heatsink. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <RemoveNeuralHeatsink.description>Retire un dissipateur de chaleur neurale.</RemoveNeuralHeatsink.description>
+  <RemoveNeuralHeatsink.description>Retire un dissipateur d'échauffement neuronal.</RemoveNeuralHeatsink.description>
 
   <!-- EN: Removing neural heatsink. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <RemoveNeuralHeatsink.jobString>Retire le dissipateur de chaleur neurale.</RemoveNeuralHeatsink.jobString>
+  <RemoveNeuralHeatsink.jobString>Retire le dissipateur d'échauffement neuronal.</RemoveNeuralHeatsink.jobString>
 
 </LanguageData>

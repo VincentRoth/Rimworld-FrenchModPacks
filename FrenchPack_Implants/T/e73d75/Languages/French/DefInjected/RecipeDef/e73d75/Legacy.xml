@@ -17,15 +17,15 @@
   <!-- EN: assemble bionic spine -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <CreateBionicSpine.label>assembler une colonne bionique</CreateBionicSpine.label>
+  <CreateBionicSpine.label>assembler une colonne vertébrale bionique</CreateBionicSpine.label>
 
   <!-- EN: Make a bionic spine. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <CreateBionicSpine.description>Fabrique une colonne bionique.</CreateBionicSpine.description>
+  <CreateBionicSpine.description>Fabrique une colonne vertébrale bionique.</CreateBionicSpine.description>
 
   <!-- EN: Crafting bionic spine. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <CreateBionicSpine.jobString>Fabrique la colonne bionique.</CreateBionicSpine.jobString>
+  <CreateBionicSpine.jobString>Fabrique la colonne vertébrale bionique.</CreateBionicSpine.jobString>
 
   <!-- EN: assemble bionic ear -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

@@ -177,30 +177,30 @@
     <li>questName(isFirstQuest==false)-&gt;[detected] : [mercType]</li>
     <li>questName(isFirstQuest==false)-&gt;[mercType] de [enemyFaction_name]</li>
     <li>questName(isFirstQuest==false)-&gt;Camp de guerre [adjective]</li>
-    <li>adjective-&gt;Fortifié</li>
-    <li>adjective-&gt;Hostile</li>
-    <li>adjective-&gt;Défendu</li>
-    <li>adjective-&gt;Armé</li>
-    <li>adjective-&gt;Prêt au combat</li>
-    <li>adjective-&gt;Retranché</li>
-    <li>adjective-&gt;Militant</li>
+    <li>adjective-&gt;imprenable</li>
+    <li>adjective-&gt;hostile</li>
+    <li>adjective-&gt;sous bonne garde</li>
+    <li>adjective-&gt;en armes</li>
+    <li>adjective-&gt;sur le pied de guerre</li>
+    <li>adjective-&gt;sur la défensive</li>
+    <li>adjective-&gt;de combat</li>
     <li>mercType-&gt;Camp de mercenaires</li>
     <li>mercType-&gt;Camp de guerre</li>
     <li>mercType-&gt;Avant-poste militaire</li>
     <li>mercType-&gt;Base de sécurité</li>
     <li>mercType-&gt;Poste de garde</li>
     <li>mercType-&gt;Casernes</li>
-    <li>detected-&gt;Détecté</li>
-    <li>detected-&gt;Découvert</li>
-    <li>detected-&gt;Repéré</li>
-    <li>detected-&gt;Localisé</li>
-    <li>detected-&gt;Identifié</li>
+    <li>detected-&gt;Détection</li>
+    <li>detected-&gt;Découverte</li>
+    <li>detected-&gt;Repérage</li>
+    <li>detected-&gt;Localisation</li>
+    <li>detected-&gt;Identification</li>
   </OpportunitySite_MercenaryOutpost.questNameRules.rulesStrings>
 
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.ancientcorps) : à relire -->
-  <OpportunitySite_MercenaryOutpost.root.nodes.9.node.nodes.0.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_MercenaryOutpost.root.nodes.9.node.nodes.0.label.slateRef>
+  <!-- Auto (clé renommée par le mod, reprise de OpportunitySite_MercenaryOutpost.root.nodes.9.node.nodes.0.label.slateRef) : à relire -->
+  <OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

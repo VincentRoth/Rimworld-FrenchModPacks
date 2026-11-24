@@ -8,7 +8,6 @@
   <!-- EN: sandstone slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « sandstone ») : à relire -->
   <KS_StoneSlabsSandstone.label>dalle en grès</KS_StoneSlabsSandstone.label>
 
   <!-- EN: Simple flooring made with stone slabs. Pretty but takes some time to lay. -->
@@ -18,7 +17,6 @@
   <!-- EN: granite slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « granite ») : à relire -->
   <KS_StoneSlabsGranite.label>dalle en granite</KS_StoneSlabsGranite.label>
 
   <!-- EN: Simple flooring made with stone slabs. Pretty but takes some time to lay. -->
@@ -28,7 +26,6 @@
   <!-- EN: limestone slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « limestone ») : à relire -->
   <KS_StoneSlabsLimestone.label>dalle en calcaire</KS_StoneSlabsLimestone.label>
 
   <!-- EN: Simple flooring made with stone slabs. Pretty but takes some time to lay. -->
@@ -38,7 +35,6 @@
   <!-- EN: slate slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « slate ») : à relire -->
   <KS_StoneSlabsSlate.label>dalle en ardoise</KS_StoneSlabsSlate.label>
 
   <!-- EN: Simple flooring made with stone slabs. Pretty but takes some time to lay. -->
@@ -48,7 +44,6 @@
   <!-- EN: marble slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « marble ») : à relire -->
   <KS_StoneSlabsMarble.label>dalle en marbre</KS_StoneSlabsMarble.label>
 
   <!-- EN: Simple flooring made with stone slabs. Pretty but takes some time to lay. -->
@@ -58,7 +53,6 @@
   <!-- EN: jade slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « jade ») : à relire -->
   <KS_StoneSlabsJade.label>dalle en jade</KS_StoneSlabsJade.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -68,7 +62,6 @@
   <!-- EN: sandstone R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « sandstone ») : à relire -->
   <KS_StoneSlabsRoughSandstone.label>dalle brute en grès</KS_StoneSlabsRoughSandstone.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -78,7 +71,6 @@
   <!-- EN: granite R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « granite ») : à relire -->
   <KS_StoneSlabsRoughGranite.label>dalle brute en granite</KS_StoneSlabsRoughGranite.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -88,7 +80,6 @@
   <!-- EN: limestone R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « limestone ») : à relire -->
   <KS_StoneSlabsRoughLimestone.label>dalle brute en calcaire</KS_StoneSlabsRoughLimestone.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -98,7 +89,6 @@
   <!-- EN: slate R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « slate ») : à relire -->
   <KS_StoneSlabsRoughSlate.label>dalle brute en ardoise</KS_StoneSlabsRoughSlate.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -108,7 +98,6 @@
   <!-- EN: marble R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « marble ») : à relire -->
   <KS_StoneSlabsRoughMarble.label>dalle brute en marbre</KS_StoneSlabsRoughMarble.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -118,7 +107,6 @@
   <!-- EN: jade R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « jade ») : à relire -->
   <KS_StoneSlabsRoughJade.label>dalle brute en jade</KS_StoneSlabsRoughJade.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -128,7 +116,6 @@
   <!-- EN: sandstone T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « sandstone ») : à relire -->
   <KS_StoneSlabsTexturedSandstone.label>dalle texturée en grès</KS_StoneSlabsTexturedSandstone.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -138,7 +125,6 @@
   <!-- EN: granite T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « granite ») : à relire -->
   <KS_StoneSlabsTexturedGranite.label>dalle texturée en granite</KS_StoneSlabsTexturedGranite.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -148,7 +134,6 @@
   <!-- EN: limestone T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « limestone ») : à relire -->
   <KS_StoneSlabsTexturedLimestone.label>dalle texturée en calcaire</KS_StoneSlabsTexturedLimestone.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -158,7 +143,6 @@
   <!-- EN: slate T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « slate ») : à relire -->
   <KS_StoneSlabsTexturedSlate.label>dalle texturée en ardoise</KS_StoneSlabsTexturedSlate.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -168,7 +152,6 @@
   <!-- EN: marble T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « marble ») : à relire -->
   <KS_StoneSlabsTexturedMarble.label>dalle texturée en marbre</KS_StoneSlabsTexturedMarble.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -178,7 +161,6 @@
   <!-- EN: jade T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « jade ») : à relire -->
   <KS_StoneSlabsTexturedJade.label>dalle texturée en jade</KS_StoneSlabsTexturedJade.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -188,7 +170,6 @@
   <!-- EN: sandstone random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomSandstone.label>carrelage irrégulier en grès</KS_StoneRandomSandstone.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -198,7 +179,6 @@
   <!-- EN: granite random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « granite ») : à relire -->
   <KS_StoneRandomGranite.label>carrelage irrégulier en granite</KS_StoneRandomGranite.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -208,7 +188,6 @@
   <!-- EN: limestone random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomLimestone.label>carrelage irrégulier en calcaire</KS_StoneRandomLimestone.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -218,7 +197,6 @@
   <!-- EN: slate random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « slate ») : à relire -->
   <KS_StoneRandomSlate.label>carrelage irrégulier en ardoise</KS_StoneRandomSlate.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -228,7 +206,6 @@
   <!-- EN: marble random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « marble ») : à relire -->
   <KS_StoneRandomMarble.label>carrelage irrégulier en marbre</KS_StoneRandomMarble.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -238,7 +215,6 @@
   <!-- EN: jade random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « jade ») : à relire -->
   <KS_StoneRandomJade.label>carrelage irrégulier en jade</KS_StoneRandomJade.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -248,7 +224,6 @@
   <!-- EN: sandstone random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomMixedSandstone.label>carrelage irrégulier en grès (panaché)</KS_StoneRandomMixedSandstone.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -258,7 +233,6 @@
   <!-- EN: granite random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « granite ») : à relire -->
   <KS_StoneRandomMixedGranite.label>carrelage irrégulier en granite (panaché)</KS_StoneRandomMixedGranite.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -268,7 +242,6 @@
   <!-- EN: limestone random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomMixedLimestone.label>carrelage irrégulier en calcaire (panaché)</KS_StoneRandomMixedLimestone.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -278,7 +251,6 @@
   <!-- EN: slate random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « slate ») : à relire -->
   <KS_StoneRandomMixedSlate.label>carrelage irrégulier en ardoise (panaché)</KS_StoneRandomMixedSlate.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -288,7 +260,6 @@
   <!-- EN: marble random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « marble ») : à relire -->
   <KS_StoneRandomMixedMarble.label>carrelage irrégulier en marbre (panaché)</KS_StoneRandomMixedMarble.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -298,7 +269,6 @@
   <!-- EN: jade random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « jade ») : à relire -->
   <KS_StoneRandomMixedJade.label>carrelage irrégulier en jade (panaché)</KS_StoneRandomMixedJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -308,7 +278,6 @@
   <!-- EN: sandstone random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomRoughSandstone.label>carrelage irrégulier en grès (brut)</KS_StoneRandomRoughSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -318,7 +287,6 @@
   <!-- EN: granite random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « granite ») : à relire -->
   <KS_StoneRandomRoughGranite.label>carrelage irrégulier en granite (brut)</KS_StoneRandomRoughGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -328,7 +296,6 @@
   <!-- EN: limestone random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomRoughLimestone.label>carrelage irrégulier en calcaire (brut)</KS_StoneRandomRoughLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -338,7 +305,6 @@
   <!-- EN: slate random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « slate ») : à relire -->
   <KS_StoneRandomRoughSlate.label>carrelage irrégulier en ardoise (brut)</KS_StoneRandomRoughSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -348,7 +314,6 @@
   <!-- EN: marble random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « marble ») : à relire -->
   <KS_StoneRandomRoughMarble.label>carrelage irrégulier en marbre (brut)</KS_StoneRandomRoughMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -358,7 +323,6 @@
   <!-- EN: jade random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « jade ») : à relire -->
   <KS_StoneRandomRoughJade.label>carrelage irrégulier en jade (brut)</KS_StoneRandomRoughJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -368,7 +332,6 @@
   <!-- EN: sandstone random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomRoughMixedSandstone.label>carrelage irrégulier en grès (brut, panaché)</KS_StoneRandomRoughMixedSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -378,7 +341,6 @@
   <!-- EN: granite random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « granite ») : à relire -->
   <KS_StoneRandomRoughMixedGranite.label>carrelage irrégulier en granite (brut, panaché)</KS_StoneRandomRoughMixedGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -388,7 +350,6 @@
   <!-- EN: limestone random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomRoughMixedLimestone.label>carrelage irrégulier en calcaire (brut, panaché)</KS_StoneRandomRoughMixedLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -398,7 +359,6 @@
   <!-- EN: slate random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « slate ») : à relire -->
   <KS_StoneRandomRoughMixedSlate.label>carrelage irrégulier en ardoise (brut, panaché)</KS_StoneRandomRoughMixedSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -408,7 +368,6 @@
   <!-- EN: marble random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « marble ») : à relire -->
   <KS_StoneRandomRoughMixedMarble.label>carrelage irrégulier en marbre (brut, panaché)</KS_StoneRandomRoughMixedMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -418,7 +377,6 @@
   <!-- EN: jade random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « jade ») : à relire -->
   <KS_StoneRandomRoughMixedJade.label>carrelage irrégulier en jade (brut, panaché)</KS_StoneRandomRoughMixedJade.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -428,7 +386,6 @@
   <!-- EN: sandstone random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomLengthsSandstone.label>carrelage à longueurs variées en grès</KS_StoneRandomLengthsSandstone.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -438,7 +395,6 @@
   <!-- EN: granite random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « granite ») : à relire -->
   <KS_StoneRandomLengthsGranite.label>carrelage à longueurs variées en granite</KS_StoneRandomLengthsGranite.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -448,7 +404,6 @@
   <!-- EN: limestone random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomLengthsLimestone.label>carrelage à longueurs variées en calcaire</KS_StoneRandomLengthsLimestone.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -458,7 +413,6 @@
   <!-- EN: slate random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « slate ») : à relire -->
   <KS_StoneRandomLengthsSlate.label>carrelage à longueurs variées en ardoise</KS_StoneRandomLengthsSlate.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -468,7 +422,6 @@
   <!-- EN: marble random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « marble ») : à relire -->
   <KS_StoneRandomLengthsMarble.label>carrelage à longueurs variées en marbre</KS_StoneRandomLengthsMarble.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -478,7 +431,6 @@
   <!-- EN: jade random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « jade ») : à relire -->
   <KS_StoneRandomLengthsJade.label>carrelage à longueurs variées en jade</KS_StoneRandomLengthsJade.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -488,7 +440,6 @@
   <!-- EN: sandstone random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomLengthsMixedSandstone.label>carrelage à longueurs variées en grès (panaché)</KS_StoneRandomLengthsMixedSandstone.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -498,7 +449,6 @@
   <!-- EN: granite random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « granite ») : à relire -->
   <KS_StoneRandomLengthsMixedGranite.label>carrelage à longueurs variées en granite (panaché)</KS_StoneRandomLengthsMixedGranite.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -508,7 +458,6 @@
   <!-- EN: limestone random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomLengthsMixedLimestone.label>carrelage à longueurs variées en calcaire (panaché)</KS_StoneRandomLengthsMixedLimestone.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -518,7 +467,6 @@
   <!-- EN: slate random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « slate ») : à relire -->
   <KS_StoneRandomLengthsMixedSlate.label>carrelage à longueurs variées en ardoise (panaché)</KS_StoneRandomLengthsMixedSlate.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -528,7 +476,6 @@
   <!-- EN: marble random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « marble ») : à relire -->
   <KS_StoneRandomLengthsMixedMarble.label>carrelage à longueurs variées en marbre (panaché)</KS_StoneRandomLengthsMixedMarble.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -538,7 +485,6 @@
   <!-- EN: jade random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « jade ») : à relire -->
   <KS_StoneRandomLengthsMixedJade.label>carrelage à longueurs variées en jade (panaché)</KS_StoneRandomLengthsMixedJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -548,7 +494,6 @@
   <!-- EN: sandstone random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomLengthsRoughSandstone.label>carrelage à longueurs variées en grès (brut)</KS_StoneRandomLengthsRoughSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -558,7 +503,6 @@
   <!-- EN: granite random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « granite ») : à relire -->
   <KS_StoneRandomLengthsRoughGranite.label>carrelage à longueurs variées en granite (brut)</KS_StoneRandomLengthsRoughGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -568,7 +512,6 @@
   <!-- EN: limestone random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomLengthsRoughLimestone.label>carrelage à longueurs variées en calcaire (brut)</KS_StoneRandomLengthsRoughLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -578,7 +521,6 @@
   <!-- EN: slate random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « slate ») : à relire -->
   <KS_StoneRandomLengthsRoughSlate.label>carrelage à longueurs variées en ardoise (brut)</KS_StoneRandomLengthsRoughSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -588,7 +530,6 @@
   <!-- EN: marble random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « marble ») : à relire -->
   <KS_StoneRandomLengthsRoughMarble.label>carrelage à longueurs variées en marbre (brut)</KS_StoneRandomLengthsRoughMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -598,7 +539,6 @@
   <!-- EN: jade random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « jade ») : à relire -->
   <KS_StoneRandomLengthsRoughJade.label>carrelage à longueurs variées en jade (brut)</KS_StoneRandomLengthsRoughJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -608,7 +548,6 @@
   <!-- EN: sandstone random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « sandstone ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedSandstone.label>carrelage à longueurs variées en grès (brut, panaché)</KS_StoneRandomLengthsRoughMixedSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -618,7 +557,6 @@
   <!-- EN: granite random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « granite ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedGranite.label>carrelage à longueurs variées en granite (brut, panaché)</KS_StoneRandomLengthsRoughMixedGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -628,7 +566,6 @@
   <!-- EN: limestone random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~45 car. (EN: 33) max=45 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « limestone ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedLimestone.label>carrelage à longueurs variées en calcaire (brut, panaché)</KS_StoneRandomLengthsRoughMixedLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -638,7 +575,6 @@
   <!-- EN: slate random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « slate ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedSlate.label>carrelage à longueurs variées en ardoise (brut, panaché)</KS_StoneRandomLengthsRoughMixedSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -648,7 +584,6 @@
   <!-- EN: marble random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « marble ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedMarble.label>carrelage à longueurs variées en marbre (brut, panaché)</KS_StoneRandomLengthsRoughMixedMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -658,7 +593,6 @@
   <!-- EN: jade random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « jade ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedJade.label>carrelage à longueurs variées en jade (brut, panaché)</KS_StoneRandomLengthsRoughMixedJade.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -668,7 +602,6 @@
   <!-- EN: sandstone herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « sandstone ») : à relire -->
   <KS_StoneHerringboneSandstone.label>carrelage à bâtons rompus en grès</KS_StoneHerringboneSandstone.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -678,7 +611,6 @@
   <!-- EN: granite herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « granite ») : à relire -->
   <KS_StoneHerringboneGranite.label>carrelage à bâtons rompus en granite</KS_StoneHerringboneGranite.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -688,7 +620,6 @@
   <!-- EN: limestone herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « limestone ») : à relire -->
   <KS_StoneHerringboneLimestone.label>carrelage à bâtons rompus en calcaire</KS_StoneHerringboneLimestone.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -698,7 +629,6 @@
   <!-- EN: slate herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « slate ») : à relire -->
   <KS_StoneHerringboneSlate.label>carrelage à bâtons rompus en ardoise</KS_StoneHerringboneSlate.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -708,7 +638,6 @@
   <!-- EN: marble herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « marble ») : à relire -->
   <KS_StoneHerringboneMarble.label>carrelage à bâtons rompus en marbre</KS_StoneHerringboneMarble.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -718,7 +647,6 @@
   <!-- EN: jade herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « jade ») : à relire -->
   <KS_StoneHerringboneJade.label>carrelage à bâtons rompus en jade</KS_StoneHerringboneJade.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -728,7 +656,6 @@
   <!-- EN: sandstone pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « sandstone ») : à relire -->
   <KS_StonePinwheelSandstone.label>carrelage à moulinets en grès</KS_StonePinwheelSandstone.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -738,7 +665,6 @@
   <!-- EN: granite pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « granite ») : à relire -->
   <KS_StonePinwheelGranite.label>carrelage à moulinets en granite</KS_StonePinwheelGranite.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -748,7 +674,6 @@
   <!-- EN: limestone pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « limestone ») : à relire -->
   <KS_StonePinwheelLimestone.label>carrelage à moulinets en calcaire</KS_StonePinwheelLimestone.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -758,7 +683,6 @@
   <!-- EN: slate pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « slate ») : à relire -->
   <KS_StonePinwheelSlate.label>carrelage à moulinets en ardoise</KS_StonePinwheelSlate.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -768,7 +692,6 @@
   <!-- EN: marble pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « marble ») : à relire -->
   <KS_StonePinwheelMarble.label>carrelage à moulinets en marbre</KS_StonePinwheelMarble.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -778,7 +701,6 @@
   <!-- EN: jade pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « jade ») : à relire -->
   <KS_StonePinwheelJade.label>carrelage à moulinets en jade</KS_StonePinwheelJade.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -788,7 +710,6 @@
   <!-- EN: sandstone hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « sandstone ») : à relire -->
   <KS_StoneHexagonSandstone.label>carrelage hexagonal en grès</KS_StoneHexagonSandstone.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -798,7 +719,6 @@
   <!-- EN: granite hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « granite ») : à relire -->
   <KS_StoneHexagonGranite.label>carrelage hexagonal en granite</KS_StoneHexagonGranite.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -808,7 +728,6 @@
   <!-- EN: limestone hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « limestone ») : à relire -->
   <KS_StoneHexagonLimestone.label>carrelage hexagonal en calcaire</KS_StoneHexagonLimestone.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -818,7 +737,6 @@
   <!-- EN: slate hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « slate ») : à relire -->
   <KS_StoneHexagonSlate.label>carrelage hexagonal en ardoise</KS_StoneHexagonSlate.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -828,7 +746,6 @@
   <!-- EN: marble hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « marble ») : à relire -->
   <KS_StoneHexagonMarble.label>carrelage hexagonal en marbre</KS_StoneHexagonMarble.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -838,7 +755,6 @@
   <!-- EN: jade hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « jade ») : à relire -->
   <KS_StoneHexagonJade.label>carrelage hexagonal en jade</KS_StoneHexagonJade.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -848,7 +764,6 @@
   <!-- EN: sandstone hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « sandstone ») : à relire -->
   <KS_StoneHexagonMixedSandstone.label>carrelage hexagonal en grès (panaché)</KS_StoneHexagonMixedSandstone.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -858,7 +773,6 @@
   <!-- EN: granite hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « granite ») : à relire -->
   <KS_StoneHexagonMixedGranite.label>carrelage hexagonal en granite (panaché)</KS_StoneHexagonMixedGranite.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -868,7 +782,6 @@
   <!-- EN: limestone hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « limestone ») : à relire -->
   <KS_StoneHexagonMixedLimestone.label>carrelage hexagonal en calcaire (panaché)</KS_StoneHexagonMixedLimestone.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -878,7 +791,6 @@
   <!-- EN: slate hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « slate ») : à relire -->
   <KS_StoneHexagonMixedSlate.label>carrelage hexagonal en ardoise (panaché)</KS_StoneHexagonMixedSlate.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -888,7 +800,6 @@
   <!-- EN: marble hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « marble ») : à relire -->
   <KS_StoneHexagonMixedMarble.label>carrelage hexagonal en marbre (panaché)</KS_StoneHexagonMixedMarble.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -898,7 +809,6 @@
   <!-- EN: jade hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « jade ») : à relire -->
   <KS_StoneHexagonMixedJade.label>carrelage hexagonal en jade (panaché)</KS_StoneHexagonMixedJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -908,7 +818,6 @@
   <!-- EN: sandstone hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « sandstone ») : à relire -->
   <KS_StoneHexagonRoughSandstone.label>carrelage hexagonal en grès (brut)</KS_StoneHexagonRoughSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -918,7 +827,6 @@
   <!-- EN: granite hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « granite ») : à relire -->
   <KS_StoneHexagonRoughGranite.label>carrelage hexagonal en granite (brut)</KS_StoneHexagonRoughGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -928,7 +836,6 @@
   <!-- EN: limestone hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « limestone ») : à relire -->
   <KS_StoneHexagonRoughLimestone.label>carrelage hexagonal en calcaire (brut)</KS_StoneHexagonRoughLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -938,7 +845,6 @@
   <!-- EN: slate hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « slate ») : à relire -->
   <KS_StoneHexagonRoughSlate.label>carrelage hexagonal en ardoise (brut)</KS_StoneHexagonRoughSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -948,7 +854,6 @@
   <!-- EN: marble hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « marble ») : à relire -->
   <KS_StoneHexagonRoughMarble.label>carrelage hexagonal en marbre (brut)</KS_StoneHexagonRoughMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -958,7 +863,6 @@
   <!-- EN: jade hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « jade ») : à relire -->
   <KS_StoneHexagonRoughJade.label>carrelage hexagonal en jade (brut)</KS_StoneHexagonRoughJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -968,7 +872,6 @@
   <!-- EN: sandstone hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « sandstone ») : à relire -->
   <KS_StoneHexagonRoughMixedSandstone.label>carrelage hexagonal en grès (brut, panaché)</KS_StoneHexagonRoughMixedSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -978,7 +881,6 @@
   <!-- EN: granite hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « granite ») : à relire -->
   <KS_StoneHexagonRoughMixedGranite.label>carrelage hexagonal en granite (brut, panaché)</KS_StoneHexagonRoughMixedGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -988,7 +890,6 @@
   <!-- EN: limestone hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « limestone ») : à relire -->
   <KS_StoneHexagonRoughMixedLimestone.label>carrelage hexagonal en calcaire (brut, panaché)</KS_StoneHexagonRoughMixedLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -998,7 +899,6 @@
   <!-- EN: slate hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « slate ») : à relire -->
   <KS_StoneHexagonRoughMixedSlate.label>carrelage hexagonal en ardoise (brut, panaché)</KS_StoneHexagonRoughMixedSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1008,7 +908,6 @@
   <!-- EN: marble hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « marble ») : à relire -->
   <KS_StoneHexagonRoughMixedMarble.label>carrelage hexagonal en marbre (brut, panaché)</KS_StoneHexagonRoughMixedMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1018,7 +917,6 @@
   <!-- EN: jade hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « jade ») : à relire -->
   <KS_StoneHexagonRoughMixedJade.label>carrelage hexagonal en jade (brut, panaché)</KS_StoneHexagonRoughMixedJade.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -1028,7 +926,6 @@
   <!-- EN: sandstone braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « sandstone ») : à relire -->
   <KS_StoneBraidedOctagonSandstone.label>carrelage à octogones tressés en grès</KS_StoneBraidedOctagonSandstone.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -1038,7 +935,6 @@
   <!-- EN: granite braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « granite ») : à relire -->
   <KS_StoneBraidedOctagonGranite.label>carrelage à octogones tressés en granite</KS_StoneBraidedOctagonGranite.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -1048,7 +944,6 @@
   <!-- EN: limestone braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « limestone ») : à relire -->
   <KS_StoneBraidedOctagonLimestone.label>carrelage à octogones tressés en calcaire</KS_StoneBraidedOctagonLimestone.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -1058,7 +953,6 @@
   <!-- EN: slate braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « slate ») : à relire -->
   <KS_StoneBraidedOctagonSlate.label>carrelage à octogones tressés en ardoise</KS_StoneBraidedOctagonSlate.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -1068,7 +962,6 @@
   <!-- EN: marble braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « marble ») : à relire -->
   <KS_StoneBraidedOctagonMarble.label>carrelage à octogones tressés en marbre</KS_StoneBraidedOctagonMarble.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -1078,7 +971,6 @@
   <!-- EN: jade braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « jade ») : à relire -->
   <KS_StoneBraidedOctagonJade.label>carrelage à octogones tressés en jade</KS_StoneBraidedOctagonJade.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1088,7 +980,6 @@
   <!-- EN: sandstone C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « sandstone ») : à relire -->
   <KS_CStoneBraidedSandstone.label>carrelage tressé en grès (carré)</KS_CStoneBraidedSandstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1098,7 +989,6 @@
   <!-- EN: sandstone I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « sandstone ») : à relire -->
   <KS_IStoneBraidedSandstone.label>carrelage tressé en grès (croisement)</KS_IStoneBraidedSandstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1108,7 +998,6 @@
   <!-- EN: sandstone H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « sandstone ») : à relire -->
   <KS_HStoneBraidedSandstone.label>carrelage tressé en grès (H)</KS_HStoneBraidedSandstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1118,7 +1007,6 @@
   <!-- EN: sandstone V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « sandstone ») : à relire -->
   <KS_VStoneBraidedSandstone.label>carrelage tressé en grès (V)</KS_VStoneBraidedSandstone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1128,7 +1016,6 @@
   <!-- EN: granite C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « granite ») : à relire -->
   <KS_CStoneBraidedGranite.label>carrelage tressé en granite (carré)</KS_CStoneBraidedGranite.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1138,7 +1025,6 @@
   <!-- EN: granite I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « granite ») : à relire -->
   <KS_IStoneBraidedGranite.label>carrelage tressé en granite (croisement)</KS_IStoneBraidedGranite.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1148,7 +1034,6 @@
   <!-- EN: granite H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « granite ») : à relire -->
   <KS_HStoneBraidedGranite.label>carrelage tressé en granite (H)</KS_HStoneBraidedGranite.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1158,7 +1043,6 @@
   <!-- EN: granite V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « granite ») : à relire -->
   <KS_VStoneBraidedGranite.label>carrelage tressé en granite (V)</KS_VStoneBraidedGranite.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1168,7 +1052,6 @@
   <!-- EN: limestone C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « limestone ») : à relire -->
   <KS_CStoneBraidedLimestone.label>carrelage tressé en calcaire (carré)</KS_CStoneBraidedLimestone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1178,7 +1061,6 @@
   <!-- EN: limestone I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « limestone ») : à relire -->
   <KS_IStoneBraidedLimestone.label>carrelage tressé en calcaire (croisement)</KS_IStoneBraidedLimestone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1188,7 +1070,6 @@
   <!-- EN: limestone H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « limestone ») : à relire -->
   <KS_HStoneBraidedLimestone.label>carrelage tressé en calcaire (H)</KS_HStoneBraidedLimestone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1198,7 +1079,6 @@
   <!-- EN: limestone V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « limestone ») : à relire -->
   <KS_VStoneBraidedLimestone.label>carrelage tressé en calcaire (V)</KS_VStoneBraidedLimestone.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1208,7 +1088,6 @@
   <!-- EN: slate C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « slate ») : à relire -->
   <KS_CStoneBraidedSlate.label>carrelage tressé en ardoise (carré)</KS_CStoneBraidedSlate.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1218,7 +1097,6 @@
   <!-- EN: slate I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « slate ») : à relire -->
   <KS_IStoneBraidedSlate.label>carrelage tressé en ardoise (croisement)</KS_IStoneBraidedSlate.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1228,7 +1106,6 @@
   <!-- EN: slate H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « slate ») : à relire -->
   <KS_HStoneBraidedSlate.label>carrelage tressé en ardoise (H)</KS_HStoneBraidedSlate.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1238,7 +1115,6 @@
   <!-- EN: slate V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « slate ») : à relire -->
   <KS_VStoneBraidedSlate.label>carrelage tressé en ardoise (V)</KS_VStoneBraidedSlate.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1248,7 +1124,6 @@
   <!-- EN: marble C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « marble ») : à relire -->
   <KS_CStoneBraidedMarble.label>carrelage tressé en marbre (carré)</KS_CStoneBraidedMarble.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1258,7 +1133,6 @@
   <!-- EN: marble I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « marble ») : à relire -->
   <KS_IStoneBraidedMarble.label>carrelage tressé en marbre (croisement)</KS_IStoneBraidedMarble.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1268,7 +1142,6 @@
   <!-- EN: marble H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « marble ») : à relire -->
   <KS_HStoneBraidedMarble.label>carrelage tressé en marbre (H)</KS_HStoneBraidedMarble.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1278,7 +1151,6 @@
   <!-- EN: marble V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « marble ») : à relire -->
   <KS_VStoneBraidedMarble.label>carrelage tressé en marbre (V)</KS_VStoneBraidedMarble.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1288,7 +1160,6 @@
   <!-- EN: jade C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « jade ») : à relire -->
   <KS_CStoneBraidedJade.label>carrelage tressé en jade (carré)</KS_CStoneBraidedJade.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1298,7 +1169,6 @@
   <!-- EN: jade I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « jade ») : à relire -->
   <KS_IStoneBraidedJade.label>carrelage tressé en jade (croisement)</KS_IStoneBraidedJade.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1308,7 +1178,6 @@
   <!-- EN: jade H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « jade ») : à relire -->
   <KS_HStoneBraidedJade.label>carrelage tressé en jade (H)</KS_HStoneBraidedJade.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -1318,7 +1187,6 @@
   <!-- EN: jade V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « jade ») : à relire -->
   <KS_VStoneBraidedJade.label>carrelage tressé en jade (V)</KS_VStoneBraidedJade.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -1328,7 +1196,6 @@
   <!-- EN: sandstone basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « sandstone ») : à relire -->
   <KS_StoneBasketWeaveSandstone.label>carrelage à vannerie en grès</KS_StoneBasketWeaveSandstone.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -1338,7 +1205,6 @@
   <!-- EN: granite basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « granite ») : à relire -->
   <KS_StoneBasketWeaveGranite.label>carrelage à vannerie en granite</KS_StoneBasketWeaveGranite.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -1348,7 +1214,6 @@
   <!-- EN: limestone basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « limestone ») : à relire -->
   <KS_StoneBasketWeaveLimestone.label>carrelage à vannerie en calcaire</KS_StoneBasketWeaveLimestone.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -1358,7 +1223,6 @@
   <!-- EN: slate basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « slate ») : à relire -->
   <KS_StoneBasketWeaveSlate.label>carrelage à vannerie en ardoise</KS_StoneBasketWeaveSlate.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -1368,7 +1232,6 @@
   <!-- EN: marble basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « marble ») : à relire -->
   <KS_StoneBasketWeaveMarble.label>carrelage à vannerie en marbre</KS_StoneBasketWeaveMarble.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -1378,7 +1241,6 @@
   <!-- EN: jade basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « jade ») : à relire -->
   <KS_StoneBasketWeaveJade.label>carrelage à vannerie en jade</KS_StoneBasketWeaveJade.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -1388,7 +1250,6 @@
   <!-- EN: sandstone ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « sandstone ») : à relire -->
   <KS_StoneRibbonSandstone.label>pavage à ruban en grès</KS_StoneRibbonSandstone.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -1398,7 +1259,6 @@
   <!-- EN: granite ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « granite ») : à relire -->
   <KS_StoneRibbonGranite.label>pavage à ruban en granite</KS_StoneRibbonGranite.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -1408,7 +1268,6 @@
   <!-- EN: limestone ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « limestone ») : à relire -->
   <KS_StoneRibbonLimestone.label>pavage à ruban en calcaire</KS_StoneRibbonLimestone.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -1418,7 +1277,6 @@
   <!-- EN: slate ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « slate ») : à relire -->
   <KS_StoneRibbonSlate.label>pavage à ruban en ardoise</KS_StoneRibbonSlate.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -1428,7 +1286,6 @@
   <!-- EN: marble ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « marble ») : à relire -->
   <KS_StoneRibbonMarble.label>pavage à ruban en marbre</KS_StoneRibbonMarble.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -1438,7 +1295,6 @@
   <!-- EN: jade ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « jade ») : à relire -->
   <KS_StoneRibbonJade.label>pavage à ruban en jade</KS_StoneRibbonJade.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -1448,7 +1304,6 @@
   <!-- EN: sandstone octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « sandstone ») : à relire -->
   <KS_StoneOctasquareSandstone.label>carrelage octocarré en grès</KS_StoneOctasquareSandstone.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -1458,7 +1313,6 @@
   <!-- EN: granite octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « granite ») : à relire -->
   <KS_StoneOctasquareGranite.label>carrelage octocarré en granite</KS_StoneOctasquareGranite.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -1468,7 +1322,6 @@
   <!-- EN: limestone octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « limestone ») : à relire -->
   <KS_StoneOctasquareLimestone.label>carrelage octocarré en calcaire</KS_StoneOctasquareLimestone.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -1478,7 +1331,6 @@
   <!-- EN: slate octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « slate ») : à relire -->
   <KS_StoneOctasquareSlate.label>carrelage octocarré en ardoise</KS_StoneOctasquareSlate.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -1488,7 +1340,6 @@
   <!-- EN: marble octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « marble ») : à relire -->
   <KS_StoneOctasquareMarble.label>carrelage octocarré en marbre</KS_StoneOctasquareMarble.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -1498,7 +1349,6 @@
   <!-- EN: jade octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « jade ») : à relire -->
   <KS_StoneOctasquareJade.label>carrelage octocarré en jade</KS_StoneOctasquareJade.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -1508,7 +1358,6 @@
   <!-- EN: sandstone windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « sandstone ») : à relire -->
   <KS_StoneWindowpaneSandstone.label>carrelage à croisillons en grès</KS_StoneWindowpaneSandstone.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -1518,7 +1367,6 @@
   <!-- EN: granite windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « granite ») : à relire -->
   <KS_StoneWindowpaneGranite.label>carrelage à croisillons en granite</KS_StoneWindowpaneGranite.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -1528,7 +1376,6 @@
   <!-- EN: limestone windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « limestone ») : à relire -->
   <KS_StoneWindowpaneLimestone.label>carrelage à croisillons en calcaire</KS_StoneWindowpaneLimestone.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -1538,7 +1385,6 @@
   <!-- EN: slate windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « slate ») : à relire -->
   <KS_StoneWindowpaneSlate.label>carrelage à croisillons en ardoise</KS_StoneWindowpaneSlate.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -1548,7 +1394,6 @@
   <!-- EN: marble windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « marble ») : à relire -->
   <KS_StoneWindowpaneMarble.label>carrelage à croisillons en marbre</KS_StoneWindowpaneMarble.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -1558,7 +1403,6 @@
   <!-- EN: jade windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « jade ») : à relire -->
   <KS_StoneWindowpaneJade.label>carrelage à croisillons en jade</KS_StoneWindowpaneJade.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -1568,7 +1412,6 @@
   <!-- EN: sandstone grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « sandstone ») : à relire -->
   <KS_StoneGridSimpleSandstone.label>carrelage quadrillé en grès</KS_StoneGridSimpleSandstone.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -1578,7 +1421,6 @@
   <!-- EN: granite grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « granite ») : à relire -->
   <KS_StoneGridSimpleGranite.label>carrelage quadrillé en granite</KS_StoneGridSimpleGranite.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -1588,7 +1430,6 @@
   <!-- EN: limestone grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « limestone ») : à relire -->
   <KS_StoneGridSimpleLimestone.label>carrelage quadrillé en calcaire</KS_StoneGridSimpleLimestone.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -1598,7 +1439,6 @@
   <!-- EN: slate grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « slate ») : à relire -->
   <KS_StoneGridSimpleSlate.label>carrelage quadrillé en ardoise</KS_StoneGridSimpleSlate.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -1608,7 +1448,6 @@
   <!-- EN: marble grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « marble ») : à relire -->
   <KS_StoneGridSimpleMarble.label>carrelage quadrillé en marbre</KS_StoneGridSimpleMarble.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -1618,7 +1457,6 @@
   <!-- EN: jade grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « jade ») : à relire -->
   <KS_StoneGridSimpleJade.label>carrelage quadrillé en jade</KS_StoneGridSimpleJade.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -1628,7 +1466,6 @@
   <!-- EN: sandstone grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « sandstone ») : à relire -->
   <KS_StoneSimpleMosaicSandstone.label>carrelage quadrillé en grès (panaché)</KS_StoneSimpleMosaicSandstone.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -1638,7 +1475,6 @@
   <!-- EN: granite grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « granite ») : à relire -->
   <KS_StoneSimpleMosaicGranite.label>carrelage quadrillé en granite (panaché)</KS_StoneSimpleMosaicGranite.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -1648,7 +1484,6 @@
   <!-- EN: limestone grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « limestone ») : à relire -->
   <KS_StoneSimpleMosaicLimestone.label>carrelage quadrillé en calcaire (panaché)</KS_StoneSimpleMosaicLimestone.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -1658,7 +1493,6 @@
   <!-- EN: slate grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « slate ») : à relire -->
   <KS_StoneSimpleMosaicSlate.label>carrelage quadrillé en ardoise (panaché)</KS_StoneSimpleMosaicSlate.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -1668,7 +1502,6 @@
   <!-- EN: marble grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « marble ») : à relire -->
   <KS_StoneSimpleMosaicMarble.label>carrelage quadrillé en marbre (panaché)</KS_StoneSimpleMosaicMarble.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -1678,7 +1511,6 @@
   <!-- EN: jade grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « jade ») : à relire -->
   <KS_StoneSimpleMosaicJade.label>carrelage quadrillé en jade (panaché)</KS_StoneSimpleMosaicJade.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -1688,7 +1520,6 @@
   <!-- EN: sandstone tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « sandstone ») : à relire -->
   <KS_StoneTinySimpleMosaicSandstone.label>carrelage à petits carreaux en grès (panaché)</KS_StoneTinySimpleMosaicSandstone.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -1698,7 +1529,6 @@
   <!-- EN: granite tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « granite ») : à relire -->
   <KS_StoneTinySimpleMosaicGranite.label>carrelage à petits carreaux en granite (panaché)</KS_StoneTinySimpleMosaicGranite.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -1708,7 +1538,6 @@
   <!-- EN: limestone tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « limestone ») : à relire -->
   <KS_StoneTinySimpleMosaicLimestone.label>carrelage à petits carreaux en calcaire (panaché)</KS_StoneTinySimpleMosaicLimestone.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -1718,7 +1547,6 @@
   <!-- EN: slate tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « slate ») : à relire -->
   <KS_StoneTinySimpleMosaicSlate.label>carrelage à petits carreaux en ardoise (panaché)</KS_StoneTinySimpleMosaicSlate.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -1728,7 +1556,6 @@
   <!-- EN: marble tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « marble ») : à relire -->
   <KS_StoneTinySimpleMosaicMarble.label>carrelage à petits carreaux en marbre (panaché)</KS_StoneTinySimpleMosaicMarble.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -1738,7 +1565,6 @@
   <!-- EN: jade tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « jade ») : à relire -->
   <KS_StoneTinySimpleMosaicJade.label>carrelage à petits carreaux en jade (panaché)</KS_StoneTinySimpleMosaicJade.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1748,7 +1574,6 @@
   <!-- EN: sandstone R grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} R grid tile », matériau « sandstone ») : à relire -->
   <KS_StoneGridRoughSandstone.label>carrelage quadrillé en grès (brut)</KS_StoneGridRoughSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1758,7 +1583,6 @@
   <!-- EN: granite R grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} R grid tile », matériau « granite ») : à relire -->
   <KS_StoneGridRoughGranite.label>carrelage quadrillé en granite (brut)</KS_StoneGridRoughGranite.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1777,7 +1601,6 @@
   <!-- EN: slate R grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} R grid tile », matériau « slate ») : à relire -->
   <KS_StoneGridRoughSlate.label>carrelage quadrillé en ardoise (brut)</KS_StoneGridRoughSlate.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1796,7 +1619,6 @@
   <!-- EN: jade R grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} R grid tile », matériau « jade ») : à relire -->
   <KS_StoneGridRoughJade.label>carrelage quadrillé en jade (brut)</KS_StoneGridRoughJade.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -1806,7 +1628,6 @@
   <!-- EN: sandstone crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « sandstone ») : à relire -->
   <KS_StoneCrosshatchSandstone.label>carrelage croisé en grès</KS_StoneCrosshatchSandstone.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -1816,7 +1637,6 @@
   <!-- EN: granite crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « granite ») : à relire -->
   <KS_StoneCrosshatchGranite.label>carrelage croisé en granite</KS_StoneCrosshatchGranite.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -1826,7 +1646,6 @@
   <!-- EN: limestone crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « limestone ») : à relire -->
   <KS_StoneCrosshatchLimestone.label>carrelage croisé en calcaire</KS_StoneCrosshatchLimestone.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -1836,7 +1655,6 @@
   <!-- EN: slate crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « slate ») : à relire -->
   <KS_StoneCrosshatchSlate.label>carrelage croisé en ardoise</KS_StoneCrosshatchSlate.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -1846,7 +1664,6 @@
   <!-- EN: marble crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « marble ») : à relire -->
   <KS_StoneCrosshatchMarble.label>carrelage croisé en marbre</KS_StoneCrosshatchMarble.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -1856,7 +1673,6 @@
   <!-- EN: jade crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « jade ») : à relire -->
   <KS_StoneCrosshatchJade.label>carrelage croisé en jade</KS_StoneCrosshatchJade.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -1866,7 +1682,6 @@
   <!-- EN: sandstone crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « sandstone ») : à relire -->
   <KS_StoneCrosshatchMixedSandstone.label>carrelage croisé en grès (panaché)</KS_StoneCrosshatchMixedSandstone.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -1876,7 +1691,6 @@
   <!-- EN: granite crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « granite ») : à relire -->
   <KS_StoneCrosshatchMixedGranite.label>carrelage croisé en granite (panaché)</KS_StoneCrosshatchMixedGranite.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -1886,7 +1700,6 @@
   <!-- EN: limestone crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « limestone ») : à relire -->
   <KS_StoneCrosshatchMixedLimestone.label>carrelage croisé en calcaire (panaché)</KS_StoneCrosshatchMixedLimestone.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -1896,7 +1709,6 @@
   <!-- EN: slate crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « slate ») : à relire -->
   <KS_StoneCrosshatchMixedSlate.label>carrelage croisé en ardoise (panaché)</KS_StoneCrosshatchMixedSlate.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -1906,7 +1718,6 @@
   <!-- EN: marble crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « marble ») : à relire -->
   <KS_StoneCrosshatchMixedMarble.label>carrelage croisé en marbre (panaché)</KS_StoneCrosshatchMixedMarble.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -1916,7 +1727,6 @@
   <!-- EN: jade crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « jade ») : à relire -->
   <KS_StoneCrosshatchMixedJade.label>carrelage croisé en jade (panaché)</KS_StoneCrosshatchMixedJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1926,7 +1736,6 @@
   <!-- EN: sandstone crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « sandstone ») : à relire -->
   <KS_StoneCrosshatchRoughSandstone.label>carrelage croisé en grès (brut)</KS_StoneCrosshatchRoughSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1936,7 +1745,6 @@
   <!-- EN: granite crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « granite ») : à relire -->
   <KS_StoneCrosshatchRoughGranite.label>carrelage croisé en granite (brut)</KS_StoneCrosshatchRoughGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1946,7 +1754,6 @@
   <!-- EN: limestone crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « limestone ») : à relire -->
   <KS_StoneCrosshatchRoughLimestone.label>carrelage croisé en calcaire (brut)</KS_StoneCrosshatchRoughLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1956,7 +1763,6 @@
   <!-- EN: slate crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « slate ») : à relire -->
   <KS_StoneCrosshatchRoughSlate.label>carrelage croisé en ardoise (brut)</KS_StoneCrosshatchRoughSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1966,7 +1772,6 @@
   <!-- EN: marble crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « marble ») : à relire -->
   <KS_StoneCrosshatchRoughMarble.label>carrelage croisé en marbre (brut)</KS_StoneCrosshatchRoughMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1976,7 +1781,6 @@
   <!-- EN: jade crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « jade ») : à relire -->
   <KS_StoneCrosshatchRoughJade.label>carrelage croisé en jade (brut)</KS_StoneCrosshatchRoughJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1986,7 +1790,6 @@
   <!-- EN: sandstone crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « sandstone ») : à relire -->
   <KS_StoneCrosshatchRoughMixedSandstone.label>carrelage croisé en grès (brut, panaché)</KS_StoneCrosshatchRoughMixedSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -1996,7 +1799,6 @@
   <!-- EN: granite crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « granite ») : à relire -->
   <KS_StoneCrosshatchRoughMixedGranite.label>carrelage croisé en granite (brut, panaché)</KS_StoneCrosshatchRoughMixedGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2006,7 +1808,6 @@
   <!-- EN: limestone crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « limestone ») : à relire -->
   <KS_StoneCrosshatchRoughMixedLimestone.label>carrelage croisé en calcaire (brut, panaché)</KS_StoneCrosshatchRoughMixedLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2016,7 +1817,6 @@
   <!-- EN: slate crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « slate ») : à relire -->
   <KS_StoneCrosshatchRoughMixedSlate.label>carrelage croisé en ardoise (brut, panaché)</KS_StoneCrosshatchRoughMixedSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2026,7 +1826,6 @@
   <!-- EN: marble crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « marble ») : à relire -->
   <KS_StoneCrosshatchRoughMixedMarble.label>carrelage croisé en marbre (brut, panaché)</KS_StoneCrosshatchRoughMixedMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2036,7 +1835,6 @@
   <!-- EN: jade crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « jade ») : à relire -->
   <KS_StoneCrosshatchRoughMixedJade.label>carrelage croisé en jade (brut, panaché)</KS_StoneCrosshatchRoughMixedJade.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -2046,7 +1844,6 @@
   <!-- EN: sandstone staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « sandstone ») : à relire -->
   <KS_StoneStaggeredSandstone.label>carrelage à joints décalés en grès</KS_StoneStaggeredSandstone.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -2056,7 +1853,6 @@
   <!-- EN: granite staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « granite ») : à relire -->
   <KS_StoneStaggeredGranite.label>carrelage à joints décalés en granite</KS_StoneStaggeredGranite.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -2066,7 +1862,6 @@
   <!-- EN: limestone staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « limestone ») : à relire -->
   <KS_StoneStaggeredLimestone.label>carrelage à joints décalés en calcaire</KS_StoneStaggeredLimestone.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -2076,7 +1871,6 @@
   <!-- EN: slate staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « slate ») : à relire -->
   <KS_StoneStaggeredSlate.label>carrelage à joints décalés en ardoise</KS_StoneStaggeredSlate.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -2086,7 +1880,6 @@
   <!-- EN: marble staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « marble ») : à relire -->
   <KS_StoneStaggeredMarble.label>carrelage à joints décalés en marbre</KS_StoneStaggeredMarble.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -2096,7 +1889,6 @@
   <!-- EN: jade staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « jade ») : à relire -->
   <KS_StoneStaggeredJade.label>carrelage à joints décalés en jade</KS_StoneStaggeredJade.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -2106,7 +1898,6 @@
   <!-- EN: sandstone staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « sandstone ») : à relire -->
   <KS_StoneStaggeredMixedSandstone.label>carrelage à joints décalés en grès (panaché)</KS_StoneStaggeredMixedSandstone.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -2116,7 +1907,6 @@
   <!-- EN: granite staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « granite ») : à relire -->
   <KS_StoneStaggeredMixedGranite.label>carrelage à joints décalés en granite (panaché)</KS_StoneStaggeredMixedGranite.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -2126,7 +1916,6 @@
   <!-- EN: limestone staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « limestone ») : à relire -->
   <KS_StoneStaggeredMixedLimestone.label>carrelage à joints décalés en calcaire (panaché)</KS_StoneStaggeredMixedLimestone.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -2136,7 +1925,6 @@
   <!-- EN: slate staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « slate ») : à relire -->
   <KS_StoneStaggeredMixedSlate.label>carrelage à joints décalés en ardoise (panaché)</KS_StoneStaggeredMixedSlate.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -2146,7 +1934,6 @@
   <!-- EN: marble staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « marble ») : à relire -->
   <KS_StoneStaggeredMixedMarble.label>carrelage à joints décalés en marbre (panaché)</KS_StoneStaggeredMixedMarble.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -2156,7 +1943,6 @@
   <!-- EN: jade staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « jade ») : à relire -->
   <KS_StoneStaggeredMixedJade.label>carrelage à joints décalés en jade (panaché)</KS_StoneStaggeredMixedJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2166,7 +1952,6 @@
   <!-- EN: sandstone staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « sandstone ») : à relire -->
   <KS_StoneStaggeredRoughSandstone.label>carrelage à joints décalés en grès (brut)</KS_StoneStaggeredRoughSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2176,7 +1961,6 @@
   <!-- EN: granite staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « granite ») : à relire -->
   <KS_StoneStaggeredRoughGranite.label>carrelage à joints décalés en granite (brut)</KS_StoneStaggeredRoughGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2186,7 +1970,6 @@
   <!-- EN: limestone staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « limestone ») : à relire -->
   <KS_StoneStaggeredRoughLimestone.label>carrelage à joints décalés en calcaire (brut)</KS_StoneStaggeredRoughLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2196,7 +1979,6 @@
   <!-- EN: slate staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « slate ») : à relire -->
   <KS_StoneStaggeredRoughSlate.label>carrelage à joints décalés en ardoise (brut)</KS_StoneStaggeredRoughSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2206,7 +1988,6 @@
   <!-- EN: marble staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « marble ») : à relire -->
   <KS_StoneStaggeredRoughMarble.label>carrelage à joints décalés en marbre (brut)</KS_StoneStaggeredRoughMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2216,7 +1997,6 @@
   <!-- EN: jade staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « jade ») : à relire -->
   <KS_StoneStaggeredRoughJade.label>carrelage à joints décalés en jade (brut)</KS_StoneStaggeredRoughJade.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2226,7 +2006,6 @@
   <!-- EN: sandstone staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « sandstone ») : à relire -->
   <KS_StoneStaggeredRoughMixedSandstone.label>carrelage à joints décalés en grès (brut, panaché)</KS_StoneStaggeredRoughMixedSandstone.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2236,7 +2015,6 @@
   <!-- EN: granite staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « granite ») : à relire -->
   <KS_StoneStaggeredRoughMixedGranite.label>carrelage à joints décalés en granite (brut, panaché)</KS_StoneStaggeredRoughMixedGranite.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2246,7 +2024,6 @@
   <!-- EN: limestone staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « limestone ») : à relire -->
   <KS_StoneStaggeredRoughMixedLimestone.label>carrelage à joints décalés en calcaire (brut, panaché)</KS_StoneStaggeredRoughMixedLimestone.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2256,7 +2033,6 @@
   <!-- EN: slate staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « slate ») : à relire -->
   <KS_StoneStaggeredRoughMixedSlate.label>carrelage à joints décalés en ardoise (brut, panaché)</KS_StoneStaggeredRoughMixedSlate.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2266,7 +2042,6 @@
   <!-- EN: marble staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « marble ») : à relire -->
   <KS_StoneStaggeredRoughMixedMarble.label>carrelage à joints décalés en marbre (brut, panaché)</KS_StoneStaggeredRoughMixedMarble.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -2276,7 +2051,6 @@
   <!-- EN: jade staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « jade ») : à relire -->
   <KS_StoneStaggeredRoughMixedJade.label>carrelage à joints décalés en jade (brut, panaché)</KS_StoneStaggeredRoughMixedJade.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -2286,7 +2060,6 @@
   <!-- EN: sandstone double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « sandstone ») : à relire -->
   <KS_StoneDoubleDiamondSandstone.label>carrelage à double losange en grès</KS_StoneDoubleDiamondSandstone.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -2296,7 +2069,6 @@
   <!-- EN: granite double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « granite ») : à relire -->
   <KS_StoneDoubleDiamondGranite.label>carrelage à double losange en granite</KS_StoneDoubleDiamondGranite.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -2306,7 +2078,6 @@
   <!-- EN: limestone double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « limestone ») : à relire -->
   <KS_StoneDoubleDiamondLimestone.label>carrelage à double losange en calcaire</KS_StoneDoubleDiamondLimestone.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -2316,7 +2087,6 @@
   <!-- EN: slate double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « slate ») : à relire -->
   <KS_StoneDoubleDiamondSlate.label>carrelage à double losange en ardoise</KS_StoneDoubleDiamondSlate.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -2326,7 +2096,6 @@
   <!-- EN: marble double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « marble ») : à relire -->
   <KS_StoneDoubleDiamondMarble.label>carrelage à double losange en marbre</KS_StoneDoubleDiamondMarble.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -2336,7 +2105,6 @@
   <!-- EN: jade double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « jade ») : à relire -->
   <KS_StoneDoubleDiamondJade.label>carrelage à double losange en jade</KS_StoneDoubleDiamondJade.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -2346,7 +2114,6 @@
   <!-- EN: sandstone fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « sandstone ») : à relire -->
   <KS_StoneFishScaleSandstone.label>pavage à écailles en grès</KS_StoneFishScaleSandstone.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -2356,7 +2123,6 @@
   <!-- EN: granite fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « granite ») : à relire -->
   <KS_StoneFishScaleGranite.label>pavage à écailles en granite</KS_StoneFishScaleGranite.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -2366,7 +2132,6 @@
   <!-- EN: limestone fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « limestone ») : à relire -->
   <KS_StoneFishScaleLimestone.label>pavage à écailles en calcaire</KS_StoneFishScaleLimestone.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -2376,7 +2141,6 @@
   <!-- EN: slate fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « slate ») : à relire -->
   <KS_StoneFishScaleSlate.label>pavage à écailles en ardoise</KS_StoneFishScaleSlate.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -2386,7 +2150,6 @@
   <!-- EN: marble fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « marble ») : à relire -->
   <KS_StoneFishScaleMarble.label>pavage à écailles en marbre</KS_StoneFishScaleMarble.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -2396,7 +2159,6 @@
   <!-- EN: jade fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « jade ») : à relire -->
   <KS_StoneFishScaleJade.label>pavage à écailles en jade</KS_StoneFishScaleJade.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -2406,7 +2168,6 @@
   <!-- EN: sandstone circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « sandstone ») : à relire -->
   <KS_StoneCircularRoughSandstone.label>pavage circulaire en grès</KS_StoneCircularRoughSandstone.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -2416,7 +2177,6 @@
   <!-- EN: granite circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « granite ») : à relire -->
   <KS_StoneCircularRoughGranite.label>pavage circulaire en granite</KS_StoneCircularRoughGranite.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -2426,7 +2186,6 @@
   <!-- EN: limestone circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « limestone ») : à relire -->
   <KS_StoneCircularRoughLimestone.label>pavage circulaire en calcaire</KS_StoneCircularRoughLimestone.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -2436,7 +2195,6 @@
   <!-- EN: slate circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « slate ») : à relire -->
   <KS_StoneCircularRoughSlate.label>pavage circulaire en ardoise</KS_StoneCircularRoughSlate.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -2446,7 +2204,6 @@
   <!-- EN: marble circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « marble ») : à relire -->
   <KS_StoneCircularRoughMarble.label>pavage circulaire en marbre</KS_StoneCircularRoughMarble.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -2456,7 +2213,6 @@
   <!-- EN: jade circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « jade ») : à relire -->
   <KS_StoneCircularRoughJade.label>pavage circulaire en jade</KS_StoneCircularRoughJade.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -2466,7 +2222,6 @@
   <!-- EN: sandstone gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « sandstone ») : à relire -->
   <KS_StoneGravelSandstone.label>pavage de gravier en grès</KS_StoneGravelSandstone.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -2476,7 +2231,6 @@
   <!-- EN: granite gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « granite ») : à relire -->
   <KS_StoneGravelGranite.label>pavage de gravier en granite</KS_StoneGravelGranite.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -2486,7 +2240,6 @@
   <!-- EN: limestone gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « limestone ») : à relire -->
   <KS_StoneGravelLimestone.label>pavage de gravier en calcaire</KS_StoneGravelLimestone.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -2496,7 +2249,6 @@
   <!-- EN: slate gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « slate ») : à relire -->
   <KS_StoneGravelSlate.label>pavage de gravier en ardoise</KS_StoneGravelSlate.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -2506,7 +2258,6 @@
   <!-- EN: marble gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « marble ») : à relire -->
   <KS_StoneGravelMarble.label>pavage de gravier en marbre</KS_StoneGravelMarble.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -2516,7 +2267,6 @@
   <!-- EN: jade gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « jade ») : à relire -->
   <KS_StoneGravelJade.label>pavage de gravier en jade</KS_StoneGravelJade.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -2526,7 +2276,6 @@
   <!-- EN: sandstone checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « sandstone ») : à relire -->
   <KS_StoneChequeredSandstone.label>carrelage à damier en grès</KS_StoneChequeredSandstone.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -2536,7 +2285,6 @@
   <!-- EN: granite checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « granite ») : à relire -->
   <KS_StoneChequeredGranite.label>carrelage à damier en granite</KS_StoneChequeredGranite.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -2546,7 +2294,6 @@
   <!-- EN: limestone checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « limestone ») : à relire -->
   <KS_StoneChequeredLimestone.label>carrelage à damier en calcaire</KS_StoneChequeredLimestone.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -2556,7 +2303,6 @@
   <!-- EN: slate checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « slate ») : à relire -->
   <KS_StoneChequeredSlate.label>carrelage à damier en ardoise</KS_StoneChequeredSlate.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -2566,7 +2312,6 @@
   <!-- EN: marble checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « marble ») : à relire -->
   <KS_StoneChequeredMarble.label>carrelage à damier en marbre</KS_StoneChequeredMarble.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -2576,7 +2321,6 @@
   <!-- EN: jade checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « jade ») : à relire -->
   <KS_StoneChequeredJade.label>carrelage à damier en jade</KS_StoneChequeredJade.label>
 
 </LanguageData>

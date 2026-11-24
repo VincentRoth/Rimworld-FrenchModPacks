@@ -8,7 +8,6 @@
   <!-- EN: clay slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « clay ») : à relire -->
   <KS_StoneSlabsClay.label>dalle en argile</KS_StoneSlabsClay.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -18,7 +17,6 @@
   <!-- EN: clay R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « clay ») : à relire -->
   <KS_StoneSlabsRoughClay.label>dalle brute en argile</KS_StoneSlabsRoughClay.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -28,7 +26,6 @@
   <!-- EN: clay T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « clay ») : à relire -->
   <KS_StoneSlabsTexClay.label>dalle texturée en argile</KS_StoneSlabsTexClay.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -38,7 +35,6 @@
   <!-- EN: clay random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « clay ») : à relire -->
   <KS_StoneRandomClay.label>carrelage irrégulier en argile</KS_StoneRandomClay.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -48,7 +44,6 @@
   <!-- EN: clay random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomMixedClay.label>carrelage irrégulier en argile (panaché)</KS_StoneRandomMixedClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -58,7 +53,6 @@
   <!-- EN: clay random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « clay ») : à relire -->
   <KS_StoneRandomRoughClay.label>carrelage irrégulier en argile (brut)</KS_StoneRandomRoughClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -68,7 +62,6 @@
   <!-- EN: clay random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomRoughMixedClay.label>carrelage irrégulier en argile (brut, panaché)</KS_StoneRandomRoughMixedClay.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -78,7 +71,6 @@
   <!-- EN: clay random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsClay.label>carrelage à longueurs variées en argile</KS_StoneRandomLengthsClay.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -88,7 +80,6 @@
   <!-- EN: clay random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsMixedClay.label>carrelage à longueurs variées en argile (panaché)</KS_StoneRandomLengthsMixedClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -98,7 +89,6 @@
   <!-- EN: clay random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsRoughClay.label>carrelage à longueurs variées en argile (brut)</KS_StoneRandomLengthsRoughClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -108,7 +98,6 @@
   <!-- EN: clay random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « clay ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedClay.label>carrelage à longueurs variées en argile (brut, panaché)</KS_StoneRandomLengthsRoughMixedClay.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -118,7 +107,6 @@
   <!-- EN: clay herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « clay ») : à relire -->
   <KS_StoneHerringboneClay.label>carrelage à bâtons rompus en argile</KS_StoneHerringboneClay.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -128,7 +116,6 @@
   <!-- EN: clay pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « clay ») : à relire -->
   <KS_StonePinwheelClay.label>carrelage à moulinets en argile</KS_StonePinwheelClay.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -138,7 +125,6 @@
   <!-- EN: clay hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonClay.label>carrelage hexagonal en argile</KS_StoneHexagonClay.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -148,7 +134,6 @@
   <!-- EN: clay hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonMixedClay.label>carrelage hexagonal en argile (panaché)</KS_StoneHexagonMixedClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -158,7 +143,6 @@
   <!-- EN: clay hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonRoughClay.label>carrelage hexagonal en argile (brut)</KS_StoneHexagonRoughClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -168,7 +152,6 @@
   <!-- EN: clay hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « clay ») : à relire -->
   <KS_StoneHexagonRoughMixedClay.label>carrelage hexagonal en argile (brut, panaché)</KS_StoneHexagonRoughMixedClay.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -178,7 +161,6 @@
   <!-- EN: clay braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « clay ») : à relire -->
   <KS_StoneBraidedOctagonClay.label>carrelage à octogones tressés en argile</KS_StoneBraidedOctagonClay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -188,7 +170,6 @@
   <!-- EN: clay C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « clay ») : à relire -->
   <KS_CStoneBraidedClay.label>carrelage tressé en argile (carré)</KS_CStoneBraidedClay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -198,7 +179,6 @@
   <!-- EN: clay I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « clay ») : à relire -->
   <KS_IStoneBraidedClay.label>carrelage tressé en argile (croisement)</KS_IStoneBraidedClay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -208,7 +188,6 @@
   <!-- EN: clay H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « clay ») : à relire -->
   <KS_HStoneBraidedClay.label>carrelage tressé en argile (H)</KS_HStoneBraidedClay.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -218,7 +197,6 @@
   <!-- EN: clay V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « clay ») : à relire -->
   <KS_VStoneBraidedClay.label>carrelage tressé en argile (V)</KS_VStoneBraidedClay.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -228,7 +206,6 @@
   <!-- EN: clay basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « clay ») : à relire -->
   <KS_StoneBasketWeaveClay.label>carrelage à vannerie en argile</KS_StoneBasketWeaveClay.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -238,7 +215,6 @@
   <!-- EN: clay ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « clay ») : à relire -->
   <KS_StoneRibbonClay.label>pavage à ruban en argile</KS_StoneRibbonClay.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -248,7 +224,6 @@
   <!-- EN: clay octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « clay ») : à relire -->
   <KS_StoneOctasquareClay.label>carrelage octocarré en argile</KS_StoneOctasquareClay.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -258,7 +233,6 @@
   <!-- EN: clay windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « clay ») : à relire -->
   <KS_StoneWindowpaneClay.label>carrelage à croisillons en argile</KS_StoneWindowpaneClay.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -268,7 +242,6 @@
   <!-- EN: clay grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « clay ») : à relire -->
   <KS_StoneGridSimpleClay.label>carrelage quadrillé en argile</KS_StoneGridSimpleClay.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -278,7 +251,6 @@
   <!-- EN: clay grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « clay ») : à relire -->
   <KS_StoneSimpleMosaicClay.label>carrelage quadrillé en argile (panaché)</KS_StoneSimpleMosaicClay.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -288,7 +260,6 @@
   <!-- EN: clay tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « clay ») : à relire -->
   <KS_StoneTinySimpleMosaicClay.label>carrelage à petits carreaux en argile (panaché)</KS_StoneTinySimpleMosaicClay.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -298,7 +269,6 @@
   <!-- EN: clay grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « clay ») : à relire -->
   <KS_StoneGridRoughClay.label>carrelage quadrillé en argile (brut)</KS_StoneGridRoughClay.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -308,7 +278,6 @@
   <!-- EN: clay crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchClay.label>carrelage croisé en argile</KS_StoneCrosshatchClay.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -318,7 +287,6 @@
   <!-- EN: clay crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchMixedClay.label>carrelage croisé en argile (panaché)</KS_StoneCrosshatchMixedClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -328,7 +296,6 @@
   <!-- EN: clay crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchRoughClay.label>carrelage croisé en argile (brut)</KS_StoneCrosshatchRoughClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -338,7 +305,6 @@
   <!-- EN: clay crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « clay ») : à relire -->
   <KS_StoneCrosshatchRoughMixedClay.label>carrelage croisé en argile (brut, panaché)</KS_StoneCrosshatchRoughMixedClay.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -348,7 +314,6 @@
   <!-- EN: clay staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredClay.label>carrelage à joints décalés en argile</KS_StoneStaggeredClay.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -358,7 +323,6 @@
   <!-- EN: clay staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredMixedClay.label>carrelage à joints décalés en argile (panaché)</KS_StoneStaggeredMixedClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -368,7 +332,6 @@
   <!-- EN: clay staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredRoughClay.label>carrelage à joints décalés en argile (brut)</KS_StoneStaggeredRoughClay.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -378,7 +341,6 @@
   <!-- EN: clay staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « clay ») : à relire -->
   <KS_StoneStaggeredRoughMixedClay.label>carrelage à joints décalés en argile (brut, panaché)</KS_StoneStaggeredRoughMixedClay.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -388,7 +350,6 @@
   <!-- EN: clay double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « clay ») : à relire -->
   <KS_StoneDoubleDiamondClay.label>carrelage à double losange en argile</KS_StoneDoubleDiamondClay.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -398,7 +359,6 @@
   <!-- EN: clay fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « clay ») : à relire -->
   <KS_StoneFishScaleClay.label>pavage à écailles en argile</KS_StoneFishScaleClay.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -408,7 +368,6 @@
   <!-- EN: clay circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « clay ») : à relire -->
   <KS_StoneCircularRoughClay.label>pavage circulaire en argile</KS_StoneCircularRoughClay.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -418,7 +377,6 @@
   <!-- EN: clay gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « clay ») : à relire -->
   <KS_StoneGravelClay.label>pavage de gravier en argile</KS_StoneGravelClay.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -428,7 +386,6 @@
   <!-- EN: clay checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « clay ») : à relire -->
   <KS_StoneChequeredClay.label>carrelage à damier en argile</KS_StoneChequeredClay.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -438,7 +395,6 @@
   <!-- EN: H dark plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor », matériau « dark ») : à relire -->
   <KS_WoodMODarkPlankH.label>plancher à planches en bois sombre (H)</KS_WoodMODarkPlankH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -448,7 +404,6 @@
   <!-- EN: H dark plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinPlankH.label>plancher à planches en bois sombre (H, fin)</KS_WoodMODarkThinPlankH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -458,7 +413,6 @@
   <!-- EN: H dark plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkPlankMixedH.label>plancher à planches en bois sombre (H, panaché)</KS_WoodMODarkPlankMixedH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -468,7 +422,6 @@
   <!-- EN: H dark plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinPlankMixedH.label>plancher à planches en bois sombre (H, fin, panaché)</KS_WoodMODarkThinPlankMixedH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -478,7 +431,6 @@
   <!-- EN: H dark strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor », matériau « dark ») : à relire -->
   <KS_WoodMODarkStripH.label>plancher à lames en bois sombre (H)</KS_WoodMODarkStripH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -488,7 +440,6 @@
   <!-- EN: H dark strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinStripH.label>plancher à lames en bois sombre (H, fin)</KS_WoodMODarkThinStripH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -498,7 +449,6 @@
   <!-- EN: H dark strip floor thin rough -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin rough », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinplankRoughH.label>plancher à lames en bois sombre (H, fin, abîmé)</KS_WoodMODarkThinplankRoughH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -508,7 +458,6 @@
   <!-- EN: H dark strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkStripMixedH.label>plancher à lames en bois sombre (H, panaché)</KS_WoodMODarkStripMixedH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -518,7 +467,6 @@
   <!-- EN: H dark strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinStripMixedH.label>plancher à lames en bois sombre (H, fin, panaché)</KS_WoodMODarkThinStripMixedH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -528,7 +476,6 @@
   <!-- EN: H dark brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor », matériau « dark ») : à relire -->
   <KS_WoodMODarkBrickBondH.label>plancher à joints décalés en bois sombre (H)</KS_WoodMODarkBrickBondH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -538,7 +485,6 @@
   <!-- EN: H dark brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinBrickBondH.label>plancher à joints décalés en bois sombre (H, fin)</KS_WoodMODarkThinBrickBondH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -548,7 +494,6 @@
   <!-- EN: H dark brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkBrickBondMixedH.label>plancher à joints décalés en bois sombre (H, panaché)</KS_WoodMODarkBrickBondMixedH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -558,7 +503,6 @@
   <!-- EN: H dark brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinBrickBondMixedH.label>plancher à joints décalés en bois sombre (H, fin, panaché)</KS_WoodMODarkThinBrickBondMixedH.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -568,7 +512,6 @@
   <!-- EN: V dark plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor », matériau « dark ») : à relire -->
   <KS_WoodMODarkPlankV.label>plancher à planches en bois sombre (V)</KS_WoodMODarkPlankV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -578,7 +521,6 @@
   <!-- EN: V dark plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinPlankV.label>plancher à planches en bois sombre (V, fin)</KS_WoodMODarkThinPlankV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -588,7 +530,6 @@
   <!-- EN: V dark plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkPlankMixedV.label>plancher à planches en bois sombre (V, panaché)</KS_WoodMODarkPlankMixedV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -598,7 +539,6 @@
   <!-- EN: V dark plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinPlankMixedV.label>plancher à planches en bois sombre (V, fin, panaché)</KS_WoodMODarkThinPlankMixedV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -608,7 +548,6 @@
   <!-- EN: V dark strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor », matériau « dark ») : à relire -->
   <KS_WoodMODarkStripV.label>plancher à lames en bois sombre (V)</KS_WoodMODarkStripV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -618,7 +557,6 @@
   <!-- EN: V dark strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinStripV.label>plancher à lames en bois sombre (V, fin)</KS_WoodMODarkThinStripV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -628,7 +566,6 @@
   <!-- EN: V dark strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkStripMixedV.label>plancher à lames en bois sombre (V, panaché)</KS_WoodMODarkStripMixedV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -638,7 +575,6 @@
   <!-- EN: V dark strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinStripMixedV.label>plancher à lames en bois sombre (V, fin, panaché)</KS_WoodMODarkThinStripMixedV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -648,7 +584,6 @@
   <!-- EN: V dark brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor », matériau « dark ») : à relire -->
   <KS_WoodMODarkBrickBondV.label>plancher à joints décalés en bois sombre (V)</KS_WoodMODarkBrickBondV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -658,7 +593,6 @@
   <!-- EN: V dark brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinBrickBondV.label>plancher à joints décalés en bois sombre (V, fin)</KS_WoodMODarkThinBrickBondV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -668,7 +602,6 @@
   <!-- EN: V dark brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkBrickBondMixedV.label>plancher à joints décalés en bois sombre (V, panaché)</KS_WoodMODarkBrickBondMixedV.label>
 
   <!-- EN: Dark wood plank flooring. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -678,7 +611,6 @@
   <!-- EN: V dark brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed thin », matériau « dark ») : à relire -->
   <KS_WoodMODarkThinBrickBondMixedV.label>plancher à joints décalés en bois sombre (V, fin, panaché)</KS_WoodMODarkThinBrickBondMixedV.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -688,7 +620,6 @@
   <!-- EN: dark chevron parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkChevron.label>parquet à chevrons en bois sombre</KS_WoodMODarkChevron.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -698,7 +629,6 @@
   <!-- EN: dark chevron parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkChevronMixed.label>parquet à chevrons en bois sombre (panaché)</KS_WoodMODarkChevronMixed.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -708,7 +638,6 @@
   <!-- EN: dark herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkHerringbone.label>parquet à bâtons rompus en bois sombre</KS_WoodMODarkHerringbone.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -718,7 +647,6 @@
   <!-- EN: dark herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkHerringboneMixed.label>parquet à bâtons rompus en bois sombre (panaché)</KS_WoodMODarkHerringboneMixed.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -728,7 +656,6 @@
   <!-- EN: dark double herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkHerringboneDouble.label>parquet à doubles bâtons rompus en bois sombre</KS_WoodMODarkHerringboneDouble.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -738,7 +665,6 @@
   <!-- EN: dark double herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet mixed », matériau « dark ») : à relire -->
   <KS_WoodMODarkHerringboneDoubleMixed.label>parquet à doubles bâtons rompus en bois sombre (panaché)</KS_WoodMODarkHerringboneDoubleMixed.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -748,7 +674,6 @@
   <!-- EN: dark basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkBasketWeave.label>parquet à vannerie en bois sombre</KS_WoodMODarkBasketWeave.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -758,7 +683,6 @@
   <!-- EN: dark double basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} double basket weave parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkBasketWeaveDouble.label>parquet à double vannerie en bois sombre</KS_WoodMODarkBasketWeaveDouble.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -768,7 +692,6 @@
   <!-- EN: dark chateau parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} chateau parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkChateau.label>parquet château en bois sombre</KS_WoodMODarkChateau.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -778,7 +701,6 @@
   <!-- EN: dark chocolat parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} chocolat parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkChocolateBar.label>parquet chocolat en bois sombre</KS_WoodMODarkChocolateBar.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -788,7 +710,6 @@
   <!-- EN: dark crosshatch parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkCrosshatch.label>parquet croisé en bois sombre</KS_WoodMODarkCrosshatch.label>
 
   <!-- EN: Dark parquet floor laid in an exquisite diamond pattern, for expressing economic status. Takes a long time to lay but is very beautiful. -->
@@ -798,7 +719,6 @@
   <!-- EN: dark diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} diamond parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkDiamond.label>parquet à losange en bois sombre</KS_WoodMODarkDiamond.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -808,7 +728,6 @@
   <!-- EN: dark interlocked diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} interlocked diamond parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkInterlockedDiamond.label>parquet à losanges entrelacés en bois sombre</KS_WoodMODarkInterlockedDiamond.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -818,7 +737,6 @@
   <!-- EN: dark evora parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} evora parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkEvora.label>parquet Évora en bois sombre</KS_WoodMODarkEvora.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -828,7 +746,6 @@
   <!-- EN: dark monticello parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} monticello parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkMonticello.label>parquet Monticello en bois sombre</KS_WoodMODarkMonticello.label>
 
   <!-- EN: Dark parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -838,7 +755,6 @@
   <!-- EN: dark versailles parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} versailles parquet », matériau « dark ») : à relire -->
   <KS_WoodMODarkVersailles.label>parquet Versailles en bois sombre</KS_WoodMODarkVersailles.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -848,7 +764,6 @@
   <!-- EN: H bone plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor », matériau « bone ») : à relire -->
   <KS_WoodMOBonePlankH.label>plancher à planches en os (H)</KS_WoodMOBonePlankH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -858,7 +773,6 @@
   <!-- EN: H bone plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinPlankH.label>plancher à planches en os (H, fin)</KS_WoodMOBoneThinPlankH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -868,7 +782,6 @@
   <!-- EN: H bone plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBonePlankMixedH.label>plancher à planches en os (H, panaché)</KS_WoodMOBonePlankMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -878,7 +791,6 @@
   <!-- EN: H bone plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} plank floor mixed thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinPlankMixedH.label>plancher à planches en os (H, fin, panaché)</KS_WoodMOBoneThinPlankMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -888,7 +800,6 @@
   <!-- EN: H bone strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor », matériau « bone ») : à relire -->
   <KS_WoodMOBoneStripH.label>plancher à lames en os (H)</KS_WoodMOBoneStripH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -898,7 +809,6 @@
   <!-- EN: H bone strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinStripH.label>plancher à lames en os (H, fin)</KS_WoodMOBoneThinStripH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -908,7 +818,6 @@
   <!-- EN: H bone strip floor thin rough -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor thin rough », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinplankRoughH.label>plancher à lames en os (H, fin, abîmé)</KS_WoodMOBoneThinplankRoughH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -918,7 +827,6 @@
   <!-- EN: H bone strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBoneStripMixedH.label>plancher à lames en os (H, panaché)</KS_WoodMOBoneStripMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -928,7 +836,6 @@
   <!-- EN: H bone strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} strip floor mixed thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinStripMixedH.label>plancher à lames en os (H, fin, panaché)</KS_WoodMOBoneThinStripMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -938,7 +845,6 @@
   <!-- EN: H bone brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor », matériau « bone ») : à relire -->
   <KS_WoodMOBoneBrickBondH.label>plancher à joints décalés en os (H)</KS_WoodMOBoneBrickBondH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -948,7 +854,6 @@
   <!-- EN: H bone brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinBrickBondH.label>plancher à joints décalés en os (H, fin)</KS_WoodMOBoneThinBrickBondH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -958,7 +863,6 @@
   <!-- EN: H bone brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBoneBrickBondMixedH.label>plancher à joints décalés en os (H, panaché)</KS_WoodMOBoneBrickBondMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -968,7 +872,6 @@
   <!-- EN: H bone brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « H {M} brick bond floor mixed thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinBrickBondMixedH.label>plancher à joints décalés en os (H, fin, panaché)</KS_WoodMOBoneThinBrickBondMixedH.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -978,7 +881,6 @@
   <!-- EN: V bone plank floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor », matériau « bone ») : à relire -->
   <KS_WoodMOBonePlankV.label>plancher à planches en os (V)</KS_WoodMOBonePlankV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -988,7 +890,6 @@
   <!-- EN: V bone plank floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinPlankV.label>plancher à planches en os (V, fin)</KS_WoodMOBoneThinPlankV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -998,7 +899,6 @@
   <!-- EN: V bone plank floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBonePlankMixedV.label>plancher à planches en os (V, panaché)</KS_WoodMOBonePlankMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1008,7 +908,6 @@
   <!-- EN: V bone plank floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « V {M} plank floor mixed thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinPlankMixedV.label>plancher à planches en os (V, fin, panaché)</KS_WoodMOBoneThinPlankMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1018,7 +917,6 @@
   <!-- EN: V bone strip floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor », matériau « bone ») : à relire -->
   <KS_WoodMOBoneStripV.label>plancher à lames en os (V)</KS_WoodMOBoneStripV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1028,7 +926,6 @@
   <!-- EN: V bone strip floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinStripV.label>plancher à lames en os (V, fin)</KS_WoodMOBoneThinStripV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1038,7 +935,6 @@
   <!-- EN: V bone strip floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBoneStripMixedV.label>plancher à lames en os (V, panaché)</KS_WoodMOBoneStripMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1048,7 +944,6 @@
   <!-- EN: V bone strip floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « V {M} strip floor mixed thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinStripMixedV.label>plancher à lames en os (V, fin, panaché)</KS_WoodMOBoneThinStripMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1058,7 +953,6 @@
   <!-- EN: V bone brick bond floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor », matériau « bone ») : à relire -->
   <KS_WoodMOBoneBrickBondV.label>plancher à joints décalés en os (V)</KS_WoodMOBoneBrickBondV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1068,7 +962,6 @@
   <!-- EN: V bone brick bond floor thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinBrickBondV.label>plancher à joints décalés en os (V, fin)</KS_WoodMOBoneThinBrickBondV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1078,7 +971,6 @@
   <!-- EN: V bone brick bond floor mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBoneBrickBondMixedV.label>plancher à joints décalés en os (V, panaché)</KS_WoodMOBoneBrickBondMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones. A bit slower to lay than a regular wooden floor but is also prettier. -->
@@ -1088,7 +980,6 @@
   <!-- EN: V bone brick bond floor mixed thin -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
-  <!-- Auto (libellé généré : motif « V {M} brick bond floor mixed thin », matériau « bone ») : à relire -->
   <KS_WoodMOBoneThinBrickBondMixedV.label>plancher à joints décalés en os (V, fin, panaché)</KS_WoodMOBoneThinBrickBondMixedV.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1098,7 +989,6 @@
   <!-- EN: bone chevron parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneChevron.label>parquet à chevrons en os</KS_WoodMOBoneChevron.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1108,7 +998,6 @@
   <!-- EN: bone chevron parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} chevron parquet mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBoneChevronMixed.label>parquet à chevrons en os (panaché)</KS_WoodMOBoneChevronMixed.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1118,7 +1007,6 @@
   <!-- EN: bone herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneHerringbone.label>parquet à bâtons rompus en os</KS_WoodMOBoneHerringbone.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1128,7 +1016,6 @@
   <!-- EN: bone herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone parquet mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBoneHerringboneMixed.label>parquet à bâtons rompus en os (panaché)</KS_WoodMOBoneHerringboneMixed.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1138,7 +1025,6 @@
   <!-- EN: bone double herringbone parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneHerringboneDouble.label>parquet à doubles bâtons rompus en os</KS_WoodMOBoneHerringboneDouble.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1148,7 +1034,6 @@
   <!-- EN: bone double herringbone parquet mixed -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
-  <!-- Auto (libellé généré : motif « {M} double herringbone parquet mixed », matériau « bone ») : à relire -->
   <KS_WoodMOBoneHerringboneDoubleMixed.label>parquet à doubles bâtons rompus en os (panaché)</KS_WoodMOBoneHerringboneDoubleMixed.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1158,7 +1043,6 @@
   <!-- EN: bone basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneBasketWeave.label>parquet à vannerie en os</KS_WoodMOBoneBasketWeave.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1168,7 +1052,6 @@
   <!-- EN: bone double basket weave parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} double basket weave parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneBasketWeaveDouble.label>parquet à double vannerie en os</KS_WoodMOBoneBasketWeaveDouble.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1178,7 +1061,6 @@
   <!-- EN: bone chateau parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} chateau parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneChateau.label>parquet château en os</KS_WoodMOBoneChateau.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1188,7 +1070,6 @@
   <!-- EN: bone chocolat parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} chocolat parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneChocolateBar.label>parquet chocolat en os</KS_WoodMOBoneChocolateBar.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1198,7 +1079,6 @@
   <!-- EN: bone crosshatch parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneCrosshatch.label>parquet croisé en os</KS_WoodMOBoneCrosshatch.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in an exquisite diamond pattern, for expressing economic status. Takes a long time to lay but is very beautiful. -->
@@ -1208,7 +1088,6 @@
   <!-- EN: bone diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} diamond parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneDiamond.label>parquet à losange en os</KS_WoodMOBoneDiamond.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1218,7 +1097,6 @@
   <!-- EN: bone interlocked diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} interlocked diamond parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneInterlockedDiamond.label>parquet à losanges entrelacés en os</KS_WoodMOBoneInterlockedDiamond.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1228,7 +1106,6 @@
   <!-- EN: bone evora parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} evora parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneEvora.label>parquet Évora en os</KS_WoodMOBoneEvora.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1238,7 +1115,6 @@
   <!-- EN: bone monticello parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} monticello parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneMonticello.label>parquet Monticello en os</KS_WoodMOBoneMonticello.label>
 
   <!-- EN: A pseudo-wooden floor made out of bones and laid in a stylish pattern, for expressing economic status. -->
@@ -1248,7 +1124,6 @@
   <!-- EN: bone versailles parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} versailles parquet », matériau « bone ») : à relire -->
   <KS_WoodMOBoneVersailles.label>parquet Versailles en os</KS_WoodMOBoneVersailles.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1276,7 +1151,6 @@
   <!-- EN: iron grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <!-- Auto (libellé généré : motif « {M} grate », matériau « iron ») : à relire -->
   <KS_MetalGrateMOIron.label>grille en fer</KS_MetalGrateMOIron.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1295,7 +1169,6 @@
   <!-- EN: iron hexa grate -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexa grate », matériau « iron ») : à relire -->
   <KS_MetalHexaGrateMOIron.label>grille hexagonale en fer</KS_MetalHexaGrateMOIron.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1314,7 +1187,6 @@
   <!-- EN: iron tread sheet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} tread sheet », matériau « iron ») : à relire -->
   <KS_MetalTreadMOIron.label>tôle striée en fer</KS_MetalTreadMOIron.label>
 
   <!-- EN: Metal tiles for that industrial look. They are quick to clean and get a bonus to cleanliness. -->
@@ -1351,7 +1223,6 @@
   <!-- EN: iron framed tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} framed tile », matériau « iron ») : à relire -->
   <KS_MetalFramedMOIron.label>carrelage encadré en fer</KS_MetalFramedMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1361,7 +1232,6 @@
   <!-- EN: iron arx tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} arx tile », matériau « iron ») : à relire -->
   <KS_MetalArxMOIron.label>carrelage arx en fer</KS_MetalArxMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1371,7 +1241,6 @@
   <!-- EN: iron durus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} durus tile », matériau « iron ») : à relire -->
   <KS_MetalDurusMOIron.label>carrelage durus en fer</KS_MetalDurusMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1381,7 +1250,6 @@
   <!-- EN: iron digital tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} digital tile », matériau « iron ») : à relire -->
   <KS_MetalDigitalMOIron.label>carrelage numérique en fer</KS_MetalDigitalMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1391,7 +1259,6 @@
   <!-- EN: iron exo tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} exo tile », matériau « iron ») : à relire -->
   <KS_MetalExoMOIron.label>carrelage exo en fer</KS_MetalExoMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1401,7 +1268,6 @@
   <!-- EN: iron modular tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} modular tile », matériau « iron ») : à relire -->
   <KS_MetalModularMOIron.label>carrelage modulaire en fer</KS_MetalModularMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1411,7 +1277,6 @@
   <!-- EN: iron novis tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} novis tile », matériau « iron ») : à relire -->
   <KS_MetalNovisMOIron.label>carrelage novis en fer</KS_MetalNovisMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1421,7 +1286,6 @@
   <!-- EN: iron trigon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <!-- Auto (libellé généré : motif « {M} trigon tile », matériau « iron ») : à relire -->
   <KS_MetalTrigonMOIron.label>carrelage trigon en fer</KS_MetalTrigonMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1431,7 +1295,6 @@
   <!-- EN: iron spatium tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} spatium tile », matériau « iron ») : à relire -->
   <KS_MetalSpatiumMOIron.label>carrelage spatium en fer</KS_MetalSpatiumMOIron.label>
 
   <!-- EN: Metal spacer tiles for that futuristic look. They are quick to clean and get a bonus to cleanliness. Takes some time to lay but also prettier. -->
@@ -1441,7 +1304,6 @@
   <!-- EN: iron locus tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} locus tile », matériau « iron ») : à relire -->
   <KS_MetalLocusMOIron.label>carrelage locus en fer</KS_MetalLocusMOIron.label>
 
   <!-- EN: Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive. -->
@@ -1451,7 +1313,6 @@
   <!-- EN: citrine akri tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} akri tile », matériau « citrine ») : à relire -->
   <KS_PreciousAkriCitrine.label>carrelage akri en citrine</KS_PreciousAkriCitrine.label>
 
   <!-- EN: Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive. -->
@@ -1461,7 +1322,6 @@
   <!-- EN: amber akri tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} akri tile », matériau « amber ») : à relire -->
   <KS_PreciousAkriAmber.label>carrelage akri en ambre</KS_PreciousAkriAmber.label>
 
   <!-- EN: Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive. -->
@@ -1480,7 +1340,6 @@
   <!-- EN: emerald akri tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (libellé généré : motif « {M} akri tile », matériau « emerald ») : à relire -->
   <KS_PreciousAkriEmerald.label>carrelage akri en émeraude</KS_PreciousAkriEmerald.label>
 
   <!-- EN: Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive. -->
@@ -1490,7 +1349,6 @@
   <!-- EN: sapphire akri tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} akri tile », matériau « sapphire ») : à relire -->
   <KS_PreciousAkriSapphire.label>carrelage akri en saphir</KS_PreciousAkriSapphire.label>
 
   <!-- EN: Luxurious flooring made out of the finest, most precious materials. Clean, beautiful, but very slow to build and very expensive. -->
@@ -1500,7 +1358,6 @@
   <!-- EN: ruby akri tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (libellé généré : motif « {M} akri tile », matériau « ruby ») : à relire -->
   <KS_PreciousAkriRuby.label>carrelage akri en rubis</KS_PreciousAkriRuby.label>
 
 </LanguageData>

@@ -20,7 +20,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <RecruitArtifact.comps.CompApparelReloadable.cooldownGerund>en recharge</RecruitArtifact.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: psychic recruiter -->
@@ -43,7 +42,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <DeathArtifact.comps.CompApparelReloadable.cooldownGerund>en recharge</DeathArtifact.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: psychic kill switch -->
@@ -66,7 +64,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <InspireArtifact.comps.CompApparelReloadable.cooldownGerund>en recharge</InspireArtifact.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: psychic inspiration lance -->
@@ -89,7 +86,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <StasisArtifact.comps.CompApparelReloadable.cooldownGerund>en recharge</StasisArtifact.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: psychic stasis lance -->
@@ -112,7 +108,6 @@
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <MentalResetArtifact.comps.CompApparelReloadable.cooldownGerund>en recharge</MentalResetArtifact.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: psychic tranquility lance -->
@@ -132,7 +127,6 @@
   <!-- EN: Activate {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {0_label} -->
-  <!-- Auto (mémoire de traduction, autre mod : neronix17.archotech.genetics) : à relire -->
   <PsychicSpookPulser.comps.CompUsable.useLabel>Activer {0_label}</PsychicSpookPulser.comps.CompUsable.useLabel>
 
   <!-- EN: psychic terror pulser -->
@@ -147,7 +141,6 @@
   <!-- EN: Activate {0_label} -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {0_label} -->
-  <!-- Auto (mémoire de traduction, autre mod : neronix17.archotech.genetics) : à relire -->
   <MAG_PsychicSpookPulser.comps.CompUsable.useLabel>Activer {0_label}</MAG_PsychicSpookPulser.comps.CompUsable.useLabel>
 
   <!-- EN: psychic mass terror pulser -->
@@ -161,15 +154,15 @@
 
   <!-- EN: Use archotech medicine -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <ArchotechishMedicine.comps.CompUsable.useLabel>Utiliser la médecine archotech</ArchotechishMedicine.comps.CompUsable.useLabel>
+  <ArchotechishMedicine.comps.CompUsable.useLabel>Utiliser le médicament archotech</ArchotechishMedicine.comps.CompUsable.useLabel>
 
   <!-- EN: archotech medicine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <ArchotechishMedicine.label>médecine archotech</ArchotechishMedicine.label>
+  <ArchotechishMedicine.label>médicament archotech</ArchotechishMedicine.label>
 
   <!-- EN: A healing kit created by an archotech. Can alternatively be used like a healer mech serum. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <ArchotechishMedicine.description>Une trousse de soins créée par un archotech. Peut aussi s'utiliser comme un sérum de mécanoïde guérisseur.</ArchotechishMedicine.description>
+  <ArchotechishMedicine.description>Une trousse de soins créée par un archotech. Peut aussi s'utiliser comme un mech-sérum guérisseur.</ArchotechishMedicine.description>
 
 </LanguageData>

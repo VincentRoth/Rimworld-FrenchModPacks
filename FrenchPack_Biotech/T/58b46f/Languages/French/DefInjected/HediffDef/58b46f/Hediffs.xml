@@ -4,34 +4,34 @@
   <!-- EN: blood rage -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <Addie_BloodRage.label>rage de sang</Addie_BloodRage.label>
+  <Addie_BloodRage.label>rage sanglante</Addie_BloodRage.label>
 
   <!-- EN: Brimstone archites have stirred their host into a blood rage due to exposure to a dark entity, leading to increased aggression and combat effectiveness. When it wears off, the host will experience withdrawal symptoms for a short time. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <Addie_BloodRage.description>Des archites de soufre ont plongé leur hôte dans une rage de sang à cause de l'exposition à une entité obscure, ce qui accroît son agressivité et son efficacité au combat. Quand elle se dissipe, l'hôte subit brièvement des symptômes de sevrage.</Addie_BloodRage.description>
+  <Addie_BloodRage.description>Des archites de soufre ont plongé leur hôte dans une rage sanglante à cause de l'exposition à une entité obscure, ce qui accroît son agressivité et son efficacité au combat. Quand elle se dissipe, l'hôte subit brièvement des symptômes de sevrage.</Addie_BloodRage.description>
 
   <!-- EN: blood rage -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <Addie_BloodRage.labelNoun>rage de sang</Addie_BloodRage.labelNoun>
+  <Addie_BloodRage.labelNoun>rage sanglante</Addie_BloodRage.labelNoun>
 
   <!-- EN: bloodrage withdrawal -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <Addie_BloodrageSickness.label>sevrage de rage de sang</Addie_BloodrageSickness.label>
+  <Addie_BloodrageSickness.label>sevrage de rage sanglante</Addie_BloodrageSickness.label>
 
   <!-- EN: After-effects of  a blood rage. Nausea, dizziness, and vomiting. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <Addie_BloodrageSickness.description>Séquelles d'une rage de sang. Nausées, étourdissements et vomissements.</Addie_BloodrageSickness.description>
+  <Addie_BloodrageSickness.description>Séquelles d'une rage sanglante. Nausées, étourdissements et vomissements.</Addie_BloodrageSickness.description>
 
   <!-- EN: After-effects of  a blood rage. Nausea, dizziness, and vomiting. -->
   <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
-  <Addie_BloodrageSickness.descriptionShort>Séquelles d'une rage de sang. Nausées, étourdissements et vomissements.</Addie_BloodrageSickness.descriptionShort>
+  <Addie_BloodrageSickness.descriptionShort>Séquelles d'une rage sanglante. Nausées, étourdissements et vomissements.</Addie_BloodrageSickness.descriptionShort>
 
   <!-- EN: bloodrage withdrawal -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <Addie_BloodrageSickness.labelNoun>sevrage de rage de sang</Addie_BloodrageSickness.labelNoun>
+  <Addie_BloodrageSickness.labelNoun>sevrage de rage sanglante</Addie_BloodrageSickness.labelNoun>
 
   <!-- EN: brimstone archites -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->

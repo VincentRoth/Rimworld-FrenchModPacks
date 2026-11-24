@@ -31,17 +31,17 @@
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
   <!-- FR du jeu de base : installer une griffe énergétique -->
-  <InstallPowerClaw.label>installer un module de griffe motorisée</InstallPowerClaw.label>
+  <InstallPowerClaw.label>installer un module de griffe énergétique</InstallPowerClaw.label>
 
   <!-- EN: Install a power claw. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
   <!-- FR du jeu de base : Installer une griffe énergétique sur un patient. -->
-  <InstallPowerClaw.description>Installe une griffe motorisée.</InstallPowerClaw.description>
+  <InstallPowerClaw.description>Installe une griffe énergétique.</InstallPowerClaw.description>
 
   <!-- EN: Installing power claw. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <!-- FR du jeu de base : Greffe une griffe énergétique. -->
-  <InstallPowerClaw.jobString>Installe la griffe motorisée.</InstallPowerClaw.jobString>
+  <InstallPowerClaw.jobString>Installe la griffe énergétique.</InstallPowerClaw.jobString>
 
   <!-- EN: install advanced processing module -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

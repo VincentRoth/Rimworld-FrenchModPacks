@@ -332,7 +332,6 @@
   <!-- EN: diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} parquet », matériau « diamond ») : à relire -->
   <KS_WoodFTFiberDiamond.label>parquet en diamant</KS_WoodFTFiberDiamond.label>
 
   <!-- EN: Fiber concrete made to imitate natural wood and laid in a stylish pattern. Prettier and somehow considered fine. -->
@@ -378,7 +377,6 @@
   <!-- EN: concrete slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <!-- Auto (libellé généré : motif « {M} slab », matériau « concrete ») : à relire -->
   <KS_StoneSlabsFTConcrete.label>dalle en béton</KS_StoneSlabsFTConcrete.label>
 
   <!-- EN: Roughly-cut stone slabs. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -388,7 +386,6 @@
   <!-- EN: concrete R slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} R slab », matériau « concrete ») : à relire -->
   <KS_StoneSlabsRoughFTConcrete.label>dalle brute en béton</KS_StoneSlabsRoughFTConcrete.label>
 
   <!-- EN: Simple flooring made with textured stone slabs. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -398,7 +395,6 @@
   <!-- EN: concrete T slab -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} T slab », matériau « concrete ») : à relire -->
   <KS_StoneSlabsTexFTConcrete.label>dalle texturée en béton</KS_StoneSlabsTexFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a random pattern. Pretty but takes some time to lay. -->
@@ -408,7 +404,6 @@
   <!-- EN: concrete random tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} random tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomFTConcrete.label>carrelage irrégulier en béton</KS_StoneRandomFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a random mixed pattern. Pretty but takes some time to lay. -->
@@ -418,7 +413,6 @@
   <!-- EN: concrete random M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random M tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomMixedFTConcrete.label>carrelage irrégulier en béton (panaché)</KS_StoneRandomMixedFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a random pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -428,7 +422,6 @@
   <!-- EN: concrete random R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomRoughFTConcrete.label>carrelage irrégulier en béton (brut)</KS_StoneRandomRoughFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a random mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -438,7 +431,6 @@
   <!-- EN: concrete random R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} random R M tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomRoughMixedFTConcrete.label>carrelage irrégulier en béton (brut, panaché)</KS_StoneRandomRoughMixedFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a random lengths pattern. Pretty but takes some time to lay. -->
@@ -448,7 +440,6 @@
   <!-- EN: concrete random lengths tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomLengthsFTConcrete.label>carrelage à longueurs variées en béton</KS_StoneRandomLengthsFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a random lengths mixed pattern. Pretty but takes some time to lay. -->
@@ -458,7 +449,6 @@
   <!-- EN: concrete random lengths M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths M tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomLengthsMixedFTConcrete.label>carrelage à longueurs variées en béton (panaché)</KS_StoneRandomLengthsMixedFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -468,7 +458,6 @@
   <!-- EN: concrete random lengths R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomLengthsRoughFTConcrete.label>carrelage à longueurs variées en béton (brut)</KS_StoneRandomLengthsRoughFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a random lengths mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -478,7 +467,6 @@
   <!-- EN: concrete random lengths R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
-  <!-- Auto (libellé généré : motif « {M} random lengths R M tile », matériau « concrete ») : à relire -->
   <KS_StoneRandomLengthsRoughMixedFTConcrete.label>carrelage à longueurs variées en béton (brut, panaché)</KS_StoneRandomLengthsRoughMixedFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a herringbone pattern. Pretty but takes some time to lay. -->
@@ -488,7 +476,6 @@
   <!-- EN: concrete herringbone tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} herringbone tile », matériau « concrete ») : à relire -->
   <KS_StoneHerringboneFTConcrete.label>carrelage à bâtons rompus en béton</KS_StoneHerringboneFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a pinwheel pattern. Pretty but takes some time to lay. -->
@@ -498,7 +485,6 @@
   <!-- EN: concrete pinwheel tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} pinwheel tile », matériau « concrete ») : à relire -->
   <KS_StonePinwheelFTConcrete.label>carrelage à moulinets en béton</KS_StonePinwheelFTConcrete.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -508,7 +494,6 @@
   <!-- EN: concrete hexagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon tile », matériau « concrete ») : à relire -->
   <KS_StoneHexagonFTConcrete.label>carrelage hexagonal en béton</KS_StoneHexagonFTConcrete.label>
 
   <!-- EN: Hexagonal-shaped stone flooring. Pretty but takes some time to lay. -->
@@ -518,7 +503,6 @@
   <!-- EN: concrete hexagon M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon M tile », matériau « concrete ») : à relire -->
   <KS_StoneHexagonMIxedFTConcrete.label>carrelage hexagonal en béton (panaché)</KS_StoneHexagonMIxedFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -528,7 +512,6 @@
   <!-- EN: concrete hexagon R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R tile », matériau « concrete ») : à relire -->
   <KS_StoneHexagonRoughFTConcrete.label>carrelage hexagonal en béton (brut)</KS_StoneHexagonRoughFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a hexagonal mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -538,7 +521,6 @@
   <!-- EN: concrete hexagon R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} hexagon R M tile », matériau « concrete ») : à relire -->
   <KS_StoneHexagonRoughMixedFTConcrete.label>carrelage hexagonal en béton (brut, panaché)</KS_StoneHexagonRoughMixedFTConcrete.label>
 
   <!-- EN: Intricately braided octagonal flooring with diamond-shaped slabs in between. Pretty but takes significantly more time to lay. -->
@@ -548,7 +530,6 @@
   <!-- EN: concrete braided octagon tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <!-- Auto (libellé généré : motif « {M} braided octagon tile », matériau « concrete ») : à relire -->
   <KS_StoneBraidedOctagonFTConcrete.label>carrelage à octogones tressés en béton</KS_StoneBraidedOctagonFTConcrete.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -558,7 +539,6 @@
   <!-- EN: concrete C braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} C braided tile », matériau « concrete ») : à relire -->
   <KS_CStoneBraidedFTConcrete.label>carrelage tressé en béton (carré)</KS_CStoneBraidedFTConcrete.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -568,7 +548,6 @@
   <!-- EN: concrete I braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} I braided tile », matériau « concrete ») : à relire -->
   <KS_IStoneBraidedFTConcrete.label>carrelage tressé en béton (croisement)</KS_IStoneBraidedFTConcrete.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -578,7 +557,6 @@
   <!-- EN: concrete H braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} H braided tile », matériau « concrete ») : à relire -->
   <KS_HStoneBraidedFTConcrete.label>carrelage tressé en béton (H)</KS_HStoneBraidedFTConcrete.label>
 
   <!-- EN: Intricately braided stone flooring that can be laid verticaly or horizontaly. Counts as a fine floor. Best suited as an accent flooring. -->
@@ -588,7 +566,6 @@
   <!-- EN: concrete V braided tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} V braided tile », matériau « concrete ») : à relire -->
   <KS_VStoneBraidedFTConcrete.label>carrelage tressé en béton (V)</KS_VStoneBraidedFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a basket weave pattern. Pretty but takes some time to lay. -->
@@ -598,7 +575,6 @@
   <!-- EN: concrete basket weave tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} basket weave tile », matériau « concrete ») : à relire -->
   <KS_StoneBasketWeaveFTConcrete.label>carrelage à vannerie en béton</KS_StoneBasketWeaveFTConcrete.label>
 
   <!-- EN: Stone paving laid in a ribbon pattern. Pretty but takes some time to lay. -->
@@ -608,7 +584,6 @@
   <!-- EN: concrete ribbon paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} ribbon paving », matériau « concrete ») : à relire -->
   <KS_StoneRibbonFTConcrete.label>pavage à ruban en béton</KS_StoneRibbonFTConcrete.label>
 
   <!-- EN: Stone flooring laid in an octasquare pattern. Pretty but takes some time to lay. -->
@@ -618,7 +593,6 @@
   <!-- EN: concrete octasquare tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} octasquare tile », matériau « concrete ») : à relire -->
   <KS_StoneOctasquareFTConcrete.label>carrelage octocarré en béton</KS_StoneOctasquareFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a windowpane pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -628,7 +602,6 @@
   <!-- EN: concrete windowpane tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} windowpane tile », matériau « concrete ») : à relire -->
   <KS_StoneWindowpaneFTConcrete.label>carrelage à croisillons en béton</KS_StoneWindowpaneFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a simple grid pattern. Pretty but takes some time to lay. -->
@@ -638,7 +611,6 @@
   <!-- EN: concrete grid tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid tile », matériau « concrete ») : à relire -->
   <KS_StoneGridSimpleFTConcrete.label>carrelage quadrillé en béton</KS_StoneGridSimpleFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a simple mixed grid pattern. Pretty but takes significantly more time to lay. -->
@@ -648,7 +620,6 @@
   <!-- EN: concrete grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid M tile », matériau « concrete ») : à relire -->
   <KS_StoneSimpleMosaicFTConcrete.label>carrelage quadrillé en béton (panaché)</KS_StoneSimpleMosaicFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a tiny simple mixed pattern. Pretty but takes significantly more time to lay. -->
@@ -658,7 +629,6 @@
   <!-- EN: concrete tiny grid M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} tiny grid M tile », matériau « concrete ») : à relire -->
   <KS_StoneTinySimpleMosaicFTConcrete.label>carrelage à petits carreaux en béton (panaché)</KS_StoneTinySimpleMosaicFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -668,7 +638,6 @@
   <!-- EN: concrete grid R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
-  <!-- Auto (libellé généré : motif « {M} grid R tile », matériau « concrete ») : à relire -->
   <KS_StoneGridRoughFTConcrete.label>carrelage quadrillé en béton (brut)</KS_StoneGridRoughFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a crosshatch pattern. Pretty but takes some time to lay. -->
@@ -678,7 +647,6 @@
   <!-- EN: concrete crosshatch tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch tile », matériau « concrete ») : à relire -->
   <KS_StoneCrosshatchFTConcrete.label>carrelage croisé en béton</KS_StoneCrosshatchFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a crosshatch mixed pattern. Pretty but takes some time to lay. -->
@@ -688,7 +656,6 @@
   <!-- EN: concrete crosshatch M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch M tile », matériau « concrete ») : à relire -->
   <KS_StoneCrosshatchMixedFTConcrete.label>carrelage croisé en béton (panaché)</KS_StoneCrosshatchMixedFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -698,7 +665,6 @@
   <!-- EN: concrete crosshatch R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R tile », matériau « concrete ») : à relire -->
   <KS_StoneCrosshatchRoughFTConcrete.label>carrelage croisé en béton (brut)</KS_StoneCrosshatchRoughFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a crosshatch mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -708,7 +674,6 @@
   <!-- EN: concrete crosshatch R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} crosshatch R M tile », matériau « concrete ») : à relire -->
   <KS_StoneCrosshatchRoughMixedFTConcrete.label>carrelage croisé en béton (brut, panaché)</KS_StoneCrosshatchRoughMixedFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a staggered pattern. Pretty but takes some time to lay. -->
@@ -718,7 +683,6 @@
   <!-- EN: concrete staggered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered tile », matériau « concrete ») : à relire -->
   <KS_StoneStaggeredFTConcrete.label>carrelage à joints décalés en béton</KS_StoneStaggeredFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a staggered mixed pattern. Pretty but takes some time to lay. -->
@@ -728,7 +692,6 @@
   <!-- EN: concrete staggered M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered M tile », matériau « concrete ») : à relire -->
   <KS_StoneStaggeredMixedFTConcrete.label>carrelage à joints décalés en béton (panaché)</KS_StoneStaggeredMixedFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -738,7 +701,6 @@
   <!-- EN: concrete staggered R tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R tile », matériau « concrete ») : à relire -->
   <KS_StoneStaggeredRoughFTConcrete.label>carrelage à joints décalés en béton (brut)</KS_StoneStaggeredRoughFTConcrete.label>
 
   <!-- EN: Roughly-cut stone tiles in a staggered mixed pattern. Not particularly beautiful, but they make good surfaces for roads, outdoor walkways, or underground dungeons. Deconstruction yields no resources. -->
@@ -748,7 +710,6 @@
   <!-- EN: concrete staggered R M tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <!-- Auto (libellé généré : motif « {M} staggered R M tile », matériau « concrete ») : à relire -->
   <KS_StoneStaggeredRoughMixedFTConcrete.label>carrelage à joints décalés en béton (brut, panaché)</KS_StoneStaggeredRoughMixedFTConcrete.label>
 
   <!-- EN: Stone flooring laid in a double diamond pattern. Pretty but takes significantly more time to lay. Fit for royalty. -->
@@ -758,7 +719,6 @@
   <!-- EN: concrete double diamond tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (libellé généré : motif « {M} double diamond tile », matériau « concrete ») : à relire -->
   <KS_StoneDoubleDiamondFTConcrete.label>carrelage à double losange en béton</KS_StoneDoubleDiamondFTConcrete.label>
 
   <!-- EN: Stone paving laid in a fishscale pattern. Pretty but takes some time to lay. -->
@@ -768,7 +728,6 @@
   <!-- EN: concrete fishscale paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <!-- Auto (libellé généré : motif « {M} fishscale paving », matériau « concrete ») : à relire -->
   <KS_StoneFishScaleFTConcrete.label>pavage à écailles en béton</KS_StoneFishScaleFTConcrete.label>
 
   <!-- EN: Stone paving laid in a rough circular pattern. Pretty but takes some time to lay. -->
@@ -778,7 +737,6 @@
   <!-- EN: concrete circular paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <!-- Auto (libellé généré : motif « {M} circular paving », matériau « concrete ») : à relire -->
   <KS_StoneCircularRoughFTConcrete.label>pavage circulaire en béton</KS_StoneCircularRoughFTConcrete.label>
 
   <!-- EN: Stone paving made out of gravel. Unremarkable in terms of looks and easy to lay. Yields no resources upon deconstruction. -->
@@ -788,7 +746,6 @@
   <!-- EN: concrete gravel paving -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <!-- Auto (libellé généré : motif « {M} gravel paving », matériau « concrete ») : à relire -->
   <KS_StoneGravelFTConcrete.label>pavage de gravier en béton</KS_StoneGravelFTConcrete.label>
 
   <!-- EN: Checkered smooth stone tiles combining two types of stone. Pretty but takes some time to lay. Nobles love it. -->
@@ -798,7 +755,6 @@
   <!-- EN: concrete checkered tile -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
-  <!-- Auto (libellé généré : motif « {M} checkered tile », matériau « concrete ») : à relire -->
   <KS_StoneChequeredFTConcrete.label>carrelage à damier en béton</KS_StoneChequeredFTConcrete.label>
 
 </LanguageData>

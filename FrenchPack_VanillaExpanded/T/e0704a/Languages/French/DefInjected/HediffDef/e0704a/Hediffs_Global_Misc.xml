@@ -4,86 +4,72 @@
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <GR_ToxicDamage.stages.initial.label>initial</GR_ToxicDamage.stages.initial.label>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
   <GR_ToxicDamage.stages.minor.label>mineur</GR_ToxicDamage.stages.minor.label>
 
   <!-- EN: moderate -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <GR_ToxicDamage.stages.moderate.label>modéré</GR_ToxicDamage.stages.moderate.label>
 
   <!-- EN: serious -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <GR_ToxicDamage.stages.serious.label>grave</GR_ToxicDamage.stages.serious.label>
 
   <!-- EN: extreme -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <GR_ToxicDamage.stages.extreme.label>extrême</GR_ToxicDamage.stages.extreme.label>
 
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <GR_HairballDamage.stages.initial.label>initial</GR_HairballDamage.stages.initial.label>
 
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->
   <GR_HairballDamage.stages.minor.label>mineur</GR_HairballDamage.stages.minor.label>
 
   <!-- EN: moderate -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <GR_HairballDamage.stages.moderate.label>modéré</GR_HairballDamage.stages.moderate.label>
 
   <!-- EN: serious -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <GR_HairballDamage.stages.serious.label>grave</GR_HairballDamage.stages.serious.label>
 
   <!-- EN: extreme -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <GR_HairballDamage.stages.extreme.label>extrême</GR_HairballDamage.stages.extreme.label>
 
   <!-- EN: critical -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <GR_Kamikaze.stages.critical.label>critique</GR_Kamikaze.stages.critical.label>
 
   <!-- EN: {0} in the {1} -->
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <GR_DistortionHediff.labelNounPretty>{0} dans {1}</GR_DistortionHediff.labelNounPretty>
 
   <!-- EN: bandaged -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
-  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <GR_DistortionHediff.comps.HediffComp_TendDuration.labelTendedWell>bandé</GR_DistortionHediff.comps.HediffComp_TendDuration.labelTendedWell>
 
   <!-- EN: {0} in the {1} -->
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, autre mod : seti.victor.animabodies) : à relire -->
   <GR_PermanentBurn.labelNounPretty>{0} dans {1}</GR_PermanentBurn.labelNounPretty>
 
 </LanguageData>

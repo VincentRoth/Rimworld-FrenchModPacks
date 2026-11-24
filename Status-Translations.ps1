@@ -53,6 +53,11 @@ function Count-Mod([string]$packageId) {
         foreach ($el in $doc.DocumentElement.ChildNodes) {
             if ($el.NodeType -ne 'Element') { continue }
             $total++
+            if ($el.Name -eq 'rep' -and $el.SelectSingleNode('trans')) {   # key that is not a valid XML name (extractor, LangXml)
+                $v = $el.SelectSingleNode('trans').InnerText.Trim()
+                if (-not (($v -eq $Placeholder) -or ($v -eq '' -and -not (Test-EmptyEnglish $el)))) { $done++ }
+                continue
+            }
             $lis = @($el.ChildNodes | Where-Object { $_.NodeType -eq 'Element' -and $_.Name -eq 'li' })
             if ($lis.Count -gt 0) { $todo = @($lis | Where-Object { $_.InnerText.Trim() -eq $Placeholder }).Count -gt 0 }
             else { $todo = ($el.InnerText.Trim() -eq $Placeholder) -or ($el.InnerText.Trim() -eq '' -and -not (Test-EmptyEnglish $el)) }

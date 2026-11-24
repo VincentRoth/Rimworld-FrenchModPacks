@@ -8,11 +8,11 @@
 
   <!-- EN: Synthesize synthetic polyester fibers using chemfuel. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Polyester.description>Synthétise des fibres de polyester synthétique à partir de carburant chimique.</DMS_Make_Polyester.description>
+  <DMS_Make_Polyester.description>Synthétise des fibres de polyester synthétique à partir de chemfuel.</DMS_Make_Polyester.description>
 
   <!-- EN: Synthesizing. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_Polyester.jobString>synthétise.</DMS_Make_Polyester.jobString>
+  <DMS_Make_Polyester.jobString>Synthétise.</DMS_Make_Polyester.jobString>
 
   <!-- EN: Make polyester x200 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -21,11 +21,11 @@
 
   <!-- EN: Synthesize synthetic polyester fibers using chemfuel. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_PolyesterMass.description>Synthétise des fibres de polyester synthétique à partir de carburant chimique.</DMS_Make_PolyesterMass.description>
+  <DMS_Make_PolyesterMass.description>Synthétise des fibres de polyester synthétique à partir de chemfuel.</DMS_Make_PolyesterMass.description>
 
   <!-- EN: Synthesizing. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_PolyesterMass.jobString>synthétise.</DMS_Make_PolyesterMass.jobString>
+  <DMS_Make_PolyesterMass.jobString>Synthétise.</DMS_Make_PolyesterMass.jobString>
 
   <!-- EN: Make plasfiber x20 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -38,7 +38,7 @@
 
   <!-- EN: Synthesizing. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_Plasfiber.jobString>synthétise.</DMS_Make_Plasfiber.jobString>
+  <DMS_Make_Plasfiber.jobString>Synthétise.</DMS_Make_Plasfiber.jobString>
 
   <!-- EN: Make plasfiber x80 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -51,7 +51,7 @@
 
   <!-- EN: Synthesising. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_PlasfiberMass.jobString>synthétise.</DMS_Make_PlasfiberMass.jobString>
+  <DMS_Make_PlasfiberMass.jobString>Synthétise.</DMS_Make_PlasfiberMass.jobString>
 
   <!-- EN: Make tungsteel X20 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -60,11 +60,11 @@
 
   <!-- EN: Sinter a small amount of tungsteel. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_Tungsteel.description>Frittage d'une petite quantité de tungsteel.</DMS_Make_Tungsteel.description>
+  <DMS_Make_Tungsteel.description>Fritte une petite quantité de tungsteel.</DMS_Make_Tungsteel.description>
 
   <!-- EN: Sintering. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_Tungsteel.jobString>réalise un frittage.</DMS_Make_Tungsteel.jobString>
+  <DMS_Make_Tungsteel.jobString>Réalise un frittage.</DMS_Make_Tungsteel.jobString>
 
   <!-- EN: Make tungsteel x 80 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -73,11 +73,11 @@
 
   <!-- EN: Sinter a large amount of tungsteel. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMS_Make_TungsteelMass.description>Frittage d'une grande quantité de tungsteel.</DMS_Make_TungsteelMass.description>
+  <DMS_Make_TungsteelMass.description>Fritte une grande quantité de tungsteel.</DMS_Make_TungsteelMass.description>
 
   <!-- EN: sintering. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_TungsteelMass.jobString>réalise un frittage.</DMS_Make_TungsteelMass.jobString>
+  <DMS_Make_TungsteelMass.jobString>Réalise un frittage.</DMS_Make_TungsteelMass.jobString>
 
   <!-- EN: Make ceramics x20 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -90,7 +90,7 @@
 
   <!-- EN: Making. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_Ceramics.jobString>fabrique.</DMS_Make_Ceramics.jobString>
+  <DMS_Make_Ceramics.jobString>Fabrique.</DMS_Make_Ceramics.jobString>
 
   <!-- EN: Make ceramics x80 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -103,7 +103,7 @@
 
   <!-- EN: Making. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_CeramicsMass.jobString>fabrique.</DMS_Make_CeramicsMass.jobString>
+  <DMS_Make_CeramicsMass.jobString>Fabrique.</DMS_Make_CeramicsMass.jobString>
 
   <!-- EN: Make stamponent -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -116,7 +116,7 @@
 
   <!-- EN: Stamping compoments. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_ComponentStamped.jobString>emboutit des composants.</DMS_Make_ComponentStamped.jobString>
+  <DMS_Make_ComponentStamped.jobString>Emboutit des composants.</DMS_Make_ComponentStamped.jobString>
 
   <!-- EN: Make stamponent x4 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -129,7 +129,7 @@
 
   <!-- EN: stamping compoments. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_ComponentStampedMass.jobString>emboutit des composants.</DMS_Make_ComponentStampedMass.jobString>
+  <DMS_Make_ComponentStampedMass.jobString>Emboutit des composants.</DMS_Make_ComponentStampedMass.jobString>
 
   <!-- EN: Make Component x4 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -142,7 +142,7 @@
 
   <!-- EN: Making component. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_ComponentIndustrial.jobString>fabrique un composant.</DMS_Make_ComponentIndustrial.jobString>
+  <DMS_Make_ComponentIndustrial.jobString>Fabrique un composant.</DMS_Make_ComponentIndustrial.jobString>
 
   <!-- EN: Convert stamponent -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -155,7 +155,7 @@
 
   <!-- EN: Making component. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Convert_ComponentIndustrial.jobString>fabrique un composant.</DMS_Convert_ComponentIndustrial.jobString>
+  <DMS_Convert_ComponentIndustrial.jobString>Fabrique un composant.</DMS_Convert_ComponentIndustrial.jobString>
 
   <!-- EN: Grow artifuscle x25 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -168,7 +168,7 @@
 
   <!-- EN: Growing artifuscle. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_Artifuscle.jobString>cultive de l'artimuscle.</DMS_Make_Artifuscle.jobString>
+  <DMS_Make_Artifuscle.jobString>Cultive de l'artimuscle.</DMS_Make_Artifuscle.jobString>
 
   <!-- EN: Grow artifuscle x100 -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -181,7 +181,7 @@
 
   <!-- EN: Growing artifuscle. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_ArtifuscleMass.jobString>cultive de l'artimuscle.</DMS_Make_ArtifuscleMass.jobString>
+  <DMS_Make_ArtifuscleMass.jobString>Cultive de l'artimuscle.</DMS_Make_ArtifuscleMass.jobString>
 
   <!-- EN: Synthesize wetware computer -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -194,6 +194,6 @@
 
   <!-- EN: Synthesizing wetware computer. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <DMS_Make_WetWare.jobString>synthétise un ordinateur wetware.</DMS_Make_WetWare.jobString>
+  <DMS_Make_WetWare.jobString>Synthétise un ordinateur wetware.</DMS_Make_WetWare.jobString>
 
 </LanguageData>

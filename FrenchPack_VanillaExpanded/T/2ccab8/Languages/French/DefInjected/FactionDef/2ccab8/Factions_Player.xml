@@ -4,23 +4,19 @@
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Conserver tels quels : {0} {1} {2} -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEI2_PlayerOutpost.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEI2_PlayerOutpost.messageDefendersAttacking>
 
   <!-- EN: mercenary -->
   <!-- Contexte: FactionDef : membre (singulier) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (mémoire de traduction, autre mod : erin.auraeyl) : à relire -->
   <VFEI2_PlayerOutpost.pawnSingular>mercenaire</VFEI2_PlayerOutpost.pawnSingular>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEI2_PlayerOutpost.leaderTitle>chef</VFEI2_PlayerOutpost.leaderTitle>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
-  <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFEI2_PlayerOutpost.leaderTitleFemale>chef</VFEI2_PlayerOutpost.leaderTitleFemale>
 
 </LanguageData>

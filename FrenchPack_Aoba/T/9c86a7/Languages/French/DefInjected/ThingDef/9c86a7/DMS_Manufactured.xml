@@ -13,7 +13,6 @@
   <!-- EN: Polyester -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <Polyester.stuffProps.stuffAdjective>Polyester</Polyester.stuffProps.stuffAdjective>
 
   <!-- EN: Plastic fiber -->
@@ -28,7 +27,6 @@
   <!-- EN: Plastic fiber -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <Plasfiber.stuffProps.stuffAdjective>Fibre plastique</Plasfiber.stuffProps.stuffAdjective>
 
   <!-- EN: Tungsteel -->
@@ -43,7 +41,6 @@
   <!-- EN: Tungsteel -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <Tungsteel.stuffProps.stuffAdjective>Tungsteel</Tungsteel.stuffProps.stuffAdjective>
 
   <!-- EN: Ceramics -->
@@ -58,7 +55,6 @@
   <!-- EN: Ceramics -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court | Texte absent du XML : forme absente du XML (repris de ^label) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Ceramics.stuffProps.stuffAdjective>Céramique</DMS_Ceramics.stuffProps.stuffAdjective>
 
   <!-- EN: Artificial muscle studied: {RESEARCH} unlocked -->
@@ -190,7 +186,7 @@
   <!-- EN: Cluster Control Chipsets -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <ComponentControlChip.label>chipset de contrôle de grappe</ComponentControlChip.label>
+  <ComponentControlChip.label>puces de contrôle de grappe</ComponentControlChip.label>
 
   <!-- EN: A chipset for remote machine controllers and the core of industrial machines. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -199,7 +195,7 @@
   <!-- EN: Fire control system studied: {RESEARCH} unlocked -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {RESEARCH} -->
-  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Système de contrôle de tir étudié : {RESEARCH} débloqué</ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Système de conduite de tir étudié : {RESEARCH} débloqué</ComponentFireControl.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
 
   <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -212,11 +208,11 @@
 
   <!-- EN: Analyze the Fire Control System -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser le système de contrôle de tir</ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser le système de conduite de tir</ComponentFireControl.comps.CompAnalyzableUnlockResearch.activateDescString>
 
   <!-- EN: Analyze the Fire Control System -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.jobString>Analyser le système de contrôle de tir</ComponentFireControl.comps.CompAnalyzableUnlockResearch.jobString>
+  <ComponentFireControl.comps.CompAnalyzableUnlockResearch.jobString>Analyser le système de conduite de tir</ComponentFireControl.comps.CompAnalyzableUnlockResearch.jobString>
 
   <!-- EN: Choose who should analyze this. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -229,7 +225,7 @@
   <!-- EN: Fire Control System -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <ComponentFireControl.label>système de contrôle de tir</ComponentFireControl.label>
+  <ComponentFireControl.label>système de conduite de tir</ComponentFireControl.label>
 
   <!-- EN: A chipsets designed for weapon control assistance and trajectory tracking. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -250,36 +246,32 @@
 
   <!-- EN: Analyze the cluster control chipsets -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser les puces de contrôle de groupe</ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser les puces de contrôle de grappe</ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateDescString>
 
   <!-- EN: Analyze... -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateLabelString>Analyser...</ComponentControlChip.comps.CompAnalyzableUnlockResearch.activateLabelString>
 
   <!-- EN: By studying the {PARENT_label}, {STUDIER_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Conserver tels quels : {PARENT_label} {STUDIER_labelShort} {RESEARCH} -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant {PARENT_label}, {STUDIER_labelShort} a acquis les connaissances nécessaires pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent maintenant utiliser des établis de recherche pour commencer à rechercher comment utiliser réellement la technologie.</ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetter>
 
   <!-- EN: Cluster control chipsets studied: {RESEARCH} unlocked -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Conserver tels quels : {RESEARCH} -->
-  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Puces de contrôle de groupe étudiées : {RESEARCH} débloqué</ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>Puces de contrôle de grappe étudiées : {RESEARCH} débloqué</ComponentControlChip.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
 
   <!-- EN: Choose who should analyze this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <ComponentControlChip.comps.CompAnalyzableUnlockResearch.guiLabelString>Choisir qui doit analyser ceci</ComponentControlChip.comps.CompAnalyzableUnlockResearch.guiLabelString>
 
   <!-- EN: Can be analyzed by a colonist. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <ComponentControlChip.comps.CompAnalyzableUnlockResearch.inspectString>Peut être analysé par un colon.</ComponentControlChip.comps.CompAnalyzableUnlockResearch.inspectString>
 
   <!-- EN: Analyze the cluster control chipsets -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.jobString>Analyser les puces de contrôle de groupe</ComponentControlChip.comps.CompAnalyzableUnlockResearch.jobString>
+  <ComponentControlChip.comps.CompAnalyzableUnlockResearch.jobString>Analyser les puces de contrôle de grappe</ComponentControlChip.comps.CompAnalyzableUnlockResearch.jobString>
 
 </LanguageData>

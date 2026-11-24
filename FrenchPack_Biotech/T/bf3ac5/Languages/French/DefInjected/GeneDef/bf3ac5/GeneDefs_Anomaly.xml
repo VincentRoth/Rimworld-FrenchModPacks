@@ -4,19 +4,19 @@
   <!-- EN: void touched -->
   <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <RS_VoidTouched.label>touché par le vide</RS_VoidTouched.label>
+  <RS_VoidTouched.label>touché par le néant</RS_VoidTouched.label>
 
   <!-- EN: void-touched -->
   <!-- Contexte: GeneDef : adjectif court du gène -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <RS_VoidTouched.labelShortAdj>touché par le vide</RS_VoidTouched.labelShortAdj>
+  <RS_VoidTouched.labelShortAdj>touché par le néant</RS_VoidTouched.labelShortAdj>
 
   <!-- EN: Carriers of this gene have seen the depths of the void and drunk from its essence. It lives inside them still, guiding their actions and twisting their flesh. It has turned their hair brittle and white. They no longer need sleep or comfort. The void provides for them. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
-  <RS_VoidTouched.description>Les porteurs de ce gène ont vu les profondeurs du vide et bu à son essence. Elle vit encore en eux, guidant leurs actes et tordant leur chair. Elle a rendu leurs cheveux cassants et blancs. Ils n'ont plus besoin de sommeil ni de confort. Le vide pourvoit à leurs besoins.</RS_VoidTouched.description>
+  <RS_VoidTouched.description>Les porteurs de ce gène ont vu les profondeurs du néant et bu à son essence. Elle vit encore en eux, guidant leurs actes et tordant leur chair. Elle a rendu leurs cheveux cassants et blancs. Ils n'ont plus besoin de sommeil ni de confort. Le néant pourvoit à leurs besoins.</RS_VoidTouched.description>
 
   <!-- EN: Gives the void touched hediff! -->
-  <RS_VoidTouched.customEffectDescriptions.0>Donne l'hediff « touché par le vide » !</RS_VoidTouched.customEffectDescriptions.0>
+  <RS_VoidTouched.customEffectDescriptions.0>Donne l'hediff « touché par le néant » !</RS_VoidTouched.customEffectDescriptions.0>
 
   <!-- EN: embracer -->
   <RS_VoidTouched.symbolPack.wholeNameSymbols.0.symbol>étreigneur</RS_VoidTouched.symbolPack.wholeNameSymbols.0.symbol>
@@ -25,7 +25,7 @@
   <RS_VoidTouched.symbolPack.wholeNameSymbols.1.symbol>buveur</RS_VoidTouched.symbolPack.wholeNameSymbols.1.symbol>
 
   <!-- EN: void -->
-  <RS_VoidTouched.symbolPack.prefixSymbols.0.symbol>vide</RS_VoidTouched.symbolPack.prefixSymbols.0.symbol>
+  <RS_VoidTouched.symbolPack.prefixSymbols.0.symbol>néant</RS_VoidTouched.symbolPack.prefixSymbols.0.symbol>
 
   <!-- EN: touch -->
   <RS_VoidTouched.symbolPack.prefixSymbols.1.symbol>touché</RS_VoidTouched.symbolPack.prefixSymbols.1.symbol>
@@ -40,7 +40,7 @@
   <RS_VoidTouched.symbolPack.suffixSymbols.0.symbol>sombre</RS_VoidTouched.symbolPack.suffixSymbols.0.symbol>
 
   <!-- EN: void -->
-  <RS_VoidTouched.symbolPack.suffixSymbols.1.symbol>vide</RS_VoidTouched.symbolPack.suffixSymbols.1.symbol>
+  <RS_VoidTouched.symbolPack.suffixSymbols.1.symbol>néant</RS_VoidTouched.symbolPack.suffixSymbols.1.symbol>
 
   <!-- EN: corrupt -->
   <RS_VoidTouched.symbolPack.suffixSymbols.2.symbol>corrupteur</RS_VoidTouched.symbolPack.suffixSymbols.2.symbol>
@@ -82,7 +82,7 @@
 
   <!-- EN: Carriers can reconfigure steel at the atomic level, turning it into a random valuable material. Can target a stack of steel or a steel slag chunk. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
-  <RS_TransmuteSteel.description>Les porteurs peuvent reconfigurer l'acier à l'échelle atomique et le transformer en un matériau précieux aléatoire. Peut cibler une pile d'acier ou un bloc de scories d'acier.</RS_TransmuteSteel.description>
+  <RS_TransmuteSteel.description>Les porteurs peuvent reconfigurer l'acier à l'échelle atomique et le transformer en un matériau précieux aléatoire. Peut cibler une pile d'acier ou un débris d'acier.</RS_TransmuteSteel.description>
 
   <!-- EN: transmuter -->
   <RS_TransmuteSteel.symbolPack.wholeNameSymbols.0.symbol>transmutateur</RS_TransmuteSteel.symbolPack.wholeNameSymbols.0.symbol>
@@ -109,7 +109,7 @@
 
   <!-- EN: Carriers can release a cloud of dust-like substance that will settle on nearby corpses and raise them as shamblers. The shamblers will only attack your enemies. Deadlife dust is made of nano-scale archites that penetrate and reanimate dead tissue at the cellular level. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
-  <RS_DeadlifeDust.description>Les porteurs peuvent libérer un nuage de substance pulvérulente qui se dépose sur les cadavres proches et les relève en hagards. Les hagards n'attaqueront que vos ennemis. La poussière de résurrection est faite d'archites à l'échelle nanométrique qui pénètrent et raniment les tissus morts au niveau cellulaire.</RS_DeadlifeDust.description>
+  <RS_DeadlifeDust.description>Les porteurs peuvent libérer un nuage de substance pulvérulente qui se dépose sur les cadavres proches et les relève en zombies. Les zombies n'attaqueront que vos ennemis. La poussière de résurrection est faite d'archites à l'échelle nanométrique qui pénètrent et raniment les tissus morts au niveau cellulaire.</RS_DeadlifeDust.description>
 
   <!-- EN: raiser -->
   <RS_DeadlifeDust.symbolPack.wholeNameSymbols.0.symbol>ressusciteur</RS_DeadlifeDust.symbolPack.wholeNameSymbols.0.symbol>
@@ -124,7 +124,7 @@
   <RS_DeadlifeDust.symbolPack.prefixSymbols.2.symbol>vie</RS_DeadlifeDust.symbolPack.prefixSymbols.2.symbol>
 
   <!-- EN: shamblers -->
-  <RS_DeadlifeDust.symbolPack.prefixSymbols.3.symbol>hagards</RS_DeadlifeDust.symbolPack.prefixSymbols.3.symbol>
+  <RS_DeadlifeDust.symbolPack.prefixSymbols.3.symbol>zombies</RS_DeadlifeDust.symbolPack.prefixSymbols.3.symbol>
 
   <!-- EN: raiser -->
   <RS_DeadlifeDust.symbolPack.suffixSymbols.0.symbol>ressusciteur</RS_DeadlifeDust.symbolPack.suffixSymbols.0.symbol>
@@ -136,7 +136,7 @@
 
   <!-- EN: Carriers can induce a dark archotech to reconfigure a corpse into a horrendous fleshbeast. The fleshbeast will be hostile to all humans, including the one who created it. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
-  <RS_ShapeFlesh.description>Les porteurs peuvent amener un sombre archotech à reconfigurer un cadavre en une horrible bête de chair. La bête de chair sera hostile à tous les humains, y compris celui qui l'a créée.</RS_ShapeFlesh.description>
+  <RS_ShapeFlesh.description>Les porteurs peuvent amener un sombre archotech à reconfigurer un cadavre en une horrible abomination de chair. L'abomination de chair sera hostile à tous les humains, y compris celui qui l'a créée.</RS_ShapeFlesh.description>
 
   <!-- EN: shaper -->
   <RS_ShapeFlesh.symbolPack.wholeNameSymbols.0.symbol>façonneur</RS_ShapeFlesh.symbolPack.wholeNameSymbols.0.symbol>
@@ -163,7 +163,7 @@
 
   <!-- EN: Carriers can use dark psychic power to induce chaotic reconfiguration of flesh. This kills a flesh creature in seconds and converts its body into a pile of twisted flesh. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
-  <RS_PsychicSlaughter.description>Les porteurs peuvent employer un sombre pouvoir psychique pour provoquer une reconfiguration chaotique de la chair. Cela tue une créature de chair en quelques secondes et convertit son corps en un tas de chair tordue.</RS_PsychicSlaughter.description>
+  <RS_PsychicSlaughter.description>Les porteurs peuvent employer un sombre pouvoir psychique pour provoquer une reconfiguration chaotique de la chair. Cela tue une créature de chair en quelques secondes et convertit son corps en un tas de chair difforme.</RS_PsychicSlaughter.description>
 
   <!-- EN: butcher -->
   <RS_PsychicSlaughter.symbolPack.wholeNameSymbols.0.symbol>boucher</RS_PsychicSlaughter.symbolPack.wholeNameSymbols.0.symbol>

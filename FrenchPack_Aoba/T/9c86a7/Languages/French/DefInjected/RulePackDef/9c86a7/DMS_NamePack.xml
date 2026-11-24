@@ -276,6 +276,14 @@
   </DMS_AutomaticArmy.rulePack.rulesStrings>
 
   <!-- EN: 
+    <li>namefile->Names/Mech_Unisex</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <DMS_AutomaticArmy.rulePack.rulesFiles>
+    <li>namefile-&gt;Names/Mech_Unisex</li>
+  </DMS_AutomaticArmy.rulePack.rulesFiles>
+
+  <!-- EN: 
     <li>r_name->[MechType] [BrigadeNum0]-[BrigadeNum1] "[Callsign][Code]"</li>
     <li>MechType->Standard</li>
     <li>MechType->Army</li>

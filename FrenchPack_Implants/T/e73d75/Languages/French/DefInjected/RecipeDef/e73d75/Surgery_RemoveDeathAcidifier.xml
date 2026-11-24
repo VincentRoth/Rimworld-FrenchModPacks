@@ -4,14 +4,14 @@
   <!-- EN: remove death acidifier -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <RemoveDeathAcidifier.label>retirer un acidificateur de mort</RemoveDeathAcidifier.label>
+  <RemoveDeathAcidifier.label>retirer un dispositif dissolvant post-mortem</RemoveDeathAcidifier.label>
 
   <!-- EN: Remove the death acidifier. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <RemoveDeathAcidifier.description>Retire l'acidificateur de mort.</RemoveDeathAcidifier.description>
+  <RemoveDeathAcidifier.description>Retire le dispositif dissolvant post-mortem.</RemoveDeathAcidifier.description>
 
   <!-- EN: Removing death acidifier. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <RemoveDeathAcidifier.jobString>Retire l'acidificateur de mort.</RemoveDeathAcidifier.jobString>
+  <RemoveDeathAcidifier.jobString>Retire le dispositif dissolvant post-mortem.</RemoveDeathAcidifier.jobString>
 
 </LanguageData>

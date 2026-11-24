@@ -38,7 +38,7 @@
   <!-- EN: rocketswarm walker -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <Cinder_Mech_WalkerRocket.label>marcheur à essaim de roquettes</Cinder_Mech_WalkerRocket.label>
+  <Cinder_Mech_WalkerRocket.label>marcheur lance-roquettes</Cinder_Mech_WalkerRocket.label>
 
   <!-- EN: A large walking turret with thick armor and cluster rocket launchers, which can be used as a small rocket launcher. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -72,7 +72,7 @@
   <!-- EN: Uranium slug walker -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <Cinder_Mech_WalkerSniper.label>marcheur à balles d'uranium</Cinder_Mech_WalkerSniper.label>
+  <Cinder_Mech_WalkerSniper.label>marcheur de précision</Cinder_Mech_WalkerSniper.label>
 
   <!-- EN: A large walking turret with thick armor and armor piercing uranium shells, which can be used as a small anti armor vehicle。 -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

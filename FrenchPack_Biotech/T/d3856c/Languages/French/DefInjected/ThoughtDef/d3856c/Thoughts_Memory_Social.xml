@@ -89,7 +89,7 @@
 
   <!-- EN: It makes me so happy to have them all! -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
-  <RS_ThrallAmount.stages.A_lot_of_thralls.description>Ça me rend si heureux de tous les avoir !</RS_ThrallAmount.stages.A_lot_of_thralls.description>
+  <RS_ThrallAmount.stages.A_lot_of_thralls.description>Ça me rend si heureu{PAWN_gender ? x : se} de tous les avoir !</RS_ThrallAmount.stages.A_lot_of_thralls.description>
 
   <!-- EN: thrall stolen -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->

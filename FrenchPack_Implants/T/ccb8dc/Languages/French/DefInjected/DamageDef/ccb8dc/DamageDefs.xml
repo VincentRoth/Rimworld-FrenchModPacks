@@ -8,6 +8,6 @@
   <!-- EN: {0} has been frozen solid. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <CB_FrostbreathBlast.deathMessage>{0} a été gelé sur place.</CB_FrostbreathBlast.deathMessage>
+  <CB_FrostbreathBlast.deathMessage>{0} a été gel{PAWN_gender ? é : ée : é(e)} sur place.</CB_FrostbreathBlast.deathMessage>
 
 </LanguageData>

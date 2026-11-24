@@ -13,7 +13,7 @@
 
   <!-- EN: A bioferrite power claw has been surgically implanted on this ghoul. It's jagged bioferrite digits are coated in a paralytic biotoxin. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <NerveShredderClaw.description>Une griffe motorisée en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'une biotoxine paralysante.</NerveShredderClaw.description>
+  <NerveShredderClaw.description>Une griffe énergétique en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'une biotoxine paralysante.</NerveShredderClaw.description>
 
   <!-- EN: nerve shredder claw -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
@@ -31,7 +31,7 @@
 
   <!-- EN: A bioferrite power claw has been surgically implanted on this ghoul. It's jagged bioferrite digits are coated in a deadlife venom. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DeadlifeVenomClaw.description>Une griffe motorisée en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de résurrection.</DeadlifeVenomClaw.description>
+  <DeadlifeVenomClaw.description>Une griffe énergétique en bioferrite a été implantée chirurgicalement sur cette goule. Ses doigts dentelés de bioferrite sont enduits d'un venin de résurrection.</DeadlifeVenomClaw.description>
 
   <!-- EN: deadlife venom claw -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
@@ -44,12 +44,11 @@
 
   <!-- EN: This creature has corrupt archites in their bloodstream. While this doesn't inherently harm them, they will immediately begin to raise as a shambler upon death. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DeadlifeVenom.description>Cette créature a des archites corrompues dans le sang. Cela ne lui nuit pas en soi, mais elle se relèvera aussitôt en zombie à sa mort.</DeadlifeVenom.description>
+  <DeadlifeVenom.description>Cette créature a des archites corrompus dans le sang. Cela ne lui nuit pas en soi, mais elle se relèvera aussitôt en zombie à sa mort.</DeadlifeVenom.description>
 
   <!-- EN: deadlife venom -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DeadlifeVenom.labelNoun>venin de résurrection</DeadlifeVenom.labelNoun>
 
   <!-- EN: metabolic engine -->
@@ -64,7 +63,6 @@
   <!-- EN: metabolic engine -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <GhoulMetabolicEngine.labelNoun>moteur métabolique</GhoulMetabolicEngine.labelNoun>
 
   <!-- EN: stalker skull -->
@@ -79,7 +77,6 @@
   <!-- EN: stalker skull -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <StalkerSkull.labelNoun>crâne de rôdeur</StalkerSkull.labelNoun>
 
   <!-- EN: ghoul bioferrite extractor -->
@@ -89,12 +86,11 @@
 
   <!-- EN: A miniatureised bioferrite harvestor has been surgically installed on this ghoul. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <GhoulBioferriteExtractor.description>Un collecteur de bioferrite miniaturisé a été installé chirurgicalement sur cette goule.</GhoulBioferriteExtractor.description>
+  <GhoulBioferriteExtractor.description>Un extracteur de bioferrite miniaturisé a été installé chirurgicalement sur cette goule.</GhoulBioferriteExtractor.description>
 
   <!-- EN: ghoul bioferrite extractor -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <GhoulBioferriteExtractor.labelNoun>extracteur de bioferrite de goule</GhoulBioferriteExtractor.labelNoun>
 
   <!-- EN: ghoul power plating -->
@@ -109,7 +105,6 @@
   <!-- EN: ghoul power plating -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <GhoulPowerPlating.labelNoun>blindage motorisé de goule</GhoulPowerPlating.labelNoun>
 
   <!-- EN: ghoul power plating -->
@@ -124,7 +119,6 @@
   <!-- EN: ghoul power plating -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <GhoulPowerPlatingFemale.labelNoun>blindage motorisé de goule</GhoulPowerPlatingFemale.labelNoun>
 
   <!-- EN: ghoul power plating -->
@@ -139,7 +133,6 @@
   <!-- EN: ghoul power plating -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <GhoulPowerPlatingThin.labelNoun>blindage motorisé de goule</GhoulPowerPlatingThin.labelNoun>
 
   <!-- EN: ghoul power plating -->
@@ -154,7 +147,6 @@
   <!-- EN: ghoul power plating -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <GhoulPowerPlatingHulk.labelNoun>blindage motorisé de goule</GhoulPowerPlatingHulk.labelNoun>
 
   <!-- EN: ghoul power plating -->
@@ -169,7 +161,6 @@
   <!-- EN: ghoul power plating -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <GhoulPowerPlatingFat.labelNoun>blindage motorisé de goule</GhoulPowerPlatingFat.labelNoun>
 
 </LanguageData>

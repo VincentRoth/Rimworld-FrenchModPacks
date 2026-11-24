@@ -40,12 +40,12 @@
 
   <!-- EN: "How 'bout the power to kill a yak from 200 yards away... with mind bullets! That's telekinesis, Kyle.". No refunds. Psycast Neuroformers not included.. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <GET_Psychic.description>« Que dirais-tu du pouvoir de tuer un yak à 200 mètres... avec des balles mentales ! C'est de la télékinésie, Kyle. ». Aucun remboursement. Neuroformeurs de psycast non inclus.</GET_Psychic.description>
+  <GET_Psychic.description>« Que dirais-tu du pouvoir de tuer un yak à 200 mètres... avec des balles mentales ! C'est de la télékinésie, Kyle. ». Aucun remboursement. Neuro-formateurs de pouvoirs psychiques non inclus.</GET_Psychic.description>
 
   <!-- EN: Gene Node - Psycaster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
-  <GET_Psychic.label>nœud génétique - psycaster</GET_Psychic.label>
+  <GET_Psychic.label>nœud génétique - psycho-sensible</GET_Psychic.label>
 
   <!-- EN: Unleach the void." -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

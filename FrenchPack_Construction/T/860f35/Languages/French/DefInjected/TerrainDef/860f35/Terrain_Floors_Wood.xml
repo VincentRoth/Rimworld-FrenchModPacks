@@ -332,7 +332,6 @@
   <!-- EN: diamond parquet -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (libellé généré : motif « {M} parquet », matériau « diamond ») : à relire -->
   <KS_WoodDiamond.label>parquet en diamant</KS_WoodDiamond.label>
 
   <!-- EN: Parquet floor laid in a stylish pattern, for expressing economic status. -->
@@ -374,7 +373,6 @@
   <!-- EN: burned wood floor -->
   <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : rebuild.cotr.doorsandcorners) : à relire -->
   <KS_BurnedWoodFloor.label>plancher en bois calciné</KS_BurnedWoodFloor.label>
 
   <!-- EN: Burned-out wood flooring. -->

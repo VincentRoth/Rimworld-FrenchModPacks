@@ -148,7 +148,7 @@
   <!-- EN: charge lance turret mount -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <Addie_Module_ChargeLanceTurret.label>support de tourelle lance à charge</Addie_Module_ChargeLanceTurret.label>
+  <Addie_Module_ChargeLanceTurret.label>support de tourelle lance-charges</Addie_Module_ChargeLanceTurret.label>
 
   <!-- EN: A shoulder-mounted minigun turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -170,11 +170,11 @@
   <!-- EN: charge lance turret mount -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
-  <Addie_Apparel_ChargeLanceTurret.label>support de tourelle lance à charge</Addie_Apparel_ChargeLanceTurret.label>
+  <Addie_Apparel_ChargeLanceTurret.label>support de tourelle lance-charges</Addie_Apparel_ChargeLanceTurret.label>
 
   <!-- EN: A shoulder-mounted charge lance turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Addie_Apparel_ChargeLanceTurret.description>Une tourelle lance à charge montée sur l'épaule.</Addie_Apparel_ChargeLanceTurret.description>
+  <Addie_Apparel_ChargeLanceTurret.description>Une tourelle lance-charges montée sur l'épaule.</Addie_Apparel_ChargeLanceTurret.description>
 
   <!-- EN: Gun -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -197,11 +197,11 @@
 
   <!-- EN: scorcher turret -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.visualLabel>tourelle brûleuse</Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.visualLabel>
+  <Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.visualLabel>tourelle fournaise</Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.visualLabel>
 
   <!-- EN: A shoulder mounted scorcher turret. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.description>Une tourelle brûleuse montée sur l'épaule.</Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.description>
+  <Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.description>Une tourelle fournaise montée sur l'épaule.</Addie_Apparel_ScorcherTurret.comps.Comp_VerbGiver.verbProps.0.description>
 
   <!-- EN: scorcher turret mount -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

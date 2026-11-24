@@ -53,20 +53,20 @@
   <!-- EN: heal bad back -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <SurgeryRemoveBadBack.label>soigner le mal de dos</SurgeryRemoveBadBack.label>
+  <SurgeryRemoveBadBack.label>soigner le lumbago</SurgeryRemoveBadBack.label>
 
   <!-- EN: Install a neuromuscular framework to repair a bad back. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <SurgeryRemoveBadBack.description>Installe une structure neuromusculaire pour réparer un mal de dos.</SurgeryRemoveBadBack.description>
+  <SurgeryRemoveBadBack.description>Installe une structure neuromusculaire pour réparer un lumbago.</SurgeryRemoveBadBack.description>
 
   <!-- EN: Healing bad back. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <SurgeryRemoveBadBack.jobString>Soigne le mal de dos.</SurgeryRemoveBadBack.jobString>
+  <SurgeryRemoveBadBack.jobString>Soigne le lumbago.</SurgeryRemoveBadBack.jobString>
 
   <!-- EN: {0} has successfully healed {1}'s bad back. -->
   <!-- Contexte: Message affiché à l'écran après l'opération -->
   <!-- Conserver tels quels : {0} {1} -->
-  <SurgeryRemoveBadBack.successfullyRemovedHediffMessage>{0} a soigné avec succès le mal de dos de {1}.</SurgeryRemoveBadBack.successfullyRemovedHediffMessage>
+  <SurgeryRemoveBadBack.successfullyRemovedHediffMessage>{0} a soigné avec succès le lumbago de {1}.</SurgeryRemoveBadBack.successfullyRemovedHediffMessage>
 
   <!-- EN: heal chemical damage -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

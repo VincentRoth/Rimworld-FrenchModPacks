@@ -4,109 +4,91 @@
   <!-- EN: hunter -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Hunter.label>chasseur</VFEM2_Hunter.label>
 
   <!-- EN: hunter -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Hunter.labelPlural>chasseurs</VFEM2_Hunter.labelPlural>
 
   <!-- EN: hunter -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Hunter.labelMale>chasseur</VFEM2_Hunter.labelMale>
 
   <!-- EN: hunter -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Hunter.labelMalePlural>chasseurs</VFEM2_Hunter.labelMalePlural>
 
   <!-- EN: hunter -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Hunter.labelFemale>chasseuse</VFEM2_Hunter.labelFemale>
 
   <!-- EN: hunter -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Hunter.labelFemalePlural>chasseuses</VFEM2_Hunter.labelFemalePlural>
 
   <!-- EN: trader -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Trader.label>marchand</VFEM2_Trader.label>
 
   <!-- EN: trader -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Trader.labelPlural>marchands</VFEM2_Trader.labelPlural>
 
   <!-- EN: trader -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Trader.labelMale>marchand</VFEM2_Trader.labelMale>
 
   <!-- EN: trader -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Trader.labelMalePlural>marchands</VFEM2_Trader.labelMalePlural>
 
   <!-- EN: trader -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Trader.labelFemale>marchande</VFEM2_Trader.labelFemale>
 
   <!-- EN: trader -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->
   <VFEM2_Trader.labelFemalePlural>marchandes</VFEM2_Trader.labelFemalePlural>
 
   <!-- EN: greatsword -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEM2_Greatsword.label>espadon</VFEM2_Greatsword.label>
 
   <!-- EN: greatsword -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEM2_Greatsword.labelPlural>espadons</VFEM2_Greatsword.labelPlural>
 
   <!-- EN: greatsword -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEM2_Greatsword.labelMale>espadon</VFEM2_Greatsword.labelMale>
 
   <!-- EN: greatsword -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEM2_Greatsword.labelMalePlural>espadons</VFEM2_Greatsword.labelMalePlural>
 
   <!-- EN: greatsword -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEM2_Greatsword.labelFemale>espadon</VFEM2_Greatsword.labelFemale>
 
   <!-- EN: greatsword -->
   <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEM2_Greatsword.labelFemalePlural>espadons</VFEM2_Greatsword.labelFemalePlural>
 
 </LanguageData>

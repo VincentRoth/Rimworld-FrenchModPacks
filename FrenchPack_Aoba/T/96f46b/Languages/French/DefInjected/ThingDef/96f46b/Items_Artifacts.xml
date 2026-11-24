@@ -32,12 +32,12 @@
   <!-- EN: twisted meat studied: {RESEARCH} unlocked -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {RESEARCH} -->
-  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetterLabel>chair tordue étudiée : {RESEARCH} débloqué</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
+  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetterLabel>viande difforme étudiée : {RESEARCH} débloqué</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetterLabel>
 
   <!-- EN: By studying the twisted meat, {PAWN_labelShort} has acquired the insight needed for the research project(s) {RESEARCH}.\n\nYour researchers can now use research benches to begin researching how to actually use the technology. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {PAWN_labelShort} {RESEARCH} -->
-  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant la chair tordue, {PAWN_labelShort} a acquis la compréhension nécessaire pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent désormais utiliser les établis de recherche pour commencer à étudier comment utiliser concrètement cette technologie.</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetter>
+  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetter>En étudiant la viande difforme, {PAWN_labelShort} a acquis la compréhension nécessaire pour le ou les projets de recherche {RESEARCH}.\n\nVos chercheurs peuvent désormais utiliser les établis de recherche pour commencer à étudier comment utiliser concrètement cette technologie.</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.completedLetter>
 
   <!-- EN: Analyze... -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -45,11 +45,11 @@
 
   <!-- EN: Analyze the twisted meat. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser la chair tordue.</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.activateDescString>
+  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.activateDescString>Analyser la viande difforme.</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.activateDescString>
 
   <!-- EN: analyze twisted meat -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.jobString>analyser la chair tordue</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.jobString>
+  <BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.jobString>analyser la viande difforme</BreadMo_AAT_ResearchUnlocker.comps.CompAnalyzableUnlockResearch.jobString>
 
   <!-- EN: Choose who should analyze this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -62,7 +62,7 @@
   <!-- EN: burnt twisted meat -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
-  <BreadMo_AAT_ResearchUnlocker.label>chair tordue brûlée</BreadMo_AAT_ResearchUnlocker.label>
+  <BreadMo_AAT_ResearchUnlocker.label>viande difforme brûlée</BreadMo_AAT_ResearchUnlocker.label>
 
   <!-- EN: A burnt and twisted piece of meat with strange biological structures inside, making one feel dizzy and disoriented just by staring at it. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

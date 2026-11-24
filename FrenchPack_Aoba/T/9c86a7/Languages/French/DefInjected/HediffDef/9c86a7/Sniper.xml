@@ -13,7 +13,6 @@
   <!-- EN: Precision Marksmanship Mode -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~38 car. (EN: 27) max=38 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SharpShooting.labelNoun>Mode tir de précision</DMS_SharpShooting.labelNoun>
 
   <!-- EN: Recon Calibration -->
@@ -23,12 +22,11 @@
 
   <!-- EN: A large amount of fire control data is being shared with surrounding friendly forces through this unit which temporarily slows down its ability to respond to commands. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_RangeFinder.description>Une grande quantité de données de contrôle de tir est partagée avec les forces alliées environnantes par cette unité, ce qui ralentit temporairement sa capacité à répondre aux ordres.</DMS_RangeFinder.description>
+  <DMS_RangeFinder.description>Une grande quantité de données de conduite de tir est partagée avec les forces alliées environnantes par cette unité, ce qui ralentit temporairement sa capacité à répondre aux ordres.</DMS_RangeFinder.description>
 
   <!-- EN: Recon Calibration -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_RangeFinder.labelNoun>Calibrage de recon</DMS_RangeFinder.labelNoun>
 
   <!-- EN: Received Calibration -->
@@ -43,7 +41,6 @@
   <!-- EN: Received Calibration -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_RangeFinderBuff.labelNoun>Calibrage reçu</DMS_RangeFinderBuff.labelNoun>
 
 </LanguageData>

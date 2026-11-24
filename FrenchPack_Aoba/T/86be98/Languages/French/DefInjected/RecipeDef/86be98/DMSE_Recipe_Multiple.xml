@@ -30,11 +30,11 @@
   <!-- EN: Make Cluster Control Chipsets -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
-  <DMSE_Make_ComponentControlChip.label>fabriquer des chipsets de contrôle de grappe</DMSE_Make_ComponentControlChip.label>
+  <DMSE_Make_ComponentControlChip.label>fabriquer des puces de contrôle de grappe</DMSE_Make_ComponentControlChip.label>
 
   <!-- EN: Producing a Cluster Control Chipsets. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMSE_Make_ComponentControlChip.description>Produire un chipset de contrôle de grappe.</DMSE_Make_ComponentControlChip.description>
+  <DMSE_Make_ComponentControlChip.description>Produire des puces de contrôle de grappe.</DMSE_Make_ComponentControlChip.description>
 
   <!-- EN: Producing. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
@@ -56,11 +56,11 @@
   <!-- EN: Make Fire Control System -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
-  <DMSE_Make_ComponentFireControl.label>fabriquer un système de contrôle de tir</DMSE_Make_ComponentFireControl.label>
+  <DMSE_Make_ComponentFireControl.label>fabriquer un système de conduite de tir</DMSE_Make_ComponentFireControl.label>
 
   <!-- EN: Producing a Fire Control System. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <DMSE_Make_ComponentFireControl.description>Produire un système de contrôle de tir.</DMSE_Make_ComponentFireControl.description>
+  <DMSE_Make_ComponentFireControl.description>Produire un système de conduite de tir.</DMSE_Make_ComponentFireControl.description>
 
   <!-- EN: Producing. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->

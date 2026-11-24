@@ -13,7 +13,6 @@
   <!-- EN: Ceramic Plates -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_CeramicsPlating.labelNoun>Plaques de céramique</DMS_CeramicsPlating.labelNoun>
 
   <!-- EN: Reinforced Frame -->
@@ -28,7 +27,6 @@
   <!-- EN: Reinforced Frame -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_ReinforcedFrame.labelNoun>Châssis renforcé</DMS_ReinforcedFrame.labelNoun>
 
   <!-- EN: Nuclear Battery -->
@@ -38,12 +36,11 @@
 
   <!-- EN: The abundant output of installed nuclear-powered quantum batteries eliminates the need to recharge. The reactor can be overloaded to produce a chain reaction meltdown comparable to an anti-grain warhead. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <DMS_NuclearBattery.description>La production abondante des batteries quantiques à propulsion nucléaire installées élimine tout besoin de recharge. Le réacteur peut être surchargé pour produire une fusion en chaîne comparable à une ogive antigrain.</DMS_NuclearBattery.description>
+  <DMS_NuclearBattery.description>La production abondante des batteries quantiques à propulsion nucléaire installées élimine tout besoin de recharge. Le réacteur peut être surchargé pour produire une fusion en chaîne comparable à une ogive à antimatière.</DMS_NuclearBattery.description>
 
   <!-- EN: Nuclear Battery -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_NuclearBattery.labelNoun>Batterie nucléaire</DMS_NuclearBattery.labelNoun>
 
   <!-- EN: Synthetic Tendon -->
@@ -58,7 +55,6 @@
   <!-- EN: Synthetic Tendon -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_SyntheticTendon.labelNoun>Tendon synthétique</DMS_SyntheticTendon.labelNoun>
 
   <!-- EN: Heavy Hydraulic Frame -->
@@ -73,7 +69,6 @@
   <!-- EN: Heavy Hydraulic Frame -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~30 car. (EN: 21) max=30 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_TB_HeavyHydraulicFrame.labelNoun>Châssis hydraulique lourd</DMS_TB_HeavyHydraulicFrame.labelNoun>
 
   <!-- EN: Extended Cargo Rack -->
@@ -88,7 +83,6 @@
   <!-- EN: Extended Cargo Rack -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_BF_ExtendCargo.labelNoun>Rack de fret étendu</DMS_BF_ExtendCargo.labelNoun>
 
   <!-- EN: Additional Armor Plating -->
@@ -103,7 +97,6 @@
   <!-- EN: Additional Armor Plating -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_BF_ExtendArmor.labelNoun>Blindage supplémentaire</DMS_BF_ExtendArmor.labelNoun>
 
   <!-- EN: hydraulic frame -->

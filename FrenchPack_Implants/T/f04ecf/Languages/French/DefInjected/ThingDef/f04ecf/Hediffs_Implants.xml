@@ -35,7 +35,7 @@
 
   <!-- EN: An advanced artificial womb. It can monitor and optimise nutrient level and apply growth stimulators to improve gestation speed, it's articulated construction allows for safer labor and it has a mechanite based sperm sorting system to enhance fertility. It is better than a biological womb in almost every way. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Synthwomb.description>Un utérus artificiel avancé. Il peut surveiller et optimiser le niveau de nutriments et appliquer des stimulateurs de croissance pour accélérer la gestation, sa construction articulée permet un accouchement plus sûr et il dispose d'un système de tri des spermatozoïdes à base de mécanites pour améliorer la fertilité. Il est meilleur qu'un utérus biologique de presque toutes les façons.</Synthwomb.description>
+  <Synthwomb.description>Un utérus artificiel avancé. Il peut surveiller et optimiser le niveau de nutriments et appliquer des stimulateurs de croissance pour accélérer la gestation, sa construction articulée permet un accouchement plus sûr et il dispose d'un système de tri des spermatozoïdes à base de mécanites pour améliorer la fertilité. Il est meilleur qu'un utérus biologique dans presque tous les domaines.</Synthwomb.description>
 
   <!-- EN: subdermal armour -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -71,7 +71,7 @@
 
   <!-- EN: A collection of advanced mechanites able to temporarily reprogram and reconstruct small portions of the body down to the DNA level, in order to spoof Biolocks, Biocoding and other biometric tests. Commonly used by ultratech inflitrators and assassins. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <BiochameleonDevice.description>Un ensemble de mécanites avancés capables de reprogrammer et de reconstruire temporairement de petites portions du corps jusqu'au niveau de l'ADN, afin de tromper les biosverrous, le biocodage et d'autres tests biométriques. Couramment utilisé par les infiltrateurs et assassins ultratech.</BiochameleonDevice.description>
+  <BiochameleonDevice.description>Un ensemble de mécanites avancées capables de reprogrammer et de reconstruire temporairement de petites portions du corps jusqu'au niveau de l'ADN, afin de tromper les bioverrous, le biocodage et d'autres tests biométriques. Couramment utilisé par les infiltrateurs et assassins ultratech.</BiochameleonDevice.description>
 
   <!-- EN: cellular adaptor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -80,7 +80,7 @@
 
   <!-- EN: A collection of advanced mechanites able to strategically fortify and reinforce the users body in response to the types of damage it commonly sustains. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <LTS_CellularAdapter.description>Un ensemble de mécanites avancés capables de fortifier et de renforcer stratégiquement le corps de l'utilisateur en réponse aux types de dégâts qu'il subit couramment.</LTS_CellularAdapter.description>
+  <LTS_CellularAdapter.description>Un ensemble de mécanites avancées capables de fortifier et de renforcer stratégiquement le corps de l'utilisateur en réponse aux types de dégâts qu'il subit couramment.</LTS_CellularAdapter.description>
 
   <!-- EN: memory databank -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -166,7 +166,7 @@
   <!-- EN: cryptosleep adaptor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <CryptoWakeImplant.label>adaptateur de cryptosommeil</CryptoWakeImplant.label>
+  <CryptoWakeImplant.label>adaptateur d'hypersommeil</CryptoWakeImplant.label>
 
   <!-- EN: An array of advanced pumps and artificial glands placed throughout the body, designed to rapidly tune metabolic levels to normal rates after exiting cryptobiotic stasis. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

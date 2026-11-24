@@ -18,16 +18,16 @@
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <!-- FR du jeu de base : retirer un implant analgésique -->
-  <RemovePainstopper.label>retirer un implant antidouleur</RemovePainstopper.label>
+  <RemovePainstopper.label>retirer un implant analgésique</RemovePainstopper.label>
 
   <!-- EN: Remove the painstopper. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
   <!-- FR du jeu de base : Retirer un implant analgésique. -->
-  <RemovePainstopper.description>Retire l'implant antidouleur.</RemovePainstopper.description>
+  <RemovePainstopper.description>Retire l'implant analgésique.</RemovePainstopper.description>
 
   <!-- EN: Removing painstopper. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <!-- FR du jeu de base : Retire un implant analgésique. -->
-  <RemovePainstopper.jobString>Retire l'implant antidouleur.</RemovePainstopper.jobString>
+  <RemovePainstopper.jobString>Retire l'implant analgésique.</RemovePainstopper.jobString>
 
 </LanguageData>

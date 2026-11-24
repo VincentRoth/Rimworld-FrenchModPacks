@@ -92,6 +92,18 @@ $termRules = @(
     @{ n = 'pion (officiel : colon)'; r = '(?i)\bpions?\b' },
     @{ n = 'méca (mécanoïde, ou mécha dans Aoba)'; r = '(?i)\b(?:bio)?mécas?\b' },
     @{ n = 'méchanitor (officiel : mechanitor)'; r = '(?i)m(?:é|é)chanitor' },
+    @{ n = 'griffe motorisée (officiel : griffe énergétique)'; r = '(?i)griffes? motoris' },
+    @{ n = 'chaleur neurale (officiel : échauffement neuronal)'; r = '(?i)chaleur neurale' },
+    @{ n = 'psylien (officiel : lien psychique)'; r = '(?i)psylien' },
+    @{ n = 'acidificateur de mort (officiel : dispositif dissolvant post-mortem)'; r = '(?i)acidificateur de mort' },
+    @{ n = 'carburant chimique (officiel : chemfuel)'; r = '(?i)carburant chimique' },
+    @{ n = 'cryptosommeil (officiel : hypersommeil)'; r = '(?i)cryptosommeil' },
+    @{ n = 'antivide (officiel : anti-vide)'; r = '(?i)antivide' },
+    @{ n = 'luciférium (officiel : luciferium)'; r = '(?i)luciférium' },
+    @{ n = 'cellule d''énergie vanométrique (officiel : pile vanométrique)'; r = '(?i)cellules? d''énergie vanom' },
+    @{ n = 'élision manquée de « de »'; r = '(?i)de (?:assez|artefact|échauffement)' },
+    @{ n = 'psylanceur (Royalty : psycho-sensible)'; r = '(?i)psylanc' },
+    @{ n = 'psyconcentration (officiel : concentration psychique)'; r = '(?i)psyconcentration' },
     @{ n = 'tiret long'; r = '—' }
 )
 
@@ -122,6 +134,7 @@ foreach ($md in $mods) {
         $type = if ($rel -match '^DefInjected\\([^\\]+)\\') { $Matches[1] } elseif ($rel -like 'Keyed\*') { 'Keyed' } else { '' }
         $txt = [IO.File]::ReadAllText($fi.FullName, [Text.Encoding]::UTF8)
         $txt = [regex]::Replace($txt, '(?s)<!--.*?-->', '')
+        $txt = [regex]::Replace($txt, '<rep><path>([^<]*)</path><trans>([^<]*)</trans></rep>', '<$1>$2</$1>')   # clé non valide en balise (extracteur)
         $vals = [ordered]@{}
         foreach ($m in [regex]::Matches($txt, '<([A-Za-z0-9_.\-]+)>([^<]*)</\1>')) {
             if ($m.Groups[1].Value -ne 'li') { $vals[$m.Groups[1].Value] = $m.Groups[2].Value }

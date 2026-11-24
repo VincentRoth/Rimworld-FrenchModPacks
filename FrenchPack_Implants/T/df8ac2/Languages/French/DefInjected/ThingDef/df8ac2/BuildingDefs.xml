@@ -49,7 +49,7 @@
   <!-- EN: Archotech Heater -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <ArchoStandardTemperatureThing.label>chauffage archotech</ArchoStandardTemperatureThing.label>
+  <ArchoStandardTemperatureThing.label>radiateur archotech</ArchoStandardTemperatureThing.label>
 
   <!-- EN: A heating device created by an archotech. It slowly and passively heats up the area. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -58,7 +58,7 @@
   <!-- EN: Archotech Cooler -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
-  <ArchoReverseTemperatureThing.label>refroidisseur archotech</ArchoReverseTemperatureThing.label>
+  <ArchoReverseTemperatureThing.label>climatiseur archotech</ArchoReverseTemperatureThing.label>
 
   <!-- EN: A cooling device created by an archotech. It slowly and passively cools down the area. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -98,7 +98,7 @@
 
   <!-- EN: An archotech device capable of taming a random nearby animal or summoning a wanderer to join your colony, there's a small chance of summoning a raid or a manhunter pack instead. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <RaidorJoinorTameorManhunter.description>Un dispositif archotech capable d'apprivoiser un animal proche au hasard ou d'invoquer un voyageur qui rejoindra votre colonie ; il y a une petite chance d'invoquer à la place un raid ou une meute enragée.</RaidorJoinorTameorManhunter.description>
+  <RaidorJoinorTameorManhunter.description>Un dispositif archotech capable d'apprivoiser un animal proche au hasard ou d'invoquer un voyageur qui rejoindra votre colonie ; il y a une petite chance d'invoquer à la place un raid ou une meute de chasseurs d'hommes.</RaidorJoinorTameorManhunter.description>
 
   <!-- EN: archotech battery -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

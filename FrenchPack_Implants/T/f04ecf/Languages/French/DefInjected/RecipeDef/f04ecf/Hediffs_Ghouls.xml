@@ -82,41 +82,41 @@
   <!-- EN: scrap ghoul plating -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <ScrapGhoulPlating.label>démanteler un blindage de goule</ScrapGhoulPlating.label>
+  <ScrapGhoulPlating.label>démanteler une plaque de goule</ScrapGhoulPlating.label>
 
   <!-- EN: Scrap ghoul plating. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <ScrapGhoulPlating.description>Démonte un blindage de goule.</ScrapGhoulPlating.description>
+  <ScrapGhoulPlating.description>Démonte une plaque de goule.</ScrapGhoulPlating.description>
 
   <!-- EN: Scrapping ghoul plating. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <ScrapGhoulPlating.jobString>Démonte le blindage de goule.</ScrapGhoulPlating.jobString>
+  <ScrapGhoulPlating.jobString>Démonte la plaque de goule.</ScrapGhoulPlating.jobString>
 
   <!-- EN: scrap ghoul barbs -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <ScrapGhoulBarbs.label>démanteler des barbelures de goule</ScrapGhoulBarbs.label>
+  <ScrapGhoulBarbs.label>démanteler des piquants de goule</ScrapGhoulBarbs.label>
 
   <!-- EN: Scrap ghoul barbs. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <ScrapGhoulBarbs.description>Démonte des barbelures de goule.</ScrapGhoulBarbs.description>
+  <ScrapGhoulBarbs.description>Démonte des piquants de goule.</ScrapGhoulBarbs.description>
 
   <!-- EN: Scrapping ghoul barbs. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <ScrapGhoulBarbs.jobString>Démonte les barbelures de goule.</ScrapGhoulBarbs.jobString>
+  <ScrapGhoulBarbs.jobString>Démonte les piquants de goule.</ScrapGhoulBarbs.jobString>
 
   <!-- EN: scrap adrenal heart -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <ScrapAdrenalHeart.label>démanteler un cœur adrénal</ScrapAdrenalHeart.label>
+  <ScrapAdrenalHeart.label>démanteler un cœur surrénal</ScrapAdrenalHeart.label>
 
   <!-- EN: Scrap adrenal heart. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <ScrapAdrenalHeart.description>Démonte un cœur adrénal.</ScrapAdrenalHeart.description>
+  <ScrapAdrenalHeart.description>Démonte un cœur surrénal.</ScrapAdrenalHeart.description>
 
   <!-- EN: Scrapping adrenal heart. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <ScrapAdrenalHeart.jobString>Démonte le cœur adrénal.</ScrapAdrenalHeart.jobString>
+  <ScrapAdrenalHeart.jobString>Démonte le cœur surrénal.</ScrapAdrenalHeart.jobString>
 
   <!-- EN: scrap corrosive heart -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -134,15 +134,15 @@
   <!-- EN: scrap metalblood heart -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
-  <ScrapMetalbloodHeart.label>démanteler un cœur de sang-métal</ScrapMetalbloodHeart.label>
+  <ScrapMetalbloodHeart.label>démanteler un cœur ferrosang</ScrapMetalbloodHeart.label>
 
   <!-- EN: Scrap metalblood heart. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <ScrapMetalbloodHeart.description>Démonte un cœur de sang-métal.</ScrapMetalbloodHeart.description>
+  <ScrapMetalbloodHeart.description>Démonte un cœur ferrosang.</ScrapMetalbloodHeart.description>
 
   <!-- EN: Scrapping metalblood heart. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <ScrapMetalbloodHeart.jobString>Démonte le cœur de sang-métal.</ScrapMetalbloodHeart.jobString>
+  <ScrapMetalbloodHeart.jobString>Démonte le cœur ferrosang.</ScrapMetalbloodHeart.jobString>
 
   <!-- EN: scrap nerve shredder claw -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->

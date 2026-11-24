@@ -17,12 +17,12 @@
 
   <!-- EN: An array of psyfocus enhancing implants featuring embedded eltex weave. They were considered high fashion amongst nobility, half a century ago. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <EltexAdornments.description>Un ensemble d'implants amplifiant le psyfocus, dotés d'un tissage d'eltex intégré. Ils étaient considérés comme le comble de la mode parmi la noblesse il y a un demi-siècle.</EltexAdornments.description>
+  <EltexAdornments.description>Un ensemble d'implants amplifiant la concentration psychique, dotés d'un tissage d'eltex intégré. Ils étaient considérés comme le comble de la mode parmi la noblesse il y a un demi-siècle.</EltexAdornments.description>
 
   <!-- EN: neural heatsink -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <NeuralHeatsink.label>dissipateur de chaleur neurale</NeuralHeatsink.label>
+  <NeuralHeatsink.label>dissipateur d'échauffement neuronal</NeuralHeatsink.label>
 
   <!-- EN: A device of incredibly complex and esoteric construction, able to safely absorb and normalise chaotic psychic energies. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

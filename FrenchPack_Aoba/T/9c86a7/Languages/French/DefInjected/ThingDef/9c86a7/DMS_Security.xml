@@ -53,7 +53,6 @@
   <!-- EN: Gatekeeper -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_GateKeeper.verbs.Verb_Shoot.label>Gardien</DMS_Gun_GateKeeper.verbs.Verb_Shoot.label>
 
   <!-- EN: APT shell -->
@@ -96,7 +95,6 @@
   <!-- EN: MK44 BushMaster-II -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_MK44_Navy.verbs.Verb_Shoot.label>MK44 BushMaster-II</DMS_Gun_MK44_Navy.verbs.Verb_Shoot.label>
 
   <!-- EN: Shots until barrel change -->
@@ -134,7 +132,6 @@
   <!-- EN: kord -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Kord.verbs.Verb_Shoot.label>kord</DMS_Gun_Kord.verbs.Verb_Shoot.label>
 
   <!-- EN: uranium APT shell -->
@@ -177,7 +174,6 @@
   <!-- EN: 2B9M vasilek -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Vasilek.verbs.Verb_Shoot.label>2B9M Vasilek</DMS_Gun_Vasilek.verbs.Verb_Shoot.label>
 
   <!-- EN: Shots until barrel change -->
@@ -215,7 +211,6 @@
   <!-- EN: Type 85 Multi-Purpose-Quick-Firing System -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~56 car. (EN: 41) max=56 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Dawnblade.verbs.Verb_Shoot.label>système multirôle à tir rapide Type 85</DMS_Gun_Dawnblade.verbs.Verb_Shoot.label>
 
   <!-- EN: armor piercing shell -->
@@ -236,13 +231,11 @@
   <!-- EN: kord -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Kord.verbs.Verb_ShootCE.label>kord</DMS_Gun_Kord.verbs.Verb_ShootCE.label>
 
   <!-- EN: 2B9M vasilek -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Gun_Vasilek.verbs.Verb_ShootMortarCE.label>2B9M Vasilek</DMS_Gun_Vasilek.verbs.Verb_ShootMortarCE.label>
 
 </LanguageData>

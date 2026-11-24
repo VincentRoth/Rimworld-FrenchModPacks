@@ -50,7 +50,6 @@
 
   <!-- EN: A heavy machine gun for mech soldiers or infantry support platforms.\n\nThis weapon is designed specifically for mounted use, so only specific units can equip it. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Tarbosaurus_SubMachineGun.description>Une mitrailleuse lourde pour soldats mécha ou plateformes de soutien d'infanterie.\n\nCette arme est conçue spécifiquement pour un usage monté : seules certaines unités peuvent l'équiper.</DMS_Tarbosaurus_SubMachineGun.description>
 
   <!-- EN: Heavy Machinegun turret -->
@@ -61,7 +60,6 @@
   <!-- EN: Close Inbound Defense System -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Tarbosaurus_ShotgunGun.label>système de défense rapprochée</DMS_Tarbosaurus_ShotgunGun.label>
 
   <!-- EN: A multi-barrel shotgun turret designed to suppress enemies at close-range. -->
@@ -71,7 +69,6 @@
   <!-- EN: Close Inbound Defense System -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~39 car. (EN: 28) max=39 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMS_Tarbosaurus_ShotgunGun.verbs.Verb_ShootCE.label>système de défense rapprochée</DMS_Tarbosaurus_ShotgunGun.verbs.Verb_ShootCE.label>
 
   <!-- EN: Kord HMG turret -->

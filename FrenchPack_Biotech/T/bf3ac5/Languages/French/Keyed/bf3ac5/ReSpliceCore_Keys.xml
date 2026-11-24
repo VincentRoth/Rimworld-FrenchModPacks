@@ -135,12 +135,12 @@
   <RS.TargetArchiteCapsuleLevel>Quantité cible de capsules d'archite : {0}</RS.TargetArchiteCapsuleLevel>
 
   <!-- EN: Infuse voidspike -->
-  <RS.InfuseDarkArchite>Infuser la pointe du vide</RS.InfuseDarkArchite>
+  <RS.InfuseDarkArchite>Infuser la pointe du néant</RS.InfuseDarkArchite>
 
   <!-- EN: Infusing this voidspike will put {PAWN_nameDef} into a coma while its dark archite gene integrates. The coma lasts one to three days, depending on the quality of the surgery. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <RS.InfuseDarkArchiteWarningDesc>Infuser cette pointe du vide plongera {PAWN_nameDef} dans un coma pendant l'intégration de son gène d'archite sombre. Le coma dure de un à trois jours selon la qualité de la chirurgie.</RS.InfuseDarkArchiteWarningDesc>
+  <RS.InfuseDarkArchiteWarningDesc>Infuser cette pointe du néant plongera {PAWN_nameDef} dans un coma pendant l'intégration de son gène d'archite sombre. Le coma dure de un à trois jours selon la qualité de la chirurgie.</RS.InfuseDarkArchiteWarningDesc>
 
   <!-- EN: After infusion, {PAWN_nameDef} will have a metabolism value of {MET} and a food consumption multiplier of {CONSUMPTION}. -->
   <!-- Conserver tels quels : {PAWN_nameDef} {MET} {CONSUMPTION} -->
@@ -149,12 +149,12 @@
   <!-- EN: Voidspike infusion ordered -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
-  <RS.LetterLabelDarkArchiteOrderedInfused>Infusion de pointe du vide ordonnée</RS.LetterLabelDarkArchiteOrderedInfused>
+  <RS.LetterLabelDarkArchiteOrderedInfused>Infusion de pointe du néant ordonnée</RS.LetterLabelDarkArchiteOrderedInfused>
 
   <!-- EN: You have ordered a voidspike to be infused into {PAWN_nameDef}. This procedure requires a medical bed.\n\nYou can cancel this procedure by going to {PAWN_nameDef}'s health -> operations tab. -->
   <!-- Contexte: Lettre (alerte à droite de l'écran) -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <RS.LetterDarkArchiteOrderedInfused>Vous avez ordonné l'infusion d'une pointe du vide à {PAWN_nameDef}. Cette procédure exige un lit médicalisé.\n\nVous pouvez l'annuler depuis l'onglet santé -&gt; opérations de {PAWN_nameDef}.</RS.LetterDarkArchiteOrderedInfused>
+  <RS.LetterDarkArchiteOrderedInfused>Vous avez ordonné l'infusion d'une pointe du néant à {PAWN_nameDef}. Cette procédure exige un lit médicalisé.\n\nVous pouvez l'annuler depuis l'onglet santé -&gt; opérations de {PAWN_nameDef}.</RS.LetterDarkArchiteOrderedInfused>
 
   <!-- EN: Order infusion into {PAWN_nameDef} -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
@@ -165,7 +165,7 @@
   <RS.InfuseDarkArchiteDesc>Infusez ceci à une personne pour introduire un gène d'archite sombre dans son code génétique.\n\nIl s'agit d'une opération chirurgicale : elle exige un médecin et un lit médicalisé.</RS.InfuseDarkArchiteDesc>
 
   <!-- EN: No suitable recipients available for voidspike infusion. -->
-  <NoInfuseablePawns>Aucun receveur adapté n'est disponible pour l'infusion de pointe du vide.</NoInfuseablePawns>
+  <NoInfuseablePawns>Aucun receveur adapté n'est disponible pour l'infusion de pointe du néant.</NoInfuseablePawns>
 
   <!-- EN: Cancel infusion -->
   <RS.CancelInfusion>Annuler l'infusion</RS.CancelInfusion>
@@ -173,7 +173,7 @@
   <!-- EN: Cancel infusing this voidspike into {PAWN_nameDef}. -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <RS.CancelInfusingDesc>Annule l'infusion de cette pointe du vide à {PAWN_nameDef}.</RS.CancelInfusingDesc>
+  <RS.CancelInfusingDesc>Annule l'infusion de cette pointe du néant à {PAWN_nameDef}.</RS.CancelInfusingDesc>
 
   <!-- EN: Cannot infuse in temporary faction members. -->
   <!-- Contexte: Message affiché en haut à gauche -->
