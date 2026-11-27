@@ -416,3 +416,39 @@ waiter;serveur;mécanoïde;;Mechanoid Waiter, Gastronomy;;validé;27/11/2026;
 lathe;tour d'usinage;établi;machine-outil (pas « tour » seul : lu comme une tour ; pas « fraiseuse » : autre machine);Fortifications - Industrial, Nuclear Dawn;;validé;27/11/2026;choix de l'utilisateur après contrôle en jeu
 visiting spot;point de visite;bâtiment (zone);lieu où se tiennent les visiteurs;Smarter Visitors;;validé;27/11/2026;
 stranded (visiteur retardé);séjour forcé;pensée (humeur);nom, évite l'accord au genre;Smarter Visitors;;validé;27/11/2026;
+power pole / wireless power pylon;poteau électrique / poteau d'énergie sans fil;bâtiment;« pylon » d'autres mods (Spiralborn, DMS, antenna tower) reste « pylône »;RimForge, Power Poles, Power Poles Extended;;validé;27/11/2026;pas « pylône » (grand mât haute tension)
+Wd (watt-day);Wj;unité;watt-jour;RimForge;Wj;validé;27/11/2026;officiel « {1} Wj »
+cobblestone;pavés;matériau;;Ultimate Concrete Patcher;;validé;27/11/2026;
+concrete mix (quantité);mélange à béton;matériau;invariable en quantité : « 50 mélange à béton », comme « 20 sable »;Ultimate Concrete Patcher, Poured Concrete;;validé;27/11/2026;
+chunk (recettes);gravats;objet;invariable : « 1 gravats de calcaire »;Ultimate Concrete Patcher, Hardleather and Concrete;gravats;validé;27/11/2026;
+shale / schist;argilite / schiste;matériau;;Ultimate Concrete Patcher;;validé;27/11/2026;
+pressed / poured / rough concrete;béton pressé / coulé / brut;matériau, sol;blocs de béton pressé;Ultimate Concrete Patcher, Poured Concrete;;validé;27/11/2026;
+pack / unpack, compress / decompress;conditionner / déconditionner, compresser / décompresser;recette;;Ultimate Concrete Patcher;;validé;27/11/2026;
+cement press / concrete mixer / concrete maker;presse à ciment / bétonnière automatique / fabrique de béton;bâtiment;;Ultimate Concrete Patcher, Hardleather and Concrete;;validé;27/11/2026;
+supported concrete foundation;fondation en béton soutenue;sol;;Ultimate Concrete Patcher;;validé;27/11/2026;
+hard leather / leather boilpot;cuir durci / marmite à cuir;matériau, bâtiment;patchleather = patchwork (officiel);Industrial Hardleather, Concrete and Cheese;;validé;27/11/2026;
+Liandry Coilgun / coilgun capacitor / coilgun shell;canon à bobines Liandry / condensateur / obus de canon à bobines;bâtiment, munition;AP / SP / HE gardés;RimForge;;validé;27/11/2026;
+strike drone;drone d'attaque;bâtiment;;RimForge;;validé;27/11/2026;
+ritual core / Blessing of Zir / Zir's Corruption / machine god;noyau rituel / bénédiction de Zir / corruption de Zir / dieu machine;rituel, trait;;RimForge;;validé;27/11/2026;
+wave of hate / corrupted, cursed raiders;vague de haine / pillards corrompus, maudits;événement;;RimForge;;validé;27/11/2026;
+alloy forge / heating element (wood, chemfuel, arc-furnace);forge d'alliages / élément chauffant (au bois, au chemfuel, à arc électrique);bâtiment;chemfuel gardé comme l'officiel;RimForge;;validé;27/11/2026;
+greenhouse controller / lightning rod / wall connector;contrôleur de serre / paratonnerre / raccord mural;bâtiment;;RimForge;;validé;27/11/2026;
+weapon-grade alloy;alliage militaire;catégorie de matériau;;RimForge;;validé;27/11/2026;
+Virtuous Treaty / Ea, Sword of Darkness / Sen, Sword of Rapture;Traité vertueux / Ea, l'Épée des ténèbres / Sen, l'Épée de l'extase;arme unique;majuscule gardée (nom propre);RimForge;;validé;27/11/2026;gáe bulg gardé ; pistolet / fusil Stable
+auto fish feeder / temperature control (recherche);nourrisseur automatique / thermorégulation d'aquarium;recherche;bâtiments : contrôle de nutrition / de température d'aquarium;Aquariums!;;validé;27/11/2026;
+auto cleaner / water filter;nettoyeur automatique / filtre à eau d'aquarium;bâtiment, recherche;hygiene = hygiène;Aquariums!;;validé;27/11/2026;
+Lemonpeel / Orangepeel angelfish;poisson-ange citron / orange;poisson;anecdotes : noms usuels (rascasse volante, glaucus bleu, vivaneau, tassergal, sabre argenté, aiguillat, flet, églefin, flétan, vairon, bar);Aquariums!;;validé;27/11/2026;
+hot spring / spreader / pool entry marker;source chaude / diffuseur de source chaude / repère d'entrée de bassin;bâtiment;bassin privé / public ; revigoré ; villageois balafré ; mur de planches ; bouche d'aération;Gerrymon's Hotspring;;validé;27/11/2026;
+caution sign;panneau de signalisation;bâtiment;variantes info / avertissement : « panneau d'information : prudence », « panneau d'avertissement : X » ; royalty = nobles;Bill Doors' Simple Signs;;validé;27/11/2026;
+grinding / milling machine / four-wheel alignment;rectifieuse / fraiseuse / banc de géométrie;bâtiment;porte de garage ancienne / moderne ; simulateur de course;RimThunder Furniture;;validé;27/11/2026;
+fleshweaver obelisk / repair belt;obélisque tisseur de chair / ceinture de réparation;bâtiment, équipement;;Repair Hubs;;validé;27/11/2026;
+royal poster bed / triple sleeping spot / nano tech;lit royal à baldaquin / triple lieu de couchage / nanotech;bâtiment;forme de l'officiel « double lieu de couchage »;Polyamory Beds;;validé;27/11/2026;
+sepulchral brazier / bloodflame;brasero sépulcral / flamme de sang;bâtiment;darktorch = torche tamisée (officiel);Electric Torches;;validé;27/11/2026;
+sticks fence / bush fence / spike bars wall / bars wall;clôture en branches / haie / grille à pointes / mur à barreaux;bâtiment;;Gerrymon's Fences;;validé;27/11/2026;
+sturdy / heavy / industrial column, pneumodrive;colonne robuste / lourde / industrielle, vérin pneumatique;bâtiment;;Simple Doors;;validé;27/11/2026;
+regional adjuster / reverse engineered / orbital access relay;ajusteur régional / rétroconçu / relais d'accès orbital;bâtiment;toxifier apparatus = appareil toxifiant;Reverse Engineered Region Adjusters;;validé;27/11/2026;
+moisture / jack hammer / table-raiser / bed-raiser pump;pompe d'humidité / marteau-piqueur / d'humidité phréatique / de rehaussement des fonds;bâtiment;;TerraPumps;;validé;27/11/2026;
+white noise machine / device;machine à bruit blanc / appareil à bruit blanc;bâtiment;deux modèles : la machine (simple) et l'appareil (avancé);White Noise;;validé;27/11/2026;
+techprint-analyzer / drop spot / infinite neutroreactor;analyseur de schémas techniques / point de largage / neutroréacteur infini;bâtiment;;More Multi-Analyzers, Trade Ships Drop Spot, Infinite Neutroreactor;;validé;27/11/2026;
+revolver rifle / antique coins / deep roots;fusil revolver / pièces anciennes / racines profondes;objet;;Deep Treasures;;validé;27/11/2026;
+negative (forme de sol);inversé;interface;quart de triangle inversé;NANAME Floors;;validé;27/11/2026;

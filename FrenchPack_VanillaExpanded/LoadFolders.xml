@@ -281,8 +281,8 @@
     <li IfModActive="vanillaexpanded.vgeneticse" IfModNotActive="ferny.progressiongenetics">T/18ebad</li>
     <!-- oskarpotocki.vfe.empire avec nightmare.museums -->
     <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="nightmare.museums">T/19ff6a</li>
-    <!-- oskarpotocki.vfe.classical sans aoba.fortress.industrial -->
-    <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="aoba.fortress.industrial">T/1b3228</li>
+    <!-- commun meltup.polyamorybeds.vanilla + vanillaexpanded.vfecore -->
+    <li IfModActive="meltup.polyamorybeds.vanilla,vanillaexpanded.vfecore" IfModNotActive="dibolic.FrenchModsPack.Construction">T/1a1e8a</li>
     <!-- vanillaexpanded.vfespacer avec cruesoe.progressionlessfurniture -->
     <li IfModActive="vanillaexpanded.vfespacer" IfModActiveAll="cruesoe.progressionlessfurniture">T/1bce96</li>
     <!-- vanillaexpanded.vwenl avec ferny.progressionarsenal -->
@@ -395,6 +395,8 @@
     <li IfModActive="vanillaexpanded.vfeart" IfModActiveAll="ferny.progressionfurniture">T/966dc7</li>
     <!-- vanillaexpanded.viehar avec cruesoe.progressionlessattire -->
     <li IfModActive="vanillaexpanded.viehar" IfModActiveAll="cruesoe.progressionlessattire">T/98af84</li>
+    <!-- oskarpotocki.vfe.classical avec daniangione.ultimatepatcher.concrete -->
+    <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="daniangione.ultimatepatcher.concrete">T/99e953</li>
     <!-- oskarpotocki.vfe.tribals avec ferny.progressionstorytellers -->
     <li IfModActive="oskarpotocki.vfe.tribals" IfModActiveAll="ferny.progressionstorytellers">T/9a8d91</li>
     <!-- vanillaexpanded.vfespacer avec ferny.progressionfurniture -->
@@ -449,6 +451,8 @@
     <li IfModActive="vanillaexpanded.vwel" IfModActiveAll="ferny.progressionarsenal">T/c51493</li>
     <!-- vanillaexpanded.vfefactory avec ferny.progressionfactories -->
     <li IfModActive="vanillaexpanded.vfefactory" IfModActiveAll="ferny.progressionfactories">T/c519f5</li>
+    <!-- oskarpotocki.vfe.classical sans aoba.fortress.industrial + daniangione.ultimatepatcher.concrete -->
+    <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="aoba.fortress.industrial,daniangione.ultimatepatcher.concrete">T/cbd2e2</li>
     <!-- vanillaexpanded.vweq avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vweq" IfModActiveAll="ferny.progressionarsenal">T/cd7048</li>
     <!-- oskarpotocki.vfe.pirates avec ferny.progressionstorytellers -->
@@ -465,6 +469,8 @@
     <li IfModActive="vanillaexpanded.varme" IfModActiveAll="ferny.progressionattire">T/db4fdc</li>
     <!-- oskarpotocki.vfe.insectoid2 avec cruesoe.progressionlesshives -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="cruesoe.progressionlesshives">T/dde72b</li>
+    <!-- oskarpotocki.vfe.classical sans daniangione.ultimatepatcher.concrete -->
+    <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="daniangione.ultimatepatcher.concrete">T/dfa88b</li>
     <!-- vanillaexpanded.vwems avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vwems" IfModActiveAll="cruesoe.progressionlessarsenal">T/dfc918</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressiondrugs -->

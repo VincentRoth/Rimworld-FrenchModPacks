@@ -6,4 +6,9 @@
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <DBHMosaicConcrete.description>Un carrelage mosaïque en pierre soigneusement taillée et ajustée, élégant dans les salles de bain et les cuisines.</DBHMosaicConcrete.description>
 
+  <!-- EN: concrete mosaic tile -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <DBHMosaicConcrete.label>carrelage en mosaïque de béton</DBHMosaicConcrete.label>
+
 </LanguageData>
