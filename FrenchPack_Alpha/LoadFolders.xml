@@ -51,6 +51,8 @@
     <li IfModActive="sarg.alphamemes,xmb.ancienturbanruins.mo">T/270acd</li>
     <!-- sarg.alphapropsparks sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
     <li IfModActive="sarg.alphapropsparks" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">T/35c814</li>
+    <!-- sarg.alphaanimals avec ferny.progressionpower -->
+    <li IfModActive="sarg.alphaanimals" IfModActiveAll="ferny.progressionpower">T/37bcff</li>
     <!-- sarg.alphagenes avec ferny.progressiongenetics -->
     <li IfModActive="sarg.alphagenes" IfModActiveAll="ferny.progressiongenetics">T/39ef83</li>
     <!-- matsay.forsakenfaction avec ferny.progressiondrugs -->
@@ -77,6 +79,8 @@
     <li IfModActive="smxrez.sastarfireboss" IfModActiveAll="ferny.progressionrobotics2">T/b346f1</li>
     <!-- sarg.alphagenes avec ferny.progressionscenarios -->
     <li IfModActive="sarg.alphagenes" IfModActiveAll="ferny.progressionscenarios">T/bc97cd</li>
+    <!-- sarg.alphaanimals avec cruesoe.progressionlesspower -->
+    <li IfModActive="sarg.alphaanimals" IfModActiveAll="cruesoe.progressionlesspower">T/e61080</li>
     <!-- sarg.alphacrafts avec ferny.progressionproduction -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionproduction">T/eaa20d</li>
     <!-- sarg.alphamechs sans sarg.alphamemes -->

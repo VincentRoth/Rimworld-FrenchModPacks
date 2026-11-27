@@ -121,6 +121,16 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <USAC_Humanoid_Soldat.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</USAC_Humanoid_Soldat.corePart.parts.right_leg.parts.right_foot.customLabel>
 
+  <!-- EN: waist armor plate -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <USAC_Humanoid_Soldat.corePart.parts.waist_armor_plate.customLabel>plaque de blindage de taille</USAC_Humanoid_Soldat.corePart.parts.waist_armor_plate.customLabel>
+
+  <!-- EN: chest armor plate -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <USAC_Humanoid_Soldat.corePart.parts.chest_armor_plate.customLabel>plaque de blindage de poitrine</USAC_Humanoid_Soldat.corePart.parts.chest_armor_plate.customLabel>
+
   <!-- EN: main battery -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
@@ -351,6 +361,11 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <USAC_Bipedal.corePart.parts.left_leg.customLabel>jambe gauche</USAC_Bipedal.corePart.parts.left_leg.customLabel>
 
+  <!-- EN: leg armor plate -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <USAC_Bipedal.corePart.parts.left_leg.parts.leg_armor_plate.customLabel>plaque de blindage de jambe</USAC_Bipedal.corePart.parts.left_leg.parts.leg_armor_plate.customLabel>
+
   <!-- EN: left foot -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -361,10 +376,25 @@
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <USAC_Bipedal.corePart.parts.right_leg.customLabel>jambe droite</USAC_Bipedal.corePart.parts.right_leg.customLabel>
 
+  <!-- EN: leg armor plate -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <USAC_Bipedal.corePart.parts.right_leg.parts.leg_armor_plate.customLabel>plaque de blindage de jambe</USAC_Bipedal.corePart.parts.right_leg.parts.leg_armor_plate.customLabel>
+
   <!-- EN: right foot -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <USAC_Bipedal.corePart.parts.right_leg.parts.right_foot.customLabel>pied droit</USAC_Bipedal.corePart.parts.right_leg.parts.right_foot.customLabel>
+
+  <!-- EN: waist armor plate -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <USAC_Bipedal.corePart.parts.waist_armor_plate.customLabel>plaque de blindage de taille</USAC_Bipedal.corePart.parts.waist_armor_plate.customLabel>
+
+  <!-- EN: chest armor plate -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <USAC_Bipedal.corePart.parts.chest_armor_plate.customLabel>plaque de blindage de poitrine</USAC_Bipedal.corePart.parts.chest_armor_plate.customLabel>
 
   <!-- EN: main battery array -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->

@@ -53,6 +53,8 @@
     <li IfModActive="cn.youaresobeautiful">T/671512</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">T/02fa49</li>
+    <!-- farxmai2.dbh.expanded avec cruesoe.progressionlesswater -->
+    <li IfModActive="farxmai2.dbh.expanded" IfModActiveAll="cruesoe.progressionlesswater">T/16fc56</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlessbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlessbionics">T/3e31c0</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
@@ -73,6 +75,8 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,ferny.progressiontemperature">T/b57436</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionhospitality -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionhospitality">T/b7f99a</li>
+    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesswater -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesswater">T/d011a2</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesswater -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesswater">T/d43923</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesstemperature -->

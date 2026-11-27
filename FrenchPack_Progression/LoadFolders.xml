@@ -71,6 +71,8 @@
     <li IfModActive="ferny.progressionhospitality">T/f36af8</li>
     <!-- ferny.progressionkitchen -->
     <li IfModActive="ferny.progressionkitchen">T/f6ba9b</li>
+    <!-- ferny.progressionpower -->
+    <li IfModActive="ferny.progressionpower">T/a2fa3e</li>
     <!-- ferny.progressionproduction -->
     <li IfModActive="ferny.progressionproduction">T/bd38ea</li>
     <!-- ferny.progressionrobotics2 -->
@@ -89,6 +91,8 @@
     <li IfModActive="ferny.progressionvehicles">T/d0ed6a</li>
     <!-- ferny.progressionwarrants -->
     <li IfModActive="ferny.progressionwarrants">T/8950a5</li>
+    <!-- ferny.progressionwaste -->
+    <li IfModActive="ferny.progressionwaste">T/598b7e</li>
     <!-- cruesoe.progressionlessarsenal -->
     <li IfModActive="cruesoe.progressionlessarsenal">T/046f0c</li>
     <!-- cruesoe.progressionlessattire -->
@@ -109,6 +113,8 @@
     <li IfModActive="cruesoe.progressionlesshospitality">T/1bea08</li>
     <!-- cruesoe.progressionlesskitchen -->
     <li IfModActive="cruesoe.progressionlesskitchen">T/f56bd3</li>
+    <!-- cruesoe.progressionlesspower -->
+    <li IfModActive="cruesoe.progressionlesspower">T/95d27f</li>
     <!-- cruesoe.progressionlessproduction -->
     <li IfModActive="cruesoe.progressionlessproduction">T/8f0980</li>
     <!-- cruesoe.progressionlessrobotics -->
@@ -119,6 +125,10 @@
     <li IfModActive="cruesoe.progressionlesstemperature">T/a007b1</li>
     <!-- cruesoe.progressionlessvehicles -->
     <li IfModActive="cruesoe.progressionlessvehicles">T/34305e</li>
+    <!-- cruesoe.progressionlesswaste -->
+    <li IfModActive="cruesoe.progressionlesswaste">T/b19b7d</li>
+    <!-- cruesoe.progressionlesswater -->
+    <li IfModActive="cruesoe.progressionlesswater">T/6c1488</li>
     <!-- ferny.resourcedeliveryhelper -->
     <li IfModActive="ferny.resourcedeliveryhelper">T/653e36</li>
     <!-- ferny.restrictundrawnapparel -->
@@ -149,6 +159,8 @@
     <li IfModActive="sarg.alphamechs" IfModActiveAll="ferny.progressionrobotics2" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/01a6fb</li>
     <!-- commun cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
     <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">T/01e830</li>
+    <!-- commun cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
+    <li IfModActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">T/04edef</li>
     <!-- lts.i avec cruesoe.progressionlessbionics -->
     <li IfModActive="lts.i" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.Implants">T/07bf31</li>
     <!-- oskarpotocki.vanillafactionsexpanded.settlersmodule avec ferny.progressionscenarios -->
@@ -177,6 +189,8 @@
     <li IfModActive="vanillaexpanded.vbrewe" IfModActiveAll="cruesoe.progressionlesskitchen" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/158234</li>
     <!-- vanillastorytellersexpanded.winstonwave avec ferny.progressionstorytellers -->
     <li IfModActive="vanillastorytellersexpanded.winstonwave" IfModActiveAll="ferny.progressionstorytellers" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/16896c</li>
+    <!-- farxmai2.dbh.expanded avec cruesoe.progressionlesswater -->
+    <li IfModActive="farxmai2.dbh.expanded" IfModActiveAll="cruesoe.progressionlesswater" IfModNotActive="dibolic.FrenchModsPack.Colons">T/16fc56</li>
     <!-- oskarpotocki.vanillafactionsexpanded.settlersmodule avec ferny.progressionattire -->
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule" IfModActiveAll="ferny.progressionattire" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/18b65d</li>
     <!-- talias.vfehardleatherconcrete avec cruesoe.progressionlesskitchen -->
@@ -185,6 +199,8 @@
     <li IfModActive="vanillaexpanded.vfespacer" IfModActiveAll="cruesoe.progressionlessfurniture" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/1bce96</li>
     <!-- cruesoe.progressionlessfurniture avec cruesoe.progressionlessarsenal -->
     <li IfModActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture" IfModActiveAll="cruesoe.progressionlessarsenal">T/1d1307</li>
+    <!-- oskarpotocki.vanillavehiclesexpandedtier3 avec cruesoe.progressionlessvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModActiveAll="cruesoe.progressionlessvehicles" IfModNotActive="dibolic.FrenchModsPack.Vehicules">T/1d835c</li>
     <!-- vanillaexpanded.vwenl avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vwenl" IfModActiveAll="ferny.progressionarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/1d8784</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressionattire -->
@@ -233,6 +249,8 @@
     <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs" IfModNotActive="dibolic.FrenchModsPack.Implants">T/32267b</li>
     <!-- cruesoe.progressionlessrobotics avec ferny.progressionattire -->
     <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2" IfModActiveAll="ferny.progressionattire">T/36b1d7</li>
+    <!-- sarg.alphaanimals avec ferny.progressionpower -->
+    <li IfModActive="sarg.alphaanimals" IfModActiveAll="ferny.progressionpower" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/37bcff</li>
     <!-- oskarpotocki.vfe.tribals avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.tribals" IfModActiveAll="ferny.progressionscenarios" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/382349</li>
     <!-- sarg.alphagenes avec ferny.progressiongenetics -->
@@ -281,6 +299,8 @@
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModActiveAll="cruesoe.progressionlessvehicles" IfModNotActive="dibolic.FrenchModsPack.Vehicules">T/5aa24d</li>
     <!-- vanillaexpanded.vweft avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vweft" IfModActiveAll="ferny.progressionarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/5dd731</li>
+    <!-- aoba.motorization.engine avec ferny.progressionvehicles -->
+    <li IfModActive="aoba.motorization.engine,rimthunder.core" IfModActiveAll="ferny.progressionvehicles" IfModNotActive="dibolic.FrenchModsPack.Vehicules">T/5f33b9</li>
     <!-- sarg.alphacrafts avec ferny.progressionkitchen -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionkitchen" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/5fabb0</li>
     <!-- commun cruesoe.progressionlessgravship + ferny.progressiongravship -->
@@ -441,6 +461,8 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionhospitality" IfModNotActive="dibolic.FrenchModsPack.Colons">T/b7f99a</li>
     <!-- vanillastorytellersexpanded.winstonwave avec ferny.betterarchitect -->
     <li IfModActive="vanillastorytellersexpanded.winstonwave" IfModActiveAll="ferny.betterarchitect" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/b841ce</li>
+    <!-- aoba.motorization.engine avec cruesoe.progressionlessvehicles -->
+    <li IfModActive="aoba.motorization.engine,rimthunder.core" IfModActiveAll="cruesoe.progressionlessvehicles" IfModNotActive="dibolic.FrenchModsPack.Vehicules">T/b89358</li>
     <!-- vanillaexpanded.vbrewe avec ferny.progressionkitchen -->
     <li IfModActive="vanillaexpanded.vbrewe" IfModActiveAll="ferny.progressionkitchen" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/baeeef</li>
     <!-- oskarpotocki.vfe.medieval2 avec cruesoe.progressionlessproduction -->
@@ -499,6 +521,8 @@
     <li IfModActive="vanillaexpanded.vfearchitect" IfModActiveAll="cruesoe.progressionlessfurniture" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/e57f00</li>
     <!-- vanillaexpanded.gravship2 avec ferny.progressionscenarios -->
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="ferny.progressionscenarios" IfModNotActive="dibolic.FrenchModsPack.Odyssey">T/e5e9af</li>
+    <!-- sarg.alphaanimals avec cruesoe.progressionlesspower -->
+    <li IfModActive="sarg.alphaanimals" IfModActiveAll="cruesoe.progressionlesspower" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/e61080</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesstemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesstemperature" IfModNotActive="dibolic.FrenchModsPack.Colons">T/e694b2</li>
     <!-- dubwise.dubsbadhygiene avec ferny.betterarchitect -->
@@ -525,6 +549,8 @@
     <li IfModActive="vanillaexpanded.vpsycastse" IfModActiveAll="ferny.progressionstorytellers" IfModNotActive="dibolic.FrenchModsPack.Psycasts">T/ee3567</li>
     <!-- cruesoe.progressionlessrobotics avec cruesoe.progressionlessattire -->
     <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2" IfModActiveAll="cruesoe.progressionlessattire">T/ef35e4</li>
+    <!-- oskarpotocki.vanillavehiclesexpandedtier3 avec ferny.progressionvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModActiveAll="ferny.progressionvehicles" IfModNotActive="dibolic.FrenchModsPack.Vehicules">T/ef8e36</li>
     <!-- commun cruesoe.progressionlesstemperature + ferny.progressiontemperature -->
     <li IfModActive="cruesoe.progressionlesstemperature,ferny.progressiontemperature">T/f10eb0</li>
     <!-- sbz.gravshipstorage avec ferny.betterarchitect -->

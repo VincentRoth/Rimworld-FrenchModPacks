@@ -88,6 +88,7 @@ Plan :
 - **Synchro sensible à la casse** (24/11/2026) : deux defs dont le nom ne diffère que par la casse (`AM_AncientRazorWire` d'Ancient urban ruins, `AM_AncientRazorwire` d'Alpha Memes) étaient prises pour la même clé, et l'une n'était plus copiée ; corrigé, synchronisation complète, aucune clé perdue.
 - **24/11/2026, suite** : Some More Jobs traduit (sauf *Tamer*), petits de ReGrowth 2 (30 entrées) ; l'extracteur ignore les valeurs `{Clé.SousClé}` d'XML Extensions (textes saisis par le joueur), 185 entrées de moins ; Persona Bond Forge et Mighty Persona Bond Forge Patch retirés du pack (`Exclusions.csv`, « Retiré du pack ») : leurs traductions restent dans `out`. « Traire », « Pêche », « Minage », « Nettoyage » du menu remis en anglais : ce sont des noms techniques.
 - **24/11/2026, fin** : Walls are solid traduit (23 entrées, termes au glossaire) et *Tamer* de Some More Jobs (« apprivoiseur ») : les deux mods sont à 100 %.
+- **Étape 1, 27/11/2026** : termes validés (glossaire, 70 lignes) ; « Caseless » remplacé par « sans douille » (82 entrées, DMS Expedition et Cinders) ; Progression (727 entrées) et Aoba (879, surtout Ascension Megacorp) traduits, contrôlés et synchronisés, 63 cas gardés (noms de modèles USAC). Non vu en jeu.
 
 ## 3. Historique des vérifications en jeu
 

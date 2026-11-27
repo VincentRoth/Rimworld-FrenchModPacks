@@ -29,6 +29,8 @@ Aucun écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historiqu
 
 ### Traductions
 
+- **Ascension Megacorp** (`aoba.usac.core`) : 2 `slateRef` de quête restent en anglais (`storeSitePartsAs` de l'avant-poste, `dutyDescription` du prêt de colons) : leur valeur est un bloc XML `<rulesStrings>` dans une chaîne, que la feuille de traduction ne sait pas réécrire sans casser l'échappement. À traiter à la main dans `out`, puis à vérifier en jeu.
+- **Étape 1 en cours** : Biotech (1 312 entrées, 38 mods) et Construction (2 506, 43 mods) restent à traduire ; termes déjà validés (glossaire du 27/11/2026).
 - **Nouveaux textes de la réextraction du 24/11/2026** : reste `frozensnowfox.frozensnowfoxtweaks` (+135). Les mods qui ont des `TODO` : `Status-Translations.ps1 -Detail`.
 
 ### Images et fichiers de mots

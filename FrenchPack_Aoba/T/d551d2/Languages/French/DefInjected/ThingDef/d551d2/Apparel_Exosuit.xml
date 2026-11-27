@@ -18,4 +18,20 @@
   <!-- Contexte: ThingDef : texte associé à l'objet | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>bas de l'exosquelette</USAC_Apparel_ExoSkeleton.apparel.renderNodeProperties.1.debugLabel>
 
+  <!-- EN: adds {0} to covered body parts. The plates lose durability as they take damage.
+{1} -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>ajoute {0} aux parties du corps couvertes. Les plaques perdent en durabilité en encaissant des dégâts. {1}</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.durabilityDescKey>
+
+  <!-- EN: Durability can be replenished with {0}, restoring {1} points per unit. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>La durabilité se restaure avec {0}, à raison de {1} points par unité.</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillDescKey>
+
+  <!-- EN: replenish plates {0} ({1}x {2}) -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>restaurer les plaques {0} ({1}x {2})</USAC_Apparel_ExoSkeleton.comps.CompBulletproofPlate.refillVerbKey>
+
 </LanguageData>
