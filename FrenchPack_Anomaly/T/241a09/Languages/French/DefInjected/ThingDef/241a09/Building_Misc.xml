@@ -4,65 +4,53 @@
   <!-- EN: pit gate -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <!-- Auto (officiel) : à relire -->
   <UV_DreadmeldPitGate.label>fosse</UV_DreadmeldPitGate.label>
 
   <!-- EN: Fleshbeast lair -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
-  <!-- Auto (officiel) : à relire -->
   <UV_DreadmeldPitGate.portal.enteredLetterLabel>Repaire du monstre de chair</UV_DreadmeldPitGate.portal.enteredLetterLabel>
 
   <!-- EN: pit gate -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
-  <!-- Auto (officiel) : à relire -->
   <UV_HeartPitGate.label>fosse</UV_HeartPitGate.label>
 
   <!-- EN: Fleshbeast lair -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
-  <!-- Auto (officiel) : à relire -->
   <UV_HeartPitGate.portal.enteredLetterLabel>Repaire du monstre de chair</UV_HeartPitGate.portal.enteredLetterLabel>
 
   <!-- EN: ancient stockpile entrance -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
   <UV_AncientHatch.label>entrée de dépôt ancien</UV_AncientHatch.label>
 
   <!-- EN: The entrance to a long-abandoned subterranean facility. Hack it to open the hatch. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
   <UV_AncientHatch.description>L'entrée d'une installation souterraine abandonnée depuis longtemps. Piratez-la pour ouvrir la trappe.</UV_AncientHatch.description>
 
   <!-- EN: Hack to open. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_AncientHatch.comps.CompHackable.notHackedInspectString>Pirater pour ouvrir.</UV_AncientHatch.comps.CompHackable.notHackedInspectString>
 
   <!-- EN: {HACKER_labelShort} has finished hacking {SUBJECT_labelNoParenthesisDef}. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {HACKER_labelShort} {SUBJECT_labelNoParenthesisDef} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_AncientHatch.comps.CompHackable.hackedMessage>{HACKER_labelShort} a terminé de pirater {SUBJECT_labelNoParenthesisDef}.</UV_AncientHatch.comps.CompHackable.hackedMessage>
 
   <!-- EN: Seal entrance -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_AncientHatch.comps.CompSealable.sealCommandLabel>Sceller l'entrée</UV_AncientHatch.comps.CompSealable.sealCommandLabel>
 
   <!-- EN: Cannot seal -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_AncientHatch.comps.CompSealable.cannotSealLabel>Impossible à sceller</UV_AncientHatch.comps.CompSealable.cannotSealLabel>
 
   <!-- EN: Permanently sealed. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_AncientHatch.comps.CompSealable.sealedInspectString>Scellé définitivement.</UV_AncientHatch.comps.CompSealable.sealedInspectString>
 
   <!-- EN: Sealed -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_AncientHatch.comps.CompSealable.cannotEnterLabel>Scellé</UV_AncientHatch.comps.CompSealable.cannotEnterLabel>
 
 </LanguageData>

@@ -9,13 +9,11 @@
   <!-- EN: pirate -->
   <!-- Contexte: FactionDef : membre (singulier) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (officiel) : à relire -->
   <VFEP_PlayerPirate.pawnSingular>pirate</VFEP_PlayerPirate.pawnSingular>
 
   <!-- EN: pirates -->
   <!-- Contexte: FactionDef : membres (pluriel) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (officiel) : à relire -->
   <VFEP_PlayerPirate.pawnsPlural>pirates</VFEP_PlayerPirate.pawnsPlural>
 
   <!-- EN: leader -->

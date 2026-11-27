@@ -3,7 +3,6 @@
 
   <!-- EN: knight -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Knight51.titleShort>chevalier</VFEM_Knight51.titleShort>
 
   <!-- EN: merchant -->
@@ -24,12 +23,10 @@
 
   <!-- EN: noble -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_NobleHeir53.titleShort>noble</VFEM_NobleHeir53.titleShort>
 
   <!-- EN: diplomat -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Diplomat58.titleShort>diplomate</VFEM_Diplomat58.titleShort>
 
   <!-- EN: commander -->
@@ -42,7 +39,6 @@
 
   <!-- EN: royal guard -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_RoyalGuard64.title>garde royal</VFEM_RoyalGuard64.title>
 
   <!-- EN: guard -->
@@ -55,22 +51,18 @@
 
   <!-- EN: heir -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_LordsHeir66.titleShort>héritier</VFEM_LordsHeir66.titleShort>
 
   <!-- EN: noble -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_HighNoble68.titleShort>noble</VFEM_HighNoble68.titleShort>
 
   <!-- EN: diplomat -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_NobleDiplomat69.titleShort>diplomate</VFEM_NobleDiplomat69.titleShort>
 
   <!-- EN: spymaster -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_MasterOfWhispers72.titleShort>maître espion</VFEM_MasterOfWhispers72.titleShort>
 
   <!-- EN: commander -->
@@ -81,14 +73,22 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_CommanderOfTheWatch73.titleShortFemale>commandant</VFEM_CommanderOfTheWatch73.titleShortFemale>
 
+  <!-- EN: trainer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_WarBeastTrainer80.titleShort>dresseur</VFEM_WarBeastTrainer80.titleShort>
+
+  <!-- EN: trainer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_WarBeastTrainer80.titleShortFemale>dresseuse</VFEM_WarBeastTrainer80.titleShortFemale>
+
   <!-- EN: knight -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_LandedKnight87.titleShort>chevalier</VFEM_LandedKnight87.titleShort>
 
   <!-- EN: patron -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_VillagePatron95.titleShort>mécène</VFEM_VillagePatron95.titleShort>
 
   <!-- EN: priest -->
@@ -101,12 +101,10 @@
 
   <!-- EN: scholar -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_IdeologicalScholar97.titleShort>savant</VFEM_IdeologicalScholar97.titleShort>
 
   <!-- EN: keeper -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_KeeperOfRelics98.titleShort>gardien</VFEM_KeeperOfRelics98.titleShort>
 
 </LanguageData>

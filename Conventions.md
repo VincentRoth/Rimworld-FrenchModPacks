@@ -25,6 +25,7 @@ Pour chaque mod, et pour chaque famille, avant la traduction complète :
 
 Pendant la traduction :
 - **Formes de PawnKind** (`labelPlural`, `labelFemale`, `labelFemalePlural`) : la mémoire de traduction les remplit avec le masculin singulier, il faut les accorder à la main.
+- **Forme féminine des traits** (`degreeDatas.<degré>.labelFemale`, décision du 27/11/2026) : extraite pour chaque degré de trait, absente de l'anglais. Écrire le libellé accordé (« repoussante », « travailleuse acharnée »), ou recopier le libellé s'il est invariable (« beauté angélique », « pyromane »). Comme l'officiel (37 traits de Core et Biotech : « abrasive », « nerveuse »).
 - **Élision** : « de » et « que » devant une voyelle ou un h muet (« prothèse d'orteil », jamais « de orteil »).
 - **Symboles** (`{PAWN_...}`, `[PAWN_...]`, `{0}`, `TargetA`) : les garder tels quels. Les possessifs anglais peuvent disparaître si le français n'en a pas besoin.
 
@@ -121,6 +122,7 @@ L'officiel accorde les textes qui parlent d'un colon avec la syntaxe de genre du
 - Utiliser cette syntaxe dès qu'un adjectif ou un participe se rapporte à un colon nommé par un symbole (`{PAWN_nameDef}`, `[PAWN_nameDef]`…).
 - Elle s'emploie aussi **sans symbole dans l'anglais**, quand le texte parle du colon concerné : humeurs à la 1re personne (« détendu{PAWN_gender ? : e} »), descriptions de souvenirs, etc. Les possessifs anglais (`{PAWN_possessive}`) peuvent être omis quand le français n'en a pas besoin (« son », « sa »).
 - Les libellés de PawnKind ont des formes au féminin et au pluriel (`labelFemale`, `labelPlural`, `labelFemalePlural`). Les accorder, ne pas recopier le masculin singulier.
+- Les traits aussi (`degreeDatas.<degré>.labelFemale`) : le jeu affiche cette forme pour une colonne (`TraitDegreeData.GetLabelFor`), sinon `label`. Pas de syntaxe `{PAWN_gender ? … }` dans le libellé d'un trait : la forme féminine a sa propre clé.
 - Accorder aussi les métiers et noms de personne (`{PAWN_gender ? livreur : livreuse}`, `{PAWN_gender ? un : une} enfant`) et les pronoms écrits en dur (`{PAWN_gender ? Il : Elle}`). Sauf « colon », qui n'a pas de féminin (glossaire).
 - `[PAWN_pronoun]` donne « il » ou « elle » : ne pas l'élider (`S'[PAWN_pronoun]` donnerait « S'elle ») ; écrire `{PAWN_gender ? S'il : Si elle}`. `[PAWN_objective]` (« le »/« la ») ne remplace pas « l' » devant un auxiliaire : `l'a formé{PAWN_gender ? : e}`.
 - Vérifié en jeu (22/11/2026) : humeurs, historiques, lettres d'états mentaux. Dans la grammaire (interactions, règles de nom), même syntaxe avec le préfixe du symbole (`{RECIPIENT_gender ? : e}`) ; le résolveur la traite (`GrammarResolver.ResolveAllFunctions`). Deux colons au pluriel : masculin par défaut.

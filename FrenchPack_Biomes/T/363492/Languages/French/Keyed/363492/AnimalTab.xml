@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: {0} x{1} -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <AnimalTab.GatherableTip>{0} x{1}</AnimalTab.GatherableTip>
+
   <!-- EN: All -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <AnimalTab.All>Tout</AnimalTab.All>

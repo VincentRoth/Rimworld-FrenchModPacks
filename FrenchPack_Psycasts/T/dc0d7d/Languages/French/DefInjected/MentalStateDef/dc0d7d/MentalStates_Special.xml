@@ -4,7 +4,6 @@
   <!-- EN: {0}'s rage has come to an end. -->
   <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (officiel) : à relire -->
   <VPE_Manhunter.recoveryMessage>La rage de {0} a pris fin.</VPE_Manhunter.recoveryMessage>
 
   <!-- EN: fleeing -->
@@ -13,7 +12,6 @@
 
   <!-- EN: flee -->
   <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
-  <!-- Auto (officiel) : à relire -->
   <VPE_Flee.beginLetterLabel>fuite</VPE_Flee.beginLetterLabel>
 
 </LanguageData>

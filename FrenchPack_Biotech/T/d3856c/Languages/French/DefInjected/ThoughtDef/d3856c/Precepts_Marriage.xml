@@ -17,4 +17,9 @@
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <RS_Marriage_Abhorrent_IsMarried_Social.stages.married.label>marié{PAWN_gender ? : e}</RS_Marriage_Abhorrent_IsMarried_Social.stages.married.label>
 
+  <!-- EN: married -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <RS_Marriage_Abhorrent_IsMarried_Social.stages.married.labelSocial>marié{PAWN_gender ? : e}</RS_Marriage_Abhorrent_IsMarried_Social.stages.married.labelSocial>
+
 </LanguageData>

@@ -43,6 +43,16 @@
     <li>charmweaverInfo-&gt;(*Gray)À propos des tisseurs de charme : les tisseurs de charme sont des surhumains sans âge, alimentés par des archites créés par l'archotech dans le sang. Ils sont d'une beauté inhumaine et extrêmement manipulateurs. Ils peuvent séduire n'importe quel colon et en faire un asservi loyal. De plus, ils sont insensibles à la température et guérissent vite de toute blessure. Le prix à payer : ils doivent consommer de l'hémogène issu de sang humain pour survivre et peuvent facilement tomber enceintes, et porter plusieurs grossesses en même temps. Ils sont facilement tués au combat par n'importe quel moyen.(/Gray)</li>
   </RS_SeekingSafety.questDescriptionRules.rulesStrings>
 
+  <!-- EN: {BASELABEL} chasing [../joiner_nameDef] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASELABEL} [../joiner_nameDef] -->
+  <RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>{BASELABEL} à la poursuite de [../joiner_nameDef]</RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>
+
+  <!-- EN: {BASETEXT}\n              \nThe [enemyFaction_pawnsPlural] have come to get [../joiner_nameDef]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [enemyFaction_pawnsPlural] [../joiner_nameDef] -->
+  <RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>{BASETEXT}\n\nLes [enemyFaction_pawnsPlural] sont venus chercher [../joiner_nameDef].</RS_SeekingSafety.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>
+
   <!-- EN: 
     <li>questName->[weaver2Adjective] [weaver2Noun]</li>
     <li>weaver2Adjective->seeking</li>
@@ -84,6 +94,16 @@
     <li>questDescription-&gt;Une tisseuse de charme nommée [joiner_nameDef] cherche un endroit sûr où se faire oublier et se cacher d'un groupe de zélotes qui ont détruit son cercle. Si vous acceptez, [joiner_nameDef] rejoindra votre colonie, mais il y a une petite chance que les zélotes qui la traquent attaquent votre colonie. Vous pouvez trahir la tisseuse de charme et l'attaquer.\n\n[charmweaverInfo]</li>
     <li>charmweaverInfo-&gt;(*Gray)À propos des tisseurs de charme : les tisseurs de charme sont des surhumains sans âge, alimentés par des archites créés par l'archotech dans le sang. Ils sont d'une beauté inhumaine et extrêmement manipulateurs. Ils peuvent séduire n'importe quel colon et en faire un asservi loyal. De plus, ils sont insensibles à la température et guérissent vite de toute blessure. Le prix à payer : ils doivent consommer de l'hémogène issu de sang humain pour survivre et peuvent facilement tomber enceintes, et porter plusieurs grossesses en même temps. Ils sont facilement tués au combat par n'importe quel moyen.(/Gray)</li>
   </RS_SeekingSafety_Intro.questDescriptionRules.rulesStrings>
+
+  <!-- EN: {BASELABEL} chasing [../joiner_nameDef] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASELABEL} [../joiner_nameDef] -->
+  <RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>{BASELABEL} à la poursuite de [../joiner_nameDef]</RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.5.value.slateRef>
+
+  <!-- EN: {BASETEXT}\n              \nThe [enemyFaction_pawnsPlural] have come to get [../joiner_nameDef]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {BASETEXT} [enemyFaction_pawnsPlural] [../joiner_nameDef] -->
+  <RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>{BASETEXT}\n\nLes [enemyFaction_pawnsPlural] sont venus chercher [../joiner_nameDef].</RS_SeekingSafety_Intro.root.nodes.Chance.node.nodes.Delay-0.node.parms.6.value.slateRef>
 
   <!-- EN: 
     <li>rewardDescription->a [joiner_age]-year-old [joiner_title] named [joiner_nameDef] will arrive and join you. [joiner_relationInfo]</li>

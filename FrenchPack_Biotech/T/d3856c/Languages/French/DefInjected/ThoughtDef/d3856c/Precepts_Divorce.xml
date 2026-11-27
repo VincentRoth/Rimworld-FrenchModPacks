@@ -17,6 +17,11 @@
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <RS_Divorce_Abhorrent_BrokeUp_Social.stages.divorced_their_partner.label>a divorcé de son partenaire</RS_Divorce_Abhorrent_BrokeUp_Social.stages.divorced_their_partner.label>
 
+  <!-- EN: divorced their partner -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RS_Divorce_Abhorrent_BrokeUp_Social.stages.divorced_their_partner.labelSocial>a divorcé de son partenaire</RS_Divorce_Abhorrent_BrokeUp_Social.stages.divorced_their_partner.labelSocial>
+
   <!-- EN: divorced {0} -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Conserver tels quels : {0} -->
@@ -32,5 +37,10 @@
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <RS_Divorce_Horrible_BrokeUp_Social.stages.divorced_their_partner.label>a divorcé de son partenaire</RS_Divorce_Horrible_BrokeUp_Social.stages.divorced_their_partner.label>
+
+  <!-- EN: divorced their partner -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RS_Divorce_Horrible_BrokeUp_Social.stages.divorced_their_partner.labelSocial>a divorcé de son partenaire</RS_Divorce_Horrible_BrokeUp_Social.stages.divorced_their_partner.labelSocial>
 
 </LanguageData>

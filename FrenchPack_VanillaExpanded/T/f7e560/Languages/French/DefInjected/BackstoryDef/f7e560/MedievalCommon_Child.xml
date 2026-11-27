@@ -3,8 +3,17 @@
 
   <!-- EN: apprentice -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_BlacksmithsApprentice103.titleShort>apprenti</VFEM_BlacksmithsApprentice103.titleShort>
+
+  <!-- EN: farmhand -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_FarmersChild104.titleShort>garçon de ferme</VFEM_FarmersChild104.titleShort>
+
+  <!-- EN: farmhand -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_FarmersChild104.titleShortFemale>fille de ferme</VFEM_FarmersChild104.titleShortFemale>
 
   <!-- EN: hunter -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -14,15 +23,38 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_HuntersChild108.titleShortFemale>chasseur</VFEM_HuntersChild108.titleShortFemale>
 
+  <!-- EN: laborer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_EarlyLaborer115.titleShort>ouvrier</VFEM_EarlyLaborer115.titleShort>
+
+  <!-- EN: laborer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_EarlyLaborer115.titleShortFemale>ouvrière</VFEM_EarlyLaborer115.titleShortFemale>
+
+  <!-- EN: scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_StreetScavenger121.titleShort>récupérateur</VFEM_StreetScavenger121.titleShort>
+
+  <!-- EN: scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_StreetScavenger121.titleShortFemale>récupératrice</VFEM_StreetScavenger121.titleShortFemale>
+
   <!-- EN: outcast -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Outcast122.titleShort>rejeté</VFEM_Outcast122.titleShort>
 
   <!-- EN: thief -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Pickpocket123.titleShort>voleur</VFEM_Pickpocket123.titleShort>
+
+  <!-- EN: thief -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_Pickpocket123.titleShortFemale>voleuse</VFEM_Pickpocket123.titleShortFemale>
 
   <!-- EN: hoarder -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -42,7 +74,6 @@
 
   <!-- EN: keeper -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_HearthKeeper134.titleShort>gardien</VFEM_HearthKeeper134.titleShort>
 
   <!-- EN: gatherer -->
@@ -52,5 +83,25 @@
   <!-- EN: gatherer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <VFEM_VillageGatherer135.titleShortFemale>collecteur</VFEM_VillageGatherer135.titleShortFemale>
+
+  <!-- EN: farmhand -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_FarmsteadHand138.titleShort>garçon de ferme</VFEM_FarmsteadHand138.titleShort>
+
+  <!-- EN: farmhand -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_FarmsteadHand138.titleShortFemale>fille de ferme</VFEM_FarmsteadHand138.titleShortFemale>
+
+  <!-- EN: storyteller -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_ClanStoryteller140.titleShort>conteur</VFEM_ClanStoryteller140.titleShort>
+
+  <!-- EN: storyteller -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_ClanStoryteller140.titleShortFemale>conteuse</VFEM_ClanStoryteller140.titleShortFemale>
 
 </LanguageData>

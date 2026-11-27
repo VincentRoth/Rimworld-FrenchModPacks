@@ -23,4 +23,15 @@
   <!-- Auto (officiel) : à relire -->
   <VWE_Arrow_Painful.deathMessage>{0} a été tu{PAWN_gender ? é : ée : é(e)} par une flèche.</VWE_Arrow_Painful.deathMessage>
 
+  <!-- EN: blunt -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : victor.wallsaresolid) : à relire -->
+  <VWE_StunBlunt.label>contondant</VWE_StunBlunt.label>
+
+  <!-- EN: {0} has been beaten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : victor.wallsaresolid) : à relire -->
+  <VWE_StunBlunt.deathMessage>{0} a été tabass{PAWN_gender ? é : ée : é(e)} à mort.</VWE_StunBlunt.deathMessage>
+
 </LanguageData>

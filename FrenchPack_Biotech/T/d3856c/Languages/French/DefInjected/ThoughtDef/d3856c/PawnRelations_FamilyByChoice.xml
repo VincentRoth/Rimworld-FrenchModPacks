@@ -46,6 +46,11 @@
   <!-- Limite: ~27 car. (EN: 19) max=27 -->
   <RS_KilledMyCoSpouse.stages.killed_my_cospouse.label>a tué mon co-conjoint</RS_KilledMyCoSpouse.stages.killed_my_cospouse.label>
 
+  <!-- EN: killed my co-spouse -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <RS_KilledMyCoSpouse.stages.killed_my_cospouse.labelSocial>a tué mon co-conjoint</RS_KilledMyCoSpouse.stages.killed_my_cospouse.labelSocial>
+
   <!-- EN: co-spouse sold -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->

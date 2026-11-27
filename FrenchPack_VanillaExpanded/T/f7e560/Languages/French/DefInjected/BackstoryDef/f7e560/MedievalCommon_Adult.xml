@@ -27,32 +27,36 @@
 
   <!-- EN: cook -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_VillageCook09.titleShort>cuisinier</VFEM_VillageCook09.titleShort>
+
+  <!-- EN: cook -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_VillageCook09.titleShortFemale>cuisinière</VFEM_VillageCook09.titleShortFemale>
 
   <!-- EN: weaver -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Weaver11.title>tisserand</VFEM_Weaver11.title>
 
   <!-- EN: weaver -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Weaver11.titleShort>tisserand</VFEM_Weaver11.titleShort>
 
   <!-- EN: archer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Archer22.title>archer</VFEM_Archer22.title>
 
   <!-- EN: archer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Archer22.titleShort>archer</VFEM_Archer22.titleShort>
+
+  <!-- EN: archer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_Archer22.titleFemale>archère</VFEM_Archer22.titleFemale>
 
   <!-- EN: squire -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Squire23.titleShort>écuyer</VFEM_Squire23.titleShort>
 
   <!-- EN: mercenary -->
@@ -73,42 +77,49 @@
 
   <!-- EN: outlaw -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Outlaw33.titleShort>hors-la-loi</VFEM_Outlaw33.titleShort>
 
   <!-- EN: scavenger -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Scavenger34.title>récupérateur</VFEM_Scavenger34.title>
+
+  <!-- EN: scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_Scavenger34.titleShort>récupérateur</VFEM_Scavenger34.titleShort>
+
+  <!-- EN: scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_Scavenger34.titleFemale>récupératrice</VFEM_Scavenger34.titleFemale>
+
+  <!-- EN: scavenger -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VFEM_Scavenger34.titleShortFemale>récupératrice</VFEM_Scavenger34.titleShortFemale>
 
   <!-- EN: vagabond -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Vagabond35.title>vagabond</VFEM_Vagabond35.title>
 
   <!-- EN: vagabond -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Vagabond35.titleShort>vagabond</VFEM_Vagabond35.titleShort>
 
   <!-- EN: herbalist -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Herbalist36.title>phytothérapeute</VFEM_Herbalist36.title>
 
   <!-- EN: herbalist -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Herbalist36.titleShort>herboriste</VFEM_Herbalist36.titleShort>
 
   <!-- EN: blacksmith -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Blacksmith37.title>forgeron</VFEM_Blacksmith37.title>
 
   <!-- EN: blacksmith -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Blacksmith37.titleShort>forgeron</VFEM_Blacksmith37.titleShort>
 
   <!-- EN: healer -->
@@ -129,12 +140,10 @@
 
   <!-- EN: butler -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Butler45.titleShort>majordome</VFEM_Butler45.titleShort>
 
   <!-- EN: pickpocket -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Pickpocket46.titleShort>pickpocket</VFEM_Pickpocket46.titleShort>
 
   <!-- EN: bandit -->
@@ -155,7 +164,6 @@
 
   <!-- EN: smuggler -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VFEM_Smuggler49.title>trafiquant</VFEM_Smuggler49.title>
 
 </LanguageData>

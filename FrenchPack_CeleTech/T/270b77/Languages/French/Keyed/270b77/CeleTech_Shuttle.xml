@@ -61,6 +61,10 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Main_Module>Module</CT_Shuttle_Main_Module>
 
+  <!-- EN: Construction -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <CT_Shuttle_Main_Construction>Construction</CT_Shuttle_Main_Construction>
+
   <!-- EN: Required -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
   <CT_Shuttle_Main_Required>Requis</CT_Shuttle_Main_Required>
@@ -80,6 +84,10 @@
   <!-- EN: Disabled -->
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <CT_Shuttle_Main_Disabled>Désactivé</CT_Shuttle_Main_Disabled>
+
+  <!-- EN: Empty -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_Main_Empty>Vide</CT_Shuttle_Main_Empty>
 
   <!-- EN: Cargo -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
@@ -242,6 +250,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CT_Shuttle_No>Non</CT_Shuttle_No>
 
+  <!-- EN: Empty -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_Empty>Vide</CT_Shuttle_Empty>
+
   <!-- EN: Shield -->
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
   <CT_Shuttle_ShieldSection>Bouclier</CT_Shuttle_ShieldSection>
@@ -312,6 +324,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_UI_SegmentInstall_Status_Locked>Verrouillés</CT_Shuttle_UI_SegmentInstall_Status_Locked>
+
+  <!-- EN: Remove segment -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessvehicles) : à relire -->
+  <CT_Shuttle_UI_RemoveSegmentMenu>Retirer le segment</CT_Shuttle_UI_RemoveSegmentMenu>
 
   <!-- EN: Cargo -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
@@ -463,9 +480,17 @@
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_QuickAction_Launch>Décoller</CT_Shuttle_QuickAction_Launch>
 
+  <!-- EN: Select all -->
+  <!-- Auto (mémoire de traduction, autre mod : tomblenz.bettergeneui) : à relire -->
+  <CT_Shuttle_Crew_UnloadSelectAll>Tout sélectionner</CT_Shuttle_Crew_UnloadSelectAll>
+
   <!-- EN: Return -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_ShuttleCrew_DetailsClose>Retour</CT_ShuttleCrew_DetailsClose>
+
+  <!-- EN: View details -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_ShuttleCrew_ViewDetails>Voir le détail</CT_ShuttleCrew_ViewDetails>
 
   <!-- EN: Needs -->
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
@@ -478,6 +503,10 @@
   <!-- EN: No -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CT_ShuttleCrew_No>Non</CT_ShuttleCrew_No>
+
+  <!-- EN: Patient -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <CT_ShuttleCrew_Patient>Patient</CT_ShuttleCrew_Patient>
 
   <!-- EN: Pending -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -514,6 +543,10 @@
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <CT_Shuttle_HabitatJoyConfig_Clean>Propre</CT_Shuttle_HabitatJoyConfig_Clean>
 
+  <!-- EN: Summary -->
+  <!-- Auto (mémoire de traduction, autre mod : zhuma.xenotypesummary) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_Summary>Résumé</CT_Shuttle_HabitatJoyConfig_Summary>
+
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <CT_Shuttle_HabitatJoyConfig_Reset>Réinitialiser</CT_Shuttle_HabitatJoyConfig_Reset>
@@ -529,6 +562,11 @@
   <!-- EN: Select -->
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <CT_Shuttle_MedicalSurgery_Select>Sélectionner</CT_Shuttle_MedicalSurgery_Select>
+
+  <!-- EN: {0} x{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_MedicalSurgery_MaterialCount>{0} x{1}</CT_Shuttle_MedicalSurgery_MaterialCount>
 
   <!-- EN: active -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -623,6 +661,10 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_AutoWorkTable_ModuleLine>{0} ({1})</CT_Shuttle_AutoWorkTable_ModuleLine>
 
+  <!-- EN: Remaining -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_AutoWorkTable_RemainingCount>Reste</CT_Shuttle_AutoWorkTable_RemainingCount>
+
   <!-- EN: Pause -->
   <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
   <CT_Shuttle_AutoWorkTable_Pause>Pause</CT_Shuttle_AutoWorkTable_Pause>
@@ -707,6 +749,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Processing_Ingredient_Ready>Prêts</CT_Shuttle_Processing_Ingredient_Ready>
 
+  <!-- EN: Stock -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_Processing_Ingredient_Stock>Stock</CT_Shuttle_Processing_Ingredient_Stock>
+
   <!-- EN: work -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_Processing_Unit_WorkLower>travailler</CT_Shuttle_Processing_Unit_WorkLower>
@@ -765,9 +811,17 @@
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_LoadCargo_Remove>Retirer</CT_Shuttle_LoadCargo_Remove>
 
+  <!-- EN: Remaining -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_LoadCargo_Remaining>Reste</CT_Shuttle_LoadCargo_Remaining>
+
   <!-- EN: Ready -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_LoadCargo_Ready>Prêts</CT_Shuttle_LoadCargo_Ready>
+
+  <!-- EN: Item -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_LoadCargo_TableItem>Objet</CT_Shuttle_LoadCargo_TableItem>
 
   <!-- EN: Cargo -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
@@ -864,6 +918,11 @@
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
   <CT_Shuttle_Hull_Status_Critical>Critique</CT_Shuttle_Hull_Status_Critical>
 
+  <!-- EN: {0} x{1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_HullRepair_CostSummaryItem>{0} x{1}</CT_Shuttle_HullRepair_CostSummaryItem>
+
   <!-- EN: Settings -->
   <!-- Contexte: Titre de fenêtre ou d'en-tête -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
@@ -889,6 +948,11 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
   <CT_Shuttle_Settings_Category_Advanced>Avancé</CT_Shuttle_Settings_Category_Advanced>
+
+  <!-- EN: Reset defaults -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : saltgin.growthmomentreroll) : à relire -->
+  <CT_Shuttle_Settings_ResetDefaults>Valeurs par défaut</CT_Shuttle_Settings_ResetDefaults>
 
   <!-- EN: Performance -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -962,6 +1026,10 @@
   <!-- EN: Close -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Paint_Close>Fermer</CT_Shuttle_Paint_Close>
+
+  <!-- EN: Reset defaults -->
+  <!-- Auto (mémoire de traduction, autre mod : saltgin.growthmomentreroll) : à relire -->
+  <CT_Shuttle_Paint_ResetDefaults>Valeurs par défaut</CT_Shuttle_Paint_ResetDefaults>
 
   <!-- EN: Preview -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
@@ -1103,6 +1171,10 @@
   <!-- EN: Loaded -->
   <!-- Auto (mémoire de traduction, autre mod : joseasoler.tradingoptions) : à relire -->
   <CT_Shuttle_WeaponAmmo_Loaded>Fortunée</CT_Shuttle_WeaponAmmo_Loaded>
+
+  <!-- EN: Stock -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_WeaponAmmo_Stock>Stock</CT_Shuttle_WeaponAmmo_Stock>
 
   <!-- EN: {0} - {1} -->
   <!-- Contexte: Option / entrée de menu -->
@@ -1271,6 +1343,11 @@
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_Unload_RemoveSelection>Retirer</CT_Shuttle_Unload_RemoveSelection>
 
+  <!-- EN: Available: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CT_Shuttle_Unload_AvailableCount>Disponible : {0}</CT_Shuttle_Unload_AvailableCount>
+
   <!-- EN: Filter -->
   <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
   <CT_Shuttle_AutoWorkTable_Filter>Filtre</CT_Shuttle_AutoWorkTable_Filter>
@@ -1278,5 +1355,9 @@
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Performance_Module>Module</CT_Shuttle_Performance_Module>
+
+  <!-- EN: Construction -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <CT_Shuttle_Performance_Phase_Construction>Construction</CT_Shuttle_Performance_Phase_Construction>
 
 </LanguageData>

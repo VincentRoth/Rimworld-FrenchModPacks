@@ -18,6 +18,8 @@ Aucun écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historiqu
 
 ## 2. Décisions en attente
 
+- **Museums : libellés des enseignes** (`SelectableExtraGraphicEntry.label`, 3 entrées « Archaeology »… traduites, passées en `OBSOLETE` le 27/11/2026). Le mod retrouve le choix sauvegardé en comparant ce libellé (`PostExposeData`) : traduit, une partie déjà sauvegardée en anglais perd son choix d'enseigne (une fois) ; non traduit, le menu reste en anglais. Exclu par la règle « champ servant d'identifiant » ; le rétablir demanderait une exception dans l'outil.
+
 - **Remplacer le message officiel des navettes** (mis de côté le 22/11/2026, décision de l'utilisateur). Nos 10 navettes de mods disent depuis le 22/11 « {0} peut de nouveau décoller. » (tournure neutre, Conventions §6, voir `Dette_historique.md`). L'officiel garde sa faute de genre sur sa propre navette (`PassengerShuttle`, Odyssey : « {0} est prêt à être lancé à nouveau. ») et sur le vaisseau gravitationnel (Keyed `GravshipReadyToLaunch`, nom choisi par le joueur). Remplacer l'officiel est possible : vérifié dans le code le 22/11/2026, pour une clé DefInjected comme pour une clé Keyed, le dernier fichier chargé l'emporte (`SetOrAdd`), et le pack est chargé après les DLC. Le jeu ajoute seulement une ligne « Duplicate … translation key » au rapport de traduction. Il faudrait un dossier du pack pour Odyssey (`ludeon.rimworld.odyssey`), qui n'existe pas encore dans `out\`.
 
 ## 3. À vérifier en jeu (utilisateur)
@@ -30,7 +32,14 @@ Aucun écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historiqu
 ### Traductions
 
 - **Ascension Megacorp** (`aoba.usac.core`) : 2 `slateRef` de quête restent en anglais (`storeSitePartsAs` de l'avant-poste, `dutyDescription` du prêt de colons) : leur valeur est un bloc XML `<rulesStrings>` dans une chaîne, que la feuille de traduction ne sait pas réécrire sans casser l'échappement. À traiter à la main dans `out`, puis à vérifier en jeu.
-- **Étape 1 en cours** : Biotech (1 312 entrées, 38 mods) et Construction (2 506, 43 mods) restent à traduire ; termes déjà validés (glossaire du 27/11/2026).
+- **Plan de fin du pack** (révisé le 27/11/2026) : étape 1 = Progression, Aoba, Biotech (finies), puis Construction (2 507 entrées, 43 mods ; termes validés) et Production (820, 25 mods ; avancée de la fin du plan à la demande de l'utilisateur) ; étape 2 = Factions, Colons, Biomes, Ideologie, Anomaly, Equipement ; étape 3 = Interface, Vehicules, Psycasts, Odyssey, Implants, CeleTech, Other ; étape 4 = Alpha puis Vanilla Expanded ; étape 5 = finition (images, fichiers de mots, audits, test en jeu, publication).
+- **Biotech terminée le 27/11/2026** (100 %, 57 mods). À relire en jeu : historiques de Childhood Backstories (titres féminins ajoutés, descriptions accordées par `{PAWN_gender ? … }`), longue description de quête de garderie d'Orphanage and Daycare (règles réécrites, `{lodgers0_gender ? un : une}`, `{asker_gender ? … }`). Termes non encore au glossaire, repris de l'officiel ou d'usage courant : « moment de croissance » (growth moment), « relancer » (reroll), « psycharmeur » (Highmate, officiel), « extrudeur / scanner de sous-noyau » (officiel), « fournisseur de mécatechnologie ». Listes de noms inventés de The Gilded Spiral laissées en anglais (Conventions §1).
+- **Réextraction du 27/11/2026** (105 mods : traits, scénarios, compétences, quêtes, champs servant d'identifiant ; 21 555 traductions conservées) : nouvelles entrées à `TODO`, à traduire :
+  - 139 formes féminines de traits (`degreeDatas.<degré>.labelFemale`, Conventions) : accorder, ou recopier le libellé invariable ;
+  - 122 noms et descriptions de scénarios (`scenario.name`, `scenario.description`) : 79 préremplis le 27/11 avec la traduction de `label`/`description` de la même def, au même texte anglais (commentaire « Auto (même texte que label de la def) : à relire », 11 mods, synchronisés) ; les 49 autres attendent la traduction du libellé de leur mod (mods encore à `TODO`) : `--fill-tm` les remplira ensuite (passe « même def » ajoutée à l'outil le 27/11) ;
+  - 30 textes de quête (nœuds profonds, `SlateRef<object>`) ; 119 Keyed nouveaux de New Ritual Reward (mise à jour du mod).
+  - Passés en `OBSOLETE` (sans effet en jeu) : `textKey`/`labelKey` (identifiants, voir `--audit-keys`), textes de quête vanilla attribués à tort à Better Exploration Loot et MHLAC (ce dernier n'a aucun patch), 2 clés `Fabrication.modExtensions.1` de ProgressionLESS Education (indice d'extension, cause non liée aux changements du jour).
+  - Synchronisé le 27/11 : les 15 mods du pack dont les traductions ont changé.
 - **Nouveaux textes de la réextraction du 24/11/2026** : reste `frozensnowfox.frozensnowfoxtweaks` (+135). Les mods qui ont des `TODO` : `Status-Translations.ps1 -Detail`.
 
 ### Images et fichiers de mots
@@ -76,6 +85,9 @@ Détail des majuscules gardées avant le 22/11 et relecture globale : `Dette_his
 - defName commençant par un chiffre : clé écrite comme balise XML invalide, tout le fichier est rejeté ; l'outil écrit `<rep>` depuis le 24/11/2026. Essayé seulement hors du jeu (`matathias.empire`) : aucun mod de `out\` n'en a besoin.
 - TKey des quêtes (24/11/2026) : `TKeySystem.BuildMappings` n'utilise que `TKeySystemHardcodedMapping` (Core et DLC) ; les attributs `TKey` des mods sont ignorés.
 - Handles de liste (24/11/2026) : `TranslationHandleUtility.NormalizedHandle` met `_` devant une valeur toute en chiffres ; une clé `stages.1` est lue comme un rang.
+- Traits au féminin (27/11/2026) : `TraitDegreeData.GetLabelFor(Gender)` renvoie `labelFemale` pour une colonne s'il est renseigné, sinon `label` (`labelMale` existe aussi, inutile : `label` est au masculin).
+- Scénarios (27/11/2026) : `ScenarioDef.PostLoad` copie `label` et `description` dans `scenario.name` / `scenario.description` avant l'injection ; la liste des scénarios affiche ces champs, une traduction de `label` seule n'y apparaît pas. Même schéma pour `SkillDef.label` (copie de `skillLabel`).
+- Defs générées (27/11/2026) : `PlayDataLoader` injecte les traductions (`InjectIntoData_BeforeImpliedDefs`) avant `GenerateImpliedDefs_PreResolve` ; recettes `Make_*`, terrains de roche, catégories de touches sont composés avec le Keyed et les libellés déjà traduits, sans clé à fournir.
 - `TradeRequest.LetterTextFavorReceiver` (24/11/2026) : « Qui doit recevoir la faveur [asker_faction_royalFavorLabel]… » est la phrase officielle ; gardée telle quelle dans Trader Ships, Better Traders Guild et Alpha Crafts (décision de l'utilisateur).
 
 ## Suivi

@@ -6,20 +6,40 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <RS_IsThrall.stages.enthralled.label>asservi</RS_IsThrall.stages.enthralled.label>
 
+  <!-- EN: enthralled -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RS_IsThrall.stages.enthralled.labelSocial>asservi</RS_IsThrall.stages.enthralled.labelSocial>
+
   <!-- EN: enthralled under the same master -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~44 car. (EN: 32) max=44 -->
   <RS_IsThrallSameMaster.stages.enthralled_under_the_same_master.label>asservi au même maître</RS_IsThrallSameMaster.stages.enthralled_under_the_same_master.label>
+
+  <!-- EN: enthralled under the same master -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <RS_IsThrallSameMaster.stages.enthralled_under_the_same_master.labelSocial>asservi au même maître</RS_IsThrallSameMaster.stages.enthralled_under_the_same_master.labelSocial>
 
   <!-- EN: killed my master -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <RS_KilledMyMaster.stages.killed_my_master.label>a tué mon maître</RS_KilledMyMaster.stages.killed_my_master.label>
 
+  <!-- EN: killed my master -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RS_KilledMyMaster.stages.killed_my_master.labelSocial>a tué mon maître</RS_KilledMyMaster.stages.killed_my_master.labelSocial>
+
   <!-- EN: killed my thrall -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
   <RS_KilledMyThrall.stages.killed_my_thrall.label>a tué mon asservi</RS_KilledMyThrall.stages.killed_my_thrall.label>
+
+  <!-- EN: killed my thrall -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <RS_KilledMyThrall.stages.killed_my_thrall.labelSocial>a tué mon asservi</RS_KilledMyThrall.stages.killed_my_thrall.labelSocial>
 
   <!-- EN: got some lovin' -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -29,6 +49,11 @@
   <!-- EN: There's nothing like a tumble between the sheets with my master. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
   <RS_GotSomeLovinThrall.stages.got_some_lovin.description>Rien ne vaut une partie de jambes en l'air avec mon maître.</RS_GotSomeLovinThrall.stages.got_some_lovin.description>
+
+  <!-- EN: got some lovin' -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RS_GotSomeLovinThrall.stages.got_some_lovin.labelSocial>a eu des ébats</RS_GotSomeLovinThrall.stages.got_some_lovin.labelSocial>
 
   <!-- EN: {0} became my master -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -45,6 +70,11 @@
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <RS_EnthralledMe.stages.enthralled_me.label>m'a asservi</RS_EnthralledMe.stages.enthralled_me.label>
+
+  <!-- EN: enthralled me -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RS_EnthralledMe.stages.enthralled_me.labelSocial>m'a asservi</RS_EnthralledMe.stages.enthralled_me.labelSocial>
 
   <!-- EN: No thralls -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->

@@ -10,10 +10,6 @@
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <DMSMD_Scenario.scenario.parts.GameStartDialog.text>« Merci pour vos efforts jusqu'ici, monsieur ! Dites-nous simplement si vous avez besoin de quoi que ce soit. »\n\nPar respect pour vous, pilote légendaire, le Commandement de la flotte coloniale vous autorise à emporter ce Dragoon mobile qui vous accompagne depuis presque la moitié de votre vie, et vous attribue une vieille base désaffectée, un aide volontaire de votre peloton, ainsi qu'un lieu à développer sur cette terre : un terrain qui vous appartient entièrement.\n\nRegardez dehors : la capsule orbitale s'éloigne en laissant une traînée rouge. Cette vieille base est le début de votre nouvelle vie. Et bien sûr... vos ennemis ne laisseront pas passer cette occasion non plus.</DMSMD_Scenario.scenario.parts.GameStartDialog.text>
 
-  <!-- EN: GameStartDialog -->
-  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <DMSMD_Scenario.scenario.parts.GameStartDialog.textKey>GameStartDialog</DMSMD_Scenario.scenario.parts.GameStartDialog.textKey>
-
   <!-- EN: The Veteran -->
   <DMSMD_Scenario.scenario.name>Le Vétéran</DMSMD_Scenario.scenario.name>
 
@@ -37,5 +33,7 @@
   <!-- Contexte: Libellé (interface) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <DMSMD_Scenario.scenario.parts.VFEC_AddStartingStructure.structureLabel>Une vieille base désaffectée</DMSMD_Scenario.scenario.parts.VFEC_AddStartingStructure.structureLabel>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMSMD_Scenario.scenario.parts.GameStartDialog.textKey>GameStartDialog</DMSMD_Scenario.scenario.parts.GameStartDialog.textKey> EN: GameStartDialog -->
 
 </LanguageData>

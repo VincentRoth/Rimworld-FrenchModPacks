@@ -6,6 +6,11 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <RS_Lovehexer_Revered_IsThrall.stages.enthralled.label>asservi</RS_Lovehexer_Revered_IsThrall.stages.enthralled.label>
 
+  <!-- EN: enthralled -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RS_Lovehexer_Revered_IsThrall.stages.enthralled.labelSocial>asservi</RS_Lovehexer_Revered_IsThrall.stages.enthralled.labelSocial>
+
   <!-- EN: revered lovehexer -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
@@ -19,6 +24,11 @@
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <RS_Lovehexer_Revered_Opinion_IsLovehexer.stages.lovehexer.label>ensorceleur d'amour</RS_Lovehexer_Revered_Opinion_IsLovehexer.stages.lovehexer.label>
+
+  <!-- EN: lovehexer -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RS_Lovehexer_Revered_Opinion_IsLovehexer.stages.lovehexer.labelSocial>ensorceleur d'amour</RS_Lovehexer_Revered_Opinion_IsLovehexer.stages.lovehexer.labelSocial>
 
   <!-- EN: lovehexer died -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -61,10 +71,20 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <RS_Lovehexer_Reviled_IsThrall.stages.enthralled.label>asservi</RS_Lovehexer_Reviled_IsThrall.stages.enthralled.label>
 
+  <!-- EN: enthralled -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RS_Lovehexer_Reviled_IsThrall.stages.enthralled.labelSocial>asservi</RS_Lovehexer_Reviled_IsThrall.stages.enthralled.labelSocial>
+
   <!-- EN: lovehexer -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <RS_Lovehexer_Reviled_Opinion_IsLovehexer.stages.lovehexer.label>ensorceleur d'amour</RS_Lovehexer_Reviled_Opinion_IsLovehexer.stages.lovehexer.label>
+
+  <!-- EN: lovehexer -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <RS_Lovehexer_Reviled_Opinion_IsLovehexer.stages.lovehexer.labelSocial>ensorceleur d'amour</RS_Lovehexer_Reviled_Opinion_IsLovehexer.stages.lovehexer.labelSocial>
 
   <!-- EN: lovehexer self-hatred -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->

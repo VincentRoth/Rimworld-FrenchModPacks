@@ -17,4 +17,9 @@
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <AncientFarm.label>Ferme sous la poussière</AncientFarm.label>
 
+  <!-- EN: Farm covered with dust -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <AncientFarm.scenario.name>Ferme sous la poussière</AncientFarm.scenario.name>
+
 </LanguageData>

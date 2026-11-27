@@ -4,22 +4,18 @@
   <!-- EN: flashstorm -->
   <!-- Contexte: GameConditionDef : nom de condition (bandeau en haut à droite) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
-  <!-- Auto (officiel) : à relire -->
   <VPE_PsychicFlashstorm.label>orage</VPE_PsychicFlashstorm.label>
 
   <!-- EN: A freak localized storm is blasting a small area with repeated lightning strikes. -->
   <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.nucleardawn) : à relire -->
   <VPE_PsychicFlashstorm.description>Une étrange tempête localisée frappe une petite zone d'éclairs répétés.</VPE_PsychicFlashstorm.description>
 
   <!-- EN: The flashstorm is over. -->
   <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
-  <!-- Auto (officiel) : à relire -->
   <VPE_PsychicFlashstorm.endMessage>L'orage est terminé.</VPE_PsychicFlashstorm.endMessage>
 
   <!-- EN: A freak localized flashstorm is striking a small area with lightning. This can cause massive fires. -->
   <!-- Contexte: GameConditionDef : texte de condition météo/événement -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.nucleardawn) : à relire -->
   <VPE_PsychicFlashstorm.letterText>Une étrange tempête d'éclairs localisée frappe une petite zone. Elle peut provoquer de grands incendies.</VPE_PsychicFlashstorm.letterText>
 
 </LanguageData>

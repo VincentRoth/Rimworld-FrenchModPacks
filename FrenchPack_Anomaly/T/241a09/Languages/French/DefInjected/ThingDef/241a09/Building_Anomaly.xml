@@ -3,314 +3,254 @@
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.label>
 
   <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.text>L'examen de l'obélisque a révélé quelques informations. Il s'agit d'un dispositif archotechnologique qui semble interagir à distance avec les créatures organiques. C'est probablement un fragment d'une structure archotech bien plus vaste, détruite ou disloquée il y a longtemps. La mécanique de son noyau est d'une complexité inhumaine et d'une puissance effrayante. Son but et son mode d'action restent totalement mystérieux.\n\nS'il n'est pas supprimé, son niveau d'activité augmentera avec le temps. Impossible de dire ce qui se passera lorsque le dispositif sera pleinement activé.</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.0.text>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>
 
   <!-- EN: Obelisk study complete -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>
 
   <!-- EN: Mutation cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>Mutation en cours de recharge</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.onCooldownString>
 
   <!-- EN: Mutate... -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>Déclencher la mutation...</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.guiLabelString>
 
   <!-- EN: Trigger mutation -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>Déclencher la mutation</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.jobString>
 
   <!-- EN: triggering obelisk mutation -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingStringPending>déclenchement de la mutation</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingStringPending>
 
   <!-- EN: triggering obelisk mutation: {1}s -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {1} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingString>déclenchement de la mutation : {1} s</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activatingString>
 
   <!-- EN: {PAWN_nameDef} has successfully triggered obelisk mutation. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} a déclenché la mutation de l'obélisque.</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCompletedString>
 
   <!-- EN: The twisted obelisk is ready to use again. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>L'obélisque difforme peut à nouveau être utilisé.</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
 
   <!-- EN: Deactivate... -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>Désactiver...</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.guiLabelString>
 
   <!-- EN: Deactivate obelisk -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>Désactiver l'obélisque</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.jobString>
 
   <!-- EN: deactivating obelisk -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingStringPending>désactivation de l'obélisque</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingStringPending>
 
   <!-- EN: deactivating obelisk: {1}s -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {1} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingString>désactivation de l'obélisque : {1} s</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activatingString>
 
   <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_nameDef} a désactivé l'obélisque.</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
 
   <!-- EN: twisted obelisk -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.label>obélisque difforme</UV_Grav_WarpedObelisk_Mutator.label>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.label>
 
   <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.text>L'examen de l'obélisque a révélé quelques informations. Il s'agit d'un dispositif archotechnologique qui semble interagir à distance avec les créatures organiques. C'est probablement un fragment d'une structure archotech bien plus vaste, détruite ou disloquée il y a longtemps. La mécanique de son noyau est d'une complexité inhumaine et d'une puissance effrayante. Son but et son mode d'action restent totalement mystérieux.\n\nS'il n'est pas supprimé, son niveau d'activité augmentera avec le temps. Impossible de dire ce qui se passera lorsque le dispositif sera pleinement activé.</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.0.text>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>
 
   <!-- EN: Obelisk study complete -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>
 
   <!-- EN: Duplication cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>Clonage en cours de recharge</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.onCooldownString>
 
   <!-- EN: Duplicate... -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateLabelString>Cloner...</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateLabelString>
 
   <!-- EN: Provoke the obelisk into duplicating a willing person. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>Poussez l'obélisque à cloner un ou une volontaire.</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activateDescString>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.guiLabelString>
 
   <!-- EN: Trigger duplication -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.jobString>Déclencher le clonage</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.jobString>
 
   <!-- EN: triggering obelisk duplication -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingStringPending>déclenchement du clonage</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingStringPending>
 
   <!-- EN: triggering obelisk duplication: {1}s -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {1} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingString>déclenchement du clonage : {1} s</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.activatingString>
 
   <!-- EN: The corrupted obelisk is ready to use again. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>L'obélisque corrompu peut à nouveau être utilisé.</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
 
   <!-- EN: Deactivate... -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>Désactiver...</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.guiLabelString>
 
   <!-- EN: Deactivate obelisk -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>Désactiver l'obélisque</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.jobString>
 
   <!-- EN: deactivating obelisk -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingStringPending>désactivation de l'obélisque</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingStringPending>
 
   <!-- EN: deactivating obelisk: {1}s -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {1} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingString>désactivation de l'obélisque : {1} s</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activatingString>
 
   <!-- EN: {PAWN_nameDef} has successfully deactivated the obelisk. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>{PAWN_nameDef} a désactivé l'obélisque.</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.messageCompletedString>
 
   <!-- EN: corrupted obelisk -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
-  <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.label>obélisque corrompu</UV_Grav_WarpedObelisk_Duplicator.label>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.label>
 
   <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.text>L'examen de l'obélisque a révélé quelques informations. Il s'agit d'un dispositif archotechnologique qui semble interagir à distance avec les créatures organiques. C'est probablement un fragment d'une structure archotech bien plus vaste, détruite ou disloquée il y a longtemps. La mécanique de son noyau est d'une complexité inhumaine et d'une puissance effrayante. Son but et son mode d'action restent totalement mystérieux.\n\nS'il n'est pas supprimé, son niveau d'activité augmentera avec le temps. Impossible de dire ce qui se passera lorsque le dispositif sera pleinement activé.</UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.0.text>
 
   <!-- EN: Obelisk study complete -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.label>
 
   <!-- EN: You've completed your investigation of the obelisk. It creates a bridge to a point in a spacetime void separated from ours along usually inaccessible spatial dimensions.\n\nThe void plane is filled with a gray labyrinthine structure of astronomical scale. Someone trapped there could return by finding the obelisk's mirror version inside the gray rooms and hallways.\n\nThe gray structures seem to have been created by an archotech superintelligence, but there's no way to know their purpose, age, or spatial limits.\n\nThe obelisk is damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it could begin to abduct individuals at random.\n\nYou can now intentionally provoke a response from the warped obelisk. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>Vous avez terminé votre étude de l'obélisque. Il crée un pont vers un point d'un vide spatio-temporel séparé du nôtre selon des dimensions spatiales normalement inaccessibles.\n\nLe plan du vide est rempli d'une structure grise labyrinthique à l'échelle astronomique. Quiconque y est piégé pourrait revenir en trouvant la version miroir de l'obélisque dans les salles et couloirs gris.\n\nCes structures grises semblent avoir été créées par une superintelligence archotech, mais il est impossible de connaître leur but, leur âge ou leurs limites spatiales.\n\nL'obélisque est endommagé et instable : son niveau d'énergie monte tant qu'il n'est pas supprimé. S'il s'activait pleinement, il pourrait se mettre à enlever des individus au hasard.\n\nVous pouvez désormais provoquer volontairement une réaction de l'obélisque dénaturé.</UV_Grav_WarpedObelisk_Abductor.comps.CompStudyUnlocks.studyNotes.1.text>
 
   <!-- EN: Teleportation cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.onCooldownString>Délai de recharge de la téléportation</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.onCooldownString>
 
   <!-- EN: Teleport... -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateLabelString>Téléporter...</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateLabelString>
 
   <!-- EN: Transport a willing person to a distant spatial dimension. It may be difficult for them to return. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateDescString>Transporter une personne consentante vers une dimension spatiale lointaine. Son retour pourrait être difficile.</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activateDescString>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.guiLabelString>
 
   <!-- EN: Trigger teleportation -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>Déclencher la téléportation</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.jobString>
 
   <!-- EN: triggering obelisk teleportation -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingStringPending>déclenche la téléportation de l'obélisque</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingStringPending>
 
   <!-- EN: triggering obelisk teleportation: {1}s -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {1} -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingString>déclenche la téléportation de l'obélisque : {1} s</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.activatingString>
 
   <!-- EN: {PAWN_nameDef} has successfully triggered obelisk teleportation. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Conserver tels quels : {PAWN_nameDef} -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} a déclenché avec succès la téléportation de l'obélisque.</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCompletedString>
 
   <!-- EN: The warped obelisk is ready to use again. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>L'obélisque dénaturé est de nouveau prêt à l'emploi.</UV_Grav_WarpedObelisk_Abductor.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
 
   <!-- EN: warped obelisk -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.label>obélisque dénaturé</UV_Grav_WarpedObelisk_Abductor.label>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.0.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.0.label>
 
   <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.0.text>L'examen de l'obélisque a révélé quelques informations. Il s'agit d'un dispositif archotechnologique qui semble interagir à distance avec les créatures organiques. C'est probablement un fragment d'une structure archotech bien plus vaste, détruite ou disloquée il y a longtemps. La mécanique de son noyau est d'une complexité inhumaine et d'une puissance effrayante. Son but et son mode d'action restent totalement mystérieux.\n\nS'il n'est pas supprimé, son niveau d'activité augmentera avec le temps. Impossible de dire ce qui se passera lorsque le dispositif sera pleinement activé.</UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.0.text>
 
   <!-- EN: Obelisk study complete -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.1.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.1.label>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.guiLabelString>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.0.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.0.label>
 
   <!-- EN: Investigation of the obelisk has revealed some information. It is an archotechnological device that seems to interact with organic creatures at a distance. It is probably a piece of a much larger archotech structure that was destroyed or broken apart long ago. The machinery at its core is inhumanly complex and frighteningly powerful. Its purpose and method of action remain totally mysterious.\n\nIf not suppressed, its activity level will increase over time. You can't tell what will happen when the device fully activates. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.0.text>L'examen de l'obélisque a révélé quelques informations. Il s'agit d'un dispositif archotechnologique qui semble interagir à distance avec les créatures organiques. C'est probablement un fragment d'une structure archotech bien plus vaste, détruite ou disloquée il y a longtemps. La mécanique de son noyau est d'une complexité inhumaine et d'une puissance effrayante. Son but et son mode d'action restent totalement mystérieux.\n\nS'il n'est pas supprimé, son niveau d'activité augmentera avec le temps. Impossible de dire ce qui se passera lorsque le dispositif sera pleinement activé.</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.0.text>
 
   <!-- EN: Obelisk study complete -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.1.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.1.label>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
-  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.guiLabelString>
 
 </LanguageData>

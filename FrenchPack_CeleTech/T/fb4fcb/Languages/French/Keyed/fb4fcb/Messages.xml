@@ -4,183 +4,164 @@
   <!-- EN: {0} -->
   <!-- Contexte: Description / infobulle -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <StatShootNum_Desc>{0}</StatShootNum_Desc>
 
   <!-- EN: Clear -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <Clear>Effacer</Clear>
 
   <!-- EN: Total: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CMC_TotalCost>Total : {0}</CMC_TotalCost>
 
   <!-- EN: Custom -->
-  <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <TOT_Camo_Custom>Personnalisée</TOT_Camo_Custom>
 
   <!-- EN: Current: {0} -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionstorytellers) : à relire -->
   <TOT_Camo_CurrentPattern>Actuel : {0}</TOT_Camo_CurrentPattern>
 
   <!-- EN: None -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_Camo_None>Aucune</TOT_Camo_None>
 
   <!-- EN: Load -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_Camo_Load>Charger</TOT_Camo_Load>
 
+  <!-- EN: Uninstall -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <TOT_Camo_Uninstall>Uninstall</TOT_Camo_Uninstall>
+
   <!-- EN: Cancel -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_Camo_Cancel>Annuler</TOT_Camo_Cancel>
 
   <!-- EN: Apply -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <TOT_Camo_Apply>Appliquer</TOT_Camo_Apply>
 
   <!-- EN: {0} ({1}) -->
   <!-- Conserver tels quels : {0} {1} -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <TOT_Laser_SecDamageValue>{0} ({1})</TOT_Laser_SecDamageValue>
 
   <!-- EN: {0} ({1}) -->
   <!-- Conserver tels quels : {0} {1} -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <TOT_Laser_ScatterExpDamageValue>{0} ({1})</TOT_Laser_ScatterExpDamageValue>
 
   <!-- EN: {0} ({1}) -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <TOT_Sustain_ValueWithLabel>{0} ({1})</TOT_Sustain_ValueWithLabel>
 
   <!-- EN: Yes -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <TOT_Sustain_Yes>Oui</TOT_Sustain_Yes>
 
   <!-- EN: Range -->
-  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <TOT_Laser_Range>Portée</TOT_Laser_Range>
 
   <!-- EN: Weapon -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <WeaponModificationBench_DefaultWeaponLabel>Arme</WeaponModificationBench_DefaultWeaponLabel>
 
   <!-- EN: Escort -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <TOT_ModeGuard>Escorte</TOT_ModeGuard>
 
+  <!-- EN: Empty -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CMC_Empty>Vide</CMC_Empty>
+
   <!-- EN: Locked -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <TOT_FunnelSlot_Locked>Verrouillés</TOT_FunnelSlot_Locked>
 
   <!-- EN: {0} -->
   <!-- Contexte: Option / entrée de menu -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_FunnelSlot_ChooseOption>{0}</TOT_FunnelSlot_ChooseOption>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_DamageDeductionRange_Value>{0}</TOT_SW_Stat_DamageDeductionRange_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_MinDamageMultiplier_Value>{0}</TOT_SW_Stat_MinDamageMultiplier_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_MinPenetrationMultiplier_Value>{0}</TOT_SW_Stat_MinPenetrationMultiplier_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_BulletCanCrit_Value>{0}</TOT_SW_Stat_BulletCanCrit_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_CritSkillThreshold_Value>{0}</TOT_SW_Stat_CritSkillThreshold_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_CritBaseChance_Value>{0}</TOT_SW_Stat_CritBaseChance_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_CritMaxBonus_Value>{0}</TOT_SW_Stat_CritMaxBonus_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_HitWeightIntellectual_Value>{0}</TOT_SW_Stat_HitWeightIntellectual_Value>
 
   <!-- EN: {0} -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <TOT_SW_Stat_HitWeightShooting_Value>{0}</TOT_SW_Stat_HitWeightShooting_Value>
 
   <!-- EN: free -->
-  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
   <TurretUpgrade_Cost_Free>libre</TurretUpgrade_Cost_Free>
 
   <!-- EN: Queued -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <TurretUpgrade_Status_Queued>En attente</TurretUpgrade_Status_Queued>
 
+  <!-- EN: Uninstall -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <CMC_UninstallAccessory>Uninstall</CMC_UninstallAccessory>
+
   <!-- EN: Use -->
-  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <CMC_MortarAmmo_Use>Utiliser</CMC_MortarAmmo_Use>
 
   <!-- EN: Single -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <CMC_MortarAmmo_FireMode_Single>Coup par coup</CMC_MortarAmmo_FireMode_Single>
 
   <!-- EN: Fuel -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CMC_Refuelable_Fuel>Carburant</CMC_Refuelable_Fuel>
 
   <!-- EN: empty -->
-  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <CMC_WS_Empty>vide</CMC_WS_Empty>
 
+  <!-- EN: Stock -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <CMC_AccSlot_Stock>Stock</CMC_AccSlot_Stock>
+
   <!-- EN: Close -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CMC_DV_Close>Fermer</CMC_DV_Close>
 
   <!-- EN: Locked -->
-  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CMC_WS_LockedTech>Verrouillés</CMC_WS_LockedTech>
 
 </LanguageData>

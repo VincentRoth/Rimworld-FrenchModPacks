@@ -6,6 +6,12 @@
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <RC_SilverAmount>{0} d'argent</RC_SilverAmount>
 
+  <!-- EN: Blacklist -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : amch.eragon.hcgenefabrication) : à relire -->
+  <RC_BlacklistButton>Liste noire</RC_BlacklistButton>
+
   <!-- EN: Unknown source -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <RC_BlacklistUnknownSource>Source inconnue</RC_BlacklistUnknownSource>
@@ -25,6 +31,10 @@
   <!-- EN: Accept -->
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <RC_Accept>Accepter</RC_Accept>
+
+  <!-- EN: Price -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <RC_Price>Prix</RC_Price>
 
   <!-- EN: Upload -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->

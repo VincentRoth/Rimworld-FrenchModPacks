@@ -17,6 +17,10 @@
   <!-- Auto (officiel) : à relire -->
   <ZCB_ColonyChild.description>[PAWN_nameDef] a grandi dans notre colonie.</ZCB_ColonyChild.description>
 
+  <!-- EN: colony child -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de title) -->
+  <ZCB_ColonyChild.titleFemale>enfant de la colonie</ZCB_ColonyChild.titleFemale>
+
   <!-- EN: colonist -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->

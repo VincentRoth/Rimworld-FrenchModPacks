@@ -6,4 +6,8 @@
   <!-- EN: Infested Crash -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
-  <VRE_InfestedCrash.label>Crash infesté</VRE_InfestedCrash.label></LanguageData>
+  <VRE_InfestedCrash.label>Crash infesté</VRE_InfestedCrash.label>
+  <!-- EN: Infested Crash -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <VRE_InfestedCrash.scenario.name>Crash infesté</VRE_InfestedCrash.scenario.name></LanguageData>

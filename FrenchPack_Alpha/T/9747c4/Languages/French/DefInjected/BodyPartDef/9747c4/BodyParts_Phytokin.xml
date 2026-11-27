@@ -4,19 +4,16 @@
   <!-- EN: thorax -->
   <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (officiel) : à relire -->
   <AG_Thorax.label>thorax</AG_Thorax.label>
 
   <!-- EN: tail -->
   <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
-  <!-- Auto (officiel) : à relire -->
   <AG_InsectTail.label>queue</AG_InsectTail.label>
 
   <!-- EN: mouth -->
   <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <!-- Auto (officiel) : à relire -->
   <AG_InsectMouth.label>bouche</AG_InsectMouth.label>
 
 </LanguageData>

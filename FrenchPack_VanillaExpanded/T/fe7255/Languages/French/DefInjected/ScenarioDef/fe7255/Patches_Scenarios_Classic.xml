@@ -6,4 +6,8 @@
   <!-- EN: Ambitious Senators -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~26 car. (EN: 18) max=26 -->
-  <VFEC_NewEmpire.label>Sénateurs ambitieux</VFEC_NewEmpire.label></LanguageData>
+  <VFEC_NewEmpire.label>Sénateurs ambitieux</VFEC_NewEmpire.label>
+  <!-- EN: Ambitious Senators -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <VFEC_NewEmpire.scenario.name>Sénateurs ambitieux</VFEC_NewEmpire.scenario.name></LanguageData>

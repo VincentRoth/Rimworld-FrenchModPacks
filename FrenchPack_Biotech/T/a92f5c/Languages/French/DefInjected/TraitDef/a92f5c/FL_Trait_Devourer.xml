@@ -11,4 +11,8 @@
   <!-- Conserver tels quels : {PAWN_nameDef} -->
   <Trait_Omnivorous_Devourer.degreeDatas.Omnivorous_Devourer.description>Il n'y a rien d'organique que {PAWN_nameDef} ne mangerait pas. Après tout, de la nourriture est de la nourriture, quelle que soit son origine... Attention seulement à l'empoisonnement.</Trait_Omnivorous_Devourer.degreeDatas.Omnivorous_Devourer.description>
 
+  <!-- EN: Omnivorous Devourer -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Trait_Omnivorous_Devourer.degreeDatas.Omnivorous_Devourer.labelFemale>dévoreuse omnivore</Trait_Omnivorous_Devourer.degreeDatas.Omnivorous_Devourer.labelFemale>
+
 </LanguageData>

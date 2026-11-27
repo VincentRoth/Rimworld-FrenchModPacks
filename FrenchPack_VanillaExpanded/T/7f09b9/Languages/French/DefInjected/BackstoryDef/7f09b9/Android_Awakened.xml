@@ -3,33 +3,47 @@
 
   <!-- EN: scrounger -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <ScroungerA01.title>fouineur</ScroungerA01.title>
 
   <!-- EN: scrounger -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <ScroungerA01.titleShort>fouineur</ScroungerA01.titleShort>
+
+  <!-- EN: laborer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <LaborerA05.titleShort>ouvrier</LaborerA05.titleShort>
+
+  <!-- EN: laborer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <LaborerA05.titleShortFemale>ouvrière</LaborerA05.titleShortFemale>
 
   <!-- EN: wanderer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <WandererA08.titleShort>vagabond</WandererA08.titleShort>
 
   <!-- EN: messenger -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <MessengerA09.titleShort>coursier</MessengerA09.titleShort>
 
   <!-- EN: servant -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <ServantA11.titleShort>domestique</ServantA11.titleShort>
 
   <!-- EN: artist -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <ArtistA13.titleShort>artiste</ArtistA13.titleShort>
+
+  <!-- EN: artist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <ArtistA13.titleFemale>artiste</ArtistA13.titleFemale>
+
+  <!-- EN: artist -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <ArtistA13.titleShortFemale>artiste</ArtistA13.titleShortFemale>
 
   <!-- EN: medic -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -57,22 +71,28 @@
 
   <!-- EN: pilot -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <PilotA17.titleShort>pilote</PilotA17.titleShort>
 
   <!-- EN: security -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <SecurityA18.titleShort>agent de sécurité</SecurityA18.titleShort>
+
+  <!-- EN: chef -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <ChefA19.titleShort>chef</ChefA19.titleShort>
+
+  <!-- EN: chef -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <ChefA19.titleShortFemale>cheffe</ChefA19.titleShortFemale>
 
   <!-- EN: diplomat -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <DiplomatA20.titleShort>diplomate</DiplomatA20.titleShort>
 
   <!-- EN: botanist -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <BotanistA21.titleShort>botaniste</BotanistA21.titleShort>
 
   <!-- EN: veteran -->
@@ -105,12 +125,10 @@
 
   <!-- EN: hacker -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <HackerA28.titleShort>hackeur</HackerA28.titleShort>
 
   <!-- EN: tester -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <NuclearTesterA30.titleShort>testeur</NuclearTesterA30.titleShort>
 
 </LanguageData>

@@ -25,6 +25,12 @@
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>Jamais</CM_Semi_Random_Research_Setting_Progress_Adds_Choice_Never_Label>
 
+  <!-- EN: Reroll -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : saltgin.growthmomentreroll) : à relire -->
+  <CM_Semi_Random_Research_Reroll_Label>Relancer</CM_Semi_Random_Research_Reroll_Label>
+
   <!-- EN: General -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
@@ -73,5 +79,12 @@
   <!-- EN: All research -->
   <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
   <CM_Semi_Random_Research_TimingTree>Toute la recherche</CM_Semi_Random_Research_TimingTree>
+
+  <!-- EN: Research complete: {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : mjcg.mechresonance) : à relire -->
+  <CM_Semi_Random_Research_LetterTitle>Recherche terminée : {0}</CM_Semi_Random_Research_LetterTitle>
 
 </LanguageData>

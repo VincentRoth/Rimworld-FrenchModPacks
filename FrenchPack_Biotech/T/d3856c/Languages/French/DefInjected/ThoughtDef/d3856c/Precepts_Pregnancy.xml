@@ -16,6 +16,11 @@
   <RS_Pregnancy_Abhorrent_Social.stages.pregnant.label>enceinte</RS_Pregnancy_Abhorrent_Social.stages.pregnant.label>
 
   <!-- EN: pregnant -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RS_Pregnancy_Abhorrent_Social.stages.pregnant.labelSocial>enceinte</RS_Pregnancy_Abhorrent_Social.stages.pregnant.labelSocial>
+
+  <!-- EN: pregnant -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <RS_Pregnancy_Desired_IsPregnant.stages.pregnant.label>enceinte</RS_Pregnancy_Desired_IsPregnant.stages.pregnant.label>
@@ -38,9 +43,19 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <RS_Pregnancy_Desired_Pregnant_Social.stages.pregnant.label>enceinte</RS_Pregnancy_Desired_Pregnant_Social.stages.pregnant.label>
 
+  <!-- EN: pregnant -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <RS_Pregnancy_Desired_Pregnant_Social.stages.pregnant.labelSocial>enceinte</RS_Pregnancy_Desired_Pregnant_Social.stages.pregnant.labelSocial>
+
   <!-- EN: not pregnant -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <RS_Pregnancy_Desired_NotPregnant_Social.stages.not_pregnant.label>pas enceinte</RS_Pregnancy_Desired_NotPregnant_Social.stages.not_pregnant.label>
+
+  <!-- EN: not pregnant -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RS_Pregnancy_Desired_NotPregnant_Social.stages.not_pregnant.labelSocial>pas enceinte</RS_Pregnancy_Desired_NotPregnant_Social.stages.not_pregnant.labelSocial>
 
 </LanguageData>

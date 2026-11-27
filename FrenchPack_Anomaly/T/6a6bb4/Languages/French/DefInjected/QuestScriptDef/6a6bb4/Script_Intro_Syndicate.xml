@@ -1,28 +1,39 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Should depart on shuttle -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.orphanageanddaycare) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>Doit partir en navette</Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.InspectString.inspectString.slateRef>
+
+  <!-- EN: Shuttle arrived -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Navette arrivée</Gha_Intro_Syndicate.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
+
   <!-- EN: Xenogerm absorbed: {SUBJECT_definite} -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : {SUBJECT_definite} -->
-  <!-- Auto (officiel) : à relire -->
   <Gha_Intro_Syndicate.root.nodes.askerXenogermAbsorbed.node.nodes.Letter.label.slateRef>Xénogerme absorbé : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerXenogermAbsorbed.node.nodes.Letter.label.slateRef>
 
   <!-- EN: Guest lost: {SUBJECT_definite} -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : {SUBJECT_definite} -->
-  <!-- Auto (officiel) : à relire -->
   <Gha_Intro_Syndicate.root.nodes.askerLeftMap.node.nodes.Letter.label.slateRef>Invité perdu : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerLeftMap.node.nodes.Letter.label.slateRef>
 
   <!-- EN: Guest lost: {SUBJECT_definite} -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : {SUBJECT_definite} -->
-  <!-- Auto (officiel) : à relire -->
   <Gha_Intro_Syndicate.root.nodes.askerRanWild.node.nodes.Letter.label.slateRef>Invité perdu : {SUBJECT_definite}</Gha_Intro_Syndicate.root.nodes.askerRanWild.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Shuttle destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <Gha_Intro_Syndicate.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>Navette détruite</Gha_Intro_Syndicate.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.label.slateRef>
 
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
-  <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
   <Gha_Intro_Syndicate.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</Gha_Intro_Syndicate.root.nodes.pickupShipThingSentUnsatisfied.node.nodes.Letter.label.slateRef>
 
 </LanguageData>

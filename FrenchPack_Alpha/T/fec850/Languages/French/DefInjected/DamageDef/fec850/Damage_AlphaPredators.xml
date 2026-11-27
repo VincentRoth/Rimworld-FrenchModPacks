@@ -3,12 +3,10 @@
 
   <!-- EN: acid burn -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <!-- Auto (officiel) : à relire -->
   <AA_OverpoweringSecondaryAcidBurn.label>brûlure acide</AA_OverpoweringSecondaryAcidBurn.label>
 
   <!-- EN: toxic bite -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <!-- Auto (officiel) : à relire -->
   <AA_ToxicBite.label>morsure venimeuse</AA_ToxicBite.label>
 
   <!-- EN: {0} has been bitten to death. -->
@@ -41,6 +39,12 @@
   <!-- Conserver tels quels : {0} -->
   <AA_ExtraDamageMechanoidsBite.deathMessage>{0} a été tailladé à mort.</AA_ExtraDamageMechanoidsBite.deathMessage>
 
+  <!-- EN: {0} has been beaten to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : victor.wallsaresolid) : à relire -->
+  <AA_EMPBlunt.deathMessage>{0} a été tabass{PAWN_gender ? é : ée : é(e)} à mort.</AA_EMPBlunt.deathMessage>
+
   <!-- EN: {0} has been cut to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
@@ -48,7 +52,6 @@
 
   <!-- EN: acid spit -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <AA_AcidSpit.label>crachat d'acide</AA_AcidSpit.label>
 
   <!-- EN: {0} has been bitten to death. -->
@@ -58,13 +61,11 @@
 
   <!-- EN: crush -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <!-- Auto (officiel) : à relire -->
   <AA_SiegeBlunt.label>écrasement</AA_SiegeBlunt.label>
 
   <!-- EN: {0} has been crushed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (officiel) : à relire -->
   <AA_SiegeBlunt.deathMessage>{0} s'est fait écraser.</AA_SiegeBlunt.deathMessage>
 
   <!-- EN: {0} has been bitten to death. -->
@@ -80,14 +81,12 @@
   <!-- EN: frostbite -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- FR du jeu de base : engelures -->
-  <!-- Auto (officiel) : à relire -->
   <Frostbite.label>engelures</Frostbite.label>
 
   <!-- EN: {0} has succumbed to frostbite. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <!-- FR du jeu de base : {0} est mor{PAWN_gender ? t : te : t(e)} à cause de ses engelures. -->
-  <!-- Auto (officiel) : à relire -->
   <Frostbite.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} à cause de ses engelures.</Frostbite.deathMessage>
 
   <!-- EN: {0} has been bitten to death. -->
@@ -97,13 +96,11 @@
 
   <!-- EN: crush -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
-  <!-- Auto (officiel) : à relire -->
   <BodyCrush.label>écrasement</BodyCrush.label>
 
   <!-- EN: {0} has been crushed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
-  <!-- Auto (officiel) : à relire -->
   <BodyCrush.deathMessage>{0} s'est fait écraser.</BodyCrush.deathMessage>
 
   <!-- EN: {0} has been cut to death. -->

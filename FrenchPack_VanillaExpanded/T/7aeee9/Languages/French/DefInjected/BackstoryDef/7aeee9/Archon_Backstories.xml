@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: whisperer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_VoidWhisperer.titleShort>charmeur</VREA_VoidWhisperer.titleShort>
+
+  <!-- EN: whisperer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_VoidWhisperer.titleShortFemale>charmeuse</VREA_VoidWhisperer.titleShortFemale>
+
   <!-- EN: guard -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <VREA_NexusGuard.titleShort>gardien</VREA_NexusGuard.titleShort>
@@ -30,10 +40,20 @@
   <!-- Auto (officiel) : à relire -->
   <VREA_EtherealAssassin.titleShort>assassin</VREA_EtherealAssassin.titleShort>
 
+  <!-- EN: assassin -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_EtherealAssassin.titleShortFemale>assassin</VREA_EtherealAssassin.titleShortFemale>
+
   <!-- EN: architect -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (officiel) : à relire -->
   <VREA_ArchohavenArchitect.titleShort>architecte</VREA_ArchohavenArchitect.titleShort>
+
+  <!-- EN: architect -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_ArchohavenArchitect.titleShortFemale>architecte</VREA_ArchohavenArchitect.titleShortFemale>
 
   <!-- EN: general -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -67,6 +87,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (officiel) : à relire -->
   <VREA_CelestialDiplomat.titleShort>diplomate</VREA_CelestialDiplomat.titleShort>
+
+  <!-- EN: whisperer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_StarWhisperer.titleShort>charmeur</VREA_StarWhisperer.titleShort>
+
+  <!-- EN: whisperer -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_StarWhisperer.titleShortFemale>charmeuse</VREA_StarWhisperer.titleShortFemale>
 
   <!-- EN: scholar -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
@@ -105,6 +135,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (officiel) : à relire -->
   <VREA_ArchonCrystalCarver.titleShort>sculpteur</VREA_ArchonCrystalCarver.titleShort>
+
+  <!-- EN: prodigy -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_ArchonStrategyProdigy.titleShort>prodige</VREA_ArchonStrategyProdigy.titleShort>
+
+  <!-- EN: prodigy -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VREA_ArchonStrategyProdigy.titleShortFemale>prodige</VREA_ArchonStrategyProdigy.titleShortFemale>
 
   <!-- EN: cadet -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->

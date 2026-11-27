@@ -10,10 +10,6 @@
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <DMS_Scenario.scenario.parts.GameStartDialog.text>À votre réveil, il ne reste du monde que vous aviez bâti que les vestiges du Phare.\nLe temps et les pilleurs ont effacé presque toute trace de votre présence passée et de celle de vos compagnons...\n\nComme jadis, quand vous êtes arrivé ici sans rien, il vous faut tout reconstruire. Seulement, cette fois, ceux qui ont peiné et combattu à vos côtés ne sont plus que des souvenirs d'un passé oublié.</DMS_Scenario.scenario.parts.GameStartDialog.text>
 
-  <!-- EN: GameStartDialog -->
-  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
-  <DMS_Scenario.scenario.parts.GameStartDialog.textKey>GameStartDialog</DMS_Scenario.scenario.parts.GameStartDialog.textKey>
-
   <!-- EN: Last Command -->
   <DMS_Scenario.scenario.name>Dernier ordre</DMS_Scenario.scenario.name>
 
@@ -37,5 +33,7 @@
   <!-- Contexte: Libellé (interface) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <DMS_Scenario.scenario.parts.VFEC_AddStartingStructure.structureLabel>Une tour de signal</DMS_Scenario.scenario.parts.VFEC_AddStartingStructure.structureLabel>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <DMS_Scenario.scenario.parts.GameStartDialog.textKey>GameStartDialog</DMS_Scenario.scenario.parts.GameStartDialog.textKey> EN: GameStartDialog -->
 
 </LanguageData>

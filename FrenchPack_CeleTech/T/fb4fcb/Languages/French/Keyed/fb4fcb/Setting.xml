@@ -3,21 +3,17 @@
 
   <!-- EN: Reset All -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsmintmenus) : à relire -->
   <Setting_ResetAll_CMC>Tout réinitialiser</Setting_ResetAll_CMC>
 
   <!-- EN: Magazine capacity -->
-  <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <CMC_WeaponMag_Capacity>Capacité du chargeur</CMC_WeaponMag_Capacity>
 
   <!-- EN: Reload -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
-  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CMC_Mag_ReloadNow_Label>Recharger</CMC_Mag_ReloadNow_Label>
 
   <!-- EN: None -->
-  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CMC_AccCompat_None>Aucune</CMC_AccCompat_None>
 
 </LanguageData>

@@ -11,12 +11,15 @@
 
   <!-- EN: architect -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VQE_PowerArchitect02.titleShort>architecte</VQE_PowerArchitect02.titleShort>
+
+  <!-- EN: architect -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : zylle.childboodbackstories) : à relire -->
+  <VQE_PowerArchitect02.titleShortFemale>architecte</VQE_PowerArchitect02.titleShortFemale>
 
   <!-- EN: controller -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
-  <!-- Auto (officiel) : à relire -->
   <VQE_ControlSystemsEngineer03.titleShort>contrôleur</VQE_ControlSystemsEngineer03.titleShort>
 
 </LanguageData>
