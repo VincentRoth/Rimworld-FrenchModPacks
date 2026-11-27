@@ -17,20 +17,10 @@
   <!-- EN: concrete -->
   <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <FT_ReinforcedConcreteBag.stuffProps.stuffAdjective>béton</FT_ReinforcedConcreteBag.stuffProps.stuffAdjective>
-
-  <!-- EN: prefab concrete -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
-  <FT_WoodConcrete.label>béton préfabriqué</FT_WoodConcrete.label>
+  <FT_ReinforcedConcreteBag.stuffProps.stuffAdjective>béton armé</FT_ReinforcedConcreteBag.stuffProps.stuffAdjective>
 
   <!-- EN: Plank-shaped concrete blocks that allow for fast construction like wood, but fireproof and durable. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <FT_WoodConcrete.description>Des blocs de béton en forme de planches, qui permettent de construire vite comme avec du bois, tout en étant ignifugés et durables.</FT_WoodConcrete.description>
-
-  <!-- EN: concrete -->
-  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
-  <!-- Limite: ~13 car. (EN: 8) max=13 -->
-  <FT_WoodConcrete.stuffProps.stuffAdjective>béton</FT_WoodConcrete.stuffProps.stuffAdjective>
 
 </LanguageData>

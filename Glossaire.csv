@@ -512,3 +512,12 @@ Mercy Strike / Suppression;coup retenu / neutralisation;combat;Forced Down = mis
 run and gun (mode);tir en mouvement;combat;nom du mod gardé;Run and Gun;;validé;27/11/2026;
 fire (need) : extinguished … blazing;feu : éteint, crachotant, vacillant, rougeoyant, brûlant, embrasé;besoin;;Better Pyromania;;validé;27/11/2026;
 Sidearms (gizmo);Armes;interface;titre du gizmo raccourci (sur 2 lignes), choix de l'utilisateur;Simple Sidearms;;validé;27/11/2026;
+Anima wood (stuffAdjective wooden);bois d'anima;matériau;l'adjectif doit distinguer le matériau (Conventions §4), choix de l'utilisateur;Anima Wood;;validé;27/11/2026;
+rebar concrete / prefab concrete (stuffAdjective concrete);béton armé / béton préfabriqué;matériau;même règle que bois d'anima;Fortress Industrial;;validé;27/11/2026;
+mutator / map features;caractéristique de carte;interface;l'officiel affiche « Caractéristiques »;LandingZone, Landmark Icons;;validé;27/11/2026;
+preset / bookmark / token;préréglage / favori / code;interface;Must Have / Must NOT / Priority / Preferred / Ignored = obligatoire / exclu / prioritaire / préféré / ignoré;LandingZone;;validé;27/11/2026;
+toxic forest / nausic;forêt toxique / nausicaen;biome;fluffalope (gardé) ; Fox Squirrel = écureuil-renard ; horseclaw = oiseau-cheval ; ohmu (gardé) ; tox… = toxi… (toxiharicots, toxiprunes) ; detox meal = plat détox;Outland - Toxic Forest;;validé;27/11/2026;
+royal thrumbo;thrumbo royal;animal;;Royal Thrumbos;;validé;27/11/2026;
+meatleaf / leafy meat;feuille-viande / viande végétale;plante;;Meatleaf;;validé;27/11/2026;
+aquafauna regulator / fish bay;régulateur d'aquafaune / vivier;bâtiment;;Aquatic Repopulation;;validé;27/11/2026;
+trim (map) / backup save;rogner / sauvegarde de secours;interface;;Map Expander;;validé;27/11/2026;

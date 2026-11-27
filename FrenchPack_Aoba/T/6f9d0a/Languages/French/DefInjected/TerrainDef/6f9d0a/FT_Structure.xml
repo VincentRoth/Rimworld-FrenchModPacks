@@ -17,8 +17,4 @@
   <FT_FlagstoneConcrete.label>pavage en béton</FT_FlagstoneConcrete.label>
   <!-- EN: Carefully-cut and fit stone tiles for a castle feeling. They are pretty to look at, but they take a long time to lay. -->
   <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
-  <FT_TileStoneConcrete.description>Des dalles de pierre soigneusement taillées et ajustées pour une ambiance de château. Elles sont jolies, mais longues à poser.</FT_TileStoneConcrete.description>
-  <!-- EN: concrete tile -->
-  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
-  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
-  <FT_TileStoneConcrete.label>carrelage en béton</FT_TileStoneConcrete.label></LanguageData>
+  <FT_TileStoneConcrete.description>Des dalles de pierre soigneusement taillées et ajustées pour une ambiance de château. Elles sont jolies, mais longues à poser.</FT_TileStoneConcrete.description></LanguageData>

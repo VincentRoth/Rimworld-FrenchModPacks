@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: prefab concrete -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <FT_WoodConcrete.label>béton préfabriqué</FT_WoodConcrete.label>
+  <!-- EN: concrete -->
+  <!-- Contexte: Adjectif de matériau placé devant le nom (ex. « en bois ») - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <FT_WoodConcrete.stuffProps.stuffAdjective>béton préfabriqué</FT_WoodConcrete.stuffProps.stuffAdjective></LanguageData>

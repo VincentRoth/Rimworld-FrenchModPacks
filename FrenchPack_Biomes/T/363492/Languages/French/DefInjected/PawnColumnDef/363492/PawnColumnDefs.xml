@@ -7,4 +7,29 @@
   <!-- Auto (officiel) : à relire -->
   <AnimalTabAllowedArea.label>zone autorisée</AnimalTabAllowedArea.label>
 
+  <!-- EN: Wool progress -->
+  <!-- Contexte: Infobulle -->
+  <Wool.headerTip>Pousse de la laine</Wool.headerTip>
+
+  <!-- EN: Milk progress -->
+  <!-- Contexte: Infobulle -->
+  <Milk.headerTip>Production de lait</Milk.headerTip>
+
+  <!-- EN: Expected meat amount -->
+  <!-- Contexte: Infobulle -->
+  <Meat.headerTip>Quantité de viande attendue</Meat.headerTip>
+
+  <!-- EN: Age in years -->
+  <!-- Contexte: Infobulle -->
+  <Age.headerTip>Âge en années</Age.headerTip>
+
+  <!-- EN: Handler -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <Handler.label>dresseur</Handler.label>
+
+  <!-- EN: Handler assignment -->
+  <!-- Contexte: Infobulle -->
+  <Handler.headerTip>Dresseur affecté</Handler.headerTip>
+
 </LanguageData>

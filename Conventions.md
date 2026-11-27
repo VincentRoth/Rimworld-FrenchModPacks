@@ -97,6 +97,7 @@ L'officiel nomme les onglets par des **noms**, en minuscules : « structures »,
 | `RecipeDef.label` de gestation | « produire un X », comme Biotech | « produire un militoïde » |
 | `ThoughtDef` (description) | 1re personne, accordée au genre du colon | « Je me sens un peu plus détendu{PAWN_gender ? : e} après ce verre. » |
 | `ScenarioDef`, `GameStartDialog` | traduction fidèle, pas de limite stricte | |
+| `stuffProps.stuffAdjective` (matériau, « table en … ») | nom du matériau, sans « en » (le jeu l'ajoute) ; **doit distinguer le matériau** : si le mod reprend l'adjectif d'un autre matériau (« wooden », « concrete »), mettre le nom propre au matériau (décision de l'utilisateur, 27/11/2026). La limite de longueur est dépassée sans souci. | « bois » (officiel), « bois d'anima », « béton armé », « béton préfabriqué » |
 
 ## 5. Narrateurs
 
