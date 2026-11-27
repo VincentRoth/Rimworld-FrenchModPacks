@@ -41,4 +41,20 @@
   <!-- Conserver tels quels : [PAWN_nameDef] -->
   <Hygienic.degreeDatas.slob.description>[PAWN_nameDef] se soucie très peu de la propreté et ne se lave qu'en cas d'absolue nécessité.</Hygienic.degreeDatas.slob.description>
 
+  <!-- EN: germaphobe -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.germaphobe.labelFemale>phobie des germes</Hygienic.degreeDatas.germaphobe.labelFemale>
+
+  <!-- EN: hygienic -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.hygienic.labelFemale>hygiène stricte</Hygienic.degreeDatas.hygienic.labelFemale>
+
+  <!-- EN: unhygienic -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.unhygienic.labelFemale>hygiène douteuse</Hygienic.degreeDatas.unhygienic.labelFemale>
+
+  <!-- EN: slob -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <Hygienic.degreeDatas.slob.labelFemale>crasse</Hygienic.degreeDatas.slob.labelFemale>
+
 </LanguageData>

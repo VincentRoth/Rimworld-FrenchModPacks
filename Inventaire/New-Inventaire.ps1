@@ -221,6 +221,9 @@ foreach ($r in $inv) {
 $exclus = @{}  # exclusions décidées à la main (Exclusions.csv : packageId;nom;raison)
 $exclCsv = Join-Path $here 'Exclusions.csv'
 if (Test-Path $exclCsv) { foreach ($x in Import-Csv $exclCsv -Delimiter ';' -Encoding UTF8) { $exclus[$x.packageId.Trim().ToLowerInvariant()] = $(if ($x.raison -like "Retir* du pack*") { "retiré du pack : exclu" } else { "FR embarqué relu : exclu" }) } }
+$inclus = @{}  # embedded French replaced by ours, decided by hand (Inclusions.csv : packageId;nom;raison)
+$inclCsv = Join-Path $here 'Inclusions.csv'
+if (Test-Path $inclCsv) { foreach ($x in Import-Csv $inclCsv -Delimiter ';' -Encoding UTF8) { $inclus[$x.packageId.Trim().ToLowerInvariant()] = $true } }
 
 $choix = @{}
 $choixCsv = Join-Path $here 'Choix_familles.csv'
@@ -269,6 +272,7 @@ $rows = foreach ($r in $inv) {
     elseif ($n -eq 0) { $statut = 'rien à traduire' }
     else { $statut = 'à traduire' }
     if ($exclus[$r.packageId]) { $statut = $exclus[$r.packageId] }
+    elseif ($inclus[$r.packageId] -and $statut -match ': exclu$') { $statut = "FR embarqué remplacé (Inclusions.csv) : à traduire" }
     if (-not $active) { $statut = "inactif (série) : $statut" }
     [pscustomobject]@{
         famille = $assign[$r.packageId]; raison = $reason[$r.packageId]; actif = if ($active) { 'oui' } else { 'non' }

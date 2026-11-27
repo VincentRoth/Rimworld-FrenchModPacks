@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>DutchNameMale->Names/Dutch/First_Male</li>
+    <li>DutchNameMaleSA->Names/Dutch/First_Male_SA</li>
+    <li>DutchNameLast->Names/Dutch/Last</li>
+    <li>DutchNameLastSA->Names/Dutch/Last_SA</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistDutchMale.rulePack.rulesFiles>
+    <li>DutchNameMale-&gt;Names/Dutch/First_Male</li>
+    <li>DutchNameMaleSA-&gt;Names/Dutch/First_Male_SA</li>
+    <li>DutchNameLast-&gt;Names/Dutch/Last</li>
+    <li>DutchNameLastSA-&gt;Names/Dutch/Last_SA</li>
+  </NamerColonistDutchMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>DutchNameFemale->Names/Dutch/First_Female</li>
+    <li>DutchNameLast->Names/Dutch/Last</li>
+    <li>DutchNameLastSA->Names/Dutch/Last_SA</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistDutchFemale.rulePack.rulesFiles>
+    <li>DutchNameFemale-&gt;Names/Dutch/First_Female</li>
+    <li>DutchNameLast-&gt;Names/Dutch/Last</li>
+    <li>DutchNameLastSA-&gt;Names/Dutch/Last_SA</li>
+  </NamerColonistDutchFemale.rulePack.rulesFiles>
+
+</LanguageData>

@@ -4,15 +4,18 @@
   <!-- EN: subdermal armour -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <CMC_SubdermalArmour.label>armure sous-cutanée</CMC_SubdermalArmour.label>
 
   <!-- EN: a suit of subdermal armour -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <CMC_SubdermalArmour.labelNoun>une armure sous-cutanée</CMC_SubdermalArmour.labelNoun>
 
   <!-- EN: An installed suit of subdermal armour. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <CMC_SubdermalArmour.description>Une armure sous-cutanée installée.</CMC_SubdermalArmour.description>
 
 </LanguageData>

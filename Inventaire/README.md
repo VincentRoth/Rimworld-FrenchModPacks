@@ -1,4 +1,5 @@
 ﻿# Inventaire des mods à traduire
+| `Inclusions.csv` | Inverse d'`Exclusions.csv` : mods dont le français embarqué « à jour » est remplacé par le nôtre (`packageId;nom;raison`), statut `FR embarqué remplacé (Inclusions.csv) : à traduire` ; le pack, chargé après le mod, l'emporte (dernier fichier chargé). Décision du 27/11/2026 : Smarter Visitors (DeepL, bouton coupé). |
 
 Liste de tous les mods actifs (et des mods inactifs d'une même série), avec leur volume de texte, l'état du français qu'ils embarquent, les traductions existantes à consulter et une **famille proposée**. Ce dossier sert à préparer `Families.json`. Il n'est pas déployé : `Deploy-Mod.ps1` ne copie que les dossiers `FrenchPack_*`.
 

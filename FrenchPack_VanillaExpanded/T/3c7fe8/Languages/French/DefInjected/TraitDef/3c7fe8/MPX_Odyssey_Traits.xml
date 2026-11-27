@@ -11,4 +11,8 @@
   <!-- Conserver tels quels : {PAWN_nameDef} -->
   <MPX_Trait_AncientAura.degreeDatas.ancient_presence.description>Le regard de {PAWN_nameDef} est d'une profondeur insondable, comme si {PAWN_gender ? il : elle} venait de l'éon archéen. L'immunité au vide codée dans ses gènes montre aussi qu'{PAWN_gender ? il : elle} a jadis vécu à une époque sans photosynthèse. Les colons craignent de mettre en colère un être aussi ancien et ressentent en sa présence un sentiment naturel de sécurité.</MPX_Trait_AncientAura.degreeDatas.ancient_presence.description>
 
+  <!-- EN: ancient presence -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <MPX_Trait_AncientAura.degreeDatas.ancient_presence.labelFemale>présence ancestrale</MPX_Trait_AncientAura.degreeDatas.ancient_presence.labelFemale>
+
 </LanguageData>

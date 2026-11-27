@@ -11,6 +11,10 @@
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
   <AM_Elite.degreeDatas.Successful_products.description>{PAWN_nameDef} est le fruit réussi d'un ancien projet expérimental, presque entièrement voué au combat. {PAWN_pronoun} est extrêmement difficile à vaincre.</AM_Elite.degreeDatas.Successful_products.description>
 
+  <!-- EN: Successful products -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <AM_Elite.degreeDatas.Successful_products.labelFemale>expérience réussie</AM_Elite.degreeDatas.Successful_products.labelFemale>
+
   <!-- EN: fashion guy -->
   <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
@@ -21,6 +25,10 @@
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_pronoun} -->
   <AM_MallGuards.degreeDatas.fashion_guy.description>{PAWN_nameDef} a le goût de la mode et l'art de tirer en glissade. {PAWN_pronoun} peut réduire en miettes tout ce qui passe à portée de son arme.</AM_MallGuards.degreeDatas.fashion_guy.description>
 
+  <!-- EN: fashion guy -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <AM_MallGuards.degreeDatas.fashion_guy.labelFemale>élégante</AM_MallGuards.degreeDatas.fashion_guy.labelFemale>
+
   <!-- EN: parasitic failed product -->
   <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
@@ -30,5 +38,9 @@
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} -->
   <AM_Slaughter.degreeDatas.parasitic_failed_product.description>Une quantité excessive de parasites a été implantée dans le corps de {PAWN_nameDef}. Cela a totalement détruit sa raison, mais fortement accru sa force.</AM_Slaughter.degreeDatas.parasitic_failed_product.description>
+
+  <!-- EN: parasitic failed product -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <AM_Slaughter.degreeDatas.parasitic_failed_product.labelFemale>échec parasitaire</AM_Slaughter.degreeDatas.parasitic_failed_product.labelFemale>
 
 </LanguageData>

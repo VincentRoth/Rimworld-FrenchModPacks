@@ -3,15 +3,18 @@
 
   <!-- EN: jump -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <CMC_rocketpack.comps.CompApparelReloadable.chargeNoun>saut</CMC_rocketpack.comps.CompApparelReloadable.chargeNoun>
 
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <CMC_rocketpack.comps.CompApparelReloadable.cooldownGerund>en recharge</CMC_rocketpack.comps.CompApparelReloadable.cooldownGerund>
 
   <!-- EN: jump -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.mechanitorexosuit) : à relire -->
   <CMC_rocketpack.verbs.jump.label>saut</CMC_rocketpack.verbs.jump.label>
 
 </LanguageData>

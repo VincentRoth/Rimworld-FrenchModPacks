@@ -51,11 +51,11 @@
   <!-- EN: industrial lathe -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 16) max=26 -->
-  <FT_Lathe.label>tour industriel</FT_Lathe.label>
+  <FT_Lathe.label>tour d'usinage industriel</FT_Lathe.label>
 
   <!-- EN: Build lathes for crafting components without the need for advanced fabrication tools and create previously uncraftable reinforced barrels for use in various defensive weapons. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
-  <FT_Lathe.description>Vous permet de construire des tours pour fabriquer des composants sans outils de fabrication avancés, et de créer des canons renforcés, auparavant impossibles à fabriquer, pour diverses armes défensives.</FT_Lathe.description>
+  <FT_Lathe.description>Vous permet de construire des tours d'usinage pour fabriquer des composants sans outils de fabrication avancés, et de créer des canons renforcés, auparavant impossibles à fabriquer, pour diverses armes défensives.</FT_Lathe.description>
 
   <!-- EN: 
     <li>subject->machine tools</li>
@@ -73,15 +73,15 @@
   <FT_Lathe.generalRules.rulesStrings>
     <li>subject-&gt;les machines-outils</li>
     <li>subject-&gt;la découpe des métaux</li>
-    <li>subject-&gt;la réparation des tours</li>
+    <li>subject-&gt;la réparation des tours d'usinage</li>
     <li>subject_story-&gt;a joint un plan de conception complet dans le schéma</li>
-    <li>subject_story-&gt;a affirmé que l'apparition du tour peut changer la production industrielle d'une société</li>
+    <li>subject_story-&gt;a affirmé que l'apparition du tour d'usinage peut changer la production industrielle d'une société</li>
     <li>subject_story-&gt;a griffonné de nombreuses notes dans les marges du schéma</li>
     <li>subject_story-&gt;n'a cessé de répéter qu'une production avancée fait avancer la société</li>
     <li>subject_story-&gt;a collé un autocollant de la marque Nara Industries sur la machine</li>
-    <li>subject_story-&gt;a expliqué en détail l'importance de l'usinage de l'acier au tungstène comme outil de tour</li>
+    <li>subject_story-&gt;a expliqué en détail l'importance de l'usinage de l'acier au tungstène comme outil de tour d'usinage</li>
     <li>subject_gerund-&gt;le travail des métaux à froid</li>
-    <li>subject_gerund-&gt;la fabrication de tours</li>
+    <li>subject_gerund-&gt;la fabrication de tours d'usinage</li>
   </FT_Lathe.generalRules.rulesStrings>
 
   <!-- EN: heavy artillery -->

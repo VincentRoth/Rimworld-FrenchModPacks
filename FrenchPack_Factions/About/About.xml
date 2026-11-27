@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Factions</packageId>
   <name>Traductions françaises - factions, quêtes et commerce</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de factions, de quêtes, d'événements, de commerce, d'invités et de prison. Principaux mods : Hospitality (Continued), Research Commission, Better Traders Guild, Gastronomy (Continued), Hospital…
+  <description>Traductions françaises de mods de factions, de quêtes, d'événements, de commerce, d'invités et de prison. Principaux mods : Hospitality (Continued), Research Commission, Better Traders Guild, Gastronomy (Continued), Go Explore!…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -55,6 +55,7 @@ Mods couverts :
 * Show work site faction relations
 * Shuttles - More Variety
 * Smarter Capture Them
+* Smarter Visitors
 * Social Experience from Trade
 * Sometimes Raids Go Wrong
 * Staggered Raids
@@ -117,6 +118,7 @@ Mods couverts :
     <li>riebi.showfactionrelations</li>
     <li>astryl.shuttlesmorevariety</li>
     <li>lke.smarter.capturethem</li>
+    <li>mlie.smartervisitors</li>
     <li>krelinos.socialexpfromtrade</li>
     <li>marvinkosh.sometimesraidsgowrong</li>
     <li>scorpio.staggeredraids</li>

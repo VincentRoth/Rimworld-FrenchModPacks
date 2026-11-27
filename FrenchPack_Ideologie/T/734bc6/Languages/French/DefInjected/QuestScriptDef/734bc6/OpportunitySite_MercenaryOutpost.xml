@@ -202,10 +202,20 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: The mercenary camp operated by [enemyFaction_name] has moved to a new location. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>Le camp de mercenaires tenu par [enemyFaction_name] s'est déplacé ailleurs. La quête [resolvedQuestName] a expiré.</OpportunitySite_MercenaryOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
   <OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The mercenaries from [enemyFaction_name] have been reinforced. Re-entering would mean almost certain death. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Les mercenaires de [enemyFaction_name] ont reçu des renforts. Y retourner serait une mort presque certaine. La quête [resolvedQuestName] est terminée.</OpportunitySite_MercenaryOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

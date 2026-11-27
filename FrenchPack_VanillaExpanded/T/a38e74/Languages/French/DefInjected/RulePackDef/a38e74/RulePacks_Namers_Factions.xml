@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>ClassicalName->Names/Classical_Towns</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEC_NamerSettlementClassical.rulePack.rulesFiles>
+    <li>ClassicalName-&gt;Names/Classical_Towns</li>
+  </VFEC_NamerSettlementClassical.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>Classical_First_Male->Names/Classical_First_Male</li>
+    <li>Classical_First_Female->Names/Classical_First_Female</li>
+    <li>Classical_Last->Names/Classical_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VFEC_NamerPersonClassicalUtility.rulePack.rulesFiles>
+    <li>Classical_First_Male-&gt;Names/Classical_First_Male</li>
+    <li>Classical_First_Female-&gt;Names/Classical_First_Female</li>
+    <li>Classical_Last-&gt;Names/Classical_Last</li>
+  </VFEC_NamerPersonClassicalUtility.rulePack.rulesFiles>
+
+</LanguageData>

@@ -51,6 +51,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <MPX_HumanlikeEntitySocial.stages.entity.label>entité</MPX_HumanlikeEntitySocial.stages.entity.label>
 
+  <!-- EN: entity -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <MPX_HumanlikeEntitySocial.stages.entity.labelSocial>entité</MPX_HumanlikeEntitySocial.stages.entity.labelSocial>
+
   <!-- EN: harbinger tree in colony -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~34 car. (EN: 24) max=34 -->
@@ -100,6 +105,11 @@
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~39 car. (EN: 28) max=39 -->
   <MPX_DeathTreeAversionSocial.stages.abhorrent_carrionkin_lineage.label>lignée carrionkin abhorrée</MPX_DeathTreeAversionSocial.stages.abhorrent_carrionkin_lineage.label>
+
+  <!-- EN: abhorrent carrionkin lineage -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <MPX_DeathTreeAversionSocial.stages.abhorrent_carrionkin_lineage.labelSocial>lignée carrionkin abhorrée</MPX_DeathTreeAversionSocial.stages.abhorrent_carrionkin_lineage.labelSocial>
 
   <!-- EN: carrionkin in colony -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>rc_prefix->ResearchCommission/Prefixes</li>
+    <li>rc_core->ResearchCommission/CoreWords</li>
+    <li>rc_field->ResearchCommission/Fields</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <RC_ResearchNameMaker.rulePack.rulesFiles>
+    <li>rc_prefix-&gt;ResearchCommission/Prefixes</li>
+    <li>rc_core-&gt;ResearchCommission/CoreWords</li>
+    <li>rc_field-&gt;ResearchCommission/Fields</li>
+  </RC_ResearchNameMaker.rulePack.rulesFiles>
+
+</LanguageData>

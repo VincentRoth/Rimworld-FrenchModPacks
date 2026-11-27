@@ -5,6 +5,7 @@
   <!-- Contexte: StatDef : format d'affichage de la valeur (garder {0} et l'unité courte) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
   <VFEP_SiegeModeCooldown.formatString>{0} s</VFEP_SiegeModeCooldown.formatString>
 
 </LanguageData>

@@ -4,11 +4,13 @@
   <!-- EN: LMG -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <Gun_CMCAntiInfantryCSG_C.label>FM</Gun_CMCAntiInfantryCSG_C.label>
 
   <!-- EN: LMG -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.mobiledragoon) : à relire -->
   <Gun_CMCAntiInfantryCSG_C.verbs.Verb_Shoot.label>FM</Gun_CMCAntiInfantryCSG_C.verbs.Verb_Shoot.label>
 
 </LanguageData>

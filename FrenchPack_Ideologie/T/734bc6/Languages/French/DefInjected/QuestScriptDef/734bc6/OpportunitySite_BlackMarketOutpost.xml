@@ -210,10 +210,20 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <OpportunitySite_BlackMarketOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_BlackMarketOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: The black market operated by [enemyFaction_name] has scattered and relocated to a new hideout. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_BlackMarketOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>Le marché noir tenu par [enemyFaction_name] s'est dispersé et a déménagé dans une nouvelle planque. La quête [resolvedQuestName] a expiré.</OpportunitySite_BlackMarketOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
   <OpportunitySite_BlackMarketOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_BlackMarketOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the smugglers from [enemyFaction_name] have burned their contraband and vanished. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_BlackMarketOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Découverts, les contrebandiers de [enemyFaction_name] ont brûlé leur marchandise et disparu. La quête [resolvedQuestName] est terminée.</OpportunitySite_BlackMarketOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

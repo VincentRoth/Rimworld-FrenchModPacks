@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>RussianNameMale->Names/Russian/First_Male</li>
+    <li>RussianNameLastMale->Names/Russian/Last_Male</li>
+    <li>RussianNameLast->Names/Russian/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistRussianMale.rulePack.rulesFiles>
+    <li>RussianNameMale-&gt;Names/Russian/First_Male</li>
+    <li>RussianNameLastMale-&gt;Names/Russian/Last_Male</li>
+    <li>RussianNameLast-&gt;Names/Russian/Last</li>
+  </NamerColonistRussianMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>RussianNameFemale->Names/Russian/First_Female</li>
+    <li>RussianNameLastFemale->Names/Russian/Last_Female</li>
+    <li>RussianNameLast->Names/Russian/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistRussianFemale.rulePack.rulesFiles>
+    <li>RussianNameFemale-&gt;Names/Russian/First_Female</li>
+    <li>RussianNameLastFemale-&gt;Names/Russian/Last_Female</li>
+    <li>RussianNameLast-&gt;Names/Russian/Last</li>
+  </NamerColonistRussianFemale.rulePack.rulesFiles>
+
+</LanguageData>

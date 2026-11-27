@@ -4,10 +4,12 @@
   <!-- EN: mini-turret bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (officiel) : à relire -->
   <VQED_AncientMilitaryTurret_Bullet.label>balle de mini-tourelle</VQED_AncientMilitaryTurret_Bullet.label>
 
   <!-- EN: A simple automatic gun made to be mounted on a turret. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VQED_AncientMilitaryTurret_Gun.description>Une arme automatique simple conçue pour être montée sur une tourelle.</VQED_AncientMilitaryTurret_Gun.description>
 
 </LanguageData>

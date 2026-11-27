@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>HeroNameFirstMale->Names/Hero_First_Male</li>
+    <li>HeroNameFirstFemale->Names/Hero_First_Female</li>
+    <li>HeroNameLast->Names/Hero_Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <VQE_HeroNameUtility.rulePack.rulesFiles>
+    <li>HeroNameFirstMale-&gt;Names/Hero_First_Male</li>
+    <li>HeroNameFirstFemale-&gt;Names/Hero_First_Female</li>
+    <li>HeroNameLast-&gt;Names/Hero_Last</li>
+  </VQE_HeroNameUtility.rulePack.rulesFiles>
+
+</LanguageData>

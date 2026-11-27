@@ -1,11 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: water well -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
-  <WaterWellInlet.label>puits</WaterWellInlet.label>
-
   <!-- EN: Accesses ground water which can be pumped by water pumps. The presence of sewage or other pollution will reduce water quality and can cause contamination. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <WaterWellInlet.description>Donne accès à l'eau souterraine, que des pompes peuvent puiser. Les eaux usées et les autres pollutions réduisent la qualité de l'eau et peuvent la contaminer.</WaterWellInlet.description>

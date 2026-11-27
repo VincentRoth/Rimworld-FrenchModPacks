@@ -222,10 +222,20 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: The platform operated by [enemyFaction_name] entered higher orbit, out of docking range, for an unknown reason. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>La plateforme tenue par [enemyFaction_name] est passée sur une orbite plus haute, hors de portée d'amarrage, pour une raison inconnue. La quête [resolvedQuestName] a expiré.</OpportunitySite_OrbitalPlatform.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
   <OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: You have been excommunicated by [enemyFaction_name]. Their fighter gravships have standing orders to intercept and destroy any gravship of yours on approach. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>[enemyFaction_name] vous a excommunié. Ses vaisseaux gravitationnels de chasse ont ordre d'intercepter et de détruire tout vaisseau gravitationnel à vous qui s'approcherait. La quête [resolvedQuestName] est terminée.</OpportunitySite_OrbitalPlatform.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

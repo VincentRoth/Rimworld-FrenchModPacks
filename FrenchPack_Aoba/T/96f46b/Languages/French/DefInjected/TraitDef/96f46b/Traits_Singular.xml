@@ -11,6 +11,10 @@
   <!-- Conserver tels quels : {PAWN_nameDef} -->
   <BreadMo_AAT_Charred.degreeDatas.Amorphous_coke.description>{PAWN_nameDef} fait partie d'une conscience inconnue.</BreadMo_AAT_Charred.degreeDatas.Amorphous_coke.description>
 
+  <!-- EN: Amorphous coke -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <BreadMo_AAT_Charred.degreeDatas.Amorphous_coke.labelFemale>coke amorphe</BreadMo_AAT_Charred.degreeDatas.Amorphous_coke.labelFemale>
+
   <!-- EN: priestess of unknown -->
   <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
@@ -20,6 +24,10 @@
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <BreadMo_AAT_PriestessOfUnknown.degreeDatas.priestess_of_unknown.description>C'est quoi, ce truc ?!</BreadMo_AAT_PriestessOfUnknown.degreeDatas.priestess_of_unknown.description>
 
+  <!-- EN: priestess of unknown -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <BreadMo_AAT_PriestessOfUnknown.degreeDatas.priestess_of_unknown.labelFemale>prêtresse de l'inconnu</BreadMo_AAT_PriestessOfUnknown.degreeDatas.priestess_of_unknown.labelFemale>
+
   <!-- EN: bride of the dusk -->
   <!-- Contexte: TraitDef : nom du trait (fiche du colon, bio) - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
@@ -28,5 +36,9 @@
   <!-- EN: It's staring at me -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <BreadMo_AAT_BrideOfTheDusk.degreeDatas.bride_of_the_dusk.description>Elle me regarde fixement</BreadMo_AAT_BrideOfTheDusk.degreeDatas.bride_of_the_dusk.description>
+
+  <!-- EN: bride of the dusk -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <BreadMo_AAT_BrideOfTheDusk.degreeDatas.bride_of_the_dusk.labelFemale>épouse du crépuscule</BreadMo_AAT_BrideOfTheDusk.degreeDatas.bride_of_the_dusk.labelFemale>
 
 </LanguageData>

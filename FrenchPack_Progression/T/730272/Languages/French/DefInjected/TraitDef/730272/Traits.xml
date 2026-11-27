@@ -15,6 +15,9 @@
   <!-- EN: This person is proficient with low-tech equipment. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_LowTechProficiency.degreeDatas.lowtech_proficient.description>Cette personne maîtrise l'équipement rudimentaire.</PE_LowTechProficiency.degreeDatas.lowtech_proficient.description>
+  <!-- EN: low-tech proficient -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_LowTechProficiency.degreeDatas.lowtech_proficient.labelFemale>maîtrise rudimentaire</PE_LowTechProficiency.degreeDatas.lowtech_proficient.labelFemale>
   <!-- EN: firearm -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
@@ -29,6 +32,9 @@
   <!-- EN: This person is proficient with firearm equipment. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_FirearmProficiency.degreeDatas.firearm_proficient.description>Cette personne maîtrise les armes à feu.</PE_FirearmProficiency.degreeDatas.firearm_proficient.description>
+  <!-- EN: firearm proficient -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_FirearmProficiency.degreeDatas.firearm_proficient.labelFemale>maîtrise des armes à feu</PE_FirearmProficiency.degreeDatas.firearm_proficient.labelFemale>
   <!-- EN: high-tech -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -43,6 +49,9 @@
   <!-- EN: This person is proficient with high-tech equipment. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_HighTechProficiency.degreeDatas.hightech_proficient.description>Cette personne maîtrise l'équipement high-tech.</PE_HighTechProficiency.degreeDatas.hightech_proficient.description>
+  <!-- EN: high-tech proficient -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_HighTechProficiency.degreeDatas.hightech_proficient.labelFemale>maîtrise high-tech</PE_HighTechProficiency.degreeDatas.hightech_proficient.labelFemale>
   <!-- EN: animal -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -57,6 +66,9 @@
   <!-- EN: This person is proficient with animal riding. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_AnimalRidingProficiency.degreeDatas.animal_riding.description>Cette personne maîtrise la monte animale.</PE_AnimalRidingProficiency.degreeDatas.animal_riding.description>
+  <!-- EN: animal riding -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_AnimalRidingProficiency.degreeDatas.animal_riding.labelFemale>monte animale</PE_AnimalRidingProficiency.degreeDatas.animal_riding.labelFemale>
   <!-- EN: automobile -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
@@ -71,6 +83,9 @@
   <!-- EN: This person is proficient with automobile driving. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_AutomobileDrivingProficiency.degreeDatas.automobile_driving.description>Cette personne maîtrise la conduite automobile.</PE_AutomobileDrivingProficiency.degreeDatas.automobile_driving.description>
+  <!-- EN: automobile driving -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_AutomobileDrivingProficiency.degreeDatas.automobile_driving.labelFemale>conduite automobile</PE_AutomobileDrivingProficiency.degreeDatas.automobile_driving.labelFemale>
   <!-- EN: aerial -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -85,6 +100,9 @@
   <!-- EN: This person is proficient with aerial piloting. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_AerialPilotingProficiency.degreeDatas.aerial_piloting.description>Cette personne maîtrise le pilotage aérien.</PE_AerialPilotingProficiency.degreeDatas.aerial_piloting.description>
+  <!-- EN: aerial piloting -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_AerialPilotingProficiency.degreeDatas.aerial_piloting.labelFemale>pilotage aérien</PE_AerialPilotingProficiency.degreeDatas.aerial_piloting.labelFemale>
   <!-- EN: orbital -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
@@ -99,6 +117,9 @@
   <!-- EN: This person is proficient with orbital piloting. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_OrbitalPilotingProficiency.degreeDatas.orbital_piloting.description>Cette personne maîtrise le pilotage orbital.</PE_OrbitalPilotingProficiency.degreeDatas.orbital_piloting.description>
+  <!-- EN: orbital piloting -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_OrbitalPilotingProficiency.degreeDatas.orbital_piloting.labelFemale>pilotage orbital</PE_OrbitalPilotingProficiency.degreeDatas.orbital_piloting.labelFemale>
   <!-- EN: non-speaker -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
@@ -110,6 +131,9 @@
   <!-- EN: This person does not know common language. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_MuteProficiency.degreeDatas.nonspeaker.description>Cette personne ne connaît pas la langue commune.</PE_MuteProficiency.degreeDatas.nonspeaker.description>
+  <!-- EN: non-speaker -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_MuteProficiency.degreeDatas.nonspeaker.labelFemale>non-locutrice</PE_MuteProficiency.degreeDatas.nonspeaker.labelFemale>
   <!-- EN: basic speech -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
@@ -121,6 +145,9 @@
   <!-- EN: This person has a basic understanding of language and can speak it with half effectiveness. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
   <PE_BasicSpeechProficiency.degreeDatas.basic_speech.description>Cette personne a une compréhension basique de la langue et la parle avec une efficacité réduite de moitié.</PE_BasicSpeechProficiency.degreeDatas.basic_speech.description>
+  <!-- EN: basic speech -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_BasicSpeechProficiency.degreeDatas.basic_speech.labelFemale>langage basique</PE_BasicSpeechProficiency.degreeDatas.basic_speech.labelFemale>
   <!-- EN: fluent speech -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
@@ -131,4 +158,7 @@
   <PE_FluentSpeechProficiency.degreeDatas.fluent_speech.label>langage courant</PE_FluentSpeechProficiency.degreeDatas.fluent_speech.label>
   <!-- EN: This person has a complete understanding of language and can speak it with full effectiveness. -->
   <!-- Contexte: TraitDef : infobulle du trait ({PAWN_nameDef} etc. à conserver) -->
-  <PE_FluentSpeechProficiency.degreeDatas.fluent_speech.description>Cette personne comprend parfaitement la langue et la parle avec une pleine efficacité.</PE_FluentSpeechProficiency.degreeDatas.fluent_speech.description></LanguageData>
+  <PE_FluentSpeechProficiency.degreeDatas.fluent_speech.description>Cette personne comprend parfaitement la langue et la parle avec une pleine efficacité.</PE_FluentSpeechProficiency.degreeDatas.fluent_speech.description>
+  <!-- EN: fluent speech -->
+  <!-- Contexte: Texte absent du XML : forme féminine du trait (absente de l'anglais) : accorder, ou recopier le libellé s'il est invariable -->
+  <PE_FluentSpeechProficiency.degreeDatas.fluent_speech.labelFemale>langage courant</PE_FluentSpeechProficiency.degreeDatas.fluent_speech.labelFemale></LanguageData>

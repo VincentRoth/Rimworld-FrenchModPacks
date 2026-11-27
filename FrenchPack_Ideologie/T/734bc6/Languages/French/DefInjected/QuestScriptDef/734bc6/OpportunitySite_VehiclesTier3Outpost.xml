@@ -210,10 +210,20 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <OpportunitySite_VehiclesTier3Outpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_VehiclesTier3Outpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: [enemyFaction_name] has relocated their combat vehicles. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_VehiclesTier3Outpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>[enemyFaction_name] a déplacé ses véhicules de combat. La quête [resolvedQuestName] a expiré.</OpportunitySite_VehiclesTier3Outpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
   <OpportunitySite_VehiclesTier3Outpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_VehiclesTier3Outpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: [enemyFaction_name] has evacuated their vehicles after being discovered. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_VehiclesTier3Outpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Découverte, [enemyFaction_name] a évacué ses véhicules. La quête [resolvedQuestName] est terminée.</OpportunitySite_VehiclesTier3Outpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

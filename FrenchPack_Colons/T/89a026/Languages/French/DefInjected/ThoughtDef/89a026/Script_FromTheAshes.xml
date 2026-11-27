@@ -21,4 +21,9 @@
   <!-- Conserver tels quels : {0} -->
   <RotR_ReMarryWith.stages.remarriage.description>Je respecte et j'aime {0} plus que jamais.</RotR_ReMarryWith.stages.remarriage.description>
 
+  <!-- EN: remarriage -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <RotR_ReMarryWith.stages.remarriage.labelSocial>remariage</RotR_ReMarryWith.stages.remarriage.labelSocial>
+
 </LanguageData>

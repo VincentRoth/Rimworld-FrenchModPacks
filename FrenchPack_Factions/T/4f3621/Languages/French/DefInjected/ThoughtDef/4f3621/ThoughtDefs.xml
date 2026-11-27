@@ -26,6 +26,31 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <Gastronomy_Serviced.stages.excellent_service.label>excellent service</Gastronomy_Serviced.stages.excellent_service.label>
 
+  <!-- EN: awful service -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <Gastronomy_Serviced.stages.awful_service.labelSocial>service affreux</Gastronomy_Serviced.stages.awful_service.labelSocial>
+
+  <!-- EN: bad service -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <Gastronomy_Serviced.stages.bad_service.labelSocial>mauvais service</Gastronomy_Serviced.stages.bad_service.labelSocial>
+
+  <!-- EN: decent service -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <Gastronomy_Serviced.stages.decent_service.labelSocial>service correct</Gastronomy_Serviced.stages.decent_service.labelSocial>
+
+  <!-- EN: good service -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <Gastronomy_Serviced.stages.good_service.labelSocial>bon service</Gastronomy_Serviced.stages.good_service.labelSocial>
+
+  <!-- EN: excellent service -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <Gastronomy_Serviced.stages.excellent_service.labelSocial>excellent service</Gastronomy_Serviced.stages.excellent_service.labelSocial>
+
   <!-- EN: had to wait for food -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->

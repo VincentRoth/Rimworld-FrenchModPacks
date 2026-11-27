@@ -4,11 +4,13 @@
   <!-- EN: Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <!-- Conserver tels quels : {MINMOOD} {MAXMOOD} {MOODDAYS} -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
   <AM_TantrumRitualOutcome.description>Selon la qualité du rituel, les participants recevront entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.</AM_TantrumRitualOutcome.description>
 
   <!-- EN: Terrible -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
   <AM_TantrumRitualOutcome.outcomeChances.0.label>Désastreux</AM_TantrumRitualOutcome.outcomeChances.0.label>
 
 </LanguageData>

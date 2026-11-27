@@ -4,6 +4,7 @@
   <!-- EN: warcasket salvaged laser eradicator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_WarcasketGun_SalvagedLaserEradicator.label>éradicateur laser récupéré de sarcophage de guerre</VFEP_WarcasketGun_SalvagedLaserEradicator.label>
 
   <!-- EN: barrel -->
@@ -14,16 +15,19 @@
   <!-- EN: warcasket salvaged laser eradicator -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_WarcasketGun_SalvagedLaserEradicator.verbs.Verb_Shoot.label>éradicateur laser récupéré de sarcophage de guerre</VFEP_WarcasketGun_SalvagedLaserEradicator.verbs.Verb_Shoot.label>
 
   <!-- EN: warcasket salvaged laser eradicator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Box_SalvagedLaserEradicator.label>éradicateur laser récupéré de sarcophage de guerre</VFEP_Box_SalvagedLaserEradicator.label>
 
   <!-- EN: warcasket laser blaster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_WarcasketGun_LaserBlaster.label>blaster laser de sarcophage de guerre</VFEP_WarcasketGun_LaserBlaster.label>
 
   <!-- EN: barrel -->
@@ -34,6 +38,7 @@
   <!-- EN: warcasket laser blaster -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_WarcasketGun_LaserBlaster.verbs.Verb_Shoot.label>blaster laser de sarcophage de guerre</VFEP_WarcasketGun_LaserBlaster.verbs.Verb_Shoot.label>
 
 </LanguageData>

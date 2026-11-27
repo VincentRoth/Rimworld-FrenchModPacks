@@ -4,126 +4,151 @@
   <!-- EN: bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <CMC_Bullet_pistol.label>balle</CMC_Bullet_pistol.label>
 
   <!-- EN: bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <CMC_Bullet_pistolABC.label>balle</CMC_Bullet_pistolABC.label>
 
   <!-- EN: shotgun bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
   <Bullet_ChargedShotGun_CMC.label>plomb de fusil à pompe</Bullet_ChargedShotGun_CMC.label>
 
   <!-- EN: shotgun bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
   <Bullet_ShotGunSplited_CMC.label>plomb de fusil à pompe</Bullet_ShotGunSplited_CMC.label>
 
   <!-- EN: shotgun bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
   <Bullet_ChargedShotGun_CMC_Smart.label>plomb de fusil à pompe</Bullet_ChargedShotGun_CMC_Smart.label>
 
   <!-- EN: shotgun bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
   <Bullet_QBAFourNine.label>plomb de fusil à pompe</Bullet_QBAFourNine.label>
 
   <!-- EN: shotgun bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : xmb.ancientminingindustry.mo) : à relire -->
   <Bullet_QBAFourNineFlame.label>plomb de fusil à pompe</Bullet_QBAFourNineFlame.label>
 
   <!-- EN: bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <Bullet_ChargedShotGun_CMC_Smart_B.label>balle</Bullet_ChargedShotGun_CMC_Smart_B.label>
 
   <!-- EN: bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
   <Bullet_AR_smart.label>balle</Bullet_AR_smart.label>
 
   <!-- EN: LMG bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
   <Bullet_WJ_LMGsmart.label>balle de mitrailleuse</Bullet_WJ_LMGsmart.label>
 
   <!-- EN: LMG bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
   <Bullet_WJ_LMGNT.label>balle de mitrailleuse</Bullet_WJ_LMGNT.label>
 
   <!-- EN: LMG bullet -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (officiel) : à relire -->
   <Bullet_WJ_LMG_Thunder.label>balle de mitrailleuse</Bullet_WJ_LMG_Thunder.label>
 
   <!-- EN: Pulse -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionrobotics2) : à relire -->
   <Projectile_QLUX_GiantExplosion.label>Pulse</Projectile_QLUX_GiantExplosion.label>
 
   <!-- EN: grenade -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
   <CMC_LightRocketGrenade.label>grenade</CMC_LightRocketGrenade.label>
 
   <!-- EN: grenade -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
   <CMC_40mmGrenadeHS.label>grenade</CMC_40mmGrenadeHS.label>
 
   <!-- EN: grenade -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
   <CMC_40mmGrenade.label>grenade</CMC_40mmGrenade.label>
 
   <!-- EN: grenade -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
   <CMC_40mmGrenade_EMP.label>grenade</CMC_40mmGrenade_EMP.label>
 
   <!-- EN: rocket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CMC_FF120Rocket.label>roquette</CMC_FF120Rocket.label>
 
   <!-- EN: rocket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <CMC_90mmEMPRocket.label>roquette</CMC_90mmEMPRocket.label>
 
   <!-- EN: autocannon shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Bullet_CMC_CannonTurret.label>obus de canon auto</Bullet_CMC_CannonTurret.label>
 
   <!-- EN: autocannon shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Bullet_CMC_AutocannonTurret.label>obus de canon auto</Bullet_CMC_AutocannonTurret.label>
 
   <!-- EN: autocannon shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Bullet_AutocannonTurretHE.label>obus de canon auto</Bullet_AutocannonTurretHE.label>
 
   <!-- EN: Flame -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Bullet_CMC_Flame.label>flamme</Bullet_CMC_Flame.label>
 
   <!-- EN: fragment -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (officiel) : à relire -->
   <CMC_60mmABSubProjectile.label>fragment</CMC_60mmABSubProjectile.label>
 
   <!-- EN: fragment -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (officiel) : à relire -->
   <CMC_HJX_HE_Frag.label>fragment</CMC_HJX_HE_Frag.label>
 
 </LanguageData>

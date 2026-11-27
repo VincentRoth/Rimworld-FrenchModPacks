@@ -65,14 +65,29 @@
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <WQ_Thought_LikesPerson.stages.favorable_opinion.label>opinion favorable</WQ_Thought_LikesPerson.stages.favorable_opinion.label>
 
+  <!-- EN: favorable opinion -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <WQ_Thought_LikesPerson.stages.favorable_opinion.labelSocial>opinion favorable</WQ_Thought_LikesPerson.stages.favorable_opinion.labelSocial>
+
   <!-- EN: poor opinion -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <WQ_Thought_DislikesPerson.stages.poor_opinion.label>piètre opinion</WQ_Thought_DislikesPerson.stages.poor_opinion.label>
 
+  <!-- EN: poor opinion -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <WQ_Thought_DislikesPerson.stages.poor_opinion.labelSocial>piètre opinion</WQ_Thought_DislikesPerson.stages.poor_opinion.labelSocial>
+
   <!-- EN: deep affection -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <WQ_Thought_LovesPerson.stages.deep_affection.label>profonde affection</WQ_Thought_LovesPerson.stages.deep_affection.label>
+
+  <!-- EN: deep affection -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <WQ_Thought_LovesPerson.stages.deep_affection.labelSocial>profonde affection</WQ_Thought_LovesPerson.stages.deep_affection.labelSocial>
 
 </LanguageData>

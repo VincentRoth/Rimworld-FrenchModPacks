@@ -4,7 +4,7 @@
   <!-- EN: Lathe -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
-  <FT_TableLathe.label>tour</FT_TableLathe.label>
+  <FT_TableLathe.label>tour d'usinage</FT_TableLathe.label>
 
   <!-- EN: A machine that rotates a workpiece about an axis of rotation to perform various operations. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

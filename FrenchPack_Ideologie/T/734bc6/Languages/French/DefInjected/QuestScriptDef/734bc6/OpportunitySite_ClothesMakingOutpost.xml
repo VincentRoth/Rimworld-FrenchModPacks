@@ -210,10 +210,20 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <OpportunitySite_ClothesMakingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_ClothesMakingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: The textile workshop operated by [enemyFaction_name] has packed up their looms and moved on. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_ClothesMakingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>L'atelier textile tenu par [enemyFaction_name] a remballé ses métiers à tisser et est parti. La quête [resolvedQuestName] a expiré.</OpportunitySite_ClothesMakingOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
   <OpportunitySite_ClothesMakingOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_ClothesMakingOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the tailors from [enemyFaction_name] have fled with their finest garments. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_ClothesMakingOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Découverts, les tailleurs de [enemyFaction_name] ont fui avec leurs plus beaux vêtements. La quête [resolvedQuestName] est terminée.</OpportunitySite_ClothesMakingOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

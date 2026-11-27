@@ -23,4 +23,9 @@
   <!-- Auto (officiel) : à relire -->
   <PawnWithBadOpinionDied.stages.my_rival_died.label>{1_gender ? mon : ma : mon/ma} riva{1_gender ? l : le : l(e)} {0} est mor{1_gender ? t : te : t(e)}</PawnWithBadOpinionDied.stages.my_rival_died.label>
 
+  <!-- EN: Serves them right. At least there's some justice in this world. -->
+  <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
+  <!-- FR du jeu de base : Bien fait pour {OTHERPAWN_gender ? lui : elle : lui/elle}. Ça nous arrange bien. -->
+  <PawnWithBadOpinionDied.stages.my_rival_died.description>Bien fait. Il y a au moins un peu de justice en ce monde.</PawnWithBadOpinionDied.stages.my_rival_died.description>
+
 </LanguageData>

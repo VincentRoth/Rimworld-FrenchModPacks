@@ -65,6 +65,11 @@
     <li>pawnListHaveConjugation(colonistsToLendCount&gt;1)-&gt;sont</li>
   </USAC_PawnLend.questDescriptionRules.rulesStrings>
 
+  <!-- EN: {PAWNS} [pawnListHaveConjugation] returned after helping [asker_nameFull] of [asker_faction_name] to [dutyDescription]. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : {PAWNS} [pawnListHaveConjugation] [asker_nameFull] [asker_faction_name] [dutyDescription] -->
+  <USAC_PawnLend.root.nodes.Set.value.slateRef>Retour de {PAWNS}, après avoir aidé [asker_nameFull] de [asker_faction_name] à [dutyDescription].</USAC_PawnLend.root.nodes.Set.value.slateRef>
+
   <!-- EN: Shuttle arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>Navette arrivée</USAC_PawnLend.root.nodes.ShuttleDelay.node.nodes.Letter.label.slateRef>
@@ -97,9 +102,18 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <USAC_PawnLend.root.nodes.ColonistsReturned.node.nodes.Letter.label.slateRef>Retour des colons</USAC_PawnLend.root.nodes.ColonistsReturned.node.nodes.Letter.label.slateRef>
 
-  <!-- EN: {PAWNS} [pawnListHaveConjugation] returned after helping [asker_nameFull] of [asker_faction_name] to [dutyDescription]. -->
+  <!-- EN: <rulesStrings><li>dutyDescription-&gt;gather the harvest</li><li>dutyDescription-&gt;fortify a settlement</li><li>dutyDescription-&gt;set up a settlement</li><li>dutyDescription-&gt;watch for raiders</li><li>dutyDescription-&gt;set up a hospital</li><li>dutyDescription-&gt;contain an outbreak of [disease]</li></rulesStrings> -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) | Texte absent du XML : texte fourni seulement par la traduction anglaise du mod (Languages/English/DefInjected) -->
-  <!-- Conserver tels quels : {PAWNS} [pawnListHaveConjugation] [asker_nameFull] [asker_faction_name] [dutyDescription] -->
-  <USAC_PawnLend.root.nodes.Set.value.slateRef>Retour de {PAWNS}, après avoir aidé [asker_nameFull] de [asker_faction_name] à [dutyDescription].</USAC_PawnLend.root.nodes.Set.value.slateRef>
+  <!-- Conserver tels quels : <rulesStrings> <li> </li> [disease] </rulesStrings> -->
+  <USAC_PawnLend.root.nodes.ResolveTextNow.rules.slateRef>
+    <rulesStrings>
+      <li>dutyDescription-&gt;rentrer la récolte</li>
+      <li>dutyDescription-&gt;fortifier une colonie</li>
+      <li>dutyDescription-&gt;fonder une colonie</li>
+      <li>dutyDescription-&gt;surveiller les pillards</li>
+      <li>dutyDescription-&gt;installer un hôpital</li>
+      <li>dutyDescription-&gt;contenir une épidémie de [disease]</li>
+    </rulesStrings>
+  </USAC_PawnLend.root.nodes.ResolveTextNow.rules.slateRef>
 
 </LanguageData>

@@ -47,6 +47,18 @@
   <!-- Limite: ~32 car. (EN: 23) max=32 -->
   <RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-1.label>accueillir l'esclave aimé</RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-1.label>
 
+  <!-- EN: ask slave lover to join -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-0.labelSocial>accueillir l'esclave aimé</RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-0.labelSocial>
+
+  <!-- EN: ask slave lover to join -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-1.labelSocial>accueillir l'esclave aimé</RotR_BoFSpecOpinion.stages.ask_slave_lover_to_join-1.labelSocial>
+
   <!-- EN: shadows of doubt -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~23 car. (EN: 16) max=23 -->
@@ -92,6 +104,16 @@
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <RotR_BoFSlaveOpinion.stages.accept_my_joining.label>a accepté mon arrivée</RotR_BoFSlaveOpinion.stages.accept_my_joining.label>
+
+  <!-- EN: reject my joining -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RotR_BoFSlaveOpinion.stages.reject_my_joining.labelSocial>a refusé mon arrivée</RotR_BoFSlaveOpinion.stages.reject_my_joining.labelSocial>
+
+  <!-- EN: accept my joining -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <RotR_BoFSlaveOpinion.stages.accept_my_joining.labelSocial>a accepté mon arrivée</RotR_BoFSlaveOpinion.stages.accept_my_joining.labelSocial>
 
   <!-- EN: challenging acceptance -->
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
@@ -156,5 +178,15 @@
   <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <RotR_BoFLoverOpinion.stages.accept_my_lovers_joining.label>a accepté l'arrivée de mon amour</RotR_BoFLoverOpinion.stages.accept_my_lovers_joining.label>
+
+  <!-- EN: reject my lover's joining -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <RotR_BoFLoverOpinion.stages.reject_my_lovers_joining.labelSocial>a refusé l'arrivée de mon amour</RotR_BoFLoverOpinion.stages.reject_my_lovers_joining.labelSocial>
+
+  <!-- EN: accept my lover's joining -->
+  <!-- Contexte: ThoughtDef : nom de l'opinion sociale (onglet Social) | Texte absent du XML : libellé de l'onglet Social (opinion), absent de l'anglais : comme label, accordé au genre ({PAWN_gender ? : e} = celui qui a l'opinion, {OTHERPAWN_gender ? : e} = l'autre) ; recopier label s'il n'y a rien à accorder -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <RotR_BoFLoverOpinion.stages.accept_my_lovers_joining.labelSocial>a accepté l'arrivée de mon amour</RotR_BoFLoverOpinion.stages.accept_my_lovers_joining.labelSocial>
 
 </LanguageData>

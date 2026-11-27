@@ -3,31 +3,38 @@
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_HostileWarcomputer.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_HostileWarcomputer.comps.CompInspectString.inspectString>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_EnemyGravjumperEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravjumperEngine.comps.CompInspectString.inspectString>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_EnemyGravEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravEngine.comps.CompInspectString.inspectString>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_EnemyGravhulkEngine.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravhulkEngine.comps.CompInspectString.inspectString>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_EnemyGravlockTether.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGravlockTether.comps.CompInspectString.inspectString>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_EnemyAnticraftBeam.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyAnticraftBeam.comps.CompInspectString.inspectString>
 
   <!-- EN: anticraft beam -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_Bullet_AnticraftBeam.label>faisceau anti-navire</VGE_Bullet_AnticraftBeam.label>
 
   <!-- EN: Mote -->
@@ -37,10 +44,12 @@
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_AncientSignalJammer.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_AncientSignalJammer.comps.CompInspectString.inspectString>
 
   <!-- EN: Contains: Gravcore -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_EnemyGaussCannon.comps.CompInspectString.inspectString>Contient : Cœur à graviton</VGE_EnemyGaussCannon.comps.CompInspectString.inspectString>
 
   <!-- EN: A simple automatic gun made to be mounted on a turret. -->
@@ -49,6 +58,7 @@
 
   <!-- EN: An ancient light containing a long-lasting battery. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (officiel) : à relire -->
   <VGE_EnemyGravshipLight_red.description>Une ancienne lumière contenant une batterie de longue durée.</VGE_EnemyGravshipLight_red.description>
 
 </LanguageData>

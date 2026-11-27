@@ -36,6 +36,7 @@
   <!-- EN: Squall -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMSE_Gun_Squall.verbs.Verb_Shoot.label>Squall</DMSE_Gun_Squall.verbs.Verb_Shoot.label>
 
   <!-- EN: Shots until barrel change -->
@@ -73,6 +74,7 @@
   <!-- EN: GAU-4 “Wing-Back” -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMSE_Gun_Vulcan_WingBack.verbs.Verb_Shoot.label>GAU-4 « Wing-Back »</DMSE_Gun_Vulcan_WingBack.verbs.Verb_Shoot.label>
 
   <!-- EN: APT shell -->
@@ -115,6 +117,7 @@
   <!-- EN: Type 85 Multi-Purpose-Quick-Firing System -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMSE_Gun_Dawnblade_Striker.verbs.Verb_Shoot.label>système multirôle à tir rapide Type 85</DMSE_Gun_Dawnblade_Striker.verbs.Verb_Shoot.label>
 
   <!-- EN: armor piercing shell -->

@@ -4,21 +4,25 @@
   <!-- EN: ancient band node -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (officiel) : à relire -->
   <AG_AncientBandNode.label>ancien nœud de bande</AG_AncientBandNode.label>
 
   <!-- EN: ancient mech gestator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (officiel) : à relire -->
   <AG_AncientMechGestator.label>ancien gestator</AG_AncientMechGestator.label>
 
   <!-- EN: ancient large mech gestator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (officiel) : à relire -->
   <AG_AncientLargeMechGestator.label>ancien et grand gestator</AG_AncientLargeMechGestator.label>
 
   <!-- EN: ancient shelf -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (officiel) : à relire -->
   <AG_AncientShelf.label>ancienne étagère</AG_AncientShelf.label>
 
 </LanguageData>

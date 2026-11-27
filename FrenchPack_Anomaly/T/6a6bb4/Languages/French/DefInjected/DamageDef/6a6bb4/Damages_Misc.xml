@@ -12,20 +12,24 @@
 
   <!-- EN: stun -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
   <VoidStun.label>étourdissement</VoidStun.label>
 
   <!-- EN: {0} has been stunned to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
   <VoidStun.deathMessage>{0} a été étourd{PAWN_gender ? i : ie : i(e)} à mort.</VoidStun.deathMessage>
 
   <!-- EN: stun -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
   <NeedlerStun.label>étourdissement</NeedlerStun.label>
 
   <!-- EN: {0} has been stunned to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
+  <!-- Auto (officiel) : à relire -->
   <NeedlerStun.deathMessage>{0} a été étourd{PAWN_gender ? i : ie : i(e)} à mort.</NeedlerStun.deathMessage>
 
 </LanguageData>

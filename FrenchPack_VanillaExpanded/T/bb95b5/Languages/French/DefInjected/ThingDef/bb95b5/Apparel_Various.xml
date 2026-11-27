@@ -4,21 +4,25 @@
   <!-- EN: marine warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEP_Warcasket_Marine.label>sarcophage de guerre de marine</VFEP_Warcasket_Marine.label>
 
   <!-- EN: recon warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Recon.label>sarcophage de guerre de reconnaissance</VFEP_Warcasket_Recon.label>
 
   <!-- EN: cataphract warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Cataphract.label>sarcophage de guerre cataphracte</VFEP_Warcasket_Cataphract.label>
 
   <!-- EN: aerial warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEP_Warcasket_Aerial.label>sarcophage de guerre aérien</VFEP_Warcasket_Aerial.label>
 
   <!-- EN: jump -->
@@ -32,10 +36,12 @@
   <!-- EN: barrage warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Barrage.label>sarcophage de guerre de barrage</VFEP_Warcasket_Barrage.label>
 
   <!-- EN: grenade -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
   <VFEP_WarcasketShoulders_Barrage.comps.CompApparelReloadable.chargeNoun>grenade</VFEP_WarcasketShoulders_Barrage.comps.CompApparelReloadable.chargeNoun>
 
   <!-- EN: on cooldown -->
@@ -45,11 +51,13 @@
   <!-- EN: frag grenade -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (officiel) : à relire -->
   <VFEP_Proj_GrenadierGrenade.label>grenade à fragmentation</VFEP_Proj_GrenadierGrenade.label>
 
   <!-- EN: hazard warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Hazard.label>sarcophage de guerre de risque</VFEP_Warcasket_Hazard.label>
 
   <!-- EN: jump -->
@@ -63,16 +71,19 @@
   <!-- EN: shock warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFEP_Warcasket_Shock.label>sarcophage de guerre de choc</VFEP_Warcasket_Shock.label>
 
   <!-- EN: siegebreaker warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Siegebreaker.label>sarcophage de guerre brise-siège</VFEP_Warcasket_Siegebreaker.label>
 
   <!-- EN: guardian warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
   <VFEP_Warcasket_Guardian.label>sarcophage de guerre gardien</VFEP_Warcasket_Guardian.label>
 
   <!-- EN: on cooldown -->
@@ -82,6 +93,7 @@
   <!-- EN: controller warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Controller.label>sarcophage de guerre de contrôle</VFEP_Warcasket_Controller.label>
 
   <!-- EN: on cooldown -->
@@ -91,11 +103,13 @@
   <!-- EN: sarcophagus warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Sarcophagus.label>sarcophage de guerre mausolée</VFEP_Warcasket_Sarcophagus.label>
 
   <!-- EN: brute warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VFEP_Warcasket_Brute.label>sarcophage de guerre brute</VFEP_Warcasket_Brute.label>
 
 </LanguageData>

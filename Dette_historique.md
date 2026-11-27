@@ -115,6 +115,12 @@ Plan :
 - Lucy's Implants : stade « 30 % » affiché avec le facteur de dégâts 85 %, comme dans la def. Plus d'erreur `TKey` venant des quêtes du pack ni de clé `IST.`.
 - 13 215 erreurs (4 931 le 22/11) : hausse due aux sols conditionnels de Flooring Floors et Flooring floor patches (9 033 « Found no TerrainDef »), attendu. Restes sans effet en jeu : clés périmées livrées par DMS dans son propre anglais (`DMS_ProcessDocumentQuest.root.nodes.6.label`…, 6 clés), doublons entre un mod et le patch d'un autre (`barrel` / `barrel-0`, `verbs.Rocket`).
 
+**27/11/2026** (utilisateur, captures `Controle lot 4`) :
+- Côte à drogues d'EPOE : texte du pack affiché, sans Qux.traductions (point 3 de `Dette.md` clos).
+- Corrigé : RimHUD, âge sans unité d'année (« 61 et 24 jours ») : le mod écrit « {années} {jours} », l'unité est dans les textes des jours (« ans et {0} jours », « ans et un jour », « ans aujourd'hui »).
+- Corrigé : Fortifications - Industrial, « Lathe » traduit « tour » (lu comme une tour) : « tour d'usinage » partout (établi, recherche, recettes, Nuclear Dawn, Dead Man's Switch Expedition), terme ajouté au glossaire.
+- Corrigé : bouton coupé « Reposez la question dans une heure » : texte du français embarqué (DeepL) de Smarter Visitors, pas d'Hospitality. Le mod entre dans le pack (famille Factions, `InventaireInclusions.csv`, nouveau) et ses 30 textes sont retraduits (« Redemander dans 1h ») ; le pack, chargé après lui, l'emporte. À vérifier en jeu.
+
 ## 4. Cas gardés : détail des premiers relevés
 
 Relecture globale du 22/11/2026 (avant le script) : 0 erreur de syntaxe (les « qu'[PAWN_pronoun] » sont corrects, seul « S'[pronoun] » est relevé), 0 terme écarté ; les 2 accords relevés sont justes (« s'est léché les lèvres », « s'est demandé »), la description de recherche à l'infinitif est un sujet (« Installer des tourelles… offre »).

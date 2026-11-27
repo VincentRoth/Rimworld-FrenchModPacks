@@ -212,10 +212,20 @@
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <OpportunitySite_MiningOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_MiningOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.label.slateRef>
 
+  <!-- EN: The mining outpost operated by [enemyFaction_name] has packed up and relocated. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_MiningOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>L'avant-poste minier tenu par [enemyFaction_name] a plié bagage et déménagé. La quête [resolvedQuestName] a expiré.</OpportunitySite_MiningOutpost.root.nodes.WorkSiteTimeout.node.nodes.Letter.text.slateRef>
+
   <!-- EN: Quest failed: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancienthydroponicfarmfacilities.mo) : à relire -->
   <OpportunitySite_MiningOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>Quête échouée : [resolvedQuestName]</OpportunitySite_MiningOutpost.root.nodes.siteDestroyed.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: After being discovered, the mining outpost operated by [enemyFaction_name] has dispersed and abandoned the site. The quest [resolvedQuestName] has ended. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [enemyFaction_name] [resolvedQuestName] -->
+  <OpportunitySite_MiningOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>Découvert, l'avant-poste minier tenu par [enemyFaction_name] s'est dispersé et a abandonné le site. La quête [resolvedQuestName] est terminée.</OpportunitySite_MiningOutpost.root.nodes.siteDestroyed.node.nodes.Letter.text.slateRef>
 
 </LanguageData>
