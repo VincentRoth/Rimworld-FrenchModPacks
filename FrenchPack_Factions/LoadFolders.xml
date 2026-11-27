@@ -1,26 +1,44 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- questionedmemes.prisonerdeliveryservice -->
+    <li IfModActive="questionedmemes.prisonerdeliveryservice">T/831346</li>
     <!-- tradingpost.programmerlily.com -->
     <li IfModActive="tradingpost.programmerlily.com">T/3938b3</li>
     <!-- rh2.cpers.arrest.here -->
     <li IfModActive="rh2.cpers.arrest.here">T/06b931</li>
+    <!-- ainoa.storyteller -->
+    <li IfModActive="ainoa.storyteller">T/eea400</li>
     <!-- maxpaynes.autofactionroads -->
     <li IfModActive="maxpaynes.autofactionroads">T/ca96b7</li>
     <!-- mlie.betterbeggars -->
     <li IfModActive="mlie.betterbeggars">T/83e71c</li>
     <!-- shunter.bettertradersguild -->
     <li IfModActive="shunter.bettertradersguild">T/23176f</li>
+    <!-- arakos.callatrader.acat -->
+    <li IfModActive="arakos.callatrader.acat">T/427831</li>
+    <!-- 8z.callforintel -->
+    <li IfModActive="8z.callforintel">T/e45cd6</li>
+    <!-- zal.grimtraders -->
+    <li IfModActive="zal.grimtraders">T/436c2a</li>
     <!-- azravos.factioncustomizer -->
     <li IfModActive="azravos.factioncustomizer">T/662961</li>
+    <!-- zal.fhfcsharp -->
+    <li IfModActive="zal.fhfcsharp">T/2dc2d1</li>
     <!-- orion.gastronomy -->
     <li IfModActive="orion.gastronomy">T/4f3621</li>
     <!-- albion.goexplore -->
     <li IfModActive="albion.goexplore">T/d65f75</li>
+    <!-- bluebird.goodwillpreview -->
+    <li IfModActive="bluebird.goodwillpreview">T/50db36</li>
     <!-- adamas.hospital -->
     <li IfModActive="adamas.hospital">T/b7f990</li>
+    <!-- assssssqwww.hospitaltweak -->
+    <li IfModActive="assssssqwww.hospitaltweak">T/f8f372</li>
     <!-- orion.hospitality -->
     <li IfModActive="orion.hospitality">T/89c456</li>
+    <!-- hospitality.silverpatch -->
+    <li IfModActive="hospitality.silverpatch">T/76cb3b</li>
     <!-- adamas.hospitalitycasino -->
     <li IfModActive="adamas.hospitalitycasino">T/8f69f2</li>
     <!-- adamas.hospitalityspa -->
@@ -37,30 +55,54 @@
     <li IfModActive="dame.ignorance">T/177a35</li>
     <!-- zal.jointbattles -->
     <li IfModActive="zal.jointbattles">T/051241</li>
+    <!-- samael.livestocktraders -->
+    <li IfModActive="samael.livestocktraders">T/ad3d94</li>
+    <!-- samael.npcmechsandanimals -->
+    <li IfModActive="samael.npcmechsandanimals">T/1dca98</li>
     <!-- ninagoblin.nooneleftbehind -->
     <li IfModActive="ninagoblin.nooneleftbehind">T/1d9989</li>
+    <!-- zal.orbitalbionicstrader -->
+    <li IfModActive="zal.orbitalbionicstrader">T/d9c43a</li>
+    <!-- orbital.books -->
+    <li IfModActive="orbital.books">T/a067d2</li>
+    <!-- smxrez.permitsreexamined -->
+    <li IfModActive="smxrez.permitsreexamined">T/3fc1ce</li>
     <!-- radio14.prisonermanagementpanel -->
     <li IfModActive="radio14.prisonermanagementpanel">T/024ad3</li>
+    <!-- jaeger972.questgenerationtweaks -->
+    <li IfModActive="jaeger972.questgenerationtweaks">T/4f55b0</li>
     <!-- ogliss.rescueejoinsplus -->
     <li IfModActive="ogliss.rescueejoinsplus">T/8b4a30</li>
     <!-- mrk.researchcommission -->
     <li IfModActive="mrk.researchcommission">T/db168c</li>
+    <!-- mobius.royaltytweaks -->
+    <li IfModActive="mobius.royaltytweaks">T/cb59d1</li>
     <!-- hoxise.sellofminerals -->
     <li IfModActive="hoxise.sellofminerals">T/48846d</li>
     <!-- ocarina.sanguophage.faction -->
     <li IfModActive="ocarina.sanguophage.faction">T/4de8fd</li>
     <!-- nmeijer.settlementinventory -->
     <li IfModActive="nmeijer.settlementinventory">T/a726f3</li>
+    <!-- zal.settlementquests -->
+    <li IfModActive="zal.settlementquests">T/161426</li>
     <!-- victor.buymore -->
     <li IfModActive="victor.buymore">T/9059b5</li>
+    <!-- riebi.showfactionrelations -->
+    <li IfModActive="riebi.showfactionrelations">T/a57a86</li>
     <!-- astryl.shuttlesmorevariety -->
     <li IfModActive="astryl.shuttlesmorevariety">T/1fb091</li>
     <!-- lke.smarter.capturethem -->
     <li IfModActive="lke.smarter.capturethem">T/ed41ea</li>
     <!-- mlie.smartervisitors -->
     <li IfModActive="mlie.smartervisitors">T/bf5e3d</li>
+    <!-- krelinos.socialexpfromtrade -->
+    <li IfModActive="krelinos.socialexpfromtrade">T/758448</li>
     <!-- marvinkosh.sometimesraidsgowrong -->
     <li IfModActive="marvinkosh.sometimesraidsgowrong">T/91bfb3</li>
+    <!-- scorpio.staggeredraids -->
+    <li IfModActive="scorpio.staggeredraids">T/26877a</li>
+    <!-- codex.tradebroadcast -->
+    <li IfModActive="codex.tradebroadcast">T/db74d4</li>
     <!-- automatic.traderships -->
     <li IfModActive="automatic.traderships">T/cdcabd</li>
     <!-- astryl.tradershipsmorevariety -->
@@ -69,10 +111,14 @@
     <li IfModActive="joseasoler.tradingoptions">T/68693f</li>
     <!-- fuu.uncompromisingtribalfaction -->
     <li IfModActive="fuu.uncompromisingtribalfaction">T/c39ad5</li>
+    <!-- kongkim.unwaveringpersuasion -->
+    <li IfModActive="kongkim.unwaveringpersuasion">T/fea902</li>
     <!-- ninagoblin.visitsettlements -->
     <li IfModActive="ninagoblin.visitsettlements">T/5a9074</li>
     <!-- ogliss.wanderjoinsplus -->
     <li IfModActive="ogliss.wanderjoinsplus">T/8fa175</li>
+    <!-- oskarpotocki.vfe.empire avec smxrez.permitsreexamined -->
+    <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="smxrez.permitsreexamined" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/05ba7e</li>
     <!-- adamas.vendingmachines avec cruesoe.progressionlesshospitality -->
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="cruesoe.progressionlesshospitality">T/408fd8</li>
     <!-- adamas.hospital sans ferny.betterarchitect -->

@@ -37,7 +37,7 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 8. **Compte rendu** :
    - avancement de la famille ;
    - termes et choix soumis à approbation, avec leur contexte et une recommandation ;
-   - ce qui n'est pas vérifié (le test en jeu est fait par l'utilisateur).
+   - ce qui n'est pas vérifié (le test en jeu est fait par l'utilisateur) : l'ajouter à la liste par famille de `Dette.md`, point 3 (textes réécrits, accords, raccourcis, listes de mots ajoutées), plutôt que dans la note de la famille au point 4.
 9. **Rapport de traduction du jeu** (après déploiement, par l'utilisateur ; le jeu l'enregistre sur le Bureau) : rattacher les erreurs aux dossiers `T/<code>` du pack. Sont attendues : defs introuvables et handles absents du contenu conditionnel (dépendance inactive, CE, defs retirées par un autre mod). Sont à corriger : listes refusées (« TranslationCanChangeCount »), handles faux sur une def chargée, textes reportés sur une autre def par une compatibilité (« Def has been renamed »). Méthode du 21/11/2026 dans `Dette.md`.
 
 ## Quand un terme ou une règle change
