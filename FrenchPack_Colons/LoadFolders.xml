@@ -55,8 +55,12 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">T/02fa49</li>
     <!-- farxmai2.dbh.expanded avec cruesoe.progressionlesswater -->
     <li IfModActive="farxmai2.dbh.expanded" IfModActiveAll="cruesoe.progressionlesswater">T/16fc56</li>
+    <!-- dubwise.dubsbadhygiene avec wyr3d.worthlessjunkadjusted -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="wyr3d.worthlessjunkadjusted">T/2defa3</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlessbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlessbionics">T/3e31c0</li>
+    <!-- dubwise.dubsbadhygiene sans wyr3d.worthlessjunkadjusted -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="wyr3d.worthlessjunkadjusted">T/40d2e9</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/4a85eb</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->

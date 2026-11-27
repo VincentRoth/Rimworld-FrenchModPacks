@@ -253,8 +253,8 @@ $rows = foreach ($r in $inv) {
         $ma = ($r.auteurs -split ',') | ForEach-Object { $_.Trim().ToLower() } | Where-Object { $_ }
         $sameAuthor = @($ma | Where-Object { $ca -contains $_ }).Count -gt 0
     }
-    # inactif : gardé seulement s'il appartient à une série (règle, famille existante, même auteur que le mod central, ou ferny)
-    if (-not $active -and -not ((SeriesOf $r) -or $existing[$r.packageId] -or $sameAuthor -or $r.packageId -match '^ferny\.')) { continue }
+    # inactif : gardé seulement s'il appartient à une série (règle, famille existante, même auteur que le mod central, ou ferny), ou choix manuel
+    if (-not $active -and -not ((SeriesOf $r) -or $existing[$r.packageId] -or $choix[$r.packageId] -or $sameAuthor -or $r.packageId -match '^ferny\.')) { continue }
     $est = [int]$r.totalEstime
     $ms = $measured[$r.packageId]
     $n = $est; $how = 'estimation'
