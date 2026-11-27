@@ -1,12 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.6>
+    <!-- local.animalcuddling -->
+    <li IfModActive="local.animalcuddling">T/f7f61f</li>
     <!-- farxmai2.dbh.expanded -->
     <li IfModActive="farxmai2.dbh.expanded">T/6674e2</li>
     <!-- nals.facialanimation -->
     <li IfModActive="nals.facialanimation">T/0e71be</li>
+    <!-- xeonovadan.visiblepants -->
+    <li IfModActive="xeonovadan.visiblepants">T/dfa914</li>
     <!-- royallytipsy.beautystatmod -->
     <li IfModActive="royallytipsy.beautystatmod">T/72c498</li>
+    <!-- aelanna.betterpyromania -->
+    <li IfModActive="aelanna.betterpyromania">T/b07b9e</li>
     <!-- petetimessix.categorizedcleaning.combo -->
     <li IfModActive="petetimessix.categorizedcleaning.combo">T/b9dcec</li>
     <!-- gondragon.defensivepositions -->
@@ -17,12 +23,16 @@
     <li IfModActive="gguake.ai.dsfi">T/bd89d3</li>
     <!-- dubwise.dubsbadhygiene -->
     <li IfModActive="dubwise.dubsbadhygiene">T/f61e89</li>
+    <!-- erin.hairredux -->
+    <li IfModActive="erin.hairredux">T/927130</li>
     <!-- leo.foodpoisoninginvestigator -->
     <li IfModActive="leo.foodpoisoninginvestigator">T/d1666c</li>
     <!-- seekiworksmod.no18 -->
     <li IfModActive="seekiworksmod.no18">T/a313b3</li>
     <!-- side1iner.friendrivalpatch -->
     <li IfModActive="side1iner.friendrivalpatch">T/062521</li>
+    <!-- harmonea.sleepdanger -->
+    <li IfModActive="harmonea.sleepdanger">T/0363d4</li>
     <!-- lovelydovey.sex.witheuterpe -->
     <li IfModActive="lovelydovey.sex.witheuterpe">T/85b02d</li>
     <!-- lovelydovey.sex.withrosaline -->
@@ -31,24 +41,44 @@
     <li IfModActive="lovelydovey.recreation.witheuterpe">T/b3fb2e</li>
     <!-- krafs.levelup -->
     <li IfModActive="krafs.levelup">T/85f1d3</li>
+    <!-- azuremine.mineuchi.mod -->
+    <li IfModActive="azuremine.mineuchi.mod">T/daa7ce</li>
+    <!-- morphsassorted.facetattoos -->
+    <li IfModActive="morphsassorted.facetattoos">T/908f51</li>
     <!-- densevoid.onebedtosleepwithall -->
     <li IfModActive="densevoid.onebedtosleepwithall">T/1a01cb</li>
     <!-- oracle.erin.tattoos -->
     <li IfModActive="oracle.erin.tattoos">T/a809e6</li>
+    <!-- sp4rtan.philophagyskillselection -->
+    <li IfModActive="sp4rtan.philophagyskillselection">T/be7ca0</li>
+    <!-- alma.reparableartificialparts -->
+    <li IfModActive="alma.reparableartificialparts">T/48feca</li>
     <!-- mianreplicate.romanceandintimacyontherim -->
     <li IfModActive="mianreplicate.romanceandintimacyontherim">T/bb0157</li>
     <!-- telardo.romanceontherim -->
     <li IfModActive="telardo.romanceontherim">T/89a026</li>
     <!-- memegoddess.runandgun -->
     <li IfModActive="memegoddess.runandgun">T/36c451</li>
+    <!-- mersid.sewagetanks -->
+    <li IfModActive="mersid.sewagetanks">T/9b8add</li>
     <!-- puremj.mjrimmods.smartmeditation -->
     <li IfModActive="puremj.mjrimmods.smartmeditation">T/dc332b</li>
     <!-- psychofit.stridesskillsoverhaul -->
     <li IfModActive="psychofit.stridesskillsoverhaul">T/dcda9d</li>
+    <!-- shenanigans.techtattoos -->
+    <li IfModActive="shenanigans.techtattoos">T/459f94</li>
     <!-- zal.titlesforme -->
     <li IfModActive="zal.titlesforme">T/1250fe</li>
+    <!-- shenanigans.tribaltattoos -->
+    <li IfModActive="shenanigans.tribaltattoos">T/a58c43</li>
+    <!-- sk.unassignedbedsalert -->
+    <li IfModActive="sk.unassignedbedsalert">T/03a0e0</li>
+    <!-- sd.fa.movingvanillaeyes -->
+    <li IfModActive="sd.fa.movingvanillaeyes">T/cec4e7</li>
     <!-- divinederivative.romance -->
     <li IfModActive="divinederivative.romance">T/107153</li>
+    <!-- inglix.widermarriagespot -->
+    <li IfModActive="inglix.widermarriagespot">T/b65e24</li>
     <!-- cn.youaresobeautiful -->
     <li IfModActive="cn.youaresobeautiful">T/671512</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
@@ -77,12 +107,16 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,cruesoe.progressionlesswater,ferny.progressiontemperature">T/b1f1de</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesstemperature + ferny.progressiontemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,ferny.progressiontemperature">T/b57436</li>
+    <!-- farxmai2.dbh.expanded sans cruesoe.progressionlesswater -->
+    <li IfModActive="farxmai2.dbh.expanded" IfModNotActive="cruesoe.progressionlesswater">T/b5a93c</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionhospitality -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionhospitality">T/b7f99a</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesswater -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesswater">T/d011a2</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesswater -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesswater">T/d43923</li>
+    <!-- vanillaracesexpanded.highmate avec lovelydovey.sex.witheuterpe -->
+    <li IfModActive="vanillaracesexpanded.highmate" IfModActiveAll="lovelydovey.sex.witheuterpe" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/e50927</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesstemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesstemperature">T/e694b2</li>
     <!-- dubwise.dubsbadhygiene avec ferny.betterarchitect -->

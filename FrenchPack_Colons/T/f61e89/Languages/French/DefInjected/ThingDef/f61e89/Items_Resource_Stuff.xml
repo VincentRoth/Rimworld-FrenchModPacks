@@ -24,10 +24,6 @@
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <FecalSludge.label>boues fécales</FecalSludge.label>
 
-  <!-- EN: A barrel filled with fecal sludge. Can be dumped, burned, or composted into biosolids. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <FecalSludge.description>Un tonneau rempli de boues fécales. Elles peuvent être déversées, brûlées ou compostées en biosolides.</FecalSludge.description>
-
   <!-- EN: water -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->

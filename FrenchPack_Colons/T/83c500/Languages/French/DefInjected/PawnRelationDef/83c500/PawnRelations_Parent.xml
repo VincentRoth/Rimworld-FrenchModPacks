@@ -4,6 +4,11 @@
   <!-- EN: birth mother -->
   <!-- Contexte: PawnRelationDef : nom de relation (onglet Social) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <SEX_BirthMother.label>mère biologique</SEX_BirthMother.label>
+
+  <!-- EN: birth mother -->
+  <!-- Contexte: PawnRelationDef : nom de relation (onglet Social) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <!-- Auto (officiel) : à relire -->
   <SEX_BirthMother.labelFemale>mère biologique</SEX_BirthMother.labelFemale>
 
@@ -12,5 +17,10 @@
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <!-- Auto (officiel) : à relire -->
   <SEX_BirthFather.label>père biologique</SEX_BirthFather.label>
+
+  <!-- EN: birth father -->
+  <!-- Contexte: PawnRelationDef : nom de relation (onglet Social) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <SEX_BirthFather.labelFemale>père biologique</SEX_BirthFather.labelFemale>
 
 </LanguageData>

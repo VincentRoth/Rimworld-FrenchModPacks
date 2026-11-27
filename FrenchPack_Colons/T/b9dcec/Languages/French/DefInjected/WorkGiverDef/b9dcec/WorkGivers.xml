@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: clean filth in sterile rooms -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <CategorizedCleaning_CleanFilth_Sterile.label>nettoyer la saleté dans les pièces stériles</CategorizedCleaning_CleanFilth_Sterile.label>
+
   <!-- EN: clean -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.characterdevelopment) : à relire -->
