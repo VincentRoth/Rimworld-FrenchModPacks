@@ -557,3 +557,18 @@ cybertech / cyberdata / cyberdeck / cyberpod / cyberlink;cybertechnologie / cybe
 tinker / biohack;bricoler / biopirater;recette;établi de bricolage, station de biopiratage;Tinker Bench;;validé;28/11/2026;
 wall turret / charge;tourelle murale / à impulsion;bâtiment;charge = à impulsion (glossaire) ; toxbomb = bombes tox (officiel « lanceur de bombes tox ») ; waster = pestilent (officiel);Wall-mounted Turrets;;validé;28/11/2026;
 prestige phoenix / locust / grenadier armor;prestigieuse armure phoenix / de vol / de grenadier;armure;formes officielles de Royalty (« prestigieuse armure de cataphracte », « armure de vol »);Prestige Specialist Armours;armure de vol;validé;28/11/2026;remplace « armure de prestige phénix / criquet / grenadier » proposé, pour suivre l'officiel
+overlay;surcouche;interface;calque d'affichage par-dessus la carte (« superposition » pour un rendu de personnage);Celsius, TD Enhancement Pack, Ore Overlay;;validé;28/11/2026;
+gizmo;bouton;interface;bouton d'ordre en bas de l'écran;Allow Tool, Spellbook, Pawn Editor;;validé;28/11/2026;
+tooltip;infobulle;interface;;Interface;;validé;28/11/2026;
+whitelist / blacklist;liste blanche / liste noire;interface;;Better Filter;;validé;28/11/2026;
+haul urgently;transporter en urgence;ordre;désignateur et type de travail « Transp.+ » ;Allow Tool, TD Enhancement Pack;;validé;28/11/2026;
+finish off;achever;ordre;type de travail « Achever », pawnLabel « exécuteur »;Allow Tool, Extra Alerts;;validé;28/11/2026;
+bulk loading / unloading;chargement / déchargement groupé;tâche;;Bulk Load For Transporters;;validé;28/11/2026;
+spellbook;grimoire;interface;menu de capacités repliable;Spellbook;;validé;28/11/2026;
+communal bed;lit commun;bâtiment;;Bed Ownership Tools;;validé;28/11/2026;
+assignment group;groupe d'attribution;interface;;Bed Ownership Tools;;validé;28/11/2026;
+fog of war;brouillard de guerre;général;;Loading Progress;;validé;28/11/2026;
+anything / recreation (schedule);temps libre / loisir;emploi du temps;libellés officiels des TimeAssignmentDef (dormir, travail, méditer);Preset Work Schedules, Sleek Work Schedule Tab;temps libre;validé;28/11/2026;remplace « Tout / Plaisir » proposé, pour suivre l'officiel
+preset;préréglage;interface;;Preset Work Schedules;;validé;28/11/2026;
+snooze (research);écarter / rétablir;interface;projet de recherche retiré des offres;Semi Random Research;;validé;28/11/2026;
+blight;mildiou;général;officiel;Allow Tool, Extra Alerts, Stats;mildiou;validé;28/11/2026;
