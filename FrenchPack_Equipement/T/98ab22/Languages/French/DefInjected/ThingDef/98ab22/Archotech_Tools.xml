@@ -11,6 +11,15 @@
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <ArchotechHeavyTool.tools.head.label>tête</ArchotechHeavyTool.tools.head.label>
 
+  <!-- EN: archotech heavy tool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <ArchotechHeavyTool.label>outil lourd archotech</ArchotechHeavyTool.label>
+
+  <!-- EN: An archotech device used for construction, mining and crafting. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechHeavyTool.description>Un appareil archotech utilisé pour la construction, l'extraction minière et la fabrication.</ArchotechHeavyTool.description>
+
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -20,6 +29,15 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <ArchotechBioTool.tools.head.label>tête</ArchotechBioTool.tools.head.label>
+
+  <!-- EN: archotech bio tool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <ArchotechBioTool.label>outil biologique archotech</ArchotechBioTool.label>
+
+  <!-- EN: An archotech device for medical jobs, harvesting, sowing, cooking and research -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechBioTool.description>Un appareil archotech pour les soins, la récolte, les semis, la cuisine et la recherche.</ArchotechBioTool.description>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

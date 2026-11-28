@@ -6,6 +6,11 @@
   <!-- Auto (officiel) : à relire -->
   <Extinguish_cy.label>extinction</Extinguish_cy.label>
 
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <Extinguish_cy.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</Extinguish_cy.deathMessage>
+
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <BombOrange_HEAT_cy.label>bombe</BombOrange_HEAT_cy.label>
@@ -65,6 +70,11 @@
   <!-- Auto (officiel) : à relire -->
   <BombGW_Flame_cy.label>immolation</BombGW_Flame_cy.label>
 
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <BombGW_Flame_cy.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</BombGW_Flame_cy.deathMessage>
+
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <BombNormal_cy.label>bombe</BombNormal_cy.label>
@@ -88,20 +98,40 @@
   <!-- Auto (officiel) : à relire -->
   <Bomb_DS_cy.label>immolation</Bomb_DS_cy.label>
 
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <Bomb_DS_cy.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</Bomb_DS_cy.deathMessage>
+
   <!-- EN: flame -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Auto (officiel) : à relire -->
   <Bomb_DS_Hediff_cy.label>immolation</Bomb_DS_Hediff_cy.label>
+
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <Bomb_DS_Hediff_cy.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</Bomb_DS_Hediff_cy.deathMessage>
 
   <!-- EN: flame -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Auto (officiel) : à relire -->
   <FlameNormal_cy.label>immolation</FlameNormal_cy.label>
 
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <FlameNormal_cy.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</FlameNormal_cy.deathMessage>
+
   <!-- EN: flame -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Auto (officiel) : à relire -->
   <FlameRed_cy.label>immolation</FlameRed_cy.label>
+
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <FlameRed_cy.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</FlameRed_cy.deathMessage>
 
   <!-- EN: bomb -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

@@ -7,6 +7,10 @@
   <!-- Auto (officiel) : à relire -->
   <WallFoamTurret.label>tourelle à mousse</WallFoamTurret.label>
 
+  <!-- EN: An activatable turret for extinguishing fires. The turret stands idle until someone approaches and activates it, after which it will automatically spray large amounts of firefoam on any flames in sight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <WallFoamTurret.description>Une tourelle activable pour éteindre les incendies. Elle reste inactive jusqu'à ce que quelqu'un s'approche et l'active, puis elle projette automatiquement de grandes quantités de mousse anti-incendie sur toutes les flammes en vue.</WallFoamTurret.description>
+
   <!-- EN: Foam -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -28,6 +32,10 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.medieval) : à relire -->
   <WallFoamTurret.comps.CompInteractableFoamTurret.jobString>activer</WallFoamTurret.comps.CompInteractableFoamTurret.jobString>
+
+  <!-- EN: repressurizing -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WallFoamTurret.comps.CompInteractableFoamTurret.onCooldownString>repressurisation</WallFoamTurret.comps.CompInteractableFoamTurret.onCooldownString>
 
   <!-- EN: foam -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

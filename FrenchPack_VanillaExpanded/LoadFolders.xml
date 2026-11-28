@@ -291,6 +291,8 @@
     <li IfModActive="vanillaexpanded.vwenl" IfModActiveAll="ferny.progressionarsenal">T/1d8784</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressionattire -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="ferny.progressionattire">T/1dd2bc</li>
+    <!-- commun zal.heavyweaponsreloading + zal.rocketreloading -->
+    <li IfModActive="zal.heavyweaponsreloading,zal.rocketreloading" IfModNotActive="dibolic.FrenchModsPack.Equipement">T/1fa2ce</li>
     <!-- vanillaexpanded.vcooke avec ferny.progressionkitchen -->
     <li IfModActive="vanillaexpanded.vcooke" IfModActiveAll="ferny.progressionkitchen">T/2199cd</li>
     <!-- oskarpotocki.vanillafactionsexpanded.settlersmodule avec ferny.progressionstorytellers -->
@@ -321,6 +323,8 @@
     <li IfModActive="vanillaexpanded.vfecore" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">T/2fc967</li>
     <!-- oskarpotocki.vfe.classical avec cruesoe.progressionlessproduction -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="cruesoe.progressionlessproduction">T/30e983</li>
+    <!-- vanillaexpanded.vwe avec lovelydoveymating.withmysuccubuswife.uuuuu -->
+    <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="lovelydoveymating.withmysuccubuswife.uuuuu">T/35a00a</li>
     <!-- oskarpotocki.vfe.tribals avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.tribals" IfModActiveAll="ferny.progressionscenarios">T/382349</li>
     <!-- oskarpotocki.vfe.classical avec ferny.progressionproduction -->
@@ -361,6 +365,8 @@
     <li IfModActive="vanillaracesexpanded.insector" IfModActiveAll="ferny.progressionscenarios">T/6d4750</li>
     <!-- vanillaexpanded.vfeproduction avec cruesoe.progressionlessproduction -->
     <li IfModActive="vanillaexpanded.vfeproduction" IfModActiveAll="cruesoe.progressionlessproduction">T/6d91c8</li>
+    <!-- vanillaexpanded.vpersonaweaponse avec lyn.magicalconversionstaff -->
+    <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff">T/6e18e4</li>
     <!-- vanillaexpanded.ideo.dryads avec redmattis.dryads -->
     <li IfModActive="vanillaexpanded.ideo.dryads" IfModActiveAll="redmattis.dryads">T/6e8303</li>
     <!-- vanillaexpanded.vweq avec cruesoe.progressionlessarsenal -->
@@ -481,6 +487,8 @@
     <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="daniangione.ultimatepatcher.concrete">T/dfa88b</li>
     <!-- vanillaexpanded.vwems avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vwems" IfModActiveAll="cruesoe.progressionlessarsenal">T/dfc918</li>
+    <!-- vanillaexpanded.vwe avec zal.rocketreloading -->
+    <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="zal.rocketreloading">T/e13734</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressiondrugs -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="ferny.progressiondrugs">T/e3dafc</li>
     <!-- vanillaexpanded.varme avec cruesoe.progressionlessattire -->

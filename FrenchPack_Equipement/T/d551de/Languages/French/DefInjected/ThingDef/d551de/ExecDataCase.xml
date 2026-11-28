@@ -13,4 +13,8 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessbionics) : à relire -->
   <USH_ExecDataCase.label>boîtier de données exec</USH_ExecDataCase.label>
 
+  <!-- EN: An implant that links exec data to the cyberlink with nanoconnectors, allowing the usage and training of execs.\n\nExecs are trained during hacking. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <USH_ExecDataCase.description>Un implant qui relie les données exécutables au cyberlien par des nanoconnecteurs, ce qui permet d'utiliser et d'entraîner des exécutables.\n\nLes exécutables s'entraînent pendant le piratage.</USH_ExecDataCase.description>
+
 </LanguageData>
