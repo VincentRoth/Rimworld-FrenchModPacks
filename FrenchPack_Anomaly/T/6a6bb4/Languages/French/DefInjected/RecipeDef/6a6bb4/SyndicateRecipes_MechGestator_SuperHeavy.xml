@@ -5,4 +5,13 @@
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <Bulwark.jobString>Produit un mécanoïde.</Bulwark.jobString>
 
+  <!-- EN: gestate bulwark -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <Bulwark.label>produire un rempart</Bulwark.label>
+
+  <!-- EN: Gestate a bulwark mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Bulwark.description>Produire un mécanoïde rempart.</Bulwark.description>
+
 </LanguageData>

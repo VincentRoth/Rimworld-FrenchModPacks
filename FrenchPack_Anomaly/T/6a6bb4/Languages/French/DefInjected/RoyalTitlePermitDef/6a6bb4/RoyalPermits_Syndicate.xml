@@ -71,11 +71,19 @@
   <!-- Auto (officiel) : à relire -->
   <Gha_CallLaborerTeam.label>appeler une équipe de travailleurs</Gha_CallLaborerTeam.label>
 
+  <!-- EN: Call a group of 4 laborers to assist you for 4 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Gha_CallLaborerTeam.description>Faire venir un groupe de 4 travailleurs pour vous aider pendant 4 jours. Ils ne peuvent faire que des tâches générales. Vous pouvez les contrôler comme vos propres colons. Vous devez assurer leur sécurité.</Gha_CallLaborerTeam.description>
+
   <!-- EN: call laborer gang -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
   <!-- Auto (officiel) : à relire -->
   <Gha_CallLaborerGang.label>appeler un groupe de travailleurs</Gha_CallLaborerGang.label>
+
+  <!-- EN: Call a group of 8 laborers to assist you for 4 days. These workers can only do general labor tasks. You can control them as though they were your own colonists. You are required to keep them safe. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Gha_CallLaborerGang.description>Faire venir un groupe de 8 travailleurs pour vous aider pendant 4 jours. Ils ne peuvent faire que des tâches générales. Vous pouvez les contrôler comme vos propres colons. Vous devez assurer leur sécurité.</Gha_CallLaborerGang.description>
 
   <!-- EN: call trooper squad -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -87,6 +95,24 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <Gha_CallMilitaryAidSmall.description>Appelez un groupe de 4 soldats légers pour vous aider au combat.</Gha_CallMilitaryAidSmall.description>
+
+  <!-- EN: call Operative squad -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <Gha_CallMilitaryAidLarge.label>appeler une escouade d'agents</Gha_CallMilitaryAidLarge.label>
+
+  <!-- EN: Call a group of 4 professional Operatives to aid you in battle. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Gha_CallMilitaryAidLarge.description>Faire venir un groupe de 4 agents professionnels pour vous aider au combat.</Gha_CallMilitaryAidLarge.description>
+
+  <!-- EN: call exterminator squad -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <Gha_CallMilitaryAidGrand.label>appeler une escouade d'exterminateurs</Gha_CallMilitaryAidGrand.label>
+
+  <!-- EN: Call a group of 4 heavy exterminators to aid you in battle. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Gha_CallMilitaryAidGrand.description>Faire venir un groupe de 4 exterminateurs lourds pour vous aider au combat.</Gha_CallMilitaryAidGrand.description>
 
   <!-- EN: call aerodrone strike -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -115,5 +141,9 @@
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
   <!-- Auto (officiel) : à relire -->
   <Gha_CallTransportShuttle.label>appeler une navette de transport</Gha_CallTransportShuttle.label>
+
+  <!-- EN: Call a shuttle for your own use. It will transport colonists, items, and animals anywhere you like within 70 world tiles. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <Gha_CallTransportShuttle.description>Faire venir une navette pour votre propre usage. Elle transportera colons, objets et animaux où vous le souhaitez, dans un rayon de 70 cases.</Gha_CallTransportShuttle.description>
 
 </LanguageData>

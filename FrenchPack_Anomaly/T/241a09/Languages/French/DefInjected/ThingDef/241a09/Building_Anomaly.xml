@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: A large metallic core that emanates a putrid psychic energy. The core hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UV_Grav_WarpedObelisk_Mutator.description>Un grand cœur métallique qui émane une énergie psychique putride. Il bourdonne de façon menaçante et son activité semble augmenter. On ne sait pas ce qui se passera quand il atteindra sa pleine capacité.\n\nVous pouvez envoyer des colons réprimer l'obélisque pour l'empêcher de s'activer. Vous pouvez aussi désigner l'obélisque pour étude afin d'essayer de comprendre son but, et peut-être de l'exploiter.\n\nVous pouvez attaquer l'obélisque pour le détruire, mais cela risque de déclencher des phénomènes anormaux et dangereux.</UV_Grav_WarpedObelisk_Mutator.description>
+
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
@@ -16,10 +20,20 @@
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.label>
 
+  <!-- EN: You've learned more about the obelisk. It is an archotech machine that transforms flesh creatures into different forms. The device is damaged, so the new forms would be chaotic and unstable - a person or animal so transformed would become something totally unrecognizable.\n\nThe obelisk's energy level rises unless suppressed. If it fully activates, it could transform an endless number of creatures, creating a nightmarish horde of flesh mutants.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the twisted obelisk. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>Vous en savez plus sur l'obélisque. Il s'agit d'une machine archotech qui transforme les créatures de chair. L'appareil est endommagé : les nouvelles formes seraient donc chaotiques et instables, et une personne ou un animal ainsi transformé deviendrait totalement méconnaissable.\n\nLe niveau d'énergie de l'obélisque augmente s'il n'est pas réprimé. S'il s'active complètement, il pourrait transformer un nombre infini de créatures et créer une horde cauchemardesque de mutants de chair.\n\nSelon {PAWN_nameDef}, il serait possible d'arrêter l'obélisque sans danger, mais il faudra l'étudier bien davantage.\n\nVous pouvez désormais provoquer volontairement une réaction de l'obélisque difforme.</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.1.text>
+
   <!-- EN: Obelisk study complete -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.label>
+
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the twisted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} -->
+  <UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} a terminé l'étude de l'obélisque difforme et a découvert une méthode pour le désactiver sans danger à l'aide de fragments d'archotechnologie.\n\nUne fois désactivé, l'obélisque ne peut plus être étudié.</UV_Grav_WarpedObelisk_Mutator.comps.CompStudyUnlocks.studyNotes.2.text>
 
   <!-- EN: Mutation cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -30,6 +44,10 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>Déclencher la mutation...</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateLabelString>
+
+  <!-- EN: Induce rapid cellular growth in a person causing them to grow a tentacle or fleshmass organ. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>Provoquer une croissance cellulaire rapide chez une personne pour lui faire pousser un tentacule ou un organe de masse de chair.</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskTriggerInteractor.activateDescString>
 
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -68,6 +86,10 @@
   <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>Désactiver...</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateLabelString>
 
+  <!-- EN: Permanently and safely disable the twisted obelisk. This will prevent it from activating and being studied further.\n\nRequires 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>Désactiver définitivement et sans danger l'obélisque difforme. Cela l'empêchera de s'activer et d'être étudié davantage.\n\nNécessite 2 fragments.</UV_Grav_WarpedObelisk_Mutator.comps.CompObeliskDeactivationInteractor.activateDescString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
@@ -101,6 +123,10 @@
   <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Mutator.label>obélisque difforme</UV_Grav_WarpedObelisk_Mutator.label>
 
+  <!-- EN: A large metallic core that emanates a putrid psychic energy. The core hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UV_Grav_WarpedObelisk_Duplicator.description>Un grand cœur métallique qui émane une énergie psychique putride. Il bourdonne de façon menaçante et son activité semble augmenter. On ne sait pas ce qui se passera quand il atteindra sa pleine capacité.\n\nVous pouvez envoyer des colons réprimer l'obélisque pour l'empêcher de s'activer. Vous pouvez aussi désigner l'obélisque pour étude afin d'essayer de comprendre son but, et peut-être de l'exploiter.\n\nVous pouvez attaquer l'obélisque pour le détruire, mais cela risque de déclencher des phénomènes anormaux et dangereux.</UV_Grav_WarpedObelisk_Duplicator.description>
+
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
@@ -116,10 +142,20 @@
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>progression de l'étude de l'obélisque</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.label>
 
+  <!-- EN: You've learned more about the obelisk. The device has the power to duplicate intelligent creatures. In theory, it can produce duplicates without limit.\n\nThe obelisk appears damaged and unstable, so its energy level rises unless suppressed. If it were to fully activate, it would go into a duplication loop, chaotically pumping out a large number of flawed human duplicates.\n\n{PAWN_nameDef} thinks that it may be possible to safely shut down the obelisk but this will need significantly more study.\n\nYou can now intentionally provoke a response from the corrupted obelisk. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>Vous en savez plus sur l'obélisque. L'appareil a le pouvoir de dupliquer les créatures intelligentes. En théorie, il peut produire des clones sans limite.\n\nL'obélisque semble endommagé et instable : son niveau d'énergie augmente s'il n'est pas réprimé. S'il s'activait complètement, il entrerait dans une boucle de duplication et produirait de façon chaotique un grand nombre de clones humains défectueux.\n\nSelon {PAWN_nameDef}, il serait possible d'arrêter l'obélisque sans danger, mais il faudra l'étudier bien davantage.\n\nVous pouvez désormais provoquer volontairement une réaction de l'obélisque corrompu.</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.1.text>
+
   <!-- EN: Obelisk study complete -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.label>
+
+  <!-- EN: {PAWN_nameDef} has completed {PAWN_possessive} investigation of the corrupted obelisk. {PAWN_pronoun} has discovered a method for safely deactivating the obelisk using shards of archotechnology.\n\nYou can no longer study the obelisk after deactivating it. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} {PAWN_possessive} {PAWN_pronoun} -->
+  <UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>{PAWN_nameDef} a terminé l'étude de l'obélisque corrompu et a découvert une méthode pour le désactiver sans danger à l'aide de fragments d'archotechnologie.\n\nUne fois désactivé, l'obélisque ne peut plus être étudié.</UV_Grav_WarpedObelisk_Duplicator.comps.CompStudyUnlocks.studyNotes.2.text>
 
   <!-- EN: Duplication cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -167,6 +203,10 @@
   <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>Désactiver...</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateLabelString>
 
+  <!-- EN: Permanently and safely disable the corrupted obelisk. This will prevent it from activating, and from being studied further.\n\nRequires 2 shards. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>Désactiver définitivement et sans danger l'obélisque corrompu. Cela l'empêchera de s'activer et d'être étudié davantage.\n\nNécessite 2 fragments.</UV_Grav_WarpedObelisk_Duplicator.comps.CompObeliskDeactivationInteractor.activateDescString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
@@ -199,6 +239,10 @@
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
   <!-- Auto (officiel) : à relire -->
   <UV_Grav_WarpedObelisk_Duplicator.label>obélisque corrompu</UV_Grav_WarpedObelisk_Duplicator.label>
+
+  <!-- EN: A large metallic core that emanates a putrid psychic energy. The core hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UV_Grav_WarpedObelisk_Abductor.description>Un grand cœur métallique qui émane une énergie psychique putride. Il bourdonne de façon menaçante et son activité semble augmenter. On ne sait pas ce qui se passera quand il atteindra sa pleine capacité.\n\nVous pouvez envoyer des colons réprimer l'obélisque pour l'empêcher de s'activer. Vous pouvez aussi désigner l'obélisque pour étude afin d'essayer de comprendre son but, et peut-être de l'exploiter.\n\nVous pouvez attaquer l'obélisque pour le détruire, mais cela risque de déclencher des phénomènes anormaux et dangereux.</UV_Grav_WarpedObelisk_Abductor.description>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -273,6 +317,10 @@
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Abductor.label>obélisque dénaturé</UV_Grav_WarpedObelisk_Abductor.label>
 
+  <!-- EN: A large metallic core that emanates a putrid psychic energy. The core hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UV_Grav_WarpedObelisk_Blood.description>Un grand cœur métallique qui émane une énergie psychique putride. Il bourdonne de façon menaçante et son activité semble augmenter. On ne sait pas ce qui se passera quand il atteindra sa pleine capacité.\n\nVous pouvez envoyer des colons réprimer l'obélisque pour l'empêcher de s'activer. Vous pouvez aussi désigner l'obélisque pour étude afin d'essayer de comprendre son but, et peut-être de l'exploiter.\n\nVous pouvez attaquer l'obélisque pour le détruire, mais cela risque de déclencher des phénomènes anormaux et dangereux.</UV_Grav_WarpedObelisk_Blood.description>
+
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
@@ -288,10 +336,57 @@
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.1.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.1.label>
 
+  <!-- EN: You have completed your investigation of the obelisk. It can emit a powerful psychic pulse and trigger Unnatural Darkness.\nYou can manually trigger the obelisk, which will significantly weaken the pulse's intensity, allowing your colonists to safely operate within the darkness. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.1.text>Vous avez terminé l'étude de l'obélisque. Il peut émettre une puissante impulsion psychique et déclencher une obscurité surnaturelle.\nVous pouvez déclencher l'obélisque vous-même : l'impulsion sera alors bien plus faible, ce qui permettra à vos colons d'agir sans danger dans l'obscurité.</UV_Grav_WarpedObelisk_Blood.comps.CompStudyUnlocks.studyNotes.1.text>
+
+  <!-- EN: Blood rain cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.onCooldownString>Pluie sanglante en recharge</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.onCooldownString>
+
+  <!-- EN: BloodRain... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activateLabelString>Pluie sanglante...</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activateLabelString>
+
+  <!-- EN: Provoke the obelisk to trigger Unnatural Darkness in an Blood rain -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activateDescString>Provoquer l'obélisque pour déclencher une pluie sanglante affaiblie.</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activateDescString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.guiLabelString>
+
+  <!-- EN: Trigger blood rain -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.jobString>Déclencher la pluie sanglante</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.jobString>
+
+  <!-- EN: triggering obelisk blood rain -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activatingStringPending>déclenchement de la pluie sanglante</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activatingStringPending>
+
+  <!-- EN: triggering obelisk blood rain: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activatingString>déclenchement de la pluie sanglante : {1} s</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully triggered blood rain. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} a déclenché la pluie sanglante.</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.messageCompletedString>
+
+  <!-- EN: The ripped obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.messageCooldownEnded>L'obélisque déchiré peut de nouveau être utilisé.</UV_Grav_WarpedObelisk_Blood.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+
+  <!-- EN: ripped obelisk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <UV_Grav_WarpedObelisk_Blood.label>obélisque déchiré</UV_Grav_WarpedObelisk_Blood.label>
+
+  <!-- EN: A large metallic core that emanates a putrid psychic energy. The core hums ominously and appears to be increasing in activity. It's not clear what will happen when it reaches its full capacity.\n\nYou can send colonists to suppress the obelisk to prevent it from activating. You can also mark the obelisk for study to try to learn its purpose and perhaps make use of it.\n\nYou can attack the obelisk to destroy it, but doing so may unleash unnatural and dangerous phenomena. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.description>Un grand cœur métallique qui émane une énergie psychique putride. Il bourdonne de façon menaçante et son activité semble augmenter. On ne sait pas ce qui se passera quand il atteindra sa pleine capacité.\n\nVous pouvez envoyer des colons réprimer l'obélisque pour l'empêcher de s'activer. Vous pouvez aussi désigner l'obélisque pour étude afin d'essayer de comprendre son but, et peut-être de l'exploiter.\n\nVous pouvez attaquer l'obélisque pour le détruire, mais cela risque de déclencher des phénomènes anormaux et dangereux.</UV_Grav_WarpedObelisk_UnnaturalDarkness.description>
 
   <!-- EN: Obelisk study progress -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
@@ -308,9 +403,61 @@
   <!-- Auto (mémoire de traduction, autre mod : nalzurin.betterdistresscall) : à relire -->
   <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.1.label>étude de l'obélisque terminée</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.1.label>
 
+  <!-- EN: You have completed your investigation of the obelisk. It can emit a powerful psychic pulse and trigger a prolonged BloodRain.\nYou can manually trigger the obelisk, which will significantly weaken the pulse's intensity and reduce the duration of the blood rain. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.1.text>Vous avez terminé l'étude de l'obélisque. Il peut émettre une puissante impulsion psychique et déclencher une longue pluie sanglante.\nVous pouvez déclencher l'obélisque vous-même : l'impulsion sera alors bien plus faible et la pluie sanglante durera moins longtemps.</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompStudyUnlocks.studyNotes.1.text>
+
+  <!-- EN: darkness cooldown -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.onCooldownString>obscurité en recharge</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.onCooldownString>
+
+  <!-- EN: Unnatural darkness... -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activateLabelString>Obscurité surnaturelle...</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activateLabelString>
+
+  <!-- EN: Provoke the obelisk to trigger a reduced Unnatural Darkness. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activateDescString>Provoquer l'obélisque pour déclencher une obscurité surnaturelle affaiblie.</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activateDescString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.guiLabelString>Choisir qui doit le faire</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.guiLabelString>
+
+  <!-- EN: Trigger darkness -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.jobString>Déclencher l'obscurité</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.jobString>
+
+  <!-- EN: triggering obelisk darkness -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activatingStringPending>déclenchement de l'obscurité</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activatingStringPending>
+
+  <!-- EN: triggering obelisk darkness: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activatingString>déclenchement de l'obscurité : {1} s</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.activatingString>
+
+  <!-- EN: {PAWN_nameDef} has successfully triggered obelisk darkness. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.messageCompletedString>{PAWN_nameDef} a déclenché l'obscurité de l'obélisque.</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.messageCompletedString>
+
+  <!-- EN: The thorn obelisk is ready to use again. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.messageCooldownEnded>L'obélisque épineux peut de nouveau être utilisé.</UV_Grav_WarpedObelisk_UnnaturalDarkness.comps.CompObeliskTriggerInteractor.messageCooldownEnded>
+
+  <!-- EN: thorn obelisk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <UV_Grav_WarpedObelisk_UnnaturalDarkness.label>obélisque épineux</UV_Grav_WarpedObelisk_UnnaturalDarkness.label>
+
+  <!-- EN: void holding platform -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <UV_VoidHoldingPlatform.label>plateforme de détention du néant</UV_VoidHoldingPlatform.label>
+
+  <!-- EN: A platform used for the complete containment of dangerous entities. Crafted from fragments of the Void Monolith, it renders all contained entities utterly powerless to resist.\nDowned entities can be captured and secured on a holding platform,where they can be studied for Anomaly knowledge.increase containment strength by building strong walls and doors,and other special containment devices. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <UV_VoidHoldingPlatform.description>Une plateforme qui sert au confinement total des entités dangereuses. Fabriquée à partir de fragments du monolithe du néant, elle prive les entités confinées de toute capacité de résistance.\nLes entités à terre peuvent être capturées et immobilisées sur une plateforme de détention, où elles peuvent être étudiées pour faire progresser les connaissances sur l'Anomalie. Augmentez la capacité de confinement en construisant des murs et des portes solides, ainsi que d'autres dispositifs de confinement spéciaux.</UV_VoidHoldingPlatform.description>
 
 </LanguageData>

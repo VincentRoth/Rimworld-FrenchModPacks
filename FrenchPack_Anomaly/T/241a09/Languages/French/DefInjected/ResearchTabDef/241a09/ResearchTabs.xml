@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: void anomaly -->
+  <!-- Contexte: Onglet de recherche (bouton) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <UV_Anomaly.label>néant difforme</UV_Anomaly.label>
+
   <!-- EN: Anomaly research projects -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <UV_Anomaly.generalTitle>Projets de recherche Anomalie</UV_Anomaly.generalTitle>

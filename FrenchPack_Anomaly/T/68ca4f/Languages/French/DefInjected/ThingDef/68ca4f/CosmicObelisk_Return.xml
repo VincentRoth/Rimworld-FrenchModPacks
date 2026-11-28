@@ -10,8 +10,30 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activateLabelString>Retour</WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activateLabelString>
 
+  <!-- EN: Return home. All nearby things and creatures will be transported. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activateDescString>Rentrer. Tous les objets et créatures à proximité seront transportés.</WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activateDescString>
+
   <!-- EN: Choose who should do this -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.guiLabelString>Choisir qui doit le faire</WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.guiLabelString>
+
+  <!-- EN: Open a return portal -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.jobString>Ouvrir un portail de retour</WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.jobString>
+
+  <!-- EN: Opening a return portal -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activatingStringPending>Ouverture d'un portail de retour</WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activatingStringPending>
+
+  <!-- EN: Opening a return portal: {1}s -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {1} -->
+  <WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activatingString>Ouverture d'un portail de retour : {1} s</WarpedObelisk_CosmicObelisk_Return.comps.CompObelisk_Return.activatingString>
+
+  <!-- EN: cosmic obelisk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <WarpedObelisk_CosmicObelisk_Return.label>obélisque cosmique</WarpedObelisk_CosmicObelisk_Return.label>
 
 </LanguageData>
