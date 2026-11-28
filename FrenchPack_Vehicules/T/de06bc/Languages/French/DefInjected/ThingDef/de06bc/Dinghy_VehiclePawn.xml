@@ -5,4 +5,36 @@
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <VVE_Dinghy.properties.roles.0.label>conducteur</VVE_Dinghy.properties.roles.0.label>
 
+  <!-- EN: passenger 1 -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.properties.roles.1.label>passager 1</VVE_Dinghy.properties.roles.1.label>
+
+  <!-- EN: passenger 2 -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.properties.roles.2.label>passager 2</VVE_Dinghy.properties.roles.2.label>
+
+  <!-- EN: passenger 3 -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.properties.roles.3.label>passager 3</VVE_Dinghy.properties.roles.3.label>
+
+  <!-- EN: passenger 4 -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.properties.roles.4.label>passager 4</VVE_Dinghy.properties.roles.4.label>
+
+  <!-- EN: passenger 5 -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.properties.roles.5.label>passager 5</VVE_Dinghy.properties.roles.5.label>
+
+  <!-- EN: Engine -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.components.0.label>moteur</VVE_Dinghy.components.0.label>
+
+  <!-- EN: Left side panel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.components.1.label>panneau latéral gauche</VVE_Dinghy.components.1.label>
+
+  <!-- EN: Right side panel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Dinghy.components.2.label>panneau latéral droit</VVE_Dinghy.components.2.label>
+
 </LanguageData>

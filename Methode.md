@@ -37,7 +37,8 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 8. **Compte rendu** :
    - avancement de la famille ;
    - termes et choix soumis à approbation, avec leur contexte et une recommandation ;
-   - ce qui n'est pas vérifié (le test en jeu est fait par l'utilisateur) : l'ajouter à la liste par famille de `Dette.md`, point 3 (textes réécrits, accords, raccourcis, listes de mots ajoutées), plutôt que dans la note de la famille au point 4.
+   - ce qui n'est pas vérifié (le test en jeu est fait par l'utilisateur) : l'ajouter à la liste par famille de `Dette.md`, point 3 (textes réécrits, accords, raccourcis, listes de mots ajoutées), plutôt que dans la note de la famille au point 4 ;
+   - commit du dépôt de `TranslationExtractTool\out\` (branche `traductions`), fait par Claude sans demande : `git add -A`, puis un commit « Traductions : <Famille> (<date>) » qui liste les mods touchés ; pas de push.
 9. **Rapport de traduction du jeu** (après déploiement, par l'utilisateur ; le jeu l'enregistre sur le Bureau) : rattacher les erreurs aux dossiers `T/<code>` du pack. Sont attendues : defs introuvables et handles absents du contenu conditionnel (dépendance inactive, CE, defs retirées par un autre mod). Sont à corriger : listes refusées (« TranslationCanChangeCount »), handles faux sur une def chargée, textes reportés sur une autre def par une compatibilité (« Def has been renamed »). Méthode du 21/11/2026 dans `Dette.md`.
 
 ## Quand un terme ou une règle change
@@ -73,6 +74,6 @@ Pour que l'utilisateur puisse désactiver un mod `[Fr]` d'un autre auteur, tous 
 ## Ce que Claude ne fait pas
 
 - Rien dans le jeu, le workshop ou `Mods\` : `Deploy-Mod.ps1` est lancé par l'utilisateur.
-- Pas de git ni de publication.
+- Pas de git ni de publication, sauf le commit du dépôt de `out\` à la fin de chaque famille (étape 8, décision de l'utilisateur du 28/11/2026).
 - Pas de `--fresh` sans demande.
 - Pas de déplacement de famille ni de terme structurant sans accord.

@@ -7,6 +7,12 @@
     <li IfModActive="jaeger972.bettervehicleframework">T/ef3838</li>
     <!-- aoba.motorization.engine -->
     <li IfModActive="aoba.motorization.engine">T/d73583</li>
+    <!-- battyvanthe.eivvepatch -->
+    <li IfModActive="battyvanthe.eivvepatch">T/a11501</li>
+    <!-- atomicrobot.extravehiclepatterns -->
+    <li IfModActive="atomicrobot.extravehiclepatterns">T/91d581</li>
+    <!-- edelweisspirate.alliesvfpatch -->
+    <li IfModActive="edelweisspirate.alliesvfpatch">T/21a256</li>
     <!-- rimthunder.core -->
     <li IfModActive="rimthunder.core">T/e8afbb</li>
     <!-- rimthunderteams.rimthunder.flyingchariot -->
@@ -19,6 +25,8 @@
     <li IfModActive="zal.spacervehicleshal">T/1c0ff1</li>
     <!-- roundtwo.yepanotherupgrademod.sotiredofthisshit -->
     <li IfModActive="roundtwo.yepanotherupgrademod.sotiredofthisshit">T/a59379</li>
+    <!-- zoorackzoos.outpostsvehiclestoragemod -->
+    <li IfModActive="zoorackzoos.outpostsvehiclestoragemod">T/7f0016</li>
     <!-- oskarpotocki.vanillavehiclesexpanded -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded">T/de06bc</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 -->
@@ -45,6 +53,8 @@
     <li IfModActive="idontevenreally.wannadothis.anymore" IfModActiveAll="tgbm.vve.secondary.weapons">T/2b9b05</li>
     <!-- idontevenreally.wannadothis.anymore sans tgbm.vve.secondary.weapons -->
     <li IfModActive="idontevenreally.wannadothis.anymore" IfModNotActive="tgbm.vve.secondary.weapons">T/3594b3</li>
+    <!-- rimthunder.core sans aoba.rimthunder.mobileinfantry -->
+    <li IfModActive="rimthunder.core" IfModNotActive="aoba.rimthunder.mobileinfantry">T/3c1b15</li>
     <!-- rimthunder.core sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
     <li IfModActive="rimthunder.core" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">T/3ddfd3</li>
     <!-- oskarpotocki.vanillavehiclesexpanded sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
@@ -65,6 +75,12 @@
     <li IfModActive="aoba.deadmanswitch.ancientcorps,rimthunder.core" IfModNotActive="dibolic.FrenchModsPack.Aoba">T/67030b</li>
     <!-- oskarpotocki.vanillavehiclesexpandedupgrades avec tgbm.vve.secondary.weapons -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedupgrades" IfModActiveAll="tgbm.vve.secondary.weapons">T/705e3f</li>
+    <!-- oskarpotocki.vanillavehiclesexpandedtier3 sans ferny.progressionvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModNotActive="ferny.progressionvehicles">T/732fd8</li>
+    <!-- rimthunder.core sans aoba.deadmanswitch.ancientcorps -->
+    <li IfModActive="rimthunder.core" IfModNotActive="aoba.deadmanswitch.ancientcorps">T/7e4083</li>
+    <!-- oskarpotocki.vanillavehiclesexpandedtier3 sans cruesoe.progressionlessvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModNotActive="cruesoe.progressionlessvehicles">T/842a53</li>
     <!-- smashphil.vehicleframework avec ferny.betterarchitect -->
     <li IfModActive="smashphil.vehicleframework" IfModActiveAll="ferny.betterarchitect">T/a0c1c0</li>
     <!-- aoba.motorization.engine avec cruesoe.progressionlessvehicles -->

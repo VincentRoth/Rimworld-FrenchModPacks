@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: rider -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Charley.properties.roles.0.label>pilote</VVE_Charley.properties.roles.0.label>
+
+  <!-- EN: Front wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Charley.components.0.label>roue avant</VVE_Charley.components.0.label>
+
+  <!-- EN: Back wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Charley.components.1.label>roue arrière</VVE_Charley.components.1.label>
+
+  <!-- EN: Engine -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Charley.components.2.label>moteur</VVE_Charley.components.2.label>
+
+  <!-- EN: Front suspension -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Charley.components.3.label>suspension avant</VVE_Charley.components.3.label>
+
+  <!-- EN: Back suspension -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <VVE_Charley.components.4.label>suspension arrière</VVE_Charley.components.4.label>
+
+</LanguageData>

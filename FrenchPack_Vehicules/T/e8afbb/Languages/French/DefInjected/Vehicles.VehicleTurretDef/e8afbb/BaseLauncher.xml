@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Select Target.\n\nFire for effect -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <RT_GrenadeLauncher.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</RT_GrenadeLauncher.gizmoDescription>
+
   <!-- EN: Smoke grenade launcher -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
