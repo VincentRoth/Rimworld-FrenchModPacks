@@ -7,6 +7,16 @@
   <!-- Auto (officiel) : à relire -->
   <MATR_AnimaTreeSootheConjuration.comps.0.label>nombre de participants</MATR_AnimaTreeSootheConjuration.comps.0.label>
 
+  <!-- EN: Shockingly Successful -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <MATR_AnimaTreeSootheConjuration.outcomeChances.0.label>Succès étonnant</MATR_AnimaTreeSootheConjuration.outcomeChances.0.label>
+
+  <!-- EN: Quite Successful -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <MATR_AnimaTreeSootheConjuration.outcomeChances.1.label>Assez réussi</MATR_AnimaTreeSootheConjuration.outcomeChances.1.label>
+
   <!-- EN: Successful -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->

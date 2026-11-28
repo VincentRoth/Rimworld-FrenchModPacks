@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient psycaster -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PS_AncientPsycaster_Basic.label>ancien</PS_AncientPsycaster_Basic.label>
+
+  <!-- EN: ancient psycaster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PS_AncientPsycaster_Basic.labelPlural>anciens</PS_AncientPsycaster_Basic.labelPlural>
+
+  <!-- EN: ancient psycaster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PS_AncientPsycaster_Basic.labelMale>ancien</PS_AncientPsycaster_Basic.labelMale>
+
+  <!-- EN: ancient psycaster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PS_AncientPsycaster_Basic.labelMalePlural>anciens</PS_AncientPsycaster_Basic.labelMalePlural>
+
+  <!-- EN: ancient psycaster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PS_AncientPsycaster_Basic.labelFemale>ancienne</PS_AncientPsycaster_Basic.labelFemale>
+
+  <!-- EN: ancient psycaster -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <PS_AncientPsycaster_Basic.labelFemalePlural>anciennes</PS_AncientPsycaster_Basic.labelFemalePlural>
+
+  <!-- EN: ancient adept -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PS_AncientPsycaster_Adept.label>adepte ancien</PS_AncientPsycaster_Adept.label>
+
+  <!-- EN: ancient adept -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PS_AncientPsycaster_Adept.labelPlural>adeptes anciens</PS_AncientPsycaster_Adept.labelPlural>
+
+  <!-- EN: ancient adept -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PS_AncientPsycaster_Adept.labelMale>adepte ancien</PS_AncientPsycaster_Adept.labelMale>
+
+  <!-- EN: ancient adept -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PS_AncientPsycaster_Adept.labelMalePlural>adeptes anciens</PS_AncientPsycaster_Adept.labelMalePlural>
+
+  <!-- EN: ancient adept -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PS_AncientPsycaster_Adept.labelFemale>adepte ancienne</PS_AncientPsycaster_Adept.labelFemale>
+
+  <!-- EN: ancient adept -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <PS_AncientPsycaster_Adept.labelFemalePlural>adeptes anciennes</PS_AncientPsycaster_Adept.labelFemalePlural>
+
+  <!-- EN: ancient archon -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_AncientPsycaster_Master.label>archonte ancien</PS_AncientPsycaster_Master.label>
+
+  <!-- EN: ancient archon -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_AncientPsycaster_Master.labelPlural>archontes anciens</PS_AncientPsycaster_Master.labelPlural>
+
+  <!-- EN: ancient archon -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_AncientPsycaster_Master.labelMale>archonte ancien</PS_AncientPsycaster_Master.labelMale>
+
+  <!-- EN: ancient archon -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_AncientPsycaster_Master.labelMalePlural>archontes anciens</PS_AncientPsycaster_Master.labelMalePlural>
+
+  <!-- EN: ancient archon -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_AncientPsycaster_Master.labelFemale>archonte ancienne</PS_AncientPsycaster_Master.labelFemale>
+
+  <!-- EN: ancient archon -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <PS_AncientPsycaster_Master.labelFemalePlural>archontes anciennes</PS_AncientPsycaster_Master.labelFemalePlural>
+
+</LanguageData>

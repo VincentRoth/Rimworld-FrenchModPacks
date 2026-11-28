@@ -592,3 +592,15 @@ big rig;semi-remorque;véhicule;recherche « semi-remorques » ; nom de modèle 
 tank trap (VVE);hérisson tchèque;bâtiment;remplace « piège à chars » (mémoire de traduction de Fortress Industrial);VVE;;validé;28/11/2026;
 vehicle names (VVE, Spacer Vehicles, RimThunder);noms de marque gardés en anglais;véhicule;Bulldog, Highwayman, Cherokee, C130 Hercules… ; Mega Pack [Fr] en traduisait une partie;VVE, Spacer Vehicles, RimThunder;;validé;28/11/2026;décision de l'utilisateur
 landing forces / landing operation;forces de débarquement / opération de débarquement;raid;;VVE Raid;;validé;28/11/2026;
+psycaster paths (VPE);archotechiste / chronopathe / incendiaire / empathe / façonneur de givre / harmoniste / nécropathe / rôdeur nocturne / protecteur / maître de la téléportation / seigneur statique / technomancien / seigneur de guerre / voix des bêtes / hémosage / marionnettiste / archonte;voie psychique;Mega Pack [Fr] garde l'anglais;VPE, Hemosage, Puppeteer;;validé;28/11/2026;féminins : dame de guerre, dame statique ; épicènes sinon
+psycaster paths (VPE Sentinel);aéromancien / animancien / maître des dryades / biorisque / bioapaiseur / lame psychique / insectomancien / non-vie / façonneur de chair / géomancien / gravimancien / horaxien / hydromancien / neurophage / déphaseur / pyromancien / sanguimancien / tisseur du néant / chasseur sauvage / druide;voie psychique;Luminis, Umbra, Originium gardés ; mechanitor en anglais;VPE Sentinel, Wildhunter;;validé;28/11/2026;
+thrall / enthrall;asservi / asservir;état;;VPE;;validé;28/11/2026;mot-clé de nom de stockage « thrall » gardé en anglais (le code le cherche)
+construct (VPE);golem;créature;rock / metal / steel construct = golem de roche / de métal / d'acier;VPE;;validé;28/11/2026;« construct » gardé pour les sorts de Blader et l'originium
+skipdoor;portail;bâtiment;skipgate = porte de téléportation;VPE;;validé;28/11/2026;choisi par l'utilisateur
+timeskip / psyessence / psyring / psyset;saut temporel / psychoessence / anneau psychique / ensemble de pouvoirs;pouvoir;;VPE;;validé;28/11/2026;
+runecircle;cercle runique;pouvoir;runesmith = forgeur de runes;Better Autocasting;;validé;28/11/2026;
+Awakened / Enlightened / Illuminated / Transcendent;Éveillé / Éclairé / Illuminé / Transcendant;palier;enlightenment = éclairement ; tier = palier ; specialization points = points de spécialisation;Psycasts² (astryl);;validé;28/11/2026;
+ancient psycaster order;ordre des anciens;faction;membres : ancien, adepte ancien, archonte ancien;Psycasts² (astryl);;validé;28/11/2026;choisi par l'utilisateur
+Mech-Mind;esprit mécanoïde;voie psychique;mech-lich = liche mécanique;VPE Mechanitor Sentinel;;validé;28/11/2026;
+bugmancer pheromones;stimulomone / gardomone / immunomone / furomone / analgomone / soignomone / persomone;état;mots-valises sur « phéromone »;VPE Bugmancer;;validé;28/11/2026;
+VFE Insectoids 2 creatures (provisoire);cuirassé / scarabée infernal / durapode / macromouche / impératrice / gigamite / tique titan / patriarche / reine;créature;utilisés dans VPE Bugmancer ; à confirmer à la traduction de VFE Insectoids 2;VPE Bugmancer, VFE Insectoids 2;;à valider;28/11/2026;

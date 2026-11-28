@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} Intruder(s) Found. Engaging Low Threat Response. -->
+  <!-- Conserver tels quels : {0} -->
+  <VoidSpireEngagingEasyModeSTNL>{0} intrus détecté(s). Réponse de menace faible engagée.</VoidSpireEngagingEasyModeSTNL>
+
+  <!-- EN: {0} Intruders(s) Found. Engaging Moderate Threat Response. -->
+  <!-- Conserver tels quels : {0} -->
+  <VoidSpireEngagingNormalModeSTNL>{0} intrus détecté(s). Réponse de menace modérée engagée.</VoidSpireEngagingNormalModeSTNL>
+
+  <!-- EN: {0} Intruders(s) Found. Engaging Critical Threat Response. -->
+  <!-- Conserver tels quels : {0} -->
+  <VoidSpireEngagingHardModeSTNL>{0} intrus détecté(s). Réponse de menace critique engagée.</VoidSpireEngagingHardModeSTNL>
+
+  <!-- EN: {0} Intruders(s) Found. Engaging Threat Reversal Response. -->
+  <!-- Conserver tels quels : {0} -->
+  <VoidSpireEngagingCriticalModeSTNL>{0} intrus détecté(s). Réponse d'inversion de la menace engagée.</VoidSpireEngagingCriticalModeSTNL>
+
+</LanguageData>
