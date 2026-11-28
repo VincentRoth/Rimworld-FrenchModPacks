@@ -361,6 +361,8 @@
     <li IfModActive="vanillaracesexpanded.insector" IfModActiveAll="ferny.progressionscenarios">T/6d4750</li>
     <!-- vanillaexpanded.vfeproduction avec cruesoe.progressionlessproduction -->
     <li IfModActive="vanillaexpanded.vfeproduction" IfModActiveAll="cruesoe.progressionlessproduction">T/6d91c8</li>
+    <!-- vanillaexpanded.ideo.dryads avec redmattis.dryads -->
+    <li IfModActive="vanillaexpanded.ideo.dryads" IfModActiveAll="redmattis.dryads">T/6e8303</li>
     <!-- vanillaexpanded.vweq avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vweq" IfModActiveAll="cruesoe.progressionlessarsenal">T/721349</li>
     <!-- oskarpotocki.vfe.tribals sans cruesoe.progressionlessarsenal -->
@@ -455,6 +457,8 @@
     <li IfModActive="vanillaexpanded.vwel" IfModActiveAll="ferny.progressionarsenal">T/c51493</li>
     <!-- vanillaexpanded.vfefactory avec ferny.progressionfactories -->
     <li IfModActive="vanillaexpanded.vfefactory" IfModActiveAll="ferny.progressionfactories">T/c519f5</li>
+    <!-- vanillaexpanded.vmemese avec onetimeyapper57.entitledspecialists -->
+    <li IfModActive="vanillaexpanded.vmemese" IfModActiveAll="onetimeyapper57.entitledspecialists">T/c93aaa</li>
     <!-- oskarpotocki.vfe.classical sans aoba.fortress.industrial + daniangione.ultimatepatcher.concrete -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="aoba.fortress.industrial,daniangione.ultimatepatcher.concrete">T/cbd2e2</li>
     <!-- vanillaexpanded.vweq avec ferny.progressionarsenal -->

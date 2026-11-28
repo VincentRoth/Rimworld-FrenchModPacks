@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_roleName->[memeMoralist] of [chosenTheme]</li>
+    <li>r_roleName->blade of [keyDeity]</li>
+    <li>r_roleName->blade of [chosenIdeoName]</li>
+    <li>r_roleName->word of [keyDeity]</li>
+    <li>r_roleName->word of [chosenAdjective]</li>
+    <li>r_roleName->proselytizer of [chosenIdeoName]</li>
+    <li>r_roleName->[chosenAdjective] fanatic</li>
+    <li>r_roleName->[keyDeity]'s chosen</li>
+    <li>r_roleName->[chosenIdeoName]ian zealot</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [memeMoralist] [chosenTheme] [keyDeity] [chosenIdeoName] [chosenAdjective] -->
+  <SO_NamerRoleZealot.rulePack.rulesStrings>
+    <li>r_roleName-&gt;[memeMoralist] de [chosenTheme]</li>
+    <li>r_roleName-&gt;lame de [keyDeity]</li>
+    <li>r_roleName-&gt;lame de [chosenIdeoName]</li>
+    <li>r_roleName-&gt;parole de [keyDeity]</li>
+    <li>r_roleName-&gt;parole [chosenAdjective]</li>
+    <li>r_roleName-&gt;prosélyte de [chosenIdeoName]</li>
+    <li>r_roleName-&gt;fanatique [chosenAdjective]</li>
+    <li>r_roleName-&gt;élu de [keyDeity]</li>
+    <li>r_roleName-&gt;zélote de [chosenIdeoName]</li>
+  </SO_NamerRoleZealot.rulePack.rulesStrings>
+
+</LanguageData>
