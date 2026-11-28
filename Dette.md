@@ -14,7 +14,9 @@ Plan :
 
 ## 1. À reprendre
 
-Aucun écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historique.md`) ; relevé complet relancé le 24/11 après les remplissages automatiques : 0 écart (973 mods, 70 543 entrées). Détections à relancer après un lot ou un changement de règle : point 5.
+Aucun écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historique.md`) ; relevé complet relancé le 24/11 après les remplissages automatiques : 0 écart (973 mods, 70 543 entrées).
+
+- **Romance on the Rim : 8 entrées à espace de début ou de fin** non corrigées : le texte anglais du mod installé diffère de notre extraction. Réextraire le mod (sans `--fresh`), puis `--check` (signale `ESPACE`). Le reste du problème est réglé (`Dette_historique.md`, point 2, 28/11/2026).
 
 ## 2. Décisions en attente
 
