@@ -1,6 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: install CMC bionic arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <CMC_InstallBionicArm.label>installer un bras bionique CMC</CMC_InstallBionicArm.label>
+
+  <!-- EN: Install a CMC bionic arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <CMC_InstallBionicArm.description>Installe un bras bionique CMC.</CMC_InstallBionicArm.description>
+
+  <!-- EN: Installing CMC bionic arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <CMC_InstallBionicArm.jobString>Installe un bras bionique CMC.</CMC_InstallBionicArm.jobString>
+
+  <!-- EN: install CMC bionic leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <CMC_InstallBionicLeg.label>installer une jambe bionique CMC</CMC_InstallBionicLeg.label>
+
+  <!-- EN: Install a CMC bionic leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <CMC_InstallBionicLeg.description>Installe une jambe bionique CMC.</CMC_InstallBionicLeg.description>
+
+  <!-- EN: Installing CMC bionic leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <CMC_InstallBionicLeg.jobString>Installe une jambe bionique CMC.</CMC_InstallBionicLeg.jobString>
+
   <!-- EN: install subdermal armour -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
