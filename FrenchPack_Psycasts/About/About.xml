@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <packageId>dibolic.FrenchModsPack.Psycasts</packageId>
-  <name>Traductions françaises - psycasts</name>
+  <name>Traductions françaises - Psycasts</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de Vanilla Psycasts Expanded, de ses chemins et d'autres mods de psycasts. Principaux mods : Vanilla Psycasts Expanded, Psycasts², VPE - Mechanitor, VPE - Horaxian, VPE - Voidweaver…
+  <description>Traductions françaises de Vanilla Psycasts Expanded, de ses chemins et d'autres mods de psycasts. Principaux mods : Vanilla Psycasts Expanded, Psycasts², VPE - Mechanitor, VPE - Arknights, VPE - Ragnarok Online…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -25,6 +25,7 @@ Mods couverts :
 * Vanilla Psycasts Expanded - Puppeteer
 * VPE - Aeromancer
 * VPE - Anima
+* VPE - Arknights
 * VPE - Awoken Gauranlen
 * VPE - Biohazard | Biosoother
 * VPE - Blader
@@ -40,8 +41,10 @@ Mods couverts :
 * VPE - Mechanitor
 * VPE - Neurophage
 * VPE - Originium
+* VPE - Oripathy
 * VPE - PhaseShift
 * VPE - Pyromancer
+* VPE - Ragnarok Online
 * VPE - Sentinel Framework
 * VPE - Umbra
 * VPE - Veincaster
@@ -69,6 +72,7 @@ Mods couverts :
     <li>vanillaexpanded.vpe.puppeteer</li>
     <li>vpe.aeromancer.sentinel</li>
     <li>vpe.anima.sentinel</li>
+    <li>vpe.arknights.sentinel</li>
     <li>vpe.gauranlen.sentinel</li>
     <li>vpe.biohazard.sentinel</li>
     <li>vpe.blader.sentinel</li>
@@ -84,8 +88,10 @@ Mods couverts :
     <li>vpe.mechanitor.sentinel</li>
     <li>vpe.neurophage.sentinel</li>
     <li>vpe.originium.sentinel</li>
+    <li>vpe.oripathy.sentinel</li>
     <li>vpe.phaseshift.sentinel</li>
     <li>vpe.pyromancer.sentinel</li>
+    <li>vpe.ragnarok.sentinel</li>
     <li>vpe.framework.sentinel</li>
     <li>vpe.umbra.sentinel</li>
     <li>vpe.veincaster.sentinel</li>

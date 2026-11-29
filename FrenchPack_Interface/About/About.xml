@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <packageId>dibolic.FrenchModsPack.Interface</packageId>
-  <name>Traductions françaises - interface</name>
+  <name>Traductions françaises - Interface</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : Pawn Editor Forked, Loading Progress, Modern Notifications, Some more jobs, Research Reinvented…
+  <description>Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : Pawn Editor Forked, Loading Progress, Modern Notifications, Research Reinvented, Some more jobs…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -57,7 +57,6 @@ Mods couverts :
 * Pawn Compatibility Editor
 * Pawn Editor Forked
 * Performance Optimizer
-* Pick Up And Haul
 * Pick Up and Haul - Continued
 * Pillar Planner
 * Preset Work Schedules
@@ -150,7 +149,6 @@ Mods couverts :
     <li>segaswolf.pawneditor.fork</li>
     <li>taranchuk.performanceoptimizer</li>
     <li>mehni.pickupandhaul</li>
-    <li>zzyxzz.pickupandhaulreworked</li>
     <li>astryl.pillarplanner</li>
     <li>squishyjellyfish.presetworkschedules</li>
     <li>lauriichan.prioritymaster</li>

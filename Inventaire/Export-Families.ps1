@@ -27,7 +27,7 @@ $descFile = Join-Path $pack 'Descriptions.fr.json'
 $meta = [ordered]@{
     VanillaExpanded = @{ t = 'Vanilla Expanded'; en = 'French translations for the Vanilla Expanded series and its add-ons.'
         fr = "Traductions françaises de la série Vanilla Expanded (hors Psycasts, Gravship et Vehicles, rangés par thème) et des add-ons qui s'appuient dessus" }
-    Alpha = @{ t = 'mods Alpha'; en = 'French translations for the Alpha series by Sarg Bjornson.'
+    Alpha = @{ t = 'Alpha'; en = 'French translations for the Alpha series by Sarg Bjornson.'
         fr = "Traductions françaises de la série Alpha de Sarg Bjornson" }
     Aoba = @{ t = "AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications)"; en = "French translations for AOBA and Bread MO mods: The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications and their add-ons."
         fr = "Traductions françaises des mods d'AOBA et de (Bread) MO : The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions" }
@@ -35,7 +35,7 @@ $meta = [ordered]@{
         fr = "Traductions françaises de CeleTech Arsenal MKIII et de ses extensions" }
     Progression = @{ t = 'Progression'; en = 'French translations for the Progression (ferny) and ProgressionLESS (Cruesoe) series.'
         fr = "Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny" }
-    Psycasts = @{ t = 'psycasts'; en = 'French translations for Vanilla Psycasts Expanded, its paths and other psycast mods.'
+    Psycasts = @{ t = 'Psycasts'; en = 'French translations for Vanilla Psycasts Expanded, its paths and other psycast mods.'
         fr = "Traductions françaises de Vanilla Psycasts Expanded, de ses chemins et d'autres mods de psycasts" }
     Odyssey = @{ t = 'Odyssey'; en = 'French translations for mods around the Odyssey DLC (gravships, space, shuttles).'
         fr = "Traductions françaises de mods autour du DLC Odyssey (gravships, espace, navettes)" }
@@ -43,27 +43,27 @@ $meta = [ordered]@{
         fr = "Traductions françaises de mods autour du DLC Anomaly (entités, monolithe, creepjoiners…)" }
     Biotech = @{ t = 'Biotech (gènes, mécanoïdes, enfants)'; en = 'French translations for Biotech-related mods: genes and xenotypes, mechanoids, children.'
         fr = "Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants" }
-    Vehicules = @{ t = 'véhicules'; en = 'French translations for Vehicle Framework, Vanilla Vehicles Expanded, RimThunder and other vehicle mods.'
+    Vehicules = @{ t = 'Véhicules'; en = 'French translations for Vehicle Framework, Vanilla Vehicles Expanded, RimThunder and other vehicle mods.'
         fr = "Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, RimThunder et d'autres mods de véhicules" }
-    Medecine = @{ t = 'médecine et implants'; en = 'French translations for medical, implant, prosthetic and biosculpter mods.'
+    Medecine = @{ t = 'Médecine et implants'; en = 'French translations for medical, implant, prosthetic and biosculpter mods.'
         fr = "Traductions françaises de mods de médecine, d'implants, de prothèses et du biosculpteur" }
-    Equipement = @{ t = 'armes et équipement'; en = 'French translations for weapon, armour, apparel and equipment mods.'
+    Equipement = @{ t = 'Armes et équipement'; en = 'French translations for weapon, armour, apparel and equipment mods.'
         fr = "Traductions françaises de mods d'armes, d'armures, de vêtements et d'équipement" }
-    Construction = @{ t = 'construction et mobilier'; en = 'French translations for building, floor, furniture, power and storage mods.'
+    Construction = @{ t = 'Construction et mobilier'; en = 'French translations for building, floor, furniture, power and storage mods.'
         fr = "Traductions françaises de mods de construction, de sols, de mobilier, d'énergie et de stockage" }
-    Production = @{ t = 'production et travail'; en = 'French translations for production, crafting and work mods.'
+    Production = @{ t = 'Production et travail'; en = 'French translations for production, crafting and work mods.'
         fr = "Traductions françaises de mods de production, de fabrication et de travail" }
-    Factions = @{ t = 'factions, quêtes et commerce'; en = 'French translations for faction, quest, event, trade and prisoner mods.'
+    Factions = @{ t = 'Factions, quêtes et commerce'; en = 'French translations for faction, quest, event, trade and prisoner mods.'
         fr = "Traductions françaises de mods de factions, de quêtes, d'événements, de commerce, d'invités et de prison" }
-    Colons = @{ t = 'colons'; en = 'French translations for colonist mods: romance, hygiene, appearance, skills, combat behaviour.'
+    Colons = @{ t = 'Colons'; en = 'French translations for colonist mods: romance, hygiene, appearance, skills, combat behaviour.'
         fr = "Traductions françaises de mods sur les colons : romance, hygiène, apparence, compétences, comportement au combat" }
-    Ideologie = @{ t = 'idéologie'; en = 'French translations for Ideology-related mods: memes, precepts, styles, rituals.'
+    Ideologie = @{ t = 'Idéologie'; en = 'French translations for Ideology-related mods: memes, precepts, styles, rituals.'
         fr = "Traductions françaises de mods autour de l'idéologie : mèmes, préceptes, styles, rituels" }
-    Biomes = @{ t = 'biomes, plantes et animaux'; en = 'French translations for biome, plant, world and animal mods.'
+    Biomes = @{ t = 'Biomes, plantes et animaux'; en = 'French translations for biome, plant, world and animal mods.'
         fr = "Traductions françaises de mods de biomes, de plantes, du monde et des animaux" }
-    Interface = @{ t = 'interface'; en = 'French translations for interface, information and quality-of-life mods.'
+    Interface = @{ t = 'Interface'; en = 'French translations for interface, information and quality-of-life mods.'
         fr = "Traductions françaises de mods d'interface, d'information et de confort de jeu" }
-    Other = @{ t = 'autres mods'; en = 'French translations for various other mods.'
+    Other = @{ t = 'Autres mods'; en = 'French translations for various other mods.'
         fr = "Traductions françaises de mods divers" }
 }
 

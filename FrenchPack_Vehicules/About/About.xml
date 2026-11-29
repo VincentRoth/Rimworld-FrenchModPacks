@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <packageId>dibolic.FrenchModsPack.Vehicules</packageId>
-  <name>Traductions françaises - véhicules</name>
+  <name>Traductions françaises - Véhicules</name>
   <author>Dibolic</author>
   <description>Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, RimThunder et d'autres mods de véhicules. Principaux mods : Vanilla Vehicles Expanded, VVE - Secondary Weapons, Vehicle Framework, Vanilla Vehicles Expanded - Tier 3, VVE: Tier 3 Upgrades…
 
@@ -27,6 +27,7 @@ Mods couverts :
 * Vehicle Framework
 * Vehicle Framework - Local Flight Systems
 * VVE - Secondary Weapons
+* VVE Deconstructable Vehicles Junk - Randomized Loot
 * VVE Raid
 * VVE: Tier 3 Upgrades</description>
   <supportedVersions>
@@ -52,6 +53,7 @@ Mods couverts :
     <li>smashphil.vehicleframework</li>
     <li>nuanki.localflight</li>
     <li>tgbm.vve.secondary.weapons</li>
+    <li>bladebro79.vvedeconstructrandomizedloot</li>
     <li>tlupatac.vveraid</li>
     <li>idontevenreally.wannadothis.anymore</li>
   </loadAfter>

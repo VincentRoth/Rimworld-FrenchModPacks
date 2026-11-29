@@ -662,7 +662,7 @@
     {
         "folder":  "FrenchPack_Alpha",
         "packageId":  "dibolic.FrenchModsPack.Alpha",
-        "name":  "Traductions françaises - mods Alpha",
+        "name":  "Traductions françaises - Alpha",
         "summary":  "French translations for the Alpha series by Sarg Bjornson.",
         "mods":  [
                      {
@@ -1310,7 +1310,7 @@
     {
         "folder":  "FrenchPack_Psycasts",
         "packageId":  "dibolic.FrenchModsPack.Psycasts",
-        "name":  "Traductions françaises - psycasts",
+        "name":  "Traductions françaises - Psycasts",
         "summary":  "French translations for Vanilla Psycasts Expanded, its paths and other psycast mods.",
         "mods":  [
                      {
@@ -1382,6 +1382,10 @@
                          "name":  "VPE - Anima"
                      },
                      {
+                         "packageId":  "vpe.arknights.sentinel",
+                         "name":  "VPE - Arknights"
+                     },
+                     {
                          "packageId":  "vpe.gauranlen.sentinel",
                          "name":  "VPE - Awoken Gauranlen"
                      },
@@ -1442,12 +1446,20 @@
                          "name":  "VPE - Originium"
                      },
                      {
+                         "packageId":  "vpe.oripathy.sentinel",
+                         "name":  "VPE - Oripathy"
+                     },
+                     {
                          "packageId":  "vpe.phaseshift.sentinel",
                          "name":  "VPE - PhaseShift"
                      },
                      {
                          "packageId":  "vpe.pyromancer.sentinel",
                          "name":  "VPE - Pyromancer"
+                     },
+                     {
+                         "packageId":  "vpe.ragnarok.sentinel",
+                         "name":  "VPE - Ragnarok Online"
                      },
                      {
                          "packageId":  "vpe.framework.sentinel",
@@ -2062,7 +2074,7 @@
     {
         "folder":  "FrenchPack_Vehicules",
         "packageId":  "dibolic.FrenchModsPack.Vehicules",
-        "name":  "Traductions françaises - véhicules",
+        "name":  "Traductions françaises - Véhicules",
         "summary":  "French translations for Vehicle Framework, Vanilla Vehicles Expanded, RimThunder and other vehicle mods.",
         "mods":  [
                      {
@@ -2142,6 +2154,10 @@
                          "name":  "VVE - Secondary Weapons"
                      },
                      {
+                         "packageId":  "bladebro79.vvedeconstructrandomizedloot",
+                         "name":  "VVE Deconstructable Vehicles Junk - Randomized Loot"
+                     },
+                     {
                          "packageId":  "tlupatac.vveraid",
                          "name":  "VVE Raid"
                      },
@@ -2154,7 +2170,7 @@
     {
         "folder":  "FrenchPack_Medecine",
         "packageId":  "dibolic.FrenchModsPack.Medecine",
-        "name":  "Traductions françaises - médecine et implants",
+        "name":  "Traductions françaises - Médecine et implants",
         "summary":  "French translations for medical, implant, prosthetic and biosculpter mods.",
         "mods":  [
                      {
@@ -2294,7 +2310,7 @@
     {
         "folder":  "FrenchPack_Equipement",
         "packageId":  "dibolic.FrenchModsPack.Equipement",
-        "name":  "Traductions françaises - armes et équipement",
+        "name":  "Traductions françaises - Armes et équipement",
         "summary":  "French translations for weapon, armour, apparel and equipment mods.",
         "mods":  [
                      {
@@ -2446,7 +2462,7 @@
     {
         "folder":  "FrenchPack_Construction",
         "packageId":  "dibolic.FrenchModsPack.Construction",
-        "name":  "Traductions françaises - construction et mobilier",
+        "name":  "Traductions françaises - Construction et mobilier",
         "summary":  "French translations for building, floor, furniture, power and storage mods.",
         "mods":  [
                      {
@@ -2734,7 +2750,7 @@
     {
         "folder":  "FrenchPack_Production",
         "packageId":  "dibolic.FrenchModsPack.Production",
-        "name":  "Traductions françaises - production et travail",
+        "name":  "Traductions françaises - Production et travail",
         "summary":  "French translations for production, crafting and work mods.",
         "mods":  [
                      {
@@ -2842,7 +2858,7 @@
     {
         "folder":  "FrenchPack_Factions",
         "packageId":  "dibolic.FrenchModsPack.Factions",
-        "name":  "Traductions françaises - factions, quêtes et commerce",
+        "name":  "Traductions françaises - Factions, quêtes et commerce",
         "summary":  "French translations for faction, quest, event, trade and prisoner mods.",
         "mods":  [
                      {
@@ -3086,7 +3102,7 @@
     {
         "folder":  "FrenchPack_Colons",
         "packageId":  "dibolic.FrenchModsPack.Colons",
-        "name":  "Traductions françaises - colons",
+        "name":  "Traductions françaises - Colons",
         "summary":  "French translations for colonist mods: romance, hygiene, appearance, skills, combat behaviour.",
         "mods":  [
                      {
@@ -3250,7 +3266,7 @@
     {
         "folder":  "FrenchPack_Ideologie",
         "packageId":  "dibolic.FrenchModsPack.Ideologie",
-        "name":  "Traductions françaises - idéologie",
+        "name":  "Traductions françaises - Idéologie",
         "summary":  "French translations for Ideology-related mods: memes, precepts, styles, rituals.",
         "mods":  [
                      {
@@ -3438,7 +3454,7 @@
     {
         "folder":  "FrenchPack_Biomes",
         "packageId":  "dibolic.FrenchModsPack.Biomes",
-        "name":  "Traductions françaises - biomes, plantes et animaux",
+        "name":  "Traductions françaises - Biomes, plantes et animaux",
         "summary":  "French translations for biome, plant, world and animal mods.",
         "mods":  [
                      {
@@ -3542,7 +3558,7 @@
     {
         "folder":  "FrenchPack_Interface",
         "packageId":  "dibolic.FrenchModsPack.Interface",
-        "name":  "Traductions françaises - interface",
+        "name":  "Traductions françaises - Interface",
         "summary":  "French translations for interface, information and quality-of-life mods.",
         "mods":  [
                      {
@@ -3743,10 +3759,6 @@
                      },
                      {
                          "packageId":  "mehni.pickupandhaul",
-                         "name":  "Pick Up And Haul"
-                     },
-                     {
-                         "packageId":  "zzyxzz.pickupandhaulreworked",
                          "name":  "Pick Up and Haul - Continued"
                      },
                      {
@@ -3902,7 +3914,7 @@
     {
         "folder":  "FrenchPack_Other",
         "packageId":  "dibolic.FrenchModsPack.Other",
-        "name":  "Traductions françaises - autres mods",
+        "name":  "Traductions françaises - Autres mods",
         "summary":  "French translations for various other mods.",
         "mods":  [
                      {

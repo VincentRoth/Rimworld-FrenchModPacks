@@ -56,6 +56,12 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <GR_Kamikaze.stages.critical.label>critique</GR_Kamikaze.stages.critical.label>
 
+  <!-- EN: adrenaline rush -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : cn.moreusefulinjection) : à relire -->
+  <GR_AdrenalineBurst.label>poussée d'adrénaline</GR_AdrenalineBurst.label>
+
   <!-- EN: recovering -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
