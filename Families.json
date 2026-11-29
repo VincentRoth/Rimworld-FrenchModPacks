@@ -1514,6 +1514,10 @@
                          "name":  "Anomaly Research Asteroid"
                      },
                      {
+                         "packageId":  "bart.wbe",
+                         "name":  "Aquatic Repopulation"
+                     },
+                     {
                          "packageId":  "broms.asteroidmineralscanner",
                          "name":  "Asteroid Mineral Scanner"
                      },
@@ -1576,6 +1580,10 @@
                      {
                          "packageId":  "zoarak.hussarplat",
                          "name":  "Hussar Cloning Platform"
+                     },
+                     {
+                         "packageId":  "wailor.landmarkicons",
+                         "name":  "Landmark Icons"
                      },
                      {
                          "packageId":  "kilo.lifesuppack",
@@ -1758,6 +1766,10 @@
                          "name":  "Patricia\u0027s Moveable Monoliths"
                      },
                      {
+                         "packageId":  "sp4rtan.philophagyskillselection",
+                         "name":  "Philophagy Skill Selection"
+                     },
+                     {
                          "packageId":  "tk421storm.platformstudytoggle",
                          "name":  "PlatformStudyToggle"
                      },
@@ -1824,6 +1836,10 @@
                      {
                          "packageId":  "petre27.biotechbalancedcapacitorgenes",
                          "name":  "Biotech Capacitor Genes - Balanced"
+                     },
+                     {
+                         "packageId":  "saulens181.caravanscanclean",
+                         "name":  "Caravans Can Clean"
                      },
                      {
                          "packageId":  "zylle.childboodbackstories",
@@ -1962,6 +1978,10 @@
                          "name":  "Orphanage and Daycare (Continued)"
                      },
                      {
+                         "packageId":  "carriedactyl.pregnancyattitude",
+                         "name":  "Pregnancy Attitude"
+                     },
+                     {
                          "packageId":  "halicade.psilocapgenes",
                          "name":  "Psilocap Genes"
                      },
@@ -1990,6 +2010,10 @@
                          "name":  "Sanguophage Feed Relationship"
                      },
                      {
+                         "packageId":  "zilla.fertilityinfo",
+                         "name":  "Show Fertility on Health Tab"
+                     },
+                     {
                          "packageId":  "sinner.xenotype.bun",
                          "name":  "Spite the Sky: Fer\u0027Liebor Xenotype"
                      },
@@ -2012,6 +2036,10 @@
                      {
                          "packageId":  "redmattis.vanillagenesrebalanced",
                          "name":  "Vanilla Genes Rebalanced"
+                     },
+                     {
+                         "packageId":  "spacemoth.wastecremate",
+                         "name":  "Wastepack Cremating"
                      },
                      {
                          "packageId":  "wvc.sergkart.biotech.moremechanoidsworkmodes",
@@ -2246,20 +2274,12 @@
                          "name":  "More Useful Injection"
                      },
                      {
-                         "packageId":  "carriedactyl.pregnancyattitude",
-                         "name":  "Pregnancy Attitude"
-                     },
-                     {
                          "packageId":  "sambucher.selectivebioregeneration",
                          "name":  "Selective Bioregeneration"
                      },
                      {
                          "packageId":  "alt4s.selfsurgery",
                          "name":  "Self Surgery"
-                     },
-                     {
-                         "packageId":  "zilla.fertilityinfo",
-                         "name":  "Show Fertility on Health Tab"
                      },
                      {
                          "packageId":  "orion.therapy",
@@ -2816,10 +2836,6 @@
                      {
                          "packageId":  "puremj.mjrimmods.vanillafixhaulafterslaughter",
                          "name":  "Vanilla Fix: Haul After Slaughter"
-                     },
-                     {
-                         "packageId":  "spacemoth.wastecremate",
-                         "name":  "Wastepack Cremating"
                      }
                  ]
     },
@@ -3170,10 +3186,6 @@
                          "name":  "Oracle + Erin\u0027s HD Tattoos"
                      },
                      {
-                         "packageId":  "sp4rtan.philophagyskillselection",
-                         "name":  "Philophagy Skill Selection"
-                     },
-                     {
                          "packageId":  "alma.reparableartificialparts",
                          "name":  "Reparable Artificial Parts"
                      },
@@ -3442,10 +3454,6 @@
                          "name":  "Animal Tab (Continued 1.6)"
                      },
                      {
-                         "packageId":  "bart.wbe",
-                         "name":  "Aquatic Repopulation"
-                     },
-                     {
                          "packageId":  "kopp.biomecompatibilityproject",
                          "name":  "Biome Compatibility Project"
                      },
@@ -3456,10 +3464,6 @@
                      {
                          "packageId":  "kopp.caravanitemselectionenhanced",
                          "name":  "Caravan Item Selection Enhanced"
-                     },
-                     {
-                         "packageId":  "saulens181.caravanscanclean",
-                         "name":  "Caravans Can Clean"
                      },
                      {
                          "packageId":  "kearril.choosewheretoland",
@@ -3484,10 +3488,6 @@
                      {
                          "packageId":  "wcb.landingzone",
                          "name":  "LandingZone"
-                     },
-                     {
-                         "packageId":  "wailor.landmarkicons",
-                         "name":  "Landmark Icons"
                      },
                      {
                          "packageId":  "rswallen.linkedplanters",
