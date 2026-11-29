@@ -12,4 +12,10 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_Toilet.label>anciennes toilettes</VFEPD_Toilet.label>
 
+  <!-- EN: ancient sink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : wyr3d.worthlessjunkadjusted) : à relire -->
+  <VFEPD_Sink.label>ancien évier</VFEPD_Sink.label>
+
 </LanguageData>

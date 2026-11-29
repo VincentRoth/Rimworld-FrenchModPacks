@@ -7,6 +7,16 @@
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <AA_PermanentBurn.labelNounPretty>{0} dans {1}</AA_PermanentBurn.labelNounPretty>
 
+  <!-- EN: Burned off -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <AA_PermanentBurn.injuryProps.destroyedLabel>Brûlé</AA_PermanentBurn.injuryProps.destroyedLabel>
+
+  <!-- EN: Burned out -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <AA_PermanentBurn.injuryProps.destroyedOutLabel>Brûlé</AA_PermanentBurn.injuryProps.destroyedOutLabel>
+
   <!-- EN: initial -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
@@ -96,6 +106,23 @@
   <!-- EN: claws -->
   <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
   <AA_AnoleGrown.comps.HediffComp_VerbGiver.tools.claws.label>griffes</AA_AnoleGrown.comps.HediffComp_VerbGiver.tools.claws.label>
+
+  <!-- EN: This creature has a reduced pain sensitivity, and it takes longer to be downed due to pain. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <AA_NoPain.description>Cette créature a une sensibilité à la douleur réduite et met plus de temps à tomber à terre à cause de la douleur.</AA_NoPain.description>
+
+  <!-- EN: no pain sensitivity -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <AA_NoPain.label>insensible à la douleur</AA_NoPain.label>
+
+  <!-- EN: no pain sensitivity -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <AA_NoPain.labelNoun>insensible à la douleur</AA_NoPain.labelNoun>
 
   <!-- EN: critical -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->

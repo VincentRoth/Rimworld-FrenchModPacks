@@ -5,6 +5,12 @@
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <MM_ToxicBite.label>morsure venimeuse</MM_ToxicBite.label>
 
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <MM_FlamingBite.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</MM_FlamingBite.deathMessage>
+
   <!-- EN: {0} has been stabbed to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->

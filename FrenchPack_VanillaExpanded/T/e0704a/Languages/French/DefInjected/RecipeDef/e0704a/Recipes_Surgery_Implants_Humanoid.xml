@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Installing ovipositor. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.withrosaline) : à relire -->
+  <GR_InstallOvipositor.jobString>Installe un ovipositeur.</GR_InstallOvipositor.jobString>
+
+  <!-- EN: remove ovipositor -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.withrosaline) : à relire -->
+  <GR_RemoveOvipositorImplant.label>retirer l'ovipositeur</GR_RemoveOvipositorImplant.label>
+
+</LanguageData>

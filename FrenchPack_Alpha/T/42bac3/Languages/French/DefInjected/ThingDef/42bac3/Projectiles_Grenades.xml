@@ -6,6 +6,12 @@
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <AArmoury_SwarmRocket.label>roquette en essaim</AArmoury_SwarmRocket.label>
 
+  <!-- EN: mine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : romyashi.deeptreasures) : à relire -->
+  <AArmoury_MineProjectile.label>mine</AArmoury_MineProjectile.label>
+
   <!-- EN: barricade -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->

@@ -7,6 +7,10 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <StatShootNum_Desc>{0}</StatShootNum_Desc>
 
+  <!-- EN: Home -->
+  <!-- Auto (mémoire de traduction, autre mod : polymeric.bedownershiptools) : à relire -->
+  <CMC_NavHome>Maison</CMC_NavHome>
+
   <!-- EN: Clear -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <Clear>Effacer</Clear>
@@ -15,6 +19,11 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CMC_TotalCost>Total : {0}</CMC_TotalCost>
+
+  <!-- EN: Available points: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <CMC_AvailablePoints>Points disponibles : {0}</CMC_AvailablePoints>
 
   <!-- EN: Custom -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
@@ -83,6 +92,15 @@
   <!-- EN: Empty -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
   <CMC_Empty>Vide</CMC_Empty>
+
+  <!-- EN: Remaining: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : cn.moreusefulmaterials) : à relire -->
+  <CMC_PS_Remaining>Restant : {0}</CMC_PS_Remaining>
+
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <TOT_FunnelSlot_NotAvailable>Indisponible</TOT_FunnelSlot_NotAvailable>
 
   <!-- EN: Locked -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
@@ -160,6 +178,12 @@
   <!-- EN: free -->
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
   <TurretUpgrade_Cost_Free>libre</TurretUpgrade_Cost_Free>
+
+  <!-- EN: Not installed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <TurretUpgrade_Status_NotInstalled>Non installé</TurretUpgrade_Status_NotInstalled>
 
   <!-- EN: Queued -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->

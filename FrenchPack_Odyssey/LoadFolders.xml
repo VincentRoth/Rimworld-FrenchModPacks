@@ -5,6 +5,8 @@
     <li IfModActive="btd.remix.gravshipblueprints">T/14f430</li>
     <!-- btd.remix.gravshiproofmountedturrets -->
     <li IfModActive="btd.remix.gravshiproofmountedturrets">T/e7120c</li>
+    <!-- gravship.tactical.holotable -->
+    <li IfModActive="gravship.tactical.holotable">T/ae3d35</li>
     <!-- odysseypatch.1trickpwnyta -->
     <li IfModActive="odysseypatch.1trickpwnyta">T/6f90d9</li>
     <!-- als.anomalygravship -->
@@ -83,6 +85,8 @@
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="ferny.progressionscenarios">T/11d6d3</li>
     <!-- vanillaexpanded.gravship avec ferny.betterarchitect -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">T/221c4d</li>
+    <!-- chrisb.craftablegravcoremechhips sans chrisb.recipesoftherim -->
+    <li IfModActive="chrisb.craftablegravcoremechhips" IfModNotActive="chrisb.recipesoftherim">T/bf2b7d</li>
     <!-- vanillaexpanded.gravship avec ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.progressiongravship">T/c70153</li>
     <!-- vanillaexpanded.gravship avec onetimeyapper57.entitledspecialists -->

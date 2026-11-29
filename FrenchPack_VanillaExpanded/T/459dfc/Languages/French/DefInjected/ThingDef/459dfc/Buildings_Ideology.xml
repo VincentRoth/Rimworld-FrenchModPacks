@@ -53,6 +53,11 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientStorageCylinder.label>ancien cylindre de stockage</VFEPD_AncientStorageCylinder.label>
 
+  <!-- EN: An ancient device that looks like it once stored some kind of fluid. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientStorageCylinder.description>Un ancien appareil qui ressemble à celui qui stockait autrefois une sorte de fluide. Des pièces de valeur manquent et tout le reste est dégradé et inutile.</VFEPD_AncientStorageCylinder.description>
+
   <!-- EN: ancient bed -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
@@ -286,11 +291,21 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientSmallCrate.label>ancienne petite caisse</VFEPD_AncientSmallCrate.label>
 
+  <!-- EN: A small, empty crate which was abandoned ages ago. It's too rusted to store anything. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientSmallCrate.description>Une petite caisse vide qui a été abandonnée il y a longtemps. C'est trop rouillé pour y ranger quoi que ce soit.</VFEPD_AncientSmallCrate.description>
+
   <!-- EN: ancient long crate -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientLongCrate.label>ancienne caisse longue</VFEPD_AncientLongCrate.label>
+
+  <!-- EN: A long, empty crate which was abandoned ages ago. It's too rusted to store anything. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientLongCrate.description>Une longue caisse vide qui a été abandonnée il y a longtemps. C'est trop rouillé pour y ranger quoi que ce soit.</VFEPD_AncientLongCrate.description>
 
   <!-- EN: ancient large crate -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -423,6 +438,11 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientTank.label>ancien tank</VFEPD_AncientTank.label>
 
+  <!-- EN: The remains of an ancient tank which was destroyed by some kind of heavy weapon. All the useful components were looted or deteriorated long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientTank.description>Les restes d'un ancien tank qui a été détruit par une sorte d'arme lourde. Tous les composants utiles ont été pillés ou détériorés il y a longtemps.</VFEPD_AncientTank.description>
+
   <!-- EN: ancient warwalker shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
@@ -508,11 +528,21 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientMegaCannonTripod.label>ancienne plateforme de canon</VFEPD_AncientMegaCannonTripod.label>
 
+  <!-- EN: A mounting platform that once held some sort of cannon. It has been broken for many years and every useful component was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientMegaCannonTripod.description>Une plate-forme de levage qui contenait autrefois une sorte de canon. Il est cassé depuis de nombreuses années et chaque composant utile a été pillé il y a longtemps.</VFEPD_AncientMegaCannonTripod.description>
+
   <!-- EN: ancient mega-cannon barrel -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientMegaCannonBarrel.label>ancien canon longue portée</VFEPD_AncientMegaCannonBarrel.label>
+
+  <!-- EN: A barrel from a long-range cannon for artillery or anti-ship use. When it was new, it must have been frighteningly powerful. Now, it's far beyond repair and every useful component has been looted. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientMegaCannonBarrel.description>Un canon à longue portée pour l'artillerie ou l'anti-navire. Quand il était neuf, il devait être terriblement puissant. Maintenant, il est irréparable et chaque composant utile a été pillé.</VFEPD_AncientMegaCannonBarrel.description>
 
   <!-- EN: ancient container -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -525,6 +555,11 @@
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientMechDropBeacon.label>ancienne balise mécanoïde</VFEPD_AncientMechDropBeacon.label>
+
+  <!-- EN: The broken shell of a mech drop beacon. Its useful components are missing and the shell has deteriorated after many years. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientMechDropBeacon.description>La coque cassée d'une balise mécanoïde. Ses composants utiles sont manquants et la coque s'est détériorée après de nombreuses années.</VFEPD_AncientMechDropBeacon.description>
 
   <!-- EN: ancient security turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -553,6 +588,11 @@
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientShipBeacon.label>ancienne balise de navigation</VFEPD_AncientShipBeacon.label>
+
+  <!-- EN: An ancient, broken ship navigation beacon. Every useful component was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VFEPD_AncientShipBeacon.description>Une ancienne balise de navigation cassée. Chaque composant utile a été pillé il y a longtemps.</VFEPD_AncientShipBeacon.description>
 
   <!-- EN: sleep accelerator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

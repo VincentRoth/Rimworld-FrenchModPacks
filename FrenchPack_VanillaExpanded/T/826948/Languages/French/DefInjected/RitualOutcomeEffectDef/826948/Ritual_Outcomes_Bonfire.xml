@@ -1,6 +1,13 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: {PAWN_labelShort}'s social impact -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <!-- Auto (mémoire de traduction, autre mod : gulmadred.breedingritual) : à relire -->
+  <VME_BonfireOutcome.comps.0.label>impact social de {PAWN_labelShort}</VME_BonfireOutcome.comps.0.label>
+
   <!-- EN: participant count -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
@@ -18,5 +25,17 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <!-- Auto (officiel) : à relire -->
   <VME_BonfireOutcome.outcomeChances.1.label>Terne</VME_BonfireOutcome.outcomeChances.1.label>
+
+  <!-- EN: Good -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : mx.waymakers) : à relire -->
+  <VME_BonfireOutcome.outcomeChances.2.label>Bonne</VME_BonfireOutcome.outcomeChances.2.label>
+
+  <!-- EN: Glorious -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : mx.waymakers) : à relire -->
+  <VME_BonfireOutcome.outcomeChances.3.label>Glorieuse</VME_BonfireOutcome.outcomeChances.3.label>
 
 </LanguageData>

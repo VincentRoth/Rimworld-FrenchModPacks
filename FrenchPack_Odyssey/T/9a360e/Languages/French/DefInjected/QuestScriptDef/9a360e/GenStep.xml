@@ -9,6 +9,11 @@
     <li>place_end-&gt;WordParts/PlaceEndings</li>
   </OpportunitySite_AbandonedHussarPlatform.questNameRules.rulesFiles>
 
+  <!-- EN: You have discovered -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <OpportunitySite_AbandonedHussarPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Vous avez découvert</OpportunitySite_AbandonedHussarPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->

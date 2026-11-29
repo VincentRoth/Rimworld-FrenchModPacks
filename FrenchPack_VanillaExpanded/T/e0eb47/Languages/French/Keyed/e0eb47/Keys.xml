@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: All factions -->
+  <!-- Auto (mémoire de traduction, autre mod : tlupatac.vveraid) : à relire -->
+  <VanillaFactionsExpanded.AllFactions>Toutes les factions</VanillaFactionsExpanded.AllFactions>
+
   <!-- EN: Spawn -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -17,8 +21,18 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <VSE.Reinforcements>Renforts</VSE.Reinforcements>
 
+  <!-- EN: Teleport to {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VEF.TeleportTo>Se téléporter vers {0}</VEF.TeleportTo>
+
   <!-- EN: Replant -->
   <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
   <VPE_ReplantFlower>Replant</VPE_ReplantFlower>
+
+  <!-- EN: Age: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <VPE_RealAge>Âge : {0}</VPE_RealAge>
 
 </LanguageData>

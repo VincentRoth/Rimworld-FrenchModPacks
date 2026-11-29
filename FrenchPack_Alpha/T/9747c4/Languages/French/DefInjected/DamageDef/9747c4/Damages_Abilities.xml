@@ -17,10 +17,28 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaarmoury) : à relire -->
   <AG_AcidSpit.label>acide</AG_AcidSpit.label>
 
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <AG_SterilizingBreath.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</AG_SterilizingBreath.deathMessage>
+
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <AG_BansheeScream.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</AG_BansheeScream.deathMessage>
+
   <!-- EN: {0} has succumbed to frostbite. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (officiel) : à relire -->
   <AG_FreezingBreath.deathMessage>{0} est mor{PAWN_gender ? t : te : t(e)} à cause de ses engelures.</AG_FreezingBreath.deathMessage>
+
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <AG_NoxiousBreath.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</AG_NoxiousBreath.deathMessage>
 
 </LanguageData>

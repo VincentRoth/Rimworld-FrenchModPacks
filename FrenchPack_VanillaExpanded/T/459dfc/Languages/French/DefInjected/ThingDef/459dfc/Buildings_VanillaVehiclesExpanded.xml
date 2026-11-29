@@ -1,10 +1,142 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Bang Bus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_BangBus.label>Bang Bus</VFEPD_BangBus.label>
+
+  <!-- EN: Bunsen -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Bunsen.label>Bunsen</VFEPD_Bunsen.label>
+
+  <!-- EN: Dinghy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Dinghy.label>Dinghy</VFEPD_Dinghy.label>
+
+  <!-- EN: Dirtbike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Dirtbike.label>Dirtbike</VFEPD_Dirtbike.label>
+
+  <!-- EN: Frog -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Frog.label>Frog</VFEPD_Frog.label>
+
+  <!-- EN: Highwayman -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Highwayman.label>Highwayman</VFEPD_Highwayman.label>
+
   <!-- EN: Mule -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <VFEPD_Mule.label>mule</VFEPD_Mule.label>
+
+  <!-- EN: Prowler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Prowler.label>Prowler</VFEPD_Prowler.label>
+
+  <!-- EN: Roadkill -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Roadkill.label>Roadkill</VFEPD_Roadkill.label>
+
+  <!-- EN: Scytheman -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Scytheman.label>Scytheman</VFEPD_Scytheman.label>
+
+  <!-- EN: Toad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Toad.label>Toad</VFEPD_Toad.label>
+
+  <!-- EN: Traveller -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Traveller.label>Traveller</VFEPD_Traveller.label>
+
+  <!-- EN: Bulldog -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Bulldog.label>Bulldog</VFEPD_Bulldog.label>
+
+  <!-- EN: Charley -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Charley.label>Charley</VFEPD_Charley.label>
+
+  <!-- EN: Mosquito -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Mosquito.label>Mosquito</VFEPD_Mosquito.label>
+
+  <!-- EN: Roadrunner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Roadrunner.label>Roadrunner</VFEPD_Roadrunner.label>
+
+  <!-- EN: Smuggler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Smuggler.label>Smuggler</VFEPD_Smuggler.label>
+
+  <!-- EN: Snatcher -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Snatcher.label>Snatcher</VFEPD_Snatcher.label>
+
+  <!-- EN: Tango -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Tango.label>Tango</VFEPD_Tango.label>
+
+  <!-- EN: Trawler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Trawler.label>Trawler</VFEPD_Trawler.label>
+
+  <!-- EN: Wagon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Wagon.label>Wagon</VFEPD_Wagon.label>
+
+  <!-- EN: Warbird -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Warbird.label>Warbird</VFEPD_Warbird.label>
+
+  <!-- EN: Wisent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <VFEPD_Wisent.label>Wisent</VFEPD_Wisent.label>
 
 </LanguageData>

@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_TrialSubject2.titleShort>sujet</VQE_TrialSubject2.titleShort>
+
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_TrialSubject2.titleShortFemale>sujet</VQE_TrialSubject2.titleShortFemale>
+
   <!-- EN: soldier -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
@@ -10,6 +20,16 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <VQE_EnhancedSoldier5.titleShortFemale>soldat</VQE_EnhancedSoldier5.titleShortFemale>
+
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_StressTest11.titleShort>sujet</VQE_StressTest11.titleShort>
+
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_StressTest11.titleShortFemale>sujet</VQE_StressTest11.titleShortFemale>
 
   <!-- EN: obedient -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->

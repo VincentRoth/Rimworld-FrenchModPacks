@@ -92,6 +92,18 @@
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <GR_VentedExhaust.stages.recovering.label>rétablissement</GR_VentedExhaust.stages.recovering.label>
 
+  <!-- EN: no pain sensitivity -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <GR_NoPain.label>insensible à la douleur</GR_NoPain.label>
+
+  <!-- EN: no pain sensitivity -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <GR_NoPain.labelNoun>insensible à la douleur</GR_NoPain.labelNoun>
+
   <!-- EN: {0} in the {1} -->
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -112,5 +124,15 @@
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <GR_PermanentBurn.labelNounPretty>{0} dans {1}</GR_PermanentBurn.labelNounPretty>
+
+  <!-- EN: Burned off -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <GR_PermanentBurn.injuryProps.destroyedLabel>Brûlé</GR_PermanentBurn.injuryProps.destroyedLabel>
+
+  <!-- EN: Burned out -->
+  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <GR_PermanentBurn.injuryProps.destroyedOutLabel>Brûlé</GR_PermanentBurn.injuryProps.destroyedOutLabel>
 
 </LanguageData>

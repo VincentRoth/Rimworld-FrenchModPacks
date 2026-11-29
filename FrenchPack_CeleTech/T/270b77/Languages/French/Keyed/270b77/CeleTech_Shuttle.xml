@@ -17,6 +17,10 @@
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_Page_Crew>Équipage</CT_Shuttle_Page_Crew>
 
+  <!-- EN: Defense -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <CT_Shuttle_Page_Defense>Défense</CT_Shuttle_Page_Defense>
+
   <!-- EN: Medical -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Page_Medical>médical</CT_Shuttle_Page_Medical>
@@ -41,6 +45,10 @@
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_Main_Tiles>cases</CT_Shuttle_Main_Tiles>
 
+  <!-- EN: Install -->
+  <!-- Auto (mémoire de traduction, autre mod : lucius.searchableideology) : à relire -->
+  <CT_Shuttle_Main_Install>Installer</CT_Shuttle_Main_Install>
+
   <!-- EN: Default -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Main_Default>Par défaut</CT_Shuttle_Main_Default>
@@ -57,6 +65,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Main_Manage>gestion</CT_Shuttle_Main_Manage>
 
+  <!-- EN: Swap -->
+  <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
+  <CT_Shuttle_Main_Swap>Échanger</CT_Shuttle_Main_Swap>
+
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Main_Module>Module</CT_Shuttle_Main_Module>
@@ -64,6 +76,10 @@
   <!-- EN: Construction -->
   <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
   <CT_Shuttle_Main_Construction>Construction</CT_Shuttle_Main_Construction>
+
+  <!-- EN: Cost -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <CT_Shuttle_Main_Cost>Coût</CT_Shuttle_Main_Cost>
 
   <!-- EN: Required -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
@@ -85,6 +101,14 @@
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <CT_Shuttle_Main_Disabled>Désactivé</CT_Shuttle_Main_Disabled>
 
+  <!-- EN: Partial -->
+  <!-- Auto (mémoire de traduction, autre mod : avilmask.selfdyeing) : à relire -->
+  <CT_Shuttle_Main_Partial>Partiel</CT_Shuttle_Main_Partial>
+
+  <!-- EN: Missing -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_Main_Missing>Disparu</CT_Shuttle_Main_Missing>
+
   <!-- EN: Empty -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
   <CT_Shuttle_Main_Empty>Vide</CT_Shuttle_Main_Empty>
@@ -93,15 +117,31 @@
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_Main_Cargo>Cargaison</CT_Shuttle_Main_Cargo>
 
+  <!-- EN: Not installed -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CT_Shuttle_Logistics_StatusNotInstalled>Non installé</CT_Shuttle_Logistics_StatusNotInstalled>
+
   <!-- EN: Disabled -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <CT_Shuttle_Logistics_StatusDisabled>Désactivé</CT_Shuttle_Logistics_StatusDisabled>
 
+  <!-- EN: Unavailable -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_Logistics_StatusUnavailable>Indisponible</CT_Shuttle_Logistics_StatusUnavailable>
+
   <!-- EN: OK -->
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <CT_Shuttle_Logistics_CapabilityOn>OK</CT_Shuttle_Logistics_CapabilityOn>
+
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_Medical_Unavailable>Indisponible</CT_Shuttle_Medical_Unavailable>
 
   <!-- EN: Module -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -135,6 +175,10 @@
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_Medical_Prioritize>Privilégier</CT_Shuttle_Medical_Prioritize>
 
+  <!-- EN: Ally -->
+  <!-- Auto (mémoire de traduction, autre mod : azravos.factioncustomizer) : à relire -->
+  <CT_Shuttle_Medical_Kind_Ally>Allié</CT_Shuttle_Medical_Kind_Ally>
+
   <!-- EN: Critical -->
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
   <CT_Shuttle_Medical_Triage_Critical>Critique</CT_Shuttle_Medical_Triage_Critical>
@@ -163,6 +207,12 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Medical_Metric_Medicine>médecine</CT_Shuttle_Medical_Metric_Medicine>
 
+  <!-- EN: Full -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : avilmask.selfdyeing) : à relire -->
+  <CT_Shuttle_Medical_BayState_Full>Complet</CT_Shuttle_Medical_BayState_Full>
+
   <!-- EN: Power -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Medical_Vital_Power>énergie</CT_Shuttle_Medical_Vital_Power>
@@ -188,6 +238,12 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_Defense_InfoFieldFormat>{0} : {1}</CT_Shuttle_Defense_InfoFieldFormat>
 
+  <!-- EN: Mixed -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : tastytoes745.powerpriority) : à relire -->
+  <CT_Shuttle_FireControlGizmo_Mixed>Mixte</CT_Shuttle_FireControlGizmo_Mixed>
+
   <!-- EN: {0} / {1} -->
   <!-- Conserver tels quels : {0} {1} -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
@@ -206,9 +262,17 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_Defense_CardReloadStandby>veille</CT_Shuttle_Defense_CardReloadStandby>
 
+  <!-- EN: W -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <CT_Shuttle_Defense_WeaponIconFallback>O</CT_Shuttle_Defense_WeaponIconFallback>
+
   <!-- EN: tiles -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_Defense_Tiles>cases</CT_Shuttle_Defense_Tiles>
+
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_Defense_Unavailable>Indisponible</CT_Shuttle_Defense_Unavailable>
 
   <!-- EN: Weapons -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
@@ -217,6 +281,10 @@
   <!-- EN: Shield -->
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
   <CT_Shuttle_Defense_Metric_Shield_Short>Bouclier</CT_Shuttle_Defense_Metric_Shield_Short>
+
+  <!-- EN: Mood -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <CT_Shuttle_Crew_Need_Mood>Humeur</CT_Shuttle_Crew_Need_Mood>
 
   <!-- EN: Energy -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
@@ -253,6 +321,10 @@
   <!-- EN: Empty -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
   <CT_Shuttle_Empty>Vide</CT_Shuttle_Empty>
+
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_Placeholder>Indisponible</CT_Shuttle_Placeholder>
 
   <!-- EN: Shield -->
   <!-- Auto (mémoire de traduction, autre mod : sandy.rpgstyleinventory.avilmask.revamped) : à relire -->
@@ -297,9 +369,26 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_WeaponRole_Unknown>Inconnue</CT_Shuttle_WeaponRole_Unknown>
 
+  <!-- EN: Default: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : co.uk.epicguru.rimforge) : à relire -->
+  <CT_Shuttle_UI_DefaultSegmentLine>Par défaut : {0}</CT_Shuttle_UI_DefaultSegmentLine>
+
+  <!-- EN: Install -->
+  <!-- Auto (mémoire de traduction, autre mod : lucius.searchableideology) : à relire -->
+  <CT_Shuttle_UI_InstallModule>Installer</CT_Shuttle_UI_InstallModule>
+
+  <!-- EN: Replace -->
+  <!-- Auto (mémoire de traduction, autre mod : memegoddess.replacestuff) : à relire -->
+  <CT_Shuttle_UI_ReplaceModule>Remplacer</CT_Shuttle_UI_ReplaceModule>
+
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_UI_RemoveModule>Retirer</CT_Shuttle_UI_RemoveModule>
+
+  <!-- EN: Install -->
+  <!-- Auto (mémoire de traduction, autre mod : lucius.searchableideology) : à relire -->
+  <CT_Shuttle_UI_ModuleReplace_Install>Installer</CT_Shuttle_UI_ModuleReplace_Install>
 
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -309,15 +398,35 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_UI_ModuleReplace_Close>Fermer</CT_Shuttle_UI_ModuleReplace_Close>
 
+  <!-- EN: Available -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <CT_Shuttle_UI_ModuleReplace_Status_Available>Disponible</CT_Shuttle_UI_ModuleReplace_Status_Available>
+
   <!-- EN: Locked -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_UI_ModuleReplace_Status_Locked>Verrouillés</CT_Shuttle_UI_ModuleReplace_Status_Locked>
 
+  <!-- EN: Install -->
+  <!-- Auto (mémoire de traduction, autre mod : lucius.searchableideology) : à relire -->
+  <CT_Shuttle_UI_SegmentInstall_Install>Installer</CT_Shuttle_UI_SegmentInstall_Install>
+
+  <!-- EN: Replace -->
+  <!-- Auto (mémoire de traduction, autre mod : memegoddess.replacestuff) : à relire -->
+  <CT_Shuttle_UI_SegmentReplace_Replace>Remplacer</CT_Shuttle_UI_SegmentReplace_Replace>
+
   <!-- EN: Close -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_UI_SegmentInstall_Close>Fermer</CT_Shuttle_UI_SegmentInstall_Close>
+
+  <!-- EN: Available -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <CT_Shuttle_UI_SegmentInstall_Status_Available>Disponible</CT_Shuttle_UI_SegmentInstall_Status_Available>
 
   <!-- EN: Locked -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -333,6 +442,10 @@
   <!-- EN: Cargo -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_UI_Cargo>Cargaison</CT_Shuttle_UI_Cargo>
+
+  <!-- EN: Unload -->
+  <!-- Auto (mémoire de traduction, autre mod : helldan.inventorymanagement) : à relire -->
+  <CT_Shuttle_UI_Unload>Décharger</CT_Shuttle_UI_Unload>
 
   <!-- EN: active -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
@@ -366,6 +479,10 @@
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <CT_Shuttle_Cargo_Queued>En attente</CT_Shuttle_Cargo_Queued>
 
+  <!-- EN: Blocked -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <CT_Shuttle_Cargo_Blocked>Bloqué</CT_Shuttle_Cargo_Blocked>
+
   <!-- EN: Unknown -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Cargo_Unknown>Inconnue</CT_Shuttle_Cargo_Unknown>
@@ -378,9 +495,23 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Cargo_Animals>animaux</CT_Shuttle_Cargo_Animals>
 
+  <!-- EN: Mechs -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_Cargo_Mechs>Mechs</CT_Shuttle_Cargo_Mechs>
+
   <!-- EN: Items -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
   <CT_Shuttle_Cargo_Items>Objets</CT_Shuttle_Cargo_Items>
+
+  <!-- EN: Blocked -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <CT_Shuttle_ModuleRemoval_Status_Blocked>Bloqué</CT_Shuttle_ModuleRemoval_Status_Blocked>
+
+  <!-- EN: Work -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.busywork) : à relire -->
+  <CT_Shuttle_ModuleRemoval_AssignWorkerShort>Travail</CT_Shuttle_ModuleRemoval_AssignWorkerShort>
 
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -392,6 +523,11 @@
   <!-- Auto (mémoire de traduction, autre mod : xmb.ancientthreat.mo) : à relire -->
   <CT_Shuttle_Command_ExternalRuntimeOwnerUnknown>inconnu</CT_Shuttle_Command_ExternalRuntimeOwnerUnknown>
 
+  <!-- EN: x{0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.witheuterpe) : à relire -->
+  <CT_Shuttle_Cargo_StackCountFormat>x{0}</CT_Shuttle_Cargo_StackCountFormat>
+
   <!-- EN: Add -->
   <!-- Auto (mémoire de traduction, autre mod : scorpio.resourcedictionary) : à relire -->
   <CT_Shuttle_Cargo_AddCount>Ajouter</CT_Shuttle_Cargo_AddCount>
@@ -399,6 +535,10 @@
   <!-- EN: Remove -->
   <!-- Auto (mémoire de traduction, autre mod : koth.inclusiveskintones) : à relire -->
   <CT_Shuttle_Cargo_RemoveCount>Retirer</CT_Shuttle_Cargo_RemoveCount>
+
+  <!-- EN: Unload -->
+  <!-- Auto (mémoire de traduction, autre mod : helldan.inventorymanagement) : à relire -->
+  <CT_Shuttle_Cargo_UnloadPartial>Décharger</CT_Shuttle_Cargo_UnloadPartial>
 
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
@@ -411,6 +551,10 @@
   <!-- EN: C -->
   <!-- Auto (mémoire de traduction, autre mod : kopp.chooseyourmedicine) : à relire -->
   <CT_Shuttle_Cargo_Action_ColdShort>C</CT_Shuttle_Cargo_Action_ColdShort>
+
+  <!-- EN: N -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <CT_Shuttle_Cargo_Action_NormalShort>N</CT_Shuttle_Cargo_Action_NormalShort>
 
   <!-- EN: Details -->
   <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
@@ -460,6 +604,12 @@
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
   <CT_Shuttle_Cargo_Category_Corpses>Cadavres</CT_Shuttle_Cargo_Category_Corpses>
 
+  <!-- EN: Missing -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_Crew_Status_Missing>Disparu</CT_Shuttle_Crew_Status_Missing>
+
   <!-- EN: Mechanoids -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Crew_Mechanoids>mécanoïdes</CT_Shuttle_Crew_Mechanoids>
@@ -475,6 +625,10 @@
   <!-- EN: Animal -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
   <CT_Shuttle_Crew_Animal>Animal</CT_Shuttle_Crew_Animal>
+
+  <!-- EN: Not installed -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CT_Shuttle_Crew_NotInstalled>Non installé</CT_Shuttle_Crew_NotInstalled>
 
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
@@ -495,6 +649,10 @@
   <!-- EN: Needs -->
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <CT_ShuttleCrew_NeedsSection>Besoins</CT_ShuttleCrew_NeedsSection>
+
+  <!-- EN: Known -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_ShuttleCrew_Known>Connu</CT_ShuttleCrew_Known>
 
   <!-- EN: Yes -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
@@ -527,6 +685,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_HabitatPanel_FoodNeed>nourriture</CT_Shuttle_HabitatPanel_FoodNeed>
 
+  <!-- EN: Mood -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <CT_Shuttle_HabitatPanel_MoodNeed>Humeur</CT_Shuttle_HabitatPanel_MoodNeed>
+
   <!-- EN: Save -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_HabitatJoyConfig_Save>Enregistrer</CT_Shuttle_HabitatJoyConfig_Save>
@@ -551,6 +713,10 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <CT_Shuttle_HabitatJoyConfig_Reset>Réinitialiser</CT_Shuttle_HabitatJoyConfig_Reset>
 
+  <!-- EN: No changes to save. -->
+  <!-- Auto (mémoire de traduction, autre mod : jomar.pawncompatibilityeditor) : à relire -->
+  <CT_Shuttle_HabitatJoyConfig_NoChangesToSave>Aucun changement à enregistrer.</CT_Shuttle_HabitatJoyConfig_NoChangesToSave>
+
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_HabitatJoyConfig_Module>Module</CT_Shuttle_HabitatJoyConfig_Module>
@@ -559,9 +725,18 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_MedicalBay_TendPatientWithMedicine>médecine</CT_Shuttle_MedicalBay_TendPatientWithMedicine>
 
+  <!-- EN: Health: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <CT_Shuttle_MedicalBay_HealthSummary>Santé : {0}</CT_Shuttle_MedicalBay_HealthSummary>
+
   <!-- EN: Select -->
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <CT_Shuttle_MedicalSurgery_Select>Sélectionner</CT_Shuttle_MedicalSurgery_Select>
+
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_MedicalSurgery_Unavailable>Indisponible</CT_Shuttle_MedicalSurgery_Unavailable>
 
   <!-- EN: {0} x{1} -->
   <!-- Conserver tels quels : {0} {1} -->
@@ -624,6 +799,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_PrisonCell_Mode_Feed>alimentation</CT_Shuttle_PrisonCell_Mode_Feed>
 
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_PrisonCell_ActionUnavailable>Indisponible</CT_Shuttle_PrisonCell_ActionUnavailable>
+
   <!-- EN: Capacity -->
   <!-- Auto (mémoire de traduction, autre mod : petre27.biotechbalancedcapacitorgenes) : à relire -->
   <CT_Shuttle_PrisonCell_Capacity>capacité</CT_Shuttle_PrisonCell_Capacity>
@@ -648,6 +827,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_PrisonCell_Health>Santé</CT_Shuttle_PrisonCell_Health>
 
+  <!-- EN: Available -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <CT_Shuttle_PrisonCell_CanCarry>Disponible</CT_Shuttle_PrisonCell_CanCarry>
+
   <!-- EN: Prisoner -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
   <CT_Shuttle_PrisonCell_SelectedCandidate>Prisonnier</CT_Shuttle_PrisonCell_SelectedCandidate>
@@ -664,6 +847,18 @@
   <!-- EN: Remaining -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
   <CT_Shuttle_AutoWorkTable_RemainingCount>Reste</CT_Shuttle_AutoWorkTable_RemainingCount>
+
+  <!-- EN: Completed -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_AutoWorkTable_CompletedCount>Accomplie</CT_Shuttle_AutoWorkTable_CompletedCount>
+
+  <!-- EN: Completed -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_AutoWorkTable_Completed>Accomplie</CT_Shuttle_AutoWorkTable_Completed>
+
+  <!-- EN: Paused -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.semirandompfork.continued) : à relire -->
+  <CT_Shuttle_AutoWorkTable_Paused>Suspendu</CT_Shuttle_AutoWorkTable_Paused>
 
   <!-- EN: Pause -->
   <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
@@ -689,11 +884,23 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
   <CT_Shuttle_Processing_SearchClear>Effacer</CT_Shuttle_Processing_SearchClear>
 
+  <!-- EN: Type -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : oels.nanamewalls) : à relire -->
+  <CT_Shuttle_Processing_Label_Type>Type</CT_Shuttle_Processing_Label_Type>
+
   <!-- EN: Product -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
   <CT_Shuttle_Processing_Label_Product>Produit</CT_Shuttle_Processing_Label_Product>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.busywork) : à relire -->
+  <CT_Shuttle_Processing_Label_Work>Travail</CT_Shuttle_Processing_Label_Work>
 
   <!-- EN: Current -->
   <!-- Contexte: Texte de bouton - TRÈS court -->
@@ -711,15 +918,43 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Processing_None>Aucune</CT_Shuttle_Processing_None>
 
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_Processing_Unavailable>Indisponible</CT_Shuttle_Processing_Unavailable>
+
+  <!-- EN: State -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_Processing_Label_State>État</CT_Shuttle_Processing_Label_State>
+
+  <!-- EN: Power draw -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : bart.wbe) : à relire -->
+  <CT_Shuttle_Processing_Label_PowerDraw>Consommation d'énergie</CT_Shuttle_Processing_Label_PowerDraw>
+
   <!-- EN: Recipe -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.discoveries) : à relire -->
   <CT_Shuttle_Processing_Metric_Recipe>Recette</CT_Shuttle_Processing_Metric_Recipe>
+
+  <!-- EN: Blocked -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <CT_Shuttle_Processing_Status_Blocked>Bloqué</CT_Shuttle_Processing_Status_Blocked>
 
   <!-- EN: Queued -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <CT_Shuttle_Processing_Status_Queued>En attente</CT_Shuttle_Processing_Status_Queued>
+
+  <!-- EN: Missing -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_Processing_Status_NotInstalled>Disparu</CT_Shuttle_Processing_Status_NotInstalled>
 
   <!-- EN: Ready -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -745,6 +980,16 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Processing_Status_Normal>Normal</CT_Shuttle_Processing_Status_Normal>
 
+  <!-- EN: Error -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : amch.savefilecompression) : à relire -->
+  <CT_Shuttle_Processing_Status_Error>Erreur</CT_Shuttle_Processing_Status_Error>
+
+  <!-- EN: Missing -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_Processing_Ingredient_Missing>Disparu</CT_Shuttle_Processing_Ingredient_Missing>
+
   <!-- EN: Ready -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_Processing_Ingredient_Ready>Prêts</CT_Shuttle_Processing_Ingredient_Ready>
@@ -757,13 +1002,29 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <CT_Shuttle_Processing_Unit_WorkLower>travailler</CT_Shuttle_Processing_Unit_WorkLower>
 
+  <!-- EN: Type -->
+  <!-- Auto (mémoire de traduction, autre mod : oels.nanamewalls) : à relire -->
+  <CT_Shuttle_Cargo_Config_Type>Type</CT_Shuttle_Cargo_Config_Type>
+
   <!-- EN: Cooling -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Cargo_Config_Cooling>refroidissement</CT_Shuttle_Cargo_Config_Cooling>
 
+  <!-- EN: Active -->
+  <!-- Auto (mémoire de traduction, autre mod : vpe.neurophage.sentinel) : à relire -->
+  <CT_Shuttle_Cargo_Config_CoolingActive>Actif</CT_Shuttle_Cargo_Config_CoolingActive>
+
+  <!-- EN: Inactive -->
+  <!-- Auto (mémoire de traduction, autre mod : vpe.neurophage.sentinel) : à relire -->
+  <CT_Shuttle_Cargo_Config_CoolingInactive>Inactif</CT_Shuttle_Cargo_Config_CoolingInactive>
+
   <!-- EN: Reset -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
   <CT_Shuttle_Cargo_Config_Reset>Réinitialiser</CT_Shuttle_Cargo_Config_Reset>
+
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_UI_Unavailable>Indisponible</CT_Shuttle_UI_Unavailable>
 
   <!-- EN: Clear -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.worldbuilder) : à relire -->
@@ -815,17 +1076,45 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
   <CT_Shuttle_LoadCargo_Remaining>Reste</CT_Shuttle_LoadCargo_Remaining>
 
+  <!-- EN: State -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_LoadCargo_State>État</CT_Shuttle_LoadCargo_State>
+
+  <!-- EN: Unavailable -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_LoadCargo_Unavailable>Indisponible</CT_Shuttle_LoadCargo_Unavailable>
+
   <!-- EN: Ready -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
   <CT_Shuttle_LoadCargo_Ready>Prêts</CT_Shuttle_LoadCargo_Ready>
+
+  <!-- EN: Max -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <CT_Shuttle_LoadCargo_Fit>Max</CT_Shuttle_LoadCargo_Fit>
 
   <!-- EN: Item -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
   <CT_Shuttle_LoadCargo_TableItem>Objet</CT_Shuttle_LoadCargo_TableItem>
 
+  <!-- EN: Available -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <CT_Shuttle_LoadCargo_TableAvailable>Disponible</CT_Shuttle_LoadCargo_TableAvailable>
+
+  <!-- EN: Type -->
+  <!-- Auto (mémoire de traduction, autre mod : oels.nanamewalls) : à relire -->
+  <CT_Shuttle_LoadCargo_TableType>Type</CT_Shuttle_LoadCargo_TableType>
+
   <!-- EN: Cargo -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_QueuedLoad_Cargo>Cargaison</CT_Shuttle_QueuedLoad_Cargo>
+
+  <!-- EN: State -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_QueuedLoad_State>État</CT_Shuttle_QueuedLoad_State>
 
   <!-- EN: Waiting -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
@@ -837,9 +1126,19 @@
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <CT_Shuttle_SurfaceShield_Status_Disabled>Désactivé</CT_Shuttle_SurfaceShield_Status_Disabled>
 
+  <!-- EN: Full -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : avilmask.selfdyeing) : à relire -->
+  <CT_Shuttle_SurfaceShield_Status_Full>Complet</CT_Shuttle_SurfaceShield_Status_Full>
+
   <!-- EN: Normal -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_SurfaceShield_RechargeSpeedNormal>Normal</CT_Shuttle_SurfaceShield_RechargeSpeedNormal>
+
+  <!-- EN: Fast -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <CT_Shuttle_SurfaceShield_RechargeSpeedFast>Rapide</CT_Shuttle_SurfaceShield_RechargeSpeedFast>
 
   <!-- EN: Overdrive -->
   <!-- Auto (mémoire de traduction, autre mod : redmattis.geneextractor) : à relire -->
@@ -883,6 +1182,12 @@
   <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
   <CT_Shuttle_FireControl_PriorityButton>Priorité</CT_Shuttle_FireControl_PriorityButton>
 
+  <!-- EN: Priority: {0} -->
+  <!-- Contexte: Entrée de menu contextuel -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <CT_Shuttle_FireControl_TargetPriorityMenuItem>Prioritaire : {0}</CT_Shuttle_FireControl_TargetPriorityMenuItem>
+
   <!-- EN: Armor -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -905,6 +1210,12 @@
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <!-- Auto (mémoire de traduction, autre mod : neronix17.toolbox) : à relire -->
   <CT_Shuttle_Hull_StatusLabel>État : {0}</CT_Shuttle_Hull_StatusLabel>
+
+  <!-- EN: Missing -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_Hull_Status_Missing>Disparu</CT_Shuttle_Hull_Status_Missing>
 
   <!-- EN: Normal -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -954,6 +1265,11 @@
   <!-- Auto (mémoire de traduction, autre mod : saltgin.growthmomentreroll) : à relire -->
   <CT_Shuttle_Settings_ResetDefaults>Valeurs par défaut</CT_Shuttle_Settings_ResetDefaults>
 
+  <!-- EN: Minimal -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <CT_Shuttle_Settings_Preset_Minimal>Minimal</CT_Shuttle_Settings_Preset_Minimal>
+
   <!-- EN: Performance -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
@@ -963,6 +1279,11 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <CT_Shuttle_Settings_Preset_Standard>Standard</CT_Shuttle_Settings_Preset_Standard>
+
+  <!-- EN: Balanced -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : squishyjellyfish.presetworkschedules) : à relire -->
+  <CT_Shuttle_Settings_Refresh_Balanced>Équilibré</CT_Shuttle_Settings_Refresh_Balanced>
 
   <!-- EN: Advanced -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -1055,6 +1376,10 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Paint_ColorBlue>Bleu</CT_Shuttle_Paint_ColorBlue>
 
+  <!-- EN: Gold -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.betterbeggars) : à relire -->
+  <CT_Shuttle_Paint_ColorGold>or</CT_Shuttle_Paint_ColorGold>
+
   <!-- EN: Cyan -->
   <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
   <CT_Shuttle_Paint_ColorCyan>Cyan</CT_Shuttle_Paint_ColorCyan>
@@ -1102,6 +1427,10 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Common_None>Aucune</CT_Shuttle_Common_None>
 
+  <!-- EN: Missing -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_Common_Missing>Disparu</CT_Shuttle_Common_Missing>
+
   <!-- EN: Normal -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Common_Normal>Normal</CT_Shuttle_Common_Normal>
@@ -1109,6 +1438,10 @@
   <!-- EN: Disabled -->
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <CT_Shuttle_Common_Disabled>Désactivé</CT_Shuttle_Common_Disabled>
+
+  <!-- EN: Dormant -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <CT_Shuttle_Common_Dormant>Dormant</CT_Shuttle_Common_Dormant>
 
   <!-- EN: Details -->
   <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
@@ -1118,6 +1451,10 @@
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
   <CT_Shuttle_ExternalModule_EnableModule>Activer</CT_Shuttle_ExternalModule_EnableModule>
 
+  <!-- EN: Modules -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Modules>Modules</CT_Shuttle_ExternalRuntime_Modules>
+
   <!-- EN: Enabled -->
   <!-- Auto (mémoire de traduction, autre mod : zal.titlesforme) : à relire -->
   <CT_Shuttle_ExternalRuntime_Enabled>Activé</CT_Shuttle_ExternalRuntime_Enabled>
@@ -1125,6 +1462,14 @@
   <!-- EN: Disabled -->
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <CT_Shuttle_ExternalRuntime_Disabled>Désactivé</CT_Shuttle_ExternalRuntime_Disabled>
+
+  <!-- EN: Missing -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Missing>Disparu</CT_Shuttle_ExternalRuntime_Missing>
+
+  <!-- EN: Available -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Available>Disponible</CT_Shuttle_ExternalRuntime_Available>
 
   <!-- EN: Other -->
   <!-- Auto (mémoire de traduction, autre mod : bodlosh.weaponstats) : à relire -->
@@ -1138,13 +1483,33 @@
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <CT_Shuttle_ExternalRuntime_Stop>Arrêter</CT_Shuttle_ExternalRuntime_Stop>
 
+  <!-- EN: View -->
+  <!-- Auto (mémoire de traduction, autre mod : linnun.bettersliders) : à relire -->
+  <CT_Shuttle_ExternalRuntime_View>Voir</CT_Shuttle_ExternalRuntime_View>
+
   <!-- EN: Module -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_ExternalRuntime_Module>Module</CT_Shuttle_ExternalRuntime_Module>
 
+  <!-- EN: Type -->
+  <!-- Auto (mémoire de traduction, autre mod : oels.nanamewalls) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Type>Type</CT_Shuttle_ExternalRuntime_Type>
+
   <!-- EN: Segment -->
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
   <CT_Shuttle_ExternalRuntime_Segment>segment</CT_Shuttle_ExternalRuntime_Segment>
+
+  <!-- EN: State -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_ExternalRuntime_State>État</CT_Shuttle_ExternalRuntime_State>
+
+  <!-- EN: Missing -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.dignifieddeparture) : à relire -->
+  <CT_Shuttle_ExternalRuntime_State_Missing>Disparu</CT_Shuttle_ExternalRuntime_State_Missing>
 
   <!-- EN: Enable -->
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
@@ -1157,6 +1522,19 @@
   <!-- EN: Panel -->
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <CT_Shuttle_ExternalRuntime_PanelShort>Panneau</CT_Shuttle_ExternalRuntime_PanelShort>
+
+  <!-- EN: +{0} more -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.modernnotifications) : à relire -->
+  <CT_Shuttle_ExternalRuntime_MoreCommands>+{0} de plus</CT_Shuttle_ExternalRuntime_MoreCommands>
+
+  <!-- EN: Invalid state -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : co.uk.epicguru.rimforge) : à relire -->
+  <CT_Shuttle_ExternalRuntime_Status_InvalidState>État non valide</CT_Shuttle_ExternalRuntime_Status_InvalidState>
 
   <!-- EN: Disabled -->
   <!-- Contexte: Statistique affichée avec une valeur - court -->
@@ -1190,6 +1568,14 @@
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <CT_Shuttle_InfoPanel_Expand>Déplier</CT_Shuttle_InfoPanel_Expand>
 
+  <!-- EN: Error -->
+  <!-- Auto (mémoire de traduction, autre mod : amch.savefilecompression) : à relire -->
+  <CT_Shuttle_InfoPanel_Severity_Error>Erreur</CT_Shuttle_InfoPanel_Severity_Error>
+
+  <!-- EN: Warning -->
+  <!-- Auto (mémoire de traduction, autre mod : amch.savefilecompression) : à relire -->
+  <CT_Shuttle_InfoPanel_Severity_Warning>Avertissement</CT_Shuttle_InfoPanel_Severity_Warning>
+
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_InfoPanel_Severity_Info>Infos</CT_Shuttle_InfoPanel_Severity_Info>
@@ -1197,6 +1583,10 @@
   <!-- EN: OK -->
   <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
   <CT_Shuttle_InfoPanel_Severity_OK>OK</CT_Shuttle_InfoPanel_Severity_OK>
+
+  <!-- EN: Dev -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Dev>Dév.</CT_Shuttle_InfoPanel_Category_Dev>
 
   <!-- EN: Segment -->
   <!-- Auto (mémoire de traduction, autre mod : mse2.core) : à relire -->
@@ -1226,6 +1616,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_InfoPanel_Category_Food>nourriture</CT_Shuttle_InfoPanel_Category_Food>
 
+  <!-- EN: Defense -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <CT_Shuttle_InfoPanel_Category_Defense>Défense</CT_Shuttle_InfoPanel_Category_Defense>
+
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_InfoPanel_Category_Launch>Décoller</CT_Shuttle_InfoPanel_Category_Launch>
@@ -1250,13 +1644,29 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Issue_Category_Power>énergie</CT_Shuttle_Issue_Category_Power>
 
+  <!-- EN: Defense -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <CT_Shuttle_Issue_Category_Defense>Défense</CT_Shuttle_Issue_Category_Defense>
+
   <!-- EN: Medical -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <CT_Shuttle_Issue_Category_Medical>médical</CT_Shuttle_Issue_Category_Medical>
 
+  <!-- EN: Error -->
+  <!-- Auto (mémoire de traduction, autre mod : amch.savefilecompression) : à relire -->
+  <CT_Shuttle_InfoPanel_Summary_Error>Erreur</CT_Shuttle_InfoPanel_Summary_Error>
+
+  <!-- EN: Warning -->
+  <!-- Auto (mémoire de traduction, autre mod : amch.savefilecompression) : à relire -->
+  <CT_Shuttle_InfoPanel_Summary_Warning>Avertissement</CT_Shuttle_InfoPanel_Summary_Warning>
+
   <!-- EN: Info -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
   <CT_Shuttle_InfoPanel_Summary_Info>Infos</CT_Shuttle_InfoPanel_Summary_Info>
+
+  <!-- EN: Dev -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <CT_Shuttle_InfoPanel_Summary_Dev>Dév.</CT_Shuttle_InfoPanel_Summary_Dev>
 
   <!-- EN: Launch -->
   <!-- Auto (mémoire de traduction, autre mod : riko.controlspine) : à relire -->
@@ -1284,9 +1694,21 @@
   <!-- Auto (mémoire de traduction, autre mod : petre27.biotechbalancedcapacitorgenes) : à relire -->
   <CT_Shuttle_Issue_Evidence_Capacity>capacité</CT_Shuttle_Issue_Evidence_Capacity>
 
+  <!-- EN: Type -->
+  <!-- Auto (mémoire de traduction, autre mod : oels.nanamewalls) : à relire -->
+  <CT_Shuttle_Issue_Evidence_Type>Type</CT_Shuttle_Issue_Evidence_Type>
+
   <!-- EN: Required -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.niceplantsmenu) : à relire -->
   <CT_Shuttle_Issue_Evidence_Requirement>Requis</CT_Shuttle_Issue_Evidence_Requirement>
+
+  <!-- EN: Module slot -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CT_Shuttle_Issue_Evidence_ModuleSlot>Emplacement de module</CT_Shuttle_Issue_Evidence_ModuleSlot>
+
+  <!-- EN: Materials -->
+  <!-- Auto (mémoire de traduction, autre mod : kopp.caravanitemselectionenhanced) : à relire -->
+  <CT_Shuttle_Issue_Evidence_Materials>Matériaux</CT_Shuttle_Issue_Evidence_Materials>
 
   <!-- EN: Items -->
   <!-- Auto (mémoire de traduction, autre mod : andromeda.nicebilltab) : à relire -->
@@ -1316,6 +1738,10 @@
   <!-- Auto (mémoire de traduction, autre mod : mehni.numbers) : à relire -->
   <CT_Shuttle_ModuleSlot_MedicalShort>médical</CT_Shuttle_ModuleSlot_MedicalShort>
 
+  <!-- EN: mech -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <CT_Shuttle_ModuleSlot_MechShort>mech</CT_Shuttle_ModuleSlot_MechShort>
+
   <!-- EN: weapon -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesseducation) : à relire -->
   <CT_Shuttle_ModuleSlot_WeaponShort>arme</CT_Shuttle_ModuleSlot_WeaponShort>
@@ -1334,6 +1760,10 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
   <CT_Shuttle_ShuttleDefenseSettings_RangeValueFormat>{0} cases</CT_Shuttle_ShuttleDefenseSettings_RangeValueFormat>
+
+  <!-- EN: Unload -->
+  <!-- Auto (mémoire de traduction, autre mod : helldan.inventorymanagement) : à relire -->
+  <CT_Shuttle_Unload_Selected>Décharger</CT_Shuttle_Unload_Selected>
 
   <!-- EN: Select category -->
   <!-- Auto (mémoire de traduction, autre mod : petetimessix.researchreinvented) : à relire -->
@@ -1356,8 +1786,16 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <CT_Shuttle_Performance_Module>Module</CT_Shuttle_Performance_Module>
 
+  <!-- EN: Power demand -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CT_Shuttle_Performance_Phase_PowerDemand>Consommation électrique</CT_Shuttle_Performance_Phase_PowerDemand>
+
   <!-- EN: Construction -->
   <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
   <CT_Shuttle_Performance_Phase_Construction>Construction</CT_Shuttle_Performance_Phase_Construction>
+
+  <!-- EN: Power output -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CT_Shuttle_Performance_Phase_PowerOutput>Production électrique</CT_Shuttle_Performance_Phase_PowerOutput>
 
 </LanguageData>

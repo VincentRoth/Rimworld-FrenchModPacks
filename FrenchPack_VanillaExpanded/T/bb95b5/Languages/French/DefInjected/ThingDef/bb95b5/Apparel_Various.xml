@@ -100,6 +100,12 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VFEP_WarcasketShoulders_Controller.comps.CompApparelReloadable.cooldownGerund>en recharge</VFEP_WarcasketShoulders_Controller.comps.CompApparelReloadable.cooldownGerund>
 
+  <!-- EN: projectile -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <VFEP_SpidermineProjectile.label>projectile</VFEP_SpidermineProjectile.label>
+
   <!-- EN: sarcophagus warcasket -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->

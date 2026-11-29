@@ -1,9 +1,64 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: pilot -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.properties.roles.0.label>pilote</AV_DelaCierva.properties.roles.0.label>
+
   <!-- EN: passenger -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <AV_DelaCierva.properties.roles.1.label>passager</AV_DelaCierva.properties.roles.1.label>
+
+  <!-- EN: Engine -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.0.label>moteur</AV_DelaCierva.components.0.label>
+
+  <!-- EN: Left Landing Wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.1.label>train d'atterrissage gauche</AV_DelaCierva.components.1.label>
+
+  <!-- EN: Right Landing Wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.2.label>train d'atterrissage droit</AV_DelaCierva.components.2.label>
+
+  <!-- EN: Left Horizontal Stabilizer -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.3.label>stabilisateur horizontal gauche</AV_DelaCierva.components.3.label>
+
+  <!-- EN: Right Horizontal Stabilizer -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.4.label>stabilisateur horizontal droit</AV_DelaCierva.components.4.label>
+
+  <!-- EN: Rudder -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.6.label>gouvernail de direction</AV_DelaCierva.components.6.label>
+
+  <!-- EN: Fuselage -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.7.label>fuselage</AV_DelaCierva.components.7.label>
+
+  <!-- EN: Chemtank -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.8.label>réservoir de chemfuel</AV_DelaCierva.components.8.label>
+
+  <!-- EN: Rotor mast -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.9.label>mât du rotor</AV_DelaCierva.components.9.label>
+
+  <!-- EN: Dashboard -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.10.label>tableau de bord</AV_DelaCierva.components.10.label>
 
 </LanguageData>

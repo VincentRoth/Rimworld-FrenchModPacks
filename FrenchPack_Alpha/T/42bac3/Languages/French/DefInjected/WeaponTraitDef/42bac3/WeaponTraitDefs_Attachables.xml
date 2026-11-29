@@ -5,10 +5,18 @@
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <AArmoury_FlareLauncher.modExtensions.0.abilityWithCharges.chargeNoun>fusée</AArmoury_FlareLauncher.modExtensions.0.abilityWithCharges.chargeNoun>
 
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_FlareLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_FlareLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
   <!-- EN: grenade -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.warcasket) : à relire -->
   <AArmoury_HolyLauncher.modExtensions.0.abilityWithCharges.chargeNoun>grenade</AArmoury_HolyLauncher.modExtensions.0.abilityWithCharges.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_HolyLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_HolyLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
 
   <!-- EN: deadlife -->
   <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.core) : à relire -->
@@ -18,9 +26,49 @@
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <AArmoury_DeadlifeLauncher.modExtensions.0.abilityWithCharges.chargeNoun>obus de résurrection</AArmoury_DeadlifeLauncher.modExtensions.0.abilityWithCharges.chargeNoun>
 
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_DeadlifeLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_DeadlifeLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_FleshMelter.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_FleshMelter.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_ToxLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_ToxLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_HellsphereLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_HellsphereLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
   <!-- EN: rot -->
   <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
   <AArmoury_RotstinkLauncher.traitAdjectives.0>pourri</AArmoury_RotstinkLauncher.traitAdjectives.0>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_RotstinkLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_RotstinkLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_MagmaLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_MagmaLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_ArchoteggLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_ArchoteggLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_AcidLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_AcidLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_ShrapnelLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_ShrapnelLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_SwarmLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_SwarmLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
 
   <!-- EN: firefoam launcher -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
@@ -28,9 +76,45 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <AArmoury_FirefoamLauncher.label>lanceur de mousse ignifuge</AArmoury_FirefoamLauncher.label>
 
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_FirefoamLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_FirefoamLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_MineDeployer.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_MineDeployer.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_Caltrops.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_Caltrops.modExtensions.0.abilityWithCharges.cooldownGerund>
+
   <!-- EN: barricade -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessfurniture) : à relire -->
   <AArmoury_BarricadeDeployer.modExtensions.0.abilityWithCharges.chargeNoun>barricade</AArmoury_BarricadeDeployer.modExtensions.0.abilityWithCharges.chargeNoun>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_BarricadeDeployer.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_BarricadeDeployer.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_PesticideCanisters.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_PesticideCanisters.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_DehydratorGrenades.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_DehydratorGrenades.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_ShieldLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_ShieldLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_AntiToxLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_AntiToxLauncher.modExtensions.0.abilityWithCharges.cooldownGerund>
+
+  <!-- EN: on cooldown -->
+  <!-- Contexte: Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <AArmoury_GrappleGun.modExtensions.0.abilityWithCharges.cooldownGerund>en recharge</AArmoury_GrappleGun.modExtensions.0.abilityWithCharges.cooldownGerund>
 
 </LanguageData>

@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: make plasteel -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : chrisb.recipesoftherim) : à relire -->
+  <Make_PlasteelGF.label>fabriquer du plastacier</Make_PlasteelGF.label>
+
+  <!-- EN: make component x5 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : chrisb.recipesoftherim) : à relire -->
+  <Make_ComponentIndustrialGF.label>fabriquer des composants x5</Make_ComponentIndustrialGF.label>
+
   <!-- EN: Make a component. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
   <!-- Auto (officiel) : à relire -->
@@ -10,6 +22,12 @@
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <Make_ComponentIndustrialGF.jobString>fabrique un composant.</Make_ComponentIndustrialGF.jobString>
 
+  <!-- EN: make advanced component x5 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : chrisb.recipesoftherim) : à relire -->
+  <Make_ComponentSpacerGF.label>fabriquer des composants avancés x5</Make_ComponentSpacerGF.label>
+
   <!-- EN: Make an advanced component. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
   <Make_ComponentSpacerGF.description>Fabriquer un composant avancé.</Make_ComponentSpacerGF.description>
@@ -17,5 +35,16 @@
   <!-- EN: Making advanced component. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <Make_ComponentSpacerGF.jobString>Fabrique un composant avancé.</Make_ComponentSpacerGF.jobString>
+
+  <!-- EN: make gravcore -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : chrisb.recipesoftherim) : à relire -->
+  <Make_GravcoreGF.label>fabriquer un cœur à graviton</Make_GravcoreGF.label>
+
+  <!-- EN: Making Gravcore. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- Auto (mémoire de traduction, autre mod : chrisb.recipesoftherim) : à relire -->
+  <Make_GravcoreGF.jobString>Fabrique un cœur à graviton.</Make_GravcoreGF.jobString>
 
 </LanguageData>

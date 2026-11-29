@@ -1,6 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: North -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <VFEFactory_DirectionNorth>Nord</VFEFactory_DirectionNorth>
+
+  <!-- EN: East -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <VFEFactory_DirectionEast>Est</VFEFactory_DirectionEast>
+
+  <!-- EN: South -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <VFEFactory_DirectionSouth>Sud</VFEFactory_DirectionSouth>
+
+  <!-- EN: West -->
+  <!-- Auto (mémoire de traduction, autre mod : cain.mapexpander) : à relire -->
+  <VFEFactory_DirectionWest>Ouest</VFEFactory_DirectionWest>
+
   <!-- EN: Filter -->
   <!-- Auto (mémoire de traduction, autre mod : lemore.loadoutcabinet) : à relire -->
   <VFEFactory_TabSplitterFilter>Filtre</VFEFactory_TabSplitterFilter>
@@ -10,6 +26,10 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.taktikmagier) : à relire -->
   <VFEFactory_CommandBreakLink>Rompre le lien</VFEFactory_CommandBreakLink>
+
+  <!-- EN: Start -->
+  <!-- Auto (mémoire de traduction, autre mod : woolyung.dotheritualsyourselves) : à relire -->
+  <VFEFactory_StartAutofarmer>Lancer</VFEFactory_StartAutofarmer>
 
   <!-- EN: Cancel -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->

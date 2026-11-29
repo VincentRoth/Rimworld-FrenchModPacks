@@ -49,4 +49,10 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <QBU71_QS.tools.barrel.label>canon</QBU71_QS.tools.barrel.label>
 
+  <!-- EN: sniper bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : honeybadger.wallmountedturretsversiontwo) : à relire -->
+  <Bullet_QS_ATB.label>balle de précision</Bullet_QS_ATB.label>
+
 </LanguageData>

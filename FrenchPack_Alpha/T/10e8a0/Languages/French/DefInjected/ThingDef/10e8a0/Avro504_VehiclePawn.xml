@@ -11,4 +11,59 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <AV_Avro50Plane.properties.roles.1.label>tireur</AV_Avro50Plane.properties.roles.1.label>
 
+  <!-- EN: Engine -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_Avro50Plane.components.0.label>moteur</AV_Avro50Plane.components.0.label>
+
+  <!-- EN: Left Landing Wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_Avro50Plane.components.1.label>train d'atterrissage gauche</AV_Avro50Plane.components.1.label>
+
+  <!-- EN: Right Landing Wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_Avro50Plane.components.2.label>train d'atterrissage droit</AV_Avro50Plane.components.2.label>
+
+  <!-- EN: Left Horizontal Stabilizer -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_Avro50Plane.components.3.label>stabilisateur horizontal gauche</AV_Avro50Plane.components.3.label>
+
+  <!-- EN: Right Horizontal Stabilizer -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_Avro50Plane.components.4.label>stabilisateur horizontal droit</AV_Avro50Plane.components.4.label>
+
+  <!-- EN: Rudder -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_Avro50Plane.components.6.label>gouvernail de direction</AV_Avro50Plane.components.6.label>
+
+  <!-- EN: Fuselage -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_Avro50Plane.components.7.label>fuselage</AV_Avro50Plane.components.7.label>
+
+  <!-- EN: Chemtank -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_Avro50Plane.components.8.label>réservoir de chemfuel</AV_Avro50Plane.components.8.label>
+
+  <!-- EN: Left Wing -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_Avro50Plane.components.9.label>aile gauche</AV_Avro50Plane.components.9.label>
+
+  <!-- EN: Right Wing -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_Avro50Plane.components.10.label>aile droite</AV_Avro50Plane.components.10.label>
+
+  <!-- EN: Dashboard -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_Avro50Plane.components.11.label>tableau de bord</AV_Avro50Plane.components.11.label>
+
 </LanguageData>

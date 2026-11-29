@@ -9,13 +9,24 @@
   <!-- Auto (mémoire de traduction, autre mod : nightmare.core) : à relire -->
   <TweaksGalore.SliderDisabled>Désactivé</TweaksGalore.SliderDisabled>
 
-  <!-- EN: Days -->
+  <!-- EN:  Days -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
   <!-- Auto (mémoire de traduction, autre mod : yowave.psychicbondtweaks) : à relire -->
   <TweaksGalore.SliderDays> jours</TweaksGalore.SliderDays>
+
+  <!-- EN: Restore defaults -->
+  <!-- Auto (mémoire de traduction, autre mod : mrk.spellbook) : à relire -->
+  <TweaksGalore.RestoreDefaults>Rétablir par défaut</TweaksGalore.RestoreDefaults>
 
   <!-- EN: Min: {0} -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : telefonmast.graphicssettings) : à relire -->
   <TweaksGalore.SliderMinValue>Min : {0}</TweaksGalore.SliderMinValue>
+
+  <!-- EN: Add... -->
+  <!-- Contexte: Texte de bouton - TRÈS court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
+  <TweaksGalore.ButtonAdd>Ajouter...</TweaksGalore.ButtonAdd>
 
 </LanguageData>

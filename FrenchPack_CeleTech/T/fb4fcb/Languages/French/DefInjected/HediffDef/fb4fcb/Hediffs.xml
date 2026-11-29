@@ -19,4 +19,10 @@
   <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
   <weakening.labelNoun>affaibli</weakening.labelNoun>
 
+  <!-- EN: plasma burn -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <PlasmaBurn.label>brûlure de plasma</PlasmaBurn.label>
+
 </LanguageData>

@@ -23,4 +23,11 @@
   <!-- Contexte: Description / infobulle -->
   <RWC_ObstructedDesc>Affiche ou masque les obstructions. Activé, un X rouge s'affiche sur chaque structure dans le rayon de la direction.</RWC_ObstructedDesc>
 
+  <!-- EN: Repair zone -->
+  <RWC_RepairZoneName>Zone de réparation</RWC_RepairZoneName>
+
+  <!-- EN: {0} is moving again, driven by an archotech force. Restore control. -->
+  <!-- Conserver tels quels : {0} -->
+  <RWC_MechResurrected>{0} se remet en mouvement, animé par une force archotech. Reprenez le contrôle.</RWC_MechResurrected>
+
 </LanguageData>

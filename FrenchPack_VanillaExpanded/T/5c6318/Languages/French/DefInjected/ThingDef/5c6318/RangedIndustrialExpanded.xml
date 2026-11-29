@@ -62,6 +62,12 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_CombatHandgun.verbs.Verb_Shoot.label>pistolet de combat</VWE_CombatHandgun.verbs.Verb_Shoot.label>
 
+  <!-- EN: shotgun blast -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : amegakull.scvrole) : à relire -->
+  <VWE_Bullet_SawedOffShotgun.label>décharge de fusil</VWE_Bullet_SawedOffShotgun.label>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -197,6 +203,12 @@
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_SMG.verbs.Verb_Shoot.label>pistolet-mitrailleur</VWE_Gun_SMG.verbs.Verb_Shoot.label>
+
+  <!-- EN: HMG bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunder.core) : à relire -->
+  <VWE_Bullet_HMG.label>balle de mitrailleuse lourde</VWE_Bullet_HMG.label>
 
   <!-- EN: HMG -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

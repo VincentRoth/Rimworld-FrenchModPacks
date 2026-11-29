@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Driver -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.spacervehicleshal) : à relire -->
+  <AV_BenzPatentMotorwagen.properties.roles.0.label>conducteur</AV_BenzPatentMotorwagen.properties.roles.0.label>
+
+  <!-- EN: Engine -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_BenzPatentMotorwagen.components.0.label>moteur</AV_BenzPatentMotorwagen.components.0.label>
+
+  <!-- EN: Front Wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunder.core) : à relire -->
+  <AV_BenzPatentMotorwagen.components.1.label>roue avant</AV_BenzPatentMotorwagen.components.1.label>
+
+  <!-- EN: Gearbox -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_BenzPatentMotorwagen.components.7.label>boîte de transmission</AV_BenzPatentMotorwagen.components.7.label>
+
+  <!-- EN: Left Side Panel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_BenzPatentMotorwagen.components.8.label>panneau latéral gauche</AV_BenzPatentMotorwagen.components.8.label>
+
+  <!-- EN: Right Side Panel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_BenzPatentMotorwagen.components.9.label>panneau latéral droit</AV_BenzPatentMotorwagen.components.9.label>
+
+  <!-- EN: Chemtank -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_BenzPatentMotorwagen.components.10.label>réservoir de chemfuel</AV_BenzPatentMotorwagen.components.10.label>
+
+  <!-- EN: Upholstery -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_BenzPatentMotorwagen.components.12.label>sellerie</AV_BenzPatentMotorwagen.components.12.label>
+
+</LanguageData>

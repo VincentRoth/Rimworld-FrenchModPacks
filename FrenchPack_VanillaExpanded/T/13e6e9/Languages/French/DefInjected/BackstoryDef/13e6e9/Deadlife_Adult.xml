@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_PrototypeSubject1.titleShort>sujet</VQE_PrototypeSubject1.titleShort>
+
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_PrototypeSubject1.titleShortFemale>sujet</VQE_PrototypeSubject1.titleShortFemale>
+
   <!-- EN: enforcer -->
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (mémoire de traduction, autre mod : godsfathermixtape.worksitesexpanded) : à relire -->
@@ -95,5 +105,15 @@
   <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
   <!-- Auto (officiel) : à relire -->
   <VQE_VaultCommissar37.titleShort>commissaire</VQE_VaultCommissar37.titleShort>
+
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_RitualSubject47.titleShort>sujet</VQE_RitualSubject47.titleShort>
+
+  <!-- EN: subject -->
+  <!-- Contexte: BackstoryDef : titre/description d'historique (fiche du colon) | Texte absent du XML : forme absente du XML (repris de titleShort|title) -->
+  <!-- Auto (mémoire de traduction, autre mod : wyd.creepjoinerrevelations) : à relire -->
+  <VQE_RitualSubject47.titleShortFemale>sujet</VQE_RitualSubject47.titleShortFemale>
 
 </LanguageData>

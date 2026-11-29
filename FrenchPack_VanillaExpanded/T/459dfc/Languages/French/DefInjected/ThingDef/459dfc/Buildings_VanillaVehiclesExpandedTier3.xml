@@ -1,10 +1,154 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Badger -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Badger.label>Badger</VFEPD_Badger.label>
+
+  <!-- EN: Big Rig -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_BigRig.label>Big Rig</VFEPD_BigRig.label>
+
+  <!-- EN: Burya -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Burya.label>Burya</VFEPD_Burya.label>
+
   <!-- EN: Goliath -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessrobotics) : à relire -->
   <VFEPD_Goliath.label>goliath</VFEPD_Goliath.label>
+
+  <!-- EN: Hermano -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Hermano.label>Hermano</VFEPD_Hermano.label>
+
+  <!-- EN: Lightning -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Lightning.label>Lightning</VFEPD_Lightning.label>
+
+  <!-- EN: Louie -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Louie.label>Louie</VFEPD_Louie.label>
+
+  <!-- EN: Marshal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Marshal.label>Marshal</VFEPD_Marshal.label>
+
+  <!-- EN: Nomad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Nomad.label>Nomad</VFEPD_Nomad.label>
+
+  <!-- EN: Paladin -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Paladin.label>Paladin</VFEPD_Paladin.label>
+
+  <!-- EN: Springbok -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Springbok.label>Springbok</VFEPD_Springbok.label>
+
+  <!-- EN: Udar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_Udar.label>Udar</VFEPD_Udar.label>
+
+  <!-- EN: classical car wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_ClassicCarWreck.label>épave de voiture de collection</VFEPD_ClassicCarWreck.label>
+
+  <!-- EN: supercar wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_SupercarWreck.label>épave de supercar</VFEPD_SupercarWreck.label>
+
+  <!-- EN: battle tank wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_BattleTankWreck.label>épave de char de combat</VFEPD_BattleTankWreck.label>
+
+  <!-- EN: light armored vehicle wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_LightArmoredVehicleWreck.label>épave de véhicule blindé léger</VFEPD_LightArmoredVehicleWreck.label>
+
+  <!-- EN: offroad jeep wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_OffroadJeepWreck.label>épave de jeep tout-terrain</VFEPD_OffroadJeepWreck.label>
+
+  <!-- EN: helicopter wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_HelicopterWreck.label>épave d'hélicoptère</VFEPD_HelicopterWreck.label>
+
+  <!-- EN: truck wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_TruckWreck.label>épave de camion</VFEPD_TruckWreck.label>
+
+  <!-- EN: artillery wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_ArtilleryWreck.label>épave d'artillerie</VFEPD_ArtilleryWreck.label>
+
+  <!-- EN: cargo helicopter wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_CargoHelicopterWreck.label>épave d'hélicoptère cargo</VFEPD_CargoHelicopterWreck.label>
+
+  <!-- EN: refrigerated truck wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_RefrigeratedTruckWreck.label>épave de camion frigorifique</VFEPD_RefrigeratedTruckWreck.label>
+
+  <!-- EN: infantry fighting vehicle wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_InfantryFightingVehicleWreck.label>épave de véhicule de combat d'infanterie</VFEPD_InfantryFightingVehicleWreck.label>
+
+  <!-- EN: rocket artillery wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_RocketArtilleryWreck.label>épave d'artillerie à roquettes</VFEPD_RocketArtilleryWreck.label>
+
+  <!-- EN: siege pod wreck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
+  <VFEPD_SiegePodWreck.label>épave de nacelle de siège</VFEPD_SiegePodWreck.label>
 
 </LanguageData>

@@ -31,4 +31,10 @@
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <VFEPD_WaterTank.label>réservoir d'eau</VFEPD_WaterTank.label>
 
+  <!-- EN: lockers -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.rimthunderfurniture) : à relire -->
+  <VFEPD_Lockers.label>casiers</VFEPD_Lockers.label>
+
 </LanguageData>

@@ -64,10 +64,22 @@
   <!-- Auto (officiel) : à relire -->
   <CMC_Vaporize_Small.label>immolation</CMC_Vaporize_Small.label>
 
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CMC_Vaporize_Small.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</CMC_Vaporize_Small.deathMessage>
+
   <!-- EN: flame -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Auto (officiel) : à relire -->
   <CMC_Vaporize_Plasma.label>immolation</CMC_Vaporize_Plasma.label>
+
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <CMC_Vaporize_Plasma.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</CMC_Vaporize_Plasma.deathMessage>
 
   <!-- EN: {0} has died in an explosion. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

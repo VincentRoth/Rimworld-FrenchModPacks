@@ -17,4 +17,10 @@
   <!-- Auto (officiel) : à relire -->
   <VGE_OrbitalPirateFortifiedWall.label>mur fortifié</VGE_OrbitalPirateFortifiedWall.label>
 
+  <!-- EN: salvager dropship -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : shunter.bettertradersguild) : à relire -->
+  <VGE_SalvagerDropship.label>navette d'assaut des récupérateurs</VGE_SalvagerDropship.label>
+
 </LanguageData>

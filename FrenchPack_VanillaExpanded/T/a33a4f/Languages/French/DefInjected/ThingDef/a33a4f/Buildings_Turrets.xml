@@ -152,6 +152,12 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>mitrailleuse lourde</VFES_ComplexHmg_Top.verbs.Verb_Shoot.label>
 
+  <!-- EN: HMG bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunder.core) : à relire -->
+  <VFES_Bullet_HMG.label>balle de mitrailleuse lourde</VFES_Bullet_HMG.label>
+
   <!-- EN: minigun complex -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->

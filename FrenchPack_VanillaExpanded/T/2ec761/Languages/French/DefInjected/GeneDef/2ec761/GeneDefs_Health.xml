@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: oviparous -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.withrosaline) : à relire -->
+  <VRESaurids_Oviparous.label>ovipare</VRESaurids_Oviparous.label>
+
   <!-- EN: thermo -->
   <VRESaurids_ColdBlooded.symbolPack.prefixSymbols.0.symbol>thermo</VRESaurids_ColdBlooded.symbolPack.prefixSymbols.0.symbol>
 

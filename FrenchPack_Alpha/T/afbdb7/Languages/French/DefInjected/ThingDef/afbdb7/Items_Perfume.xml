@@ -6,4 +6,10 @@
   <!-- Conserver tels quels : {0_label} -->
   <AC_Perfume.comps.CompUsable.useLabel>Utiliser {0_label}</AC_Perfume.comps.CompUsable.useLabel>
 
+  <!-- EN: Use {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vpe.geomancer.sentinel) : à relire -->
+  <AC_Perfume.ingestible.ingestCommandString>Utiliser {0}</AC_Perfume.ingestible.ingestCommandString>
+
 </LanguageData>

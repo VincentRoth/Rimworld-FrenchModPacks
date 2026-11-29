@@ -7,4 +7,10 @@
   <!-- Auto (officiel) : à relire -->
   <VEE_Plant_FakeAnimaTree.label>arbre anima</VEE_Plant_FakeAnimaTree.label>
 
+  <!-- EN: ancient anima tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <VEE_Plant_TreeAnima_Ancient.label>arbre anima ancien</VEE_Plant_TreeAnima_Ancient.label>
+
 </LanguageData>

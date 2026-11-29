@@ -31,6 +31,8 @@
     <li IfModActive="sarg.alpharandom">T/a98925</li>
     <!-- sarg.alphaskills -->
     <li IfModActive="sarg.alphaskills">T/f16398</li>
+    <!-- sarg.alphavehiclesageofsail -->
+    <li IfModActive="sarg.alphavehiclesageofsail">T/bf28f7</li>
     <!-- sarg.alphavehiclesearlycars -->
     <li IfModActive="sarg.alphavehiclesearlycars">T/a3ac4f</li>
     <!-- sarg.alphavehiclesearlyflight -->
@@ -45,6 +47,8 @@
     <li IfModActive="danzinagri.vpe.ravagerreimagined">T/38cade</li>
     <!-- sarg.alphamechs avec ferny.progressionrobotics2 -->
     <li IfModActive="sarg.alphamechs" IfModActiveAll="ferny.progressionrobotics2">T/01a6fb</li>
+    <!-- commun danzinagri.vpe.ravagerreimagined + sarg.alphaanimals -->
+    <li IfModActive="danzinagri.vpe.ravagerreimagined,sarg.alphaanimals">T/02bc37</li>
     <!-- sarg.alphacrafts avec cruesoe.progressionlessproduction -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="cruesoe.progressionlessproduction">T/23add9</li>
     <!-- commun sarg.alphamemes + xmb.ancienturbanruins.mo -->

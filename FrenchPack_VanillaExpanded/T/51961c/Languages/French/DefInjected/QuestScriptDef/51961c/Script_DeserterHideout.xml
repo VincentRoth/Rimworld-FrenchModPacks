@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [bandit] [camp]</li>
+    <li>questName->[bandit] [camp]</li>
+    <li>questName->[asker_nameDef] and the [camp]</li>
+    <li>camp->Camp</li>
+    <li>camp->Outpost</li>
+    <li>camp->Lair</li>
+    <li>camp->Encampment</li>
+    <li>bandit->Bandit</li>
+    <li>bandit->Raider</li>
+    <li>bandit->Outlaw</li>
+    <li>bandit->Desperado</li>
+    <li>bandit->Fugitive</li>
+    <li>bandit->Marauder</li>
+    <li>bandit->Robber</li>
+    <li>bandit->Brigand</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [bandit] [camp] [asker_nameDef] -->
+  <!-- Auto (mémoire de traduction, autre mod : zal.jointbattles) : à relire -->
+  <VFEE_DeserterHideout.questNameRules.rulesStrings>
+    <li>questName-&gt;Le [camp] des [bandit]s</li>
+    <li>questName-&gt;Un [camp] de [bandit]s</li>
+    <li>questName-&gt;[asker_nameDef] et le [camp]</li>
+    <li>camp-&gt;camp</li>
+    <li>camp-&gt;poste</li>
+    <li>camp-&gt;repaire</li>
+    <li>camp-&gt;campement</li>
+    <li>bandit-&gt;bandit</li>
+    <li>bandit-&gt;pillard</li>
+    <li>bandit-&gt;proscrit</li>
+    <li>bandit-&gt;desperado</li>
+    <li>bandit-&gt;fugitif</li>
+    <li>bandit-&gt;maraudeur</li>
+    <li>bandit-&gt;voleur</li>
+    <li>bandit-&gt;brigand</li>
+  </VFEE_DeserterHideout.questNameRules.rulesStrings>
+
+</LanguageData>
