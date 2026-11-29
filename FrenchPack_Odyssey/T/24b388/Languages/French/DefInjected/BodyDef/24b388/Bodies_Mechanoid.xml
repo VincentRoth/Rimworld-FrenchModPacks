@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: mechanical astropede -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <VGE_Astropede.label>astropède mécanique</VGE_Astropede.label>
+
   <!-- EN: left sight sensor -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
@@ -20,5 +25,10 @@
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <VGE_Astropede.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>capteur auditif droit</VGE_Astropede.corePart.parts.MechanicalHead.parts.right_hearing_sensor.customLabel>
+
+  <!-- EN: mechanical tail -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VGE_Astropede.corePart.parts.mechanical_tail.customLabel>queue mécanique</VGE_Astropede.corePart.parts.mechanical_tail.customLabel>
 
 </LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->infested asteroid</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <BugSignal.questNameRules.rulesStrings>
+    <li>questName-&gt;astéroïde infesté</li>
+  </BugSignal.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You've received a signal from a nearby trader's guild ship in orbit. The communication begs for help with a nearby infested asteroid. Sneak into the hive or go in guns blazing.\n\nBy accepting they will provide the exact coordinates, be prepared it could even include an elusive insect queen.</li>
+    <li>gravEngineSpawnedLetterLabel->infested asteroid</li>
+    <li>gravEngineSpawnedLetterText->The exact coordinates have been provided complete your mission and scavenge what you want from the asteroid.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <BugSignal.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez reçu un signal d'un vaisseau de la guilde marchande en orbite à proximité. La transmission implore de l'aide face à un astéroïde infesté tout proche. Infiltrez-vous dans la ruche ou entrez en tirant dans le tas.\n\nEn acceptant, ils fourniront les coordonnées exactes ; soyez prêts, car cela pourrait même inclure une insaisissable reine-ruche.</li>
+    <li>gravEngineSpawnedLetterLabel-&gt;astéroïde infesté</li>
+    <li>gravEngineSpawnedLetterText-&gt;Les coordonnées exactes ont été fournies. Accomplissez votre mission et récupérez sur l'astéroïde tout ce que vous voulez.</li>
+  </BugSignal.questDescriptionRules.rulesStrings>
+
+</LanguageData>

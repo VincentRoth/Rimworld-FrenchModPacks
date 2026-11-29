@@ -629,3 +629,26 @@ repair zone;zone de réparation;bâtiment;;Orbital Trade Column;;validé;29/11/2
 Using ability: {0} (jobReportString VEF);Utilise la capacité : {0};interface;compte rendu de tâche, défaut du code de VEF;Vanilla Expanded Framework et tous les mods à capacités;;validé;29/11/2026;
 Doing an unknown recipe. (jobString par défaut);Réalise une recette inconnue.;interface;« réalise » comme « temps de réalisation » (officiel), pas « exécute »;Craftable Gravcore and Mech Chips;;validé;29/11/2026;
 Power Mode (GizmoLabel);Mode puissance;interface;jauge de chaudière / tourelle;Dubs Bad Hygiene, Gravtech;;validé;29/11/2026;
+Kindred-Dick virus / Hansen-Kampff disease / Voight-Bernstein disease;Kindred-Dick / Hansen-Kampff / Voight-Bernstein;maladie inventée;nom propre seul sans « virus » ni « maladie », sans article devant (« contre Kindred-Dick »);Medical Expansion - Vaccines;;validé;29/11/2026;
+New Reschian fever / oripathy;fièvre de New Resch / oripathie;maladie inventée;seules maladies dont le nom est traduit (necroa reste tel quel);Medical Expansion - Vaccines;;validé;29/11/2026;
+in bulk (recettes);par lots;recette;« Fabrique des vaccins contre X par lots » (pas « en série »);Medical Expansion - Vaccines;;validé;29/11/2026;
+recette en quantité (x5 / x10);fabriquer 5 … / fabriquer 10 …;recette;« fabriquer 5 vaccins (grippe) », jamais « x5 » ni « des … x5 »;Medical Expansion - Vaccines;;validé;29/11/2026;
+vial / nanobots / batch;fiole / nanorobots / fournée;objet;validés avec le reste du vocabulaire de la famille (ogive psychique, capsule d'archovie, pulseur gardien psychique, arracheur de gènes archotech, balise de croissance, griffe mortelle archotech, immunisation, prophylactique);Medical Expansion - Vaccines, More Archotech Garbage;;validé;29/11/2026;
+gravcore / gravcore power cell;cœur à graviton / cellule énergétique à graviton;objet;bobine, batterie ou estomac « à graviton » pour les dérivés;Odyssey, Vanilla Gravship Expanded, GravTech;cœur à graviton;validé;29/11/2026;corrigé dans ferny, cruesoe, lts.i et VFE Props and Decor
+grav (préfixe);gravitationnel / à graviton / gravi- selon le contexte;terme;« ancre gravitationnelle », « amplificateur de champ gravitationnel », « moteur à graviton » (officiel), armes traduites : grav rifle = fusil à graviton, pas de « grav » seul;Odyssey;ancre gravitationnelle;validé;29/11/2026;décision de l'utilisateur
+gravdata;données gravitationnelles;ressource;;Vanilla Gravship Expanded;;validé;29/11/2026;
+astrofuel;astrofuel;ressource;sur le modèle de chemfuel (reste en anglais) dont il dérive;Vanilla Gravship Expanded;;validé;29/11/2026;astropurifier etc. : astro- soudé
+landmark;point de repère;terme;officiel « repère »;Vanilla Landmarks Expanded, Landmark Icons;repère;validé;29/11/2026;aligner Landmark Icons (« sites remarquables »)
+vac (porte, toit, barrière);hermétique / anti-vide selon le contexte;terme;« porte hermétique » préféré à « étanche au vide », « barrière anti-vide » officiel;Odyssey;barrière anti-vide;validé;29/11/2026;plantes vac* : inventer si traduisibles sinon garder
+exoworm / nullipede / exopede / exoleech / exohive / siegeworm;exover / nullipède / exopède / exosangsue / exoruche / ver de siège;créature;famille exo-ruche de VGE2 traduite (stades larve / nymphe / juvénile);Vanilla Gravship Expanded - Expanded;;validé;29/11/2026;
+gravhulk / gravlock / holotable / heatsink / warplatform;gravicolosse / verrou gravitationnel / holotable / dissipateur thermique / plateforme de guerre;vaisseau;;Vanilla Gravship Expanded, Gravship Tactical Holotable;;validé;29/11/2026;
+persona core (vaisseau) / subpersona;noyau IA de personnalité / sous-noyau;objet;;Ship HoloAI, Vanilla Gravship Expanded;noyau IA de personnalité;validé;29/11/2026;
+dropship;navette de largage;vaisseau;officiel « capsule de largage » pour un autre objet;Vanilla Gravship Expanded - Expanded;;validé;29/11/2026;
+enemy X / destroyed X / active X;X ennemi(e) / X détruit(e) / X actif(ve);règle;accord au genre de X, « compact X » = « X compact(e) »;Vanilla Gravship Expanded - Expanded;;validé;29/11/2026;
+grav pack;sac à graviton;objet;pack d'oxygène pour l'oxygen pack;Gravtech, More Archotech Garbage;;validé;29/11/2026;décision de l'utilisateur
+vacdew / vacflower / vacsop;rosée du vide / fleur du vide / vacsop;plante;vacscop (faute de l'original) = vacsop;Complementary Odyssey;;validé;29/11/2026;
+exohive (mobile);exoruche mobile;créature;stades larve, nymphe, juvénile;Vanilla Gravship Expanded - Expanded;;validé;29/11/2026;
+salvager;récupérateur;créature;officiel « récupérateurs hostiles », y compris dans Gravship Voyage;Odyssey;récupérateurs hostiles;validé;29/11/2026;remplace « pilleurs d'épaves »
+goodwill (relations avec une faction);relations;terme;l'officiel dit aussi « bonne entente »;Odyssey;relations;validé;29/11/2026;choix de l'utilisateur pour les mods Odyssey
+tile (carte du monde, mutateur);case;terme;« tuile » seulement pour le déplacement officiel;Odyssey;case;validé;29/11/2026;Sentinel aligné
+anima soil;sol anima;terrain;comme « arbre anima » et « herbe anima »;Vanilla Landmarks Expanded, AnimaSoil+;;validé;29/11/2026;remplace « terre d'anima »

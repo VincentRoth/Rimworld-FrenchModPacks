@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_roleName(p=4)->[firstPart][secondPart]</li>
+    <li>r_roleName(p=1)->chief engineer</li>
+    <li>r_roleName(p=1)->systems mechanic</li>
+    <li>r_roleName(p=1)->gravship technician</li>
+    <li>firstPart->tech</li>
+    <li>firstPart->gear</li>
+    <li>firstPart->grav</li>
+    <li>firstPart->struct</li>
+    <li>firstPart->mech</li>
+    <li>firstPart->servo</li>
+    <li>firstPart->spark</li>
+    <li>firstPart->circuit</li>
+    <li>firstPart->forge</li>
+    <li>firstPart->engine</li>
+    <li>secondPart(p=4)->wright</li>
+    <li>secondPart(p=3)->smith</li>
+    <li>secondPart(p=3)->hand</li>
+    <li>secondPart(p=2)->fixer</li>
+    <li>secondPart(p=2)->tinker</li>
+    <li>secondPart(p=2)->mason</li>
+    <li>secondPart(p=1)->builder</li>
+    <li>secondPart(p=1)->keeper</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstPart] [secondPart] -->
+  <VGE_NamerRoleEngineering.rulePack.rulesStrings>
+    <li>r_roleName(p=4)-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=1)-&gt;ingénieur en chef</li>
+    <li>r_roleName(p=1)-&gt;mécanicien de systèmes</li>
+    <li>r_roleName(p=1)-&gt;technicien de vaisseau</li>
+    <li>firstPart-&gt;de technologie</li>
+    <li>firstPart-&gt;de rouages</li>
+    <li>firstPart-&gt;de gravité</li>
+    <li>firstPart-&gt;de structures</li>
+    <li>firstPart-&gt;de mécanismes</li>
+    <li>firstPart-&gt;de servomoteurs</li>
+    <li>firstPart-&gt;d'étincelles</li>
+    <li>firstPart-&gt;de circuits</li>
+    <li>firstPart-&gt;de métal</li>
+    <li>firstPart-&gt;de moteurs</li>
+    <li>secondPart(p=4)-&gt;artisan</li>
+    <li>secondPart(p=3)-&gt;forgeron</li>
+    <li>secondPart(p=3)-&gt;manœuvre</li>
+    <li>secondPart(p=2)-&gt;réparateur</li>
+    <li>secondPart(p=2)-&gt;bricoleur</li>
+    <li>secondPart(p=2)-&gt;maçon</li>
+    <li>secondPart(p=1)-&gt;bâtisseur</li>
+    <li>secondPart(p=1)-&gt;gardien</li>
+  </VGE_NamerRoleEngineering.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_roleName(p=4)->[firstPart][secondPart]</li>
+    <li>r_roleName(p=1)->navigator</li>
+    <li>r_roleName(p=1)->stellar guide</li>
+    <li>r_roleName(p=1)->star seer</li>
+    <li>firstPart->astro</li>
+    <li>firstPart->star</li>
+    <li>firstPart->void</li>
+    <li>firstPart->grav</li>
+    <li>firstPart->cosmo</li>
+    <li>firstPart->celes</li>
+    <li>firstPart->orbit</li>
+    <li>firstPart->sky</li>
+    <li>firstPart->helm</li>
+    <li>secondPart(p=3)->reader</li>
+    <li>secondPart(p=3)->seer</li>
+    <li>secondPart(p=3)->finder</li>
+    <li>secondPart(p=2)->walker</li>
+    <li>secondPart(p=2)->pilot</li>
+    <li>secondPart(p=2)->chartist</li>
+    <li>secondPart(p=1)->sailer</li>
+    <li>secondPart(p=1)->gazer</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstPart] [secondPart] -->
+  <VGE_NamerRoleNavigator.rulePack.rulesStrings>
+    <li>r_roleName(p=4)-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=1)-&gt;navigateur</li>
+    <li>r_roleName(p=1)-&gt;guide stellaire</li>
+    <li>r_roleName(p=1)-&gt;voyant des étoiles</li>
+    <li>firstPart-&gt;d'astres</li>
+    <li>firstPart-&gt;d'étoiles</li>
+    <li>firstPart-&gt;du vide</li>
+    <li>firstPart-&gt;de gravité</li>
+    <li>firstPart-&gt;du cosmos</li>
+    <li>firstPart-&gt;des cieux</li>
+    <li>firstPart-&gt;d'orbites</li>
+    <li>firstPart-&gt;du firmament</li>
+    <li>firstPart-&gt;de l'espace</li>
+    <li>secondPart(p=3)-&gt;lecteur</li>
+    <li>secondPart(p=3)-&gt;voyant</li>
+    <li>secondPart(p=3)-&gt;chercheur</li>
+    <li>secondPart(p=2)-&gt;marcheur</li>
+    <li>secondPart(p=2)-&gt;pilote</li>
+    <li>secondPart(p=2)-&gt;cartographe</li>
+    <li>secondPart(p=1)-&gt;navigateur</li>
+    <li>secondPart(p=1)-&gt;observateur</li>
+  </VGE_NamerRoleNavigator.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_roleName(p=4)->[firstPart][secondPart]</li>
+    <li>r_roleName(p=1)->pilot</li>
+    <li>r_roleName(p=1)->flight officer</li>
+    <li>r_roleName(p=1)->helmsman</li>
+    <li>firstPart->flight</li>
+    <li>firstPart->sky</li>
+    <li>firstPart->grav</li>
+    <li>firstPart->orb</li>
+    <li>firstPart->astro</li>
+    <li>firstPart->nav</li>
+    <li>firstPart->thruster</li>
+    <li>firstPart->course</li>
+    <li>firstPart->helm</li>
+    <li>firstPart->wing</li>
+    <li>secondPart(p=4)->master</li>
+    <li>secondPart(p=3)->rider</li>
+    <li>secondPart(p=3)->pilot</li>
+    <li>secondPart(p=2)->driver</li>
+    <li>secondPart(p=2)->runner</li>
+    <li>secondPart(p=2)->captain</li>
+    <li>secondPart(p=1)->keeper</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstPart] [secondPart] -->
+  <VGE_NamerRolePiloting.rulePack.rulesStrings>
+    <li>r_roleName(p=4)-&gt;[secondPart] [firstPart]</li>
+    <li>r_roleName(p=1)-&gt;pilote</li>
+    <li>r_roleName(p=1)-&gt;officier de vol</li>
+    <li>r_roleName(p=1)-&gt;timonier</li>
+    <li>firstPart-&gt;de vol</li>
+    <li>firstPart-&gt;du ciel</li>
+    <li>firstPart-&gt;de gravité</li>
+    <li>firstPart-&gt;d'orbite</li>
+    <li>firstPart-&gt;d'astres</li>
+    <li>firstPart-&gt;de navigation</li>
+    <li>firstPart-&gt;de propulseurs</li>
+    <li>firstPart-&gt;de cap</li>
+    <li>firstPart-&gt;de barre</li>
+    <li>firstPart-&gt;d'aile</li>
+    <li>secondPart(p=4)-&gt;maître</li>
+    <li>secondPart(p=3)-&gt;cavalier</li>
+    <li>secondPart(p=3)-&gt;pilote</li>
+    <li>secondPart(p=2)-&gt;conducteur</li>
+    <li>secondPart(p=2)-&gt;coureur</li>
+    <li>secondPart(p=2)-&gt;capitaine</li>
+    <li>secondPart(p=1)-&gt;gardien</li>
+  </VGE_NamerRolePiloting.rulePack.rulesStrings>
+
+</LanguageData>

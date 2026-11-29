@@ -12,4 +12,80 @@
   <!-- Auto (officiel) : à relire -->
   <VGE_SpaceSolarFlare.letterLabel>Éruption solaire</VGE_SpaceSolarFlare.letterLabel>
 
+  <!-- EN: gravitational anomaly -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_GravitationalAnomaly.label>anomalie gravitationnelle</VGE_GravitationalAnomaly.label>
+
+  <!-- EN: Gravitational anomaly -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VGE_GravitationalAnomaly.letterLabel>Anomalie gravitationnelle</VGE_GravitationalAnomaly.letterLabel>
+
+  <!-- EN: comet -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_Comet.label>comète</VGE_Comet.label>
+
+  <!-- EN: comet -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VGE_Comet.letterLabel>Comète</VGE_Comet.letterLabel>
+
+  <!-- EN: micrometeor storm -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_MicrometeorStorm.label>tempête de micrométéorites</VGE_MicrometeorStorm.label>
+
+  <!-- EN: Micrometeor storm -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VGE_MicrometeorStorm.letterLabel>Tempête de micrométéorites</VGE_MicrometeorStorm.letterLabel>
+
+  <!-- EN: space debris -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_SpaceDebris.label>débris spatiaux</VGE_SpaceDebris.label>
+
+  <!-- EN: Space debris -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VGE_SpaceDebris.letterLabel>Débris spatiaux</VGE_SpaceDebris.letterLabel>
+
+  <!-- EN: A drifting cloud of ancient wreckage has crossed our flight path. Pieces of metal and scrap hurtle past the ship. Some will miss, others might not.\n\nThe debris will pass us by in about 12 hours. -->
+  <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
+  <VGE_SpaceDebris.letterText>Un nuage d'anciennes épaves à la dérive a croisé notre trajectoire. Des morceaux de métal et de ferraille filent près du vaisseau. Certains nous manqueront, d'autres peut-être pas.\n\nLes débris nous dépasseront dans environ 12 heures.</VGE_SpaceDebris.letterText>
+
+  <!-- EN: asteroid shower -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_AsteroidShower.label>pluie d'astéroïdes</VGE_AsteroidShower.label>
+
+  <!-- EN: Asteroid shower -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VGE_AsteroidShower.letterLabel>Pluie d'astéroïdes</VGE_AsteroidShower.letterLabel>
+
+  <!-- EN: dust cloud -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_DustCloud.label>nuage de poussière</VGE_DustCloud.label>
+
+  <!-- EN: Dust cloud -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VGE_DustCloud.letterLabel>Nuage de poussière</VGE_DustCloud.letterLabel>
+
+  <!-- EN: toxic dust cloud -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_ToxicDustCloud.label>nuage de poussière toxique</VGE_ToxicDustCloud.label>
+
+  <!-- EN: Toxic dust cloud -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VGE_ToxicDustCloud.letterLabel>Nuage de poussière toxique</VGE_ToxicDustCloud.letterLabel>
+
+  <!-- EN: escape pod crash -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <VGE_EscapePodCrash.label>écrasement de capsule de sauvetage</VGE_EscapePodCrash.label>
+
+  <!-- EN: Escape pod crash -->
+  <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VGE_EscapePodCrash.letterLabel>Écrasement de capsule</VGE_EscapePodCrash.letterLabel>
+
 </LanguageData>

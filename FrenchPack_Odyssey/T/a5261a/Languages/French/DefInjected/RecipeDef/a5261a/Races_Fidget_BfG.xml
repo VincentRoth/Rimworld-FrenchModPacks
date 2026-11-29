@@ -6,4 +6,13 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <Fidget.jobString>Produit un mécanoïde.</Fidget.jobString>
 
+  <!-- EN: gestate fidget -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <Fidget.label>produire un fureteur</Fidget.label>
+
+  <!-- EN: Gestate a fidget mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <Fidget.description>Produire un mécanoïde fureteur.</Fidget.description>
+
 </LanguageData>

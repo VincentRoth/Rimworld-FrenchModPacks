@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.label>P.R.I.S.M.</HoloAI_PRISM.label>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.labelPlural>P.R.I.S.M.</HoloAI_PRISM.labelPlural>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.labelMale>P.R.I.S.M.</HoloAI_PRISM.labelMale>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.labelMalePlural>P.R.I.S.M.</HoloAI_PRISM.labelMalePlural>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.labelFemale>P.R.I.S.M.</HoloAI_PRISM.labelFemale>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.labelFemalePlural>P.R.I.S.M.</HoloAI_PRISM.labelFemalePlural>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.lifeStages.0.label>P.R.I.S.M.</HoloAI_PRISM.lifeStages.0.label>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.lifeStages.0.labelPlural>P.R.I.S.M.</HoloAI_PRISM.lifeStages.0.labelPlural>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.lifeStages.0.labelMale>P.R.I.S.M.</HoloAI_PRISM.lifeStages.0.labelMale>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.lifeStages.0.labelMalePlural>P.R.I.S.M.</HoloAI_PRISM.lifeStages.0.labelMalePlural>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.lifeStages.0.labelFemale>P.R.I.S.M.</HoloAI_PRISM.lifeStages.0.labelFemale>
+
+  <!-- EN: P.R.I.S.M. -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <HoloAI_PRISM.lifeStages.0.labelFemalePlural>P.R.I.S.M.</HoloAI_PRISM.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

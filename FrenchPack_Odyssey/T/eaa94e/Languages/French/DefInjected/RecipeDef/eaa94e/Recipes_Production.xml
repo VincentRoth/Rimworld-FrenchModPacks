@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make vacscop -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <CO_MakeVacsopSingle.label>fabriquer du vacsop</CO_MakeVacsopSingle.label>
+
+  <!-- EN: Synthesize vacscop from vacdew. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <CO_MakeVacsopSingle.description>Synthétiser du vacsop à partir de rosée du vide.</CO_MakeVacsopSingle.description>
+
+  <!-- EN: Synthesizing vacscop. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <CO_MakeVacsopSingle.jobString>Synthétise du vacsop.</CO_MakeVacsopSingle.jobString>
+
+  <!-- EN: make vacscop x5 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <CO_MakeVacsop.label>fabriquer 5 vacsop</CO_MakeVacsop.label>
+
+  <!-- EN: Synthesize vacscop x5 from vacdew. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <CO_MakeVacsop.description>Synthétiser 5 vacsop à partir de rosée du vide.</CO_MakeVacsop.description>
+
+  <!-- EN: Synthesizing vacscop x5. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <CO_MakeVacsop.jobString>Synthétise 5 vacsop.</CO_MakeVacsop.jobString>
+
+  <!-- EN: make vacscop x20 -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <CO_MakeVacsopBulk.label>fabriquer 20 vacsop</CO_MakeVacsopBulk.label>
+
+  <!-- EN: Synthesize vacscop x20 from vacdew. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <CO_MakeVacsopBulk.description>Synthétiser 20 vacsop à partir de rosée du vide.</CO_MakeVacsopBulk.description>
+
+  <!-- EN: Synthesizing vacscop x20. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <CO_MakeVacsopBulk.jobString>Synthétise 20 vacsop.</CO_MakeVacsopBulk.jobString>
+
+</LanguageData>
