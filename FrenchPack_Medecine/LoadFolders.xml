@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.6>
+    <!-- rh2.bcds.first.aid -->
+    <li IfModActive="rh2.bcds.first.aid">T/699a17</li>
+    <!-- seti.victor.animabodies -->
+    <li IfModActive="seti.victor.animabodies">T/85d091</li>
+    <!-- nikolaijakobslock.animagenitals -->
+    <li IfModActive="nikolaijakobslock.animagenitals">T/9dd6f6</li>
+    <!-- bart.bioformmatrix -->
+    <li IfModActive="bart.bioformmatrix">T/2a5c71</li>
+    <!-- syrus.bpansvariations -->
+    <li IfModActive="syrus.bpansvariations">T/d35a8a</li>
+    <!-- kopp.chooseyourmedicine -->
+    <li IfModActive="kopp.chooseyourmedicine">T/3b2a7e</li>
+    <!-- echotidefish.cryptobionicsforked -->
+    <li IfModActive="echotidefish.cryptobionicsforked">T/ccb8dc</li>
+    <!-- troopersmith1.deathrattle -->
+    <li IfModActive="troopersmith1.deathrattle">T/f65e27</li>
+    <!-- v1024.ebframework -->
+    <li IfModActive="v1024.ebframework">T/8b97fc</li>
+    <!-- vat.epoeforkedroyalty -->
+    <li IfModActive="vat.epoeforkedroyalty">T/8f09d6</li>
+    <!-- vat.epoeforked -->
+    <li IfModActive="vat.epoeforked">T/e73d75</li>
+    <!-- cyanobot.flushbiotuning -->
+    <li IfModActive="cyanobot.flushbiotuning">T/e86331</li>
+    <!-- smuffle.harvestorganspostmortem -->
+    <li IfModActive="smuffle.harvestorganspostmortem">T/0cfd3f</li>
+    <!-- syrus.hmschoice -->
+    <li IfModActive="syrus.hmschoice">T/f83086</li>
+    <!-- haecriver.injuredcarry -->
+    <li IfModActive="haecriver.injuredcarry">T/c0b727</li>
+    <!-- lts.i -->
+    <li IfModActive="lts.i">T/f04ecf</li>
+    <!-- asunib.cbiicompat -->
+    <li IfModActive="asunib.cbiicompat">T/f0ed53</li>
+    <!-- asunib.epoeiicompat -->
+    <li IfModActive="asunib.epoeiicompat">T/466d12</li>
+    <!-- buggy.rimworld.letterpermanentinjury -->
+    <li IfModActive="buggy.rimworld.letterpermanentinjury">T/9b855b</li>
+    <!-- troopersmith1.lifesupport -->
+    <li IfModActive="troopersmith1.lifesupport">T/dc5a22</li>
+    <!-- godlyannihilator.malnutritionreworked -->
+    <li IfModActive="godlyannihilator.malnutritionreworked">T/99bb8a</li>
+    <!-- onofre150.me.vaccines -->
+    <li IfModActive="onofre150.me.vaccines">T/dcc9b2</li>
+    <!-- mse2.core -->
+    <li IfModActive="mse2.core">T/47c9f7</li>
+    <!-- koth.modmedicinepatch -->
+    <li IfModActive="koth.modmedicinepatch">T/87dc4f</li>
+    <!-- zal.magfragmentcrafting -->
+    <li IfModActive="zal.magfragmentcrafting">T/97598e</li>
+    <!-- zal.morearchotechgarbage -->
+    <li IfModActive="zal.morearchotechgarbage">T/df8ac2</li>
+    <!-- legendaryminuteman.mai -->
+    <li IfModActive="legendaryminuteman.mai">T/868053</li>
+    <!-- cn.moreusefulinjection -->
+    <li IfModActive="cn.moreusefulinjection">T/f36a7d</li>
+    <!-- sambucher.selectivebioregeneration -->
+    <li IfModActive="sambucher.selectivebioregeneration">T/a4aadd</li>
+    <!-- alt4s.selfsurgery -->
+    <li IfModActive="alt4s.selfsurgery">T/321bb4</li>
+    <!-- orion.therapy -->
+    <li IfModActive="orion.therapy">T/d816db</li>
+    <!-- ghastly.visualcybernetics -->
+    <li IfModActive="ghastly.visualcybernetics">T/515226</li>
+    <!-- lts.i avec cruesoe.progressionlessbionics -->
+    <li IfModActive="lts.i" IfModActiveAll="cruesoe.progressionlessbionics">T/07bf31</li>
+    <!-- lts.i sans ferny.progressionbionics -->
+    <li IfModActive="lts.i" IfModNotActive="ferny.progressionbionics">T/1102b5</li>
+    <!-- vat.epoeforked sans mse2.core -->
+    <li IfModActive="vat.epoeforked" IfModNotActive="mse2.core">T/13a65c</li>
+    <!-- commun mse2.core + vat.epoeforked -->
+    <li IfModActive="mse2.core,vat.epoeforked">T/14631c</li>
+    <!-- onofre150.me.vaccines sans cruesoe.progressionlessdrugs + ferny.progressiondrugs -->
+    <li IfModActive="onofre150.me.vaccines" IfModNotActive="cruesoe.progressionlessdrugs,ferny.progressiondrugs">T/146f76</li>
+    <!-- vat.epoeforkedroyalty sans mse2.core -->
+    <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="mse2.core">T/29d1f7</li>
+    <!-- vat.epoeforked avec cruesoe.progressionlessbionics -->
+    <li IfModActive="vat.epoeforked" IfModActiveAll="cruesoe.progressionlessbionics">T/2b08df</li>
+    <!-- onofre150.me.vaccines avec ferny.progressiondrugs -->
+    <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs">T/32267b</li>
+    <!-- lts.i avec ferny.progressionbionics -->
+    <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics">T/483492</li>
+    <!-- vat.epoeforkedroyalty sans cruesoe.progressionlessbionics + ferny.progressionbionics sans mse2.core -->
+    <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,mse2.core">T/62355e</li>
+    <!-- lts.i sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="lts.i" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/62c7e6</li>
+    <!-- commun echocrosscat.repairhubsforked + lts.i -->
+    <li IfModActive="echocrosscat.repairhubsforked,lts.i" IfModNotActive="dibolic.FrenchModsPack.Construction">T/677f32</li>
+    <!-- vat.epoeforkedroyalty sans ferny.progressionbionics sans mse2.core -->
+    <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="ferny.progressionbionics,mse2.core">T/6d7411</li>
+    <!-- vat.epoeforked avec ferny.progressionbionics -->
+    <li IfModActive="vat.epoeforked" IfModActiveAll="ferny.progressionbionics">T/799c13</li>
+    <!-- vat.epoeforkedroyalty avec ferny.progressionbionics -->
+    <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="ferny.progressionbionics">T/883acc</li>
+    <!-- onofre150.me.vaccines avec cruesoe.progressionlessdrugs -->
+    <li IfModActive="onofre150.me.vaccines" IfModActiveAll="cruesoe.progressionlessdrugs">T/8bfe27</li>
+    <!-- vat.epoeforkedroyalty sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/973bb1</li>
+    <!-- commun zal.magfragmentcrafting + zal.morearchotechgarbage -->
+    <li IfModActive="zal.magfragmentcrafting,zal.morearchotechgarbage">T/a7f684</li>
+    <!-- mse2.core sans vat.epoeforked -->
+    <li IfModActive="mse2.core" IfModNotActive="vat.epoeforked">T/b0ee82</li>
+    <!-- vat.epoeforked sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="vat.epoeforked" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/db7706</li>
+    <!-- vat.epoeforkedroyalty avec cruesoe.progressionlessbionics -->
+    <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="cruesoe.progressionlessbionics">T/e76c2f</li>
+    <!-- lts.i sans cruesoe.progressionlessbionics -->
+    <li IfModActive="lts.i" IfModNotActive="cruesoe.progressionlessbionics">T/ed95e0</li>
+    <!-- vat.epoeforkedroyalty sans ferny.progressionbionics -->
+    <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="ferny.progressionbionics">T/f95af4</li>
+  </v1.6>
+</loadFolders>

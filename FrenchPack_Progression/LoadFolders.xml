@@ -162,7 +162,7 @@
     <!-- commun cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
     <li IfModActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">T/04edef</li>
     <!-- lts.i avec cruesoe.progressionlessbionics -->
-    <li IfModActive="lts.i" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.Implants">T/07bf31</li>
+    <li IfModActive="lts.i" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/07bf31</li>
     <!-- oskarpotocki.vanillafactionsexpanded.settlersmodule avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.settlersmodule" IfModActiveAll="ferny.progressionscenarios" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/07ec7a</li>
     <!-- biomesteam.biomesfossils avec ferny.progressionhospitality -->
@@ -232,7 +232,7 @@
     <!-- vanillaexpanded.vwel avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vwel" IfModActiveAll="cruesoe.progressionlessarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/2a6bca</li>
     <!-- vat.epoeforked avec cruesoe.progressionlessbionics -->
-    <li IfModActive="vat.epoeforked" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.Implants">T/2b08df</li>
+    <li IfModActive="vat.epoeforked" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/2b08df</li>
     <!-- vanillaexpanded.vwetb avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vwetb" IfModActiveAll="ferny.progressionarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/2b2694</li>
     <!-- oskarpotocki.vfe.deserters avec ferny.progressionscenarios -->
@@ -246,7 +246,7 @@
     <!-- oskarpotocki.vfe.classical avec cruesoe.progressionlessproduction -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="cruesoe.progressionlessproduction" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/30e983</li>
     <!-- onofre150.me.vaccines avec ferny.progressiondrugs -->
-    <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs" IfModNotActive="dibolic.FrenchModsPack.Implants">T/32267b</li>
+    <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/32267b</li>
     <!-- cruesoe.progressionlessrobotics avec ferny.progressionattire -->
     <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2" IfModActiveAll="ferny.progressionattire">T/36b1d7</li>
     <!-- sarg.alphaanimals avec ferny.progressionpower -->
@@ -282,7 +282,7 @@
     <!-- oskarpotocki.vfe.medieval2 avec cruesoe.progressionlessattire -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="cruesoe.progressionlessattire" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/48044f</li>
     <!-- lts.i avec ferny.progressionbionics -->
-    <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Implants">T/483492</li>
+    <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/483492</li>
     <!-- vanillaexpanded.temperature avec ferny.progressiontemperature -->
     <li IfModActive="vanillaexpanded.temperature" IfModActiveAll="ferny.progressiontemperature" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/4ac24d</li>
     <!-- vanillaexpanded.vee avec ferny.victorveto -->
@@ -338,7 +338,7 @@
     <!-- oskarpotocki.vfe.pirates avec cruesoe.progressionlessarsenal -->
     <li IfModActive="oskarpotocki.vfe.pirates" IfModActiveAll="cruesoe.progressionlessarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/78068d</li>
     <!-- vat.epoeforked avec ferny.progressionbionics -->
-    <li IfModActive="vat.epoeforked" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Implants">T/799c13</li>
+    <li IfModActive="vat.epoeforked" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/799c13</li>
     <!-- rooboid.paintings.ex avec cruesoe.progressionlessattire -->
     <li IfModActive="rooboid.paintings.ex" IfModActiveAll="cruesoe.progressionlessattire" IfModNotActive="dibolic.FrenchModsPack.Construction">T/79a2b9</li>
     <!-- xmb.ancienthydroponicfarmfacilities.mo avec ferny.betterarchitect -->
@@ -374,9 +374,9 @@
     <!-- dubwise.dubsbadhygiene avec ferny.progressiontemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressiontemperature" IfModNotActive="dibolic.FrenchModsPack.Colons">T/87626d</li>
     <!-- vat.epoeforkedroyalty avec ferny.progressionbionics -->
-    <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Implants">T/883acc</li>
+    <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/883acc</li>
     <!-- onofre150.me.vaccines avec cruesoe.progressionlessdrugs -->
-    <li IfModActive="onofre150.me.vaccines" IfModActiveAll="cruesoe.progressionlessdrugs" IfModNotActive="dibolic.FrenchModsPack.Implants">T/8bfe27</li>
+    <li IfModActive="onofre150.me.vaccines" IfModActiveAll="cruesoe.progressionlessdrugs" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/8bfe27</li>
     <!-- vanillaquestsexpanded.dronefactory avec ferny.progressionrobotics2 -->
     <li IfModActive="vanillaquestsexpanded.dronefactory" IfModActiveAll="ferny.progressionrobotics2" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/8cace2</li>
     <!-- vanillaexpanded.vfeproduction avec cruesoe.progressionlesskitchen -->
@@ -528,7 +528,7 @@
     <!-- dubwise.dubsbadhygiene avec ferny.betterarchitect -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.betterarchitect" IfModNotActive="dibolic.FrenchModsPack.Colons">T/e6e40b</li>
     <!-- vat.epoeforkedroyalty avec cruesoe.progressionlessbionics -->
-    <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.Implants">T/e76c2f</li>
+    <li IfModActive="vat.epoeforkedroyalty" IfModActiveAll="cruesoe.progressionlessbionics" IfModNotActive="dibolic.FrenchModsPack.Medecine">T/e76c2f</li>
     <!-- ferny.progressionfurniture sans cruesoe.progressionlessarsenal -->
     <li IfModActive="ferny.progressionfurniture" IfModNotActive="cruesoe.progressionlessarsenal">T/e7fd4d</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressionscenarios -->

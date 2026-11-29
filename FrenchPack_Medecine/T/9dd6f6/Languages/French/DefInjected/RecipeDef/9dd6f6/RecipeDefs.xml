@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install anima uterus -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <InstallAnimaWomb.label>installer un utérus anima</InstallAnimaWomb.label>
+
+  <!-- EN: Install an anima uterus. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallAnimaWomb.description>Installer un utérus anima.</InstallAnimaWomb.description>
+
+  <!-- EN: Installing anima uterus. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallAnimaWomb.jobString>Installe un utérus anima.</InstallAnimaWomb.jobString>
+
+  <!-- EN: remove anima uterus -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <RemoveAnimaWomb.label>retirer un utérus anima</RemoveAnimaWomb.label>
+
+  <!-- EN: Remove this person's anima uterus. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveAnimaWomb.description>Retirer l'utérus anima de cette personne.</RemoveAnimaWomb.description>
+
+  <!-- EN: Removing anima uterus. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveAnimaWomb.jobString>Retire l'utérus anima.</RemoveAnimaWomb.jobString>
+
+  <!-- EN: install anima phallus -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <InstallAnimaPenis.label>installer un phallus anima</InstallAnimaPenis.label>
+
+  <!-- EN: Install an anima phallus. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallAnimaPenis.description>Installer un phallus anima.</InstallAnimaPenis.description>
+
+  <!-- EN: Installing anima penis. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallAnimaPenis.jobString>Installe un phallus anima.</InstallAnimaPenis.jobString>
+
+  <!-- EN: remove anima penis -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <RemoveAnimaPenis.label>retirer un phallus anima</RemoveAnimaPenis.label>
+
+  <!-- EN: Remove this person's anima penis. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveAnimaPenis.description>Retirer le phallus anima de cette personne.</RemoveAnimaPenis.description>
+
+  <!-- EN: Removing anima penis. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveAnimaPenis.jobString>Retire le phallus anima.</RemoveAnimaPenis.jobString>
+
+  <!-- EN: install anima ovipositor -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <InstallAnimaOvipositor.label>installer un ovipositeur anima</InstallAnimaOvipositor.label>
+
+  <!-- EN: Install an anima ovipositor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallAnimaOvipositor.description>Installer un ovipositeur anima.</InstallAnimaOvipositor.description>
+
+  <!-- EN: Installing anima ovipositor. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallAnimaOvipositor.jobString>Installe un ovipositeur anima.</InstallAnimaOvipositor.jobString>
+
+  <!-- EN: remove anima ovipositor -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <RemoveAnimaOvipositor.label>retirer un ovipositeur anima</RemoveAnimaOvipositor.label>
+
+  <!-- EN: Remove this person's anima ovipositor. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RemoveAnimaOvipositor.description>Retirer l'ovipositeur anima de cette personne.</RemoveAnimaOvipositor.description>
+
+  <!-- EN: Removing anima ovipositor. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RemoveAnimaOvipositor.jobString>Retire l'ovipositeur anima.</RemoveAnimaOvipositor.jobString>
+
+</LanguageData>

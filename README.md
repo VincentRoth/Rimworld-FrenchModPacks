@@ -14,7 +14,7 @@ Traductions françaises de 949 mods RimWorld, réparties en 20 mods (un par fami
 | `FrenchPack_Anomaly` | Anomaly | 29 | Protocol Anomaly: Syndicate, Dlc collaboration - Void universe, Better Distress Call, Cosmic Monoliths… |
 | `FrenchPack_Biotech` | Biotech (gènes, mécanoïdes, enfants) | 55 | ReSplice: Charmweavers, Erin's Auraeyl, The Gilded Spiral - Brimstone Angels, Childhood Backstories… |
 | `FrenchPack_Vehicules` | véhicules | 20 | Vanilla Vehicles Expanded, Vehicle Framework, VVE - Secondary Weapons, Vanilla Vehicles Expanded - Tier 3… |
-| `FrenchPack_Implants` | implants et médecine | 35 | Integrated Implants, Medical Expansion - Vaccines, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued)… |
+| `FrenchPack_Medecine` | médecine et implants | 35 | Integrated Implants, Medical Expansion - Vaccines, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued)… |
 | `FrenchPack_Equipement` | armes et équipement | 36 | Sunset Technology 3, More Persona Traits, Ushankas Hacking Expansion, Simple sidearms… |
 | `FrenchPack_Construction` | construction et mobilier | 71 | Flooring Floors, Flooring floor patches, Ultimate Concrete Patcher, RimForge… |
 | `FrenchPack_Production` | production et travail | 25 | More Useful Materials, Recipes of the Rim, Axen's Power Priority… |

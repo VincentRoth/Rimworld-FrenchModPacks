@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: anima phallus -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AnimaPenisHediff.label>phallus anima</AnimaPenisHediff.label>
+
+  <!-- EN: a phallus -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.withrosaline) : à relire -->
+  <AnimaPenisHediff.labelNoun>un phallus</AnimaPenisHediff.labelNoun>
+
+  <!-- EN: An anima phallus. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AnimaPenisHediff.description>Un phallus anima.</AnimaPenisHediff.description>
+
+  <!-- EN: anima uterus -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AnimaWombHediff.label>utérus anima</AnimaWombHediff.label>
+
+  <!-- EN: an uterus -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AnimaWombHediff.labelNoun>un utérus anima</AnimaWombHediff.labelNoun>
+
+  <!-- EN: An anima uterus. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AnimaWombHediff.description>Un utérus anima.</AnimaWombHediff.description>
+
+  <!-- EN: anima ovipositor -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AnimaOvipositorHediff.label>ovipositeur anima</AnimaOvipositorHediff.label>
+
+  <!-- EN: an ovipositor -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.withrosaline) : à relire -->
+  <AnimaOvipositorHediff.labelNoun>un ovipositeur</AnimaOvipositorHediff.labelNoun>
+
+  <!-- EN: An anima ovipositor. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AnimaOvipositorHediff.description>Un ovipositeur anima.</AnimaOvipositorHediff.description>
+
+</LanguageData>

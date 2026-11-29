@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Boil patch leather into hard leather -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~49 car. (EN: 36) max=49 -->
+  <!-- Auto (mémoire de traduction, autre mod : talias.vfehardleatherconcrete) : à relire -->
+  <VFEM2_PatchLeatherToHardleather.label>faire bouillir du patchwork en cuir durci</VFEM2_PatchLeatherToHardleather.label>
+
+  <!-- EN: Turns 100 patch leather into 100 hard leather. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : talias.vfehardleatherconcrete) : à relire -->
+  <VFEM2_PatchLeatherToHardleather.description>Transforme 100 patchwork en 100 cuir durci.</VFEM2_PatchLeatherToHardleather.description>
+
+  <!-- EN: Boil 100 patch leather into 100 hard leather -->
+  <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
+  <!-- Auto (mémoire de traduction, autre mod : talias.vfehardleatherconcrete) : à relire -->
+  <VFEM2_PatchLeatherToHardleather.labelOverride>faire bouillir 100 patchwork en 100 cuir durci</VFEM2_PatchLeatherToHardleather.labelOverride>
+
+</LanguageData>

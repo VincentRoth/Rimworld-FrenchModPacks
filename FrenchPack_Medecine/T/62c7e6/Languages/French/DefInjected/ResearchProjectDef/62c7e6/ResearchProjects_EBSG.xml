@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: skill chips -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <I_SkillChipPort.label>puces de compétence</I_SkillChipPort.label>
+  <!-- EN: Craft skill chips and skill chip ports to flexibly augment skills. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_SkillChipPort.description>Vous permet de fabriquer des puces de compétence et des ports à puces pour améliorer les compétences de façon flexible.</I_SkillChipPort.description>
+  <!-- EN: ultratech bionic modules -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 24) max=26 -->
+  <LTS_ModularBionicWeaponryUltra.label>modules bioniques ultratech</LTS_ModularBionicWeaponryUltra.label>
+  <!-- EN: Craft ultratech weapon modules to augment standard bionic and archotech limbs. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_ModularBionicWeaponryUltra.description>Vous permet de fabriquer des modules d'armement ultratech pour améliorer les membres bioniques et archotech standard.</LTS_ModularBionicWeaponryUltra.description></LanguageData>

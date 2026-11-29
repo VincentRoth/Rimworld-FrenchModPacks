@@ -149,7 +149,7 @@ $generic = @('brrainz.harmony', 'oskarpotocki.vanillafactionsexpanded.core', 'un
 # thèmes : domaine de l'audit -> famille
 $themes = @{ '01' = 'Other'; '02' = 'Interface'; '22' = 'Interface'; '23' = 'Interface'; '03' = 'Colons'; '14' = 'Colons'; '17' = 'Colons'
     '04' = 'Equipement'; '05' = 'Vehicules'; '06' = 'Biotech'; '07' = 'Ideologie'; '08' = 'Biotech'; '09' = 'Biomes'; '10' = 'Biomes'; '11' = 'Production'
-    '12' = 'Implants'; '13' = 'Construction'; '19' = 'Construction'; '15' = 'Factions'; '16' = 'Ideologie'; '18' = 'Factions'; '20' = 'Construction'; '21' = 'Construction'; '24' = 'Other' }
+    '12' = 'Medecine'; '13' = 'Construction'; '19' = 'Construction'; '15' = 'Factions'; '16' = 'Ideologie'; '18' = 'Factions'; '20' = 'Construction'; '21' = 'Construction'; '24' = 'Other' }
 
 function SeriesOf($r) {
     foreach ($ser in $series) { if ($r.packageId -match $ser.re) { return $ser } }
@@ -186,12 +186,12 @@ foreach ($r in $inv) {
 }
 # autres mods de ferny (outils et correctifs liés à Progression) : par auteur ; ses mods inactifs sont aussi listés
 foreach ($r in $inv) { if (-not $assign[$r.packageId] -and $r.packageId -match '^ferny\.') { $assign[$r.packageId] = 'Progression'; $reason[$r.packageId] = 'auteur ferny (Progression)' } }
-# thèmes reconnus au nom du mod : prison seulement, Hospitality et Gastronomy (invités, restaurant) -> Factions ; biosculpteur -> Implants ; enfants -> Biotech ; abattage -> Production ; animaux -> Biomes, sauf les constructions (lits, enclos…)
+# thèmes reconnus au nom du mod : prison seulement, Hospitality et Gastronomy (invités, restaurant) -> Factions ; biosculpteur -> Medecine ; enfants -> Biotech ; abattage -> Production ; animaux -> Biomes, sauf les constructions (lits, enclos…)
 foreach ($r in $inv) {
     if ($assign[$r.packageId]) { continue }
     if ($r.nom -match '(?i)prison|arrest') { $assign[$r.packageId] = 'Factions'; $reason[$r.packageId] = 'prison (nom du mod)' }
     elseif ($r.nom -match '(?i)\bhospitality\b|gastronomy') { $assign[$r.packageId] = 'Factions'; $reason[$r.packageId] = 'Hospitality / Gastronomy (nom du mod)' }
-    elseif ($r.nom -match '(?i)biosculpt|bioform|bioregen') { $assign[$r.packageId] = 'Implants'; $reason[$r.packageId] = 'biosculpteur (nom du mod)' }
+    elseif ($r.nom -match '(?i)biosculpt|bioform|bioregen') { $assign[$r.packageId] = 'Medecine'; $reason[$r.packageId] = 'biosculpteur (nom du mod)' }
     elseif ($r.nom -match '(?i)\bchild|\bkids?\b|growth (moment|speed|choice|tier)|parenting|\bcrib\b|floor ?drawing|daycare|orphanage') { $assign[$r.packageId] = 'Biotech'; $reason[$r.packageId] = 'enfants (nom du mod)' }
     elseif ($r.nom -match '(?i)slaughter|butcher') { $assign[$r.packageId] = 'Production'; $reason[$r.packageId] = 'abattage (nom du mod)' }
     elseif ($r.nom -match '(?i)animal|livestock|\btam(e|er|ing)\b|\btraining\b' -and $r.nom -notmatch '(?i)\bbeds?\b|\bpens?\b|barn|kennel|hutch|stable|cage|trough|fence|door') { $assign[$r.packageId] = 'Biomes'; $reason[$r.packageId] = 'animaux (nom du mod)' }
@@ -206,7 +206,7 @@ foreach ($r in $inv) {
     foreach ($k in $dlcKeywords) { if ($r.nom -match $k.re) { $assign[$r.packageId] = $k.f; $reason[$r.packageId] = "thème DLC $($k.f) (nom du mod)"; break } }
 }
 # anciennes familles regroupées
-$renamed = @{ Fortifications = 'Aoba'; DeadManSwitch = 'Aoba'; Exosuit = 'Aoba'; Cinders = 'Aoba'; Genes = 'Biotech' }
+$renamed = @{ Fortifications = 'Aoba'; DeadManSwitch = 'Aoba'; Exosuit = 'Aoba'; Cinders = 'Aoba'; Genes = 'Biotech'; Implants = 'Medecine' }
 foreach ($r in $inv) {
     if ($assign[$r.packageId]) { continue }
     $d = $dom[$r.packageId]; $ex = $existing[$r.packageId]

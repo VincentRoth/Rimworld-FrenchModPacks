@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+  <packageId>dibolic.FrenchModsPack.Medecine</packageId>
+  <name>Traductions françaises - médecine et implants</name>
+  <author>Dibolic</author>
+  <description>Traductions françaises de mods de médecine, d'implants, de prothèses et du biosculpteur. Principaux mods : Integrated Implants, Medical Expansion - Vaccines, Expanded Prosthetics and Organ Engineering - Forked, More Archotech Garbage (Continued), Medical System Expansion 2…
+
+Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
+
+Mods couverts :
+* [RH2] BCD: First Aid
+* Anima Bionics - Forked
+* Anima Reproductives
+* Bioform Matrix
+* Biosculpter Pod and Neural Supercharger Variations
+* Choose Your Medicine
+* Crypto Bionics [Forked]
+* Death Rattle Continued [1.2+]
+* Elite Bionics Framework
+* EPOE-Forked: Royalty DLC expansion
+* Expanded Prosthetics and Organ Engineering - Forked
+* Flush Biosculpter Tuning
+* Harvest Organs Post Mortem Continued
+* Healer Mech Serum Choice
+* Injured Carry
+* Integrated Implants
+* Integrated Implants - Crypto Bionics Modular Compatibility
+* Integrated Implants - EPOE Modular Compatibility
+* Integrated Implants Organ Conversion
+* Letter Permanent Injury
+* Life Support Continued [1.1+]
+* Malnutrition Reworked
+* Medical Expansion - Vaccines
+* Medical System Expansion 2
+* Mod Medicine Patch 1.6
+* More Archotech Garbage - Craftable Fragments (Continued)
+* More Archotech Garbage (Continued)
+* More Archotech Implants
+* More Useful Injection
+* Selective Bioregeneration
+* Self Surgery
+* Therapy (Continued)
+* Visible Cybernetics</description>
+  <supportedVersions>
+    <li>1.6</li>
+  </supportedVersions>
+  <loadAfter>
+    <li>rh2.bcds.first.aid</li>
+    <li>seti.victor.animabodies</li>
+    <li>nikolaijakobslock.animagenitals</li>
+    <li>bart.bioformmatrix</li>
+    <li>syrus.bpansvariations</li>
+    <li>kopp.chooseyourmedicine</li>
+    <li>echotidefish.cryptobionicsforked</li>
+    <li>troopersmith1.deathrattle</li>
+    <li>v1024.ebframework</li>
+    <li>vat.epoeforkedroyalty</li>
+    <li>vat.epoeforked</li>
+    <li>cyanobot.flushbiotuning</li>
+    <li>smuffle.harvestorganspostmortem</li>
+    <li>syrus.hmschoice</li>
+    <li>haecriver.injuredcarry</li>
+    <li>lts.i</li>
+    <li>asunib.cbiicompat</li>
+    <li>asunib.epoeiicompat</li>
+    <li>darian.iioc</li>
+    <li>buggy.rimworld.letterpermanentinjury</li>
+    <li>troopersmith1.lifesupport</li>
+    <li>godlyannihilator.malnutritionreworked</li>
+    <li>onofre150.me.vaccines</li>
+    <li>mse2.core</li>
+    <li>koth.modmedicinepatch</li>
+    <li>zal.magfragmentcrafting</li>
+    <li>zal.morearchotechgarbage</li>
+    <li>legendaryminuteman.mai</li>
+    <li>cn.moreusefulinjection</li>
+    <li>sambucher.selectivebioregeneration</li>
+    <li>alt4s.selfsurgery</li>
+    <li>orion.therapy</li>
+    <li>ghastly.visualcybernetics</li>
+  </loadAfter>
+</ModMetaData>

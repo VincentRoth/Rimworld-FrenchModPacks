@@ -604,3 +604,28 @@ ancient psycaster order;ordre des anciens;faction;membres : ancien, adepte ancie
 Mech-Mind;esprit mécanoïde;voie psychique;mech-lich = liche mécanique;VPE Mechanitor Sentinel;;validé;28/11/2026;
 bugmancer pheromones;stimulomone / gardomone / immunomone / furomone / analgomone / soignomone / persomone;état;mots-valises sur « phéromone »;VPE Bugmancer;;validé;28/11/2026;
 VFE Insectoids 2 creatures (provisoire);cuirassé / scarabée infernal / durapode / macromouche / impératrice / gigamite / tique titan / patriarche / reine;créature;utilisés dans VPE Bugmancer ; à confirmer à la traduction de VFE Insectoids 2;VPE Bugmancer, VFE Insectoids 2;;à valider;28/11/2026;
+vaccine / vaccinated / administer vaccine;vaccin / vacciné·e (contre…) / administrer un vaccin;état, objet;libellés « vaccin (grippe) » comme « nanovaccin (grippe) », « archovaccin (grippe) » et « vacciné (grippe) » (maladie entre parenthèses, sans article, pour la recherche et la cohérence), recette « fabriquer 5 vaccins (grippe) », décidé 29/11/2026;Medical Expansion - Vaccines;;validé;29/11/2026;
+nano-vaccine / archo-vaccine / nano-prophylactic;nanovaccin / archovaccin / nanoprophylactique;objet, état;préfixes soudés comme l'officiel (nanotech, archotech);Medical Expansion - Vaccines;;validé;29/11/2026;
+mechanite / mechanite stabilizer / mechanite neutraliser;mécanite / stabilisateur de mécanites / neutraliseur de mécanites;objet, état;;Medical Expansion - Vaccines;;validé;29/11/2026;
+mechanite types (sensory / fibrous / medical / berserker / trainer);sensorielles / fibreuses / médicales / berserk / dresseuses;état;;Medical Expansion - Vaccines;;validé;29/11/2026;
+nano shield / nano-shielded;nanobouclier / protégé par nanobouclier;état;;Medical Expansion - Vaccines;;validé;29/11/2026;
+archo-trojan;archotroyen;état;« troyen » = trojan informatique, soudé comme archovaccin;Medical Expansion - Vaccines;;validé;29/11/2026;
+metalhorror implant;implant d'horreur métallique;état;officiel Anomaly : « horreur métallique », « implantation d'horreur métallique »;Medical Expansion - Vaccines;implantation d'horreur métallique;validé;29/11/2026;
+modular (archotech implants);modulaire;implant;;Integrated Implants;;validé;29/11/2026;
+extra arm (left / right);bras supplémentaire (gauche / droit);implant;;Integrated Implants;;validé;29/11/2026;
+networked hand / foot / finger part;partie de main / de pied / de doigt en réseau;implant;;Medical System Expansion 2;;validé;29/11/2026;
+appendage;appendice;implant;;Visible Cybernetics;;validé;29/11/2026;
+tuberculosis / common cold / rabies / tetanus / sepsis;tuberculose / rhume / rage / tétanos / septicémie;maladie;noms usuels, absents de l'officiel, les maladies de l'officiel (grippe, peste, malaria…) sont reprises telles quelles;Medical Expansion - Vaccines;;validé;29/11/2026;
+dengue / Ebola / angina / pneumonia / conjunctivitis / hepatitis / otitis / Epstein-Barr virus;dengue / Ebola / angine / pneumonie / conjonctivite / hépatite / otite / virus d'Epstein-Barr;maladie;noms inventés du mod (Kindred-Dick, Hansen-Kampff, Voight-Bernstein, New Reschian fever, oripathy, necroa) : à décider;Medical Expansion - Vaccines;;validé;29/11/2026;
+hard leather;cuir durci;matériau;cuir bouilli à partir de patchwork;Talias Hard Leather and Concrete, VFE Medieval 2;;validé;29/11/2026;stuffAdjective « en cuir durci » à poser à la traduction de VFE Medieval 2
+boilpot (electric leather boilpot);bouilloire à cuir électrique;bâtiment;fait bouillir le patchwork en cuir durci;Talias Hard Leather and Concrete;;validé;29/11/2026;
+electric concrete maker;bétonnière électrique;bâtiment;broie, durcit et façonne des blocs de béton;Talias Hard Leather and Concrete;;validé;29/11/2026;
+electric cement press;presse à ciment électrique;bâtiment;;Ultimate Concrete Patcher;;validé;29/11/2026;
+press (concrete) / pressed concrete blocks;presser / blocs de béton pressé;recette;recettes « presser N blocs en N de béton » ; chunk = bloc de roche;Talias Hard Leather and Concrete, Ultimate Concrete Patcher;;validé;29/11/2026;
+Free (catégorie Architecte);Gratuit;interface;sols qui ne coûtent rien;Better Architect;Gratuit (Keyed Royalty);validé;29/11/2026;« libre » seulement pour les préceptes
+Synthetic (sols);Synthétique;interface;onglet Architecte;Better Architect;;validé;29/11/2026;
+Underground (stockage);Souterrain;interface;onglet Architecte;Better Architect;Souterrain (BiomeDef Core);validé;29/11/2026;
+repair zone;zone de réparation;bâtiment;;Orbital Trade Column;;validé;29/11/2026;cf. station de réparation
+Using ability: {0} (jobReportString VEF);Utilise la capacité : {0};interface;compte rendu de tâche, défaut du code de VEF;Vanilla Expanded Framework et tous les mods à capacités;;validé;29/11/2026;
+Doing an unknown recipe. (jobString par défaut);Réalise une recette inconnue.;interface;« réalise » comme « temps de réalisation » (officiel), pas « exécute »;Craftable Gravcore and Mech Chips;;validé;29/11/2026;
+Power Mode (GizmoLabel);Mode puissance;interface;jauge de chaudière / tourelle;Dubs Bad Hygiene, Gravtech;;validé;29/11/2026;

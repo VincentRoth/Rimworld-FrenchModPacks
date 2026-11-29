@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install extra PowerArm (left) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <RBSE_InstallLeftExtraPowerArm.label>installer un PowerArm supplémentaire (gauche)</RBSE_InstallLeftExtraPowerArm.label>
+
+  <!-- EN: Install an extra PowerArm (left). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_InstallLeftExtraPowerArm.description>Installe un PowerArm supplémentaire (gauche).</RBSE_InstallLeftExtraPowerArm.description>
+
+  <!-- EN: Install an extra PowerArm (left). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_InstallLeftExtraPowerArm.jobString>Installe le PowerArm supplémentaire (gauche).</RBSE_InstallLeftExtraPowerArm.jobString>
+
+  <!-- EN: remove extra PowerArm (left) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <RBSE_RemoveLeftExtraPowerArm.label>retirer un PowerArm supplémentaire (gauche)</RBSE_RemoveLeftExtraPowerArm.label>
+
+  <!-- EN: Remove extra PowerArm (left). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_RemoveLeftExtraPowerArm.description>Retire un PowerArm supplémentaire (gauche).</RBSE_RemoveLeftExtraPowerArm.description>
+
+  <!-- EN: Removing extra PowerArm (left). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_RemoveLeftExtraPowerArm.jobString>Retire le PowerArm supplémentaire (gauche).</RBSE_RemoveLeftExtraPowerArm.jobString>
+
+  <!-- EN: install extra PowerArm (right) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <RBSE_InstallRightExtraPowerArm.label>installer un PowerArm supplémentaire (droit)</RBSE_InstallRightExtraPowerArm.label>
+
+  <!-- EN: Install an extra PowerArm (right). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_InstallRightExtraPowerArm.description>Installe un PowerArm supplémentaire (droit).</RBSE_InstallRightExtraPowerArm.description>
+
+  <!-- EN: Installing extra PowerArm (right). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_InstallRightExtraPowerArm.jobString>Installe le PowerArm supplémentaire (droit).</RBSE_InstallRightExtraPowerArm.jobString>
+
+  <!-- EN: remove extra PowerArm (right) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <RBSE_RemoveRightExtraPowerArm.label>retirer un PowerArm supplémentaire (droit)</RBSE_RemoveRightExtraPowerArm.label>
+
+  <!-- EN: Remove extra PowerArm (right). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_RemoveRightExtraPowerArm.description>Retire un PowerArm supplémentaire (droit).</RBSE_RemoveRightExtraPowerArm.description>
+
+  <!-- EN: Removing extra PowerArm (right). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_RemoveRightExtraPowerArm.jobString>Retire le PowerArm supplémentaire (droit).</RBSE_RemoveRightExtraPowerArm.jobString>
+
+  <!-- EN: install extra Advanced PowerArm (left) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <RBSE_InstallLeftExtraAdvancedPowerArm.label>installer un PowerArm avancé supplémentaire (gauche)</RBSE_InstallLeftExtraAdvancedPowerArm.label>
+
+  <!-- EN: Install an extra Advanced PowerArm (left). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_InstallLeftExtraAdvancedPowerArm.description>Installe un PowerArm avancé supplémentaire (gauche).</RBSE_InstallLeftExtraAdvancedPowerArm.description>
+
+  <!-- EN: Install an extra Advanced PowerArm (left). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_InstallLeftExtraAdvancedPowerArm.jobString>Installe le PowerArm avancé supplémentaire (gauche).</RBSE_InstallLeftExtraAdvancedPowerArm.jobString>
+
+  <!-- EN: remove extra Advanced PowerArm (left) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
+  <RBSE_RemoveLeftExtraAdvancedPowerArm.label>retirer un PowerArm avancé supplémentaire (gauche)</RBSE_RemoveLeftExtraAdvancedPowerArm.label>
+
+  <!-- EN: Remove extra Advanced PowerArm (left). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_RemoveLeftExtraAdvancedPowerArm.description>Retire un PowerArm avancé supplémentaire (gauche).</RBSE_RemoveLeftExtraAdvancedPowerArm.description>
+
+  <!-- EN: Removing extra Advanced PowerArm (left). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_RemoveLeftExtraAdvancedPowerArm.jobString>Retire le PowerArm avancé supplémentaire (gauche).</RBSE_RemoveLeftExtraAdvancedPowerArm.jobString>
+
+  <!-- EN: install extra Advanced PowerArm (right) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <RBSE_InstallRightExtraAdvancedPowerArm.label>installer un PowerArm avancé supplémentaire (droit)</RBSE_InstallRightExtraAdvancedPowerArm.label>
+
+  <!-- EN: Install an extra Advanced PowerArm (right). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_InstallRightExtraAdvancedPowerArm.description>Installe un PowerArm avancé supplémentaire (droit).</RBSE_InstallRightExtraAdvancedPowerArm.description>
+
+  <!-- EN: Installing extra Advanced PowerArm (right). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_InstallRightExtraAdvancedPowerArm.jobString>Installe le PowerArm avancé supplémentaire (droit).</RBSE_InstallRightExtraAdvancedPowerArm.jobString>
+
+  <!-- EN: remove extra Advanced PowerArm (right) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~52 car. (EN: 38) max=52 soft -->
+  <RBSE_RemoveRightExtraAdvancedPowerArm.label>retirer un PowerArm avancé supplémentaire (droit)</RBSE_RemoveRightExtraAdvancedPowerArm.label>
+
+  <!-- EN: Remove extra Advanced PowerArm (right). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_RemoveRightExtraAdvancedPowerArm.description>Retire un PowerArm avancé supplémentaire (droit).</RBSE_RemoveRightExtraAdvancedPowerArm.description>
+
+  <!-- EN: Removing extra Advanced PowerArm (right). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_RemoveRightExtraAdvancedPowerArm.jobString>Retire le PowerArm avancé supplémentaire (droit).</RBSE_RemoveRightExtraAdvancedPowerArm.jobString>
+
+  <!-- EN: install extra Advanced bionic Arm (left) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <RBSE_InstallLeftExtraAdvancedBionicArm.label>installer un bras bionique avancé supplémentaire (gauche)</RBSE_InstallLeftExtraAdvancedBionicArm.label>
+
+  <!-- EN: Install an extra Advanced bionic Arm (left). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_InstallLeftExtraAdvancedBionicArm.description>Installe un bras bionique avancé supplémentaire (gauche).</RBSE_InstallLeftExtraAdvancedBionicArm.description>
+
+  <!-- EN: Install an extra Advanced bionic Arm (left). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_InstallLeftExtraAdvancedBionicArm.jobString>Installe le bras bionique avancé supplémentaire (gauche).</RBSE_InstallLeftExtraAdvancedBionicArm.jobString>
+
+  <!-- EN: remove extra Advanced bionic Arm (left) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~53 car. (EN: 39) max=53 soft -->
+  <RBSE_RemoveLeftExtraAdvancedBionicArm.label>retirer un bras bionique avancé supplémentaire (gauche)</RBSE_RemoveLeftExtraAdvancedBionicArm.label>
+
+  <!-- EN: Remove extra Advanced bionic Arm (left). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_RemoveLeftExtraAdvancedBionicArm.description>Retire un bras bionique avancé supplémentaire (gauche).</RBSE_RemoveLeftExtraAdvancedBionicArm.description>
+
+  <!-- EN: Removing extra Advanced bionic Arm (left). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_RemoveLeftExtraAdvancedBionicArm.jobString>Retire le bras bionique avancé supplémentaire (gauche).</RBSE_RemoveLeftExtraAdvancedBionicArm.jobString>
+
+  <!-- EN: install extra Advanced bionic Arm (right) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~56 car. (EN: 41) max=56 soft -->
+  <RBSE_InstallRightExtraAdvancedBionicArm.label>installer un bras bionique avancé supplémentaire (droit)</RBSE_InstallRightExtraAdvancedBionicArm.label>
+
+  <!-- EN: Install an extra Advanced bionic Arm (right). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_InstallRightExtraAdvancedBionicArm.description>Installe un bras bionique avancé supplémentaire (droit).</RBSE_InstallRightExtraAdvancedBionicArm.description>
+
+  <!-- EN: Installing extra Advanced bionic Arm (right). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_InstallRightExtraAdvancedBionicArm.jobString>Installe le bras bionique avancé supplémentaire (droit).</RBSE_InstallRightExtraAdvancedBionicArm.jobString>
+
+  <!-- EN: remove extra Advanced bionic Arm (right) -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~54 car. (EN: 40) max=54 soft -->
+  <RBSE_RemoveRightExtraAdvancedBionicArm.label>retirer un bras bionique avancé supplémentaire (droit)</RBSE_RemoveRightExtraAdvancedBionicArm.label>
+
+  <!-- EN: Remove extra Advanced bionic Arm (right). -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <RBSE_RemoveRightExtraAdvancedBionicArm.description>Retire un bras bionique avancé supplémentaire (droit).</RBSE_RemoveRightExtraAdvancedBionicArm.description>
+
+  <!-- EN: Removing extra Advanced bionic Arm (right). -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <RBSE_RemoveRightExtraAdvancedBionicArm.jobString>Retire le bras bionique avancé supplémentaire (droit).</RBSE_RemoveRightExtraAdvancedBionicArm.jobString>
+
+</LanguageData>

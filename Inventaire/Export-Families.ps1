@@ -45,8 +45,8 @@ $meta = [ordered]@{
         fr = "Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants" }
     Vehicules = @{ t = 'véhicules'; en = 'French translations for Vehicle Framework, Vanilla Vehicles Expanded, RimThunder and other vehicle mods.'
         fr = "Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, RimThunder et d'autres mods de véhicules" }
-    Implants = @{ t = 'implants et médecine'; en = 'French translations for implant, prosthetic, medical and biosculpter mods.'
-        fr = "Traductions françaises de mods d'implants, de prothèses, de médecine et du biosculpteur" }
+    Medecine = @{ t = 'médecine et implants'; en = 'French translations for medical, implant, prosthetic and biosculpter mods.'
+        fr = "Traductions françaises de mods de médecine, d'implants, de prothèses et du biosculpteur" }
     Equipement = @{ t = 'armes et équipement'; en = 'French translations for weapon, armour, apparel and equipment mods.'
         fr = "Traductions françaises de mods d'armes, d'armures, de vêtements et d'équipement" }
     Construction = @{ t = 'construction et mobilier'; en = 'French translations for building, floor, furniture, power and storage mods.'
