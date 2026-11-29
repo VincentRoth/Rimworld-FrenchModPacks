@@ -39,7 +39,7 @@ $sources = [ordered]@{
     'FrenchPack_Ideologie'       = @('godsfathermixtape.worksitesexpanded', 'mx.waymakers', 'anthitei.athsstylenorse.style')
     'FrenchPack_Biomes'          = @('wcb.landingzone', 'regrowth.botr.core', 'scurvyez.fabledcervidae')
     'FrenchPack_Interface'       = @('segaswolf.pawneditor.fork', 'ilyvion.loadingprogress', 'astryl.modernnotifications')
-    'FrenchPack_Other'           = @('notdvd.fraymod', 'frozensnowfox.frozensnowfoxtweaks', 'neronix17.tweaksgalore')
+    'FrenchPack_Other'           = @('DanZinagri.MMMM.Rebalances.StrongerEnemies', 'frozensnowfox.frozensnowfoxtweaks', 'neronix17.tweaksgalore')
 }
 $subtitles = [ordered]@{
     'FrenchPack_VanillaExpanded' = "S$([char]0xE9)rie Vanilla Expanded"

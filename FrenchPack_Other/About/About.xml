@@ -3,16 +3,13 @@
   <packageId>dibolic.FrenchModsPack.Other</packageId>
   <name>Traductions françaises - Autres mods</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods divers. Principaux mods : Fray of the Fog, [FSF] FrozenSnowFox Tweaks, Tweaks Galore, EBSG Framework, Eternal Pawns…
+  <description>Traductions françaises de mods divers. Principaux mods : [FSF] FrozenSnowFox Tweaks, Tweaks Galore, Need Bar Overflow, Many Many Many Mods Modularized - Rebalances - Stronger Enemies, Nightmare Core…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * [FSF] FrozenSnowFox Tweaks
 * [Og] Automatic Power Switch
-* EBSG Framework
-* Eternal Pawns
-* Fray of the Fog
 * Many Many Many Mods Modularized - Convergence - Genetics
 * Many Many Many Mods Modularized - Convergence - Items
 * Many Many Many Mods Modularized - Convergence - Other
@@ -28,14 +25,9 @@ Mods couverts :
 * Need Bar Overflow
 * Nightmare Core
 * OgreStack
-* Pathfinding Avoidance
 * Resource Dictionary
-* Rimworld Courier
-* Snap Out!
-* Stranger In Black Techlevel
 * Tabula Rasa
 * Tweaks Galore
-* Ultimate Colonist Name Generator
 * Un-Limited Reborn
 * XML Extensions</description>
   <supportedVersions>
@@ -44,9 +36,6 @@ Mods couverts :
   <loadAfter>
     <li>frozensnowfox.frozensnowfoxtweaks</li>
     <li>og.automaticpowerswitch</li>
-    <li>ebsg.framework</li>
-    <li>helldan.eternalpawns</li>
-    <li>notdvd.fraymod</li>
     <li>danzinagri.mmmm.convergence.genetics</li>
     <li>danzinagri.mmmm.convergence.items</li>
     <li>danzinagri.mmmm.convergence.other</li>
@@ -62,14 +51,9 @@ Mods couverts :
     <li>amch.needbaroverflow</li>
     <li>nightmare.core</li>
     <li>ogre.ogrestack</li>
-    <li>llunak.pathfindingavoidance</li>
     <li>scorpio.resourcedictionary</li>
-    <li>akaired.rimworldcourier</li>
-    <li>weilbyte.snapout</li>
-    <li>zal.sibtl</li>
     <li>neronix17.toolbox</li>
     <li>neronix17.tweaksgalore</li>
-    <li>hol.ultcolnames</li>
     <li>nuanki.unlimitedreborn</li>
     <li>imranfish.xmlextensions</li>
   </loadAfter>

@@ -1866,6 +1866,10 @@
                          "name":  "Discover Ancient Mechanitor Complex Ritual"
                      },
                      {
+                         "packageId":  "ebsg.framework",
+                         "name":  "EBSG Framework"
+                     },
+                     {
                          "packageId":  "asunib.enemymechanitors",
                          "name":  "Enemy Mechanitors"
                      },
@@ -1888,6 +1892,10 @@
                      {
                          "packageId":  "forien.naturalizegenome",
                          "name":  "Forien\u0027s Naturalize Genome"
+                     },
+                     {
+                         "packageId":  "notdvd.fraymod",
+                         "name":  "Fray of the Fog"
                      },
                      {
                          "packageId":  "redmattis.geneextractor",
@@ -2906,6 +2914,10 @@
                          "name":  "Don\u0027t Trash This"
                      },
                      {
+                         "packageId":  "helldan.eternalpawns",
+                         "name":  "Eternal Pawns"
+                     },
+                     {
                          "packageId":  "azravos.factioncustomizer",
                          "name":  "Faction Customizer"
                      },
@@ -3014,6 +3026,10 @@
                          "name":  "Research Commission"
                      },
                      {
+                         "packageId":  "akaired.rimworldcourier",
+                         "name":  "Rimworld Courier"
+                     },
+                     {
                          "packageId":  "mobius.royaltytweaks",
                          "name":  "Royalty Tweaks"
                      },
@@ -3064,6 +3080,10 @@
                      {
                          "packageId":  "scorpio.staggeredraids",
                          "name":  "Staggered Raids"
+                     },
+                     {
+                         "packageId":  "zal.sibtl",
+                         "name":  "Stranger In Black Techlevel"
                      },
                      {
                          "packageId":  "codex.tradebroadcast",
@@ -3202,6 +3222,10 @@
                          "name":  "Oracle + Erin\u0027s HD Tattoos"
                      },
                      {
+                         "packageId":  "llunak.pathfindingavoidance",
+                         "name":  "Pathfinding Avoidance"
+                     },
+                     {
                          "packageId":  "alma.reparableartificialparts",
                          "name":  "Reparable Artificial Parts"
                      },
@@ -3226,6 +3250,10 @@
                          "name":  "Smart Meditation"
                      },
                      {
+                         "packageId":  "weilbyte.snapout",
+                         "name":  "Snap Out!"
+                     },
+                     {
                          "packageId":  "psychofit.stridesskillsoverhaul",
                          "name":  "Strides: Skills Overhaul"
                      },
@@ -3240,6 +3268,10 @@
                      {
                          "packageId":  "shenanigans.tribaltattoos",
                          "name":  "Tribal Tattoos"
+                     },
+                     {
+                         "packageId":  "hol.ultcolnames",
+                         "name":  "Ultimate Colonist Name Generator"
                      },
                      {
                          "packageId":  "sk.unassignedbedsalert",
@@ -3926,18 +3958,6 @@
                          "name":  "[Og] Automatic Power Switch"
                      },
                      {
-                         "packageId":  "ebsg.framework",
-                         "name":  "EBSG Framework"
-                     },
-                     {
-                         "packageId":  "helldan.eternalpawns",
-                         "name":  "Eternal Pawns"
-                     },
-                     {
-                         "packageId":  "notdvd.fraymod",
-                         "name":  "Fray of the Fog"
-                     },
-                     {
                          "packageId":  "danzinagri.mmmm.convergence.genetics",
                          "name":  "Many Many Many Mods Modularized - Convergence - Genetics"
                      },
@@ -3998,24 +4018,8 @@
                          "name":  "OgreStack"
                      },
                      {
-                         "packageId":  "llunak.pathfindingavoidance",
-                         "name":  "Pathfinding Avoidance"
-                     },
-                     {
                          "packageId":  "scorpio.resourcedictionary",
                          "name":  "Resource Dictionary"
-                     },
-                     {
-                         "packageId":  "akaired.rimworldcourier",
-                         "name":  "Rimworld Courier"
-                     },
-                     {
-                         "packageId":  "weilbyte.snapout",
-                         "name":  "Snap Out!"
-                     },
-                     {
-                         "packageId":  "zal.sibtl",
-                         "name":  "Stranger In Black Techlevel"
                      },
                      {
                          "packageId":  "neronix17.toolbox",
@@ -4024,10 +4028,6 @@
                      {
                          "packageId":  "neronix17.tweaksgalore",
                          "name":  "Tweaks Galore"
-                     },
-                     {
-                         "packageId":  "hol.ultcolnames",
-                         "name":  "Ultimate Colonist Name Generator"
                      },
                      {
                          "packageId":  "nuanki.unlimitedreborn",

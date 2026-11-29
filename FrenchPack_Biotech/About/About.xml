@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biotech</packageId>
   <name>Traductions françaises - Biotech (gènes, mécanoïdes, enfants)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Childhood Backstories, Mechanitor Encounters, ReSplice: Charmweavers, Erin's Auraeyl, The Gilded Spiral - Brimstone Angels…
+  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Fray of the Fog, EBSG Framework, Childhood Backstories, Mechanitor Encounters, ReSplice: Charmweavers…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -19,12 +19,14 @@ Mods couverts :
 * Childhood Backstories
 * Civilian Mechlord Apparel
 * Discover Ancient Mechanitor Complex Ritual
+* EBSG Framework
 * Enemy Mechanitors
 * Enhanced Vat Learning
 * Erin's Auraeyl
 * Expensive Mechlink
 * Expertise Augmentation
 * Forien's Naturalize Genome
+* Fray of the Fog
 * Gene Extractor Tiers
 * Gene Fabrication
 * Gene Ledger
@@ -85,12 +87,14 @@ Mods couverts :
     <li>zylle.childboodbackstories</li>
     <li>gammacore.civilianmechlordapparel</li>
     <li>broms.mechanitorcomplexritual</li>
+    <li>ebsg.framework</li>
     <li>asunib.enemymechanitors</li>
     <li>ninagoblin.enhancedvatlearning</li>
     <li>erin.auraeyl</li>
     <li>futurplanet.expensivemechlink</li>
     <li>statistno1.expertiseaugmentation</li>
     <li>forien.naturalizegenome</li>
+    <li>notdvd.fraymod</li>
     <li>redmattis.geneextractor</li>
     <li>amch.eragon.hcgenefabrication</li>
     <li>zhuma.geneledger</li>

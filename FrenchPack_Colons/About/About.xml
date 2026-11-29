@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Colons</packageId>
   <name>Traductions françaises - Colons</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods sur les colons : romance, hygiène, apparence, compétences, comportement au combat. Principaux mods : Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance, Intimacy - Friends n' Lovers…
+  <description>Traductions françaises de mods sur les colons : romance, hygiène, apparence, compétences, comportement au combat. Principaux mods : Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance, Ultimate Colonist Name Generator…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -32,16 +32,19 @@ Mods couverts :
 * Morphs Assorted: Tattoos
 * One bed to sleep with all
 * Oracle + Erin's HD Tattoos
+* Pathfinding Avoidance
 * Reparable Artificial Parts
 * Romance &amp; Intimacy On The Rim
 * Romance On The Rim
 * RunAndGun - Continued
 * Sewage Tanks
 * Smart Meditation
+* Snap Out!
 * Strides: Skills Overhaul
 * Tech Tattoos
 * Titles For Me
 * Tribal Tattoos
+* Ultimate Colonist Name Generator
 * Unassigned Beds Alert
 * Vanilla Experimentals for Facial Animation
 * Way Better Romance
@@ -75,16 +78,19 @@ Mods couverts :
     <li>morphsassorted.facetattoos</li>
     <li>densevoid.onebedtosleepwithall</li>
     <li>oracle.erin.tattoos</li>
+    <li>llunak.pathfindingavoidance</li>
     <li>alma.reparableartificialparts</li>
     <li>mianreplicate.romanceandintimacyontherim</li>
     <li>telardo.romanceontherim</li>
     <li>memegoddess.runandgun</li>
     <li>mersid.sewagetanks</li>
     <li>puremj.mjrimmods.smartmeditation</li>
+    <li>weilbyte.snapout</li>
     <li>psychofit.stridesskillsoverhaul</li>
     <li>shenanigans.techtattoos</li>
     <li>zal.titlesforme</li>
     <li>shenanigans.tribaltattoos</li>
+    <li>hol.ultcolnames</li>
     <li>sk.unassignedbedsalert</li>
     <li>sd.fa.movingvanillaeyes</li>
     <li>divinederivative.romance</li>
