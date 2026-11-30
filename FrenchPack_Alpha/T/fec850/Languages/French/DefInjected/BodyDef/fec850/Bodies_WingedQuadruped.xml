@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: winged quadruped animal -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.label>quadrupède ailé</AA_WingedQuadrupedAnimalWithPawsAndTail.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -21,6 +26,26 @@
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.right_kidney.customLabel>rein droit</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.right_kidney.customLabel>
 
+  <!-- EN: first liver -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.first_liver.customLabel>premier foie</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.first_liver.customLabel>
+
+  <!-- EN: second liver -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.second_liver.customLabel>deuxième foie</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.second_liver.customLabel>
+
+  <!-- EN: third liver -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.third_liver.customLabel>troisième foie</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.third_liver.customLabel>
+
+  <!-- EN: fourth liver -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.fourth_liver.customLabel>quatrième foie</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.fourth_liver.customLabel>
+
   <!-- EN: left eye -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
@@ -40,6 +65,16 @@
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>oreille droite</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.Neck.parts.Head.parts.right_ear.customLabel>
+
+  <!-- EN: left wing -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.left_wing.customLabel>aile gauche</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.left_wing.customLabel>
+
+  <!-- EN: right wing -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.right_wing.customLabel>aile droite</AA_WingedQuadrupedAnimalWithPawsAndTail.corePart.parts.right_wing.customLabel>
 
   <!-- EN: front left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->

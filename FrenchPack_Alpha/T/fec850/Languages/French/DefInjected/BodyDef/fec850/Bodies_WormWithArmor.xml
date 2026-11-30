@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: worm with armor -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship2) : à relire -->
+  <AA_WormWithArmor.label>ver cuirassé</AA_WormWithArmor.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -20,5 +26,11 @@
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <AA_WormWithArmor.corePart.parts.AA_FourthWormSegment.parts.right_kidney.customLabel>rein droit</AA_WormWithArmor.corePart.parts.AA_FourthWormSegment.parts.right_kidney.customLabel>
+
+  <!-- EN: echolocation organ -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship2) : à relire -->
+  <AA_WormWithArmor.corePart.parts.SnakeHead.parts.echolocation_organ.customLabel>organe d'écholocalisation</AA_WormWithArmor.corePart.parts.SnakeHead.parts.echolocation_organ.customLabel>
 
 </LanguageData>

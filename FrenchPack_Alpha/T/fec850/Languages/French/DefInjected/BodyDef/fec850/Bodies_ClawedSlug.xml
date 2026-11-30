@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: slug -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AA_ClawedSlug.label>limace</AA_ClawedSlug.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -20,6 +25,11 @@
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <AA_ClawedSlug.corePart.parts.right_kidney.customLabel>rein droit</AA_ClawedSlug.corePart.parts.right_kidney.customLabel>
+
+  <!-- EN: carapace -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_ClawedSlug.corePart.parts.carapace.customLabel>carapace</AA_ClawedSlug.corePart.parts.carapace.customLabel>
 
   <!-- EN: front left claw -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->

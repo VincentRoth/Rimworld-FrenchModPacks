@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.label>gelée rouge</AA_RedGoo.label>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.labelPlural>gelées rouges</AA_RedGoo.labelPlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.labelMale>gelée rouge</AA_RedGoo.labelMale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.labelMalePlural>gelées rouges</AA_RedGoo.labelMalePlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.labelFemale>gelée rouge</AA_RedGoo.labelFemale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.labelFemalePlural>gelées rouges</AA_RedGoo.labelFemalePlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.0.label>gelée rouge</AA_RedGoo.lifeStages.0.label>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.1.label>gelée rouge</AA_RedGoo.lifeStages.1.label>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.2.label>gelée rouge</AA_RedGoo.lifeStages.2.label>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.0.labelPlural>gelées rouges</AA_RedGoo.lifeStages.0.labelPlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.1.labelPlural>gelées rouges</AA_RedGoo.lifeStages.1.labelPlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.2.labelPlural>gelées rouges</AA_RedGoo.lifeStages.2.labelPlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.0.labelMale>gelée rouge</AA_RedGoo.lifeStages.0.labelMale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.1.labelMale>gelée rouge</AA_RedGoo.lifeStages.1.labelMale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.2.labelMale>gelée rouge</AA_RedGoo.lifeStages.2.labelMale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.0.labelMalePlural>gelées rouges</AA_RedGoo.lifeStages.0.labelMalePlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.1.labelMalePlural>gelées rouges</AA_RedGoo.lifeStages.1.labelMalePlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.2.labelMalePlural>gelées rouges</AA_RedGoo.lifeStages.2.labelMalePlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.0.labelFemale>gelée rouge</AA_RedGoo.lifeStages.0.labelFemale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.1.labelFemale>gelée rouge</AA_RedGoo.lifeStages.1.labelFemale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.2.labelFemale>gelée rouge</AA_RedGoo.lifeStages.2.labelFemale>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.0.labelFemalePlural>gelées rouges</AA_RedGoo.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.1.labelFemalePlural>gelées rouges</AA_RedGoo.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: red goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AA_RedGoo.lifeStages.2.labelFemalePlural>gelées rouges</AA_RedGoo.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

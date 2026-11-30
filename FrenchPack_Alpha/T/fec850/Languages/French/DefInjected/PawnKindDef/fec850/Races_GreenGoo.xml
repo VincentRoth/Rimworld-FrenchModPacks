@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.label>gelée verte</AA_GreenGoo.label>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.labelPlural>gelées vertes</AA_GreenGoo.labelPlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.labelMale>gelée verte</AA_GreenGoo.labelMale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.labelMalePlural>gelées vertes</AA_GreenGoo.labelMalePlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.labelFemale>gelée verte</AA_GreenGoo.labelFemale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.labelFemalePlural>gelées vertes</AA_GreenGoo.labelFemalePlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.0.label>gelée verte</AA_GreenGoo.lifeStages.0.label>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.1.label>gelée verte</AA_GreenGoo.lifeStages.1.label>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.2.label>gelée verte</AA_GreenGoo.lifeStages.2.label>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.0.labelPlural>gelées vertes</AA_GreenGoo.lifeStages.0.labelPlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.1.labelPlural>gelées vertes</AA_GreenGoo.lifeStages.1.labelPlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.2.labelPlural>gelées vertes</AA_GreenGoo.lifeStages.2.labelPlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.0.labelMale>gelée verte</AA_GreenGoo.lifeStages.0.labelMale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.1.labelMale>gelée verte</AA_GreenGoo.lifeStages.1.labelMale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.2.labelMale>gelée verte</AA_GreenGoo.lifeStages.2.labelMale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.0.labelMalePlural>gelées vertes</AA_GreenGoo.lifeStages.0.labelMalePlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.1.labelMalePlural>gelées vertes</AA_GreenGoo.lifeStages.1.labelMalePlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.2.labelMalePlural>gelées vertes</AA_GreenGoo.lifeStages.2.labelMalePlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.0.labelFemale>gelée verte</AA_GreenGoo.lifeStages.0.labelFemale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.1.labelFemale>gelée verte</AA_GreenGoo.lifeStages.1.labelFemale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.2.labelFemale>gelée verte</AA_GreenGoo.lifeStages.2.labelFemale>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.0.labelFemalePlural>gelées vertes</AA_GreenGoo.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.1.labelFemalePlural>gelées vertes</AA_GreenGoo.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: green goo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_GreenGoo.lifeStages.2.labelFemalePlural>gelées vertes</AA_GreenGoo.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

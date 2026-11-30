@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.label>abomination de chair adulte</AA_MatureFleshbeast.label>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.labelPlural>abominations de chair adulte</AA_MatureFleshbeast.labelPlural>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.labelMale>abomination de chair adulte</AA_MatureFleshbeast.labelMale>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.labelMalePlural>abominations de chair adulte</AA_MatureFleshbeast.labelMalePlural>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.labelFemale>abomination de chair adulte</AA_MatureFleshbeast.labelFemale>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.labelFemalePlural>abominations de chair adulte</AA_MatureFleshbeast.labelFemalePlural>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.lifeStages.0.label>abomination de chair adulte</AA_MatureFleshbeast.lifeStages.0.label>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.lifeStages.0.labelPlural>abominations de chair adulte</AA_MatureFleshbeast.lifeStages.0.labelPlural>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.lifeStages.0.labelMale>abomination de chair adulte</AA_MatureFleshbeast.lifeStages.0.labelMale>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.lifeStages.0.labelMalePlural>abominations de chair adulte</AA_MatureFleshbeast.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.lifeStages.0.labelFemale>abomination de chair adulte</AA_MatureFleshbeast.lifeStages.0.labelFemale>
+
+  <!-- EN: mature fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_MatureFleshbeast.lifeStages.0.labelFemalePlural>abominations de chair adulte</AA_MatureFleshbeast.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

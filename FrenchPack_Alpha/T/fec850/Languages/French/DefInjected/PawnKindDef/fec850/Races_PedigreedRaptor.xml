@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.label>raptor à pedigree</AA_PedigreedRaptor.label>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.labelPlural>raptors à pedigree</AA_PedigreedRaptor.labelPlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.labelMale>raptor à pedigree</AA_PedigreedRaptor.labelMale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.labelMalePlural>raptors à pedigree</AA_PedigreedRaptor.labelMalePlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.labelFemale>raptor à pedigree</AA_PedigreedRaptor.labelFemale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.labelFemalePlural>raptors à pedigree</AA_PedigreedRaptor.labelFemalePlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.0.label>raptor à pedigree</AA_PedigreedRaptor.lifeStages.0.label>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.1.label>raptor à pedigree</AA_PedigreedRaptor.lifeStages.1.label>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.2.label>raptor à pedigree</AA_PedigreedRaptor.lifeStages.2.label>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.0.labelPlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.0.labelPlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.1.labelPlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.1.labelPlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.2.labelPlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.2.labelPlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.0.labelMale>raptor à pedigree</AA_PedigreedRaptor.lifeStages.0.labelMale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.1.labelMale>raptor à pedigree</AA_PedigreedRaptor.lifeStages.1.labelMale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.2.labelMale>raptor à pedigree</AA_PedigreedRaptor.lifeStages.2.labelMale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.0.labelMalePlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.0.labelMalePlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.1.labelMalePlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.1.labelMalePlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.2.labelMalePlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.2.labelMalePlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.0.labelFemale>raptor à pedigree</AA_PedigreedRaptor.lifeStages.0.labelFemale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.1.labelFemale>raptor à pedigree</AA_PedigreedRaptor.lifeStages.1.labelFemale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.2.labelFemale>raptor à pedigree</AA_PedigreedRaptor.lifeStages.2.labelFemale>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.0.labelFemalePlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.1.labelFemalePlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: pedigreed raptor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AA_PedigreedRaptor.lifeStages.2.labelFemalePlural>raptors à pedigree</AA_PedigreedRaptor.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

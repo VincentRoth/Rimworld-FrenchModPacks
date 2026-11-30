@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.label>vandale sombre</AA_DarkVandal.label>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.labelPlural>vandales sombres</AA_DarkVandal.labelPlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.labelMale>vandale sombre</AA_DarkVandal.labelMale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.labelMalePlural>vandales sombres</AA_DarkVandal.labelMalePlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.labelFemale>vandale sombre</AA_DarkVandal.labelFemale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.labelFemalePlural>vandales sombres</AA_DarkVandal.labelFemalePlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.0.label>vandale sombre</AA_DarkVandal.lifeStages.0.label>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.1.label>vandale sombre</AA_DarkVandal.lifeStages.1.label>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.2.label>vandale sombre</AA_DarkVandal.lifeStages.2.label>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.0.labelPlural>vandales sombres</AA_DarkVandal.lifeStages.0.labelPlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.1.labelPlural>vandales sombres</AA_DarkVandal.lifeStages.1.labelPlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.2.labelPlural>vandales sombres</AA_DarkVandal.lifeStages.2.labelPlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.0.labelMale>vandale sombre</AA_DarkVandal.lifeStages.0.labelMale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.1.labelMale>vandale sombre</AA_DarkVandal.lifeStages.1.labelMale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.2.labelMale>vandale sombre</AA_DarkVandal.lifeStages.2.labelMale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.0.labelMalePlural>vandales sombres</AA_DarkVandal.lifeStages.0.labelMalePlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.1.labelMalePlural>vandales sombres</AA_DarkVandal.lifeStages.1.labelMalePlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.2.labelMalePlural>vandales sombres</AA_DarkVandal.lifeStages.2.labelMalePlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.0.labelFemale>vandale sombre</AA_DarkVandal.lifeStages.0.labelFemale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.1.labelFemale>vandale sombre</AA_DarkVandal.lifeStages.1.labelFemale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.2.labelFemale>vandale sombre</AA_DarkVandal.lifeStages.2.labelFemale>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.0.labelFemalePlural>vandales sombres</AA_DarkVandal.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.1.labelFemalePlural>vandales sombres</AA_DarkVandal.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: dark vandal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AA_DarkVandal.lifeStages.2.labelFemalePlural>vandales sombres</AA_DarkVandal.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

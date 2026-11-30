@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.label>colosse verdoyant</AA_OvergrownColossus.label>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.labelPlural>colosses verdoyants</AA_OvergrownColossus.labelPlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.labelMale>colosse verdoyant</AA_OvergrownColossus.labelMale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.labelMalePlural>colosses verdoyants</AA_OvergrownColossus.labelMalePlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.labelFemale>colosse verdoyant</AA_OvergrownColossus.labelFemale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.labelFemalePlural>colosses verdoyants</AA_OvergrownColossus.labelFemalePlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.0.label>colosse verdoyant</AA_OvergrownColossus.lifeStages.0.label>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.1.label>colosse verdoyant</AA_OvergrownColossus.lifeStages.1.label>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.2.label>colosse verdoyant</AA_OvergrownColossus.lifeStages.2.label>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.0.labelPlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.0.labelPlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.1.labelPlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.1.labelPlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.2.labelPlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.2.labelPlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.0.labelMale>colosse verdoyant</AA_OvergrownColossus.lifeStages.0.labelMale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.1.labelMale>colosse verdoyant</AA_OvergrownColossus.lifeStages.1.labelMale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.2.labelMale>colosse verdoyant</AA_OvergrownColossus.lifeStages.2.labelMale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.0.labelMalePlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.0.labelMalePlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.1.labelMalePlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.1.labelMalePlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.2.labelMalePlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.2.labelMalePlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.0.labelFemale>colosse verdoyant</AA_OvergrownColossus.lifeStages.0.labelFemale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.1.labelFemale>colosse verdoyant</AA_OvergrownColossus.lifeStages.1.labelFemale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.2.labelFemale>colosse verdoyant</AA_OvergrownColossus.lifeStages.2.labelFemale>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.0.labelFemalePlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.1.labelFemalePlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: overgrown colossus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_OvergrownColossus.lifeStages.2.labelFemalePlural>colosses verdoyants</AA_OvergrownColossus.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

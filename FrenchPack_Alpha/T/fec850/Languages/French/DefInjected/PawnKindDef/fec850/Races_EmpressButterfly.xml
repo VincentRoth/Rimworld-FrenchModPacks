@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.label>larve de papillon impératrice</AA_EmpressButterflyLarva.label>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.labelPlural>larves de papillon impératrice</AA_EmpressButterflyLarva.labelPlural>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.labelMale>larve de papillon impératrice</AA_EmpressButterflyLarva.labelMale>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.labelMalePlural>larves de papillon impératrice</AA_EmpressButterflyLarva.labelMalePlural>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.labelFemale>larve de papillon impératrice</AA_EmpressButterflyLarva.labelFemale>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.labelFemalePlural>larves de papillon impératrice</AA_EmpressButterflyLarva.labelFemalePlural>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.lifeStages.0.label>larve de papillon impératrice</AA_EmpressButterflyLarva.lifeStages.0.label>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.lifeStages.0.labelPlural>larves de papillon impératrice</AA_EmpressButterflyLarva.lifeStages.0.labelPlural>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.lifeStages.0.labelMale>larve de papillon impératrice</AA_EmpressButterflyLarva.lifeStages.0.labelMale>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.lifeStages.0.labelMalePlural>larves de papillon impératrice</AA_EmpressButterflyLarva.lifeStages.0.labelMalePlural>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.lifeStages.0.labelFemale>larve de papillon impératrice</AA_EmpressButterflyLarva.lifeStages.0.labelFemale>
+
+  <!-- EN: Empress butterfly larva -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AA_EmpressButterflyLarva.lifeStages.0.labelFemalePlural>larves de papillon impératrice</AA_EmpressButterflyLarva.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.label>papillon impératrice</AA_EmpressButterfly.label>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.labelPlural>papillons impératrices</AA_EmpressButterfly.labelPlural>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.labelMale>papillon impératrice</AA_EmpressButterfly.labelMale>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.labelMalePlural>papillons impératrices</AA_EmpressButterfly.labelMalePlural>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.labelFemale>papillon impératrice</AA_EmpressButterfly.labelFemale>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.labelFemalePlural>papillons impératrices</AA_EmpressButterfly.labelFemalePlural>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.lifeStages.0.label>papillon impératrice</AA_EmpressButterfly.lifeStages.0.label>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.lifeStages.0.labelPlural>papillons impératrices</AA_EmpressButterfly.lifeStages.0.labelPlural>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.lifeStages.0.labelMale>papillon impératrice</AA_EmpressButterfly.lifeStages.0.labelMale>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.lifeStages.0.labelMalePlural>papillons impératrices</AA_EmpressButterfly.lifeStages.0.labelMalePlural>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.lifeStages.0.labelFemale>papillon impératrice</AA_EmpressButterfly.lifeStages.0.labelFemale>
+
+  <!-- EN: Empress butterfly -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AA_EmpressButterfly.lifeStages.0.labelFemalePlural>papillons impératrices</AA_EmpressButterfly.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

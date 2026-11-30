@@ -253,6 +253,8 @@
     <li IfModActive="vanillaexpanded.vwec" IfModActiveAll="ferny.progressionarsenal">T/00913e</li>
     <!-- vanillaexpanded.vweft avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vweft" IfModActiveAll="cruesoe.progressionlessarsenal">T/013521</li>
+    <!-- commun sarg.alphaanimals + vanillastorytellersexpanded.winstonwave -->
+    <li IfModActive="sarg.alphaanimals,vanillastorytellersexpanded.winstonwave" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/02f118</li>
     <!-- oskarpotocki.vfe.empire avec smxrez.permitsreexamined -->
     <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="smxrez.permitsreexamined">T/05ba7e</li>
     <!-- oskarpotocki.vanillafactionsexpanded.settlersmodule avec ferny.progressionscenarios -->

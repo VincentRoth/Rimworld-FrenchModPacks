@@ -1,10 +1,51 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: black volcanic sand -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <AB_BlackPebbles.label>sable volcanique noir</AB_BlackPebbles.label>
+
+  <!-- EN: rough obsidian -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <AB_Obsidian.label>obsidienne brute</AB_Obsidian.label>
+
+  <!-- EN: solidifying lava -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <AB_SolidifiedLava.label>lave en solidification</AB_SolidifiedLava.label>
+
+  <!-- EN: hardened grass -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <AB_HardenedGrass.label>herbe durcie</AB_HardenedGrass.label>
+
+  <!-- EN: fertile volcanic soil -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <AB_HardenedGrassFertile.label>terre volcanique fertile</AB_HardenedGrassFertile.label>
+
   <!-- EN: water -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <AB_LiquidLava.tools.water.label>eau</AB_LiquidLava.tools.water.label>
+
+  <!-- EN: lava lake -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <AB_LiquidLava.label>lac de lave</AB_LiquidLava.label>
+
+  <!-- EN: volcanic stony soil -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <AB_VolcanicGravel.label>sol rocailleux volcanique</AB_VolcanicGravel.label>
+
+  <!-- EN: gravel -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vexploratione) : à relire -->
+  <AB_VolcanicGravel.tools.gravel.label>du gravier</AB_VolcanicGravel.tools.gravel.label>
 
 </LanguageData>

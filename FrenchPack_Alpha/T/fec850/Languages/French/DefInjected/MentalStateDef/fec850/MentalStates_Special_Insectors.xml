@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sunlight disorientation -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <AA_PhotosensitiveExoskeleton.label>désorientation au soleil</AA_PhotosensitiveExoskeleton.label>
+
+  <!-- EN: disoriented in sunlight -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
+  <AA_PhotosensitiveExoskeleton.beginLetterLabel>désorientation au soleil</AA_PhotosensitiveExoskeleton.beginLetterLabel>
+
+  <!-- EN: {0} is disoriented in sunlight. -->
+  <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) -->
+  <!-- Conserver tels quels : {0} -->
+  <AA_PhotosensitiveExoskeleton.beginLetter>{0} est désorienté{0_gender ? : e} par la lumière du soleil.</AA_PhotosensitiveExoskeleton.beginLetter>
+
+  <!-- EN: {0} is no longer disoriented in sunlight. -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <!-- Conserver tels quels : {0} -->
+  <AA_PhotosensitiveExoskeleton.recoveryMessage>{0} n'est plus désorienté{0_gender ? : e} par la lumière du soleil.</AA_PhotosensitiveExoskeleton.recoveryMessage>
+
+  <!-- EN: Mental state: Disoriented in sunlight -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <AA_PhotosensitiveExoskeleton.baseInspectLine>État mental : désorientation au soleil</AA_PhotosensitiveExoskeleton.baseInspectLine>
+
+</LanguageData>
