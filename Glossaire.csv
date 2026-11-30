@@ -1,6 +1,6 @@
 ﻿anglais;francais;type;contexte;mods;officiel;statut;date;remarque
 pawn;colon;général;personnage du joueur ou PNJ;Core;colon;validé;17/11/2026;jamais « pion »
-mechanitor;mechanitor;personnage;colon relié aux mécanoïdes;Biotech;mechanitor;validé;17/11/2026;reste en anglais
+mechanitor;méchanitor;personnage;colon relié aux mécanoïdes;Biotech;méchanitor;validé;30/11/2026;forme officielle (archives françaises de Biotech : 130 occurrences, 0 « mécanitor ») ; remplace « reste en anglais » ; harmoniser les autres mods (Dette §1)
 mechlink;mécalien;implant;implant du mechanitor;Biotech;mécalien;validé;17/11/2026;
 gravship;vaisseau gravitationnel;bâtiment;vaisseau volant d'Odyssey;Odyssey;vaisseau gravitationnel;validé;19/11/2026;forme courte « vaisseau », « équipage du vaisseau »
 drop pod;capsule de largage;objet;;Core;capsule de largage;validé;17/11/2026;
@@ -679,3 +679,15 @@ haunter / selenian;hanteur / sélénien;terme;eidoloid haunter = eidoloid hanteu
 armes uniques (letheblade, falx…);noms de modèles gardés;objet;;Fray of the Fog;;validé;29/11/2026;décision de l'utilisateur
 mech (libellés de stats EBSG);mécas;terme;abréviation de « mécanoïde » dans les libellés de stats limités à 22 caractères, suffixe × (facteur) ou + (décalage);EBSG Framework;;validé;29/11/2026;décision de l'utilisateur
 stat factor / offset (EBSG);× / + (×+ pour un décalage de facteur);terme;exemple : dégâts infligés mécas ×;EBSG Framework;;validé;29/11/2026;décision de l'utilisateur
+tweak (mods de réglages);ajustement;terme;FSF Tweaks et Tweaks Galore;FSF Tweaks / Tweaks Galore;;validé;30/11/2026;
+skyfaller;chute du ciel;terme;pas d'officiel;FSF Tweaks;;validé;30/11/2026;
+initiate lovin;initiative amoureuse;gène;description : faire l'amour;FSF Tweaks;;validé;30/11/2026;
+twin birth;gémellité;gène;;FSF Tweaks;;validé;30/11/2026;
+linkables / chat on comms / pathing cost;éléments reliables / bavarder en com / coût de passage;terme;;FSF Tweaks;;validé;30/11/2026;
+highmate;psycharmeur;xénotype;officiel Biotech, Anthrosonae : psycharmeurs filles-chats;FSF Tweaks;;validé;30/11/2026;
+meditation focus (objet) / meditation focus strength (curseur);foyer de méditation / puissance de méditation;terme;décision de l'utilisateur du 30/11/2026 pour le curseur;FSF Tweaks;;validé;30/11/2026;
+gloomlight / darklight;lueur sombre / lumière tamisée;objet;darklight officiel;Tweaks Galore;;validé;30/11/2026;
+tainted apparel / flatten / favor / dignified meditation / restock;vêtements souillés / aplanir / faveur / méditation digne / réassort;terme;techprint gardé;Tweaks Galore;;validé;30/11/2026;
+Megasloth to Megatherium;gardé en anglais;terme;l'officiel français dit déjà mégathérium (megasloth);Tweaks Galore;;validé;30/11/2026;
+mudstone / sky steel / sanity;argilite / acier céleste / santé mentale;terme;;MMMM;;validé;30/11/2026;
+highthrall;haut-thrall;terme;thrall gardé comme dans le glossaire VPE;MMMM;;validé;30/11/2026;

@@ -3,8 +3,26 @@
   <v1.6>
     <!-- frozensnowfox.frozensnowfoxtweaks -->
     <li IfModActive="frozensnowfox.frozensnowfoxtweaks">T/dadb33</li>
+    <!-- og.automaticpowerswitch -->
+    <li IfModActive="og.automaticpowerswitch">T/94180a</li>
+    <!-- danzinagri.mmmm.convergence.genetics -->
+    <li IfModActive="danzinagri.mmmm.convergence.genetics">T/428c3b</li>
+    <!-- danzinagri.mmmm.convergence.items -->
+    <li IfModActive="danzinagri.mmmm.convergence.items">T/adb399</li>
+    <!-- danzinagri.mmmm.convergence.other -->
+    <li IfModActive="danzinagri.mmmm.convergence.other">T/3fd5c7</li>
     <!-- danzinagri.mmmm.integrations.buildings -->
     <li IfModActive="danzinagri.mmmm.integrations.buildings">T/c925ed</li>
+    <!-- danzinagri.mmmm.integrations.factions -->
+    <li IfModActive="danzinagri.mmmm.integrations.factions">T/a3d3e0</li>
+    <!-- danzinagri.mmmm.integrations.genetics -->
+    <li IfModActive="danzinagri.mmmm.integrations.genetics">T/90f2ec</li>
+    <!-- danzinagri.mmmm.integrations.ideology -->
+    <li IfModActive="danzinagri.mmmm.integrations.ideology">T/fced78</li>
+    <!-- danzinagri.mmmm.integrations.items -->
+    <li IfModActive="danzinagri.mmmm.integrations.items">T/f5789e</li>
+    <!-- danzinagri.mmmm.integrations.other -->
+    <li IfModActive="danzinagri.mmmm.integrations.other">T/9e8697</li>
     <!-- danzinagri.mmmm.rebalances.strongerenemies -->
     <li IfModActive="danzinagri.mmmm.rebalances.strongerenemies">T/38ff77</li>
     <!-- me.nanz.moreusefulcrumbled -->
@@ -27,5 +45,9 @@
     <li IfModActive="nuanki.unlimitedreborn">T/6a31b1</li>
     <!-- imranfish.xmlextensions -->
     <li IfModActive="imranfish.xmlextensions">T/6bfa78</li>
+    <!-- vanillaracesexpanded.insector avec danzinagri.mmmm.convergence.genetics -->
+    <li IfModActive="vanillaracesexpanded.insector" IfModActiveAll="danzinagri.mmmm.convergence.genetics" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">T/2ea296</li>
+    <!-- sarg.alphagenes avec danzinagri.mmmm.convergence.genetics -->
+    <li IfModActive="sarg.alphagenes" IfModActiveAll="danzinagri.mmmm.convergence.genetics" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/f9cb2d</li>
   </v1.6>
 </loadFolders>

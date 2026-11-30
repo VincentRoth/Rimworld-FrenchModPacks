@@ -8,7 +8,7 @@
       - Syntaxe : raccourcis non développés (§, }P{), {X_gender ? ...} sans « : », accolades ou crochets
         non appariés, « S'[X_pronoun] » (donnerait « S'elle »), « [X_objective] a » (donnerait « la a »),
         TODO laissé dans un texte ;
-      - Termes : vie-morte, stellique, cataphractaire, pion, méca, méchanitor, « mécha » hors famille Aoba,
+      - Termes : vie-morte, stellique, cataphractaire, pion, méca, mechanitor ou mécanitor (officiel : méchanitor), « mécha » hors famille Aoba,
         message des navettes au masculin, tiret long ;
       - Majuscules des libellés (label en majuscule, hors types affichés tels quels, Conventions §2) ;
       - Descriptions de recherche à l'infinitif, jobString au nom (« Fabrication de… ») ;
@@ -91,7 +91,7 @@ $termRules = @(
     @{ n = 'stellique / cataphractaire (officiel : stellaire, cataphracte)'; r = '(?i)stellique|cataphractaire' },
     @{ n = 'pion (officiel : colon)'; r = '(?i)\bpions?\b' },
     @{ n = 'méca (mécanoïde, ou mécha dans Aoba)'; r = '(?i)\b(?:bio)?mécas?\b' },
-    @{ n = 'méchanitor (officiel : mechanitor)'; r = '(?i)m(?:é|é)chanitor' },
+    @{ n = 'mechanitor laissé en anglais ou mécanitor (officiel : méchanitor)'; r = '(?<![A-Za-z_é])mechanitors?(?![A-Za-z_])|(?i)mécanitor' },
     @{ n = 'griffe motorisée (officiel : griffe énergétique)'; r = '(?i)griffes? motoris' },
     @{ n = 'chaleur neurale (officiel : échauffement neuronal)'; r = '(?i)chaleur neurale' },
     @{ n = 'psylien (officiel : lien psychique)'; r = '(?i)psylien' },
