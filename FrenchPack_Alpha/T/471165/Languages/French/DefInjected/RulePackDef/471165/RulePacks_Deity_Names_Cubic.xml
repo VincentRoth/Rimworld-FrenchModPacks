@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_deityName->The Cube</li>
+    <li>r_deityName->The Tetragold</li>
+    <li>r_deityName->The Auric Sanctum</li>
+    <li>r_deityName->The Gilded Ascendancy</li>
+    <li>r_deityName->The Archonic Reliquary</li>
+    <li>r_deityName->The Golden Luminae Devotion</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AM_NamerDeityCubic.rulePack.rulesStrings>
+    <li>r_deityName-&gt;le Cube</li>
+    <li>r_deityName-&gt;le Tétra-or</li>
+    <li>r_deityName-&gt;le Sanctuaire aurique</li>
+    <li>r_deityName-&gt;l'Ascendance dorée</li>
+    <li>r_deityName-&gt;le Reliquaire archonique</li>
+    <li>r_deityName-&gt;la Dévotion des lumières d'or</li>
+  </AM_NamerDeityCubic.rulePack.rulesStrings>
+
+</LanguageData>

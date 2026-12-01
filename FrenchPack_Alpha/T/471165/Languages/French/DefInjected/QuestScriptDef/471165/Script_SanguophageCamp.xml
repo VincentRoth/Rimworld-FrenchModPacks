@@ -1,9 +1,52 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: 
+    <li>questName(priority=1)->[camp] [discovered]</li>
+    <li>camp->Sanguophage camp</li>
+    <li>camp->Sanguophage den</li>
+    <li>camp->Sanguophage lair</li>
+    <li>camp->Sanguophage mausoleum</li>
+    <li>discovered->discovered</li>
+    <li>discovered->found</li>
+    <li>discovered->located</li>
+    <li>discovered->brought to light</li>
+    <li>discovered->tracked down</li>
+    <li>discovered->unearthed</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [camp] [discovered] -->
+  <AM_OpportunitySite_SanguophageCamp.questNameRules.rulesStrings>
+    <li>questName(priority=1)-&gt;[camp] [discovered]</li>
+    <li>camp-&gt;Camp de sanguophages</li>
+    <li>camp-&gt;Antre de sanguophages</li>
+    <li>camp-&gt;Repaire de sanguophages</li>
+    <li>camp-&gt;Mausolée de sanguophages</li>
+    <li>discovered-&gt;découvert</li>
+    <li>discovered-&gt;trouvé</li>
+    <li>discovered-&gt;localisé</li>
+    <li>discovered-&gt;mis au jour</li>
+    <li>discovered-&gt;débusqué</li>
+    <li>discovered-&gt;déterré</li>
+  </AM_OpportunitySite_SanguophageCamp.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(askerIsNull==true)->Our trackers have discovered footprints that seem to lead to a Sanguophage camp nestled near [map_definite]. The area shows signs of recent activity, and it seems the camp may be built around an old crypt. These creatures are a danger to all, and their lair might hold valuable relics or technology worth recovering. Be prepared for resistance, as the Sanguophages will not give up their stronghold without a fight.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [map_definite] -->
+  <AM_OpportunitySite_SanguophageCamp.questDescriptionRules.rulesStrings>
+    <li>questDescription(askerIsNull==true)-&gt;Nos pisteurs ont découvert des empreintes qui semblent mener à un camp de sanguophages niché près de [map_definite]. La zone présente des signes d'activité récente, et le camp semble construit autour d'une vieille crypte. Ces créatures sont un danger pour tous, et leur repaire pourrait renfermer des reliques ou une technologie précieuses à récupérer. Attendez-vous à de la résistance : les sanguophages ne céderont pas leur bastion sans se battre.</li>
+  </AM_OpportunitySite_SanguophageCamp.questDescriptionRules.rulesStrings>
+
   <!-- EN: Quest expired: [resolvedQuestName] -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Conserver tels quels : [resolvedQuestName] -->
   <AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Intercepted communications indicate the sanguophage camp has seemingly vanished without a trace. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des communications interceptées indiquent que le camp de sanguophages a apparemment disparu sans laisser de trace. La quête « [resolvedQuestName] » a expiré.</AM_OpportunitySite_SanguophageCamp.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

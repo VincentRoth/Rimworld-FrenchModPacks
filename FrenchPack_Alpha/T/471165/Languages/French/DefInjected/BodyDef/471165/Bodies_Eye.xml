@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_EyeBody.label>œil</AM_EyeBody.label>
+
+  <!-- EN: stomach pouch -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_EyeBody.corePart.parts.stomach_pouch.customLabel>poche stomacale</AM_EyeBody.corePart.parts.stomach_pouch.customLabel>
+
+  <!-- EN: gastrovascular cavity -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_EyeBody.corePart.parts.gastrovascular_cavity.customLabel>cavité gastrovasculaire</AM_EyeBody.corePart.parts.gastrovascular_cavity.customLabel>
+
+  <!-- EN: eye -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~6 car. (EN: 3) max=6 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_EyeBody.corePart.parts.Head.parts.eye.customLabel>œil</AM_EyeBody.corePart.parts.Head.parts.eye.customLabel>
+
+  <!-- EN: first tentacle -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_EyeBody.corePart.parts.first_tentacle.customLabel>premier tentacule</AM_EyeBody.corePart.parts.first_tentacle.customLabel>
+
+  <!-- EN: second tentacle -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_EyeBody.corePart.parts.second_tentacle.customLabel>deuxième tentacule</AM_EyeBody.corePart.parts.second_tentacle.customLabel>
+
+  <!-- EN: third tentacle -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_EyeBody.corePart.parts.third_tentacle.customLabel>troisième tentacule</AM_EyeBody.corePart.parts.third_tentacle.customLabel>
+
+</LanguageData>
