@@ -2,6 +2,19 @@
 <LanguageData>
 
   <!-- EN: 
+    <li>r_name->[firstName] [lastName]</li>
+    <li>firstName->[Forsaken]</li>
+    <li>lastName->[Forsaken]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [firstName] [lastName] [Forsaken] -->
+  <AG_NamerPersonForsaken.rulePack.rulesStrings>
+    <li>r_name-&gt;[firstName] [lastName]</li>
+    <li>firstName-&gt;[Forsaken]</li>
+    <li>lastName-&gt;[Forsaken]</li>
+  </AG_NamerPersonForsaken.rulePack.rulesStrings>
+
+  <!-- EN: 
     <li>Forsaken->Names/Names_Forsakens</li>
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->

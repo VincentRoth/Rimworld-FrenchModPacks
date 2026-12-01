@@ -39,6 +39,8 @@
     <li IfModActive="sarg.alphavehiclesneolithic">T/f91ce5</li>
     <!-- matsay.forsakenfaction -->
     <li IfModActive="matsay.forsakenfaction">T/9cef0e</li>
+    <!-- aury.chipdowngrading -->
+    <li IfModActive="aury.chipdowngrading">T/227850</li>
     <!-- smxrez.sastarfireboss -->
     <li IfModActive="smxrez.sastarfireboss">T/6802ec</li>
     <!-- danzinagri.vpe.ravagerreimagined -->
@@ -75,6 +77,8 @@
     <li IfModActive="matsay.forsakenfaction,sarg.alphabiomes">T/525831</li>
     <!-- sarg.alphacrafts avec ferny.progressionkitchen -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionkitchen">T/5fabb0</li>
+    <!-- sarg.alphagenes sans ferny.progressionscenarios -->
+    <li IfModActive="sarg.alphagenes" IfModNotActive="ferny.progressionscenarios">T/66173f</li>
     <!-- smxrez.sastarfireboss avec cruesoe.progressionlessrobotics -->
     <li IfModActive="smxrez.sastarfireboss" IfModActiveAll="cruesoe.progressionlessrobotics">T/6c0918</li>
     <!-- sarg.alphamechs avec cruesoe.progressionlessrobotics -->
@@ -85,14 +89,22 @@
     <li IfModActive="sarg.alphaimplants" IfModActiveAll="cruesoe.progressionlessbionics">T/9d80f8</li>
     <!-- sarg.alphapropsparks avec ferny.progressionfurniture -->
     <li IfModActive="sarg.alphapropsparks" IfModActiveAll="ferny.progressionfurniture">T/a37799</li>
+    <!-- sarg.alphamechs sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
+    <li IfModActive="sarg.alphamechs" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">T/a67c2a</li>
     <!-- sarg.alphacrafts avec cruesoe.progressionlesskitchen -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="cruesoe.progressionlesskitchen">T/a92774</li>
     <!-- smxrez.sastarfireboss avec ferny.progressionrobotics2 -->
     <li IfModActive="smxrez.sastarfireboss" IfModActiveAll="ferny.progressionrobotics2">T/b346f1</li>
     <!-- sarg.alphagenes avec ferny.progressionscenarios -->
     <li IfModActive="sarg.alphagenes" IfModActiveAll="ferny.progressionscenarios">T/bc97cd</li>
+    <!-- sarg.alphagenes sans ferny.progressiongenetics -->
+    <li IfModActive="sarg.alphagenes" IfModNotActive="ferny.progressiongenetics">T/bd2a05</li>
     <!-- commun sarg.alphaanimals + sarg.alphabiomes + sarg.alphamemes -->
     <li IfModActive="sarg.alphaanimals,sarg.alphabiomes,sarg.alphamemes">T/bff9c4</li>
+    <!-- sarg.alphagenes sans danzinagri.mmmm.convergence.genetics -->
+    <li IfModActive="sarg.alphagenes" IfModNotActive="danzinagri.mmmm.convergence.genetics">T/c08a94</li>
+    <!-- sarg.alphaimplants sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="sarg.alphaimplants" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/da01f8</li>
     <!-- sarg.alphaanimals avec cruesoe.progressionlesspower -->
     <li IfModActive="sarg.alphaanimals" IfModActiveAll="cruesoe.progressionlesspower">T/e61080</li>
     <!-- sarg.alphacrafts avec ferny.progressionproduction -->

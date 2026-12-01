@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: light alpha mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <AM_WorkerStandardMechtech.label>mécanoïdes alpha légers</AM_WorkerStandardMechtech.label>
+  <!-- EN: Light specialized worker mechs that can do work types from other mods, as well as light attack mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AM_WorkerStandardMechtech.description>Des mécanoïdes ouvriers légers et spécialisés, capables d'effectuer des types de travail ajoutés par d'autres mods, ainsi que des mécanoïdes d'attaque légers.</AM_WorkerStandardMechtech.description>
+  <!-- EN: standard alpha mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <AM_StandardMechtech.label>mécanoïdes alpha standard</AM_StandardMechtech.label>
+  <!-- EN: The technology needed for your mechanitor to create and control standard-tier alpha mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AM_StandardMechtech.description>La technologie dont votre méchanitor a besoin pour créer et contrôler les mécanoïdes alpha de niveau standard.</AM_StandardMechtech.description>
+  <!-- EN: heavy alpha mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <AM_HeavyMechtech.label>mécanoïdes alpha lourds</AM_HeavyMechtech.label>
+  <!-- EN: The technology needed for your mechanitor to create and control high-tier alpha mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AM_HeavyMechtech.description>La technologie dont votre méchanitor a besoin pour créer et contrôler les mécanoïdes alpha de haut niveau.</AM_HeavyMechtech.description>
+  <!-- EN: ultra-heavy alpha mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <AM_UltraHeavyMechtech.label>mécanoïdes alpha ultralourds</AM_UltraHeavyMechtech.label>
+  <!-- EN: The advanced technology needed for your mechanitor to create and control ultra-tier alpha mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <AM_UltraHeavyMechtech.description>La technologie avancée dont votre méchanitor a besoin pour créer et contrôler les mécanoïdes alpha de niveau ultra.</AM_UltraHeavyMechtech.description></LanguageData>

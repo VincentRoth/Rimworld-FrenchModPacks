@@ -6,4 +6,11 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <AG_VolatileMood.label>lunatique</AG_VolatileMood.label>
 
+  <!-- EN: Carriers of this gene get random mood changes every day. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <AG_VolatileMood.description>L'humeur des porteurs de ce gène change au hasard chaque jour.</AG_VolatileMood.description>
+
+  <!-- EN: Mood will oscillate daily between -10 and +10. -->
+  <AG_VolatileMood.customEffectDescriptions.0>L'humeur oscille chaque jour entre -10 et +10.</AG_VolatileMood.customEffectDescriptions.0>
+
 </LanguageData>

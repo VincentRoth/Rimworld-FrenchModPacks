@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.label>galopin</AM_Mech_Guttersnipe.label>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.labelPlural>galopins</AM_Mech_Guttersnipe.labelPlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.labelMale>galopin</AM_Mech_Guttersnipe.labelMale>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.labelMalePlural>galopins</AM_Mech_Guttersnipe.labelMalePlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.labelFemale>galopin</AM_Mech_Guttersnipe.labelFemale>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.labelFemalePlural>galopins</AM_Mech_Guttersnipe.labelFemalePlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.0.label>galopin</AM_Mech_Guttersnipe.lifeStages.0.label>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.1.label>galopin</AM_Mech_Guttersnipe.lifeStages.1.label>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.0.labelPlural>galopins</AM_Mech_Guttersnipe.lifeStages.0.labelPlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.1.labelPlural>galopins</AM_Mech_Guttersnipe.lifeStages.1.labelPlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.0.labelMale>galopin</AM_Mech_Guttersnipe.lifeStages.0.labelMale>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.1.labelMale>galopin</AM_Mech_Guttersnipe.lifeStages.1.labelMale>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.0.labelMalePlural>galopins</AM_Mech_Guttersnipe.lifeStages.0.labelMalePlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.1.labelMalePlural>galopins</AM_Mech_Guttersnipe.lifeStages.1.labelMalePlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.0.labelFemale>galopin</AM_Mech_Guttersnipe.lifeStages.0.labelFemale>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.1.labelFemale>galopin</AM_Mech_Guttersnipe.lifeStages.1.labelFemale>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.0.labelFemalePlural>galopins</AM_Mech_Guttersnipe.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: guttersnipe -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AM_Mech_Guttersnipe.lifeStages.1.labelFemalePlural>galopins</AM_Mech_Guttersnipe.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

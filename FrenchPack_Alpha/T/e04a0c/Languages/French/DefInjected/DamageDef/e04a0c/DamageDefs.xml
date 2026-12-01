@@ -12,6 +12,19 @@
   <!-- Auto (officiel) : à relire -->
   <AM_SiegeBlunt.deathMessage>{0} s'est fait écraser.</AM_SiegeBlunt.deathMessage>
 
+  <!-- EN: apoptosis -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <AM_SoulDrain.label>apoptose</AM_SoulDrain.label>
+
+  <!-- EN: {0} has been drained. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <AM_SoulDrain.deathMessage>{0} a succombé au drain d'âme.</AM_SoulDrain.deathMessage>
+
+  <!-- EN: freezing burst -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <AM_FreezingBurst.label>salve glaciale</AM_FreezingBurst.label>
+
   <!-- EN: {0} has succumbed to frostbite. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->

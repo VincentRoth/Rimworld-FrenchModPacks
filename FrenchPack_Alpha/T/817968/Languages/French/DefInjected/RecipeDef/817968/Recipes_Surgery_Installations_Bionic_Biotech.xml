@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install animal detoxifier lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <AI_AnimalBionicLung.label>installer un poumon détoxifiant animal</AI_AnimalBionicLung.label>
+
+  <!-- EN: Install an animal detoxifier lung. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalBionicLung.description>Installer un poumon détoxifiant animal.</AI_AnimalBionicLung.description>
+
+  <!-- EN: Installing animal detoxifier lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalBionicLung.jobString>Installe un poumon détoxifiant animal.</AI_AnimalBionicLung.jobString>
+
+  <!-- EN: install animal detoxifier kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~44 car. (EN: 32) max=44 soft -->
+  <AI_AnimalBionicKidney.label>installer un rein détoxifiant animal</AI_AnimalBionicKidney.label>
+
+  <!-- EN: Install an animal detoxifier kidney. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalBionicKidney.description>Installer un rein détoxifiant animal.</AI_AnimalBionicKidney.description>
+
+  <!-- EN: Installing animal detoxifier kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalBionicKidney.jobString>Installe un rein détoxifiant animal.</AI_AnimalBionicKidney.jobString>
+
+  <!-- EN: install animal detoxifier liver -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <AI_AnimalBionicLiver.label>installer un foie détoxifiant animal</AI_AnimalBionicLiver.label>
+
+  <!-- EN: Install an animal detoxifier liver. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalBionicLiver.description>Installer un foie détoxifiant animal.</AI_AnimalBionicLiver.description>
+
+  <!-- EN: Installing animal detoxifier liver. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalBionicLiver.jobString>Installe un foie détoxifiant animal.</AI_AnimalBionicLiver.jobString>
+
+  <!-- EN: install animal piercing spine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <AI_AnimalPiercingSpine.label>installer une épine perforante animale</AI_AnimalPiercingSpine.label>
+
+  <!-- EN: Install an animal piercing spine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalPiercingSpine.description>Installer une épine perforante animale.</AI_AnimalPiercingSpine.description>
+
+  <!-- EN: Installing animal piercing spine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalPiercingSpine.jobString>Installe une épine perforante animale.</AI_AnimalPiercingSpine.jobString>
+
+  <!-- EN: install animal acid spray -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <AI_AnimalAcidSpray.label>installer un jet d'acide animal</AI_AnimalAcidSpray.label>
+
+  <!-- EN: Install an animal acid spray. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalAcidSpray.description>Installer un jet d'acide animal.</AI_AnimalAcidSpray.description>
+
+  <!-- EN: Installing animal acid spray. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalAcidSpray.jobString>Installe un jet d'acide animal.</AI_AnimalAcidSpray.jobString>
+
+  <!-- EN: install animal foam spray -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <AI_AnimalFoamSpray.label>installer un jet de mousse animal</AI_AnimalFoamSpray.label>
+
+  <!-- EN: Install an animal foam spray. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalFoamSpray.description>Installer un jet de mousse animal.</AI_AnimalFoamSpray.description>
+
+  <!-- EN: Installing animal foam spray. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalFoamSpray.jobString>Installe un jet de mousse animal.</AI_AnimalFoamSpray.jobString>
+
+  <!-- EN: install animal fire spray -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <AI_AnimalFireSpew.label>installer un jet de feu animal</AI_AnimalFireSpew.label>
+
+  <!-- EN: Install an animal fire spray. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalFireSpew.description>Installer un jet de feu animal.</AI_AnimalFireSpew.description>
+
+  <!-- EN: Installing animal fire spray. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalFireSpew.jobString>Installe un jet de feu animal.</AI_AnimalFireSpew.jobString>
+
+  <!-- EN: install animal Upsy Daisy vampirey healy power -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~62 car. (EN: 46) max=62 soft -->
+  <AI_AnimalUpsyDaisyVampireyHealyPower.label>installer un pouvoir soignant vampirique Upsy Daisy animal</AI_AnimalUpsyDaisyVampireyHealyPower.label>
+
+  <!-- EN: Install an animal Upsy Daisy vampirey healy power. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_AnimalUpsyDaisyVampireyHealyPower.description>Installer un pouvoir soignant vampirique Upsy Daisy animal.</AI_AnimalUpsyDaisyVampireyHealyPower.description>
+
+  <!-- EN: Installing animal Upsy Daisy vampirey healy power. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_AnimalUpsyDaisyVampireyHealyPower.jobString>Installe un pouvoir soignant vampirique Upsy Daisy animal.</AI_AnimalUpsyDaisyVampireyHealyPower.jobString>
+
+  <!-- EN: remove animal Upsy Daisy vampirey healy power -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~61 car. (EN: 45) max=61 soft -->
+  <AI_RemoveAnimalUpsyDaisyVampireyHealyPower.label>retirer le pouvoir soignant vampirique Upsy Daisy animal</AI_RemoveAnimalUpsyDaisyVampireyHealyPower.label>
+
+  <!-- EN: Remove the animal Upsy Daisy vampirey healy power. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AI_RemoveAnimalUpsyDaisyVampireyHealyPower.description>Retirer le pouvoir soignant vampirique Upsy Daisy animal.</AI_RemoveAnimalUpsyDaisyVampireyHealyPower.description>
+
+  <!-- EN: Removing animal Upsy Daisy vampirey healy power. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <AI_RemoveAnimalUpsyDaisyVampireyHealyPower.jobString>Retire le pouvoir soignant vampirique Upsy Daisy animal.</AI_RemoveAnimalUpsyDaisyVampireyHealyPower.jobString>
+
+</LanguageData>

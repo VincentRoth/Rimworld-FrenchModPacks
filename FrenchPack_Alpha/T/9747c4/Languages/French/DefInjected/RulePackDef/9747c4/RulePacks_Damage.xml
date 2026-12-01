@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>damaged_past->sterilized</li>
+    <li>damaged_past->cleaned</li>
+    <li>destroyed_past->damaged_past</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AG_SterilizingBreath_Rules.rulePack.rulesStrings>
+    <li>damaged_past-&gt;stérilisé</li>
+    <li>damaged_past-&gt;nettoyé</li>
+    <li>destroyed_past-&gt;damaged_past</li>
+  </AG_SterilizingBreath_Rules.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>damaged_past->stunned</li>
+    <li>damaged_past->screamed</li>
+    <li>damaged_past->blasted</li>
+    <li>destroyed_past->damaged_past</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AG_BansheeScream_Rules.rulePack.rulesStrings>
+    <li>damaged_past-&gt;étourdi</li>
+    <li>damaged_past-&gt;assourdi</li>
+    <li>damaged_past-&gt;frappé</li>
+    <li>destroyed_past-&gt;damaged_past</li>
+  </AG_BansheeScream_Rules.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>damaged_past->belched</li>
+    <li>damaged_past->vomited</li>
+    <li>damaged_past->puked</li>
+    <li>destroyed_past->damaged_past</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AG_NoxiousBreath_Rules.rulePack.rulesStrings>
+    <li>damaged_past-&gt;éclaboussé</li>
+    <li>damaged_past-&gt;couvert de vomi</li>
+    <li>damaged_past-&gt;aspergé de vomi</li>
+    <li>destroyed_past-&gt;damaged_past</li>
+  </AG_NoxiousBreath_Rules.rulePack.rulesStrings>
+
+</LanguageData>

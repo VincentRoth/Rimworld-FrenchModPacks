@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Abandoned Ones -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <AG_ForsakenCrashlanded.label>Les Abandonnés</AG_ForsakenCrashlanded.label>
+  <!-- EN: Abandoned Ones -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <AG_ForsakenCrashlanded.scenario.name>Les Abandonnés</AG_ForsakenCrashlanded.scenario.name></LanguageData>

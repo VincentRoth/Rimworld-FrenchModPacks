@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.label>blitzkrieg</AM_Blitzkrieg.label>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.labelPlural>blitzkriegs</AM_Blitzkrieg.labelPlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.labelMale>blitzkrieg</AM_Blitzkrieg.labelMale>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.labelMalePlural>blitzkriegs</AM_Blitzkrieg.labelMalePlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.labelFemale>blitzkrieg</AM_Blitzkrieg.labelFemale>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.labelFemalePlural>blitzkriegs</AM_Blitzkrieg.labelFemalePlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.0.label>blitzkrieg</AM_Blitzkrieg.lifeStages.0.label>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.1.label>blitzkrieg</AM_Blitzkrieg.lifeStages.1.label>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.0.labelPlural>blitzkriegs</AM_Blitzkrieg.lifeStages.0.labelPlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.1.labelPlural>blitzkriegs</AM_Blitzkrieg.lifeStages.1.labelPlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.0.labelMale>blitzkrieg</AM_Blitzkrieg.lifeStages.0.labelMale>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.1.labelMale>blitzkrieg</AM_Blitzkrieg.lifeStages.1.labelMale>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.0.labelMalePlural>blitzkriegs</AM_Blitzkrieg.lifeStages.0.labelMalePlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.1.labelMalePlural>blitzkriegs</AM_Blitzkrieg.lifeStages.1.labelMalePlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.0.labelFemale>blitzkrieg</AM_Blitzkrieg.lifeStages.0.labelFemale>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.1.labelFemale>blitzkrieg</AM_Blitzkrieg.lifeStages.1.labelFemale>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.0.labelFemalePlural>blitzkriegs</AM_Blitzkrieg.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: blitzkrieg -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AM_Blitzkrieg.lifeStages.1.labelFemalePlural>blitzkriegs</AM_Blitzkrieg.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

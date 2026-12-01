@@ -7,4 +7,9 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <AG_Acid.label>crachat d'acide</AG_Acid.label>
 
+  <!-- EN: spit acid on pawn -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AG_SpittingOnPawn.label>cracher de l'acide sur un personnage</AG_SpittingOnPawn.label>
+
 </LanguageData>

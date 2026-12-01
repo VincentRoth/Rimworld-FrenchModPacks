@@ -6,4 +6,13 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <AM_ColossusRecipe.jobString>Produit un mécanoïde.</AM_ColossusRecipe.jobString>
 
+  <!-- EN: gestate colossus -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <AM_ColossusRecipe.label>produire un colosse</AM_ColossusRecipe.label>
+
+  <!-- EN: Gestate a colossus mechanoid. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <AM_ColossusRecipe.description>Produire un mécanoïde colosse.</AM_ColossusRecipe.description>
+
 </LanguageData>
