@@ -15,4 +15,8 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionammunition) : à relire -->
   <Reloading.Ammo>Munitions : {0} / {1}</Reloading.Ammo>
 
+  <!-- EN: Reload {GEAR} with {AMMO_label} -->
+  <!-- Conserver tels quels : {GEAR} {AMMO_label} -->
+  <Reloading.Reload>Recharger {GEAR} avec {AMMO_label}</Reloading.Reload>
+
 </LanguageData>

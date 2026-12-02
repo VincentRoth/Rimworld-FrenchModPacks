@@ -1,10 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Toggle {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <MVCF.Toggle>Basculer {0}</MVCF.Toggle>
+
+  <!-- EN: Toggle using {0} automatically -->
+  <!-- Conserver tels quels : {0} -->
+  <MVCF.ToggleUsing>Activer ou désactiver l'utilisation automatique de {0}</MVCF.ToggleUsing>
+
+  <!-- EN: Toggle automatic usage -->
+  <MVCF.ToggleAuto>Activer ou désactiver l'utilisation automatique</MVCF.ToggleAuto>
+
+  <!-- EN: Still on cooldown. {0} left. -->
+  <!-- Conserver tels quels : {0} -->
+  <MVCF.Cooldown>Encore en recharge. Reste {0}.</MVCF.Cooldown>
+
+  <!-- EN: Multi-Verb Combat Framework -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MVCF.Setting>Multi-Verb Combat Framework</MVCF.Setting>
+
+  <!-- EN: Developer Mode -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MVCF.Settings.Debug>Mode développeur</MVCF.Settings.Debug>
+
+  <!-- EN: Log level: -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MVCF.Settings.LogLevel>Niveau de journal :</MVCF.Settings.LogLevel>
+
   <!-- EN: None -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
   <MVCF.Settings.LogLevel.None>Aucune</MVCF.Settings.LogLevel.None>
+
+  <!-- EN: Important -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MVCF.Settings.LogLevel.Important>Important</MVCF.Settings.LogLevel.Important>
 
   <!-- EN: Info -->
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
@@ -15,5 +46,16 @@
   <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
   <!-- Auto (mémoire de traduction, autre mod : wcb.landingzone) : à relire -->
   <MVCF.Settings.LogLevel.Verbose>Détaillé</MVCF.Settings.LogLevel.Verbose>
+
+  <!-- EN: Silly -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MVCF.Settings.LogLevel.Silly>Anecdotique</MVCF.Settings.LogLevel.Silly>
+
+  <!-- EN: Tick -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <MVCF.Settings.LogLevel.Tick>Tick</MVCF.Settings.LogLevel.Tick>
+
+  <!-- EN: Toggle automatic reloading while drafted -->
+  <MVCF.ToggleAutoReload>Activer ou désactiver le rechargement automatique en mode combat</MVCF.ToggleAutoReload>
 
 </LanguageData>

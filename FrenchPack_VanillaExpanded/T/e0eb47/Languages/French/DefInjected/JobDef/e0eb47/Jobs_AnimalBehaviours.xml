@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: gathering animal resource from TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VEF_AnimalResource.reportString>récolte une ressource animale sur TargetA.</VEF_AnimalResource.reportString>
+
+  <!-- EN: destroying an item. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VEF_DestroyItem.reportString>détruit un objet.</VEF_DestroyItem.reportString>
+
   <!-- EN: laying egg. -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
   <!-- Auto (officiel) : à relire -->
@@ -10,5 +18,13 @@
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
   <!-- Auto (officiel) : à relire -->
   <VEF_IngestWeird.reportString>mange TargetA.</VEF_IngestWeird.reportString>
+
+  <!-- EN: eating. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VEF_AutoNutrition.reportString>mange.</VEF_AutoNutrition.reportString>
+
+  <!-- EN: fleeing. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VEF_FleeAndCowerShort.reportString>fuit.</VEF_FleeAndCowerShort.reportString>
 
 </LanguageData>

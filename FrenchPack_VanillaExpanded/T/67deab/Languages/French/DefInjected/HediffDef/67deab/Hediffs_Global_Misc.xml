@@ -6,6 +6,9 @@
   <!-- Limite: ~28 car. (EN: 20) max=28 -->
   <!-- Auto (officiel) : à relire -->
   <VFEP_HypothermicSlowdown.label>ralentissement hypothermique</VFEP_HypothermicSlowdown.label>
+  <!-- EN: Dangerously low core body temperature. Unless re-warmed, hypothermic slowdown gets worse and ends in death. Recovery is quick once the victim is re-warmed. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VFEP_HypothermicSlowdown.description>Température corporelle dangereusement basse. Sans réchauffement, le ralentissement hypothermique s'aggrave jusqu'à la mort. La victime récupère vite une fois réchauffée.</VFEP_HypothermicSlowdown.description>
   <!-- EN: minor -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -30,4 +33,8 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.spiralbornxenotype) : à relire -->
-  <VFEP_HypothermicSlowdown.stages.extreme.label>extrême</VFEP_HypothermicSlowdown.stages.extreme.label></LanguageData>
+  <VFEP_HypothermicSlowdown.stages.extreme.label>extrême</VFEP_HypothermicSlowdown.stages.extreme.label>
+  <!-- EN: hypothermic slowdown -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <VFEP_HypothermicSlowdown.labelNoun>ralentissement hypothermique</VFEP_HypothermicSlowdown.labelNoun></LanguageData>
