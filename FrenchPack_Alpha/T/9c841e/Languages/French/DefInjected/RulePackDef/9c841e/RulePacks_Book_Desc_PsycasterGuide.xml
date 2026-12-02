@@ -1,0 +1,171 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->This [writingQualityAdjective] [bookType] [follows] a [psycaster] as [heOrShe] [storyStruggles]. [writingQualitySentence]. [maybe_date]\n\nOnce read, this book will grant psycasting insights and teach the reader [subject_primary], then it will be destroyed.</li>
+    <li>follows->shares the psychic secrets of</li>
+    <li>follows->highlights the psionic practices of</li>
+    <li>follows->documents the mental discipline of</li>
+    <li>follows->explores the techniques of</li>
+    <li>follows->delves into the psyche of</li>
+    <li>follows->records the experiences of</li>
+    <li>follows->reveals the methods behind</li>
+    <li>follows->guides readers through the art of</li>
+    <li>heOrShe->he</li>
+    <li>heOrShe->she</li>
+    <li>storyStruggles->seeks to master the subtleties of [subject_primary]</li>
+    <li>storyStruggles->aims to uncover the mysteries of [subject_primary]</li>
+    <li>storyStruggles->explains the challenges and rewards of psycasting</li>
+    <li>storyStruggles->shares unique insights into mastering psychic abilities</li>
+    <li>storyStruggles->delves into the complexities of using [subject_primary]</li>
+    <li>storyStruggles->outlines effective strategies for harnessing mental energy</li>
+    <li>storyStruggles->focuses on the importance of discipline and focus</li>
+    <li>storyStruggles->emphasizes the value of patience in unlocking [subject_primary]</li>
+    <li>storyStruggles->charts the journey to psionic enlightenment</li>
+    <li>storyStruggles->breaks down the fundamentals of psychic mastery</li>
+    <li>psycaster->mentor</li>
+    <li>psycaster->seer</li>
+    <li>psycaster->psion</li>
+    <li>psycaster->psychic adept</li>
+    <li>psycaster->mystic</li>
+    <li>psycaster->archopsion</li>
+    <li>psycaster->telepath</li>
+    <li>psycaster->mentalist</li>
+    <li>psycaster->psychic master</li>
+    <li>psycaster->visionary</li>
+    <li>writingQualityAdjective(quality==6)->masterfully crafted</li>
+    <li>writingQualityAdjective(quality==5)->intelligent and perceptive</li>
+    <li>writingQualityAdjective(quality==4)->articulate and considered</li>
+    <li>writingQualityAdjective(quality==3)->decently composed</li>
+    <li>writingQualityAdjective(quality==2)->average at best</li>
+    <li>writingQualityAdjective(quality==1)->poorly executed</li>
+    <li>writingQualityAdjective(quality==0)->barely readable</li>
+    <li>writingQualitySentence(quality[greater_than]4)->It is [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->It is [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->It is [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc->a profound exploration of the psychic arts</li>
+    <li>excellentDesc->deeply insightful about harnessing mental energy</li>
+    <li>excellentDesc->tightly-written and filled with psionic wisdom</li>
+    <li>excellentDesc->creative and inspiring for psychic mastery</li>
+    <li>excellentDesc->a remarkably original and well-crafted guide</li>
+    <li>excellentDesc->filled with engaging examples from master psycasters</li>
+    <li>excellentExtra->. Each page reveals intricate techniques for mastering [subject_primary]</li>
+    <li>excellentExtra->. It is an engaging read that inspires profound psychic growth</li>
+    <li>excellentExtra->. Its insights are highly actionable and transformative</li>
+    <li>decentDesc->a solid guide to the basics of psychic abilities</li>
+    <li>decentDesc->interesting and informative, with practical advice</li>
+    <li>decentDesc->focused on understanding [subject_primary]</li>
+    <li>decentDesc->occasionally inspiring with relatable examples</li>
+    <li>decentDesc->appealing to aspiring psycasters</li>
+    <li>decentExtra-> but it lacks depth for advanced practitioners</li>
+    <li>decentExtra-> but some techniques feel outdated</li>
+    <li>decentExtra-> but its guidance can be vague at times</li>
+    <li>decentExtra-> but it focuses too heavily on theory over application</li>
+    <li>decentExtra-> but it often overcomplicates simple methods</li>
+    <li>awfulDesc->written by someone with limited understanding of psycasting</li>
+    <li>awfulDesc->filled with irrelevant or fantastical anecdotes</li>
+    <li>awfulDesc->vague and incoherent in its explanations</li>
+    <li>awfulDesc->lacking in clear, actionable psychic techniques</li>
+    <li>awfulDesc->riddled with contradictory or nonsensical advice</li>
+    <li>awfulExtra-> and its methods are often counterproductive</li>
+    <li>awfulExtra-> and it fails to address key principles of psycasting</li>
+    <li>awfulExtra-> and it includes absurd or impractical suggestions</li>
+    <li>maybe_date-></li>
+    <li>maybe_date->The book was published [date_form].</li>
+    <li>maybe_date->The text was first printed [date_form].</li>
+    <li>maybe_date->It's unclear exactly when the book was written.</li>
+    <li>date_form->recently</li>
+    <li>date_form->many centuries ago</li>
+    <li>date_form->on the [date]</li>
+    <li>date_form->in [date_season]</li>
+    <li>bookType(p=4)->psycaster guide</li>
+    <li>bookType(p=2)->mystic manual</li>
+    <li>bookType->reference book</li>
+    <li>bookType->learning resource</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [writingQualityAdjective] [bookType] [follows] [psycaster] [heOrShe] [storyStruggles] [writingQualitySentence] [maybe_date] [subject_primary] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] [date] [date_season] -->
+  <ABooks_PsycasterGuide_Description.rulePack.rulesStrings>
+    <li>desc-&gt;Ce [bookType] [writingQualityAdjective] [follows] [psycaster], qui [storyStruggles]. [writingQualitySentence]. [maybe_date]\n\nUne fois lu, ce livre apporte des connaissances en pouvoirs psychiques et enseigne au lecteur le pouvoir « [subject_primary] », puis il est détruit.</li>
+    <li>follows-&gt;partage les secrets psychiques d'un</li>
+    <li>follows-&gt;met en lumière les pratiques psioniques d'un</li>
+    <li>follows-&gt;documente la discipline mentale d'un</li>
+    <li>follows-&gt;explore les techniques d'un</li>
+    <li>follows-&gt;plonge dans la psyché d'un</li>
+    <li>follows-&gt;relate les expériences d'un</li>
+    <li>follows-&gt;révèle les méthodes d'un</li>
+    <li>follows-&gt;initie le lecteur à l'art d'un</li>
+    <li>heOrShe-&gt;il</li>
+    <li>heOrShe-&gt;elle</li>
+    <li>storyStruggles-&gt;cherche à maîtriser les subtilités du pouvoir « [subject_primary] »</li>
+    <li>storyStruggles-&gt;veut percer les mystères du pouvoir « [subject_primary] »</li>
+    <li>storyStruggles-&gt;explique les défis et les récompenses des pouvoirs psychiques</li>
+    <li>storyStruggles-&gt;partage un regard unique sur la maîtrise des capacités psychiques</li>
+    <li>storyStruggles-&gt;se penche sur les complexités du pouvoir « [subject_primary] »</li>
+    <li>storyStruggles-&gt;décrit des stratégies efficaces pour canaliser l'énergie mentale</li>
+    <li>storyStruggles-&gt;insiste sur l'importance de la discipline et de la concentration</li>
+    <li>storyStruggles-&gt;souligne la valeur de la patience pour débloquer le pouvoir « [subject_primary] »</li>
+    <li>storyStruggles-&gt;retrace le chemin vers l'illumination psionique</li>
+    <li>storyStruggles-&gt;décortique les fondamentaux de la maîtrise psychique</li>
+    <li>psycaster-&gt;mentor</li>
+    <li>psycaster-&gt;voyant</li>
+    <li>psycaster-&gt;psion</li>
+    <li>psycaster-&gt;adepte psychique</li>
+    <li>psycaster-&gt;mystique</li>
+    <li>psycaster-&gt;archopsion</li>
+    <li>psycaster-&gt;télépathe</li>
+    <li>psycaster-&gt;mentaliste</li>
+    <li>psycaster-&gt;maître psychique</li>
+    <li>psycaster-&gt;visionnaire</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement conçu</li>
+    <li>writingQualityAdjective(quality==5)-&gt;intelligent et perspicace</li>
+    <li>writingQualityAdjective(quality==4)-&gt;clair et réfléchi</li>
+    <li>writingQualityAdjective(quality==3)-&gt;correctement composé</li>
+    <li>writingQualityAdjective(quality==2)-&gt;moyen, au mieux</li>
+    <li>writingQualityAdjective(quality==1)-&gt;mal exécuté</li>
+    <li>writingQualityAdjective(quality==0)-&gt;à peine lisible</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;C'est [excellentDesc][excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;C'est [decentDesc][decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc][awfulExtra]</li>
+    <li>excellentDesc-&gt;une exploration profonde des arts psychiques</li>
+    <li>excellentDesc-&gt;un ouvrage très éclairant sur la canalisation de l'énergie mentale</li>
+    <li>excellentDesc-&gt;un texte serré et rempli de sagesse psionique</li>
+    <li>excellentDesc-&gt;un ouvrage créatif et inspirant pour la maîtrise psychique</li>
+    <li>excellentDesc-&gt;un guide remarquablement original et bien conçu</li>
+    <li>excellentDesc-&gt;un ouvrage plein d'exemples captivants de maîtres psycho-sensibles</li>
+    <li>excellentExtra-&gt;. Chaque page révèle des techniques complexes pour maîtriser le pouvoir « [subject_primary] »</li>
+    <li>excellentExtra-&gt;. C'est une lecture prenante qui inspire une profonde croissance psychique</li>
+    <li>excellentExtra-&gt;. Ses enseignements sont très concrets et transformateurs</li>
+    <li>decentDesc-&gt;un guide solide des bases des capacités psychiques</li>
+    <li>decentDesc-&gt;un ouvrage intéressant et instructif, aux conseils pratiques</li>
+    <li>decentDesc-&gt;un ouvrage centré sur la compréhension du pouvoir « [subject_primary] »</li>
+    <li>decentDesc-&gt;un ouvrage parfois inspirant, aux exemples parlants</li>
+    <li>decentDesc-&gt;un ouvrage attrayant pour les aspirants psycho-sensibles</li>
+    <li>decentExtra-&gt;, mais il manque de profondeur pour les pratiquants avancés</li>
+    <li>decentExtra-&gt;, mais certaines techniques semblent dépassées</li>
+    <li>decentExtra-&gt;, mais ses conseils sont parfois flous</li>
+    <li>decentExtra-&gt;, mais il privilégie trop la théorie à la pratique</li>
+    <li>decentExtra-&gt;, mais il complique souvent des méthodes simples</li>
+    <li>awfulDesc-&gt;un ouvrage écrit par quelqu'un qui comprend mal les pouvoirs psychiques</li>
+    <li>awfulDesc-&gt;un ouvrage plein d'anecdotes hors sujet ou fantaisistes</li>
+    <li>awfulDesc-&gt;un ouvrage flou et incohérent dans ses explications</li>
+    <li>awfulDesc-&gt;un ouvrage dépourvu de techniques psychiques claires et concrètes</li>
+    <li>awfulDesc-&gt;un ouvrage truffé de conseils contradictoires ou absurdes</li>
+    <li>awfulExtra-&gt;, et ses méthodes sont souvent contre-productives</li>
+    <li>awfulExtra-&gt;, et il passe à côté des principes clés des pouvoirs psychiques</li>
+    <li>awfulExtra-&gt;, et il contient des suggestions absurdes ou irréalisables</li>
+    <li>maybe_date-&gt;</li>
+    <li>maybe_date-&gt;Le livre a été publié [date_form].</li>
+    <li>maybe_date-&gt;Le texte a été imprimé pour la première fois [date_form].</li>
+    <li>maybe_date-&gt;On ne sait pas exactement quand le livre a été écrit.</li>
+    <li>date_form-&gt;récemment</li>
+    <li>date_form-&gt;il y a des siècles</li>
+    <li>date_form-&gt;en [date]</li>
+    <li>date_form-&gt;en [date_season]</li>
+    <li>bookType(p=4)-&gt;guide du psycho-sensible</li>
+    <li>bookType(p=2)-&gt;manuel mystique</li>
+    <li>bookType-&gt;ouvrage de référence</li>
+    <li>bookType-&gt;support d'apprentissage</li>
+  </ABooks_PsycasterGuide_Description.rulePack.rulesStrings>
+
+</LanguageData>

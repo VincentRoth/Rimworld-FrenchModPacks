@@ -6,6 +6,16 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <AV_HandleyPage.properties.roles.0.label>pilote</AV_HandleyPage.properties.roles.0.label>
 
+  <!-- EN: Handley Page Type O -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <AV_HandleyPage.label>Handley Page Type O</AV_HandleyPage.label>
+
+  <!-- EN: A large twin-engine biplane bomber designed for long-range military operations during the First World War. Though slow and cumbersome, it can carry heavy payloads over great distances.\n\nBeing a flying vehicle, it is extremely obvious when on the move.\n\n<color=#bb8f04>Crew:</color> Pilot x1\n<color=#bb8f04>Fuel type:</color> Chemfuel -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#bb8f04> </color> -->
+  <AV_HandleyPage.description>Un grand bombardier biplan bimoteur conçu pour les opérations militaires à longue distance pendant la Première Guerre mondiale. Lent et encombrant, il peut toutefois transporter de lourdes charges sur de grandes distances.\n\nComme tout véhicule volant, il est extrêmement repérable lorsqu'il se déplace.\n\n&lt;color=#bb8f04&gt;Équipage :&lt;/color&gt; pilote x1\n&lt;color=#bb8f04&gt;Carburant :&lt;/color&gt; chemfuel</AV_HandleyPage.description>
+
   <!-- EN: Engine -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
@@ -30,6 +40,10 @@
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
   <AV_HandleyPage.components.4.label>stabilisateur horizontal droit</AV_HandleyPage.components.4.label>
+
+  <!-- EN: Fuel Intake -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <AV_HandleyPage.components.5.label>prise de carburant</AV_HandleyPage.components.5.label>
 
   <!-- EN: Rudder -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
@@ -60,5 +74,9 @@
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
   <AV_HandleyPage.components.11.label>tableau de bord</AV_HandleyPage.components.11.label>
+
+  <!-- EN: Frag bomb -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <AV_HandleyPage.comps.CompVehicleTurrets.turrets.0.gizmoLabel>bombe à fragmentation</AV_HandleyPage.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
 
 </LanguageData>

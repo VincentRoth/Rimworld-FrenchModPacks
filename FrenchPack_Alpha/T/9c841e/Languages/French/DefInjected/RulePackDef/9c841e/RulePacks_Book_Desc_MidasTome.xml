@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->[intro], [contentOverview]. [quirkStatement]. [qualityStatement][ending]</li>
+    <li>intro->This [writingQualityAdjective] [bookType] unveils the secrets of Archotech gold transmutation</li>
+    <li>intro->A [writingQualityAdjective] tome detailing the enigmatic process of converting matter into gold</li>
+    <li>intro->A [writingQualityAdjective] work on Archotech alchemy exploring the modern Philosophy Stone</li>
+    <li>intro->This [writingQualityAdjective] text promises mastery over the fabled Midas Touch</li>
+    <li>contentOverview->a method to transform all finished crafts and structures into pure gold</li>
+    <li>contentOverview->the art of turning mundane materials into gleaming wealth</li>
+    <li>contentOverview->a step-by-step guide to achieving unlimited riches through Archotech power</li>
+    <li>contentOverview->the secrets of manipulating matter to yield endless gold</li>
+    <li>quirkStatement->Beware, however, for the power to transmute can turn even the simplest tools into ruinously heavy treasure</li>
+    <li>quirkStatement->Users report an unsettling tendency to view all items as “future gold”</li>
+    <li>quirkStatement->Some claim the tome whispers warnings against excessive greed during transmutation</li>
+    <li>quirkStatement->Readers often describe an overwhelming urge to gild everything, including the colony dog</li>
+    <li>qualityStatement(quality==6)->It is [excellentDesc], a masterpiece of Archotech literature.</li>
+    <li>qualityStatement(quality==5)->It is [decentDesc], offering profound insights into transmutation.</li>
+    <li>qualityStatement(quality==4)->It is [functionalDesc], providing practical instructions despite some mystique.</li>
+    <li>qualityStatement(quality==3)->It is [mediocreDesc], with cryptic passages that confound readers.</li>
+    <li>qualityStatement(quality==2)->It is [poorDesc], filled with fragmented theories and half-finished diagrams.</li>
+    <li>qualityStatement(quality==1)->It is [terribleDesc], an incoherent jumble of arcane symbols and nonsense.</li>
+    <li>qualityStatement(quality==0)->It is [awfulDesc], a comedic disaster of incomprehensible drivel.</li>
+    <li>writingQualityAdjective(quality==6)->brilliantly composed</li>
+    <li>writingQualityAdjective(quality==5)->excellently crafted</li>
+    <li>writingQualityAdjective(quality==4)->well-organized</li>
+    <li>writingQualityAdjective(quality==3)->barely coherent</li>
+    <li>writingQualityAdjective(quality==2)->frustratingly disjointed</li>
+    <li>writingQualityAdjective(quality==1)->comically terrible</li>
+    <li>writingQualityAdjective(quality==0)->complete farce of a</li>
+    <li>excellentDesc->a timeless guide for those seeking Archotech enlightenment</li>
+    <li>excellentDesc->a definitive work on transmutation</li>
+    <li>excellentDesc->an unrivaled source of alchemical wisdom</li>
+    <li>excellentDesc->an extraordinary testament to Archotech ingenuity</li>
+    <li>decentDesc->a fascinating glimpse into advanced transmutation techniques</li>
+    <li>decentDesc->a competent explanation of gold conversion</li>
+    <li>decentDesc->an insightful read for the curious and the wealthy alike</li>
+    <li>functionalDesc->a sufficient resource for aspiring transmuters</li>
+    <li>functionalDesc->a serviceable manual for practical Archotech applications</li>
+    <li>functionalDesc->a modest guide to gilding the mundane</li>
+    <li>mediocreDesc->a confounding mix of wisdom and riddles</li>
+    <li>mediocreDesc->a lackluster attempt at conveying Archotech secrets</li>
+    <li>mediocreDesc->an uneven exploration of the golden arts</li>
+    <li>poorDesc->a confusing and poorly executed volume</li>
+    <li>poorDesc->a frustratingly vague and incomplete book</li>
+    <li>poorDesc->an infuriating misfire in Archotech literature</li>
+    <li>terribleDesc->a ridiculous attempt at documentation, barely readable</li>
+    <li>terribleDesc->a bizarre mess of gibberish and misplaced arrogance</li>
+    <li>terribleDesc->a woefully inept portrayal of Archotech knowledge</li>
+    <li>awfulDesc->a catastrophically bad attempt at Archotech writing, useful only as a doorstop</li>
+    <li>awfulDesc->a humiliating parody of its own lofty ambitions</li>
+    <li>awfulDesc->a collection of nonsensical scribbles, likely penned by a drunk muffalo</li>
+    <li>ending->\n\nOnce read, this book will be consumed, imbuing its reader with the power to convert all built structures and crafts into gold.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [intro] [contentOverview] [quirkStatement] [qualityStatement] [ending] [writingQualityAdjective] [bookType] [excellentDesc] [decentDesc] [functionalDesc] [mediocreDesc] [poorDesc] [terribleDesc] [awfulDesc] -->
+  <ABooks_MidasTome_Description.rulePack.rulesStrings>
+    <li>desc-&gt;[intro] : [contentOverview]. [quirkStatement]. [qualityStatement][ending]</li>
+    <li>intro-&gt;Ce grimoire [writingQualityAdjective] dévoile les secrets de la transmutation archotech en or</li>
+    <li>intro-&gt;Un tome [writingQualityAdjective] qui détaille le processus énigmatique de conversion de la matière en or</li>
+    <li>intro-&gt;Un ouvrage [writingQualityAdjective] d'alchimie archotech sur la pierre philosophale moderne</li>
+    <li>intro-&gt;Ce texte [writingQualityAdjective] promet la maîtrise du légendaire toucher de Midas</li>
+    <li>contentOverview-&gt;une méthode pour transformer en or pur tous les objets fabriqués et toutes les structures</li>
+    <li>contentOverview-&gt;l'art de changer des matériaux ordinaires en richesse étincelante</li>
+    <li>contentOverview-&gt;un guide pas à pas pour atteindre une richesse illimitée grâce à la puissance archotech</li>
+    <li>contentOverview-&gt;les secrets de la manipulation de la matière pour produire de l'or à l'infini</li>
+    <li>quirkStatement-&gt;Prudence toutefois : le pouvoir de transmutation peut changer le plus simple des outils en trésor ruineusement lourd</li>
+    <li>quirkStatement-&gt;Les lecteurs rapportent une tendance troublante à voir chaque objet comme « de l'or en devenir »</li>
+    <li>quirkStatement-&gt;Certains affirment que le tome murmure des mises en garde contre l'avidité excessive pendant la transmutation</li>
+    <li>quirkStatement-&gt;Les lecteurs décrivent souvent une envie irrépressible de tout dorer, y compris le chien de la colonie</li>
+    <li>qualityStatement(quality==6)-&gt;C'est [excellentDesc], un chef-d'œuvre de la littérature archotech.</li>
+    <li>qualityStatement(quality==5)-&gt;C'est [decentDesc], qui offre un regard profond sur la transmutation.</li>
+    <li>qualityStatement(quality==4)-&gt;C'est [functionalDesc], qui donne des instructions pratiques malgré une part de mystère.</li>
+    <li>qualityStatement(quality==3)-&gt;C'est [mediocreDesc], aux passages cryptiques qui déroutent les lecteurs.</li>
+    <li>qualityStatement(quality==2)-&gt;C'est [poorDesc], rempli de théories fragmentaires et de schémas inachevés.</li>
+    <li>qualityStatement(quality==1)-&gt;C'est [terribleDesc], un fouillis incohérent de symboles arcaniques et d'absurdités.</li>
+    <li>qualityStatement(quality==0)-&gt;C'est [awfulDesc], un désastre comique de radotages incompréhensibles.</li>
+    <li>writingQualityAdjective(quality==6)-&gt;brillamment composé</li>
+    <li>writingQualityAdjective(quality==5)-&gt;excellemment conçu</li>
+    <li>writingQualityAdjective(quality==4)-&gt;bien organisé</li>
+    <li>writingQualityAdjective(quality==3)-&gt;à peine cohérent</li>
+    <li>writingQualityAdjective(quality==2)-&gt;d'un décousu exaspérant</li>
+    <li>writingQualityAdjective(quality==1)-&gt;comiquement mauvais</li>
+    <li>writingQualityAdjective(quality==0)-&gt;qui tient de la farce</li>
+    <li>excellentDesc-&gt;un guide intemporel pour ceux qui cherchent l'illumination archotech</li>
+    <li>excellentDesc-&gt;un ouvrage de référence sur la transmutation</li>
+    <li>excellentDesc-&gt;une source inégalée de sagesse alchimique</li>
+    <li>excellentDesc-&gt;un témoignage extraordinaire de l'ingéniosité archotech</li>
+    <li>decentDesc-&gt;un aperçu fascinant des techniques de transmutation avancées</li>
+    <li>decentDesc-&gt;une explication compétente de la conversion en or</li>
+    <li>decentDesc-&gt;une lecture éclairante pour les curieux comme pour les riches</li>
+    <li>functionalDesc-&gt;une ressource suffisante pour les apprentis transmutateurs</li>
+    <li>functionalDesc-&gt;un manuel correct pour les applications archotechs pratiques</li>
+    <li>functionalDesc-&gt;un guide modeste pour dorer l'ordinaire</li>
+    <li>mediocreDesc-&gt;un mélange déroutant de sagesse et d'énigmes</li>
+    <li>mediocreDesc-&gt;une tentative terne de transmettre les secrets archotechs</li>
+    <li>mediocreDesc-&gt;une exploration inégale des arts dorés</li>
+    <li>poorDesc-&gt;un volume confus et mal exécuté</li>
+    <li>poorDesc-&gt;un livre d'un flou exaspérant et incomplet</li>
+    <li>poorDesc-&gt;un raté exaspérant de la littérature archotech</li>
+    <li>terribleDesc-&gt;une tentative de documentation ridicule, à peine lisible</li>
+    <li>terribleDesc-&gt;un fouillis bizarre de charabia et d'arrogance mal placée</li>
+    <li>terribleDesc-&gt;une représentation lamentablement inepte du savoir archotech</li>
+    <li>awfulDesc-&gt;une tentative d'écriture archotech catastrophique, tout juste bonne à caler une porte</li>
+    <li>awfulDesc-&gt;une parodie humiliante de ses propres ambitions grandioses</li>
+    <li>awfulDesc-&gt;un recueil de gribouillis absurdes, sans doute écrit par un muffalo ivre</li>
+    <li>ending-&gt;\n\nUne fois lu, ce livre est consommé et confère à son lecteur le pouvoir de convertir en or toutes les structures construites et tous les objets fabriqués.</li>
+  </ABooks_MidasTome_Description.rulePack.rulesStrings>
+
+</LanguageData>

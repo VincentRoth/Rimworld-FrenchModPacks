@@ -6,6 +6,15 @@
   <!-- Auto (mémoire de traduction, autre mod : idontevenreally.wannadothis.anymore) : à relire -->
   <AV_Avro504_MainTurret.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</AV_Avro504_MainTurret.gizmoDescription>
 
+  <!-- EN: light machine gun -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AV_Avro504_MainTurret.label>mitrailleuse légère</AV_Avro504_MainTurret.label>
+
+  <!-- EN: A light machine gun used by the gunner of the Avro 504. Inaccurate and uses up a lot of ammo. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <AV_Avro504_MainTurret.description>Une mitrailleuse légère utilisée par le mitrailleur de l'Avro 504. Imprécise et gourmande en munitions.</AV_Avro504_MainTurret.description>
+
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->

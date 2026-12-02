@@ -6,6 +6,16 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <AV_WrightFlyer.properties.roles.0.label>pilote</AV_WrightFlyer.properties.roles.0.label>
 
+  <!-- EN: Wright Flyer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <AV_WrightFlyer.label>Wright Flyer</AV_WrightFlyer.label>
+
+  <!-- EN: The first successful powered aircraft, a fragile wood-and-fabric biplane powered by a small propeller engine.\n\nBeing a flying vehicle, it is extremely obvious when on the move.\n\n<color=#bb8f04>Crew:</color> Pilot x1\n<color=#bb8f04>Fuel type:</color> Chemfuel -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#bb8f04> </color> -->
+  <AV_WrightFlyer.description>Le premier avion motorisé réussi, un fragile biplan en bois et en toile, mû par un petit moteur à hélice.\n\nComme tout véhicule volant, il est extrêmement repérable lorsqu'il se déplace.\n\n&lt;color=#bb8f04&gt;Équipage :&lt;/color&gt; pilote x1\n&lt;color=#bb8f04&gt;Carburant :&lt;/color&gt; chemfuel</AV_WrightFlyer.description>
+
   <!-- EN: Engine -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
@@ -30,6 +40,10 @@
   <!-- Contexte: ThingDef : texte associé à l'objet -->
   <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
   <AV_WrightFlyer.components.4.label>stabilisateur horizontal droit</AV_WrightFlyer.components.4.label>
+
+  <!-- EN: Fuel Intake -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <AV_WrightFlyer.components.5.label>prise de carburant</AV_WrightFlyer.components.5.label>
 
   <!-- EN: Rudder -->
   <!-- Contexte: ThingDef : texte associé à l'objet -->

@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>title->[bookPrefix] to [subject]</li>
+    <li>title->[bookPrefix] to [funnySubject]</li>
+    <li>bookPrefix->Designing Games: A Guide</li>
+    <li>subject->Building Experiences</li>
+    <li>subject->Crafting Worlds</li>
+    <li>subject->Mastering Engagement</li>
+    <li>subject->Memorable Mechanics</li>
+    <li>subject->Engineering Fun</li>
+    <li>subject->Curating Stories</li>
+    <li>subject->Balancing Systems</li>
+    <li>subject->Optimizing Flow</li>
+    <li>subject->Designing Challenges</li>
+    <li>subject->the Art of Iteration</li>
+    <li>subject->User-Centered Design</li>
+    <li>subject->Simulating Immersion</li>
+    <li>subject->Engineering Experiences</li>
+    <li>funnySubject->The Use of the Letter Ñ</li>
+    <li>funnySubject->Avoiding Game Breaking Bugs</li>
+    <li>funnySubject->Exploitative Mechanics</li>
+    <li>funnySubject->Player Tantrums</li>
+    <li>funnySubject->Eating Without a Table</li>
+    <li>funnySubject->Warcrimes</li>
+    <li>funnySubject->Deliberate Confusion</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [bookPrefix] [subject] [funnySubject] -->
+  <ABooks_TynansBook_Namer.rulePack.rulesStrings>
+    <li>title-&gt;[bookPrefix] [subject]</li>
+    <li>title-&gt;[bookPrefix] [funnySubject]</li>
+    <li>bookPrefix-&gt;Concevoir des jeux : guide pour</li>
+    <li>subject-&gt;bâtir des expériences</li>
+    <li>subject-&gt;façonner des mondes</li>
+    <li>subject-&gt;maîtriser l'engagement</li>
+    <li>subject-&gt;créer des mécaniques mémorables</li>
+    <li>subject-&gt;fabriquer du plaisir</li>
+    <li>subject-&gt;choisir ses histoires</li>
+    <li>subject-&gt;équilibrer les systèmes</li>
+    <li>subject-&gt;optimiser le flow</li>
+    <li>subject-&gt;concevoir des défis</li>
+    <li>subject-&gt;maîtriser l'art de l'itération</li>
+    <li>subject-&gt;centrer le design sur l'utilisateur</li>
+    <li>subject-&gt;simuler l'immersion</li>
+    <li>subject-&gt;concevoir des expériences</li>
+    <li>funnySubject-&gt;utiliser la lettre Ñ</li>
+    <li>funnySubject-&gt;éviter les bugs bloquants</li>
+    <li>funnySubject-&gt;exploiter les joueurs</li>
+    <li>funnySubject-&gt;gérer les caprices des joueurs</li>
+    <li>funnySubject-&gt;manger sans table</li>
+    <li>funnySubject-&gt;commettre des crimes de guerre</li>
+    <li>funnySubject-&gt;semer la confusion exprès</li>
+  </ABooks_TynansBook_Namer.rulePack.rulesStrings>
+
+</LanguageData>

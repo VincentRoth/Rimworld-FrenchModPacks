@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->[intro] [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc->[conceptExploration]: [impactStatement]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>ending->\n\nThe lessons within are profound, though the book may be difficult to fully comprehend depending on your quality of understanding.</li>
+    <li>intro->A thought-provoking [writingQualityAdjective] guide to the fine art of</li>
+    <li>intro->An engaging [writingQualityAdjective] exploration of the world of</li>
+    <li>intro->An inspiring [writingQualityAdjective] manual that details the delicate balance of</li>
+    <li>conceptExploration->game design fundamentals that somehow work even when they shouldn’t</li>
+    <li>conceptExploration->the intricacies of balancing player freedom and strict mechanics</li>
+    <li>conceptExploration->making the impossible seem effortless in the realm of interactive design</li>
+    <li>conceptExploration->keeping players interested even in mundane systems</li>
+    <li>conceptExploration->understanding why players are unpredictable, and why that’s okay</li>
+    <li>conceptExploration->how to embrace chaos and turn it into fun, through sheer force of will</li>
+    <li>contextStatement->gleaned from years of experience in the field of game development, this book offers</li>
+    <li>contextStatement->compiled from both the successes and the disasters of game design, this guide explores</li>
+    <li>contextStatement->based on real-world development struggles, it explores</li>
+    <li>contextStatement->offering candid reflections on what went right (and what went wrong), this guide</li>
+    <li>contextStatement->full of expert insight, this book unveils</li>
+    <li>impactStatement->Its wisdom will guide you through the frustrating but rewarding world of game creation</li>
+    <li>impactStatement->It presents insights on turning the chaos of game development into polished experiences</li>
+    <li>impactStatement->A must-have for anyone hoping to make a game that doesn’t break halfway through</li>
+    <li>impactStatement->This book will make you think about design in ways you didn’t know were possible</li>
+    <li>impactStatement->The advice here will help you conquer even the most complicated game systems</li>
+    <li>writingQualityAdjective(quality==6)->masterfully crafted</li>
+    <li>writingQualityAdjective(quality==5)->brilliantly insightful</li>
+    <li>writingQualityAdjective(quality==4)->precise</li>
+    <li>writingQualityAdjective(quality==3)->functional</li>
+    <li>writingQualityAdjective(quality==2)->controversial copy of the original</li>
+    <li>writingQualityAdjective(quality==1)->poorly made copy of the original</li>
+    <li>writingQualityAdjective(quality==0)->but outrageously butchered translation of the original</li>
+    <li>writingQualitySentence(quality[greater_than]3)->It is [excellentDesc] that offers surprising clarity amidst its dense complexity</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)->It is [decentDesc] that, despite its rough edges, conveys a decent grasp of the subject matter</li>
+    <li>writingQualitySentence(quality[less_than]2)->It is [awfulDesc] and most of the meaning of the original masterpiece has been lost</li>
+    <li>excellentDesc->a brilliant compendium of game design wisdom</li>
+    <li>excellentDesc->an invaluable resource for any aspiring game creator</li>
+    <li>excellentDesc->a thoughtfully constructed guide, rich with insight,</li>
+    <li>excellentDesc->a truly insightful and well-rounded exploration</li>
+    <li>excellentDesc->a masterpiece in the art of design theory</li>
+    <li>decentDesc->a solid primer on the basics of game design</li>
+    <li>decentDesc->informative, a very complete guide</li>
+    <li>awfulDesc->a very poor translation</li>
+    <li>awfulDesc->a poorly maintained tenth-hand copy</li>
+    <li>awfulDesc->a translation of a translation of a translation</li>
+    <li>awfulDesc->not a good copy, probably made by someone who was unfamiliar with it,</li>
+    <li>awfulDesc->a poorly made revision, introducing many biases that weren't there to begin with,</li>
+    <li>maybe_date->The book was last revised [date_form].</li>
+    <li>maybe_date->Originally written [date_form], it has somehow remained relevant.</li>
+    <li>date_form->recently</li>
+    <li>date_form->several years ago</li>
+    <li>date_form->during the height of game design experimentation</li>
+    <li>date_form->back in the early days of game development theory</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [intro] [conceptExploration] [writingQualitySentence] [maybe_date] [ending] [impactStatement] [writingQualityAdjective] [greater_than] [excellentDesc] [less_than] [decentDesc] [awfulDesc] [date_form] -->
+  <ABooks_TynansBook_Description.rulePack.rulesStrings>
+    <li>desc-&gt;[intro] [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc-&gt;Au programme, [conceptExploration] : [impactStatement]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>ending-&gt;\n\nSes leçons sont profondes, mais le livre peut être difficile à comprendre pleinement selon sa qualité.</li>
+    <li>intro-&gt;Un guide [writingQualityAdjective] et stimulant sur l'art délicat de</li>
+    <li>intro-&gt;Un tour d'horizon [writingQualityAdjective] et prenant de l'art de</li>
+    <li>intro-&gt;Un manuel [writingQualityAdjective] et inspirant qui détaille l'équilibre délicat de</li>
+    <li>conceptExploration-&gt;faire marcher des fondamentaux du game design même quand ils ne devraient pas</li>
+    <li>conceptExploration-&gt;trouver l'équilibre entre liberté du joueur et mécaniques strictes</li>
+    <li>conceptExploration-&gt;rendre l'impossible facile en apparence dans le domaine du design interactif</li>
+    <li>conceptExploration-&gt;garder les joueurs intéressés même par des systèmes banals</li>
+    <li>conceptExploration-&gt;comprendre pourquoi les joueurs sont imprévisibles, et pourquoi ce n'est pas grave</li>
+    <li>conceptExploration-&gt;accueillir le chaos et le transformer en plaisir, à la seule force de la volonté</li>
+    <li>contextStatement-&gt;fruit d'années d'expérience dans le développement de jeux, ce livre offre</li>
+    <li>contextStatement-&gt;compilé à partir des succès comme des désastres du game design, ce guide explore</li>
+    <li>contextStatement-&gt;fondé sur de vraies difficultés de développement, il explore</li>
+    <li>contextStatement-&gt;avec des réflexions franches sur ce qui a marché (et ce qui a raté), ce guide</li>
+    <li>contextStatement-&gt;plein de l'expertise de connaisseurs, ce livre dévoile</li>
+    <li>impactStatement-&gt;sa sagesse vous guidera dans le monde frustrant mais gratifiant de la création de jeux</li>
+    <li>impactStatement-&gt;il donne des pistes pour transformer le chaos du développement en expériences soignées</li>
+    <li>impactStatement-&gt;un incontournable pour qui espère faire un jeu qui ne plante pas à mi-parcours</li>
+    <li>impactStatement-&gt;ce livre vous fera penser le design d'une façon que vous ne soupçonniez pas</li>
+    <li>impactStatement-&gt;ces conseils vous aideront à dompter les systèmes de jeu les plus complexes</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement conçu</li>
+    <li>writingQualityAdjective(quality==5)-&gt;brillant et perspicace</li>
+    <li>writingQualityAdjective(quality==4)-&gt;précis</li>
+    <li>writingQualityAdjective(quality==3)-&gt;fonctionnel</li>
+    <li>writingQualityAdjective(quality==2)-&gt;issu d'une copie controversée de l'original</li>
+    <li>writingQualityAdjective(quality==1)-&gt;issu d'une copie mal faite de l'original</li>
+    <li>writingQualityAdjective(quality==0)-&gt;issu d'une traduction scandaleusement massacrée de l'original</li>
+    <li>writingQualitySentence(quality[greater_than]3)-&gt;C'est [excellentDesc] qui offre une clarté surprenante malgré sa complexité dense</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)-&gt;C'est [decentDesc] qui, malgré ses défauts, transmet une bonne maîtrise du sujet</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc], et l'essentiel du sens du chef-d'œuvre original s'est perdu</li>
+    <li>excellentDesc-&gt;un brillant recueil de sagesse en game design</li>
+    <li>excellentDesc-&gt;une ressource inestimable pour tout aspirant créateur de jeux</li>
+    <li>excellentDesc-&gt;un guide construit avec soin, riche en enseignements,</li>
+    <li>excellentDesc-&gt;une exploration vraiment perspicace et complète</li>
+    <li>excellentDesc-&gt;un chef-d'œuvre de théorie du design</li>
+    <li>decentDesc-&gt;une solide introduction aux bases du game design</li>
+    <li>decentDesc-&gt;un guide instructif et très complet</li>
+    <li>awfulDesc-&gt;une très mauvaise traduction</li>
+    <li>awfulDesc-&gt;une copie de dixième main mal entretenue</li>
+    <li>awfulDesc-&gt;la traduction d'une traduction d'une traduction</li>
+    <li>awfulDesc-&gt;une mauvaise copie, sans doute faite par quelqu'un qui ne connaissait pas l'ouvrage</li>
+    <li>awfulDesc-&gt;une révision bâclée, qui introduit de nombreux biais absents au départ</li>
+    <li>maybe_date-&gt;Le livre a été révisé pour la dernière fois [date_form].</li>
+    <li>maybe_date-&gt;Écrit à l'origine [date_form], il est resté d'actualité, on ne sait comment.</li>
+    <li>date_form-&gt;récemment</li>
+    <li>date_form-&gt;il y a plusieurs années</li>
+    <li>date_form-&gt;en pleine effervescence de l'expérimentation en game design</li>
+    <li>date_form-&gt;aux premiers temps de la théorie du développement de jeux</li>
+  </ABooks_TynansBook_Description.rulePack.rulesStrings>
+
+</LanguageData>

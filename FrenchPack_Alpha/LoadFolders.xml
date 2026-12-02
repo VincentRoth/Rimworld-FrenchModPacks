@@ -25,6 +25,8 @@
     <li IfModActive="sarg.alphaprefabs">T/973eb0</li>
     <!-- sarg.alphapropsparks -->
     <li IfModActive="sarg.alphapropsparks">T/b3afbb</li>
+    <!-- sarg.alphapropsships -->
+    <li IfModActive="sarg.alphapropsships">T/b293a2</li>
     <!-- sarg.alpharandom -->
     <li IfModActive="sarg.alpharandom">T/a98925</li>
     <!-- sarg.alphaskills -->
@@ -73,6 +75,8 @@
     <li IfModActive="sarg.alphaanimals,sarg.alphamemes">T/443ccc</li>
     <!-- commun sarg.alphamechs + sarg.alphamemes -->
     <li IfModActive="sarg.alphamechs,sarg.alphamemes">T/4b9d3e</li>
+    <!-- smxrez.sastarfireboss sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
+    <li IfModActive="smxrez.sastarfireboss" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">T/4c7204</li>
     <!-- commun matsay.forsakenfaction + sarg.alphabiomes -->
     <li IfModActive="matsay.forsakenfaction,sarg.alphabiomes">T/525831</li>
     <!-- sarg.alphacrafts avec ferny.progressionkitchen -->
@@ -103,8 +107,14 @@
     <li IfModActive="sarg.alphaanimals,sarg.alphabiomes,sarg.alphamemes">T/bff9c4</li>
     <!-- sarg.alphagenes sans danzinagri.mmmm.convergence.genetics -->
     <li IfModActive="sarg.alphagenes" IfModNotActive="danzinagri.mmmm.convergence.genetics">T/c08a94</li>
+    <!-- commun sarg.alphavehiclesageofsail + sarg.alphavehiclesearlycars + sarg.alphavehiclesearlyflight -->
+    <li IfModActive="sarg.alphavehiclesageofsail,sarg.alphavehiclesearlycars,sarg.alphavehiclesearlyflight">T/c0c6c0</li>
+    <!-- sarg.alphacrafts sans cruesoe.progressionlesskitchen + ferny.progressionkitchen -->
+    <li IfModActive="sarg.alphacrafts" IfModNotActive="cruesoe.progressionlesskitchen,ferny.progressionkitchen">T/c2a58b</li>
     <!-- sarg.alphaimplants sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="sarg.alphaimplants" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/da01f8</li>
+    <!-- sarg.alphacrafts sans cruesoe.progressionlessproduction + ferny.progressionproduction -->
+    <li IfModActive="sarg.alphacrafts" IfModNotActive="cruesoe.progressionlessproduction,ferny.progressionproduction">T/e1edd6</li>
     <!-- sarg.alphaanimals avec cruesoe.progressionlesspower -->
     <li IfModActive="sarg.alphaanimals" IfModActiveAll="cruesoe.progressionlesspower">T/e61080</li>
     <!-- sarg.alphacrafts avec ferny.progressionproduction -->
