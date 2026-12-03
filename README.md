@@ -76,3 +76,15 @@ L'inventaire de tous les mods actifs à traduire, avec une famille proposée pou
 - Pour publier, `About\PublishedFileId.txt` est créé uniquement par l'envoi sur Steam ; ne pas l'écrire à la main.
 - Les mods qui embarquent déjà leur propre traduction française à jour (≥ 95 %) sont écartés (78 mods, dont Remove All Bodyparts (Continued)). Ceux dont le français est incomplet ou périmé sont traduits en entier (36 mods, dont EPOE Forked et Dubs Bad Hygiene) ; le détail est dans `Inventaire\Inventaire_mods.csv`. L'extracteur avec `--skip-shipped` n'extrait que ce qui manque.
 - `FrenchPack_Aoba` regroupe les anciens packs Cinders, DeadManSwitch, Exosuit et Fortifications (mods d'AOBA et de Bread MO, et leurs extensions).
+
+## Documents de travail
+
+| Document | Rôle |
+|---|---|
+| [`Methode.md`](Methode.md) | Étapes d'une famille, décisions soumises à l'utilisateur, que faire quand un terme ou une règle change |
+| [`Conventions.md`](Conventions.md), `Glossaire.csv`, `Officiel.csv` | Règles tirées de la traduction officielle, termes validés, textes officiels du jeu |
+| [`Dette.md`](Dette.md) | **Tout ce qui est ouvert** : écarts à reprendre, décisions en attente, vérifications en jeu, points ouverts des familles |
+| [`Dette_historique.md`](Dette_historique.md) | Ce qui est fait : corrections, travaux d'outil, vérifications en jeu, comptes rendus des familles |
+| `Dette_gardes.csv` | Cas gardés volontairement, ignorés par `Audit-Dette.ps1` |
+| [`Constats\`](Constats/README.md) | Constats et relais datés (tests en jeu, diagnostics), clos une fois leurs restes reportés dans `Dette.md` |
+| [`Inventaire\`](Inventaire/README.md) | Mods à traduire, familles, traductions tierces, règles de choix |

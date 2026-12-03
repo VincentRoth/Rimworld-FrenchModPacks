@@ -37,7 +37,9 @@ Comment une famille du pack est traduite, de l'inventaire à la synchronisation,
 8. **Compte rendu** :
    - avancement de la famille ;
    - termes et choix soumis à approbation, avec leur contexte et une recommandation ;
-   - ce qui n'est pas vérifié (le test en jeu est fait par l'utilisateur) : l'ajouter à la liste par famille de `Dette.md`, point 3 (textes réécrits, accords, raccourcis, listes de mots ajoutées), plutôt que dans la note de la famille au point 4 ;
+   - ce qui n'est pas vérifié (le test en jeu est fait par l'utilisateur) : l'ajouter à la liste par famille de `Dette.md`, point 3 (textes réécrits, accords, raccourcis, listes de mots ajoutées) ;
+   - la note de la famille (bilan, termes, choix) va dans `Dette_historique.md` §5 ; seuls les points encore ouverts (termes à valider, `TODO` laissés, travaux reportés) vont dans `Dette.md` §4, « Points ouverts des familles traduites » ;
+   - un test en jeu ou un diagnostic qui demande plusieurs passes : un constat daté dans `Constats\` (index `Constats\README.md`), clos une fois ses restes reportés dans `Dette.md` ;
    - commit du dépôt de `TranslationExtractTool\out\` (branche `traductions`), fait par Claude sans demande : `git add -A`, puis un commit « Traductions : <Famille> (<date>) » qui liste les mods touchés ; pas de push.
 9. **Rapport de traduction du jeu** (après déploiement, par l'utilisateur ; le jeu l'enregistre sur le Bureau) : rattacher les erreurs aux dossiers `T/<code>` du pack. Sont attendues : defs introuvables et handles absents du contenu conditionnel (dépendance inactive, CE, defs retirées par un autre mod). Sont à corriger : listes refusées (« TranslationCanChangeCount »), handles faux sur une def chargée, textes reportés sur une autre def par une compatibilité (« Def has been renamed »). Méthode du 21/11/2026 dans `Dette.md`.
 
