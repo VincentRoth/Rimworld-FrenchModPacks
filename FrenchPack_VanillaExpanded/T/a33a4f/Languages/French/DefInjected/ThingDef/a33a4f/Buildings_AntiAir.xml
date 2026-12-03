@@ -19,4 +19,16 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.fortress.industrial.citadel) : à relire -->
   <VFES_Turret_AntiAir.comps.CompRefuelable.fuelGizmoLabel>Munitions</VFES_Turret_AntiAir.comps.CompRefuelable.fuelGizmoLabel>
 
+  <!-- EN: point defense gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_Gun_PointDefense.label>canon de défense ponctuelle</VFES_Gun_PointDefense.label>
+
+  <!-- EN: point defense gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_Gun_PointDefense.verbs.Verb_Shoot.label>canon de défense ponctuelle</VFES_Gun_PointDefense.verbs.Verb_Shoot.label>
+
 </LanguageData>

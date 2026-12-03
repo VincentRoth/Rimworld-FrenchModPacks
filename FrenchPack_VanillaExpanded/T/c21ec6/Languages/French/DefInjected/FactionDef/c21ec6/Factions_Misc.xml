@@ -19,6 +19,16 @@
   <!-- Auto (officiel) : à relire -->
   <R_OutlanderAndroid.pawnsPlural>étrangers</R_OutlanderAndroid.pawnsPlural>
 
+  <!-- EN: prime councilor -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <R_OutlanderAndroid.leaderTitle>premier conseiller</R_OutlanderAndroid.leaderTitle>
+
+  <!-- EN: prime councilor -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <R_OutlanderAndroid.leaderTitleFemale>première conseillère</R_OutlanderAndroid.leaderTitleFemale>
+
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Conserver tels quels : {0} {1} {2} -->

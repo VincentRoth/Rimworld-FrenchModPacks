@@ -1,0 +1,189 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_ArmourMedium"]//customEffectDescriptions/li[normalize-space(.)="Increased effect when combined with genes preventing wearing armor"]</xpath>
+    <value><li>Effet accru lorsqu'il est combiné avec des gènes empêchant de porter une armure</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_ArmourMedium"]//customEffectDescriptions/li[normalize-space(.)="Nearly doubled effect when combined with genes preventing wearing apparel"]</xpath>
+    <value><li>Effet presque doublé lorsqu'il est combiné avec des gènes empêchant de porter des vêtements</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_ArmourMajor"]//customEffectDescriptions/li[normalize-space(.)="Increased effect when combined with genes preventing wearing armor"]</xpath>
+    <value><li>Effet accru lorsqu'il est combiné avec des gènes empêchant de porter une armure</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_ArmourMajor"]//customEffectDescriptions/li[normalize-space(.)="Nearly doubled effect when combined with genes preventing wearing apparel"]</xpath>
+    <value><li>Effet presque doublé lorsqu'il est combiné avec des gènes empêchant de porter des vêtements</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_InsectJellyProduction"]//li[normalize-space(progressName)="Producing Jelly"]/progressName</xpath>
+    <value><progressName>Production de gelée</progressName></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_GreaterToughspikes"]//customEffectDescriptions/li[normalize-space(.)="-0.4% sanity per day"]</xpath>
+    <value><li>-0,4 % de santé mentale par jour</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_GreaterFleshWhip"]//customEffectDescriptions/li[normalize-space(.)="-0.4% sanity per day"]</xpath>
+    <value><li>-0,4 % de santé mentale par jour</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_FleshSpitter"]//customEffectDescriptions/li[normalize-space(.)="-0.4% sanity per day"]</xpath>
+    <value><li>-0,4 % de santé mentale par jour</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="temperature-sensitive core"]/labelMechanoid</xpath>
+    <value><labelMechanoid>noyau sensible à la température</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="internal self-reconstruction"]/labelMechanoid</xpath>
+    <value><labelMechanoid>autoreconstruction interne</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="bulletproof exterior"]/labelMechanoid</xpath>
+    <value><labelMechanoid>extérieur pare-balles</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="biomimetic shock absorption"]/labelMechanoid</xpath>
+    <value><labelMechanoid>absorption de chocs biomimétique</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="finetuned fight moves"]/labelMechanoid</xpath>
+    <value><labelMechanoid>mouvements de combat affinés</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="overfitted fight moves"]/labelMechanoid</xpath>
+    <value><labelMechanoid>mouvements de combat suradaptés</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="finetuned shooting"]/labelMechanoid</xpath>
+    <value><labelMechanoid>tir affiné</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="overfitted shooting"]/labelMechanoid</xpath>
+    <value><labelMechanoid>tir suradapté</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="pretrained aiming"]/labelMechanoid</xpath>
+    <value><labelMechanoid>visée préentraînée</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="pretrained dodging"]/labelMechanoid</xpath>
+    <value><labelMechanoid>esquive préentraînée</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="finetuned aiming"]/labelMechanoid</xpath>
+    <value><labelMechanoid>visée affinée</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="movement predictor"]/labelMechanoid</xpath>
+    <value><labelMechanoid>prédicteur de mouvement</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="biomimetic dodging"]/labelMechanoid</xpath>
+    <value><labelMechanoid>esquive biomimétique</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="long-focus sensor"]/labelMechanoid</xpath>
+    <value><labelMechanoid>capteur longue focale</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="hardcoded fight moves"]/labelMechanoid</xpath>
+    <value><labelMechanoid>mouvements de combat codés en dur</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="finetuned dodging"]/labelMechanoid</xpath>
+    <value><labelMechanoid>esquive affinée</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="overfitted dodging"]/labelMechanoid</xpath>
+    <value><labelMechanoid>esquive suradaptée</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="optimized hand combat"]/labelMechanoid</xpath>
+    <value><labelMechanoid>combat à mains nues optimisé</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="short-focus sensor"]/labelMechanoid</xpath>
+    <value><labelMechanoid>capteur courte focale</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="flame-sensitive shell"]/labelMechanoid</xpath>
+    <value><labelMechanoid>carapace sensible aux flammes</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="energy-saving nanomachines"]/labelMechanoid</xpath>
+    <value><labelMechanoid>nanomachines économes en énergie</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="shock absorption"]/labelMechanoid</xpath>
+    <value><labelMechanoid>absorption de chocs</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="cushioning shell"]/labelMechanoid</xpath>
+    <value><labelMechanoid>carapace amortissante</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="fungal exterior"]/labelMechanoid</xpath>
+    <value><labelMechanoid>extérieur fongique</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="frail exterior"]/labelMechanoid</xpath>
+    <value><labelMechanoid>extérieur fragile</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="integrated armor"]/labelMechanoid</xpath>
+    <value><labelMechanoid>armure intégrée</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="reinforced exterior"]/labelMechanoid</xpath>
+    <value><labelMechanoid>extérieur renforcé</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="external self-reconstruction"]/labelMechanoid</xpath>
+    <value><labelMechanoid>autoreconstruction externe</labelMechanoid></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/BigAndSmall.DefAltNamer[defName="BS_GeneRenamer"]//li[normalize-space(labelMechanoid)="biomimetic digitigrade legs"]/labelMechanoid</xpath>
+    <value><labelMechanoid>jambes digitigrades biomimétiques</labelMechanoid></value>
+  </Operation>
+</Patch>

@@ -1,11 +1,36 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: gaunt body -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_GauntBody.label>corps décharné</VRE_GauntBody.label>
+
+  <!-- EN: gaunt -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_GauntBody.labelShortAdj>décharné</VRE_GauntBody.labelShortAdj>
+
+  <!-- EN: Carriers of this gene have a pinched, gaunt appearance in their body. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_GauntBody.description>Les porteurs de ce gène ont un corps émacié et décharné.</VRE_GauntBody.description>
+
   <!-- EN: gaunt -->
   <!-- Auto (officiel) : à relire -->
   <VRE_GauntBody.symbolPack.prefixSymbols.0.symbol>décharné</VRE_GauntBody.symbolPack.prefixSymbols.0.symbol>
 
+  <!-- EN: zomb -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_GauntBody.symbolPack.prefixSymbols.1.symbol>zomb</VRE_GauntBody.symbolPack.prefixSymbols.1.symbol>
+
   <!-- EN: dead -->
   <VRE_GauntBody.symbolPack.prefixSymbols.2.symbol>mort</VRE_GauntBody.symbolPack.prefixSymbols.2.symbol>
+
+  <!-- EN: bone -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_GauntBody.symbolPack.prefixSymbols.3.symbol>os</VRE_GauntBody.symbolPack.prefixSymbols.3.symbol>
 
 </LanguageData>

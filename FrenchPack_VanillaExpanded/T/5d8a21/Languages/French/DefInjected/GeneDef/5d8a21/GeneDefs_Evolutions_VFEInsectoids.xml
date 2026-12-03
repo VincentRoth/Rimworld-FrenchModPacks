@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: fuel -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship2) : à relire -->
+  <VRE_PyroResistantChitin.symbolPack.prefixSymbols.0.symbol>carbu</VRE_PyroResistantChitin.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: chem -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_PyroResistantChitin.symbolPack.prefixSymbols.1.symbol>chem</VRE_PyroResistantChitin.symbolPack.prefixSymbols.1.symbol>
+
   <!-- EN: fire -->
   <!-- Auto (officiel) : à relire -->
   <VRE_FlameGlands.symbolPack.prefixSymbols.0.symbol>feu</VRE_FlameGlands.symbolPack.prefixSymbols.0.symbol>
@@ -28,6 +36,10 @@
 
   <!-- EN: fly -->
   <VRE_LocustWings.symbolPack.suffixSymbols.3.symbol>vol</VRE_LocustWings.symbolPack.suffixSymbols.3.symbol>
+
+  <!-- EN: insect -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_InsectRostrum.symbolPack.prefixSymbols.0.symbol>insecte</VRE_InsectRostrum.symbolPack.prefixSymbols.0.symbol>
 
   <!-- EN: mandible -->
   <VRE_InsectRostrum.symbolPack.prefixSymbols.1.symbol>mandibule</VRE_InsectRostrum.symbolPack.prefixSymbols.1.symbol>

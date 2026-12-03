@@ -6,4 +6,8 @@
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <EngineMedium.label>moteur moyen</EngineMedium.label>
 
+  <!-- OBSOLETE (clé disparue de l'extraction) : <EngineSteam.label>machine à vapeur</EngineSteam.label> EN: steam engine -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <EngineSteam.description>Un moteur thermique qui produit un travail mécanique grâce à la vapeur. Il équipe couramment les premiers véhicules industriels, comme les tracteurs et les camions à vapeur.</EngineSteam.description> EN: a heat engine that performs mechanical work using steam as its working fluid, it's common used by early industrial vehicles such as steam tractor and truck. -->
+
 </LanguageData>

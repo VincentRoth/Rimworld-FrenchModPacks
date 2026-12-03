@@ -22,13 +22,6 @@
   <!-- EN: two-stroke cycle engine,it is simple and produce a large torque, but the fuel consumption is relatively higher. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <EngineLight.description>Un moteur à deux temps, simple et au couple élevé, mais à la consommation de carburant assez forte.</EngineLight.description>
-  <!-- EN: steam engine -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
-  <EngineSteam.label>machine à vapeur</EngineSteam.label>
-  <!-- EN: a heat engine that performs mechanical work using steam as its working fluid, it's common used by early industrial vehicles such as steam tractor and truck. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <EngineSteam.description>Un moteur thermique qui produit un travail mécanique grâce à la vapeur. Il équipe couramment les premiers véhicules industriels, comme les tracteurs et les camions à vapeur.</EngineSteam.description>
   <!-- EN: a Four-stroke engine with optimum fuel conversion, it is the heart of an industrial world. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <EngineMedium.description>Un moteur à quatre temps au rendement optimal, le cœur d'un monde industriel.</EngineMedium.description>

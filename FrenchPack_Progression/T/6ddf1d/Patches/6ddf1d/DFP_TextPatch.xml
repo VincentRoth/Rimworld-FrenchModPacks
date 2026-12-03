@@ -1,0 +1,124 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Gunsmithing"]//li[normalize-space(title)="Learning to use guns"]/title</xpath>
+    <value><title>Apprendre à se servir des armes à feu</title></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Gunsmithing"]//li[normalize-space(desc)="Your intellectual has been bestowed the understanding of how to operate firearms. Other colonists can now be taught this knowledge in proficiency classes."]/desc</xpath>
+    <value><desc>Votre intellectuel a acquis la compréhension du maniement des armes à feu. Les autres colons peuvent désormais apprendre ce savoir lors de cours de maîtrise.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Fabrication"]//li[normalize-space(title)="High-tech gear"]/title</xpath>
+    <value><title>Équipement high-tech</title></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Fabrication"]//li[normalize-space(desc)="Your intellectual has been bestowed the understanding of how to operate high-tech gear. Other colonists can now be taught this knowledge in proficiency classes."]/desc</xpath>
+    <value><desc>Votre intellectuel a acquis la compréhension de l'utilisation de l'équipement high-tech. Les autres colons peuvent désormais apprendre ce savoir lors de cours de maîtrise.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Shooting"]//li[normalize-space(requirementLabel)="shooting stations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes de tir</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Melee"]//li[normalize-space(requirementLabel)="melee stations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes de corps à corps</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Construction"]//li[normalize-space(requirementLabel)="building workstations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes de construction</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Mining"]//li[normalize-space(requirementLabel)="mining stations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes de minage</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Cooking"]//li[normalize-space(requirementLabel)="cooking workstations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes de cuisine</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Plants"]//li[normalize-space(requirementLabel)="agricultural workstations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes agricoles</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Animals"]//li[normalize-space(requirementLabel)="school desks"]/requirementLabel</xpath>
+    <value><requirementLabel>pupitres</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Crafting"]//li[normalize-space(requirementLabel)="crafting workstations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes d'artisanat</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Artistic"]//li[normalize-space(requirementLabel)="artistic workbenches"]/requirementLabel</xpath>
+    <value><requirementLabel>établis artistiques</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Medicine"]//li[normalize-space(requirementLabel)="cadavers"]/requirementLabel</xpath>
+    <value><requirementLabel>cadavres</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Social"]//li[normalize-space(requirementLabel)="school desks"]/requirementLabel</xpath>
+    <value><requirementLabel>pupitres</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/SkillDef[defName="Intellectual"]//li[normalize-space(requirementLabel)="research workstations"]/requirementLabel</xpath>
+    <value><requirementLabel>postes de recherche</requirementLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Shuttles"]//li[normalize-space(title)="Orbital piloting proficiency"]/title</xpath>
+    <value><title>Maîtrise du pilotage orbital</title></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="Shuttles"]//li[normalize-space(desc)="Your intellectual has been bestowed the understanding of how to operate orbital vehicles. Other colonists can now be taught this knowledge in proficiency classes."]/desc</xpath>
+    <value><desc>Votre intellectuel a acquis la compréhension du pilotage des véhicules orbitaux. Les autres colons peuvent désormais apprendre ce savoir lors de cours de maîtrise.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]//li[normalize-space(title)="Learning to use guns"]/title</xpath>
+    <value><title>Apprendre à se servir des armes à feu</title></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="VFEM2_Matchlocks"]//li[normalize-space(desc)="Your intellectual has been bestowed the understanding of how to operate firearms. Other colonists can now be taught this knowledge in proficiency classes."]/desc</xpath>
+    <value><desc>Votre intellectuel a acquis la compréhension du maniement des armes à feu. Les autres colons peuvent désormais apprendre ce savoir lors de cours de maîtrise.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="VVE_BasicVehicles"]//li[normalize-space(title)="Automobile driving proficiency"]/title</xpath>
+    <value><title>Maîtrise de la conduite automobile</title></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="VVE_BasicVehicles"]//li[normalize-space(desc)="Your intellectual has been bestowed the understanding of how to operate automobiles. Other colonists can now be taught this knowledge in proficiency classes."]/desc</xpath>
+    <value><desc>Votre intellectuel a acquis la compréhension de la conduite automobile. Les autres colons peuvent désormais apprendre ce savoir lors de cours de maîtrise.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]//li[normalize-space(title)="Aerial vehicle proficiency"]/title</xpath>
+    <value><title>Maîtrise des véhicules aériens</title></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="VVE_AerialVehicles"]//li[normalize-space(desc)="Your intellectual has been bestowed the understanding of how to operate aerial vehicles. Other colonists can now be taught this knowledge in proficiency classes."]/desc</xpath>
+    <value><desc>Votre intellectuel a acquis la compréhension du pilotage des véhicules aériens. Les autres colons peuvent désormais apprendre ce savoir lors de cours de maîtrise.</desc></value>
+  </Operation>
+</Patch>

@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: maintain -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VME_MaintainInsectNest.verb>entretenir</VME_MaintainInsectNest.verb>
+
+  <!-- EN: maintaining -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VME_MaintainInsectNest.gerund>entretient</VME_MaintainInsectNest.gerund>
+
   <!-- EN: interrogate -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (officiel) : à relire -->

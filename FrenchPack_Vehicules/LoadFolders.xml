@@ -61,6 +61,8 @@
     <li IfModActive="rimthunder.core" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">T/3ddfd3</li>
     <!-- oskarpotocki.vanillavehiclesexpanded sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">T/41cbcb</li>
+    <!-- roundtwo.yepanotherupgrademod.sotiredofthisshit avec ceteam.combatextended -->
+    <li IfModActive="ceteam.combatextended" IfModActiveAll="roundtwo.yepanotherupgrademod.sotiredofthisshit">T/438084</li>
     <!-- oskarpotocki.vanillavehiclesexpanded avec cruesoe.progressionlessvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModActiveAll="cruesoe.progressionlessvehicles">T/5aa24d</li>
     <!-- aoba.motorization.engine avec ferny.progressionvehicles -->
@@ -91,8 +93,14 @@
     <li IfModActive="aoba.motorization.engine,rimthunder.core">T/cf6756</li>
     <!-- aoba.motorization.engine sans cruesoe.progressionlessvehicles + ferny.progressionvehicles + rimthunder.core -->
     <li IfModActive="aoba.motorization.engine" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles,rimthunder.core">T/d2288c</li>
+    <!-- tgbm.vve.secondary.weapons avec ceteam.combatextended -->
+    <li IfModActive="ceteam.combatextended" IfModActiveAll="tgbm.vve.secondary.weapons">T/d69232</li>
+    <!-- roundtwo.yepanotherupgrademod.sotiredofthisshit sans ceteam.combatextended -->
+    <li IfModActive="roundtwo.yepanotherupgrademod.sotiredofthisshit" IfModNotActive="ceteam.combatextended">T/d8e02e</li>
     <!-- commun aoba.fortress.industrial + aoba.motorization.engine -->
     <li IfModActive="aoba.fortress.industrial,aoba.motorization.engine" IfModNotActive="dibolic.FrenchModsPack.Aoba">T/dcbfe7</li>
+    <!-- tgbm.vve.secondary.weapons sans ceteam.combatextended -->
+    <li IfModActive="tgbm.vve.secondary.weapons" IfModNotActive="ceteam.combatextended">T/e9dbdf</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 avec ferny.progressionvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModActiveAll="ferny.progressionvehicles">T/ef8e36</li>
   </v1.6>

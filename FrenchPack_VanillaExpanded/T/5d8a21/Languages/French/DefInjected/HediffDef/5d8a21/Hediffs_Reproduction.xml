@@ -7,10 +7,46 @@
   <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.withrosaline) : à relire -->
   <VRE_ChestburstPregnancy_Victim.stages.egg.label>œuf</VRE_ChestburstPregnancy_Victim.stages.egg.label>
 
+  <!-- EN: larva -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VRE_ChestburstPregnancy_Victim.stages.larva.label>larve</VRE_ChestburstPregnancy_Victim.stages.larva.label>
+
+  <!-- EN: pupa -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VRE_ChestburstPregnancy_Victim.stages.pupa.label>nymphe</VRE_ChestburstPregnancy_Victim.stages.pupa.label>
+
+  <!-- EN: juvenile -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VRE_ChestburstPregnancy_Victim.stages.juvenile.label>juvénile</VRE_ChestburstPregnancy_Victim.stages.juvenile.label>
+
   <!-- EN: egg -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~6 car. (EN: 3) max=6 -->
   <!-- Auto (mémoire de traduction, autre mod : lovelydovey.sex.withrosaline) : à relire -->
   <VRE_ChestburstPregnancy_Victim_Hidden.stages.egg.label>œuf</VRE_ChestburstPregnancy_Victim_Hidden.stages.egg.label>
+
+  <!-- EN: larva -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VRE_ChestburstPregnancy_Victim_Hidden.stages.larva.label>larve</VRE_ChestburstPregnancy_Victim_Hidden.stages.larva.label>
+
+  <!-- EN: pupa -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VRE_ChestburstPregnancy_Victim_Hidden.stages.pupa.label>nymphe</VRE_ChestburstPregnancy_Victim_Hidden.stages.pupa.label>
+
+  <!-- EN: juvenile -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VRE_ChestburstPregnancy_Victim_Hidden.stages.juvenile.label>juvénile</VRE_ChestburstPregnancy_Victim_Hidden.stages.juvenile.label>
 
 </LanguageData>

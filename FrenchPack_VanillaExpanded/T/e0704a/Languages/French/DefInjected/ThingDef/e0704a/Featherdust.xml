@@ -1,6 +1,18 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Smoke {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphacrafts) : à relire -->
+  <GR_FeatherdustJoint.ingestible.ingestCommandString>Fumer {0}</GR_FeatherdustJoint.ingestible.ingestCommandString>
+
+  <!-- EN: Smoking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphacrafts) : à relire -->
+  <GR_FeatherdustJoint.ingestible.ingestReportString>Fume {0}.</GR_FeatherdustJoint.ingestible.ingestReportString>
+
   <!-- EN: featherdust joint -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->

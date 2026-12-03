@@ -1,6 +1,71 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: compound eyes, cosmetic -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_CompoundEyes_Cosmetic.label>yeux composés (cosmétique)</VRE_CompoundEyes_Cosmetic.label>
+
+  <!-- EN: vat-grown insectoid skin -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_VatGrownInsectoidSkin_Cosmetic.label>peau d'insectoïde de cuve</VRE_VatGrownInsectoidSkin_Cosmetic.label>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_VatGrownInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_VatGrownInsectoidSkin_Cosmetic.labelShortAdj>
+
+  <!-- EN: Carriers of this gene produce a pigment similar to that of vat-grown insectoids. -->
+  <!-- Contexte: GeneDef : infobulle du gène -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_VatGrownInsectoidSkin_Cosmetic.description>Les porteurs de ce gène produisent un pigment semblable à celui des insectoïdes élevés en cuve.</VRE_VatGrownInsectoidSkin_Cosmetic.description>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_MegaspiderInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_MegaspiderInsectoidSkin_Cosmetic.labelShortAdj>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_MegascarabInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_MegascarabInsectoidSkin_Cosmetic.labelShortAdj>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_SpelopedeInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_SpelopedeInsectoidSkin_Cosmetic.labelShortAdj>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_NuchadusInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_NuchadusInsectoidSkin_Cosmetic.labelShortAdj>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_ChelisInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_ChelisInsectoidSkin_Cosmetic.labelShortAdj>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_KemiaInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_KemiaInsectoidSkin_Cosmetic.labelShortAdj>
+
+  <!-- EN: insect -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_XanidesInsectoidSkin_Cosmetic.labelShortAdj>insecte</VRE_XanidesInsectoidSkin_Cosmetic.labelShortAdj>
+
   <!-- EN: Carriers of this gene have deeply red-pigmented eyes. -->
   <!-- Contexte: GeneDef : infobulle du gène -->
   <!-- Auto (officiel) : à relire -->

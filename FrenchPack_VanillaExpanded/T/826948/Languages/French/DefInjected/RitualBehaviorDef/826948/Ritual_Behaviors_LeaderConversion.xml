@@ -13,4 +13,9 @@
   <!-- Auto (officiel) : à relire -->
   <VME_LeaderConversionBehavior.roles.1.label>converti</VME_LeaderConversionBehavior.roles.1.label>
 
+  <!-- EN: Prisoner is not reachable. -->
+  <!-- Contexte: Description -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_LeaderConversionBehavior.stages.0.failTriggers.0.desc>Le prisonnier est inaccessible.</VME_LeaderConversionBehavior.stages.0.failTriggers.0.desc>
+
 </LanguageData>

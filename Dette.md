@@ -27,6 +27,8 @@ Aucun écart ouvert depuis les relectures des 22 et 24/11/2026 (`Dette_historiqu
 
 Liste par famille traduite, à cocher après déploiement (`Deploy-Mod.ps1`, action de l'utilisateur). Une vérification faite passe dans `Dette_historique.md` (« Historique des vérifications en jeu »). Contrôle de départ, pour toutes les familles : `TranslationReport.txt` après chargement (listes refusées, clés introuvables), puis survol des menus de chaque mod.
 
+- **Test du 02/12/2026** (19 familles, rapport de traduction et sauvegarde analysés) : constats dans [`Constats_2026-12-02.md`](Constats_2026-12-02.md), à passer en revue avec l'utilisateur avant toute correction (clés périmées, textes restés en anglais, chemins d'injection devenus faux, 2 accords fautifs, vérifications visuelles restantes).
+
 - **Toutes familles : accord au genre dans la grammaire** (`RulePackDef`, `{RECIPIENT_gender ? … }`) : confirmé par le code (`GrammarResolver.ResolveAllFunctions`), pas encore vu en jeu. Interactions de Romance on the Rim (« est resté·e un instant silencieux·se », « s'est endormi·e », « touché·e », « lui/elle aussi ») et éveil des Nés de la spirale (« rassuré·e »), à confirmer quand ils se présentent.
 - **Progression** (étape 1, 27/11/2026) : rien de particulier, non vu en jeu ; survol des recherches et des menus de ferny.
 - **Aoba** (étape 1, 27/11/2026) : Ascension Megacorp, descriptions des quêtes « raid d'avant-poste » et prêt de colons (`slateRef` à bloc `<rulesStrings>` traduits à la main, forme officielle imbriquée) ; « sans douille » (Caseless) dans DMS Expedition et Cinders.
@@ -117,6 +119,8 @@ Liste par famille traduite, à cocher après déploiement (`Deploy-Mod.ps1`, act
   - textes anglais fautifs repris tels quels : label identique pour VGE_ShatteredAsteroid et VGE_GiantAsteroid, descriptions copiées (VGE_MechanoidInformationSpire), « board the gravjumper » traduit « aborder le vaisseau ennemi » ;
   - 65 `structureLayouts.N.pattern` de VGE2 (identifiants de cartes) exclus de l'extraction par `neverTranslate` (implicit-rules.json), VGE2 réextrait le 29/11 : plus que 1 151 entrées, toutes traduites ;
 ## 4. Traductions et travaux prévus
+
+- **Suite de la passe de corrections du 02/12/2026** : voir [`Relais_2026-12-02.md`](Relais_2026-12-02.md), point d'entrée pour reprendre. On y trouve l'état des commits, les variantes conditionnelles des clés à index (conception à faire valider par l'utilisateur), les lots ouverts des constats (textes non extraits, majuscule après « : », conflit Keyed Hospitality) et les petits points en attente.
 
 ### Traductions
 

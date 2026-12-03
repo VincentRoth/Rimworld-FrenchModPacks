@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: exalted -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_BookWriting_Exalted.label>exaltante</VME_BookWriting_Exalted.label>
+
   <!-- EN: increased -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <!-- Auto (mémoire de traduction, autre mod : mortstrudel.mortideologyscifai) : à relire -->
   <VME_BookWritingSpeed_Increased.label>accru</VME_BookWritingSpeed_Increased.label>
+
+  <!-- EN: decreased -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_BookWritingSpeed_Decreased.label>réduite</VME_BookWritingSpeed_Decreased.label>
 
 </LanguageData>

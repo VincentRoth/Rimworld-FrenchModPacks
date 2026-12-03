@@ -171,8 +171,12 @@
     <li IfModActive="bodlosh.weaponstats">T/974d78</li>
     <!-- co.uk.epicguru.whatsthatmod -->
     <li IfModActive="co.uk.epicguru.whatsthatmod">T/7f9f9c</li>
+    <!-- yoann.somemorejobs avec imranfish.xmlextensions -->
+    <li IfModActive="imranfish.xmlextensions" IfModActiveAll="yoann.somemorejobs">T/1c2692</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim" IfModNotActive="dibolic.FrenchModsPack.Colons,dibolic.FrenchModsPack.Equipement">T/54cbff</li>
+    <!-- yoann.somemorejobs sans imranfish.xmlextensions -->
+    <li IfModActive="yoann.somemorejobs" IfModNotActive="imranfish.xmlextensions">T/a691ae</li>
     <!-- commun oskarpotocki.vanillafactionsexpanded.core + sandy.rpgstyleinventory.avilmask.revamped -->
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,sandy.rpgstyleinventory.avilmask.revamped">T/b7e820</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->

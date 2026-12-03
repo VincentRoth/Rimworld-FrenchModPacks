@@ -82,6 +82,12 @@
   <!-- Auto (officiel) : à relire -->
   <VFEI2_LargeTunnelHiveSpawner.label>tunnel</VFEI2_LargeTunnelHiveSpawner.label>
 
+  <!-- EN: hellpod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship2) : à relire -->
+  <VFEI_HellpodActiveDropPod.label>nacelle d'assaut</VFEI_HellpodActiveDropPod.label>
+
   <!-- EN: petroglypher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
@@ -91,6 +97,18 @@
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <VFEI2_Hivenode.label>nœud de ruche</VFEI2_Hivenode.label>
+
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Vilelobber.comps.CompRefuelable.fuelLabel>Gelée d'insecte</VFEI2_Vilelobber.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Vilelobber.comps.CompRefuelable.fuelGizmoLabel>Gelée d'insecte</VFEI2_Vilelobber.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: vilelobber -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -107,6 +125,18 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <VFEI2_Vilelobber_Gun.verbs.Verb_Shoot.label>lance-bile</VFEI2_Vilelobber_Gun.verbs.Verb_Shoot.label>
 
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Thornworm.comps.CompRefuelable.fuelLabel>Gelée d'insecte</VFEI2_Thornworm.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Thornworm.comps.CompRefuelable.fuelGizmoLabel>Gelée d'insecte</VFEI2_Thornworm.comps.CompRefuelable.fuelGizmoLabel>
+
   <!-- EN: thornworm -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
@@ -121,6 +151,18 @@
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <VFEI2_Thornworm_Gun.verbs.Verb_MakeshiftShoot.label>ver à épines</VFEI2_Thornworm_Gun.verbs.Verb_MakeshiftShoot.label>
+
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Thornspitter.comps.CompRefuelable.fuelLabel>Gelée d'insecte</VFEI2_Thornspitter.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Thornspitter.comps.CompRefuelable.fuelGizmoLabel>Gelée d'insecte</VFEI2_Thornspitter.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: thornspitter -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -141,6 +183,18 @@
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <VFEI2_Jellyspreader.label>diffuseur de gelée</VFEI2_Jellyspreader.label>
+
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Jellyspreader.comps.CompRefuelable.fuelLabel>Gelée d'insecte</VFEI2_Jellyspreader.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Insect jelly -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_Jellyspreader.comps.CompRefuelable.fuelGizmoLabel>Gelée d'insecte</VFEI2_Jellyspreader.comps.CompRefuelable.fuelGizmoLabel>
 
   <!-- EN: royal jellyspreader -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

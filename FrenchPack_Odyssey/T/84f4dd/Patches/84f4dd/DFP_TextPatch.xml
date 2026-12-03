@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="VGE_GravjumperLaunch"]//li[normalize-space(label)="Gravjumper computer"]/label</xpath>
+    <value><label>ordinateur de gravisauteur</label></value>
+  </Operation>
+</Patch>

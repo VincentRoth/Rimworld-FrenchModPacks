@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Aoba</packageId>
   <name>Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises des mods d'AOBA et de (Bread) MO : The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions. Principaux mods : The Dead Man's Switch, Cinders of the Embergarden, Ascension Megacorp, Ancient urban ruins, The Dead Man's Switch - AncientCorps…
+  <description>Traductions françaises des mods d'AOBA et de (Bread) MO : The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions. Principaux mods : The Dead Man's Switch, Cinders of the Embergarden, Ancient urban ruins, Ascension Megacorp, The Dead Man's Switch - AncientCorps…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -112,5 +112,22 @@ Mods couverts :
     <li>aoba.deadmanswitch.synthetic</li>
     <li>aoba.deadmanswitch.taktikmagier</li>
     <li>aoba.warcasket</li>
+    <!-- traductions tierces -->
+    <li>joedox.aoba.cargocontainer.waste.fr</li>
+    <li>joedox.aoba.fortress.industrial.fr</li>
+    <li>joedox.aoba.fortress.medieval.fr</li>
+    <li>joedox.aoba.fortress.medieval.material.fr</li>
+    <li>joedox.aoba.fortress.neolithic.fr</li>
+    <li>joedox.aoba.framework.fr</li>
+    <li>joedox.aoba.tent.fr</li>
+    <li>joedox.aoba.warcasket.fr</li>
+    <li>joedox.xmb.ancienthydroponicfarmfacilities.mo.fr</li>
+    <li>joedox.xmb.ancientminingindustry.mo.fr</li>
+    <li>joedox.xmb.ancientthreat.mo.fr</li>
+    <li>joedox.xmb.ancienturbanruins.mo.fr</li>
+    <li>noxpor.aoba.deadmanswitch.core.fr</li>
+    <li>noxpor.aoba.deadmanswitch.mobiledragoon.fr</li>
+    <li>noxpor.aoba.deadmanswitch.synthetic.fr</li>
+    <li>qux.traductions</li>
   </loadAfter>
 </ModMetaData>

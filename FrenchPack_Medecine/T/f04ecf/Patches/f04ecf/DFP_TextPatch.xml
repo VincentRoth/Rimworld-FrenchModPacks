@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName="MeleeHitChance"]//li[normalize-space(label)="Offset from mechanitor"]/label</xpath>
+    <value><label>Décalage par rapport au méchanitor</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName="MeleeDodgeChance"]//li[normalize-space(label)="Offset from mechanitor"]/label</xpath>
+    <value><label>Décalage par rapport au méchanitor</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName="ShootingAccuracyPawn"]//li[normalize-space(label)="Offset from mechanitor"]/label</xpath>
+    <value><label>Décalage par rapport au méchanitor</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/StatDef[defName="AimingDelayFactor"]//li[normalize-space(label)="Offset from mechanitor"]/label</xpath>
+    <value><label>Décalage par rapport au méchanitor</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="ChildBirth"]//li[normalize-space(labelMet)="Synthwomb"]/labelMet</xpath>
+    <value><labelMet>Utérus synthétique</labelMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="ChildBirth"]//li[normalize-space(labelNotMet)="synthwomb absent (not that this message should show up)"]/labelNotMet</xpath>
+    <value><labelNotMet>utérus synthétique absent (ce message ne devrait pas s'afficher)</labelNotMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="ChildBirth"]//li[normalize-space(labelMet)="Archowomb"]/labelMet</xpath>
+    <value><labelMet>Utérus archotech</labelMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="ChildBirth"]//li[normalize-space(labelNotMet)="archowomb absent (not that this message should show up)"]/labelNotMet</xpath>
+    <value><labelNotMet>utérus archotech absent (ce message ne devrait pas s'afficher)</labelNotMet></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="ChildBirth"]//li[normalize-space(specialMessage)="Forces Healthy"]/specialMessage</xpath>
+    <value><specialMessage>Santé forcée</specialMessage></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="ChildBirth"]//li[normalize-space(tipMessage)="Child will be born healthy, regardless of quality."]/tipMessage</xpath>
+    <value><tipMessage>L'enfant naîtra en bonne santé, quelle que soit la qualité.</tipMessage></value>
+  </Operation>
+</Patch>

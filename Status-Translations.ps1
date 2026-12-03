@@ -48,7 +48,10 @@ function Count-Mod([string]$packageId) {
     $dir = Join-Path $OutRoot "$packageId\Languages\French"
     $total = 0; $done = 0
     if (-not (Test-Path $dir)) { return [pscustomobject]@{ Total = 0; Done = 0; Missing = $true } }
-    foreach ($f in Get-ChildItem $dir -Recurse -Filter *.xml) {
+    # conditional variants of the mod (out\<id>\Variantes\<X>\Languages\French) count with it
+    $dirs = @($dir) + @(Get-ChildItem (Join-Path $OutRoot "$packageId\Variantes") -Directory -ErrorAction SilentlyContinue |
+        ForEach-Object { Join-Path $_.FullName 'Languages\French' } | Where-Object { Test-Path $_ })
+    foreach ($f in Get-ChildItem $dirs -Recurse -Filter *.xml) {
         try { $doc = New-Object System.Xml.XmlDocument; $doc.Load($f.FullName) } catch { continue }
         foreach ($el in $doc.DocumentElement.ChildNodes) {
             if ($el.NodeType -ne 'Element') { continue }

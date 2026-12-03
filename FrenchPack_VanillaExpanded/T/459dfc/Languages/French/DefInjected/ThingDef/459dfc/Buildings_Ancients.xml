@@ -7,4 +7,10 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientBedTwo.label>ancien lit</VFEPD_AncientBedTwo.label>
 
+  <!-- EN: ancient vitals monitor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VFEPD_AncientVitalsMonitorTwo.label>ancien moniteur de signes vitaux</VFEPD_AncientVitalsMonitorTwo.label>
+
 </LanguageData>

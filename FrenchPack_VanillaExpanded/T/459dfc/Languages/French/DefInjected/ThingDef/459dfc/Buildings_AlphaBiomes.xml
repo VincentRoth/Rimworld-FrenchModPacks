@@ -1,0 +1,776 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: red bugloss -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_RedBugloss.label>vipérine rouge</VFEPD_RedBugloss.label>
+
+  <!-- EN: gomphoeria -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_Gomphoeria.label>gomphoeria</VFEPD_Gomphoeria.label>
+
+  <!-- EN: aaklac -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_Aaklac.label>aaklac</VFEPD_Aaklac.label>
+
+  <!-- EN: deep jungle tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_JungleTree.label>arbre de jungle profonde</VFEPD_JungleTree.label>
+
+  <!-- EN: giant stikehr -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantStikehr.label>stikehr géant</VFEPD_GiantStikehr.label>
+
+  <!-- EN: giant septimum -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantSeptimum.label>septimum géant</VFEPD_GiantSeptimum.label>
+
+  <!-- EN: giant gamma -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantGamma.label>gamma géante</VFEPD_GiantGamma.label>
+
+  <!-- EN: tangle tea -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_TangleTea.label>thé emmêlé</VFEPD_TangleTea.label>
+
+  <!-- EN: euphorbia rimworldia -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_EuphorbiaRimworldia.label>euphorbia rimworldia</VFEPD_EuphorbiaRimworldia.label>
+
+  <!-- EN: dead bower tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_DeadBowerTree.label>arbre-tonnelle mort</VFEPD_DeadBowerTree.label>
+
+  <!-- EN: slimecasia -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_Slimecasia.label>slimecasia</VFEPD_Slimecasia.label>
+
+  <!-- EN: slimy fern -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_SlimyFern.label>fougère visqueuse</VFEPD_SlimyFern.label>
+
+  <!-- EN: tall slimy grass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_TallSlimyGrass.label>haute herbe visqueuse</VFEPD_TallSlimyGrass.label>
+
+  <!-- EN: slimy tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_SlimyTree.label>arbre visqueux</VFEPD_SlimyTree.label>
+
+  <!-- EN: large slimy tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_LargeSlimyTree.label>grand arbre visqueux</VFEPD_LargeSlimyTree.label>
+
+  <!-- EN: gargantuan lithops -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GargantuanLithops.label>lithops gargantuesque</VFEPD_GargantuanLithops.label>
+
+  <!-- EN: giant mutant hibiscus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantFlower.label>hibiscus mutant géant</VFEPD_GiantFlower.label>
+
+  <!-- EN: giant tulips -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantTulip.label>tulipes géantes</VFEPD_GiantTulip.label>
+
+  <!-- EN: sessile mechanoid tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_SessileMechanoid.label>arbre mécanoïde sessile</VFEPD_SessileMechanoid.label>
+
+  <!-- EN: hardy grass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_HardyGrass.label>herbe robuste</VFEPD_HardyGrass.label>
+
+  <!-- EN: mangrove tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_MangroveTree.label>palétuvier</VFEPD_MangroveTree.label>
+
+  <!-- EN: parasitic mangrove -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_ParasiticMangrove.label>mangrove parasite</VFEPD_ParasiticMangrove.label>
+
+  <!-- EN: mangrove palm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_MangrovePalm.label>palmier de mangrove</VFEPD_MangrovePalm.label>
+
+  <!-- EN: lilac beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_LilacBeacon.label>balise lilas</VFEPD_LilacBeacon.label>
+
+  <!-- EN: witches' oyster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_WitchesOyster.label>pleurote des sorcières</VFEPD_WitchesOyster.label>
+
+  <!-- EN: agaricus domecap -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AgaricusDomeCap.label>agaric à dôme</VFEPD_AgaricusDomeCap.label>
+
+  <!-- EN: giant agarilux -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantAgarilux.label>agarilux géant</VFEPD_GiantAgarilux.label>
+
+  <!-- EN: arbuscular mycorrhiza -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_ArbuscularMycorrhiza.label>mycorhize arbusculaire</VFEPD_ArbuscularMycorrhiza.label>
+
+  <!-- EN: dribbling cap -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_DribblingCap.label>chapeau baveux</VFEPD_DribblingCap.label>
+
+  <!-- EN: recurved stropharia -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_RecurvedStropharia.label>strophaire recourbé</VFEPD_RecurvedStropharia.label>
+
+  <!-- EN: slimy pholiota -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_SlimyPholiota.label>pholiote visqueuse</VFEPD_SlimyPholiota.label>
+
+  <!-- EN: Agarilux Prime -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AgariluxPrime.label>agarilux primordial</VFEPD_AgariluxPrime.label>
+
+  <!-- EN: ocular grass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEPD_AlienGrass.label>herbe oculaire</VFEPD_AlienGrass.label>
+
+  <!-- EN: ocular plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEPD_RedLeaves.label>plante oculaire</VFEPD_RedLeaves.label>
+
+  <!-- EN: ocular plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEPD_RedPlantsTall.label>plante oculaire</VFEPD_RedPlantsTall.label>
+
+  <!-- EN: ocular tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEPD_AlienTree.label>arbre oculaire</VFEPD_AlienTree.label>
+
+  <!-- EN: half transformed ocular tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_HalfAlienTree.label>arbre oculaire à demi transformé</VFEPD_HalfAlienTree.label>
+
+  <!-- EN: tentacular aberration -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_TentacularPlant.label>aberration tentaculaire</VFEPD_TentacularPlant.label>
+
+  <!-- EN: globular aberration -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GlobularPlant.label>aberration globulaire</VFEPD_GlobularPlant.label>
+
+  <!-- EN: blood bouquet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_BloodBouquet.label>bouquet de sang</VFEPD_BloodBouquet.label>
+
+  <!-- EN: crystal horn -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_CrystalHorn.label>corne de cristal</VFEPD_CrystalHorn.label>
+
+  <!-- EN: frost leaf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_FrostLeaf.label>feuille de givre</VFEPD_FrostLeaf.label>
+
+  <!-- EN: rime nodules -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_RimeNodules.label>nodules de givre</VFEPD_RimeNodules.label>
+
+  <!-- EN: crystal flower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_CrystalFlower.label>fleur de cristal</VFEPD_CrystalFlower.label>
+
+  <!-- EN: flash frozen tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_FlashFrozenTree.label>arbre surgelé</VFEPD_FlashFrozenTree.label>
+
+  <!-- EN: brown barrel cactus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_BrownBarrelCactus.label>cactus-tonneau brun</VFEPD_BrownBarrelCactus.label>
+
+  <!-- EN: tinkle grass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_TinkleGrass.label>herbe tintante</VFEPD_TinkleGrass.label>
+
+  <!-- EN: firevine tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_FirevineTree.label>arbre-vigne de feu</VFEPD_FirevineTree.label>
+
+  <!-- EN: green rock fern -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GreenRockFern.label>fougère verte des rochers</VFEPD_GreenRockFern.label>
+
+  <!-- EN: iashiphus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_Iashiphus.label>iashiphus</VFEPD_Iashiphus.label>
+
+  <!-- EN: sugar famewort -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_SugarFamewort.label>famewort sucré</VFEPD_SugarFamewort.label>
+
+  <!-- EN: raven nettle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_RavenNettle.label>ortie des corbeaux</VFEPD_RavenNettle.label>
+
+  <!-- EN: fan palm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_FanPalm.label>palmier éventail</VFEPD_FanPalm.label>
+
+  <!-- EN: keening cordax -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_KeeningCordax.label>cordax gémissant</VFEPD_KeeningCordax.label>
+
+  <!-- EN: toxic gamma -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_ToxicGamma.label>gamma toxique</VFEPD_ToxicGamma.label>
+
+  <!-- EN: polluted stikehr -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_PollutedStikehr.label>stikehr pollué</VFEPD_PollutedStikehr.label>
+
+  <!-- EN: deep jungle polux -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_JungleTree_Polluted.label>polux de jungle profonde</VFEPD_JungleTree_Polluted.label>
+
+  <!-- EN: weeping toxberry -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_WeepingToxberry.label>toxbaie pleureuse</VFEPD_WeepingToxberry.label>
+
+  <!-- EN: toxibulb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_ToxiBulb.label>toxibulbe</VFEPD_ToxiBulb.label>
+
+  <!-- EN: euphorbia desiccata -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_EuphorbiaDesiccata.label>euphorbia desiccata</VFEPD_EuphorbiaDesiccata.label>
+
+  <!-- EN: toxi grass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_ToxiGrass.label>herbe toxique</VFEPD_ToxiGrass.label>
+
+  <!-- EN: giant toxic flower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantToxicFlower.label>fleur toxique géante</VFEPD_GiantToxicFlower.label>
+
+  <!-- EN: agaritox -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GiantAgariTox.label>agaritox</VFEPD_GiantAgariTox.label>
+
+  <!-- EN: amethyst land coral fungus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_LandCoral.label>clavaire améthyste</VFEPD_LandCoral.label>
+
+  <!-- EN: flowering ocular grass -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_EyeGrass.label>herbe oculaire en fleur</VFEPD_EyeGrass.label>
+
+  <!-- EN: Are those... eyes? -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_EyeGrass.description>Ce sont... des yeux ?</VFEPD_EyeGrass.description>
+
+  <!-- EN: mutated ocular tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AlienTree_Polluted.label>arbre oculaire muté</VFEPD_AlienTree_Polluted.label>
+
+  <!-- EN: polluted globular aberration -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_GlobularPlant_Polluted.label>aberration globulaire polluée</VFEPD_GlobularPlant_Polluted.label>
+
+  <!-- EN: ancient freezing vent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientFreezingVent.label>ancien évent glacial</VFEPD_AB_AncientFreezingVent.label>
+
+  <!-- EN: ancient gray pall vent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientGreyPallVent.label>ancien évent de brume grise</VFEPD_AB_AncientGreyPallVent.label>
+
+  <!-- EN: ancient blood rain vent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientBloodRainVent.label>ancien évent de pluie sanglante</VFEPD_AB_AncientBloodRainVent.label>
+
+  <!-- EN: ancient death pall vent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientDeathPallVent.label>ancien évent de brume funeste</VFEPD_AB_AncientDeathPallVent.label>
+
+  <!-- EN: derelict archotech tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictArchotechTower.label>tour archotech abandonnée</VFEPD_AB_DerelictArchotechTower.label>
+
+  <!-- EN: A moderately-sized archotech tower rising from the ground. It seems to be long inert. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictArchotechTower.description>Une tour archotech de taille moyenne qui s'élève du sol. Elle semble inerte depuis longtemps.</VFEPD_AB_DerelictArchotechTower.description>
+
+  <!-- EN: derelict major archotech structure -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictMajorArchotechStructure.label>grande structure archotech abandonnée</VFEPD_AB_DerelictMajorArchotechStructure.label>
+
+  <!-- EN: A large archotech structure. The dull green surface is ruiend and covered in vegetation. It seems to be long inert. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictMajorArchotechStructure.description>Une grande structure archotech. Sa surface vert terne est en ruine et couverte de végétation. Elle semble inerte depuis longtemps.</VFEPD_AB_DerelictMajorArchotechStructure.description>
+
+  <!-- EN: derelict archonexus core -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictArchonexusCore.label>noyau d'archonexus abandonné</VFEPD_AB_DerelictArchonexusCore.label>
+
+  <!-- EN: The ruined central core of an archonexus. Its broad surfaces are dusty and covered with vegetation. It seems to be long inert. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictArchonexusCore.description>Le noyau central en ruine d'un archonexus. Ses vastes surfaces sont poussiéreuses et couvertes de végétation. Il semble inerte depuis longtemps.</VFEPD_AB_DerelictArchonexusCore.description>
+
+  <!-- EN: ruined mech turret base -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedTurret_Single.label>base de tourelle mécanoïde en ruine</VFEPD_AB_Mech_RuinedTurret_Single.label>
+
+  <!-- EN: A ruined mech turret base. Completely broken. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedTurret_Single.description>Une base de tourelle mécanoïde en ruine. Complètement cassée.</VFEPD_AB_Mech_RuinedTurret_Single.description>
+
+  <!-- EN: ruined mech turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedTurret_Full.label>tourelle mécanoïde en ruine</VFEPD_AB_Mech_RuinedTurret_Full.label>
+
+  <!-- EN: A ruined mech turret. Completely broken. No useful components can be scavenged from this old turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedTurret_Full.description>Une tourelle mécanoïde en ruine. Complètement cassée. Aucun composant utile ne peut être récupéré sur cette vieille tourelle.</VFEPD_AB_Mech_RuinedTurret_Full.description>
+
+  <!-- EN: ruined mech shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedShield.label>bouclier mécanoïde en ruine</VFEPD_AB_Mech_RuinedShield.label>
+
+  <!-- EN: A spent mech shield generator. Still faintly humming. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedShield.description>Un générateur de bouclier mécanoïde épuisé. Il bourdonne encore faiblement.</VFEPD_AB_Mech_RuinedShield.description>
+
+  <!-- EN: ruined mech mortar gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedMortar_Single.label>canon de mortier mécanoïde en ruine</VFEPD_AB_Mech_RuinedMortar_Single.label>
+
+  <!-- EN: A ruined mech mortar. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedMortar_Single.description>Un mortier mécanoïde en ruine.</VFEPD_AB_Mech_RuinedMortar_Single.description>
+
+  <!-- EN: ruined mech mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedMortar_Full.label>mortier mécanoïde en ruine</VFEPD_AB_Mech_RuinedMortar_Full.label>
+
+  <!-- EN: A ruined mech auto-mortar. Completely broken. No useful components can be scavenged from this old mortar. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedMortar_Full.description>Un mortier automatique mécanoïde en ruine. Complètement cassé. Aucun composant utile ne peut être récupéré sur ce vieux mortier.</VFEPD_AB_Mech_RuinedMortar_Full.description>
+
+  <!-- EN: ruined mech large turret base -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedLargeGunPlatform.label>grande base de tourelle mécanoïde en ruine</VFEPD_AB_Mech_RuinedLargeGunPlatform.label>
+
+  <!-- EN: A ruined mech large turret base. Whatever this base held, it's long gone. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedLargeGunPlatform.description>Une grande base de tourelle mécanoïde en ruine. Ce qu'elle portait a disparu depuis longtemps.</VFEPD_AB_Mech_RuinedLargeGunPlatform.description>
+
+  <!-- EN: ruined mech power cell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedCell.label>cellule énergétique mécanoïde en ruine</VFEPD_AB_Mech_RuinedCell.label>
+
+  <!-- EN: A ruined mech power cell. Perhaps a few components can be scavenged from this one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedCell.description>Une cellule énergétique mécanoïde en ruine. On pourra peut-être en récupérer quelques composants.</VFEPD_AB_Mech_RuinedCell.description>
+
+  <!-- EN: ruined mech proximity activator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedActivator.label>activateur de proximité mécanoïde en ruine</VFEPD_AB_Mech_RuinedActivator.label>
+
+  <!-- EN: A ruined mech proximity activator. Perhaps a few components can be scavenged from this one. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedActivator.description>Un activateur de proximité mécanoïde en ruine. On pourra peut-être en récupérer quelques composants.</VFEPD_AB_Mech_RuinedActivator.description>
+
+  <!-- EN: ruined mech capsule -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedCapsule.label>capsule mécanoïde en ruine</VFEPD_AB_Mech_RuinedCapsule.label>
+
+  <!-- EN: A ruined mech capsule. Thankfully it has been empty for a while. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedCapsule.description>Une capsule mécanoïde en ruine. Heureusement, elle est vide depuis un moment.</VFEPD_AB_Mech_RuinedCapsule.description>
+
+  <!-- EN: ruined mech assembler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedAssembler.label>assembleur mécanoïde en ruine</VFEPD_AB_Mech_RuinedAssembler.label>
+
+  <!-- EN: A ruined mech assembler. Thankfully it has been inactive for a while. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_Mech_RuinedAssembler.description>Un assembleur mécanoïde en ruine. Heureusement, il est inactif depuis un moment.</VFEPD_AB_Mech_RuinedAssembler.description>
+
+  <!-- EN: derelict swimming pool -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictSwimmingPool.label>piscine abandonnée</VFEPD_AB_DerelictSwimmingPool.label>
+
+  <!-- EN: This was once a relaxing swimming pool, but it is now a fetid, stagnant pool of water. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictSwimmingPool.description>C'était autrefois une piscine relaxante, mais ce n'est plus qu'un bassin d'eau stagnante et fétide.</VFEPD_AB_DerelictSwimmingPool.description>
+
+  <!-- EN: derelict recliner -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictRecliner.label>transat abandonné</VFEPD_AB_DerelictRecliner.label>
+
+  <!-- EN: A recliner used for relaxation. Rotten and dirty to the point of uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictRecliner.description>Un fauteuil inclinable pour se détendre. Pourri et sale au point d'être inutilisable.</VFEPD_AB_DerelictRecliner.description>
+
+  <!-- EN: derelict beach umbrella -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictBeachUmbrella.label>parasol abandonné</VFEPD_AB_DerelictBeachUmbrella.label>
+
+  <!-- EN: A beach umbrella so broken that it won't even keep the sun out. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictBeachUmbrella.description>Un parasol si cassé qu'il n'arrête même plus le soleil.</VFEPD_AB_DerelictBeachUmbrella.description>
+
+  <!-- EN: dirty beach ball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DirtyBeachBall.label>ballon de plage sale</VFEPD_AB_DirtyBeachBall.label>
+
+  <!-- EN: A half-deflated beach ball that has seen better days. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DirtyBeachBall.description>Un ballon de plage à moitié dégonflé qui a connu des jours meilleurs.</VFEPD_AB_DirtyBeachBall.description>
+
+  <!-- EN: derelict pool ladder -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictPoolLadder.label>échelle de piscine abandonnée</VFEPD_AB_DerelictPoolLadder.label>
+
+  <!-- EN: This pool ladder has seen better days. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DerelictPoolLadder.description>Cette échelle de piscine a connu des jours meilleurs.</VFEPD_AB_DerelictPoolLadder.description>
+
+  <!-- EN: dirty pool float -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DirtyPoolFloat.label>bouée sale</VFEPD_AB_DirtyPoolFloat.label>
+
+  <!-- EN: A deflated and dirty pool float. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DirtyPoolFloat.description>Une bouée dégonflée et sale.</VFEPD_AB_DirtyPoolFloat.description>
+
+  <!-- EN: mechanoid resonance receiver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_MechanoidReceiver.label>récepteur de résonance mécanoïde</VFEPD_AB_MechanoidReceiver.label>
+
+  <!-- EN: mycotic collector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_MycoticCollector.label>collecteur mycosique</VFEPD_AB_MycoticCollector.label>
+
+  <!-- EN: magma-thermal generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_MagmaThermalPlant.label>générateur magmathermique</VFEPD_AB_MagmaThermalPlant.label>
+
+  <!-- EN: shackled gamma -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_ShackledGamma.label>gamma entravée</VFEPD_AB_ShackledGamma.label>
+
+  <!-- EN: gallatross bones -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_GallatrossBones.label>ossements de gallatross</VFEPD_AB_GallatrossBones.label>
+
+  <!-- EN: ancient gallatross skull -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientGallatrossSkull.label>ancien crâne de gallatross</VFEPD_AB_AncientGallatrossSkull.label>
+
+  <!-- EN: ancient bone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientBone.label>os ancien</VFEPD_AB_AncientBone.label>
+
+  <!-- EN: ancient shattered bone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientBrokenBone.label>os ancien brisé</VFEPD_AB_AncientBrokenBone.label>
+
+  <!-- EN: ancient bones -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AncientVerticalBone.label>os anciens</VFEPD_AB_AncientVerticalBone.label>
+
+  <!-- EN: huge gallatross skeleton -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_HugeGallatrossSkeleton.label>énorme squelette de gallatross</VFEPD_AB_HugeGallatrossSkeleton.label>
+
+  <!-- EN: slime compressor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_SlimeCompressor.label>compresseur de bave</VFEPD_AB_SlimeCompressor.label>
+
+  <!-- EN: alcyonite solar generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AlcyoniteSolar.label>panneau solaire en alcyonite</VFEPD_AB_AlcyoniteSolar.label>
+
+  <!-- EN: advanced alcyonite solar generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AlcyoniteSolar_Advanced.label>panneau solaire avancé en alcyonite</VFEPD_AB_AlcyoniteSolar_Advanced.label>
+
+  <!-- EN: ocular gas spewer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_OcularGasSpewer.label>diffuseur de gaz oculaire</VFEPD_AB_OcularGasSpewer.label>
+
+  <!-- EN: ocular compliance center -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_AlienComplianceCenter.label>centre de conformité oculaire</VFEPD_AB_AlienComplianceCenter.label>
+
+  <!-- EN: tar pump -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_TarPump.label>pompe à goudron</VFEPD_AB_TarPump.label>
+
+  <!-- EN: bumbledrone hive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_BumbledroneHive.label>ruche de bourdondrones</VFEPD_AB_BumbledroneHive.label>
+
+  <!-- EN: golden cube tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_GoldenCubeTree.label>arbre à cubes dorés</VFEPD_AB_GoldenCubeTree.label>
+
+  <!-- EN: flesh tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_FleshTree.label>arbre de chair</VFEPD_AB_FleshTree.label>
+
+  <!-- EN: dessert tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_DessertTree.label>arbre-dessert</VFEPD_AB_DessertTree.label>
+
+  <!-- EN: techno tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_TechnoTree.label>arbre technologique</VFEPD_AB_TechnoTree.label>
+
+  <!-- EN: luminescent tree -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->
+  <VFEPD_AB_LuminescentTree.label>arbre luminescent</VFEPD_AB_LuminescentTree.label>
+
+</LanguageData>

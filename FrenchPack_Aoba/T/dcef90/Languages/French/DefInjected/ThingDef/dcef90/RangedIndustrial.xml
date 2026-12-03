@@ -271,10 +271,6 @@
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <Cinder_ErosionGourd.label>gourde d'érosion</Cinder_ErosionGourd.label>
 
-  <!-- EN: A strange gourd,Can release tentacles to stab enemies in the distance,occasionally this thing grows some strange tentacles. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <Cinder_ErosionGourd.description>Une étrange gourde, capable de libérer des tentacules pour frapper des ennemis au loin ; il arrive que cet objet développe d'étranges tentacules.</Cinder_ErosionGourd.description>
-
   <!-- EN: Tentacle blade -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->

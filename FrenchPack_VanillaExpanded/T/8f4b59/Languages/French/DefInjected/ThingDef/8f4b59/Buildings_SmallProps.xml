@@ -60,6 +60,12 @@
   <!-- Auto (officiel) : à relire -->
   <GM_PileFrostfishProps.label>poisson-givre</GM_PileFrostfishProps.label>
 
+  <!-- EN: egg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaarmoury) : à relire -->
+  <GM_PileEggProps.label>œuf</GM_PileEggProps.label>
+
   <!-- EN: barrel -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
@@ -76,5 +82,11 @@
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : adamas.vendingmachines) : à relire -->
   <GM_VendingMachineProps.label>distributeur automatique</GM_VendingMachineProps.label>
+
+  <!-- EN: net -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaarmoury) : à relire -->
+  <GM_DryingNetProps.label>filet</GM_DryingNetProps.label>
 
 </LanguageData>

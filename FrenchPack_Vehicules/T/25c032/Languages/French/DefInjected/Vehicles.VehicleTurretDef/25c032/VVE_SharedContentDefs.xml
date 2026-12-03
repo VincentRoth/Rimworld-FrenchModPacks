@@ -14,11 +14,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_VVECoaxialLMG.description>Une version montée de mitrailleuse de calibre fusil. Pour économiser les munitions du canon principal, voire s'en passer. En général, on conseille de s'en saisir et de garder la détente enfoncée pendant l'assaut ou la défense.</TGBM_VVECoaxialLMG.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_VVECoaxialLMG.fireModes.0.label>Rafale</TGBM_VVECoaxialLMG.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_VVEPintleLMG.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_VVEPintleLMG.gizmoDescription>
@@ -31,11 +26,6 @@
   <!-- EN: A mounted variant of a rifle-caliber machine gun. Generally recommended to grab it and hold the trigger during an assault or defense. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_VVEPintleLMG.description>Une version montée de mitrailleuse de calibre fusil. En général, on conseille de s'en saisir et de garder la détente enfoncée pendant l'assaut ou la défense.</TGBM_VVEPintleLMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_VVEPintleLMG.fireModes.0.label>Rafale</TGBM_VVEPintleLMG.fireModes.0.label>
 
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
@@ -50,11 +40,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_VVEPintleHMG.description>Une mitrailleuse lourde montée de gros calibre. Efficace pour abattre les couverts, venir à bout des grandes cibles et arracher des membres avec ses balles pleines.</TGBM_VVEPintleHMG.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_VVEPintleHMG.fireModes.0.label>Rafale</TGBM_VVEPintleHMG.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_VVECoaxialFlamer.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_VVECoaxialFlamer.gizmoDescription>
@@ -67,11 +52,6 @@
   <!-- EN: A mounted flamethrower. Fun to play with. Loads from its own pressurized fuel reserve. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_VVECoaxialFlamer.description>Un lance-flammes monté. Amusant à utiliser. Se recharge à partir de sa propre réserve de carburant pressurisée.</TGBM_VVECoaxialFlamer.description>
-
-  <!-- EN: Fire Spew -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <TGBM_VVECoaxialFlamer.fireModes.0.label>Jet de flammes</TGBM_VVECoaxialFlamer.fireModes.0.label>
 
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
@@ -86,11 +66,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_WisentMMG.description>Une mitrailleuse montée de calibre fusil. Considérée comme la norme sur presque tous les plans, c'est la solution passe-partout du responsable logistique indécis.</TGBM_WisentMMG.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_WisentMMG.fireModes.0.label>Rafale</TGBM_WisentMMG.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_WisentHMG.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_WisentHMG.gizmoDescription>
@@ -104,11 +79,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_WisentHMG.description>Une mitrailleuse lourde montée de gros calibre. Efficace pour abattre les couverts, venir à bout des grandes cibles et arracher des membres avec ses balles pleines.</TGBM_WisentHMG.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_WisentHMG.fireModes.0.label>Rafale</TGBM_WisentHMG.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_ExposedGMG.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_ExposedGMG.gizmoDescription>
@@ -121,11 +91,6 @@
   <!-- EN: A mounted grenade machine gun. Due to its rapid fire capability with explosive rounds, it can be said one has to be slightly crazy to use this weapon. Has a minimum arming range to ensure operator safety. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_ExposedGMG.description>Un lance-grenades automatique monté. Vu sa cadence de tir rapide avec des munitions explosives, on peut dire qu'il faut être un peu fou pour s'en servir. Distance minimale d'armement pour la sécurité de l'opérateur.</TGBM_ExposedGMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_ExposedGMG.fireModes.0.label>Rafale</TGBM_ExposedGMG.fireModes.0.label>
 
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
@@ -159,11 +124,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_ExposedMinigun.description>Une mitrailleuse rotative montée, dont un moteur électrique fait défiler les munitions à grande vitesse. Elle est bien plus efficace en position fixe qu'à la main, comme ici, montée sur un véhicule.</TGBM_ExposedMinigun.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_ExposedMinigun.fireModes.0.label>Rafale</TGBM_ExposedMinigun.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_WindowMMG.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_WindowMMG.gizmoDescription>
@@ -176,11 +136,6 @@
   <!-- EN: A mounted rifle-caliber machine gun. Considered the standard in most aspects and is the indecisive logistics manager's catch-all solution. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_WindowMMG.description>Une mitrailleuse montée de calibre fusil. Considérée comme la norme sur presque tous les plans, c'est la solution passe-partout du responsable logistique indécis.</TGBM_WindowMMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_WindowMMG.fireModes.0.label>Rafale</TGBM_WindowMMG.fireModes.0.label>
 
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
@@ -199,11 +154,6 @@
   <!-- EN: A wide-caliber mounted heavy machine gun. Effective for tearing down cover, taking down large targets and destroying limbs with its solid slugs. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_WindowHMG.description>Une mitrailleuse lourde montée de gros calibre. Efficace pour abattre les couverts, venir à bout des grandes cibles et arracher des membres avec ses balles pleines.</TGBM_WindowHMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_WindowHMG.fireModes.0.label>Rafale</TGBM_WindowHMG.fireModes.0.label>
 
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
@@ -227,11 +177,6 @@
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_WindowMinigun.fireModes.0.label>Rafale</TGBM_WindowMinigun.fireModes.0.label>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <TGBM_WindowMinigun.fireModes.1.label>Rafale</TGBM_WindowMinigun.fireModes.1.label>
 
   <!-- EN: Select Target.\n\nFire for effect -->
@@ -247,11 +192,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_VVECoaxial_Springfield.description>Une version montée de mitrailleuse de calibre fusil.</TGBM_VVECoaxial_Springfield.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_VVECoaxial_Springfield.fireModes.0.label>Rafale</TGBM_VVECoaxial_Springfield.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_VVECoaxialMMG.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_VVECoaxialMMG.gizmoDescription>
@@ -264,11 +204,6 @@
   <!-- EN: A mounted variant of a rifle-caliber machine gun. For when one wants to conserve main gun ammo, or not use it at all. Generally recommended to grab it and hold the trigger during an assault or defense. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_VVECoaxialMMG.description>Une version montée de mitrailleuse de calibre fusil. Pour économiser les munitions du canon principal, voire s'en passer. En général, on conseille de s'en saisir et de garder la détente enfoncée pendant l'assaut ou la défense.</TGBM_VVECoaxialMMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_VVECoaxialMMG.fireModes.0.label>Rafale</TGBM_VVECoaxialMMG.fireModes.0.label>
 
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
@@ -287,11 +222,6 @@
   <!-- EN: A mounted variant of a rifle-caliber machine gun. Generally recommended to grab it and hold the trigger during an assault or defense. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_VVEPintleMMG.description>Une version montée de mitrailleuse de calibre fusil. En général, on conseille de s'en saisir et de garder la détente enfoncée pendant l'assaut ou la défense.</TGBM_VVEPintleMMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_VVEPintleMMG.fireModes.0.label>Rafale</TGBM_VVEPintleMMG.fireModes.0.label>
 
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
@@ -316,11 +246,6 @@
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <TGBM_BunsenLauncherCopy.fireModes.0.label>Jet de flammes</TGBM_BunsenLauncherCopy.fireModes.0.label>
 
-  <!-- EN: Fire Spew -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~14 car. (EN: 9) max=14 -->
-  <TGBM_BunsenLauncherCopy.fireModes.1.label>Jet de flammes</TGBM_BunsenLauncherCopy.fireModes.1.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_GoliathPDCopy.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_GoliathPDCopy.gizmoDescription>
@@ -334,11 +259,6 @@
   <!-- EN: An automated intermediate-caliber twin turret designed for urban combat. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_GoliathPDCopy.description>Une tourelle jumelée automatique de calibre intermédiaire, conçue pour le combat urbain.</TGBM_GoliathPDCopy.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_GoliathPDCopy.fireModes.0.label>Rafale</TGBM_GoliathPDCopy.fireModes.0.label>
 
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
@@ -376,11 +296,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_UdarAutocannon.description>Un canon à chargement automatique monté sur véhicule. Jugé excessif par la plupart, il a été conçu pour les armées de défense planétaire face aux hordes d'insectoïdes et de mécanoïdes.</TGBM_UdarAutocannon.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_UdarAutocannon.fireModes.0.label>Rafale</TGBM_UdarAutocannon.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_ExposedFlakTurret.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_ExposedFlakTurret.gizmoDescription>
@@ -412,11 +327,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_NomadMMG.description>Une mitrailleuse moyenne montée.</TGBM_NomadMMG.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_NomadMMG.fireModes.0.label>Rafale</TGBM_NomadMMG.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_NomadHMG.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_NomadHMG.gizmoDescription>
@@ -429,11 +339,6 @@
   <!-- EN: A mounted heavy machine gun. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_NomadHMG.description>Une mitrailleuse lourde montée.</TGBM_NomadHMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_NomadHMG.fireModes.0.label>Rafale</TGBM_NomadHMG.fireModes.0.label>
 
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
@@ -448,11 +353,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_NomadLMG.description>Une mitrailleuse légère montée.</TGBM_NomadLMG.description>
 
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_NomadLMG.fireModes.0.label>Rafale</TGBM_NomadLMG.fireModes.0.label>
-
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->
   <TGBM_NomadGMG.gizmoDescription>Choisir la cible.\n\nTir d'efficacité</TGBM_NomadGMG.gizmoDescription>
@@ -465,11 +365,6 @@
   <!-- EN: A mounted grenade machine gun. Has a minimum arming range to ensure operator safety. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <TGBM_NomadGMG.description>Un lance-grenades automatique monté. Distance minimale d'armement pour la sécurité de l'opérateur.</TGBM_NomadGMG.description>
-
-  <!-- EN: Burst -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~9 car. (EN: 5) max=9 -->
-  <TGBM_NomadGMG.fireModes.0.label>Rafale</TGBM_NomadGMG.fireModes.0.label>
 
   <!-- EN: Select Target.\n\nFire for effect -->
   <!-- Contexte: champ non marqué [MustTranslate] : probablement du texte, à vérifier -->

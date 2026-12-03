@@ -15,10 +15,6 @@
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
   <FT_ENIAC.label>ENIAC</FT_ENIAC.label>
 
-  <!-- EN: Also known as the Electronic Numerical Integrator And Computer, it is a massive early electronic computer used for complex calculations. Consumes enormous amounts of power.\nIncreases research speed when placed near hi-tech research bench and unlocks new research projects from reading the Disk. Each hi-tech research bench can connect up to 4 ENIACs. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <FT_ENIAC.description>Aussi appelé Electronic Numerical Integrator And Computer, c'est un énorme ordinateur électronique des premiers temps, utilisé pour les calculs complexes. Consomme énormément d'électricité.\nAugmente la vitesse de recherche quand il est placé près d'un poste hi-tech de recherche, et débloque de nouveaux projets de recherche par la lecture du disque. Chaque poste hi-tech de recherche peut se connecter à 4 ENIAC au maximum.</FT_ENIAC.description>
-
   <!-- EN: antenna tower -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->

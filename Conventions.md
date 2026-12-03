@@ -144,6 +144,8 @@ L'officiel accorde les textes qui parlent d'un colon avec la syntaxe de genre du
 | Ligatures | « cœur », jamais « coeur » | toujours œ |
 | Tiret d'incise | « — » rare | virgules ou deux-points de préférence |
 
+**Textes générés (règles `rulesStrings`, `RulePackDef`)** : le jeu met une majuscule à la première lettre après `:`, `!`, `?`, un retour à la ligne ou un point suivi d'une espace (`GenText.CapitalizeSentences`, appelée par `GrammarResolver.Resolve` sur chaque texte généré ; pas après `;` ni `,`). Dans une règle, « … de précision : une lecture captivante » s'affiche donc « … : Une lecture captivante ». Avant une suite en minuscule, écrire `;` (proposition complète), une virgule, « car » ou un point. Les deux-points restent possibles devant un titre ou un sous-titre (« Récits : Chroniques du jugement »). Constaté en jeu le 02/12/2026 (Alpha Books).
+
 ## 8. Longueur
 
 La limite indiquée par l'extracteur est un repère :

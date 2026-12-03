@@ -9,6 +9,10 @@
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
   <BionicHand.labelNoun>une main bionique</BionicHand.labelNoun>
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <BionicHand.comps.HediffComp_VerbGiver.tools.fist.label>poing</BionicHand.comps.HediffComp_VerbGiver.tools.fist.label>
   <!-- EN: bionic finger -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->

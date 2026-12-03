@@ -128,7 +128,10 @@ foreach ($md in $mods) {
     if ($onlyList.Count -and -not ($onlyMods[$mod] -or ($fam -and $onlyFams[$fam]))) { continue }
     $nMods++
     $isAoba = $familyOf[$mod] -eq 'FrenchPack_Aoba'
-    $frDir = Join-Path $md.FullName 'Languages\French'
+    # base, then the conditional variants of the mod (Variantes\<X>\Languages\French)
+    $frDirs = @(Join-Path $md.FullName 'Languages\French') + @(Get-ChildItem (Join-Path $md.FullName 'Variantes') -Directory -ErrorAction SilentlyContinue |
+        ForEach-Object { Join-Path $_.FullName 'Languages\French' } | Where-Object { Test-Path $_ })
+    foreach ($frDir in $frDirs) {
     foreach ($fi in (Get-ChildItem $frDir -Recurse -File -Filter *.xml)) {
         $rel = $fi.FullName.Substring($frDir.Length + 1)
         $type = if ($rel -match '^DefInjected\\([^\\]+)\\') { $Matches[1] } elseif ($rel -like 'Keyed\*') { 'Keyed' } else { '' }
@@ -194,6 +197,7 @@ foreach ($md in $mods) {
                 if ($vals["$b.labelFemale"] -eq $lab) { Add-Finding 'Formes des PawnKind' 'féminin identique au masculin' $mod $type $rel "$b.labelFemale" $lab }
             }
         }
+    }
     }
 }
 

@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: UV-hypersensitive -->
+  <!-- Contexte: GeneDef : adjectif court du gène -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_Sensitivity_Dangerous.labelShortAdj>hypersensible aux UV</VRE_Sensitivity_Dangerous.labelShortAdj>
+
   <!-- EN: dark -->
   <VRE_Sensitivity_Dangerous.symbolPack.prefixSymbols.0.symbol>sombre</VRE_Sensitivity_Dangerous.symbolPack.prefixSymbols.0.symbol>
 

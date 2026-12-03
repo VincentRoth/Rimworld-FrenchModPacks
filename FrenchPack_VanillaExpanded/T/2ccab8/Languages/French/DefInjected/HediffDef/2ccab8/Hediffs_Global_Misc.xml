@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Toxins in the bloodstream. This can come from various sources, including environmental toxins, venomous bites, or poisoned weapons.\n\nAt high doses, toxic buildup is lethal. Even at low doses, it can generate cancers.\n\nContrary to base game toxic buildup, creatures who die with this toxic damage can be eaten. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_ToxicBuildup.description>Des toxines dans le sang. Elles peuvent avoir diverses origines : toxines de l'environnement, morsures venimeuses, armes empoisonnées.\n\nÀ forte dose, l'accumulation de toxines est mortelle. Même à faible dose, elle peut provoquer des cancers.\n\nContrairement à l'accumulation de toxines du jeu de base, les créatures mortes de ces dégâts toxiques peuvent être mangées.</VFEI2_ToxicBuildup.description>
+
   <!-- EN: toxic buildup -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
@@ -36,5 +41,11 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <VFEI2_ToxicBuildup.stages.extreme.label>extrême</VFEI2_ToxicBuildup.stages.extreme.label>
+
+  <!-- EN: toxic buildup -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VFEI2_ToxicBuildup.labelNoun>accumulation de toxines</VFEI2_ToxicBuildup.labelNoun>
 
 </LanguageData>

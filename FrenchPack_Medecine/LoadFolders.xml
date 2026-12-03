@@ -81,8 +81,12 @@
     <li IfModActive="vat.epoeforked" IfModActiveAll="cruesoe.progressionlessbionics">T/2b08df</li>
     <!-- onofre150.me.vaccines avec ferny.progressiondrugs -->
     <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs">T/32267b</li>
+    <!-- vat.epoeforked sans mse2.core + frozensnowfox.advancedbionicsexpansion -->
+    <li IfModActive="vat.epoeforked" IfModNotActive="mse2.core,frozensnowfox.advancedbionicsexpansion">T/377af2</li>
     <!-- lts.i avec ferny.progressionbionics -->
     <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics">T/483492</li>
+    <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion sans mse2.core -->
+    <li IfModActive="frozensnowfox.advancedbionicsexpansion" IfModActiveAll="vat.epoeforked" IfModNotActive="mse2.core">T/5a78fd</li>
     <!-- vat.epoeforkedroyalty sans cruesoe.progressionlessbionics + ferny.progressionbionics sans mse2.core -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,mse2.core">T/62355e</li>
     <!-- lts.i sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
@@ -91,6 +95,8 @@
     <li IfModActive="echocrosscat.repairhubsforked,lts.i" IfModNotActive="dibolic.FrenchModsPack.Construction">T/677f32</li>
     <!-- vat.epoeforkedroyalty sans ferny.progressionbionics sans mse2.core -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="ferny.progressionbionics,mse2.core">T/6d7411</li>
+    <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion -->
+    <li IfModActive="frozensnowfox.advancedbionicsexpansion" IfModActiveAll="vat.epoeforked">T/789e70</li>
     <!-- vat.epoeforked avec ferny.progressionbionics -->
     <li IfModActive="vat.epoeforked" IfModActiveAll="ferny.progressionbionics">T/799c13</li>
     <!-- vat.epoeforkedroyalty avec ferny.progressionbionics -->
@@ -99,6 +105,8 @@
     <li IfModActive="onofre150.me.vaccines" IfModActiveAll="cruesoe.progressionlessdrugs">T/8bfe27</li>
     <!-- vat.epoeforkedroyalty sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="vat.epoeforkedroyalty" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/973bb1</li>
+    <!-- vat.epoeforked sans frozensnowfox.advancedbionicsexpansion -->
+    <li IfModActive="vat.epoeforked" IfModNotActive="frozensnowfox.advancedbionicsexpansion">T/9840f9</li>
     <!-- commun zal.magfragmentcrafting + zal.morearchotechgarbage -->
     <li IfModActive="zal.magfragmentcrafting,zal.morearchotechgarbage">T/a7f684</li>
     <!-- mse2.core sans vat.epoeforked -->

@@ -317,6 +317,8 @@
     <li IfModActive="vanillaexpanded.vfefarming" IfModActiveAll="ferny.progressionagriculture">T/2490dc</li>
     <!-- vanillaexpanded.vappe sans cruesoe.progressionlessattire + ferny.progressionattire -->
     <li IfModActive="vanillaexpanded.vappe" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">T/24af14</li>
+    <!-- vanillaexpanded.vfecore avec cruesoe.progressionlesswaste -->
+    <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="cruesoe.progressionlesswaste">T/24ece1</li>
     <!-- vanillaexpanded.vcookesushi avec cruesoe.progressionlesskitchen -->
     <li IfModActive="vanillaexpanded.vcookesushi" IfModActiveAll="cruesoe.progressionlesskitchen">T/2515a5</li>
     <!-- vanillaexpanded.vgeneticse avec cruesoe.progressionlessbionics -->

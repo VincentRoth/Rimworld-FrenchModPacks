@@ -6,4 +6,14 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VRESaurids_OutlanderRoughSaurid.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VRESaurids_OutlanderRoughSaurid.messageDefendersAttacking>
 
+  <!-- EN: prime councilor -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRESaurids_OutlanderRoughSaurid.leaderTitle>premier conseiller</VRESaurids_OutlanderRoughSaurid.leaderTitle>
+
+  <!-- EN: prime councilor -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRESaurids_OutlanderRoughSaurid.leaderTitleFemale>première conseillère</VRESaurids_OutlanderRoughSaurid.leaderTitleFemale>
+
 </LanguageData>

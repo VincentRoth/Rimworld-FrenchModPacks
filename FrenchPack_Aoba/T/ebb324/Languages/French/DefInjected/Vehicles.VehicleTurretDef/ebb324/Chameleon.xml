@@ -15,11 +15,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <DMS_Chameleon_Tank_Turret.description>Un canon revolver hautement automatique conçu pour contrer les gros méchas. Il peut lancer en très peu de temps des projectiles perforants à noyau de tungstène antichar et détruire avec précision les cibles à portée.</DMS_Chameleon_Tank_Turret.description>
 
-  <!-- EN: Single Shot -->
-  <!-- Contexte: Libellé (interface) -->
-  <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <DMS_Chameleon_Tank_Turret.fireModes.0.label>Coup par coup</DMS_Chameleon_Tank_Turret.fireModes.0.label>
-
   <!-- EN: Burst -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->

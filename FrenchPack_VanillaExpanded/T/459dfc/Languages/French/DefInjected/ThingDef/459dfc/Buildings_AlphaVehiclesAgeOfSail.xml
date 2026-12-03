@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Cog -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_AV_Cog.label>cogue</VFEPD_AV_Cog.label>
+
+  <!-- EN: Junk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_Junk.label>jonque</VFEPD_Junk.label>
+
+  <!-- EN: Longship -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_Longship.label>drakkar</VFEPD_Longship.label>
+
+  <!-- EN: Caravel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_Caravel.label>caravelle</VFEPD_Caravel.label>
+
+  <!-- EN: Pirate caravel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_PirateCaravel.label>caravelle pirate</VFEPD_PirateCaravel.label>
+
+  <!-- EN: Sloop -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_Sloop.label>sloop</VFEPD_Sloop.label>
+
+  <!-- EN: Brig -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_Brig.label>brick</VFEPD_Brig.label>
+
+  <!-- EN: Frigate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_Frigate.label>frégate</VFEPD_Frigate.label>
+
+  <!-- EN: Galleon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphavehiclesageofsail) : à relire -->
+  <VFEPD_Galleon.label>galion</VFEPD_Galleon.label>
+
+</LanguageData>

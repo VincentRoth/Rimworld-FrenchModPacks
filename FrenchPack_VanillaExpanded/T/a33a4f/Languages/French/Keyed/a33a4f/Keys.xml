@@ -5,4 +5,32 @@
   <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
   <VFES_Deploy>Déployer</VFES_Deploy>
 
+  <!-- EN: Set world target -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_SetWorldTarget>Définir la cible mondiale</VFES_SetWorldTarget>
+
+  <!-- EN: Target is out of range. -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_ArtilleryOutOfRange>La cible est hors de portée.</VFES_ArtilleryOutOfRange>
+
+  <!-- EN: Artillery cannot fire in this direction. -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_ArtilleryInvalidFiringMode>L'artillerie ne peut pas tirer dans cette direction.</VFES_ArtilleryInvalidFiringMode>
+
+  <!-- EN: Artillery cannot fire from planet to space. -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_ArtilleryInvalidGroundToSpace>L'artillerie ne peut pas tirer de la planète vers l'espace.</VFES_ArtilleryInvalidGroundToSpace>
+
+  <!-- EN: Artillery cannot fire from space to space. -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_ArtilleryInvalidSpaceToSpace>L'artillerie ne peut pas tirer de l'espace vers l'espace.</VFES_ArtilleryInvalidSpaceToSpace>
+
+  <!-- EN: Artillery cannot fire from space to ground. -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_ArtilleryInvalidSpaceToGround>L'artillerie ne peut pas tirer de l'espace vers le sol.</VFES_ArtilleryInvalidSpaceToGround>
+
+  <!-- EN: Artillery cannot fire from ground to ground -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFES_ArtilleryInvalidGroundToGround>L'artillerie ne peut pas tirer du sol vers le sol</VFES_ArtilleryInvalidGroundToGround>
+
 </LanguageData>

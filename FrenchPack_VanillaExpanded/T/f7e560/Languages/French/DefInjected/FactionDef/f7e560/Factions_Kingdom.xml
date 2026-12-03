@@ -6,14 +6,44 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VFEM2_KingdomCivil.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEM2_KingdomCivil.messageDefendersAttacking>
 
+  <!-- EN: king -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : matsay.forsakenfaction) : à relire -->
+  <VFEM2_KingdomCivil.leaderTitle>roi</VFEM2_KingdomCivil.leaderTitle>
+
+  <!-- EN: king -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : matsay.forsakenfaction) : à relire -->
+  <VFEM2_KingdomCivil.leaderTitleFemale>reine</VFEM2_KingdomCivil.leaderTitleFemale>
+
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VFEM2_KingdomRough.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEM2_KingdomRough.messageDefendersAttacking>
 
+  <!-- EN: king -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : matsay.forsakenfaction) : à relire -->
+  <VFEM2_KingdomRough.leaderTitle>roi</VFEM2_KingdomRough.leaderTitle>
+
+  <!-- EN: king -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : matsay.forsakenfaction) : à relire -->
+  <VFEM2_KingdomRough.leaderTitleFemale>reine</VFEM2_KingdomRough.leaderTitleFemale>
+
   <!-- EN: {0} from {1} are attacking your {2}. -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VFEM2_KingdomSavage.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEM2_KingdomSavage.messageDefendersAttacking>
+
+  <!-- EN: king -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <!-- Auto (mémoire de traduction, autre mod : matsay.forsakenfaction) : à relire -->
+  <VFEM2_KingdomSavage.leaderTitle>roi</VFEM2_KingdomSavage.leaderTitle>
+
+  <!-- EN: king -->
+  <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : forme absente du XML (repris de leaderTitle) -->
+  <!-- Auto (mémoire de traduction, autre mod : matsay.forsakenfaction) : à relire -->
+  <VFEM2_KingdomSavage.leaderTitleFemale>reine</VFEM2_KingdomSavage.leaderTitleFemale>
 
 </LanguageData>

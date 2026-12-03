@@ -4,4 +4,78 @@
   <!-- EN: Reset -->
   <VME_Reset>Réinitialiser</VME_Reset>
 
+  <!-- EN: max memes -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_Meme>mèmes max</VME_Meme>
+
+  <!-- EN: max rituals -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_Ritual>rituels max</VME_Ritual>
+
+  <!-- EN: max styles -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_Styles>styles max</VME_Styles>
+
+  <!-- EN: max relics -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_Relics>reliques max</VME_Relics>
+
+  <!-- EN: max buildings -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_Buildings>bâtiments max</VME_Buildings>
+
+  <!-- EN: Max number of memes allowed (default is 4) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_MemeAmount>Nombre maximal de mèmes autorisés (4 par défaut)</VME_MemeAmount>
+
+  <!-- EN: Max number of memes allowed. Note that this only applies to player ideoligions. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_MemeAmountTooltip>Nombre maximal de mèmes autorisés. Ne s'applique qu'aux idéoligions du joueur.</VME_MemeAmountTooltip>
+
+  <!-- EN: Max number non-meme specific rituals allowed (default is 6) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_RitualAmount>Nombre maximal de rituels non liés à un mème autorisés (6 par défaut)</VME_RitualAmount>
+
+  <!-- EN: Max number non-meme specific rituals allowed. Rituals that are forced by a meme USUALLY don't count towards this limit, though there can be exceptions. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_RitualAmountTooltip>Nombre maximal de rituels non liés à un mème autorisés. Les rituels imposés par un mème ne comptent EN GÉNÉRAL pas dans cette limite, à quelques exceptions près.</VME_RitualAmountTooltip>
+
+  <!-- EN: Max number of ideo visual styles allowed (default is 3) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_StylesAmount>Nombre maximal de styles visuels d'idéoligion autorisés (3 par défaut)</VME_StylesAmount>
+
+  <!-- EN: Max number of ideo visual styles allowed. Note that we set this to start in the mod as 5 by default, up from base game's 3, because we add quite a lot of them. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_StylesAmountTooltip>Nombre maximal de styles visuels d'idéoligion autorisés. Le mod le règle à 5 par défaut au lieu des 3 du jeu de base, car il en ajoute beaucoup.</VME_StylesAmountTooltip>
+
+  <!-- EN: Max number of ideo relics allowed (default is 3) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_RelicsAmount>Nombre maximal de reliques d'idéoligion autorisées (3 par défaut)</VME_RelicsAmount>
+
+  <!-- EN: Max number of ideo relics allowed -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_RelicsAmountTooltip>Nombre maximal de reliques d'idéoligion autorisées</VME_RelicsAmountTooltip>
+
+  <!-- EN: Max number of ideo buildings allowed (default is 2) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_BuildingsAmount>Nombre maximal de bâtiments d'idéoligion autorisés (2 par défaut)</VME_BuildingsAmount>
+
+  <!-- EN: Max number of ideo buildings allowed. This includes altars, pictograms and such, but not buildings added through memes. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_BuildingsAmountTooltip>Nombre maximal de bâtiments d'idéoligion autorisés. Cela inclut les autels, les pictogrammes, etc., mais pas les bâtiments ajoutés par les mèmes.</VME_BuildingsAmountTooltip>
+
+  <!-- EN: Allow high impact memes for fluid ideos -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_AllowHighImpactMemesForFluidIdeos>Autoriser les mèmes à fort impact pour les idéoligions fluides</VME_AllowHighImpactMemesForFluidIdeos>
+
+  <!-- EN: By default, fluid ideos only let you choose one meme with impact 1 or 2, blocking impact 3 memes from being chosen. With this option toggle you can make it so impact 3 memes are available too. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_AllowHighImpactMemesForFluidIdeos_Tooltip>Par défaut, les idéoligions fluides ne permettent de choisir qu'un mème d'impact 1 ou 2, et bloquent les mèmes d'impact 3. Cette option rend aussi disponibles les mèmes d'impact 3.</VME_AllowHighImpactMemesForFluidIdeos_Tooltip>
+
 </LanguageData>

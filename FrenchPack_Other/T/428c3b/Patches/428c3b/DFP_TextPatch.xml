@@ -1,0 +1,114 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="Headbone_MiniHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="Headbone_CenterHorn"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_InsectWings"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_Microsized"]//customEffectDescriptions/li[normalize-space(.)="Body size affects HP, melee damage, diet, mining speed, ranged dodge chance and self-production genes."]</xpath>
+    <value><li>La taille du corps influe sur les PV, les dégâts de mêlée, le régime alimentaire, la vitesse d'extraction, les chances d'esquive à distance et les gènes d'autoproduction.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/VanillaRacesExpandedInsector.GenelineGeneDef[defName="VRE_Colossal"]//customEffectDescriptions/li[normalize-space(.)="Body size affects HP, melee damage, diet, mining speed, ranged dodge chance and self-production genes."]</xpath>
+    <value><li>La taille du corps influe sur les PV, les dégâts de mêlée, le régime alimentaire, la vitesse d'extraction, les chances d'esquive à distance et les gènes d'autoproduction.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_DevilsheepHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_BullHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_AntlerHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_EldritchHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_HornCrown"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_DemonHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_DemonHornsQuadruple"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_Drakonori_Horns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="AG_TentacleHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="RS_Wing_Batlike"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="BTEMy_DraconicHorns"]//customEffectDescriptions/li[normalize-space(.)="Adds a 16 stab damage, 3 seconds cooldown melee attack"]</xpath>
+    <value><li>Ajoute une attaque de mêlée de 16 dégâts d'estoc avec 3 secondes de temps de recharge</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="BTEMy_DraconicWings"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="BTEMy_DraconicWingsNoAurum"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="BTEMy_PhoenixWings"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="BTEMy_PhoenixWingsNoAurum"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="BTEMa_HideboundWings"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/GeneDef[defName="VREH_Glidewings"]//customEffectDescriptions/li[normalize-space(.)="Colonist will ignore terrain movement costs"]</xpath>
+    <value><li>Le colon ignore les coûts de déplacement du terrain</li></value>
+  </Operation>
+</Patch>

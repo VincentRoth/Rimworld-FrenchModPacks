@@ -1,6 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Nicotine in the bloodstream. Generates a soft feeling of fuzzy well-being. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphacrafts) : à relire -->
+  <VBE_TobaccoHigh.description>De la nicotine dans le sang. Procure une douce sensation de bien-être cotonneux.</VBE_TobaccoHigh.description>
+
+  <!-- EN: Nicotine in the bloodstream. Generates a soft feeling of fuzzy well-being. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphacrafts) : à relire -->
+  <VBE_DeluxeTobaccoHigh.description>De la nicotine dans le sang. Procure une douce sensation de bien-être cotonneux.</VBE_DeluxeTobaccoHigh.description>
+
   <!-- EN: small -->
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->

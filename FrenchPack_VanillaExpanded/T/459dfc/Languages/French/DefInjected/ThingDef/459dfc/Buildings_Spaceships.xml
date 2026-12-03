@@ -7,6 +7,24 @@
   <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
   <VFEPD_SpacerShuttle.label>navette</VFEPD_SpacerShuttle.label>
 
+  <!-- EN: heavy dropship -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : soa.compactworkbenches) : à relire -->
+  <VFEPD_HeavyDropship.label>navette de largage lourde</VFEPD_HeavyDropship.label>
+
+  <!-- EN: mechanoid solar panel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship2) : à relire -->
+  <VFEPD_ShipPart_SolarExpand_Mechanoid.label>panneau solaire mécanoïde</VFEPD_ShipPart_SolarExpand_Mechanoid.label>
+
+  <!-- EN: large heatsink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
+  <VFEPD_ShipPart_HeatsinkLarge.label>grand dissipateur thermique</VFEPD_ShipPart_HeatsinkLarge.label>
+
   <!-- EN: sensor cluster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->

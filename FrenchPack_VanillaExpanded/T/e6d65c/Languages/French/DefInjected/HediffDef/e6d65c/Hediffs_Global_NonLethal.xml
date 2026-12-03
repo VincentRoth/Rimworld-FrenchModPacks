@@ -30,6 +30,12 @@
   <!-- Auto (officiel) : à relire -->
   <VWE_Anesthetic.stages.sedated.label>sous sédatif</VWE_Anesthetic.stages.sedated.label>
 
+  <!-- EN: sedative kicking in -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <VWE_Anesthetic.stages.sedative_kicking_in.label>sédatif qui agit</VWE_Anesthetic.stages.sedative_kicking_in.label>
+
   <!-- EN: {0} in the {1} -->
   <!-- Contexte: HediffDef : nom joli (journal de soins) -->
   <!-- Conserver tels quels : {0} {1} -->

@@ -17,4 +17,13 @@
   <!-- Auto (même texte que label de la def) : à relire -->
   <LostTribe.scenario.name>Tribu développée</LostTribe.scenario.name>
 
+  <!-- EN: Abandoned Factory -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VFE_TheLoneScavenger.label>Usine abandonnée</VFE_TheLoneScavenger.label>
+
+  <!-- EN: Abandoned Factory -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <VFE_TheLoneScavenger.scenario.name>Usine abandonnée</VFE_TheLoneScavenger.scenario.name>
+
 </LanguageData>

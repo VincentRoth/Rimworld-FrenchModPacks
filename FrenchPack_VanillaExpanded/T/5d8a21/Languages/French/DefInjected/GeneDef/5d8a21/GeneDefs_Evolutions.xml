@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: compound eyes -->
+  <!-- Contexte: GeneDef : nom de gène (éditeur de gènes, fiche) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_CompoundEyes.label>yeux composés</VRE_CompoundEyes.label>
+
   <!-- EN: regenerating -->
   <!-- Contexte: GeneDef : adjectif court du gène -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
@@ -25,8 +31,20 @@
   <!-- EN: fly -->
   <VRE_InsectWings.symbolPack.suffixSymbols.3.symbol>vol</VRE_InsectWings.symbolPack.suffixSymbols.3.symbol>
 
+  <!-- EN: insect -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_InsectMandibles.symbolPack.suffixSymbols.0.symbol>insecte</VRE_InsectMandibles.symbolPack.suffixSymbols.0.symbol>
+
   <!-- EN: mandible -->
   <VRE_InsectMandibles.symbolPack.suffixSymbols.1.symbol>mandibule</VRE_InsectMandibles.symbolPack.suffixSymbols.1.symbol>
+
+  <!-- EN: horned -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_MegaspiderHorns.symbolPack.prefixSymbols.0.symbol>cornu</VRE_MegaspiderHorns.symbolPack.prefixSymbols.0.symbol>
+
+  <!-- EN: insect -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_MegaspiderHorns.symbolPack.suffixSymbols.0.symbol>insecte</VRE_MegaspiderHorns.symbolPack.suffixSymbols.0.symbol>
 
   <!-- EN: horn -->
   <VRE_MegaspiderHorns.symbolPack.suffixSymbols.1.symbol>corne</VRE_MegaspiderHorns.symbolPack.suffixSymbols.1.symbol>
@@ -35,6 +53,10 @@
   <!-- Contexte: GeneDef : adjectif court du gène -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VRE_CuticleShell.labelShortAdj>immun</VRE_CuticleShell.labelShortAdj>
+
+  <!-- EN: insect -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VRE_SpelopedeHorn.symbolPack.prefixSymbols.0.symbol>insecte</VRE_SpelopedeHorn.symbolPack.prefixSymbols.0.symbol>
 
   <!-- EN: horn -->
   <VRE_SpelopedeHorn.symbolPack.prefixSymbols.1.symbol>corne</VRE_SpelopedeHorn.symbolPack.prefixSymbols.1.symbol>

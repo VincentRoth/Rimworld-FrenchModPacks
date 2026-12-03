@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="Advanced ship AI core"]/label</xpath>
+    <value><label>noyau d'IA de vaisseau avancé</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="Advanced gravship thruster"]/label</xpath>
+    <value><label>propulseur de vaisseau avancé</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="VGE_GravhulkLaunch"]//li[normalize-space(label)="Advanced ship AI core"]/label</xpath>
+    <value><label>noyau d'IA de vaisseau avancé</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="VGE_GravhulkLaunch"]//li[normalize-space(label)="Advanced gravship thruster"]/label</xpath>
+    <value><label>propulseur de vaisseau avancé</label></value>
+  </Operation>
+</Patch>

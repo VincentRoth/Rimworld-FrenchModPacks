@@ -103,14 +103,22 @@
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">T/221c4d</li>
     <!-- vanillaexpanded.gravship sans ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="ferny.progressiongravship">T/3950e0</li>
+    <!-- als.gravtech sans vanillaexpanded.gravship -->
+    <li IfModActive="als.gravtech" IfModNotActive="vanillaexpanded.gravship">T/483735</li>
+    <!-- als.gravtech avec ceteam.combatextended -->
+    <li IfModActive="ceteam.combatextended" IfModActiveAll="als.gravtech">T/5e8b2b</li>
     <!-- vanillaexpanded.gravship2 sans asunib.gravshipfleet -->
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="asunib.gravshipfleet">T/5f4b92</li>
     <!-- als.gravtech avec als.gravtech.bc -->
     <li IfModActive="als.gravtech" IfModActiveAll="als.gravtech.bc">T/72278b</li>
     <!-- vanillaexpanded.gravship sans onetimeyapper57.entitledspecialists -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="onetimeyapper57.entitledspecialists">T/740fd5</li>
+    <!-- als.gravtech avec cerebrexnodeunleashed.sentinel -->
+    <li IfModActive="cerebrexnodeunleashed.sentinel" IfModActiveAll="als.gravtech">T/89c5b7</li>
     <!-- als.gravtech sans als.gravtech.bc -->
     <li IfModActive="als.gravtech" IfModNotActive="als.gravtech.bc">T/9fc864</li>
+    <!-- als.gravtech sans ceteam.combatextended -->
+    <li IfModActive="als.gravtech" IfModNotActive="ceteam.combatextended">T/bcd199</li>
     <!-- chrisb.craftablegravcoremechhips sans chrisb.recipesoftherim -->
     <li IfModActive="chrisb.craftablegravcoremechhips" IfModNotActive="chrisb.recipesoftherim">T/bf2b7d</li>
     <!-- vanillaexpanded.gravship2 avec asunib.gravshipfleet -->
@@ -121,6 +129,10 @@
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="onetimeyapper57.entitledspecialists">T/d5f871</li>
     <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
     <li IfModActive="chrisb.craftablegravcoremechhips,chrisb.recipesoftherim">T/db6ab1</li>
+    <!-- als.gravtech sans cerebrexnodeunleashed.sentinel -->
+    <li IfModActive="als.gravtech" IfModNotActive="cerebrexnodeunleashed.sentinel">T/de4db9</li>
+    <!-- als.gravtech avec vanillaexpanded.gravship -->
+    <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="als.gravtech">T/dfc451</li>
     <!-- vanillaexpanded.gravship2 avec ferny.progressionscenarios -->
     <li IfModActive="vanillaexpanded.gravship2" IfModActiveAll="ferny.progressionscenarios">T/e5e9af</li>
     <!-- vanillaexpanded.gravship sans ferny.betterarchitect -->

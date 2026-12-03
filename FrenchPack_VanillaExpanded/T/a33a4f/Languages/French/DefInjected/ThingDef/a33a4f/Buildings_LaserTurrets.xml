@@ -24,6 +24,18 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFES_Complex_GraserCannon.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon</VFES_Complex_GraserCannon.comps.CompRefuelable.outOfFuelMessage>
 
+  <!-- EN: graser cannon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <VFES_ComplexGraserCannon_Top.label>canon graser</VFES_ComplexGraserCannon_Top.label>
+
+  <!-- EN: graser cannon -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamechs) : à relire -->
+  <VFES_ComplexGraserCannon_Top.verbs.Verb_ShootBeam.label>canon graser</VFES_ComplexGraserCannon_Top.verbs.Verb_ShootBeam.label>
+
   <!-- EN: Mote -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->

@@ -6,6 +6,23 @@
   <!-- Auto (officiel) : à relire -->
   <VAEWaste_AcidBolt.label>crachat d'acide</VAEWaste_AcidBolt.label>
 
+  <!-- EN: {0} has been corroded to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VAEWaste_AcidBolt.deathMessage>{0} a succombé à la corrosion.</VAEWaste_AcidBolt.deathMessage>
+
+  <!-- EN: toxic sting -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VAEWaste_Sting.label>dard toxique</VAEWaste_Sting.label>
+
+  <!-- EN: {0} has been stung to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <VAEWaste_Sting.deathMessage>{0} a succombé à des piqûres.</VAEWaste_Sting.deathMessage>
+
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->

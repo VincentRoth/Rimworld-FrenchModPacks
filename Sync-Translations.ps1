@@ -34,6 +34,9 @@
     A file with a line still at the placeholder is NOT copied (the English list stays in use). Two mods of
     one family with the same relative path: only the first is copied (the game reads a path once per mod).
 
+    Patch by English text: <OutRoot>\<packageId>\Patches\DFP_TextPatch.xml (list elements without translation handle
+    added by a patch to another mod's def) is copied with each {{key}} replaced by the translation of
+    Languages\French\Keyed\DFP_TextPatch.xml (itself not copied); operations still at the placeholder are left out.
     Patches: <OutRoot>\<packageId>\Patches\*.xml (written by the extractor for the XML Extensions menus whose defName
     has a dot: they add tKey fields, the texts are Keyed entries) is copied to <family folder>\T\<code>\Patches\<code>\**
     when the mod has at least one translated entry.
@@ -54,6 +57,11 @@
         (in O's family, next to the text it replaces)
     so the text matching the player's active mods is loaded, and only once.
 
+    Conditional variants (extractor: <OutRoot>\<O>\Variantes\<X>\Languages\French = O's texts when the mod X is
+    active, e.g. Combat Extended): the base translation of such a key goes to T\<code of "O sans X1 + X2">
+    (IfModNotActive), each distinct variant text to T\<code of "O avec X…"> (IfModActive="<X with this text>"
+    IfModActiveAll="O"); different texts for one key exclude each other in order (IfModNotActive).
+
     Defs removed by another mod (Inventaire\Defs_retirees.csv, e.g. EPOE parts removed by MSE2, which also
     maps their old defNames to vanilla defs): their keys go to T\<code of "O sans P">, so the translation is
     never applied to the vanilla def the game renames them to.
@@ -71,6 +79,11 @@
     A conditional folder needed by mods of several families is written in each family; the copy of the
     i-th family also has IfModNotActive=<packs of the earlier families>, so it is loaded once whatever
     packs the player uses.
+
+    About.xml loadAfter: the mods of the family, then the third-party French translations installed
+    (Inventaire\Traductions_tierces_cibles.csv, written by New-Inventaire.ps1): Qux (qux.traductions) for
+    every family, any other one when it targets a mod of the family. The pack is then loaded after them
+    and its translation wins when both are active.
 
     Reads only OutRoot; writes only inside this pack folder.
 
@@ -90,6 +103,14 @@
     holding these mods stay complete; other families are not touched. Ex.:
     .\Sync-Translations.ps1 -Only vanillaexpanded.vfepropsanddecor
 
+.PARAMETER AboutOnly
+    Regenerates only About.xml and Steam_Description.txt of every family (covered mods, third-party
+    translations in loadAfter, descriptions, Workshop links), in a few seconds, without re-copying any
+    translation. Also handles a mod removed from a family in Families.json: its LoadFolders.xml line and
+    its T\<code> folder are removed. Warns when a full sync or -Only is still needed: a mod moved to another
+    family (to copy it there), a conditional folder naming a mod that left the pack.
+    Ex.: .\Sync-Translations.ps1 -AboutOnly
+
 .EXAMPLE
     .\Sync-Translations.ps1 -WhatIf
     .\Sync-Translations.ps1
@@ -99,7 +120,8 @@ param(
     [string]$OutRoot,
     [string]$Placeholder = 'TODO',
     [switch]$WhatIf,
-    [string]$Only
+    [string]$Only,
+    [switch]$AboutOnly
 )
 
 $ErrorActionPreference = 'Stop'
@@ -108,6 +130,15 @@ if (-not $OutRoot) { $OutRoot = Join-Path (Split-Path $root -Parent) 'Translatio
 $families = Get-Content (Join-Path $root 'Families.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $descFr = Get-Content (Join-Path $root 'Descriptions.fr.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+# third-party French translations installed (from New-Inventaire.ps1): the families load after them (About.xml loadAfter)
+$tierTrad = @()
+$tierFile = Join-Path $root 'Inventaire\Traductions_tierces_cibles.csv'
+if (Test-Path $tierFile) {
+    $tierTrad = @(Import-Csv $tierFile -Delimiter ';' -Encoding UTF8 | Where-Object { $_.packageId } | ForEach-Object {
+        $id = $_.packageId.ToLowerInvariant()
+        [pscustomobject]@{ id = $id; qux = ($id -eq 'qux.traductions'); targets = @($_.cibles -split ',' | ForEach-Object { $_.Trim().ToLowerInvariant() } | Where-Object { $_ }) }
+    })
+} else { Write-Warning "No $tierFile (run Inventaire\New-Inventaire.ps1 -SkipScan -SkipMeasure): third-party translations not added to loadAfter" }
 # -Only: set of packageIds to re-copy (empty = all)
 $onlySet = @{}
 if ($Only) {
@@ -174,6 +205,100 @@ function Get-UniqueRel([string]$rel, [string]$sub) {
         $p[$p.Count - 1] = $name.Substring(0, [Math]::Min($keep, $name.Length)) + '_' + (Get-Short $name) + '.xml'
     }
     return ($p -join '\')
+}
+
+# About.xml and Steam_Description.txt of a family (only Families.json, Descriptions.fr.json, WorkshopIds.json and the
+# third-party translations list are read: used by the full sync and by -AboutOnly)
+function Write-FamilyMeta($fam, [string]$famDir) {
+    # About.xml
+    $names = ($fam.mods | ForEach-Object { '* ' + $_.name }) -join "`n"
+    $summaryFr = [string]$descFr.families.($fam.folder)
+    if (-not $summaryFr) { Write-Warning "No French summary for $($fam.folder) in Descriptions.fr.json"; $summaryFr = [string]$fam.summary }
+    $desc = "$summaryFr`n`n$($descFr.intro.about)`n`n$($descFr.intro.covered)`n$names"
+
+    # Steam_Description.txt : texte au format Steam (BBCode), a coller dans la description du Workshop.
+    # Pas de liens dans About.xml : le jeu n'affiche pas le BBCode et les URL n'y sont pas cliquables.
+    $st = New-Object System.Text.StringBuilder
+    [void]$st.AppendLine("[h1]$($fam.name -replace 'French translations - ', $descFr.intro.titlePrefix)[/h1]")
+    [void]$st.AppendLine($summaryFr)
+    [void]$st.AppendLine('')
+    [void]$st.AppendLine($descFr.intro.steamNote)
+    [void]$st.AppendLine('')
+    [void]$st.AppendLine("[b]$($descFr.intro.steamCovered)[/b]")
+    [void]$st.AppendLine('[list]')
+    foreach ($m in $fam.mods) {
+        $u = Get-WorkshopUrl $m.packageId
+        if ($u) { [void]$st.AppendLine("[*] [url=$u]$($m.name)[/url]") } else { [void]$st.AppendLine("[*] $($m.name)") }
+    }
+    [void]$st.AppendLine('[/list]')
+    [System.IO.File]::WriteAllText((Join-Path $famDir 'Steam_Description.txt'), $st.ToString(), $utf8)
+    $ab = New-Object System.Text.StringBuilder
+    [void]$ab.AppendLine('<?xml version="1.0" encoding="utf-8"?>')
+    [void]$ab.AppendLine('<ModMetaData>')
+    [void]$ab.AppendLine("  <packageId>$(Esc $fam.packageId)</packageId>")
+    [void]$ab.AppendLine("  <name>$(Esc $fam.name)</name>")
+    [void]$ab.AppendLine('  <author>Dibolic</author>')
+    [void]$ab.AppendLine("  <description>$(Esc $desc)</description>")
+    [void]$ab.AppendLine('  <supportedVersions>')
+    [void]$ab.AppendLine('    <li>1.6</li>')
+    [void]$ab.AppendLine('  </supportedVersions>')
+    [void]$ab.AppendLine('  <loadAfter>')
+    foreach ($m in $fam.mods) { [void]$ab.AppendLine("    <li>$(Esc $m.packageId)</li>") }
+    # third-party translations installed (Inventaire\Traductions_tierces_cibles.csv): Qux for every family, the
+    # others when they target a mod of the family, so that our translation is loaded last and wins
+    $famIds = @{}; foreach ($m in $fam.mods) { $famIds[$m.packageId.ToLowerInvariant()] = $true }
+    $tierAfter = @($tierTrad | Where-Object { $_.qux -or @($_.targets | Where-Object { $famIds[$_] }).Count } | ForEach-Object id | Where-Object { -not $famIds[$_] })
+    if ($tierAfter.Count) { [void]$ab.AppendLine('    <!-- traductions tierces -->') }
+    foreach ($id in $tierAfter) { [void]$ab.AppendLine("    <li>$(Esc $id)</li>") }
+    [void]$ab.AppendLine('  </loadAfter>')
+    [void]$ab.AppendLine('</ModMetaData>')
+    [System.IO.File]::WriteAllText((Join-Path $famDir 'About\About.xml'), $ab.ToString(), $utf8)
+}
+
+# ---------- -AboutOnly: metadata and removed mods, no translation is re-copied ----------
+if ($AboutOnly) {
+    if ($Only) { throw '-AboutOnly et -Only ne se combinent pas.' }
+    $inFamily = @{}; foreach ($fam in $families) { foreach ($m in $fam.mods) { $inFamily[$m.packageId.ToLowerInvariant()] = $fam.folder } }
+    $needFull = @(); $needOnly = @()
+    foreach ($fam in $families) {
+        $famDir = Join-Path $root $fam.folder
+        if (-not (Test-Path $famDir)) { Write-Warning "$($fam.folder) : dossier absent, lancer la synchro complète (ou -Only sur ses mods)"; continue }
+        $lfFile = Join-Path $famDir 'LoadFolders.xml'
+        if (Test-Path $lfFile) {
+            $lines = [System.Collections.Generic.List[string]]([System.IO.File]::ReadAllLines($lfFile))
+            $removed = @()
+            for ($i = $lines.Count - 1; $i -ge 0; $i--) {
+                $m = [regex]::Match($lines[$i], '^\s*<li (.*)>T/([0-9a-f]+)</li>\s*$')
+                if (-not $m.Success) { continue }
+                $attrs = $m.Groups[1].Value; $code = $m.Groups[2].Value
+                $ids = @([regex]::Matches($attrs, 'IfMod\w+="([^"]*)"') | ForEach-Object { $_.Groups[1].Value -split ',' } | ForEach-Object { $_.Trim().ToLowerInvariant() } | Where-Object { $_ })
+                $simple = [regex]::Match($attrs, '^IfModActive="([^",]+)"$')
+                if ($simple.Success -and (Get-Short $simple.Groups[1].Value) -eq $code) {
+                    # one mod's own folder
+                    $id = $simple.Groups[1].Value.ToLowerInvariant()
+                    if ($inFamily[$id] -eq $fam.folder) { continue }
+                    if ($inFamily[$id]) { $needOnly += $id }   # moved to another family: its translation must be copied there
+                    $removed += $id
+                    if ($i -gt 0 -and $lines[$i - 1] -match '^\s*<!--') { $lines.RemoveAt($i); $lines.RemoveAt($i - 1); $i-- } else { $lines.RemoveAt($i) }
+                    $old = Join-Path $famDir "T\$code"
+                    if (-not $WhatIf -and (Test-Path $old)) { Remove-Item $old -Recurse -Force }
+                } elseif (@($ids | Where-Object { $_ -notlike 'dibolic.*' -and -not $inFamily[$_] }).Count) {
+                    # conditional folder (patch, shared key, priority) naming a mod that left the pack: recomputing it needs the full sync
+                    $needFull += "$($fam.folder)\T\$code"
+                }
+            }
+            if ($removed.Count) {
+                Write-Host "$($fam.folder) : retiré(s) de LoadFolders.xml et T\ : $($removed -join ', ')" -ForegroundColor Yellow
+                if (-not $WhatIf) { [System.IO.File]::WriteAllLines($lfFile, $lines, $utf8) }
+            }
+        }
+        if (-not $WhatIf) { New-Item -ItemType Directory -Force (Join-Path $famDir 'About') | Out-Null; Write-FamilyMeta $fam $famDir }
+    }
+    if ($needOnly.Count) { Write-Warning "Mod(s) changé(s) de famille, à recopier : .\Sync-Translations.ps1 -Only '$(($needOnly | Select-Object -Unique) -join ',')'" }
+    if ($needFull.Count) { Write-Warning "Dossiers conditionnels liés à un mod retiré (synchro complète nécessaire) : $($needFull -join ', ')" }
+    Write-Host "About.xml et Steam_Description.txt régénérés pour $(@($families).Count) familles ; aucune traduction recopiée." -ForegroundColor Cyan
+    if ($WhatIf) { Write-Host '(dry run, nothing was written)' -ForegroundColor Yellow }
+    return
 }
 
 # ---------- 1. index of all DefInjected keys (translated or not), to find keys patched or defined by several mods ----------
@@ -382,6 +507,70 @@ if ($removed.Count) {
     }
 }
 
+# Conditional variants (extractor: <OutRoot>\<O>\Variantes\<X>\Languages\French, the text of O's key when the mod X is
+# active, e.g. Combat Extended): the base translation of such a key goes to "O sans X1 + X2" (IfModNotActive), and each
+# distinct translated variant text to "O avec X…" (IfModActive="<the X with this text>" IfModActiveAll="O": any of them,
+# and O). Variants with different texts for one key exclude each other in order (IfModNotActive = the X of the earlier
+# texts), so the key is loaded once whatever mods are active. Variant entries still at TODO are ignored (the base text
+# stays). A key already split for another reason (patched, shared, removed def) keeps that split and its variants are
+# skipped (warning).
+$variantEntries = New-Object System.Collections.Generic.List[object]   # @{ b = bucket; rel; el; lead }
+$variantKeys = 0; $variantSkipped = 0
+foreach ($fam in $families) {
+    foreach ($m in $fam.mods) {
+        $pkg = $m.packageId.ToLowerInvariant()
+        $vroot = Join-Path $OutRoot "$pkg\Variantes"
+        if (-not (Test-Path $vroot)) { continue }
+        $byKey = @{}   # "Type|key" -> list of @{ x; val; rel; el; lead }
+        foreach ($xd in Get-ChildItem $vroot -Directory) {
+            $x = $xd.Name.ToLowerInvariant()
+            $vl = Join-Path $xd.FullName 'Languages\French'
+            if (-not (Test-Path $vl)) { continue }
+            foreach ($f in Get-ChildItem $vl -Recurse -Filter *.xml) {
+                $rel = $f.FullName.Substring($vl.Length).TrimStart('\')
+                $type = Get-DefType $rel
+                if (-not $type) { continue }
+                $doc = New-Object System.Xml.XmlDocument; $doc.PreserveWhitespace = $true
+                try { $doc.Load($f.FullName) } catch { continue }
+                foreach ($el in @($doc.DocumentElement.ChildNodes | Where-Object { $_.NodeType -eq 'Element' })) {
+                    if (Test-Todo $el) { continue }
+                    $lead = New-Object System.Collections.Generic.List[System.Xml.XmlNode]
+                    $prev = $el.PreviousSibling
+                    while ($prev -ne $null -and ($prev.NodeType -eq 'Comment' -or $prev.NodeType -eq 'Whitespace' -or $prev.NodeType -eq 'SignificantWhitespace')) { $lead.Insert(0, $prev); $prev = $prev.PreviousSibling }
+                    $k = "$type|$(Get-Key $el)"
+                    if (-not $byKey.ContainsKey($k)) { $byKey[$k] = New-Object System.Collections.Generic.List[object] }
+                    $byKey[$k].Add(@{ x = $x; val = (Get-ValueNode $el).InnerXml.Trim(); rel = $rel; el = $el; lead = $lead })
+                }
+            }
+        }
+        foreach ($kv in $byKey.GetEnumerator()) {
+            $pk = "$pkg|$($kv.Key)"
+            # already in an "O sans P" folder (def removed or text patched by P): combined, P is excluded on both sides;
+            # other splits (shared key "commun O1 + O2", "O avec P") cannot be combined with LoadFolders attributes
+            $old = $plan[$pk]
+            $baseNot = @()
+            if ($old) {
+                if ($old.drop -or $old.all -or $old.any -ne $pkg) { $variantSkipped++; Write-Warning "Variante ignorée (clé déjà répartie : $(if ($old.drop) { 'commune' } else { $old.label })) : $pkg $($kv.Key)"; continue }
+                $baseNot = @($old.not -split ',' | Where-Object { $_ })
+            }
+            $variantKeys++
+            $xs = @($kv.Value | ForEach-Object { $_.x } | Select-Object -Unique | Sort-Object)
+            $nots = @(@($baseNot) + @($xs) | Select-Object -Unique)
+            $lbl = "$pkg sans $($nots -join ' + ')"
+            $plan[$pk] = @{ fams = @($famOf[$pkg]); folder = (Get-Short $lbl); label = $lbl; any = $pkg; all = $null; not = ($nots -join ',') }
+            $earlier = @($baseNot)
+            foreach ($g in ($kv.Value | Sort-Object { $_.x } | Group-Object { $_.val })) {
+                $gx = @($g.Group | ForEach-Object { $_.x } | Select-Object -Unique | Sort-Object)
+                $glbl = "$pkg avec $($gx -join ' + ')" + $(if ($earlier.Count) { " sans $($earlier -join ' + ')" } else { '' })
+                $b = @{ fams = @($famOf[$pkg]); folder = (Get-Short $glbl); label = $glbl; any = ($gx -join ','); all = $pkg; not = ($earlier -join ',') }
+                $e = $g.Group[0]
+                $variantEntries.Add(@{ b = $b; rel = $e.rel; el = $e.el; lead = $e.lead })
+                $earlier += $gx
+            }
+        }
+    }
+}
+
 # ---------- 2. copy, splitting the planned entries out ----------
 $buckets = @{}   # fam -> folder -> @{ any; all; not; files = @{ rel -> XmlDocument } }
 function New-LangDoc() {
@@ -477,6 +666,8 @@ foreach ($fam in $families) {
         if (Test-Path $srcLang) {
             foreach ($f in Get-ChildItem $srcLang -Recurse -Filter *.xml) {
                 $rel = $f.FullName.Substring($srcLang.Length).TrimStart('\')
+                # texts of the patch by English text (TextPatches): written into the patch below, not read by the game as Keyed
+                if ($rel -eq 'Keyed\DFP_TextPatch.xml') { continue }
                 $r = Filter-File $f.FullName $rel $pkg $trDir
                 $kept += $r[0]; $dropped += $r[1]; $moved += $r[2]; $dup += $r[3]
             }
@@ -495,10 +686,38 @@ foreach ($fam in $families) {
                 $tex++
             }
         }
-        # patches (tKey of XML Extensions menus): only useful with translated Keyed entries
+        # patch by English text (TextPatches, list elements without handle added by a patch): each {{key}} replaced by the
+        # translation of Keyed\DFP_TextPatch.xml, operations still at the placeholder left out
         $srcPat = Join-Path $OutRoot "$pkg\Patches"
+        $tpOps = 0
+        $tpSrc = Join-Path $srcPat 'DFP_TextPatch.xml'
+        $tpKeyed = Join-Path $srcLang 'Keyed\DFP_TextPatch.xml'
+        if ((Test-Path $tpSrc) -and (Test-Path $tpKeyed)) {
+            # tp* names: PowerShell variables ignore case and this runs inside the loop on $m (the mods)
+            $tpTr = @{}
+            $tpKx = New-Object System.Xml.XmlDocument; $tpKx.Load($tpKeyed)
+            foreach ($tpEl in $tpKx.DocumentElement.ChildNodes) {
+                if ($tpEl.NodeType -ne 'Element') { continue }
+                if ($tpEl.InnerText.Trim() -ne $Placeholder -and $tpEl.InnerText.Trim() -ne '') { $tpTr[$tpEl.Name] = $tpEl.InnerXml.Trim() }
+            }
+            $tpPx = New-Object System.Xml.XmlDocument; $tpPx.PreserveWhitespace = $true; $tpPx.Load($tpSrc)
+            foreach ($tpOp in @($tpPx.DocumentElement.SelectNodes('Operation'))) {
+                $tpV = $tpOp.SelectSingleNode('value')
+                $tpM = [regex]::Match($tpV.InnerXml, '\{\{([^}]+)\}\}')
+                if ($tpM.Success -and $tpTr.ContainsKey($tpM.Groups[1].Value)) {
+                    $tpV.InnerXml = $tpV.InnerXml.Replace($tpM.Value, $tpTr[$tpM.Groups[1].Value]); $tpOps++
+                } else { [void]$tpOp.ParentNode.RemoveChild($tpOp) }
+            }
+            if ($tpOps -gt 0 -and -not $WhatIf -and (Test-Selected $pkg)) {
+                $tpDst = Join-Path $trDir "$(Get-Short $pkg)\Patches\$(Get-Short $pkg)\DFP_TextPatch.xml"
+                New-Item -ItemType Directory -Force (Split-Path $tpDst) | Out-Null
+                $tpWs = New-Object System.Xml.XmlWriterSettings; $tpWs.Encoding = New-Object System.Text.UTF8Encoding($true)
+                $tpW = [System.Xml.XmlWriter]::Create($tpDst, $tpWs); $tpPx.Save($tpW); $tpW.Close()
+            }
+        }
+        # other patches (tKey of XML Extensions menus): only useful with translated Keyed entries
         if ($kept -gt 0 -and (Test-Path $srcPat) -and -not $WhatIf -and (Test-Selected $pkg)) {
-            foreach ($f in Get-ChildItem $srcPat -File -Filter *.xml) {
+            foreach ($f in Get-ChildItem $srcPat -File -Filter *.xml | Where-Object { $_.Name -ne 'DFP_TextPatch.xml' }) {
                 $dst = Join-Path $trDir "$(Get-Short $pkg)\Patches\$(Get-Short $pkg)\$($f.Name)"
                 New-Item -ItemType Directory -Force (Split-Path $dst) | Out-Null
                 Copy-Item -LiteralPath $f.FullName -Destination $dst -Force
@@ -524,10 +743,29 @@ foreach ($fam in $families) {
                 $txt++
             }
         }
-        if ($kept -gt 0 -or $tex -gt 0 -or $txt -gt 0) { $active += $m.packageId }
+        if ($kept -gt 0 -or $tex -gt 0 -or $txt -gt 0 -or $tpOps -gt 0) { $active += $m.packageId }
         $summary += [pscustomobject]@{ Mod = $fam.folder; PackageId = $m.packageId; Translated = $kept + $moved + $dup; Todo = $dropped; Conditional = $moved; Shared = $dup; Images = $tex; WordFiles = $txt; WordFilesTodo = $txtTodo }
     }
     $activeOf[$fam.folder] = $active
+}
+
+# variant texts ("O avec X") into their conditional folders
+foreach ($v in $variantEntries) {
+    $b = $v.b
+    foreach ($fam in $b.fams) {
+        if (-not $buckets.ContainsKey($fam)) { $buckets[$fam] = @{} }
+        if (-not $buckets[$fam].ContainsKey($b.folder)) { $buckets[$fam][$b.folder] = @{ label = $b.label; any = $b.any; all = $b.all; not = $b.not; files = @{} } }
+        $files = $buckets[$fam][$b.folder].files
+        $brel = Get-UniqueRel $v.rel $b.folder
+        if (-not $files.ContainsKey($brel)) { $files[$brel] = New-LangDoc }
+        $bd = $files[$brel]
+        foreach ($n in $v.lead) {
+            # the "Variante : …" header comment of the extractor file is not part of the entry
+            if ($n.NodeType -eq 'Comment' -and -not $n.Value.Trim().StartsWith('Variante :')) { [void]$bd.DocumentElement.AppendChild($bd.CreateTextNode("`r`n  ")); [void]$bd.DocumentElement.AppendChild($bd.ImportNode($n, $true)) }
+        }
+        [void]$bd.DocumentElement.AppendChild($bd.CreateTextNode("`r`n  "))
+        [void]$bd.DocumentElement.AppendChild($bd.ImportNode($v.el, $true))
+    }
 }
 
 if (-not $WhatIf) {
@@ -568,43 +806,7 @@ if (-not $WhatIf) {
         [void]$lf.AppendLine('</loadFolders>')
         [System.IO.File]::WriteAllText((Join-Path $famDir 'LoadFolders.xml'), $lf.ToString(), $utf8)
 
-        # About.xml
-        $names = ($fam.mods | ForEach-Object { '* ' + $_.name }) -join "`n"
-        $summaryFr = [string]$descFr.families.($fam.folder)
-        if (-not $summaryFr) { Write-Warning "No French summary for $($fam.folder) in Descriptions.fr.json"; $summaryFr = [string]$fam.summary }
-        $desc = "$summaryFr`n`n$($descFr.intro.about)`n`n$($descFr.intro.covered)`n$names"
-
-        # Steam_Description.txt : texte au format Steam (BBCode), a coller dans la description du Workshop.
-        # Pas de liens dans About.xml : le jeu n'affiche pas le BBCode et les URL n'y sont pas cliquables.
-        $st = New-Object System.Text.StringBuilder
-        [void]$st.AppendLine("[h1]$($fam.name -replace 'French translations - ', $descFr.intro.titlePrefix)[/h1]")
-        [void]$st.AppendLine($summaryFr)
-        [void]$st.AppendLine('')
-        [void]$st.AppendLine($descFr.intro.steamNote)
-        [void]$st.AppendLine('')
-        [void]$st.AppendLine("[b]$($descFr.intro.steamCovered)[/b]")
-        [void]$st.AppendLine('[list]')
-        foreach ($m in $fam.mods) {
-            $u = Get-WorkshopUrl $m.packageId
-            if ($u) { [void]$st.AppendLine("[*] [url=$u]$($m.name)[/url]") } else { [void]$st.AppendLine("[*] $($m.name)") }
-        }
-        [void]$st.AppendLine('[/list]')
-        [System.IO.File]::WriteAllText((Join-Path $famDir 'Steam_Description.txt'), $st.ToString(), $utf8)
-        $ab = New-Object System.Text.StringBuilder
-        [void]$ab.AppendLine('<?xml version="1.0" encoding="utf-8"?>')
-        [void]$ab.AppendLine('<ModMetaData>')
-        [void]$ab.AppendLine("  <packageId>$(Esc $fam.packageId)</packageId>")
-        [void]$ab.AppendLine("  <name>$(Esc $fam.name)</name>")
-        [void]$ab.AppendLine('  <author>Dibolic</author>')
-        [void]$ab.AppendLine("  <description>$(Esc $desc)</description>")
-        [void]$ab.AppendLine('  <supportedVersions>')
-        [void]$ab.AppendLine('    <li>1.6</li>')
-        [void]$ab.AppendLine('  </supportedVersions>')
-        [void]$ab.AppendLine('  <loadAfter>')
-        foreach ($m in $fam.mods) { [void]$ab.AppendLine("    <li>$(Esc $m.packageId)</li>") }
-        [void]$ab.AppendLine('  </loadAfter>')
-        [void]$ab.AppendLine('</ModMetaData>')
-        [System.IO.File]::WriteAllText((Join-Path $famDir 'About\About.xml'), $ab.ToString(), $utf8)
+        Write-FamilyMeta $fam $famDir
     }
 }
 
@@ -619,6 +821,7 @@ $c = ($summary | Measure-Object Conditional -Sum).Sum
 Write-Host "Translated entries: $t   Still TODO (not copied): $d" -ForegroundColor Cyan
 Write-Host "Keys patched by another mod: $conflicts (entries in conditional folders: $c)" -ForegroundColor Cyan
 Write-Host "Keys of defs removed by another mod (Inventaire\Defs_retirees.csv): $removedKeys" -ForegroundColor Cyan
+Write-Host "Keys with conditional variants (out\<id>\Variantes): $variantKeys ($($variantEntries.Count) variant texts) ; skipped (key already split): $variantSkipped" -ForegroundColor Cyan
 $diffKeys = @($diffRows | ForEach-Object { "$($_.type)|$($_.cle)" } | Select-Object -Unique).Count
 Write-Host "Keys defined by several mods with the same English: $sharedKeys translated, in shared folders ($($harmonize.Count) with different French)" -ForegroundColor Cyan
 Write-Host "Keys defined by several mods with different English: $diffKeys (see Inventaire\Cles_texte_anglais_different.csv) - mod pairs: $($diffStats.won) settled (priority or load order), $($diffStats.excl) mutually exclusive, $($diffStats.open) undecided" -ForegroundColor Cyan
