@@ -6,6 +6,15 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VFEE_NewFamily.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEE_NewFamily.messageDefendersAttacking>
 
+  <!-- EN: New Family -->
+  <!-- Contexte: FactionDef : nom du type de faction (liste des factions) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEE_NewFamily.label>Nouvelle Famille</VFEE_NewFamily.label>
+
+  <!-- EN: A colony of a royal family. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <VFEE_NewFamily.description>La colonie d'une famille royale.</VFEE_NewFamily.description>
+
   <!-- EN: imperial -->
   <!-- Contexte: FactionDef : membre (singulier) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->

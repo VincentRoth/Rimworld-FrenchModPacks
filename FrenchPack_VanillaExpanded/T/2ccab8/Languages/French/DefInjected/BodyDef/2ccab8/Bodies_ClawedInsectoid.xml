@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: clawed insectoid -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VFEI2_ClawedInsectoid.label>insectoïde à pinces</VFEI2_ClawedInsectoid.label>
+
   <!-- EN: left elytra -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~17 car. (EN: 11) max=17 -->

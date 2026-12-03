@@ -17,6 +17,10 @@
   <!-- Auto (officiel) : à relire -->
   <VFET_TribalGathering_Behaviour.spectatorGerund>participe</VFET_TribalGathering_Behaviour.spectatorGerund>
 
+  <!-- EN: {0}: The introduction is over and the tribal gathering is beginning. -->
+  <!-- Conserver tels quels : {0} -->
+  <VFET_TribalGathering_Behaviour.stages.0.postAction.text>{0} : l'introduction est terminée et le rassemblement tribal commence.</VFET_TribalGathering_Behaviour.stages.0.postAction.text>
+
   <!-- EN: organizer -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -32,6 +36,10 @@
   <!-- EN: participate -->
   <!-- Auto (officiel) : à relire -->
   <VFET_AdvanceToNeolithic_Behaviour.spectatorGerund>participe</VFET_AdvanceToNeolithic_Behaviour.spectatorGerund>
+
+  <!-- EN: {0}: The introduction is over and the group is analyzing all available data. -->
+  <!-- Conserver tels quels : {0} -->
+  <VFET_AdvanceToNeolithic_Behaviour.stages.0.postAction.text>{0} : l'introduction est terminée et le groupe analyse toutes les données disponibles.</VFET_AdvanceToNeolithic_Behaviour.stages.0.postAction.text>
 
   <!-- EN: organizer -->
   <!-- Contexte: Libellé (interface) -->
@@ -49,6 +57,10 @@
   <!-- Auto (officiel) : à relire -->
   <VFET_AdvanceToMedieval_Behaviour.spectatorGerund>participe</VFET_AdvanceToMedieval_Behaviour.spectatorGerund>
 
+  <!-- EN: {0}: The introduction is over and the group is analyzing all available data. -->
+  <!-- Conserver tels quels : {0} -->
+  <VFET_AdvanceToMedieval_Behaviour.stages.0.postAction.text>{0} : l'introduction est terminée et le groupe analyse toutes les données disponibles.</VFET_AdvanceToMedieval_Behaviour.stages.0.postAction.text>
+
   <!-- EN: organizer -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -64,6 +76,10 @@
   <!-- EN: participate -->
   <!-- Auto (officiel) : à relire -->
   <VFET_AdvanceToIndustrial_Behaviour.spectatorGerund>participe</VFET_AdvanceToIndustrial_Behaviour.spectatorGerund>
+
+  <!-- EN: {0}: The introduction is over and the group is analyzing all available data. -->
+  <!-- Conserver tels quels : {0} -->
+  <VFET_AdvanceToIndustrial_Behaviour.stages.0.postAction.text>{0} : l'introduction est terminée et le groupe analyse toutes les données disponibles.</VFET_AdvanceToIndustrial_Behaviour.stages.0.postAction.text>
 
   <!-- EN: organizer -->
   <!-- Contexte: Libellé (interface) -->
@@ -81,6 +97,10 @@
   <!-- Auto (officiel) : à relire -->
   <VFET_AdvanceToSpacer_Behaviour.spectatorGerund>participe</VFET_AdvanceToSpacer_Behaviour.spectatorGerund>
 
+  <!-- EN: {0}: The introduction is over and the group is analyzing all available data. -->
+  <!-- Conserver tels quels : {0} -->
+  <VFET_AdvanceToSpacer_Behaviour.stages.0.postAction.text>{0} : l'introduction est terminée et le groupe analyse toutes les données disponibles.</VFET_AdvanceToSpacer_Behaviour.stages.0.postAction.text>
+
   <!-- EN: organizer -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -96,5 +116,9 @@
   <!-- EN: participate -->
   <!-- Auto (officiel) : à relire -->
   <VFET_AdvanceToUltra_Behaviour.spectatorGerund>participe</VFET_AdvanceToUltra_Behaviour.spectatorGerund>
+
+  <!-- EN: {0}: The introduction is over and the group is analyzing all available data. -->
+  <!-- Conserver tels quels : {0} -->
+  <VFET_AdvanceToUltra_Behaviour.stages.0.postAction.text>{0} : l'introduction est terminée et le groupe analyse toutes les données disponibles.</VFET_AdvanceToUltra_Behaviour.stages.0.postAction.text>
 
 </LanguageData>

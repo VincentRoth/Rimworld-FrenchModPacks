@@ -1,9 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: extracting intel from TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFED_ExtractIntel.reportString>extrait des renseignements de TargetA.</VFED_ExtractIntel.reportString>
+
+  <!-- EN: extracting intel from TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFED_ExtractIntelPawn.reportString>extrait des renseignements de TargetA.</VFED_ExtractIntelPawn.reportString>
+
   <!-- EN: using TargetA on TargetB. -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
   <!-- Auto (mémoire de traduction, autre mod : cn.moreusefulmaterials) : à relire -->
   <VFED_UseItemOn.reportString>utilise TargetA sur TargetB.</VFED_UseItemOn.reportString>
+
+  <!-- EN: fleeing. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <VFED_FleeEnemies.reportString>fuit.</VFED_FleeEnemies.reportString>
 
 </LanguageData>

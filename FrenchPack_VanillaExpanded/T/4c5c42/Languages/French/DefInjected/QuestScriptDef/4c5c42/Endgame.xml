@@ -1,6 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: 
+    <li>questName->Egocentric emperor</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFED_DeserterEndgame.questNameRules.rulesStrings>
+    <li>questName-&gt;Empereur égocentrique</li>
+  </VFED_DeserterEndgame.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[noble_nameFull] is the Emperor of the [empire_name]. An egocentric ruler who values tradition over the lives of [noble_possessive] people, [noble_pronoun] has to be stopped at all costs. [noble_pronoun] refuses to adapt to the new reality post-Sophiamunda Shattering, and instead insists on maintaining old ways, leading to the wasteful loss of countless lives.\n\n\nDespite the warnings we have given [noble_objective] and the obvious signs of impending doom, [noble_pronoun] remains obstinate in [noble_possessive] ways, driving the Empire towards certain destruction. The only hope for the deserters is to take out the Imperial flagship in orbit, which gives the Emperor an overwhelming military advantage.\n\n\nIn order to do that, we have to take control of three Zeus cannons located in various places on the planet. This mission needs to be executed on all fronts simultaneously, as we will only have a limited window of opportunity once the first Zeus cannon is taken. Activating all three of them at the same time will ensure the total obliteration of the Imperial flagship, after which the Empire will have no choice but to dissolve.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [noble_nameFull] [empire_name] [noble_possessive] [noble_pronoun] [noble_objective] -->
+  <VFED_DeserterEndgame.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[noble_nameFull] est l'Empereur de [empire_name]. Souverain égocentrique qui fait passer la tradition avant la vie de son peuple, il faut l'arrêter à tout prix. Il refuse de s'adapter à la nouvelle réalité née de l'éclatement de Sophiamunda et s'obstine à maintenir les anciennes coutumes, ce qui coûte inutilement d'innombrables vies.\n\n\nMalgré nos avertissements et les signes évidents d'une catastrophe imminente, [noble_nameDef] s'entête et mène l'Empire droit à sa perte. Le seul espoir des déserteurs est d'abattre le vaisseau amiral impérial en orbite, qui donne à l'Empereur une écrasante supériorité militaire.\n\n\nPour cela, nous devons prendre le contrôle de trois canons Zeus situés en divers points de la planète. La mission doit être menée sur tous les fronts à la fois, car nous n'aurons qu'une courte fenêtre une fois le premier canon Zeus pris. Activer les trois en même temps assurera l'anéantissement total du vaisseau amiral impérial, après quoi l'Empire n'aura d'autre choix que de se dissoudre.</li>
+  </VFED_DeserterEndgame.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>shuttleLetterText->All deserter cells on the planet have been informed about what is going to occur now. Everyone knows that now is the only time to strike.\n\n\nA deserter shuttle has landed in your area. It is tasked with delivering a deserter strike force, including whoever you choose to send on this mission, into a Zeus cannon installation. Your soldiers will be assisted by deserter reinforcements.\n\n\nThe installation is heavily defended. Furthermore, Imperial reinforcements will be dispatched almost immediately upon landing. You can expect the Empire to bring their best and most powerful weapons to try and stop you.\n\n\nYour objective is to capture the control room of the Zeus cannon batteries. As long as you are within the range of the main control station, Zeus cannons will continuously fire at the imperial flagship. The target is heavily armored, and bringing it down will require a lot of firepower.\n\n\nThe installation is defended by an imperial mega high-shield, which should keep you safe from aerodrone bombardments and slicer beams as long as you maintain a constant power supply to it.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFED_DeserterEndgame.questContentRules.rulesStrings>
+    <li>shuttleLetterText-&gt;Toutes les cellules de déserteurs de la planète savent ce qui va se passer. Chacun sait que c'est le seul moment pour frapper.\n\n\nUne navette de déserteurs s'est posée dans votre zone. Elle doit emmener une force de frappe des déserteurs, avec ceux que vous choisirez d'envoyer en mission, vers une installation de canons Zeus. Vos soldats seront épaulés par des renforts déserteurs.\n\n\nL'installation est lourdement défendue. De plus, des renforts impériaux seront envoyés presque dès l'atterrissage. Attendez-vous à ce que l'Empire déploie ses armes les meilleures et les plus puissantes pour vous arrêter.\n\n\nVotre objectif est de prendre la salle de contrôle des batteries de canons Zeus. Tant que vous restez à portée du poste de contrôle principal, les canons Zeus tireront sans relâche sur le vaisseau amiral impérial. La cible est lourdement blindée, et il faudra une grande puissance de feu pour l'abattre.\n\n\nL'installation est défendue par un méga-bouclier haut impérial, qui vous protégera des bombardements d'aérodrones et des rayons trancheurs tant que vous l'alimenterez sans interruption.</li>
+  </VFED_DeserterEndgame.questContentRules.rulesStrings>
+
   <!-- EN: Shuttle arrived -->
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
@@ -15,5 +40,13 @@
   <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
   <!-- Auto (mémoire de traduction, autre mod : frozensnowfox.betterexplorationloot) : à relire -->
   <VFED_DeserterEndgame.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>La navette envoyée pour récupérer les colons a été détruite.</VFED_DeserterEndgame.root.nodes.pickupShipThingDestroyed.node.nodes.Letter.text.slateRef>
+
+  <!-- EN: Control station destroyed -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFED_DeserterEndgame.root.nodes.objectivesComplete.node.nodes.Letter.label.slateRef>Poste de contrôle détruit</VFED_DeserterEndgame.root.nodes.objectivesComplete.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The zeus cannon control station has been destroyed. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFED_DeserterEndgame.root.nodes.objectivesComplete.node.nodes.Letter.text.slateRef>Le poste de contrôle des canons Zeus a été détruit.</VFED_DeserterEndgame.root.nodes.objectivesComplete.node.nodes.Letter.text.slateRef>
 
 </LanguageData>

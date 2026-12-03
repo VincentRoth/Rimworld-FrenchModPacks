@@ -105,7 +105,7 @@ Nom propre conservé et qualificatif traduit. L'officiel donne « Cassandra Clas
 
 - Forme courte quand elle sonne bien (« Randy Hasard »), sinon article + adjectif (« Phoebe l'Amicale »).
 - Accorder au genre du narrateur (« Fan la Voyante », « Daji l'Immortelle »).
-- Exemples du pack : Chelsea l'Amicale, Hansel des Hordes, Taylin Terraformeuse, Perry le Persévérant, Erin l'Excentrique.
+- Exemples du pack : Chelsea l'Amicale, Hansel Hordes (nom gardé), Han Mode-Hordes, Impératrice Infâme, Taylin Terraformeuse, Perry le Persévérant, Erin l'Excentrique.
 
 ## 6. Accord au genre du colon
 

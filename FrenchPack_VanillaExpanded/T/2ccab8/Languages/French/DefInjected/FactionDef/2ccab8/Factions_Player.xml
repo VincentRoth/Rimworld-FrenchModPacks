@@ -6,10 +6,25 @@
   <!-- Conserver tels quels : {0} {1} {2} -->
   <VFEI2_PlayerOutpost.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFEI2_PlayerOutpost.messageDefendersAttacking>
 
+  <!-- EN: New Squad -->
+  <!-- Contexte: FactionDef : nom du type de faction (liste des factions) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_PlayerOutpost.label>Nouvelle escouade</VFEI2_PlayerOutpost.label>
+
+  <!-- EN: A small squad of mercenaries, ready for combat. -->
+  <!-- Contexte: FactionDef : texte de faction -->
+  <VFEI2_PlayerOutpost.description>Une petite escouade de mercenaires, prête au combat.</VFEI2_PlayerOutpost.description>
+
   <!-- EN: mercenary -->
   <!-- Contexte: FactionDef : membre (singulier) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <VFEI2_PlayerOutpost.pawnSingular>mercenaire</VFEI2_PlayerOutpost.pawnSingular>
+
+  <!-- EN: mercenaries -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VFEI2_PlayerOutpost.pawnsPlural>mercenaires</VFEI2_PlayerOutpost.pawnsPlural>
 
   <!-- EN: leader -->
   <!-- Contexte: FactionDef : texte de faction | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->

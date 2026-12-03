@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>subject->bulwarks of the legion</li>
+    <li>subject_story->reinvigorated the tradition of heavy shield crafting, providing unmatched protection to those who hold the line</li>
+    <li>subject_gerund->forging the scuta shields, the steadfast guardians of the legionnaires</li>
+   -->
+  <VFEC_HeavyShieldMaking.generalRules.rulesStrings>
+    <li>subject-&gt;remparts de la légion</li>
+    <li>subject_story-&gt;a ranimé la tradition des boucliers lourds, offrant une protection inégalée à ceux qui tiennent la ligne</li>
+    <li>subject_gerund-&gt;la forge des scuta, gardiens inébranlables des légionnaires</li>
+  </VFEC_HeavyShieldMaking.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->arsenal of the ancients</li>
+    <li>subject_story->mastered the fabrication of javelins, spathas, and daggers, ensuring the legion's versatility and readiness in battle</li>
+    <li>subject_gerund->equipping the legions with a diverse armory for conquest and defense</li>
+   -->
+  <VFEC_LegionaryArmaments.generalRules.rulesStrings>
+    <li>subject-&gt;arsenal des anciens</li>
+    <li>subject_story-&gt;a maîtrisé la fabrication des javelots, spathas et dagues, pour que la légion soit polyvalente et prête au combat</li>
+    <li>subject_gerund-&gt;l'équipement des légions d'un arsenal varié pour la conquête et la défense</li>
+  </VFEC_LegionaryArmaments.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->the iron skin</li>
+    <li>subject_story->crafted heavy armor that turns warriors into indomitable forces on the battlefield, capable of withstanding the fiercest strikes</li>
+    <li>subject_gerund->donning the legionnaires in armor that weaves invincibility with the threads of war</li>
+   -->
+  <VFEC_LegionnaireArmor.generalRules.rulesStrings>
+    <li>subject-&gt;la peau de fer</li>
+    <li>subject_story-&gt;a forgé une armure lourde qui fait des guerriers des forces indomptables sur le champ de bataille, capables de résister aux coups les plus violents</li>
+    <li>subject_gerund-&gt;l'habillement des légionnaires d'une armure tissée d'invincibilité avec les fils de la guerre</li>
+  </VFEC_LegionnaireArmor.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->mantle of command</li>
+    <li>subject_story->smithed suits of centurion armor, imbuing leaders with both protection and a distinguished presence</li>
+    <li>subject_gerund->clothing the ranks of leadership in armor befitting their valor and virtue</li>
+   -->
+  <VFEC_CenturionArmor.generalRules.rulesStrings>
+    <li>subject-&gt;manteau du commandement</li>
+    <li>subject_story-&gt;a forgé des armures de centurion, qui confèrent aux chefs protection et prestance</li>
+    <li>subject_gerund-&gt;l'habillement des chefs d'une armure digne de leur valeur et de leur vertu</li>
+  </VFEC_CenturionArmor.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->sting of the legion</li>
+    <li>subject_story->engineered scorpions, merging the precision of a crossbow with the destructive force of field artillery</li>
+    <li>subject_gerund->unleashing the lethal precision of ancient war machines upon the modern battlefield</li>
+   -->
+  <VFEC_Scorpion.generalRules.rulesStrings>
+    <li>subject-&gt;dard de la légion</li>
+    <li>subject_story-&gt;a conçu les scorpions, alliant la précision d'une arbalète à la force destructrice de l'artillerie de campagne</li>
+    <li>subject_gerund-&gt;le déchaînement de la précision mortelle des machines de guerre antiques sur le champ de bataille moderne</li>
+  </VFEC_Scorpion.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->pyres of summoning</li>
+    <li>subject_story->constructed large wooden pyres, a signal to the skies that calls forth allies to the battlefield</li>
+    <li>subject_gerund->binding the fates of allies with flames that guide them to the fray</li>
+   -->
+  <VFEC_Beacons.generalRules.rulesStrings>
+    <li>subject-&gt;bûchers d'appel</li>
+    <li>subject_story-&gt;a construit de grands bûchers de bois, un signal lancé au ciel pour appeler les alliés au combat</li>
+    <li>subject_gerund-&gt;le lien du destin des alliés par les flammes qui les guident vers la mêlée</li>
+  </VFEC_Beacons.generalRules.rulesStrings>
+
+</LanguageData>

@@ -1,7 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Entombing a colonist in warcasket is permanent operation that cannot be reversed without painful consequences. -->
+  <VFEPirates.EntombingWarning>Enfermer un colon dans un sarcophage de guerre est une opération définitive, qui ne peut pas être annulée sans conséquences douloureuses.</VFEPirates.EntombingWarning>
+
+  <!-- EN: Missing materials: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VFEM.MissingMaterials>Matériaux manquants : {0}</VFEM.MissingMaterials>
+
   <!-- EN: Occupied -->
   <VFEP.Occupied>Occupé</VFEP.Occupied>
+
+  <!-- EN: Warcasket cannot be removed -->
+  <VFEP.WarcasketCannotBeRemoved>Le sarcophage de guerre ne peut pas être retiré</VFEP.WarcasketCannotBeRemoved>
+
+  <!-- EN: Producing rum from bodily fluids in -->
+  <VFEP_NextSpawnedRumIn>Production de rhum à partir des fluides corporels dans</VFEP_NextSpawnedRumIn>
+
+  <!-- EN: {PAWN_nameDef} have arrived. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <VFEP.MessagePawnArrived>{PAWN_nameDef} est arrivé{PAWN_gender ? : e}.</VFEP.MessagePawnArrived>
+
+  <!-- EN: Requires warcasket -->
+  <VFEP.RequiresWarcasket>Sarcophage de guerre requis</VFEP.RequiresWarcasket>
+
+  <!-- EN: Will explode in -->
+  <VFEP.ExplodeIn>Explosera dans</VFEP.ExplodeIn>
 
 </LanguageData>

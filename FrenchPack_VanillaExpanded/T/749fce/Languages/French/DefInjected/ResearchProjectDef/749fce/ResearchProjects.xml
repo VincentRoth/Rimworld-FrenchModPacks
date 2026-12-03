@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Introduce basic weaponry for defense against enemies. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFET_Weapons.description>Introduit des armes de base pour se défendre contre les ennemis.</VFET_Weapons.description>
   <!-- EN: bow -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 3) max=26 -->
   <!-- Auto (mémoire de traduction, autre mod : hussars.blablabla.cantbearsedtocomeupwithafunnyid) : à relire -->
-  <VFET_Bow.label>arc</VFET_Bow.label></LanguageData>
+  <VFET_Bow.label>arc</VFET_Bow.label>
+  <!-- EN: Unlock the ability to craft the staple of ranged combat - a short bow. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFET_Bow.description>Permet de fabriquer l'arme de base du combat à distance : l'arc court.</VFET_Bow.description></LanguageData>

@@ -13,4 +13,22 @@
     <li>Junker_Last-&gt;Names/Junker_Last</li>
   </VFEM_NamerPersonJunkerUtility.rulePack.rulesFiles>
 
+  <!-- EN: 
+    <li>r_name(p=2)->[Junker_First_Male] The [Junker_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Junker_First_Male] [Junker_Last] -->
+  <VFEM_NamerPersonJunker.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[Junker_First_Male] le [Junker_Last]</li>
+  </VFEM_NamerPersonJunker.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=2)->[Junker_First_Female] The [Junker_Last]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [Junker_First_Female] [Junker_Last] -->
+  <VFEM_NamerPersonJunkerFemale.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[Junker_First_Female] la [Junker_Last]</li>
+  </VFEM_NamerPersonJunkerFemale.rulePack.rulesStrings>
+
 </LanguageData>

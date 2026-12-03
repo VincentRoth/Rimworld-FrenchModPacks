@@ -7,6 +7,16 @@
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VFET_WildMenGroup.messageDefendersAttacking>{0} de {1} attaquent votre {2}.</VFET_WildMenGroup.messageDefendersAttacking>
 
+  <!-- EN: wild man -->
+  <!-- Contexte: FactionDef : membre (singulier) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFET_WildMenGroup.pawnSingular>sauvageon</VFET_WildMenGroup.pawnSingular>
+
+  <!-- EN: wild men -->
+  <!-- Contexte: FactionDef : membres (pluriel) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFET_WildMenGroup.pawnsPlural>sauvageons</VFET_WildMenGroup.pawnsPlural>
+
   <!-- EN: chief -->
   <!-- Contexte: FactionDef : texte de faction -->
   <!-- Auto (mémoire de traduction, autre mod : sinner.xenotype.bun) : à relire -->

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>subject->the alloy of antiquity</li>
+    <li>subject_story->discovered the alchemy of combining steel with stone to produce bronze, marking the dawn of a new era in metallurgy</li>
+    <li>subject_gerund->ushering in an age where metal becomes the backbone of progress and power</li>
+   -->
+  <VFEC_BronzeWorking.generalRules.rulesStrings>
+    <li>subject-&gt;l'alliage de l'Antiquité</li>
+    <li>subject_story-&gt;a découvert l'alchimie qui associe l'acier à la pierre pour produire du bronze, à l'aube d'une ère nouvelle pour la métallurgie</li>
+    <li>subject_gerund-&gt;l'avènement d'un âge où le métal devient le pilier du progrès et de la puissance</li>
+  </VFEC_BronzeWorking.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->the artisan's foundation</li>
+    <li>subject_story->established crafting benches as the heart of production, where raw materials are transformed into tools and treasures</li>
+    <li>subject_gerund->carving the future with every crafted item, from the simplest club to the most precise bow</li>
+   -->
+  <VFEC_CraftingBench.generalRules.rulesStrings>
+    <li>subject-&gt;le socle de l'artisan</li>
+    <li>subject_story-&gt;a fait des établis d'artisanat le cœur de la production, où les matières premières deviennent outils et trésors</li>
+    <li>subject_gerund-&gt;le façonnage de l'avenir à chaque objet fabriqué, de la plus simple massue à l'arc le plus précis</li>
+  </VFEC_CraftingBench.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->the bedrock of civilization</li>
+    <li>subject_story->innovated the creation of cement, turning stone into the durable foundation upon which empires are built</li>
+    <li>subject_gerund->laying the groundwork for enduring structures and monuments with the strength of cement</li>
+   -->
+  <VFEC_CementMaking.generalRules.rulesStrings>
+    <li>subject-&gt;le socle de la civilisation</li>
+    <li>subject_story-&gt;a inventé le ciment, faisant de la pierre la fondation durable sur laquelle se bâtissent les empires</li>
+    <li>subject_gerund-&gt;la pose des fondations de bâtiments et de monuments durables, avec la solidité du ciment</li>
+  </VFEC_CementMaking.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->purification by flame</li>
+    <li>subject_story->conceived the wood-fired crematorium, a testament to dealing with the departed in a manner that respects both cultural customs and sanitation needs</li>
+    <li>subject_gerund->embracing the cycle of life and death through the elemental purity of fire</li>
+   -->
+  <VFEC_WoodfiredCrematorium.generalRules.rulesStrings>
+    <li>subject-&gt;la purification par la flamme</li>
+    <li>subject_story-&gt;a conçu le crématorium au bois, preuve d'un traitement des défunts qui respecte à la fois les coutumes et l'hygiène</li>
+    <li>subject_gerund-&gt;l'acceptation du cycle de la vie et de la mort par la pureté élémentaire du feu</li>
+  </VFEC_WoodfiredCrematorium.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->the hue of royalty</li>
+    <li>subject_story->cultivated tyrian farms along the riverbanks, mastering the art of dyeing cloth into royal fabric, a symbol of wealth and status</li>
+    <li>subject_gerund->weaving the fabric of society with colors that command respect and admiration</li>
+   -->
+  <VFEC_TyrianProduction.generalRules.rulesStrings>
+    <li>subject-&gt;la teinte de la royauté</li>
+    <li>subject_story-&gt;a installé des élevages de murex le long des berges, maîtrisant l'art de teindre le tissu en étoffe royale, symbole de richesse et de rang</li>
+    <li>subject_gerund-&gt;le tissage de la société en couleurs qui imposent le respect et l'admiration</li>
+  </VFEC_TyrianProduction.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->pathways of progress</li>
+    <li>subject_story->paved the way for civilization's expansion with the construction of roads, connecting communities and fostering trade</li>
+    <li>subject_gerund->tracing the arteries of trade and communication with each road built, propelling the civilization forward</li>
+   -->
+  <VFEC_RoadBuilding.generalRules.rulesStrings>
+    <li>subject-&gt;chemins du progrès</li>
+    <li>subject_story-&gt;a ouvert la voie à l'expansion de la civilisation en construisant des routes, qui relient les communautés et favorisent le commerce</li>
+    <li>subject_gerund-&gt;le tracé des artères du commerce et de la communication à chaque route bâtie, qui fait avancer la civilisation</li>
+  </VFEC_RoadBuilding.generalRules.rulesStrings>
+
+</LanguageData>

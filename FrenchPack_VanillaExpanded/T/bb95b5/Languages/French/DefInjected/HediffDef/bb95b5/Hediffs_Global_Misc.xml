@@ -1,6 +1,25 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: drank rum based cocktail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <VFEP_RumAsIngredient.label>a bu un cocktail au rhum</VFEP_RumAsIngredient.label>
+
+  <!-- EN: This colonist drank a cocktail that had rum as one of its ingredients. Reduces hunger rate by 15%. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VFEP_RumAsIngredient.description>Ce colon a bu un cocktail contenant du rhum. Réduit la vitesse d'apparition de la faim de 15 %.</VFEP_RumAsIngredient.description>
+
+  <!-- EN: drank rum based cocktail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <VFEP_RumAsIngredient.labelNoun>a bu un cocktail au rhum</VFEP_RumAsIngredient.labelNoun>
+
+  <!-- EN: kill itself -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VFEP_KillItself.label>autodestruction</VFEP_KillItself.label>
+
   <!-- EN: . -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
   <VFEP_KillItself.description>.</VFEP_KillItself.description>
@@ -9,5 +28,10 @@
   <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
   <VFEP_KillItself.stages.minor.label>mineur</VFEP_KillItself.stages.minor.label>
+
+  <!-- EN: kill itself -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VFEP_KillItself.labelNoun>autodestruction</VFEP_KillItself.labelNoun>
 
 </LanguageData>

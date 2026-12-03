@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>lesson(priority=-1)->things happen</li>
+    <li>r_pattern->"[r_asatruLessonIntro] [r_lesson]. [r_lessonReinforcement] [r_asatruLessonReinforcement]"\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution->fragment of a [edited] [saga] found [museum]</li>
+    <li>edited->damaged</li>
+    <li>edited->misinterpreted</li>
+    <li>edited->ancient</li>
+    <li>edited->forgotten</li>
+    <li>edited->preserved</li>
+    <li>saga->Edda</li>
+    <li>saga->rune stone inscription</li>
+    <li>saga->skaldic verse</li>
+    <li>saga->ancient saga</li>
+    <li>museum->in the archive of Yggdrasil Station</li>
+    <li>museum->on a distant star colony named Himinbjörg</li>
+    <li>museum->in the Imperial Hall of Ancient Relics</li>
+    <li>museum->in the ruins of Jotunheim Prime</li>
+    <li>museum->in the vaults of the Keepers of Memory</li>
+    <li>asatruLessonIntro->Hear the words of Odin, All-Father, who whispers from the Well of Urd:</li>
+    <li>asatruLessonIntro->Lo, the verses of the Völuspá proclaim to all who would listen:</li>
+    <li>asatruLessonIntro->Take heed of Thor's hammer as it strikes, for it teaches:</li>
+    <li>asatruLessonIntro->Hark, the ravens Huginn and Muninn circle and cry their truth:</li>
+    <li>asatruLessonIntro->Under the shade of Yggdrasil, the gods did gather and declare:</li>
+    <li>asatruLessonIntro->By the light of Baldr's blessing, know this:</li>
+    <li>asatruLessonIntro->On the fjords of the Nine Worlds, wisdom echoes, saying:</li>
+    <li>asatruLessonIntro->The runes carved deep into the stones of Midgard teach us thus:</li>
+    <li>asatruLessonReinforcement->May your deeds echo in the halls of Valhalla.</li>
+    <li>asatruLessonReinforcement->The Norns weave your destiny with threads of honor.</li>
+    <li>asatruLessonReinforcement->Stand firm, for the gods reward courage and resolve.</li>
+    <li>asatruLessonReinforcement->Hail, for your actions shall inspire skalds to song.</li>
+    <li>asatruLessonReinforcement->The hammer of Thor blesses those who uphold truth and strength.</li>
+    <li>asatruLessonReinforcement->The All-Father watches those who honor the old ways.</li>
+    <li>asatruLessonReinforcement->May you find victory in the sacred bonds of kinship.</li>
+    <li>lessonReinforcement->And so the tale will live on.</li>
+   -->
+  <!-- Conserver tels quels : [r_asatruLessonIntro] [r_lesson] [r_lessonReinforcement] [r_asatruLessonReinforcement] [lessonAttribution] [edited] [saga] [museum] -->
+  <VFEM2_Structure_Norse_Description.rules.rulesStrings>
+    <li>lesson(priority=-1)-&gt;les choses arrivent</li>
+    <li>r_pattern-&gt;« [r_asatruLessonIntro] [r_lesson]. [r_lessonReinforcement] [r_asatruLessonReinforcement] »\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution-&gt;fragment [edited] [saga], découvert [museum]</li>
+    <li>edited-&gt;endommagé</li>
+    <li>edited-&gt;mal interprété</li>
+    <li>edited-&gt;ancien</li>
+    <li>edited-&gt;oublié</li>
+    <li>edited-&gt;préservé</li>
+    <li>saga-&gt;de l'Edda</li>
+    <li>saga-&gt;d'une inscription de pierre runique</li>
+    <li>saga-&gt;d'un vers scaldique</li>
+    <li>saga-&gt;d'une saga ancienne</li>
+    <li>museum-&gt;dans les archives de la station Yggdrasil</li>
+    <li>museum-&gt;sur une lointaine colonie stellaire nommée Himinbjörg</li>
+    <li>museum-&gt;dans la Salle impériale des reliques anciennes</li>
+    <li>museum-&gt;dans les ruines de Jotunheim Prime</li>
+    <li>museum-&gt;dans les caveaux des Gardiens de la mémoire</li>
+    <li>asatruLessonIntro-&gt;Écoutez les paroles d'Odin, le Père de tout, qui murmure depuis le puits d'Urd :</li>
+    <li>asatruLessonIntro-&gt;Voici ce que proclament les vers de la Völuspá à qui veut les entendre :</li>
+    <li>asatruLessonIntro-&gt;Prenez garde au marteau de Thor quand il frappe, car il enseigne :</li>
+    <li>asatruLessonIntro-&gt;Écoutez, les corbeaux Huginn et Muninn tournoient et crient leur vérité :</li>
+    <li>asatruLessonIntro-&gt;À l'ombre d'Yggdrasil, les dieux se sont réunis et ont déclaré :</li>
+    <li>asatruLessonIntro-&gt;À la lumière de la bénédiction de Baldr, sachez ceci :</li>
+    <li>asatruLessonIntro-&gt;Sur les fjords des Neuf Mondes, la sagesse résonne et dit :</li>
+    <li>asatruLessonIntro-&gt;Les runes gravées dans les pierres de Midgard nous enseignent ceci :</li>
+    <li>asatruLessonReinforcement-&gt;Puissent vos actes résonner dans les salles du Valhalla.</li>
+    <li>asatruLessonReinforcement-&gt;Les Nornes tissent votre destin de fils d'honneur.</li>
+    <li>asatruLessonReinforcement-&gt;Tenez bon, car les dieux récompensent le courage et la détermination.</li>
+    <li>asatruLessonReinforcement-&gt;Salut à vous, car vos actes inspireront les chants des scaldes.</li>
+    <li>asatruLessonReinforcement-&gt;Le marteau de Thor bénit ceux qui défendent la vérité et la force.</li>
+    <li>asatruLessonReinforcement-&gt;Le Père de tout veille sur ceux qui honorent les anciennes voies.</li>
+    <li>asatruLessonReinforcement-&gt;Puissiez-vous trouver la victoire dans les liens sacrés de la parenté.</li>
+    <li>lessonReinforcement-&gt;Ainsi l'histoire perdurera.</li>
+  </VFEM2_Structure_Norse_Description.rules.rulesStrings>
+
+</LanguageData>
