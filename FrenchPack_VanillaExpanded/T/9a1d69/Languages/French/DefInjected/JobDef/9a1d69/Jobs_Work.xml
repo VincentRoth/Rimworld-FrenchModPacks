@@ -6,9 +6,25 @@
   <!-- Auto (officiel) : à relire -->
   <VQE_InitiateScan.reportString>scanne à TargetA.</VQE_InitiateScan.reportString>
 
+  <!-- EN: restarting TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VQE_RestartGenerator.reportString>redémarre TargetA.</VQE_RestartGenerator.reportString>
+
+  <!-- EN: beating cryptofreeze out. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VQE_BeatCryptofreeze.reportString>combat le cryptogel.</VQE_BeatCryptofreeze.reportString>
+
+  <!-- EN: extinguishing cryptofreeze nearby. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VGE_ExtinguishCryptofreezeNearby.reportString>éteint le cryptogel à proximité.</VGE_ExtinguishCryptofreezeNearby.reportString>
+
   <!-- EN: extinguishing self. -->
   <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
   <!-- Auto (officiel) : à relire -->
   <VGE_ExtinguishSelfCryptofreeze.reportString>tente d'étouffer les flammes.</VGE_ExtinguishSelfCryptofreeze.reportString>
+
+  <!-- EN: playing at wargaming table. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VQE_Play_WargamingTable.reportString>joue à la table de wargame.</VQE_Play_WargamingTable.reportString>
 
 </LanguageData>

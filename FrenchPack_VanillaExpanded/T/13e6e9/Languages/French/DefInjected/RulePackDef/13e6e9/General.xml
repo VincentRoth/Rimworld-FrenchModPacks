@@ -2,6 +2,15 @@
 <LanguageData>
 
   <!-- EN: 
+    <li>r_name->[FirstNameMaleList] [LastNameList]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FirstNameMaleList] [LastNameList] -->
+  <VQE_GeneralMale.rulePack.rulesStrings>
+    <li>r_name-&gt;[FirstNameMaleList] [LastNameList]</li>
+  </VQE_GeneralMale.rulePack.rulesStrings>
+
+  <!-- EN: 
     <li>FirstNameMaleList->Names/General_First_Male</li>
     <li>LastNameList->Names/General_Last</li>
    -->
@@ -10,6 +19,15 @@
     <li>FirstNameMaleList-&gt;Names/General_First_Male</li>
     <li>LastNameList-&gt;Names/General_Last</li>
   </VQE_GeneralMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>r_name->[FirstNameFemaleList] [LastNameList]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FirstNameFemaleList] [LastNameList] -->
+  <VQE_GeneralFemale.rulePack.rulesStrings>
+    <li>r_name-&gt;[FirstNameFemaleList] [LastNameList]</li>
+  </VQE_GeneralFemale.rulePack.rulesStrings>
 
   <!-- EN: 
     <li>FirstNameFemaleList->Names/General_First_Female</li>

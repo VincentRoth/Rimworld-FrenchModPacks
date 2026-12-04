@@ -13,4 +13,31 @@
     <li>InventorNameLast-&gt;Names/Inventor_Last</li>
   </VQE_InventorNameUtility.rulePack.rulesFiles>
 
+  <!-- EN: 
+    <li>r_first_name->[InventorNameFirstMale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [InventorNameFirstMale] -->
+  <VQE_InventorMaleNames.rulePack.rulesStrings>
+    <li>r_first_name-&gt;[InventorNameFirstMale]</li>
+  </VQE_InventorMaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_first_name->[InventorNameFirstFemale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [InventorNameFirstFemale] -->
+  <VQE_InventorFemaleNames.rulePack.rulesStrings>
+    <li>r_first_name-&gt;[InventorNameFirstFemale]</li>
+  </VQE_InventorFemaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_last_name->[InventorNameLast]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [InventorNameLast] -->
+  <VQE_InventorLastNames.rulePack.rulesStrings>
+    <li>r_last_name-&gt;[InventorNameLast]</li>
+  </VQE_InventorLastNames.rulePack.rulesStrings>
+
 </LanguageData>

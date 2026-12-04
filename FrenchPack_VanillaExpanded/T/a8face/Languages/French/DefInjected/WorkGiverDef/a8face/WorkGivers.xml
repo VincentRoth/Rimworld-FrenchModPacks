@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: work at ancient smelter -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <VAEC_DoBillsAncientSmelter.label>travailler à l'ancienne fonderie</VAEC_DoBillsAncientSmelter.label>
+
   <!-- EN: work -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->

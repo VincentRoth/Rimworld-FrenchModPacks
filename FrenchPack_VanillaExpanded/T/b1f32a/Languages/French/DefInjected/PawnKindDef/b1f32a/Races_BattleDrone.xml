@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.label>drone de combat</VQE_BattleDrone.label>
+
+  <!-- EN: battle drones -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VQE_BattleDrone.labelPlural>drones de combat</VQE_BattleDrone.labelPlural>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.labelMale>drone de combat</VQE_BattleDrone.labelMale>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.labelMalePlural>drones de combat</VQE_BattleDrone.labelMalePlural>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.labelFemale>drone de combat</VQE_BattleDrone.labelFemale>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.labelFemalePlural>drones de combat</VQE_BattleDrone.labelFemalePlural>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.lifeStages.0.label>drone de combat</VQE_BattleDrone.lifeStages.0.label>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.lifeStages.0.labelPlural>drones de combat</VQE_BattleDrone.lifeStages.0.labelPlural>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.lifeStages.0.labelMale>drone de combat</VQE_BattleDrone.lifeStages.0.labelMale>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.lifeStages.0.labelMalePlural>drones de combat</VQE_BattleDrone.lifeStages.0.labelMalePlural>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.lifeStages.0.labelFemale>drone de combat</VQE_BattleDrone.lifeStages.0.labelFemale>
+
+  <!-- EN: battle drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VQE_BattleDrone.lifeStages.0.labelFemalePlural>drones de combat</VQE_BattleDrone.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

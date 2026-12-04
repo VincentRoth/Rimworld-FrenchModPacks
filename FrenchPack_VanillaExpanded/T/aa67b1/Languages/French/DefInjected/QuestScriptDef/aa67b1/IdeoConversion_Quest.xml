@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Converting [settlement_label]</li>
+    <li>questName->Changing [settlement_label]</li>
+    <li>questName->Bringing Light to [settlement_label]</li>
+    <li>questName->Supplies for [settlement_label]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [settlement_label] -->
+  <IdeoConversion.questNameRules.rulesStrings>
+    <li>questName-&gt;Convertir [settlement_label]</li>
+    <li>questName-&gt;Changer [settlement_label]</li>
+    <li>questName-&gt;Apporter la lumière à [settlement_label]</li>
+    <li>questName-&gt;Des tracts pour [settlement_label]</li>
+  </IdeoConversion.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A nearby settlement, [settlement_label], has started to be converted to your ideoligion use this opportunity to shift the primary ideoligion of their faction. \n They need:[requestedThing_label] \nIf you want to convert them, drop pod in [requestedThingCount] more flyers.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [settlement_label] [requestedThing_label] [requestedThingCount] -->
+  <IdeoConversion.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Une colonie voisine, [settlement_label], a commencé à se convertir à votre idéologie : profitez-en pour changer l'idéologie principale de sa faction.\n Il lui faut : [requestedThing_label]\nSi vous voulez la convertir, envoyez par module de largage encore [requestedThingCount] tracts.</li>
+  </IdeoConversion.questDescriptionRules.rulesStrings>
+
+</LanguageData>

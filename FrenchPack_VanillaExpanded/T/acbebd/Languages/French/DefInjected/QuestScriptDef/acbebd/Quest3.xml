@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The [adj] [arcName]</li>
+    <li>adj->forgotten</li>
+    <li>adj->ancient</li>
+    <li>adj->mysterious</li>
+    <li>adj->sacred</li>
+    <li>adj->hidden</li>
+    <li>adj->forsaken</li>
+    <li>adj->tribal</li>
+    <li>adj->lost</li>
+    <li>adj->overgrown</li>
+    <li>arcName(p=4)->ARC</li>
+    <li>arcName->structure</li>
+    <li>arcName->machine</li>
+    <li>arcName->relic</li>
+    <li>arcName->generator</li>
+    <li>arcName->core</li>
+    <li>arcName->artifact</li>
+    <li>arcName->device</li>
+    <li>arcName->source</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adj] [arcName] -->
+  <VQE_AncientARC.questNameRules.rulesStrings>
+    <li>questName-&gt;[arcName] [adj]</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;mystérieux</li>
+    <li>adj-&gt;sacré</li>
+    <li>adj-&gt;caché</li>
+    <li>adj-&gt;délaissé</li>
+    <li>adj-&gt;tribal</li>
+    <li>adj-&gt;perdu</li>
+    <li>adj-&gt;envahi par la végétation</li>
+    <li>arcName(p=4)-&gt;L'ARC</li>
+    <li>arcName-&gt;Le monument</li>
+    <li>arcName-&gt;Le mécanisme</li>
+    <li>arcName-&gt;Le vestige</li>
+    <li>arcName-&gt;Le générateur</li>
+    <li>arcName-&gt;Le cœur</li>
+    <li>arcName-&gt;L'artefact</li>
+    <li>arcName-&gt;Le dispositif</li>
+    <li>arcName-&gt;Le foyer</li>
+  </VQE_AncientARC.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You have [discoveryDesc] of a [adj] village where the potentially final prototype of [inventor_nameFull]'s [arcName] has been built. The villagers [villagerBehavior], and the site [villageCondition].\n\n[arcDetails] However, [villagerWarnings]. If [trigger], the villagers will [villagerReaction].\n\n[finalWarning]</li>
+    <li>discoveryDesc->learned</li>
+    <li>discoveryDesc->discovered</li>
+    <li>discoveryDesc->found the location</li>
+    <li>adj->forgotten</li>
+    <li>adj->ancient</li>
+    <li>adj->hidden</li>
+    <li>adj->mysterious</li>
+    <li>adj->decayed</li>
+    <li>adj->ruined</li>
+    <li>arcName->ARC</li>
+    <li>arcName->relic</li>
+    <li>arcName->artifact</li>
+    <li>arcName->device</li>
+    <li>arcName->core</li>
+    <li>villagerBehavior->venerate the [arcName]</li>
+    <li>villagerBehavior->worship the [arcName]</li>
+    <li>villagerBehavior->protect the [arcName]</li>
+    <li>villagerBehavior->revere the [arcName]</li>
+    <li>villagerBehavior->guard the [arcName]</li>
+    <li>villageCondition->shows signs of past technological greatness</li>
+    <li>villageCondition->is overgrown and crumbling</li>
+    <li>villageCondition->has decayed into primitive simplicity</li>
+    <li>villageCondition->has long since fallen from its peak</li>
+    <li>villageCondition->bears the scars of time and neglect</li>
+    <li>arcDetails->The [arcName] is said to hold valuable secrets for your colony.</li>
+    <li>arcDetails->Studying the [arcName] could unlock vital knowledge.</li>
+    <li>arcDetails->This ancient [arcName] may reveal the means to build one yourself.</li>
+    <li>villagerWarnings->be careful not to provoke the villagers</li>
+    <li>villagerWarnings->the villagers will not take kindly to trespassers</li>
+    <li>villagerWarnings->violating their sanctity may result in hostility</li>
+    <li>villagerWarnings->their patience may be thin with outsiders</li>
+    <li>trigger->you harm anyone, interact with the [arcName] or overstay your welcome</li>
+    <li>villagerReaction->turn hostile and call for reinforcements</li>
+    <li>villagerReaction->attack with all their might</li>
+    <li>villagerReaction->defend their home at all costs</li>
+    <li>villagerReaction->lash out in violent retaliation</li>
+    <li>finalWarning->If hostilities break out, reinforcements may arrive quickly.</li>
+    <li>finalWarning->If conflict arises, expect heavy resistance.</li>
+    <li>finalWarning->Failure to act swiftly could spell disaster.</li>
+    <li>finalWarning->Prepare for an overwhelming response if provoked.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [discoveryDesc] [adj] [inventor_nameFull] [arcName] [villagerBehavior] [villageCondition] [arcDetails] [villagerWarnings] [trigger] [villagerReaction] [finalWarning] -->
+  <VQE_AncientARC.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez [discoveryDesc] d'un village [adj] où a été bâti ce qui pourrait être le prototype final du [arcName] de [inventor_nameFull]. Les villageois [villagerBehavior], et le site [villageCondition].\n\n[arcDetails] Cependant, [villagerWarnings]. Si vous blessez quelqu'un, touchez au [arcName] ou abusez de leur hospitalité, les villageois [villagerReaction].\n\n[finalWarning]</li>
+    <li>discoveryDesc-&gt;appris l'existence</li>
+    <li>discoveryDesc-&gt;découvert l'existence</li>
+    <li>discoveryDesc-&gt;trouvé l'emplacement</li>
+    <li>adj-&gt;oublié</li>
+    <li>adj-&gt;ancien</li>
+    <li>adj-&gt;caché</li>
+    <li>adj-&gt;mystérieux</li>
+    <li>adj-&gt;décrépit</li>
+    <li>adj-&gt;en ruine</li>
+    <li>arcName-&gt;générateur ARC</li>
+    <li>arcName-&gt;vestige</li>
+    <li>arcName-&gt;monument</li>
+    <li>arcName-&gt;dispositif</li>
+    <li>arcName-&gt;cœur énergétique</li>
+    <li>villagerBehavior-&gt;vénèrent le [arcName]</li>
+    <li>villagerBehavior-&gt;adorent le [arcName]</li>
+    <li>villagerBehavior-&gt;protègent le [arcName]</li>
+    <li>villagerBehavior-&gt;révèrent le [arcName]</li>
+    <li>villagerBehavior-&gt;gardent le [arcName]</li>
+    <li>villageCondition-&gt;porte les traces d'une grandeur technologique passée</li>
+    <li>villageCondition-&gt;est envahi par la végétation et tombe en ruine</li>
+    <li>villageCondition-&gt;a sombré dans une simplicité primitive</li>
+    <li>villageCondition-&gt;a depuis longtemps perdu sa splendeur</li>
+    <li>villageCondition-&gt;porte les cicatrices du temps et de l'abandon</li>
+    <li>arcDetails-&gt;Le [arcName] renfermerait des secrets précieux pour votre colonie.</li>
+    <li>arcDetails-&gt;Étudier le [arcName] pourrait apporter des connaissances vitales.</li>
+    <li>arcDetails-&gt;Cet ancien [arcName] pourrait révéler comment en construire un vous-même.</li>
+    <li>villagerWarnings-&gt;veillez à ne pas provoquer les villageois</li>
+    <li>villagerWarnings-&gt;les villageois n'apprécieront pas les intrus</li>
+    <li>villagerWarnings-&gt;profaner leur sanctuaire pourrait déclencher leur hostilité</li>
+    <li>villagerWarnings-&gt;leur patience envers les étrangers pourrait être limitée</li>
+    <li>trigger-&gt;vous blessez quelqu'un, touchez au [arcName] ou abusez de leur hospitalité</li>
+    <li>villagerReaction-&gt;deviendront hostiles et appelleront des renforts</li>
+    <li>villagerReaction-&gt;attaqueront de toutes leurs forces</li>
+    <li>villagerReaction-&gt;défendront leur foyer à tout prix</li>
+    <li>villagerReaction-&gt;riposteront avec violence</li>
+    <li>finalWarning-&gt;Si les hostilités éclatent, des renforts pourraient arriver vite.</li>
+    <li>finalWarning-&gt;En cas de conflit, attendez-vous à une forte résistance.</li>
+    <li>finalWarning-&gt;Ne pas agir vite pourrait mener au désastre.</li>
+    <li>finalWarning-&gt;Préparez-vous à une riposte écrasante en cas de provocation.</li>
+  </VQE_AncientARC.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>terminalStudiedMessage->Terminal studied. You've collected the information and can now leave.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VQE_AncientARC.questContentRules.rulesStrings>
+    <li>terminalStudiedMessage-&gt;Terminal étudié. Vous avez recueilli les informations et pouvez maintenant partir.</li>
+  </VQE_AncientARC.questContentRules.rulesStrings>
+
+</LanguageData>

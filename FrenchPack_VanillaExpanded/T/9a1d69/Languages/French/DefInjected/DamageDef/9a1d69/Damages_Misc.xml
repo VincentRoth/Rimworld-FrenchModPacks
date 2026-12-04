@@ -12,6 +12,10 @@
   <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
   <VQE_ExtinguishCryptofreeze.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</VQE_ExtinguishCryptofreeze.deathMessage>
 
+  <!-- EN: crypto cut -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VQE_CryptoCut.label>cryptotaillade</VQE_CryptoCut.label>
+
   <!-- EN: {0} has been cut to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->

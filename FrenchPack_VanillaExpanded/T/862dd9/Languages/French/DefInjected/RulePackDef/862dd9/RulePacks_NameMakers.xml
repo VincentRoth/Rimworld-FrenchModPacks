@@ -13,4 +13,31 @@
     <li>ExperimentNameLast-&gt;Names/Experiment_Last</li>
   </VQE_ExperimentNameUtility.rulePack.rulesFiles>
 
+  <!-- EN: 
+    <li>r_first_name->[ExperimentNameFirstMale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ExperimentNameFirstMale] -->
+  <VQE_ExperimentMaleNames.rulePack.rulesStrings>
+    <li>r_first_name-&gt;[ExperimentNameFirstMale]</li>
+  </VQE_ExperimentMaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_first_name->[ExperimentNameFirstFemale]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ExperimentNameFirstFemale] -->
+  <VQE_ExperimentFemaleNames.rulePack.rulesStrings>
+    <li>r_first_name-&gt;[ExperimentNameFirstFemale]</li>
+  </VQE_ExperimentFemaleNames.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_last_name->[ExperimentNameLast]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [ExperimentNameLast] -->
+  <VQE_ExperimentLastNames.rulePack.rulesStrings>
+    <li>r_last_name-&gt;[ExperimentNameLast]</li>
+  </VQE_ExperimentLastNames.rulePack.rulesStrings>
+
 </LanguageData>

@@ -353,6 +353,8 @@
     <li IfModActive="vanillaexpanded.vcookesushi" IfModActiveAll="cruesoe.progressionlesskitchen">T/2515a5</li>
     <!-- vanillaexpanded.vgeneticse avec cruesoe.progressionlessbionics -->
     <li IfModActive="vanillaexpanded.vgeneticse" IfModActiveAll="cruesoe.progressionlessbionics">T/2673a6</li>
+    <!-- vanillaquestsexpanded.dronefactory sans cruesoe.progressionlessfactories + ferny.progressionfactories -->
+    <li IfModActive="vanillaquestsexpanded.dronefactory" IfModNotActive="cruesoe.progressionlessfactories,ferny.progressionfactories">T/28cb99</li>
     <!-- vanillaexpanded.vwel avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vwel" IfModActiveAll="cruesoe.progressionlessarsenal">T/2a6bca</li>
     <!-- vanillaexpanded.vwetb avec ferny.progressionarsenal -->
@@ -381,8 +383,12 @@
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="lovelydoveymating.withmysuccubuswife.uuuuu">T/35a00a</li>
     <!-- oskarpotocki.vfe.tribals avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.tribals" IfModActiveAll="ferny.progressionscenarios">T/382349</li>
+    <!-- vanillaquestsexpanded.ancients sans ferny.progressionscenarios -->
+    <li IfModActive="vanillaquestsexpanded.ancients" IfModNotActive="ferny.progressionscenarios">T/3997ac</li>
     <!-- oskarpotocki.vfe.classical avec ferny.progressionproduction -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="ferny.progressionproduction">T/3a24df</li>
+    <!-- vanillaquestsexpanded.dronefactory sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
+    <li IfModActive="vanillaquestsexpanded.dronefactory" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">T/3bf2b3</li>
     <!-- vanillaexpanded.vfefactory avec cruesoe.progressionlessfactories -->
     <li IfModActive="vanillaexpanded.vfefactory" IfModActiveAll="cruesoe.progressionlessfactories">T/3d3aae</li>
     <!-- oskarpotocki.vanillafactionsexpanded.settlersmodule sans ferny.progressionscenarios -->

@@ -1,0 +1,181 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: disassemble drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VQE_DisassembleDrone.label>démonter un drone</VQE_DisassembleDrone.label>
+
+  <!-- EN: Disassemble a dead drone to reclaim all resources spent to construct it. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_DisassembleDrone.description>Démonter un drone mort pour récupérer toutes les ressources utilisées pour le construire.</VQE_DisassembleDrone.description>
+
+  <!-- EN: Disassembling drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_DisassembleDrone.jobString>Démonte un drone.</VQE_DisassembleDrone.jobString>
+
+  <!-- EN: Assemble battle drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VQE_AssembleBattleDrone.label>assembler un drone de combat</VQE_AssembleBattleDrone.label>
+
+  <!-- EN: Make a battle drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleBattleDrone.description>Fabriquer un drone de combat.</VQE_AssembleBattleDrone.description>
+
+  <!-- EN: Assembling battle drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleBattleDrone.jobString>Assemble un drone de combat.</VQE_AssembleBattleDrone.jobString>
+
+  <!-- EN: Assemble cleaner drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VQE_AssembleCleanerDrone.label>assembler un drone nettoyeur</VQE_AssembleCleanerDrone.label>
+
+  <!-- EN: Make a cleaner drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleCleanerDrone.description>Fabriquer un drone nettoyeur.</VQE_AssembleCleanerDrone.description>
+
+  <!-- EN: Assembling cleaner drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleCleanerDrone.jobString>Assemble un drone nettoyeur.</VQE_AssembleCleanerDrone.jobString>
+
+  <!-- EN: Assemble hauler drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VQE_AssembleHaulerDrone.label>assembler un drone transporteur</VQE_AssembleHaulerDrone.label>
+
+  <!-- EN: Make a hauler drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleHaulerDrone.description>Fabriquer un drone transporteur.</VQE_AssembleHaulerDrone.description>
+
+  <!-- EN: Assembling hauler drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleHaulerDrone.jobString>Assemble un drone transporteur.</VQE_AssembleHaulerDrone.jobString>
+
+  <!-- EN: Assemble miner drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VQE_AssembleMinerDrone.label>assembler un drone mineur</VQE_AssembleMinerDrone.label>
+
+  <!-- EN: Make a miner drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleMinerDrone.description>Fabriquer un drone mineur.</VQE_AssembleMinerDrone.description>
+
+  <!-- EN: Assembling miner drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleMinerDrone.jobString>Assemble un drone mineur.</VQE_AssembleMinerDrone.jobString>
+
+  <!-- EN: Make an autobroadcaster drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleAutobroadcasterDrone.description>Fabriquer un drone diffuseur automatique.</VQE_AssembleAutobroadcasterDrone.description>
+
+  <!-- EN: Assembling autobroadcaster drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleAutobroadcasterDrone.jobString>Assemble un drone diffuseur automatique.</VQE_AssembleAutobroadcasterDrone.jobString>
+
+  <!-- EN: Assemble turret drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VQE_AssembleTurretDrone.label>assembler un drone tourelle</VQE_AssembleTurretDrone.label>
+
+  <!-- EN: Make a turret drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleTurretDrone.description>Fabriquer un drone tourelle.</VQE_AssembleTurretDrone.description>
+
+  <!-- EN: Assembling turret drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleTurretDrone.jobString>Assemble un drone tourelle.</VQE_AssembleTurretDrone.jobString>
+
+  <!-- EN: Assemble raider drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VQE_AssembleRaiderDrone.label>assembler un drone pillard</VQE_AssembleRaiderDrone.label>
+
+  <!-- EN: Make a raider drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleRaiderDrone.description>Fabriquer un drone pillard.</VQE_AssembleRaiderDrone.description>
+
+  <!-- EN: Assembling raider drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleRaiderDrone.jobString>Assemble un drone pillard.</VQE_AssembleRaiderDrone.jobString>
+
+  <!-- EN: Assemble protolancer -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VQE_AssembleProtolancer.label>assembler un drone protolancier</VQE_AssembleProtolancer.label>
+
+  <!-- EN: Make a protolancer. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleProtolancer.description>Fabriquer un drone protolancier.</VQE_AssembleProtolancer.description>
+
+  <!-- EN: Assembling protolancer. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleProtolancer.jobString>Assemble un drone protolancier.</VQE_AssembleProtolancer.jobString>
+
+  <!-- EN: Assemble farming drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VQE_AssembleFarmingDrone.label>assembler un drone agricole</VQE_AssembleFarmingDrone.label>
+
+  <!-- EN: Make a farming drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleFarmingDrone.description>Fabriquer un drone agricole.</VQE_AssembleFarmingDrone.description>
+
+  <!-- EN: Assembling farming drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleFarmingDrone.jobString>Assemble un drone agricole.</VQE_AssembleFarmingDrone.jobString>
+
+  <!-- EN: Assemble firefighter drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <VQE_AssembleFirefighterDrone.label>assembler un drone pompier</VQE_AssembleFirefighterDrone.label>
+
+  <!-- EN: Make a firefighter drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleFirefighterDrone.description>Fabriquer un drone pompier.</VQE_AssembleFirefighterDrone.description>
+
+  <!-- EN: Assembling firefighter drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleFirefighterDrone.jobString>Assemble un drone pompier.</VQE_AssembleFirefighterDrone.jobString>
+
+  <!-- EN: Assemble hornet drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VQE_AssembleHornetDrone.label>assembler un drone frelon</VQE_AssembleHornetDrone.label>
+
+  <!-- EN: Make a hornet drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleHornetDrone.description>Fabriquer un drone frelon.</VQE_AssembleHornetDrone.description>
+
+  <!-- EN: Assembling hornet drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleHornetDrone.jobString>Assemble un drone frelon.</VQE_AssembleHornetDrone.jobString>
+
+  <!-- EN: Assemble stingray drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <VQE_AssembleStingrayDrone.label>assembler un drone raie</VQE_AssembleStingrayDrone.label>
+
+  <!-- EN: Make a stingray drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssembleStingrayDrone.description>Fabriquer un drone raie.</VQE_AssembleStingrayDrone.description>
+
+  <!-- EN: Assembling stingray drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssembleStingrayDrone.jobString>Assemble un drone raie.</VQE_AssembleStingrayDrone.jobString>
+
+  <!-- EN: Assemble pack drone -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <VQE_AssemblePackDrone.label>assembler un drone de bât</VQE_AssemblePackDrone.label>
+
+  <!-- EN: Make a pack drone. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VQE_AssemblePackDrone.description>Fabriquer un drone de bât.</VQE_AssemblePackDrone.description>
+
+  <!-- EN: Assembling pack drone. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VQE_AssemblePackDrone.jobString>Assemble un drone de bât.</VQE_AssemblePackDrone.jobString>
+
+</LanguageData>
