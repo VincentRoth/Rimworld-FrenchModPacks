@@ -77,6 +77,8 @@
     <li IfModActive="sarg.alphamechs,sarg.alphamemes">T/4b9d3e</li>
     <!-- smxrez.sastarfireboss sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
     <li IfModActive="smxrez.sastarfireboss" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">T/4c7204</li>
+    <!-- sarg.alphagenes avec vanillaracesexpanded.phytokin -->
+    <li IfModActive="sarg.alphagenes" IfModActiveAll="vanillaracesexpanded.phytokin">T/4d9ff9</li>
     <!-- commun matsay.forsakenfaction + sarg.alphabiomes -->
     <li IfModActive="matsay.forsakenfaction,sarg.alphabiomes">T/525831</li>
     <!-- sarg.alphacrafts avec ferny.progressionkitchen -->
@@ -85,6 +87,8 @@
     <li IfModActive="sarg.alphagenes" IfModNotActive="ferny.progressionscenarios">T/66173f</li>
     <!-- smxrez.sastarfireboss avec cruesoe.progressionlessrobotics -->
     <li IfModActive="smxrez.sastarfireboss" IfModActiveAll="cruesoe.progressionlessrobotics">T/6c0918</li>
+    <!-- sarg.alphagenes sans vanillaracesexpanded.phytokin -->
+    <li IfModActive="sarg.alphagenes" IfModNotActive="vanillaracesexpanded.phytokin">T/6d1c55</li>
     <!-- sarg.alphamechs avec cruesoe.progressionlessrobotics -->
     <li IfModActive="sarg.alphamechs" IfModActiveAll="cruesoe.progressionlessrobotics">T/7afab0</li>
     <!-- matsay.forsakenfaction avec cruesoe.progressionlessdrugs -->
@@ -117,10 +121,14 @@
     <li IfModActive="sarg.alphacrafts" IfModNotActive="cruesoe.progressionlessproduction,ferny.progressionproduction">T/e1edd6</li>
     <!-- sarg.alphaanimals avec cruesoe.progressionlesspower -->
     <li IfModActive="sarg.alphaanimals" IfModActiveAll="cruesoe.progressionlesspower">T/e61080</li>
+    <!-- sarg.alphaanimals avec zorin.insectorpatch -->
+    <li IfModActive="sarg.alphaanimals" IfModActiveAll="zorin.insectorpatch">T/e6a3c7</li>
     <!-- sarg.alphacrafts avec ferny.progressionproduction -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionproduction">T/eaa20d</li>
     <!-- sarg.alphamemes sans xmb.ancienturbanruins.mo -->
     <li IfModActive="sarg.alphamemes" IfModNotActive="xmb.ancienturbanruins.mo">T/ee8f74</li>
+    <!-- sarg.alphaanimals sans zorin.insectorpatch -->
+    <li IfModActive="sarg.alphaanimals" IfModNotActive="zorin.insectorpatch">T/f1e395</li>
     <!-- sarg.alphamechs sans sarg.alphamemes -->
     <li IfModActive="sarg.alphamechs" IfModNotActive="sarg.alphamemes">T/f43aa5</li>
     <!-- matsay.forsakenfaction sans cruesoe.progressionlessdrugs + ferny.progressiondrugs -->

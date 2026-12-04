@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[shipAdjective] [shipNoun]</li>
+    <li>shipAdjective->wolfmen</li>
+    <li>shipAdjective->wolf</li>
+    <li>shipAdjective->lycan</li>
+    <li>shipAdjective->werewolf</li>
+    <li>shipAdjective->nocturnal</li>
+    <li>shipAdjective->howling</li>
+    <li>shipAdjective->furry</li>
+    <li>shipAdjective->canine</li>
+    <li>shipNoun->ship</li>
+    <li>shipNoun->shuttle</li>
+    <li>shipNoun->craft</li>
+    <li>shipNoun->hulk</li>
+    <li>shipNoun->crash</li>
+    <li>shipNoun->wreck</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipAdjective] [shipNoun] -->
+  <VRE_WolfmenTransport.questNameRules.rulesStrings>
+    <li>questName-&gt;[shipNoun] [shipAdjective]</li>
+    <li>shipAdjective-&gt;des hommes-loups</li>
+    <li>shipAdjective-&gt;du loup</li>
+    <li>shipAdjective-&gt;lycan</li>
+    <li>shipAdjective-&gt;garou</li>
+    <li>shipAdjective-&gt;nocturne</li>
+    <li>shipAdjective-&gt;hurlant</li>
+    <li>shipAdjective-&gt;poilu</li>
+    <li>shipAdjective-&gt;canin</li>
+    <li>shipNoun-&gt;vaisseau</li>
+    <li>shipNoun-&gt;appareil</li>
+    <li>shipNoun-&gt;engin</li>
+    <li>shipNoun-&gt;transport</li>
+    <li>shipNoun-&gt;crash</li>
+    <li>shipNoun-&gt;naufrage</li>
+  </VRE_WolfmenTransport.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->You have intercepted a distress signal! A shuttle carrying a group of wolfmen refugees is having trouble with staying airborne. Their leader, alongside [WolfmenCount] other refugees is begging you to allow them to crash near [map_definite]. \n\nOnce the ship has crashed, the refugees will regroup and prepare to leave. Their leader offers to transform one of your colonists into a wolfman. To accept, select a colonist and right-click the leader. The wolfmen will leave half a day after landing if nobody accepts. You can also fight or arrest them; if you capture one, you can force them to turn a colonist into a wolfman.\n\n[wolfmenInfo]</li>
+    <li>wolfmenInfo->(*Gray)About wolfmen: Wolfmen have propagated unimpeded throughout colonized space to stake territorial claims and establish packs or larger clans. Their wolfman form has diminished nocturnal abilities, trading many advantages in exchange for being able to share their xenogerm with others. Their lycan form, on the other hand, has nocturnal advantages, improved close combat effectiveness, supernatural speed and regeneration, and an invigorating howl that impedes speech which improves further as more pack members join in.(/Gray)</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [WolfmenCount] [map_definite] [wolfmenInfo] -->
+  <VRE_WolfmenTransport.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vous avez intercepté un signal de détresse ! Une navette transportant un groupe de réfugiés hommes-loups a du mal à rester en vol. Leur chef, avec [WolfmenCount] autres réfugiés, vous supplie de les laisser s'écraser près de [map_definite]. \n\nUne fois le vaisseau écrasé, les réfugiés se regrouperont et se prépareront à repartir. Leur chef propose de transformer l'un de vos colons en homme-loup. Pour accepter, sélectionnez un colon et faites un clic droit sur le chef. Les hommes-loups partiront une demi-journée après l'atterrissage si personne n'accepte. Vous pouvez aussi les combattre ou les arrêter ; si vous en capturez un, vous pourrez le forcer à transformer un colon en homme-loup.\n\n[wolfmenInfo]</li>
+    <li>wolfmenInfo-&gt;(*Gray)À propos des hommes-loups : les hommes-loups se sont répandus sans entrave dans tout l'espace colonisé pour revendiquer des territoires et fonder des meutes ou des clans plus vastes. Leur forme d'homme-loup a des capacités nocturnes réduites : elle renonce à bien des avantages en échange de la faculté de partager son xénogerme. Leur forme lycan, en revanche, a des avantages nocturnes, une meilleure efficacité au corps à corps, une vitesse et une régénération surnaturelles, et un hurlement revigorant qui empêche la parole et gagne en force à mesure que d'autres membres de la meute s'y joignent.(/Gray)</li>
+  </VRE_WolfmenTransport.questDescriptionRules.rulesStrings>
+
+  <!-- EN: 
+    <li>wolfmanShuttleCrashedLetterLabel->Crashed shuttle</li>
+    <li>wolfmanShuttleCrashedLetterText->A shuttle containing a wolfman leader and [WolfmenCount] wolfmen refugees has crashed nearby. They will exit the crashed craft and prepare to venture on. The leader is willing to implant their germline into one of your colonists. Select a colonist, then right-click the leader and choose "Accept wolfman transformation". The refugees will leave in half a day if nobody accepts.</li>
+    <li>reinforcementsArrivedLetterLabel->Wolfmen reinforcements</li>
+    <li>reinforcementsArrivedLetterText->Wolfmen are arriving in drop pods to reinforce the crashed refugees.</li>
+    <li>letterLabelBeggarsBetrayed->Betrayed refugees</li>
+    <li>letterTextBeggarsBetrayed->The wolfmen refugees are betrayed by your actions and will try to defend themselves.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [WolfmenCount] -->
+  <VRE_WolfmenTransport.questContentRules.rulesStrings>
+    <li>wolfmanShuttleCrashedLetterLabel-&gt;Navette écrasée</li>
+    <li>wolfmanShuttleCrashedLetterText-&gt;Une navette transportant un chef homme-loup et [WolfmenCount] réfugiés hommes-loups s'est écrasée à proximité. Ils vont sortir de l'épave et se préparer à repartir. Le chef est prêt à implanter sa lignée germinale chez l'un de vos colons. Sélectionnez un colon, faites un clic droit sur le chef et choisissez « Accepter la transformation en homme-loup ». Les réfugiés partiront dans une demi-journée si personne n'accepte.</li>
+    <li>reinforcementsArrivedLetterLabel-&gt;Renforts hommes-loups</li>
+    <li>reinforcementsArrivedLetterText-&gt;Des hommes-loups arrivent en module de largage pour renforcer les réfugiés de l'épave.</li>
+    <li>letterLabelBeggarsBetrayed-&gt;Réfugiés trahis</li>
+    <li>letterTextBeggarsBetrayed-&gt;Les réfugiés hommes-loups se sentent trahis par vos actes et vont tenter de se défendre.</li>
+  </VRE_WolfmenTransport.questContentRules.rulesStrings>
+
+</LanguageData>

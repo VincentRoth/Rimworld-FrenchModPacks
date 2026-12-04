@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: refueling draincaskets -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <VRE_RefuelDraincaskets.label>ravitailler les cercueils de drainage</VRE_RefuelDraincaskets.label>
+
   <!-- EN: refuel -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (officiel) : à relire -->
