@@ -87,6 +87,8 @@
     <li IfModActive="cn.youaresobeautiful">T/671512</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">T/02fa49</li>
+    <!-- dubwise.dubsbadhygiene sans cixwow.helixienboiler -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cixwow.helixienboiler">T/0b846d</li>
     <!-- farxmai2.dbh.expanded avec cruesoe.progressionlesswater -->
     <li IfModActive="farxmai2.dbh.expanded" IfModActiveAll="cruesoe.progressionlesswater">T/16fc56</li>
     <!-- dubwise.dubsbadhygiene avec wyr3d.worthlessjunkadjusted -->
@@ -101,6 +103,8 @@
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim">T/54cbff</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionbionics">T/6a8438</li>
+    <!-- dubwise.dubsbadhygiene avec cixwow.helixienboiler -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cixwow.helixienboiler">T/6b1642</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesshospitality -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesshospitality">T/6d293d</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressiontemperature -->

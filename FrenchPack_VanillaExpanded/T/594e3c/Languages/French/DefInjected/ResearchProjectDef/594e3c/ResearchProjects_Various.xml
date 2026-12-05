@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: basic factories -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <VFE_BasicFactories.label>usines de base</VFE_BasicFactories.label>
+  <!-- EN: Construct basic factories, conveyor belts with splitters, mergers, filters and underground conveyors, as well as factory hoppers to automate certain tasks around the colony. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFE_BasicFactories.description>Vous permet de construire des usines de base, des convoyeurs avec répartiteurs, fusionneurs, filtres et convoyeurs souterrains, ainsi que des trémies d'usine pour automatiser certaines tâches de la colonie.</VFE_BasicFactories.description>
+  <!-- EN: complex factories -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <VFE_ComplexFactories.label>usines complexes</VFE_ComplexFactories.label>
+  <!-- EN: Construct complex, specific factories capable of manufacturing components, creating plasteel alloy and much more. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFE_ComplexFactories.description>Vous permet de construire des usines complexes et spécialisées, capables de fabriquer des composants, de produire l'alliage de plastacier et bien plus encore.</VFE_ComplexFactories.description></LanguageData>

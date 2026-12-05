@@ -153,3 +153,5 @@ La limite indiquée par l'extracteur est un repère :
 - **stricte** pour les boutons et pour les stats affichées sur une ligne.
 
 Un dépassement de quelques caractères est accepté si raccourcir rendrait le texte artificiel.
+
+**Recherche qui porte le nom d'un bâtiment** (Progression, VFE…) : elle reprend le nom complet du bâtiment, tel qu'il est traduit dans son mod (« grand établi de forgeron électrique », « radiateur à gaz »), même au-delà de la limite du bouton de l'arbre de recherche. Pas de forme courte propre à la recherche (« grande forge »). Décision de l'utilisateur du 05/12/2026.

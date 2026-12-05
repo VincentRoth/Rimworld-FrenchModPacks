@@ -6,4 +6,8 @@
   <!-- Auto (officiel) : à relire -->
   <VFES_RearmTrap.reportString>réarme TargetA</VFES_RearmTrap.reportString>
 
+  <!-- EN: manning TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFES_ManSecondary.reportString>manipule TargetA.</VFES_ManSecondary.reportString>
+
 </LanguageData>
