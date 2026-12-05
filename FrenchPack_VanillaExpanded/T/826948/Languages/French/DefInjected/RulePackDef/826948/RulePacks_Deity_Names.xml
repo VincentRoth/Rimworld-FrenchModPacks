@@ -2,6 +2,325 @@
 <LanguageData>
 
   <!-- EN: 
+    <li>r_deityName->[start][middle][end]</li>
+    <li>start->cn</li>
+    <li>start->kt</li>
+    <li>start->c't</li>
+    <li>start->kh</li>
+    <li>start->yir</li>
+    <li>start->yor</li>
+    <li>start->yok</li>
+    <li>start->igh</li>
+    <li>start->vhal</li>
+    <li>start->gher</li>
+    <li>start->mh'ur</li>
+    <li>start->vh'or</li>
+    <li>start->og</li>
+    <li>start->ak</li>
+    <li>start->kol</li>
+    <li>start->okt</li>
+    <li>start->yom-</li>
+    <li>start->sub-</li>
+    <li>start->ed</li>
+    <li>start->ith</li>
+    <li>middle->all'ra</li>
+    <li>middle->hele</li>
+    <li>middle->ujhu</li>
+    <li>middle->aand'xu</li>
+    <li>middle->'og'vhe</li>
+    <li>middle->aathe</li>
+    <li>middle->omliggda</li>
+    <li>middle->ethla</li>
+    <li>middle->ouvha</li>
+    <li>middle->omlao</li>
+    <li>end(p=4)-></li>
+    <li>end->tl</li>
+    <li>end->ss</li>
+    <li>end->xr</li>
+    <li>end->rc</li>
+    <li>end->sh</li>
+    <li>end->l</li>
+    <li>end->va</li>
+    <li>end->rrath</li>
+    <li>end->th</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [start] [middle] [end] -->
+  <VME_NamerDeityEldritch.rulePack.rulesStrings>
+    <li>r_deityName-&gt;[start][middle][end]</li>
+    <li>start-&gt;cn</li>
+    <li>start-&gt;kt</li>
+    <li>start-&gt;c't</li>
+    <li>start-&gt;kh</li>
+    <li>start-&gt;yir</li>
+    <li>start-&gt;yor</li>
+    <li>start-&gt;yok</li>
+    <li>start-&gt;igh</li>
+    <li>start-&gt;vhal</li>
+    <li>start-&gt;gher</li>
+    <li>start-&gt;mh'ur</li>
+    <li>start-&gt;vh'or</li>
+    <li>start-&gt;og</li>
+    <li>start-&gt;ak</li>
+    <li>start-&gt;kol</li>
+    <li>start-&gt;okt</li>
+    <li>start-&gt;yom-</li>
+    <li>start-&gt;sub-</li>
+    <li>start-&gt;ed</li>
+    <li>start-&gt;ith</li>
+    <li>middle-&gt;all'ra</li>
+    <li>middle-&gt;hele</li>
+    <li>middle-&gt;ujhu</li>
+    <li>middle-&gt;aand'xu</li>
+    <li>middle-&gt;'og'vhe</li>
+    <li>middle-&gt;aathe</li>
+    <li>middle-&gt;omliggda</li>
+    <li>middle-&gt;ethla</li>
+    <li>middle-&gt;ouvha</li>
+    <li>middle-&gt;omlao</li>
+    <li>end(p=4)-&gt;</li>
+    <li>end-&gt;tl</li>
+    <li>end-&gt;ss</li>
+    <li>end-&gt;xr</li>
+    <li>end-&gt;rc</li>
+    <li>end-&gt;sh</li>
+    <li>end-&gt;l</li>
+    <li>end-&gt;va</li>
+    <li>end-&gt;rrath</li>
+    <li>end-&gt;th</li>
+  </VME_NamerDeityEldritch.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityType->Progenitor of [concept]</li>
+    <li>r_deityType->Corruptor of [concept]</li>
+    <li>r_deityType->Bane of [concept]</li>
+    <li>r_deityType->Enemy of [concept]</li>
+    <li>r_deityType->Devourer of [concept]</li>
+    <li>r_deityType->Scourge of [concept]</li>
+    <li>r_deityType->The incomprehensible [concept]</li>
+    <li>r_deityType->The noise at the center of [concept]</li>
+    <li>r_deityType->The [concept2] out of [concept3]</li>
+    <li>concept->everything</li>
+    <li>concept->all</li>
+    <li>concept->the universe</li>
+    <li>concept->stars</li>
+    <li>concept->souls</li>
+    <li>concept->humanity</li>
+    <li>concept->space</li>
+    <li>concept->our dreams</li>
+    <li>concept->our deepest fears</li>
+    <li>concept2->colour</li>
+    <li>concept2->thousand goats</li>
+    <li>concept2->hunger</li>
+    <li>concept2->scintillation</li>
+    <li>concept2->inkbloat</li>
+    <li>concept2->madness</li>
+    <li>concept2->insanity</li>
+    <li>concept3->space</li>
+    <li>concept3->the depths</li>
+    <li>concept3->the chthonian abyss</li>
+    <li>concept3->hades</li>
+    <li>concept3->our nightmares</li>
+    <li>concept3->our dreams</li>
+    <li>concept3->our deepest fears</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [concept] [concept2] [concept3] -->
+  <VME_DietyTypeMakerEldritch.rulePack.rulesStrings>
+    <li>r_deityType-&gt;Géniteur de [concept]</li>
+    <li>r_deityType-&gt;Corrupteur de [concept]</li>
+    <li>r_deityType-&gt;Fléau de [concept]</li>
+    <li>r_deityType-&gt;Ennemi de [concept]</li>
+    <li>r_deityType-&gt;Dévoreur de [concept]</li>
+    <li>r_deityType-&gt;Calamité de [concept]</li>
+    <li>r_deityType-&gt;L'incompréhensible au cœur de [concept]</li>
+    <li>r_deityType-&gt;Le bruit au centre de [concept]</li>
+    <li>r_deityType-&gt;[concept2] venu de [concept3]</li>
+    <li>concept-&gt;tout</li>
+    <li>concept-&gt;toute chose</li>
+    <li>concept-&gt;l'Univers</li>
+    <li>concept-&gt;les étoiles</li>
+    <li>concept-&gt;les âmes</li>
+    <li>concept-&gt;l'humanité</li>
+    <li>concept-&gt;l'espace</li>
+    <li>concept-&gt;nos rêves</li>
+    <li>concept-&gt;nos peurs les plus profondes</li>
+    <li>concept2-&gt;La couleur</li>
+    <li>concept2-&gt;Les mille chèvres</li>
+    <li>concept2-&gt;La faim</li>
+    <li>concept2-&gt;La scintillation</li>
+    <li>concept2-&gt;L'enflure d'encre</li>
+    <li>concept2-&gt;La folie</li>
+    <li>concept2-&gt;La démence</li>
+    <li>concept3-&gt;l'espace</li>
+    <li>concept3-&gt;les profondeurs</li>
+    <li>concept3-&gt;l'abîme chthonien</li>
+    <li>concept3-&gt;l'Hadès</li>
+    <li>concept3-&gt;nos cauchemars</li>
+    <li>concept3-&gt;nos rêves</li>
+    <li>concept3-&gt;nos peurs les plus profondes</li>
+  </VME_DietyTypeMakerEldritch.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityName->Our Supreme Leader</li>
+    <li>r_deityName->Supreme Leader</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <VME_NamerCultofPersonality.rulePack.rulesStrings>
+    <li>r_deityName-&gt;Notre guide suprême</li>
+    <li>r_deityName-&gt;Guide suprême</li>
+  </VME_NamerCultofPersonality.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityType->[name1] of [name2]</li>
+    <li>name1->Admiral</li>
+    <li>name1->Pontifex</li>
+    <li>name1->Palatine</li>
+    <li>name1->Emperor</li>
+    <li>name1->Delegate</li>
+    <li>name1->Overlord</li>
+    <li>name1->Chairman</li>
+    <li>name1->Guardian</li>
+    <li>name1->Exarch</li>
+    <li>name2->Truth</li>
+    <li>name2->Justice</li>
+    <li>name2->the People</li>
+    <li>name2->the Rivers</li>
+    <li>name2->Dreams</li>
+    <li>name2->Eternity</li>
+    <li>name2->Worship</li>
+    <li>name2->Mercy</li>
+    <li>name2->Unity</li>
+    <li>name2->the New Kingdom</li>
+    <li>name2->the Realm</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [name1] [name2] -->
+  <VME_DietyTypeMakerCultofPersonality.rulePack.rulesStrings>
+    <li>r_deityType-&gt;[name1] [name2]</li>
+    <li>name1-&gt;Amiral</li>
+    <li>name1-&gt;Pontife</li>
+    <li>name1-&gt;Palatin</li>
+    <li>name1-&gt;Empereur</li>
+    <li>name1-&gt;Délégué</li>
+    <li>name1-&gt;Suzerain</li>
+    <li>name1-&gt;Président</li>
+    <li>name1-&gt;Gardien</li>
+    <li>name1-&gt;Exarque</li>
+    <li>name2-&gt;de la Vérité</li>
+    <li>name2-&gt;de la Justice</li>
+    <li>name2-&gt;du Peuple</li>
+    <li>name2-&gt;des Rivières</li>
+    <li>name2-&gt;des Rêves</li>
+    <li>name2-&gt;de l'Éternité</li>
+    <li>name2-&gt;du Culte</li>
+    <li>name2-&gt;de la Miséricorde</li>
+    <li>name2-&gt;de l'Unité</li>
+    <li>name2-&gt;du Nouveau Royaume</li>
+    <li>name2-&gt;du Royaume</li>
+  </VME_DietyTypeMakerCultofPersonality.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityName->The Universe</li>
+    <li>r_deityName->The Cosmos</li>
+    <li>r_deityName->Existence</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <VME_NamerPantheism.rulePack.rulesStrings>
+    <li>r_deityName-&gt;L'Univers</li>
+    <li>r_deityName-&gt;Le Cosmos</li>
+    <li>r_deityName-&gt;L'Existence</li>
+  </VME_NamerPantheism.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityType->[name1] [name2]</li>
+    <li>name1->All-Encompassing</li>
+    <li>name1->Omnipresent</li>
+    <li>name1->Ubiquitous</li>
+    <li>name1->Universal</li>
+    <li>name1->All-Present</li>
+    <li>name1->All-Pervasive</li>
+    <li>name1->Boundless</li>
+    <li>name2->Creation</li>
+    <li>name2->Space</li>
+    <li>name2->Vaccuum</li>
+    <li>name2->Totality</li>
+    <li>name2->Infinity</li>
+    <li>name2->Spheres</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [name1] [name2] -->
+  <VME_DietyTypeMakerPantheism.rulePack.rulesStrings>
+    <li>r_deityType-&gt;[name2] [name1]</li>
+    <li>name1-&gt;universelle</li>
+    <li>name1-&gt;omniprésente</li>
+    <li>name1-&gt;ubiquitaire</li>
+    <li>name1-&gt;cosmique</li>
+    <li>name1-&gt;partout présente</li>
+    <li>name1-&gt;envahissante</li>
+    <li>name1-&gt;sans limites</li>
+    <li>name2-&gt;Création</li>
+    <li>name2-&gt;Étendue</li>
+    <li>name2-&gt;Vacuité</li>
+    <li>name2-&gt;Totalité</li>
+    <li>name2-&gt;Infinité</li>
+    <li>name2-&gt;Sphère</li>
+  </VME_DietyTypeMakerPantheism.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityName->The Company</li>
+    <li>r_deityName->The Business</li>
+    <li>r_deityName->The Corporation</li>
+    <li>r_deityName->The Organization</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <VME_NamerCorporate.rulePack.rulesStrings>
+    <li>r_deityName-&gt;L'Entreprise</li>
+    <li>r_deityName-&gt;L'Affaire</li>
+    <li>r_deityName-&gt;La Corporation</li>
+    <li>r_deityName-&gt;L'Organisation</li>
+  </VME_NamerCorporate.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_deityType(p=4)->[businessname] [businesstype]</li>
+    <li>r_deityType->[NamePerson] [businesstype]</li>
+    <li>r_deityType->[maybe_adjective] [Animal] [businesstype]</li>
+    <li>r_deityType->[Letter][Letter] [businesstype]</li>
+    <li>r_deityType(p=0.5)->[PersonAlly] [businesstype]</li>
+    <li>r_deityType(p=0.5)->[AdjectiveFriendly] [businesstype]</li>
+    <li>r_deityType(p=0.5)->[AdjectiveBadass] [businesstype]</li>
+    <li>r_deityType(p=0.3)->[PersonFamily] [businesstype]</li>
+    <li>r_deityType(p=0.3)->[maybe_adjective] [NaturalObject] [businesstype]</li>
+    <li>r_deityType(p=0.2)->[maybe_adjective] [TreeType] [businesstype]</li>
+    <li>r_deityType(p=0.2)->[maybe_adjective] [Vegetable] [businesstype]</li>
+    <li>r_deityType(p=0.2)->[Direction] [businesstype]</li>
+    <li>maybe_adjective-></li>
+    <li>maybe_adjective->[Color]</li>
+    <li>maybe_adjective->[AdjectiveFriendly]</li>
+    <li>maybe_adjective->[AdjectiveBadass]</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [businessname] [businesstype] [NamePerson] [maybe_adjective] [Animal] [Letter] [PersonAlly] [AdjectiveFriendly] [AdjectiveBadass] [PersonFamily] [NaturalObject] [TreeType] [Vegetable] [Direction] [Color] -->
+  <VME_DietyTypeMakerCorporate.rulePack.rulesStrings>
+    <li>r_deityType(p=4)-&gt;[businessname] [businesstype]</li>
+    <li>r_deityType-&gt;[NamePerson] [businesstype]</li>
+    <li>r_deityType-&gt;[maybe_adjective] [Animal] [businesstype]</li>
+    <li>r_deityType-&gt;[Letter][Letter] [businesstype]</li>
+    <li>r_deityType(p=0.5)-&gt;[PersonAlly] [businesstype]</li>
+    <li>r_deityType(p=0.5)-&gt;[AdjectiveFriendly] [businesstype]</li>
+    <li>r_deityType(p=0.5)-&gt;[AdjectiveBadass] [businesstype]</li>
+    <li>r_deityType(p=0.3)-&gt;[PersonFamily] [businesstype]</li>
+    <li>r_deityType(p=0.3)-&gt;[maybe_adjective] [NaturalObject] [businesstype]</li>
+    <li>r_deityType(p=0.2)-&gt;[maybe_adjective] [TreeType] [businesstype]</li>
+    <li>r_deityType(p=0.2)-&gt;[maybe_adjective] [Vegetable] [businesstype]</li>
+    <li>r_deityType(p=0.2)-&gt;[Direction] [businesstype]</li>
+    <li>maybe_adjective-&gt;</li>
+    <li>maybe_adjective-&gt;[Color]</li>
+    <li>maybe_adjective-&gt;[AdjectiveFriendly]</li>
+    <li>maybe_adjective-&gt;[AdjectiveBadass]</li>
+  </VME_DietyTypeMakerCorporate.rulePack.rulesStrings>
+
+  <!-- EN: 
     <li>businessname->Names/Business</li>
     <li>businesstype->Words/Nouns/BusinessTypes</li>
    -->

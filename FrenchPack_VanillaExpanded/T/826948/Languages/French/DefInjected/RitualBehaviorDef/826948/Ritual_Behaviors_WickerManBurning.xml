@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Spectators must be willing to watch the wicker man burning. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <VME_WickerManBurningBehaviour.spectatorFilter.description>Les spectateurs doivent accepter d'assister à la crémation de l'homme d'osier.</VME_WickerManBurningBehaviour.spectatorFilter.description>
+
+  <!-- EN: inquisitor -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VME_WickerManBurningBehaviour.roles.0.label>inquisiteur</VME_WickerManBurningBehaviour.roles.0.label>
+
   <!-- EN: prisoner -->
   <!-- Contexte: Libellé (interface) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->

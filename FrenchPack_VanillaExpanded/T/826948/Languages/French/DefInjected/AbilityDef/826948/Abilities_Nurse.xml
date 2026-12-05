@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: medical emergency -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 17) max=22 -->
+  <VME_MedicalEmergency.label>urgence médicale</VME_MedicalEmergency.label>
+
+  <!-- EN: Stops the Nurse’s Rest, Recreation and Hunger from dropping for 12 hours. During this time, Nurse can only do Doctoring jobs properly. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <VME_MedicalEmergency.description>Empêche le repos, la détente et la faim de l'infirmier de baisser pendant 12 heures. Pendant ce temps, l'infirmier ne peut correctement effectuer que des tâches de médecine.</VME_MedicalEmergency.description>
+
+</LanguageData>

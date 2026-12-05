@@ -5,13 +5,25 @@
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <VME_TaintedApparel_DontCare.label>indifférente</VME_TaintedApparel_DontCare.label>
 
+  <!-- EN: There is nothing wrong about wearing tainted clothing. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_TaintedApparel_DontCare.description>Il n'y a rien de mal à porter des vêtements d'un mort.</VME_TaintedApparel_DontCare.description>
+
   <!-- EN: disapproved -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <!-- Auto (mémoire de traduction, autre mod : onofre150.me.vaccines) : à relire -->
   <VME_TaintedApparel_Disapproved.label>désapprouvé</VME_TaintedApparel_Disapproved.label>
 
+  <!-- EN: Wearing tainted clothing is disgusting. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_TaintedApparel_Disapproved.description>Porter des vêtements d'un mort est répugnant.</VME_TaintedApparel_Disapproved.description>
+
   <!-- EN: abhorrent -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <VME_TaintedApparel_Abhorrent.label>abject</VME_TaintedApparel_Abhorrent.label>
+
+  <!-- EN: Wearing tainted clothing is a horrible practice. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_TaintedApparel_Abhorrent.description>Porter des vêtements d'un mort est une pratique horrible.</VME_TaintedApparel_Abhorrent.description>
 
 </LanguageData>

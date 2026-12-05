@@ -7,6 +7,10 @@
   <!-- Auto (officiel) : à relire -->
   <VME_AncientSystemRack.label>ancien rack d'appareils</VME_AncientSystemRack.label>
 
+  <!-- EN: An ancient rack unit packed with unidentifiable devices. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VME_AncientSystemRack.description>Une ancienne baie informatique remplie d'appareils non identifiables. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</VME_AncientSystemRack.description>
+
   <!-- EN: ancient equipment blocks -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
@@ -45,6 +49,10 @@
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <!-- Auto (officiel) : à relire -->
   <VME_AncientLamp.label>ancienne lampe</VME_AncientLamp.label>
+
+  <!-- EN: An ancient self-powered lamp. Its internal power supply is badly depleted, but it still emits a weak glow. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VME_AncientLamp.description>Une ancienne lampe autonome. Sa réserve d'énergie interne est presque épuisée, mais elle émet encore une faible lueur.</VME_AncientLamp.description>
 
   <!-- EN: ancient bed -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

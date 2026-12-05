@@ -375,6 +375,8 @@
     <li IfModActive="vanillaexpanded.vfecore" IfModNotActive="cruesoe.progressionlessstorage,ferny.progressionstorage">T/2fc967</li>
     <!-- oskarpotocki.vfe.classical avec cruesoe.progressionlessproduction -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="cruesoe.progressionlessproduction">T/30e983</li>
+    <!-- vanillaexpanded.vmemese sans onetimeyapper57.entitledspecialists -->
+    <li IfModActive="vanillaexpanded.vmemese" IfModNotActive="onetimeyapper57.entitledspecialists">T/328b36</li>
     <!-- commun oskarpotocki.vfe.pirates + vanillaexpanded.vwel -->
     <li IfModActive="oskarpotocki.vfe.pirates,vanillaexpanded.vwel">T/32a5a9</li>
     <!-- vanillaexpanded.vnutriente sans ferny.betterarchitect + vanillaexpanded.vchemfuele -->

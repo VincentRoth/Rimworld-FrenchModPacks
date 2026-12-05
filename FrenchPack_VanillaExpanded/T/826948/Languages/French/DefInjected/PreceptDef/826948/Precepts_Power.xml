@@ -6,13 +6,37 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
   <VME_Power_Exalted.label>exaltante</VME_Power_Exalted.label>
 
+  <!-- EN: Power should always be sought after. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_Power_Exalted.description>Il faut toujours rechercher le pouvoir.</VME_Power_Exalted.description>
+
+  <!-- EN: Leader -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_Power_Exalted.comps.0.thoughtStageDescriptions.0>Chef</VME_Power_Exalted.comps.0.thoughtStageDescriptions.0>
+
   <!-- EN: desired -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <VME_Power_Desired.label>désirée</VME_Power_Desired.label>
+
+  <!-- EN: Seeking power is an understandable desire. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_Power_Desired.description>Rechercher le pouvoir est un désir compréhensible.</VME_Power_Desired.description>
+
+  <!-- EN: Leader and moralist -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_Power_Desired.comps.0.thoughtStageDescriptions.0>Chef et moraliste</VME_Power_Desired.comps.0.thoughtStageDescriptions.0>
 
   <!-- EN: preferred -->
   <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
   <!-- Auto (officiel) : à relire -->
   <VME_Power_Preferred.label>préféré</VME_Power_Preferred.label>
+
+  <!-- EN: It's preferable to be in a position of power. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_Power_Preferred.description>Il est préférable d'occuper une position de pouvoir.</VME_Power_Preferred.description>
+
+  <!-- EN: Any ideo role -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_Power_Preferred.comps.0.thoughtStageDescriptions.0>N'importe quel rôle idéologique</VME_Power_Preferred.comps.0.thoughtStageDescriptions.0>
 
 </LanguageData>
