@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.label>toxiguane</VAEWaste_Toxiguana.label>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.labelPlural>toxiguanes</VAEWaste_Toxiguana.labelPlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.labelMale>toxiguane</VAEWaste_Toxiguana.labelMale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.labelMalePlural>toxiguanes</VAEWaste_Toxiguana.labelMalePlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.labelFemale>toxiguane</VAEWaste_Toxiguana.labelFemale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.labelFemalePlural>toxiguanes</VAEWaste_Toxiguana.labelFemalePlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.0.label>toxiguane</VAEWaste_Toxiguana.lifeStages.0.label>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.1.label>toxiguane</VAEWaste_Toxiguana.lifeStages.1.label>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.2.label>toxiguane</VAEWaste_Toxiguana.lifeStages.2.label>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.0.labelPlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.0.labelPlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.1.labelPlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.1.labelPlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.2.labelPlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.2.labelPlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.0.labelMale>toxiguane</VAEWaste_Toxiguana.lifeStages.0.labelMale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.1.labelMale>toxiguane</VAEWaste_Toxiguana.lifeStages.1.labelMale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.2.labelMale>toxiguane</VAEWaste_Toxiguana.lifeStages.2.labelMale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.0.labelMalePlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.0.labelMalePlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.1.labelMalePlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.1.labelMalePlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.2.labelMalePlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.2.labelMalePlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.0.labelFemale>toxiguane</VAEWaste_Toxiguana.lifeStages.0.labelFemale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.1.labelFemale>toxiguane</VAEWaste_Toxiguana.lifeStages.1.labelFemale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.2.labelFemale>toxiguane</VAEWaste_Toxiguana.lifeStages.2.labelFemale>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.0.labelFemalePlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.1.labelFemalePlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: toxiguana -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Toxiguana.lifeStages.2.labelFemalePlural>toxiguanes</VAEWaste_Toxiguana.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

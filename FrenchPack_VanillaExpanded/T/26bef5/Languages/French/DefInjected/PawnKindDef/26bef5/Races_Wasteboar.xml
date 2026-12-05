@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.label>sanglier pestilent</VAEWaste_Wasteboar.label>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.labelPlural>sangliers pestilents</VAEWaste_Wasteboar.labelPlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.labelMale>sanglier pestilent</VAEWaste_Wasteboar.labelMale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.labelMalePlural>sangliers pestilents</VAEWaste_Wasteboar.labelMalePlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.labelFemale>laie pestilente</VAEWaste_Wasteboar.labelFemale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.labelFemalePlural>laies pestilentes</VAEWaste_Wasteboar.labelFemalePlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.0.label>sanglier pestilent</VAEWaste_Wasteboar.lifeStages.0.label>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.1.label>sanglier pestilent</VAEWaste_Wasteboar.lifeStages.1.label>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.2.label>sanglier pestilent</VAEWaste_Wasteboar.lifeStages.2.label>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.0.labelPlural>sangliers pestilents</VAEWaste_Wasteboar.lifeStages.0.labelPlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.1.labelPlural>sangliers pestilents</VAEWaste_Wasteboar.lifeStages.1.labelPlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.2.labelPlural>sangliers pestilents</VAEWaste_Wasteboar.lifeStages.2.labelPlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.0.labelMale>sanglier pestilent</VAEWaste_Wasteboar.lifeStages.0.labelMale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.1.labelMale>sanglier pestilent</VAEWaste_Wasteboar.lifeStages.1.labelMale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.2.labelMale>sanglier pestilent</VAEWaste_Wasteboar.lifeStages.2.labelMale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.0.labelMalePlural>sangliers pestilents</VAEWaste_Wasteboar.lifeStages.0.labelMalePlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.1.labelMalePlural>sangliers pestilents</VAEWaste_Wasteboar.lifeStages.1.labelMalePlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.2.labelMalePlural>sangliers pestilents</VAEWaste_Wasteboar.lifeStages.2.labelMalePlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.0.labelFemale>laie pestilente</VAEWaste_Wasteboar.lifeStages.0.labelFemale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.1.labelFemale>laie pestilente</VAEWaste_Wasteboar.lifeStages.1.labelFemale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.2.labelFemale>laie pestilente</VAEWaste_Wasteboar.lifeStages.2.labelFemale>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.0.labelFemalePlural>laies pestilentes</VAEWaste_Wasteboar.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.1.labelFemalePlural>laies pestilentes</VAEWaste_Wasteboar.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: wasteboar -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAEWaste_Wasteboar.lifeStages.2.labelFemalePlural>laies pestilentes</VAEWaste_Wasteboar.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

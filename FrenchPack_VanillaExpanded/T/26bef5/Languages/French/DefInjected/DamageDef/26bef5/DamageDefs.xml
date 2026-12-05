@@ -23,17 +23,29 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <VAEWaste_Sting.deathMessage>{0} a succombé à des piqûres.</VAEWaste_Sting.deathMessage>
 
+  <!-- EN: toxflu bite -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VAEWaste_FluBite.label>morsure toxigrippale</VAEWaste_FluBite.label>
+
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <VAEWaste_FluBite.deathMessage>{0} a été mordu à mort.</VAEWaste_FluBite.deathMessage>
 
+  <!-- EN: ripping bite -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VAEWaste_RippingBite.label>morsure déchirante</VAEWaste_RippingBite.label>
+
   <!-- EN: {0} has been bitten to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
   <VAEWaste_RippingBite.deathMessage>{0} a été mordu à mort.</VAEWaste_RippingBite.deathMessage>
+
+  <!-- EN: toxflu claws -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VAEWaste_FluClaws.label>griffes toxigrippales</VAEWaste_FluClaws.label>
 
   <!-- EN: {0} has been cut to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

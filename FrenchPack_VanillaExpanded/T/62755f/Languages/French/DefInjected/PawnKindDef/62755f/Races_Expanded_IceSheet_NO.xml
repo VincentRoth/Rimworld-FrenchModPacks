@@ -7,16 +7,361 @@
   <!-- Auto (officiel) : à relire -->
   <AEXP_Penguin.label>manchot</AEXP_Penguin.label>
 
+  <!-- EN: penguins -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AEXP_Penguin.labelPlural>manchots</AEXP_Penguin.labelPlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.labelMale>manchot</AEXP_Penguin.labelMale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.labelMalePlural>manchots</AEXP_Penguin.labelMalePlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.labelFemale>manchot</AEXP_Penguin.labelFemale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.labelFemalePlural>manchots</AEXP_Penguin.labelFemalePlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.0.label>manchot</AEXP_Penguin.lifeStages.0.label>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.1.label>manchot</AEXP_Penguin.lifeStages.1.label>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.2.label>manchot</AEXP_Penguin.lifeStages.2.label>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.0.labelPlural>manchots</AEXP_Penguin.lifeStages.0.labelPlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.1.labelPlural>manchots</AEXP_Penguin.lifeStages.1.labelPlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.2.labelPlural>manchots</AEXP_Penguin.lifeStages.2.labelPlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.0.labelMale>manchot</AEXP_Penguin.lifeStages.0.labelMale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.1.labelMale>manchot</AEXP_Penguin.lifeStages.1.labelMale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.2.labelMale>manchot</AEXP_Penguin.lifeStages.2.labelMale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.0.labelMalePlural>manchots</AEXP_Penguin.lifeStages.0.labelMalePlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.1.labelMalePlural>manchots</AEXP_Penguin.lifeStages.1.labelMalePlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.2.labelMalePlural>manchots</AEXP_Penguin.lifeStages.2.labelMalePlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.0.labelFemale>manchot</AEXP_Penguin.lifeStages.0.labelFemale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.1.labelFemale>manchot</AEXP_Penguin.lifeStages.1.labelFemale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.2.labelFemale>manchot</AEXP_Penguin.lifeStages.2.labelFemale>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.0.labelFemalePlural>manchots</AEXP_Penguin.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.1.labelFemalePlural>manchots</AEXP_Penguin.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: penguin -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <AEXP_Penguin.lifeStages.2.labelFemalePlural>manchots</AEXP_Penguin.lifeStages.2.labelFemalePlural>
+
   <!-- EN: seal -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <!-- Auto (officiel) : à relire -->
   <AEXP_Seal.label>phoque</AEXP_Seal.label>
 
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.labelPlural>phoques</AEXP_Seal.labelPlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.labelMale>phoque</AEXP_Seal.labelMale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.labelMalePlural>phoques</AEXP_Seal.labelMalePlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.labelFemale>phoque</AEXP_Seal.labelFemale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.labelFemalePlural>phoques</AEXP_Seal.labelFemalePlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.0.label>phoque</AEXP_Seal.lifeStages.0.label>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.1.label>phoque</AEXP_Seal.lifeStages.1.label>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.2.label>phoque</AEXP_Seal.lifeStages.2.label>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.0.labelPlural>phoques</AEXP_Seal.lifeStages.0.labelPlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.1.labelPlural>phoques</AEXP_Seal.lifeStages.1.labelPlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.2.labelPlural>phoques</AEXP_Seal.lifeStages.2.labelPlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.0.labelMale>phoque</AEXP_Seal.lifeStages.0.labelMale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.1.labelMale>phoque</AEXP_Seal.lifeStages.1.labelMale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.2.labelMale>phoque</AEXP_Seal.lifeStages.2.labelMale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.0.labelMalePlural>phoques</AEXP_Seal.lifeStages.0.labelMalePlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.1.labelMalePlural>phoques</AEXP_Seal.lifeStages.1.labelMalePlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.2.labelMalePlural>phoques</AEXP_Seal.lifeStages.2.labelMalePlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.0.labelFemale>phoque</AEXP_Seal.lifeStages.0.labelFemale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.1.labelFemale>phoque</AEXP_Seal.lifeStages.1.labelFemale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.2.labelFemale>phoque</AEXP_Seal.lifeStages.2.labelFemale>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.0.labelFemalePlural>phoques</AEXP_Seal.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.1.labelFemalePlural>phoques</AEXP_Seal.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: seal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AEXP_Seal.lifeStages.2.labelFemalePlural>phoques</AEXP_Seal.lifeStages.2.labelFemalePlural>
+
   <!-- EN: walrus -->
   <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (officiel) : à relire -->
   <AEXP_Walrus.label>morse</AEXP_Walrus.label>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.labelPlural>morses</AEXP_Walrus.labelPlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.labelMale>morse</AEXP_Walrus.labelMale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.labelMalePlural>morses</AEXP_Walrus.labelMalePlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.labelFemale>morse</AEXP_Walrus.labelFemale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.labelFemalePlural>morses</AEXP_Walrus.labelFemalePlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.0.label>morse</AEXP_Walrus.lifeStages.0.label>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.1.label>morse</AEXP_Walrus.lifeStages.1.label>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.2.label>morse</AEXP_Walrus.lifeStages.2.label>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.0.labelPlural>morses</AEXP_Walrus.lifeStages.0.labelPlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.1.labelPlural>morses</AEXP_Walrus.lifeStages.1.labelPlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.2.labelPlural>morses</AEXP_Walrus.lifeStages.2.labelPlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.0.labelMale>morse</AEXP_Walrus.lifeStages.0.labelMale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.1.labelMale>morse</AEXP_Walrus.lifeStages.1.labelMale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.2.labelMale>morse</AEXP_Walrus.lifeStages.2.labelMale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.0.labelMalePlural>morses</AEXP_Walrus.lifeStages.0.labelMalePlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.1.labelMalePlural>morses</AEXP_Walrus.lifeStages.1.labelMalePlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.2.labelMalePlural>morses</AEXP_Walrus.lifeStages.2.labelMalePlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.0.labelFemale>morse</AEXP_Walrus.lifeStages.0.labelFemale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.1.labelFemale>morse</AEXP_Walrus.lifeStages.1.labelFemale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.2.labelFemale>morse</AEXP_Walrus.lifeStages.2.labelFemale>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.0.labelFemalePlural>morses</AEXP_Walrus.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.1.labelFemalePlural>morses</AEXP_Walrus.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: walrus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Walrus.lifeStages.2.labelFemalePlural>morses</AEXP_Walrus.lifeStages.2.labelFemalePlural>
 
 </LanguageData>

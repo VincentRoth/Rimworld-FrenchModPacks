@@ -1,10 +1,22 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: spitter -->
+  <!-- EN: stonedigger -->
   <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~12 car. (EN: 7) max=12 -->
-  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
-  <VDE_Spitter.label>cracheuse</VDE_Spitter.label>
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VDE_Stonedigger.label>excavatrice</VDE_Stonedigger.label>
+
+  <!-- EN: An extremely easy-going caste of dryad which specializes in finding stone chunks. Absorbs minerals from the ground that help harden its carapace while leaving excessively large pieces aside. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VDE_Stonedigger.description>Une caste de dryades extrêmement placide, spécialisée dans la recherche de morceaux de roche. Elle absorbe les minéraux du sol pour durcir sa carapace et laisse de côté les morceaux trop gros.</VDE_Stonedigger.description>
+
+  <!-- EN: A dryad caste specialized in territorialism and can launch ranged acid projectiles. Though it can dish out tremendous damage, it is vulnerable in melee due to its oversized mouth. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VDE_Spitter.description>Une caste de dryades territoriale, capable de lancer des projectiles d'acide à distance. Elle peut infliger d'énormes dégâts, mais elle est vulnérable au corps à corps à cause de sa bouche démesurée.</VDE_Spitter.description>
+
+  <!-- EN: nectarmaker -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VDE_Nectarmaker.label>butineuse</VDE_Nectarmaker.label>
 
 </LanguageData>

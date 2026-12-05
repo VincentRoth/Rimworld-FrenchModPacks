@@ -7,4 +7,119 @@
   <!-- Auto (officiel) : à relire -->
   <VAERoy_Quail.label>caille</VAERoy_Quail.label>
 
+  <!-- EN: quail chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VAERoy_Quail.lifeStages.quail_chick.label>cailleteau</VAERoy_Quail.lifeStages.quail_chick.label>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.labelPlural>cailles</VAERoy_Quail.labelPlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.labelMale>caille</VAERoy_Quail.labelMale>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.labelMalePlural>cailles</VAERoy_Quail.labelMalePlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.labelFemale>caille</VAERoy_Quail.labelFemale>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.labelFemalePlural>cailles</VAERoy_Quail.labelFemalePlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.1.label>caille</VAERoy_Quail.lifeStages.1.label>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.2.label>caille</VAERoy_Quail.lifeStages.2.label>
+
+  <!-- EN: quail chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VAERoy_Quail.lifeStages.quail_chick.labelPlural>cailleteaux</VAERoy_Quail.lifeStages.quail_chick.labelPlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.1.labelPlural>cailles</VAERoy_Quail.lifeStages.1.labelPlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.2.labelPlural>cailles</VAERoy_Quail.lifeStages.2.labelPlural>
+
+  <!-- EN: quail chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VAERoy_Quail.lifeStages.quail_chick.labelMale>cailleteau</VAERoy_Quail.lifeStages.quail_chick.labelMale>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.1.labelMale>caille</VAERoy_Quail.lifeStages.1.labelMale>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.2.labelMale>caille</VAERoy_Quail.lifeStages.2.labelMale>
+
+  <!-- EN: quail chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VAERoy_Quail.lifeStages.quail_chick.labelMalePlural>cailleteaux</VAERoy_Quail.lifeStages.quail_chick.labelMalePlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.1.labelMalePlural>cailles</VAERoy_Quail.lifeStages.1.labelMalePlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.2.labelMalePlural>cailles</VAERoy_Quail.lifeStages.2.labelMalePlural>
+
+  <!-- EN: quail chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VAERoy_Quail.lifeStages.quail_chick.labelFemale>cailleteau</VAERoy_Quail.lifeStages.quail_chick.labelFemale>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.1.labelFemale>caille</VAERoy_Quail.lifeStages.1.labelFemale>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.2.labelFemale>caille</VAERoy_Quail.lifeStages.2.labelFemale>
+
+  <!-- EN: quail chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VAERoy_Quail.lifeStages.quail_chick.labelFemalePlural>cailleteaux</VAERoy_Quail.lifeStages.quail_chick.labelFemalePlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.1.labelFemalePlural>cailles</VAERoy_Quail.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: quail -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VAERoy_Quail.lifeStages.2.labelFemalePlural>cailles</VAERoy_Quail.lifeStages.2.labelFemalePlural>
+
 </LanguageData>

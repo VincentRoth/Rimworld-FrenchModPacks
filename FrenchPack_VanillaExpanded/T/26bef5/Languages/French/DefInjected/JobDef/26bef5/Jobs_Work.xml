@@ -6,4 +6,12 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
   <VAEWaste_AttackTree.reportString>détruit TargetA.</VAEWaste_AttackTree.reportString>
 
+  <!-- EN: scratching own brain out. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VAEWaste_AttackSelf.reportString>s'arrache le cerveau.</VAEWaste_AttackSelf.reportString>
+
+  <!-- EN: eating TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VAEWaste_EatWastepack.reportString>mange TargetA.</VAEWaste_EatWastepack.reportString>
+
 </LanguageData>
