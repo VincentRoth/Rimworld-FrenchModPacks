@@ -147,6 +147,8 @@
     <li IfModActive="vanillaexpanded.ideo.relicsandartifacts">T/505fdb</li>
     <!-- vanillaexpanded.ideo.sophianstyle -->
     <li IfModActive="vanillaexpanded.ideo.sophianstyle">T/4e7b4c</li>
+    <!-- vanillaexpanded.viesas -->
+    <li IfModActive="vanillaexpanded.viesas">T/5ade60</li>
     <!-- vanillaexpanded.vnutriente -->
     <li IfModActive="vanillaexpanded.vnutriente">T/622cde</li>
     <!-- mrhydralisk.vnpereimaginedprogression -->
@@ -161,6 +163,8 @@
     <li IfModActive="matathias.voedeliveryondemand">T/bb5c3a</li>
     <!-- shea.vanillaoutpostsexpandedqol -->
     <li IfModActive="shea.vanillaoutpostsexpandedqol">T/57601d</li>
+    <!-- matathias.voetownscountoutposts -->
+    <li IfModActive="matathias.voetownscountoutposts">T/dd7315</li>
     <!-- vanillaexpanded.vpersonaweaponse -->
     <li IfModActive="vanillaexpanded.vpersonaweaponse">T/47bec2</li>
     <!-- vanillaexpanded.vplantse -->
@@ -249,6 +253,8 @@
     <li IfModActive="vanillaexpanded.vweq">T/fb4a25</li>
     <!-- vanillaexpanded.vwetb -->
     <li IfModActive="vanillaexpanded.vwetb">T/8939f1</li>
+    <!-- kimo.vfef.rebalance -->
+    <li IfModActive="kimo.vfef.rebalance">T/9eead6</li>
     <!-- zal.vfeieq -->
     <li IfModActive="zal.vfeieq">T/183a5e</li>
     <!-- zal.craftableplasmaweapons -->
@@ -265,6 +271,8 @@
     <li IfModActive="mosi.vfec.doubletents">T/66f584</li>
     <!-- kim.vfed.deadlife.ied -->
     <li IfModActive="kim.vfed.deadlife.ied">T/fe32e0</li>
+    <!-- ryan.voe.progressionminingpatch -->
+    <li IfModActive="ryan.voe.progressionminingpatch">T/7c6be1</li>
     <!-- gogatio.dronefactory.addon -->
     <li IfModActive="gogatio.dronefactory.addon">T/0bcff7</li>
     <!-- scorpio.vqeancientscraftable -->
@@ -281,6 +289,8 @@
     <li IfModActive="vanillaexpanded.vwec" IfModActiveAll="ferny.progressionarsenal">T/00913e</li>
     <!-- vanillaexpanded.vweft avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vweft" IfModActiveAll="cruesoe.progressionlessarsenal">T/013521</li>
+    <!-- vanillaexpanded.ideo.dryads avec vanillaexpanded.vieat -->
+    <li IfModActive="vanillaexpanded.ideo.dryads" IfModActiveAll="vanillaexpanded.vieat">T/02da37</li>
     <!-- commun sarg.alphaanimals + vanillastorytellersexpanded.winstonwave -->
     <li IfModActive="sarg.alphaanimals,vanillastorytellersexpanded.winstonwave" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/02f118</li>
     <!-- vanillaracesexpanded.insector sans zorin.insectorpatch -->
@@ -389,6 +399,8 @@
     <li IfModActive="vanillaquestsexpanded.ancients" IfModNotActive="ferny.progressionscenarios">T/3997ac</li>
     <!-- oskarpotocki.vfe.classical avec ferny.progressionproduction -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="ferny.progressionproduction">T/3a24df</li>
+    <!-- vanillaexpanded.outposts sans matathias.voetownscountoutposts -->
+    <li IfModActive="vanillaexpanded.outposts" IfModNotActive="matathias.voetownscountoutposts">T/3be34a</li>
     <!-- vanillaquestsexpanded.dronefactory sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
     <li IfModActive="vanillaquestsexpanded.dronefactory" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">T/3bf2b3</li>
     <!-- vanillaexpanded.vfefactory avec cruesoe.progressionlessfactories -->
@@ -611,6 +623,8 @@
     <li IfModActive="vanillaexpanded.vplantsemore" IfModActiveAll="ferny.progressionkitchen">T/d84dc3</li>
     <!-- vanillaexpanded.varme avec ferny.progressionattire -->
     <li IfModActive="vanillaexpanded.varme" IfModActiveAll="ferny.progressionattire">T/db4fdc</li>
+    <!-- vanillaexpanded.outposts avec matathias.voetownscountoutposts -->
+    <li IfModActive="vanillaexpanded.outposts" IfModActiveAll="matathias.voetownscountoutposts">T/dcb169</li>
     <!-- oskarpotocki.vfe.insectoid2 avec cruesoe.progressionlesshives -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="cruesoe.progressionlesshives">T/dde72b</li>
     <!-- oskarpotocki.vfe.classical sans daniangione.ultimatepatcher.concrete -->

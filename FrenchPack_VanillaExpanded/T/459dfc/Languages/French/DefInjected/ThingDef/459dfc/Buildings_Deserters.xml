@@ -1,10 +1,136 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: deserter shuttle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_DeserterShuttle.label>navette de déserteurs</VFEPD_DeserterShuttle.label>
+
+  <!-- EN: imperial maxpack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_ImperialMaxpack.label>sac impérial grande capacité</VFEPD_ImperialMaxpack.label>
+
+  <!-- EN: uranium slug ammo box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_AmmoBox_UraniumSlug.label>caisse de balles d'uranium</VFEPD_AmmoBox_UraniumSlug.label>
+
+  <!-- EN: autocannon ammo box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_AmmoBox_Autocannon.label>caisse d'obus de canon automatique</VFEPD_AmmoBox_Autocannon.label>
+
+  <!-- EN: missile ammo box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_AmmoBox_Missile.label>caisse de missiles</VFEPD_AmmoBox_Missile.label>
+
+  <!-- EN: supply crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_SupplyCrate.label>caisse de ravitaillement</VFEPD_SupplyCrate.label>
+
+  <!-- EN: biosecured crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_BiosecuredCrate.label>caisse biosécurisée</VFEPD_BiosecuredCrate.label>
+
+  <!-- EN: surveillance pillar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_SurveillancePillar.label>pilier de surveillance</VFEPD_SurveillancePillar.label>
+
+  <!-- EN: aerodrone munitions crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_AerodroneMunitionsCrate.label>caisse de munitions d'aérodrone</VFEPD_AerodroneMunitionsCrate.label>
+
+  <!-- EN: aerodrone battery pack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_AerodroneBatteryPack.label>batterie d'aérodrone</VFEPD_AerodroneBatteryPack.label>
+
+  <!-- EN: aerodrone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_Aerodrone.label>aérodrone</VFEPD_Aerodrone.label>
+
   <!-- EN: fuel tank -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
   <VFEPD_FuelTank.label>réservoir de carburant</VFEPD_FuelTank.label>
+
+  <!-- EN: surveillance console -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_SurveillanceStation.label>console de surveillance</VFEPD_SurveillanceStation.label>
+
+  <!-- EN: surveillance display bank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_SurveillanceDisplayBank.label>baie d'écrans de surveillance</VFEPD_SurveillanceDisplayBank.label>
+
+  <!-- EN: techprinter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_Techprinter.label>imprimante de schémas techniques</VFEPD_Techprinter.label>
+
+  <!-- EN: techite disc stack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_TechiteDiscStack.label>pile de disques de technite</VFEPD_TechiteDiscStack.label>
+
+  <!-- EN: imperial underfarm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_ImperialUnderfarm.label>ferme souterraine impériale</VFEPD_ImperialUnderfarm.label>
+
+  <!-- EN: water main -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_WaterMain.label>conduite d'eau principale</VFEPD_WaterMain.label>
+
+  <!-- EN: imperial mega high-shield -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_ImperialMegaHighShield.label>méga-bouclier haut impérial</VFEPD_ImperialMegaHighShield.label>
+
+  <!-- EN: zeus cannon control station -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_ZeusCannonControlStation.label>poste de contrôle des canons Zeus</VFEPD_ZeusCannonControlStation.label>
+
+  <!-- EN: zeus cannon capacitor bank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_ZeusCannonCapacitorBank.label>banc de condensateurs de canon Zeus</VFEPD_ZeusCannonCapacitorBank.label>
+
+  <!-- EN: burnout intel scraper -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <VFEPD_BurnoutIntelScraper.label>extracteur de renseignements jetable</VFEPD_BurnoutIntelScraper.label>
 
 </LanguageData>

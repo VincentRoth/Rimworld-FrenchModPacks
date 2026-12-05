@@ -260,7 +260,8 @@ $rows = foreach ($r in $inv) {
     $n = $est; $how = 'estimation'
     if ($outCount.ContainsKey($r.packageId)) { $n = $outCount[$r.packageId]; $how = 'out\ (extrait)' }
     elseif ($ms) { $n = $ms.total; $how = 'extracteur' }
-    if ($est -eq 0 -and -not $ms) { $statut = 'rien à traduire' }
+    # a patch-only mod (VTE Variations: optionalNames added to other mods' defs) is estimated at 0 but its extraction in out\ has entries
+    if ($est -eq 0 -and -not $ms -and -not ($outCount.ContainsKey($r.packageId) -and $outCount[$r.packageId] -gt 0)) { $statut = 'rien à traduire' }
     elseif ($r.frDossiers) {
         if ($ms -and $ms.total -gt 0 -and $ms.done -ge 0) {
             $pct = [math]::Round(100.0 * $ms.done / $ms.total)

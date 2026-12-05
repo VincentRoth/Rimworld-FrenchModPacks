@@ -1,6 +1,24 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: small insect burrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_VFEI2_SmallBurrow.label>petit terrier d'insectes</VFEPD_VFEI2_SmallBurrow.label>
+
+  <!-- EN: insect burrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_VFEI2_MediumBurrow.label>terrier d'insectes</VFEPD_VFEI2_MediumBurrow.label>
+
+  <!-- EN: large insect burrow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_VFEI2_LargeBurrow.label>grand terrier d'insectes</VFEPD_VFEI2_LargeBurrow.label>
+
   <!-- EN: large glow pod -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
@@ -25,6 +43,12 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
   <VFEPD_StaticPod.label>cosse statique</VFEPD_StaticPod.label>
 
+  <!-- EN: foampod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_FoamPod.label>cosse à mousse</VFEPD_FoamPod.label>
+
   <!-- EN: tendril farm -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
@@ -42,6 +66,30 @@
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
   <VFEPD_JellyFarm.label>ferme à gelée</VFEPD_JellyFarm.label>
+
+  <!-- EN: infested ship chunk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_InfestedShipChunk.label>débris de vaisseau infesté</VFEPD_InfestedShipChunk.label>
+
+  <!-- EN: infested ship part -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_VFEI2_InfestedShipPart.label>pièce de vaisseau infestée</VFEPD_VFEI2_InfestedShipPart.label>
+
+  <!-- EN: infested ship module -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_VFEI2_InfestedShipModule.label>module de vaisseau infesté</VFEPD_VFEI2_InfestedShipModule.label>
+
+  <!-- EN: insectoid cocoon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_VFEI2_InsectoidCocoon.label>cocon insectoïde</VFEPD_VFEI2_InsectoidCocoon.label>
 
   <!-- EN: heat pod -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -72,5 +120,11 @@
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionhives) : à relire -->
   <VFEPD_Hivenode.label>nœud de ruche</VFEPD_Hivenode.label>
+
+  <!-- EN: thornpod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <VFEPD_Thornpod.label>cosse à épines</VFEPD_Thornpod.label>
 
 </LanguageData>

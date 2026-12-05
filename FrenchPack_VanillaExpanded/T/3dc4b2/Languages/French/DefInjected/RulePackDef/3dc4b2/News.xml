@@ -1,0 +1,603 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>root->[FACTION_name] plans for a number of siege operations and began stockpiling ammo and weapons.</li>
+    <li>root->[FACTION_name] is preparing for war and will stockpile ammo and weapons.</li>
+    <li>root->[FACTION_name] buys excess amounts of weapons and mortar shells.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FACTION_name] -->
+  <VTE_FactionSiegePlan.rulePack.rulesStrings>
+    <li>root-&gt;[FACTION_name] prévoit plusieurs opérations de siège et a commencé à stocker munitions et armes.</li>
+    <li>root-&gt;[FACTION_name] se prépare à la guerre et va stocker munitions et armes.</li>
+    <li>root-&gt;[FACTION_name] achète des armes et des obus de mortier en excès.</li>
+  </VTE_FactionSiegePlan.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[FACTION_name] has finally dealt with their infestations and decided to sell their excess jelly.</li>
+    <li>root->[FACTION_name] looted the insectoid caves and will sell the jelly on the market.</li>
+    <li>root->[FACTION_name] got a hold of a large supply of insect jelly and plans to sell it.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [FACTION_name] -->
+  <VTE_FactionInfestationLoot.rulePack.rulesStrings>
+    <li>root-&gt;[FACTION_name] est enfin venu à bout de ses infestations et a décidé de vendre sa gelée en trop.</li>
+    <li>root-&gt;[FACTION_name] a pillé les grottes d'insectoïdes et va vendre la gelée sur le marché.</li>
+    <li>root-&gt;[FACTION_name] a mis la main sur un gros stock de gelée d'insecte et compte le vendre.</li>
+  </VTE_FactionInfestationLoot.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] is struggling with a plague. Medicine purchasing frenzy began.</li>
+    <li>root->[SETTLEMENT_label] is recovering after a raid. Medicine will be purchased in bulk.</li>
+    <li>root->[SETTLEMENT_label] is in dire need of medicine, which means the price will go up.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementGotPlague.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] lutte contre une épidémie. Une frénésie d'achat de médicaments a commencé.</li>
+    <li>root-&gt;[SETTLEMENT_label] se remet d'un raid. Les médicaments seront achetés en gros.</li>
+    <li>root-&gt;[SETTLEMENT_label] a cruellement besoin de médicaments : les prix vont monter.</li>
+  </VTE_SettlementGotPlague.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] had a prison break. They promise to step up the security.</li>
+    <li>root->[SETTLEMENT_label] is stockpiling weapons.</li>
+    <li>root->[SETTLEMENT_label] plans to equip everyone with new weapons.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementPrisonBreak.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a connu une évasion de prisonniers. La colonie promet de renforcer la sécurité.</li>
+    <li>root-&gt;[SETTLEMENT_label] stocke des armes.</li>
+    <li>root-&gt;[SETTLEMENT_label] compte équiper tout le monde de nouvelles armes.</li>
+  </VTE_SettlementPrisonBreak.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] was recently raided. Rebuilding is underway.</li>
+    <li>root->[SETTLEMENT_label] suffered a natural disaster and will purchase building materials.</li>
+    <li>root->[SETTLEMENT_label] plans to expand, but will require building materials to do so.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementGotRaided.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a récemment subi un raid. La reconstruction est en cours.</li>
+    <li>root-&gt;[SETTLEMENT_label] a subi une catastrophe naturelle et va acheter des matériaux de construction.</li>
+    <li>root-&gt;[SETTLEMENT_label] compte s'agrandir, mais aura besoin de matériaux de construction.</li>
+  </VTE_SettlementGotRaided.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] dealt with their plague and now sells excess medicine.</li>
+    <li>root->[SETTLEMENT_label] sells off excess medicine.</li>
+    <li>root->[SETTLEMENT_label] no longer has any need for their medicine stockpiles.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementPlagueDealtWith.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] est venu à bout de son épidémie et vend ses médicaments en trop.</li>
+    <li>root-&gt;[SETTLEMENT_label] écoule ses médicaments en trop.</li>
+    <li>root-&gt;[SETTLEMENT_label] n'a plus besoin de ses stocks de médicaments.</li>
+  </VTE_SettlementPlagueDealtWith.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] had a prison break which failed dramatically. They decided to sell excess weaponry and armor.</li>
+    <li>root->[SETTLEMENT_label] decided not to go to war. They will sell their weapons and armors.</li>
+    <li>root->[SETTLEMENT_label] will sell their old weapons and armors.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementPrisonBreakDealtWith.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a connu une évasion de prisonniers qui a lamentablement échoué. La colonie a décidé de vendre ses armes et armures en trop.</li>
+    <li>root-&gt;[SETTLEMENT_label] a décidé de ne pas partir en guerre. La colonie va vendre ses armes et ses armures.</li>
+    <li>root-&gt;[SETTLEMENT_label] va vendre ses vieilles armes et armures.</li>
+  </VTE_SettlementPrisonBreakDealtWith.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] was recently raided. Looters sell off whatever they stole.</li>
+    <li>root->[SETTLEMENT_label] scavenged a lot of useful junk and will soon flood the market with it.</li>
+    <li>root->[SETTLEMENT_label] plans to empty the stockpiles.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementRecentRaidSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a récemment subi un raid. Les pillards écoulent tout ce qu'ils ont volé.</li>
+    <li>root-&gt;[SETTLEMENT_label] a récupéré beaucoup de bric-à-brac utile et va bientôt en inonder le marché.</li>
+    <li>root-&gt;[SETTLEMENT_label] compte vider ses stocks.</li>
+  </VTE_SettlementRecentRaidSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] buys off large amounts of weapons due to an emergency.</li>
+    <li>root->[SETTLEMENT_label] prepares to go to war and will purchase weapons.</li>
+    <li>root->[SETTLEMENT_label] requires a large amount of weapons quite urgently. Prices are expected to go up.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementCombatEmergency.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] achète de grandes quantités d'armes à cause d'une urgence.</li>
+    <li>root-&gt;[SETTLEMENT_label] se prépare à la guerre et va acheter des armes.</li>
+    <li>root-&gt;[SETTLEMENT_label] a besoin d'urgence d'une grande quantité d'armes. Les prix devraient monter.</li>
+  </VTE_SettlementCombatEmergency.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells off large quantities of meat they obtained from a manhunter pack.</li>
+    <li>root->[SETTLEMENT_label] had a very bountiful hunting trip and will sell excess meat.</li>
+    <li>root->[SETTLEMENT_label] no longer requires their meat and will soon flood the market with it.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementManhunterMeat.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] écoule de grandes quantités de viande tirée d'une meute d'animaux enragés.</li>
+    <li>root-&gt;[SETTLEMENT_label] a fait une chasse très fructueuse et va vendre sa viande en trop.</li>
+    <li>root-&gt;[SETTLEMENT_label] n'a plus besoin de sa viande et va bientôt en inonder le marché.</li>
+  </VTE_SettlementManhunterMeat.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] suffered a Zzzt, and now plans to purchase a large amount of building materials to rebuild.</li>
+    <li>root->[SETTLEMENT_label] suffered a gas explosion and will need building materials to rebuild.</li>
+    <li>root->[SETTLEMENT_label] plans an expansion and will acquire building resources. Prices are bound to go up.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementZzzt.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a subi un Zzzt et compte acheter beaucoup de matériaux de construction pour reconstruire.</li>
+    <li>root-&gt;[SETTLEMENT_label] a subi une explosion de gaz et aura besoin de matériaux de construction pour reconstruire.</li>
+    <li>root-&gt;[SETTLEMENT_label] prévoit de s'agrandir et va acquérir des matériaux de construction. Les prix vont forcément monter.</li>
+  </VTE_SettlementZzzt.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] is struggling with a pack of alphabeavers, and purchases a large quantity of wood.</li>
+    <li>root->[SETTLEMENT_label] ran out of wood and will buy it in bulk.</li>
+    <li>root->[SETTLEMENT_label] requires copious amounts of wood for their project.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementAlphabeavers.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] lutte contre une bande d'alphacastors et achète une grande quantité de bois.</li>
+    <li>root-&gt;[SETTLEMENT_label] n'a plus de bois et va en acheter en gros.</li>
+    <li>root-&gt;[SETTLEMENT_label] a besoin de quantités de bois considérables pour son projet.</li>
+  </VTE_SettlementAlphabeavers.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] has gotten rid of the beaver pack that troubled them, and now sell excess wood.</li>
+    <li>root->[SETTLEMENT_label] sells their excess wood.</li>
+    <li>root->[SETTLEMENT_label] cut down a large chunk of the forest with the intent to sell wood.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementAlphabeaversDealtWith.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] s'est débarrassé de la bande de castors qui l'importunait et vend désormais son bois en trop.</li>
+    <li>root-&gt;[SETTLEMENT_label] vend son bois en trop.</li>
+    <li>root-&gt;[SETTLEMENT_label] a abattu une grande partie de la forêt pour vendre le bois.</li>
+  </VTE_SettlementAlphabeaversDealtWith.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] has suffered a terrible blight and buys off large quantities of food.</li>
+    <li>root->[SETTLEMENT_label] has had their food stockpile burn down.</li>
+    <li>root->[SETTLEMENT_label] plans to purchase large quantity of food.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementBlight.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a subi une terrible brunissure et achète de grandes quantités de nourriture.</li>
+    <li>root-&gt;[SETTLEMENT_label] a vu ses réserves de nourriture partir en fumée.</li>
+    <li>root-&gt;[SETTLEMENT_label] compte acheter une grande quantité de nourriture.</li>
+  </VTE_SettlementBlight.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] has had an amazing harvest and sells off their food supplies.</li>
+    <li>root->[SETTLEMENT_label] plans to sell large quantities of food.</li>
+    <li>root->[SETTLEMENT_label] has had a fortunate harvest and will sell the excess food.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementBigHarvest.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a fait une récolte exceptionnelle et écoule ses réserves de nourriture.</li>
+    <li>root-&gt;[SETTLEMENT_label] compte vendre de grandes quantités de nourriture.</li>
+    <li>root-&gt;[SETTLEMENT_label] a fait une bonne récolte et va vendre sa nourriture en trop.</li>
+  </VTE_SettlementBigHarvest.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] has dealt with Defoliator ships and now sell excess plasteel.</li>
+    <li>root->[SETTLEMENT_label] has mined a large amount of plasteel and plans to sell it.</li>
+    <li>root->[SETTLEMENT_label] sells unused plasteel.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementMechanoidShipsSalvaged.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] est venu à bout de vaisseaux défoliants et vend son plastacier en trop.</li>
+    <li>root-&gt;[SETTLEMENT_label] a extrait une grande quantité de plastacier et compte la vendre.</li>
+    <li>root-&gt;[SETTLEMENT_label] vend du plastacier inutilisé.</li>
+  </VTE_SettlementMechanoidShipsSalvaged.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] has decided to upgrade their defenses with a new set of powered armors. They buy Plasteel in bulk.</li>
+    <li>root->[SETTLEMENT_label] requires plasteel and plans to buy a lot of it in bulk.</li>
+    <li>root->[SETTLEMENT_label] improves their defenses and plans to obtain plasteel, steel and components.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementPowerArmorUpgrade.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a décidé de renforcer ses défenses avec de nouvelles armures énergétiques. La colonie achète du plastacier en gros.</li>
+    <li>root-&gt;[SETTLEMENT_label] a besoin de plastacier et compte en acheter beaucoup en gros.</li>
+    <li>root-&gt;[SETTLEMENT_label] renforce ses défenses et compte se procurer du plastacier, de l'acier et des composants.</li>
+  </VTE_SettlementPowerArmorUpgrade.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] has been struck with coldsnap, ruining their food supply.</li>
+    <li>root->[SETTLEMENT_label] has lost their food supply.</li>
+    <li>root->[SETTLEMENT_label] buys food in bulk.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementColdSnap.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a été frappé par une vague de froid qui a ruiné ses réserves de nourriture.</li>
+    <li>root-&gt;[SETTLEMENT_label] a perdu ses réserves de nourriture.</li>
+    <li>root-&gt;[SETTLEMENT_label] achète de la nourriture en gros.</li>
+  </VTE_SettlementColdSnap.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] has suffered a terrible heat wave and decided to sell off their food before it rots.</li>
+    <li>root->[SETTLEMENT_label] has had a freezer malfunction and sells food before it rots.</li>
+    <li>root->[SETTLEMENT_label] sells their food stockpile.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementHeatWave.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] a subi une terrible vague de chaleur et a décidé de vendre sa nourriture avant qu'elle ne pourrisse.</li>
+    <li>root-&gt;[SETTLEMENT_label] a subi une panne de congélateur et vend sa nourriture avant qu'elle ne pourrisse.</li>
+    <li>root-&gt;[SETTLEMENT_label] vend ses réserves de nourriture.</li>
+  </VTE_SettlementHeatWave.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of textiles.</li>
+    <li>root->[SETTLEMENT_label] plans to supply their tailors with copious amounts of textiles.</li>
+    <li>root->[SETTLEMENT_label] buys textiles in bulk.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementTextilePurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de textiles.</li>
+    <li>root-&gt;[SETTLEMENT_label] compte fournir des quantités considérables de textiles à ses tailleurs.</li>
+    <li>root-&gt;[SETTLEMENT_label] achète des textiles en gros.</li>
+  </VTE_SettlementTextilePurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of leathers.</li>
+    <li>root->[SETTLEMENT_label] buys leathers in bulk.</li>
+    <li>root->[SETTLEMENT_label] acquires copious amounts of various leathers.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementLeatherPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de cuirs.</li>
+    <li>root-&gt;[SETTLEMENT_label] achète des cuirs en gros.</li>
+    <li>root-&gt;[SETTLEMENT_label] acquiert des quantités considérables de cuirs variés.</li>
+  </VTE_SettlementLeatherPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of wools.</li>
+    <li>root->[SETTLEMENT_label] buys large amounts of various wools.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementWoolsPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de laines.</li>
+    <li>root-&gt;[SETTLEMENT_label] achète de grandes quantités de laines variées.</li>
+  </VTE_SettlementWoolsPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of drugs.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementDrugsPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de drogues.</li>
+  </VTE_SettlementDrugsPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of stone blocks.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementStoneBlocksPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de blocs de pierre.</li>
+  </VTE_SettlementStoneBlocksPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of techprints.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementTechprintsPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de plans techniques.</li>
+  </VTE_SettlementTechprintsPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of body parts.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementBodyPartsPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de parties du corps.</li>
+  </VTE_SettlementBodyPartsPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of melee weapons.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementWeaponsMeleePurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité d'armes de mêlée.</li>
+  </VTE_SettlementWeaponsMeleePurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of ranged weapons.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementWeaponsRangedPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité d'armes à distance.</li>
+  </VTE_SettlementWeaponsRangedPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of apparel.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementApparelPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité de vêtements.</li>
+  </VTE_SettlementApparelPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] acquires a large amount of armor.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementArmorPurchase.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] acquiert une grande quantité d'armures.</li>
+  </VTE_SettlementArmorPurchase.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of textiles.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementTextileSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de textiles.</li>
+  </VTE_SettlementTextileSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of leathers.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementLeatherSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de cuirs.</li>
+  </VTE_SettlementLeatherSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of wools.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementWoolsSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de laines.</li>
+  </VTE_SettlementWoolsSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of drugs.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementDrugsSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de drogues.</li>
+  </VTE_SettlementDrugsSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of stone blocks.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementStoneBlocksSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de blocs de pierre.</li>
+  </VTE_SettlementStoneBlocksSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of techprints.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementTechprintsSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de plans techniques.</li>
+  </VTE_SettlementTechprintsSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of body parts.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementBodyPartsSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de parties du corps.</li>
+  </VTE_SettlementBodyPartsSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of melee weapons.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementWeaponsMeleeSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité d'armes de mêlée.</li>
+  </VTE_SettlementWeaponsMeleeSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of ranged weapons.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementWeaponsRangedSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité d'armes à distance.</li>
+  </VTE_SettlementWeaponsRangedSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of apparel.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementApparelSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité de vêtements.</li>
+  </VTE_SettlementApparelSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[SETTLEMENT_label] sells a large amount of armor.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [SETTLEMENT_label] -->
+  <VTE_SettlementArmorSellOff.rulePack.rulesStrings>
+    <li>root-&gt;[SETTLEMENT_label] vend une grande quantité d'armures.</li>
+  </VTE_SettlementArmorSellOff.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has reported steady growth. Share price is bound to increase in the long term.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_CompanyGrowth.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] annonce une croissance régulière. Le cours de l'action devrait monter à long terme.</li>
+  </VTE_CompanyGrowth.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has purchased a brand new low orbit trading ship. Share price should go up in the long term.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_NewShipPurchased.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] a acheté un tout nouveau vaisseau marchand en orbite basse. Le cours de l'action devrait monter à long terme.</li>
+  </VTE_NewShipPurchased.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has reported budget cuts. Share price is bound to decrease in the long term.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_CompanyDecline.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] annonce des coupes budgétaires. Le cours de l'action devrait baisser à long terme.</li>
+  </VTE_CompanyDecline.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has reported that one of their ships has crashed. Share price should go down.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_ShipCrashed.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] annonce le crash de l'un de ses vaisseaux. Le cours de l'action devrait baisser.</li>
+  </VTE_ShipCrashed.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] is rumored to announce bankruptcy. Share price can either crash or skyrocket.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_FearOfBankruptcy.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] serait sur le point d'annoncer sa faillite. Le cours de l'action pourrait s'effondrer ou s'envoler.</li>
+  </VTE_FearOfBankruptcy.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a mediocre earnings report. Price is expected to move sideways.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_MediocreEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie des résultats médiocres. Le cours devrait rester stable.</li>
+  </VTE_MediocreEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a decent earnings report. Price is expected to move slightly up.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_DecentEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie des résultats corrects. Le cours devrait légèrement monter.</li>
+  </VTE_DecentEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a good earnings report. Price is expected to move slightly up.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_GoodEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie de bons résultats. Le cours devrait légèrement monter.</li>
+  </VTE_GoodEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a great earnings report. Price is expected to move up.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_GreatEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie de très bons résultats. Le cours devrait monter.</li>
+  </VTE_GreatEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted an excellent earnings report. Price is expected to jump up.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_ExcellentEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie d'excellents résultats. Le cours devrait bondir.</li>
+  </VTE_ExcellentEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted an outstanding earnings report. Price is expected to skyrocket.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_OutstandingEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie des résultats exceptionnels. Le cours devrait s'envoler.</li>
+  </VTE_OutstandingEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a below average earnings report. Price is expected to drop slightly.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_BelowAverageEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie des résultats inférieurs à la moyenne. Le cours devrait légèrement baisser.</li>
+  </VTE_BelowAverageEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a subpar earnings report. Price is expected to drop slightly.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_SubParEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie des résultats décevants. Le cours devrait légèrement baisser.</li>
+  </VTE_SubParEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a bad earnings report. Price is expected to move down.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_BadEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie de mauvais résultats. Le cours devrait baisser.</li>
+  </VTE_BadEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a very bad earnings report. Price is expected to fall sharply.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_VeryBadEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie de très mauvais résultats. Le cours devrait chuter fortement.</li>
+  </VTE_VeryBadEarnings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>root->[COMPANY] has posted a terrible earnings report. Price is expected to crash.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [COMPANY] -->
+  <VTE_TerribleEarnings.rulePack.rulesStrings>
+    <li>root-&gt;[COMPANY] publie des résultats catastrophiques. Le cours devrait s'effondrer.</li>
+  </VTE_TerribleEarnings.rulePack.rulesStrings>
+
+</LanguageData>

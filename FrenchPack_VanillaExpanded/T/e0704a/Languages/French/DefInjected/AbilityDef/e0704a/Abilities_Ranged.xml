@@ -29,6 +29,12 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <GR_Web.description>Projette une toile de soie collante qui peut étourdir sa cible.</GR_Web.description>
 
+  <!-- EN: chemfuel spit -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 13) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.insectoid2) : à relire -->
+  <GR_FireSpit.label>crachat de chemfuel</GR_FireSpit.label>
+
   <!-- EN: plasma burst -->
   <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
   <!-- Limite: ~22 car. (EN: 12) max=22 -->

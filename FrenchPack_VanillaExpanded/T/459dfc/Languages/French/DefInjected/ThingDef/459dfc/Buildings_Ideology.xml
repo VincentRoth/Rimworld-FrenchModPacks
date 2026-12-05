@@ -25,6 +25,11 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientSystemRack.label>ancien rack d'appareils</VFEPD_AncientSystemRack.label>
 
+  <!-- EN: An ancient rack unit packed with unidentifiable devices. Valuable parts are missing, and everything else is degraded to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientSystemRack.description>Une ancienne baie informatique remplie d'appareils non identifiables. Les pièces de valeur manquent, et tout le reste est trop dégradé pour servir.</VFEPD_AncientSystemRack.description>
+
   <!-- EN: ancient equipment blocks -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
@@ -169,6 +174,11 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientPostbox.label>ancienne boîte aux lettres</VFEPD_AncientPostbox.label>
 
+  <!-- EN: An ancient postbox, smashed and deteriorated to uselessness. It seems to have been moved here long ago for some unknown reason. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientPostbox.description>Une ancienne boîte aux lettres, défoncée et trop détériorée pour servir. Elle semble avoir été déplacée ici il y a longtemps, pour une raison inconnue.</VFEPD_AncientPostbox.description>
+
   <!-- EN: ancient vending machine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
@@ -240,6 +250,11 @@
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientWashingMachine.label>ancienne machine à laver</VFEPD_AncientWashingMachine.label>
+
+  <!-- EN: An ancient device used for washing textiles. Smashed and rusted, it is completely useless now.\n\nHow it got here is hard to say. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientWashingMachine.description>Un ancien appareil servant à laver les textiles. Défoncé et rouillé, il est désormais totalement inutilisable.\n\nDifficile de dire comment il est arrivé là.</VFEPD_AncientWashingMachine.description>
 
   <!-- EN: ancient hydrant -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -335,6 +350,11 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientGiantWheel.label>ancienne roue géante</VFEPD_AncientGiantWheel.label>
 
+  <!-- EN: A giant wheel which came off some large vehicle many ages ago. The rubber has disintegrated away and the metal is twisted and rusted. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientGiantWheel.description>Une roue géante détachée d'un grand véhicule il y a bien des âges. Le caoutchouc s'est désagrégé, et le métal est tordu et rouillé.</VFEPD_AncientGiantWheel.description>
+
   <!-- EN: ancient car -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
@@ -385,11 +405,21 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientWarwalkerTorso.label>ancien torse de marcheur de combat</VFEPD_AncientWarwalkerTorso.label>
 
+  <!-- EN: The torso of a mid-scale warwalker which fell here in ancient days. The valuable parts were looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientWarwalkerTorso.description>Le torse d'un marcheur de combat de taille moyenne tombé ici aux temps anciens. Les pièces de valeur ont été pillées il y a longtemps.</VFEPD_AncientWarwalkerTorso.description>
+
   <!-- EN: ancient dropship -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientRustedDropship.label>ancienne capsule de largage</VFEPD_AncientRustedDropship.label>
+
+  <!-- EN: The remains of an ancient dropship. The valuable parts were looted long ago and the rest has deteriorated to uselessness. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientRustedDropship.description>Les restes d'une ancienne capsule de largage. Les pièces de valeur ont été pillées il y a longtemps, et le reste est trop détérioré pour servir.</VFEPD_AncientRustedDropship.description>
 
   <!-- EN: ancient warwalker claw -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -397,11 +427,21 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientWarwalkerClaw.label>ancienne griffe de marcheur de combat</VFEPD_AncientWarwalkerClaw.label>
 
+  <!-- EN: The assault claw of an ancient mid-scale warwalker. This weapon specialized in tearing through heavy plasteel armor at close range. Its valuable components were looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientWarwalkerClaw.description>La griffe d'assaut d'un ancien marcheur de combat de taille moyenne. Cette arme était conçue pour déchirer les lourds blindages en plastacier à courte portée. Ses composants de valeur ont été pillés il y a longtemps.</VFEPD_AncientWarwalkerClaw.description>
+
   <!-- EN: ancient warwalker leg -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientWarwalkerLeg.label>ancienne jambe de marcheur de combat</VFEPD_AncientWarwalkerLeg.label>
+
+  <!-- EN: The shattered leg of a mid-scale warwalker that fell here long ago. It has been picked clean by looters, and no valuable components remain. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientWarwalkerLeg.description>La jambe brisée d'un marcheur de combat de taille moyenne tombé ici il y a longtemps. Les pillards l'ont dépouillée, et il ne reste aucun composant de valeur.</VFEPD_AncientWarwalkerLeg.description>
 
   <!-- EN: ancient warsprinter remains -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -409,11 +449,21 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientMiniWarwalkerRemains.label>anciens restes de sprinteur de combat</VFEPD_AncientMiniWarwalkerRemains.label>
 
+  <!-- EN: The shattered remains of an ancient sub-scale warsprinter. Whatever parts weren't ruined when it was destroyed were looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientMiniWarwalkerRemains.description>Les restes brisés d'un ancien sprinteur de combat de petite taille. Les pièces qui n'ont pas été détruites avec lui ont été pillées il y a longtemps.</VFEPD_AncientMiniWarwalkerRemains.description>
+
   <!-- EN: ancient warspider remains -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientWarspiderRemains.label>anciens restes d'araignée de guerre</VFEPD_AncientWarspiderRemains.label>
+
+  <!-- EN: The ruined remains of an ancient mid-scale warspider. It has been picked over many times, and there is nothing valuable left to loot. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientWarspiderRemains.description>Les restes en ruine d'une ancienne araignée de guerre de taille moyenne. Elle a été fouillée bien des fois, et il n'y reste rien de valeur à piller.</VFEPD_AncientWarspiderRemains.description>
 
   <!-- EN: ancient pipeline section -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -432,6 +482,11 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientWarwalkerFoot.label>ancien pied de marcheur de combat</VFEPD_AncientWarwalkerFoot.label>
 
+  <!-- EN: A massive foot from an ancient warwalker. It seems to have been torn free from its owner by some kind of heavy weapon. All the useful components were looted or deteriorated long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientWarwalkerFoot.description>Un pied massif d'un ancien marcheur de combat. Il semble avoir été arraché à son propriétaire par une arme lourde. Tous les composants utiles ont été pillés ou se sont détériorés il y a longtemps.</VFEPD_AncientWarwalkerFoot.description>
+
   <!-- EN: ancient ruined tank -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
@@ -443,11 +498,22 @@
   <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
   <VFEPD_AncientTank.description>Les restes d'un ancien tank qui a été détruit par une sorte d'arme lourde. Tous les composants utiles ont été pillés ou détériorés il y a longtemps.</VFEPD_AncientTank.description>
 
+  <!-- EN: ancient ruined APC -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientAPC.label>ancien VBTT en ruine</VFEPD_AncientAPC.label>
+
   <!-- EN: ancient warwalker shell -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientWarwalkerShell.label>ancienne coque de marcheur de combat</VFEPD_AncientWarwalkerShell.label>
+
+  <!-- EN: Most of the armored shell of a warwalker. It appears to have been torn off by some colossal weapon system. All the valuable parts were looted, and the rest is badly deteriorated. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientWarwalkerShell.description>La majeure partie de la coque blindée d'un marcheur de combat. Elle semble avoir été arrachée par un système d'arme colossal. Toutes les pièces de valeur ont été pillées, et le reste est très détérioré.</VFEPD_AncientWarwalkerShell.description>
 
   <!-- EN: ancient jet engine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -455,11 +521,21 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientJetEngine.label>ancien moteur à réaction</VFEPD_AncientJetEngine.label>
 
+  <!-- EN: An ancient jet engine, probably detached from a large airplane. Its delicate internals are rusted to uselessness, and the valuable parts were looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientJetEngine.description>Un ancien réacteur, probablement détaché d'un grand avion. Ses délicats organes internes sont rouillés et inutilisables, et les pièces de valeur ont été pillées il y a longtemps.</VFEPD_AncientJetEngine.description>
+
   <!-- EN: ancient dropship engine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientDropshipEngine.label>ancien moteur de capsule de largage</VFEPD_AncientDropshipEngine.label>
+
+  <!-- EN: An ancient dropship engine. It probably came off a military troop carrier. Its delicate internals are rusted to uselessness, and the valuable parts were looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientDropshipEngine.description>Un ancien moteur de capsule de largage, probablement détaché d'un transport de troupes militaire. Ses délicats organes internes sont rouillés et inutilisables, et les pièces de valeur ont été pillées il y a longtemps.</VFEPD_AncientDropshipEngine.description>
 
   <!-- EN: ancient pod car -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -549,6 +625,11 @@
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AncientContainer.label>ancien conteneur</VFEPD_AncientContainer.label>
+
+  <!-- EN: The remains of a smashed mechanoid. All the useful components and materials are ruined or missing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_AncientMechDetritus.description>Les restes d'un mécanoïde fracassé. Tous les composants et matériaux utiles sont détruits ou manquants.</VFEPD_AncientMechDetritus.description>
 
   <!-- EN: ancient mech drop beacon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
