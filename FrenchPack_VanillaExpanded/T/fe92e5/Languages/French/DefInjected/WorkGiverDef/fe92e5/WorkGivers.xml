@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: cook at sushi table -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <VCE_DoBillsSushi.label>cuisiner à la table à sushis</VCE_DoBillsSushi.label>
+
   <!-- EN: cook -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->

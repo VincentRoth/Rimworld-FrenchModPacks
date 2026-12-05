@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->This [writingQualityAdjective] [bookType] [follows] a [chef] as [protagHe] [storyStruggles]. [writingQualitySentence]. [maybe_date]\n\nOnce read, this book will provide a new favourite ingredient or meal to the reader, and then it will be destroyed.</li>
+    <li>follows->covers the recipes from</li>
+    <li>follows->lists the recipes from</li>
+    <li>protagHe->he</li>
+    <li>protagHis->his</li>
+    <li>protagHim->him</li>
+    <li>storyStruggles->tries to give some insight into new, exciting ingredients</li>
+    <li>storyStruggles->aims to explore the world of bold, innovative ingredients</li>
+    <li>storyStruggles->delves into the discovery of fresh and thrilling flavours</li>
+    <li>storyStruggles->seeks to uncover the secrets of unique and exotic ingredients</li>
+    <li>storyStruggles->offers a peek into the realm of vibrant, unfamiliar ingredients</li>
+    <li>storyStruggles->takes a deep dive into discovering exciting, novel ingredients</li>
+    <li>storyStruggles->strives to illuminate the potential of new and adventurous ingredients</li>
+    <li>storyStruggles->embarks on a journey to reveal the magic of undiscovered culinary gems</li>
+    <li>storyStruggles->provides a fresh perspective on using innovative and tantalizing ingredients</li>
+    <li>storyStruggles->ventures into the uncharted territory of intriguing, new ingredients</li>
+    <li>storyStruggles->showcases the allure and versatility of bold, underexplored ingredients</li>
+    <li>chef->chef</li>
+    <li>chef->culinary artist</li>
+    <li>chef->gastronomer</li>
+    <li>chef->head cook</li>
+    <li>chef->kitchen maestro</li>
+    <li>chef->cuisine expert</li>
+    <li>chef->pastry chef</li>
+    <li>chef->sous chef</li>
+    <li>chef->food specialist</li>
+    <li>chef->gourmet chef</li>
+    <li>writingQualityAdjective(quality==6)->remarkably well-written</li>
+    <li>writingQualityAdjective(quality==5)->smart and insightful</li>
+    <li>writingQualityAdjective(quality==4)->thoughtful and eloquent</li>
+    <li>writingQualityAdjective(quality==3)->well-written</li>
+    <li>writingQualityAdjective(quality==2)->mediocre</li>
+    <li>writingQualityAdjective(quality==1)->poorly-written</li>
+    <li>writingQualityAdjective(quality==0)->nearly-incoherent</li>
+    <li>writingQualitySentence(quality[greater_than]4)->It is [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)->It is [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->It is [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc->a thoughtful exploration of the culinary spirit</li>
+    <li>excellentDesc->deeply insightful about the complexity of cooking</li>
+    <li>excellentDesc->tightly-written and rich with exotic creations</li>
+    <li>excellentDesc->creative and original</li>
+    <li>excellentDesc->wildly original and remarkably well-crafted</li>
+    <li>excellentDesc->filled with relatable humorous kitchen anecdotes</li>
+    <li>excellentExtra->. Each recipe's description flows naturally into the next</li>
+    <li>excellentExtra->. It is a page-turner and very hard to put down, each recipe better than the previous one</li>
+    <li>excellentExtra->. Its recipes constantly blow the reader's mind</li>
+    <li>decentDesc->a decent dish collection</li>
+    <li>decentDesc->interesting and engaging, with neat culinary ideas</li>
+    <li>decentDesc->focused on one interesting culinary technique</li>
+    <li>decentDesc->somewhat humorous from time to time</li>
+    <li>decentDesc->appealing to a certain type of cook</li>
+    <li>decentExtra-> but has some awful cooking omissions</li>
+    <li>decentExtra-> but its recipes are often hard to follow</li>
+    <li>decentExtra-> but is riddled with cooking errors</li>
+    <li>decentExtra-> but lacks any deep complexity to its recipes</li>
+    <li>decentExtra-> but the recipes are trite and simplistic</li>
+    <li>decentExtra-> but the author constantly uses words inappropriately in an attempt to sound smart</li>
+    <li>decentExtra-> but there is a huge text wall detailing the author's inane travel experiences before each recipe. Just give us the recipe!</li>
+    <li>decentExtra-> but the writing is excessively flowery</li>
+    <li>decentExtra-> but many of the ingredients on its recipes are unnecessary and add nothing to their flavours</li>
+    <li>awfulDesc->very poorly written, as if created by an amateur chef,</li>
+    <li>awfulDesc->written by someone who should never work in a kitchen</li>
+    <li>awfulDesc->full of irrelevant anecdotes that add nothing to the dish being described</li>
+    <li>awfulDesc->hard to follow</li>
+    <li>awfulDesc->lacking in engaging dishes</li>
+    <li>awfulDesc->presenting very bizarre dishes, yet unoriginal</li>
+    <li>awfulDesc->far, far too long, filled with redundant recipes</li>
+    <li>awfulExtra-> and the recipes are borderline incoherent</li>
+    <li>awfulExtra-> and the recipes are extremely hard to follow</li>
+    <li>awfulExtra-> and some of the recipes sound like they would outright kill you</li>
+    <li>awfulExtra-> and the recipes lack any sense of theme or meaning</li>
+    <li>awfulExtra-> and its recipes don't present any interesting ideas at all</li>
+    <li>awfulExtra-> and its recipes are bland and tasteless</li>
+    <li>awfulExtra-> and by the looks of it it's basically a guide to getting food poisoning</li>
+    <li>awfulExtra-> and it tends to substitute ingredients for lower-quality alternatives</li>
+    <li>maybe_date-></li>
+    <li>maybe_date->The book was published [date_form].</li>
+    <li>maybe_date->The text was first printed [date_form].</li>
+    <li>maybe_date->It's unclear exactly when the book was written.</li>
+    <li>date_form->recently</li>
+    <li>date_form->many centuries ago</li>
+    <li>date_form->on the [date]</li>
+    <li>date_form->in [date_season]</li>
+    <li>bookType(p=4)->cookbook</li>
+    <li>bookType(p=2)->recipe book</li>
+    <li>bookType->culinary guide</li>
+    <li>bookType->recipe handbook</li>
+    <li>bookType->kitchen guide</li>
+    <li>bookType->cuisine guide</li>
+    <li>bookType->cooking reference</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [writingQualityAdjective] [bookType] [follows] [chef] [protagHe] [storyStruggles] [writingQualitySentence] [maybe_date] [greater_than] [excellentDesc] [excellentExtra] [less_than] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] [date_form] [date] [date_season] -->
+  <VCEV_CookingBook_Description.rulePack.rulesStrings>
+    <li>desc-&gt;Ce [bookType] [writingQualityAdjective] [follows] d'un [chef] qui [storyStruggles]. [writingQualitySentence]. [maybe_date]\n\nUne fois lu, ce livre donne au lecteur un nouvel ingrédient ou plat préféré, puis il est détruit.</li>
+    <li>follows-&gt;présente les recettes</li>
+    <li>follows-&gt;rassemble les recettes</li>
+    <li>storyStruggles-&gt;tente de faire découvrir des ingrédients nouveaux et passionnants</li>
+    <li>storyStruggles-&gt;veut explorer le monde des ingrédients audacieux et innovants</li>
+    <li>storyStruggles-&gt;part à la découverte de saveurs fraîches et palpitantes</li>
+    <li>storyStruggles-&gt;cherche à percer les secrets d'ingrédients uniques et exotiques</li>
+    <li>storyStruggles-&gt;entrouvre la porte d'un monde d'ingrédients éclatants et méconnus</li>
+    <li>storyStruggles-&gt;plonge dans la découverte d'ingrédients nouveaux et passionnants</li>
+    <li>storyStruggles-&gt;s'efforce de révéler le potentiel d'ingrédients nouveaux et audacieux</li>
+    <li>storyStruggles-&gt;se lance dans un voyage pour révéler la magie de trésors culinaires inconnus</li>
+    <li>storyStruggles-&gt;porte un regard neuf sur l'usage d'ingrédients innovants et alléchants</li>
+    <li>storyStruggles-&gt;s'aventure en terre inconnue, parmi des ingrédients nouveaux et intrigants</li>
+    <li>storyStruggles-&gt;montre l'attrait et la polyvalence d'ingrédients audacieux et peu explorés</li>
+    <li>chef-&gt;chef</li>
+    <li>chef-&gt;artiste culinaire</li>
+    <li>chef-&gt;gastronome</li>
+    <li>chef-&gt;chef cuisinier</li>
+    <li>chef-&gt;maestro des fourneaux</li>
+    <li>chef-&gt;expert culinaire</li>
+    <li>chef-&gt;pâtissier</li>
+    <li>chef-&gt;sous-chef</li>
+    <li>chef-&gt;spécialiste de la gastronomie</li>
+    <li>chef-&gt;chef gourmet</li>
+    <li>writingQualityAdjective(quality==6)-&gt;remarquablement écrit</li>
+    <li>writingQualityAdjective(quality==5)-&gt;intelligent et perspicace</li>
+    <li>writingQualityAdjective(quality==4)-&gt;réfléchi et éloquent</li>
+    <li>writingQualityAdjective(quality==3)-&gt;bien écrit</li>
+    <li>writingQualityAdjective(quality==2)-&gt;médiocre</li>
+    <li>writingQualityAdjective(quality==1)-&gt;mal écrit</li>
+    <li>writingQualityAdjective(quality==0)-&gt;presque incohérent</li>
+    <li>writingQualitySentence(quality[greater_than]4)-&gt;C'est [excellentDesc][excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]5,quality[greater_than]1)-&gt;C'est [decentDesc][decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc][awfulExtra]</li>
+    <li>excellentDesc-&gt;une exploration réfléchie de l'esprit culinaire</li>
+    <li>excellentDesc-&gt;une analyse très fine de la complexité de la cuisine</li>
+    <li>excellentDesc-&gt;un texte dense et riche en créations exotiques</li>
+    <li>excellentDesc-&gt;créatif et original</li>
+    <li>excellentDesc-&gt;d'une originalité folle et remarquablement construit</li>
+    <li>excellentDesc-&gt;plein d'anecdotes de cuisine drôles et parlantes</li>
+    <li>excellentExtra-&gt;. La description de chaque recette s'enchaîne naturellement avec la suivante</li>
+    <li>excellentExtra-&gt;. Impossible de le lâcher : chaque recette est meilleure que la précédente</li>
+    <li>excellentExtra-&gt;. Ses recettes ne cessent d'épater le lecteur</li>
+    <li>decentDesc-&gt;un recueil de plats correct</li>
+    <li>decentDesc-&gt;intéressant et prenant, avec de bonnes idées culinaires</li>
+    <li>decentDesc-&gt;centré sur une technique culinaire intéressante</li>
+    <li>decentDesc-&gt;parfois assez drôle</li>
+    <li>decentDesc-&gt;fait pour plaire à un certain type de cuisinier</li>
+    <li>decentExtra-&gt;, mais il comporte de terribles oublis</li>
+    <li>decentExtra-&gt;, mais ses recettes sont souvent difficiles à suivre</li>
+    <li>decentExtra-&gt;, mais il est truffé d'erreurs de cuisine</li>
+    <li>decentExtra-&gt;, mais ses recettes manquent de profondeur</li>
+    <li>decentExtra-&gt;, mais ses recettes sont banales et simplistes</li>
+    <li>decentExtra-&gt;, mais l'auteur emploie sans cesse des mots à tort pour paraître intelligent</li>
+    <li>decentExtra-&gt;, mais chaque recette est précédée d'un énorme pavé sur les voyages insipides de l'auteur. Donnez-nous juste la recette !</li>
+    <li>decentExtra-&gt;, mais le style est beaucoup trop fleuri</li>
+    <li>decentExtra-&gt;, mais beaucoup d'ingrédients de ses recettes sont inutiles et n'apportent rien au goût</li>
+    <li>awfulDesc-&gt;très mal écrit, comme par un cuisinier amateur,</li>
+    <li>awfulDesc-&gt;écrit par quelqu'un qui ne devrait jamais travailler en cuisine</li>
+    <li>awfulDesc-&gt;plein d'anecdotes hors sujet qui n'apportent rien au plat décrit</li>
+    <li>awfulDesc-&gt;difficile à suivre</li>
+    <li>awfulDesc-&gt;pauvre en plats intéressants</li>
+    <li>awfulDesc-&gt;rempli de plats très bizarres, mais sans originalité</li>
+    <li>awfulDesc-&gt;bien, bien trop long, et rempli de recettes redondantes</li>
+    <li>awfulExtra-&gt; et les recettes frisent l'incohérence</li>
+    <li>awfulExtra-&gt; et les recettes sont extrêmement difficiles à suivre</li>
+    <li>awfulExtra-&gt; et certaines recettes semblent pouvoir vous tuer sur le coup</li>
+    <li>awfulExtra-&gt; et les recettes n'ont ni thème ni sens</li>
+    <li>awfulExtra-&gt; et ses recettes ne présentent aucune idée intéressante</li>
+    <li>awfulExtra-&gt; et ses recettes sont fades et insipides</li>
+    <li>awfulExtra-&gt; et, à première vue, c'est surtout un guide pour s'intoxiquer</li>
+    <li>awfulExtra-&gt; et il a tendance à remplacer les ingrédients par d'autres de moindre qualité</li>
+    <li>maybe_date-&gt;</li>
+    <li>maybe_date-&gt;Le livre a été publié [date_form].</li>
+    <li>maybe_date-&gt;Le texte a été imprimé pour la première fois [date_form].</li>
+    <li>maybe_date-&gt;On ne sait pas exactement quand le livre a été écrit.</li>
+    <li>date_form-&gt;récemment</li>
+    <li>date_form-&gt;il y a bien des siècles</li>
+    <li>date_form-&gt;le [date]</li>
+    <li>date_form-&gt;en [date_season]</li>
+    <li>bookType(p=4)-&gt;livre de cuisine</li>
+    <li>bookType(p=2)-&gt;livre de recettes</li>
+    <li>bookType-&gt;guide culinaire</li>
+    <li>bookType-&gt;manuel de recettes</li>
+    <li>bookType-&gt;guide de cuisine</li>
+    <li>bookType-&gt;guide gastronomique</li>
+    <li>bookType-&gt;ouvrage de référence culinaire</li>
+  </VCEV_CookingBook_Description.rulePack.rulesStrings>
+
+</LanguageData>

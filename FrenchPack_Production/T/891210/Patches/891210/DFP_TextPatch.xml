@@ -4,7 +4,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/ThingDef[defName="talias_FermentingBarrel"]//optionalNames/li[normalize-space(.)="Vodka Drum"]</xpath>
-    <value><li>tonneau de vodka</li></value>
+    <value><li>cuve de vodka</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
@@ -19,7 +19,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/ThingDef[defName="talias_FermentingBarrel"]//optionalNames/li[normalize-space(.)="Whiskey Cask"]</xpath>
-    <value><li>tonneau de whisky</li></value>
+    <value><li>fût de whisky</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

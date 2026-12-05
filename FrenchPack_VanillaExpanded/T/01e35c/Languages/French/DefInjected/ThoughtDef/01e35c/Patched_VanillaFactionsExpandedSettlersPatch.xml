@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Drank chemshine-based cocktail -->
+  <!-- Contexte: ThoughtDef : nom de la pensée dans l'onglet Besoins (liste d'humeur) - court -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <VBE_ChemshineAsIngredient.stages.Drank_chemshinebased_cocktail.label>a bu un cocktail au chemshine</VBE_ChemshineAsIngredient.stages.Drank_chemshinebased_cocktail.label>
+
   <!-- EN: Yummy. -->
   <!-- Contexte: ThoughtDef : infobulle de la pensée (monologue du colon, 1re personne) -->
   <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.integrations.items) : à relire -->

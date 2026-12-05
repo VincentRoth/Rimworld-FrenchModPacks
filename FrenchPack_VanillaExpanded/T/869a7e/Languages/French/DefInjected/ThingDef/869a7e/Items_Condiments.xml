@@ -7,6 +7,33 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
   <VCE_AgaveNectar.label>nectar d'agave</VCE_AgaveNectar.label>
 
+  <!-- EN: sugar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VCE_RawSugar.label>sucre</VCE_RawSugar.label>
+
+  <!-- EN: Simple crystalline cane sugar, adds a much desired sweetness. Sugar is easily converted into energy by the body, which may result in a nice burst of energy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_RawSugar.description>Du simple sucre de canne cristallisé, qui apporte une douceur très recherchée. Le corps convertit facilement le sucre en énergie, ce qui peut donner un agréable regain de vigueur.</VCE_RawSugar.description>
+
+  <!-- EN: spices -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VCE_RawSpices.label>épices</VCE_RawSpices.label>
+
+  <!-- EN: A variety of aromatic and pungent spices, adds several sharp notes on the tongue and puts a bit of a pep in your step. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_RawSpices.description>Un assortiment d'épices aromatiques et piquantes, qui apporte plusieurs notes vives en bouche et un peu d'entrain.</VCE_RawSpices.description>
+
+  <!-- EN: salt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VCE_Salt.label>sel</VCE_Salt.label>
+
+  <!-- EN: Rock salt, like common salt, enhances the flavor profile of other ingredients it is cooked with. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_Salt.description>Le sel gemme, comme le sel ordinaire, rehausse la saveur des ingrédients avec lesquels on le cuisine.</VCE_Salt.description>
+
   <!-- EN: mayo -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
@@ -19,10 +46,23 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
   <VCE_SmokeleafButter.label>beurre de smokeleaf</VCE_SmokeleafButter.label>
 
+  <!-- EN: A thickened, fatty substance made by churning milk into very thick cream, combining with smokeleaf oil and allowing it to set. Very unhealthy and hits quite a bit harder than a joint. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_SmokeleafButter.description>Une substance grasse et épaisse, obtenue en barattant du lait jusqu'à en faire une crème très épaisse, mêlée d'huile de smokeleaf puis laissée à prendre. Très mauvaise pour la santé, elle frappe bien plus fort qu'un joint.</VCE_SmokeleafButter.description>
+
   <!-- EN: chocolate syrup -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
   <VCE_ChocolateSyrup.label>sirop de chocolat</VCE_ChocolateSyrup.label>
+
+  <!-- EN: digestible resurrector nanites -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <VCE_DigestibleResurrectorNanites.label>nanites de résurrection comestibles</VCE_DigestibleResurrectorNanites.label>
+
+  <!-- EN: An extremely high tech glitterworld concoction, unsafe to drink directly due to bitter taste and a mild case of intraventricular hemorrhaging. However, when cooked properly into food, these effects inexplicably seem nullified. Any pawns with this present upon death will immediately be revived as if by miracle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_DigestibleResurrectorNanites.description>Une préparation de très haute technologie venue d'un monde avancé, dangereuse à boire telle quelle à cause de son goût amer et d'une légère hémorragie intraventriculaire. Pourtant, une fois bien cuisinée dans un plat, ces effets semblent inexplicablement disparaître. Toute personne qui en a dans l'organisme au moment de sa mort est aussitôt ramenée à la vie, comme par miracle.</VCE_DigestibleResurrectorNanites.description>
 
 </LanguageData>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Stew to Cook -->
+  <!-- Contexte: Description / infobulle -->
+  <VCE_InsertStewDesc>Ragoût à cuire</VCE_InsertStewDesc>
+
+  <!-- EN: Bring Stew -->
+  <VCE_StartStewInsertion>Apporter un ragoût</VCE_StartStewInsertion>
+
+  <!-- EN: Bring a stew to the stew pot to start cooking -->
+  <!-- Contexte: Description / infobulle -->
+  <VCE_StartStewInsertionDesc>Apporter un ragoût à la marmite à ragoût pour lancer la cuisson</VCE_StartStewInsertionDesc>
+
+  <!-- EN: Cancel Bringing Stew -->
+  <VCE_CancelBringingStew>Annuler l'apport de ragoût</VCE_CancelBringingStew>
+
+  <!-- EN: Cancel bringing stew to the stew pot. -->
+  <!-- Contexte: Description / infobulle -->
+  <VCE_CancelBringingStewDesc>Annuler l'apport de ragoût à la marmite à ragoût.</VCE_CancelBringingStewDesc>
+
+  <!-- EN: The stew has spoiled due to a lack of fuel in the stew pot -->
+  <VCE_StewFailurePower>Le ragoût s'est gâté faute de combustible dans la marmite à ragoût</VCE_StewFailurePower>
+
+  <!-- EN: The stew is spoiling fast due to a lack of fuel in the stew pot -->
+  <VCE_StewFailurePowerWarning>Le ragoût se gâte vite, faute de combustible dans la marmite à ragoût</VCE_StewFailurePowerWarning>
+
+  <!-- EN: A simple stew is ready and waiting for pickup -->
+  <VCE_FinishedSimpleStew>Un ragoût simple est prêt et attend d'être récupéré</VCE_FinishedSimpleStew>
+
+  <!-- EN: A fine stew is ready and waiting for pickup -->
+  <VCE_FinishedFineStew>Un ragoût raffiné est prêt et attend d'être récupéré</VCE_FinishedFineStew>
+
+  <!-- EN: A lavish stew is ready and waiting for pickup -->
+  <VCE_FinishedLavishStew>Un ragoût gastronomique est prêt et attend d'être récupéré</VCE_FinishedLavishStew>
+
+</LanguageData>

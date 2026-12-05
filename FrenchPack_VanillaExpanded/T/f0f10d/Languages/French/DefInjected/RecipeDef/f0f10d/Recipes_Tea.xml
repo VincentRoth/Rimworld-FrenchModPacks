@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make fast tea -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VBE_MakeTeaFast.label>préparer du thé rapidement</VBE_MakeTeaFast.label>
+  <!-- EN: Make a pleasing, aromatic beverage prepared by steeping a bag of tea leaves in boiling water. Brewing tea in this specially prepared espresso machine is generally much faster. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VBE_MakeTeaFast.description>Prépare une boisson agréable et aromatique en faisant infuser un sachet de feuilles de thé dans de l'eau bouillante. Préparer le thé dans cette machine à expresso spécialement conçue est en général bien plus rapide.</VBE_MakeTeaFast.description>
+  <!-- EN: Making fast tea. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VBE_MakeTeaFast.jobString>Prépare rapidement du thé.</VBE_MakeTeaFast.jobString></LanguageData>

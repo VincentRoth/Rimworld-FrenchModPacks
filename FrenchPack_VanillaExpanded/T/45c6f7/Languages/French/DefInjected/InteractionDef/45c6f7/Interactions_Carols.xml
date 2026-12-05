@@ -1,0 +1,177 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: festive singing -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VCE_Speech_Carols.label>chants des fêtes</VCE_Speech_Carols.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->searching for [HolidayTreat] to share with everyone</li>
+    <li>speechtopic->how to be [AdjectiveFestive] while decorating your [HolidayDecoration]</li>
+    <li>speechtopic->using [HolidayDrink] to warm hearts and hands</li>
+    <li>speechtopic->how [WinterGame] brings families together</li>
+    <li>speechtopic->singing carols in the glow of [SourceOfLight]</li>
+    <li>speechtopic->dashing through [WinterWeather] and [WinterWeather] for holiday cheer</li>
+    <li>speechtopic->how in the holidays all are [PersonFamily] and [PersonFamily]</li>
+    <li>speechtopic->the need for [HolidayRole]s to make the season magical</li>
+    <li>speechtopic->spreading joy to [PersonFriendly]</li>
+    <li>speechtopic->uniting against [HolidayStress] with laughter and song</li>
+    <li>speechtopic->relishing [HolidayScent] in the air</li>
+    <li>speechtopic->the meaning of giving</li>
+    <li>speechtopic->the joy of togetherness</li>
+    <li>speechtopic->how to be [AdjectiveKind] without being [AdjectiveGrumpy]</li>
+    <li>speechtopic->how [AdjectiveJoyful] the celebrations are</li>
+    <li>speechtopic->[AdjectiveWintry] [WinterScene]</li>
+    <li>speechtopic->the season's [AdjectiveBright] potential</li>
+    <li>speechtopic->the [PositiveCharacteristic] of holiday traditions</li>
+    <li>speechtopic->the terrible [NegativeCharacteristic] of forgetting the season's meaning</li>
+    <li>speechtopic(p=0.25)->coming together as a community</li>
+    <li>speechtopic(p=0.25)->finding hope through shared kindness and giving</li>
+    <li>speechtopic(p=0.25)->the warmth of family and friends</li>
+    <li>speechtopic(p=0.25)->spreading joy to those in need</li>
+    <li>speechtopic(p=0.25)->triumph through togetherness</li>
+    <li>speechtopic(p=0.25)->overcoming winter's challenges with cheer</li>
+    <li>speechtopic(p=0.25)->strong bonds and hearts, lifting each other up</li>
+    <li>speechtopic(p=0.25)->the right to celebrate and embrace joy</li>
+    <li>HolidayTreat->cookies</li>
+    <li>HolidayTreat->candy canes</li>
+    <li>HolidayTreat->gingerbread</li>
+    <li>AdjectiveFestive->cheerful</li>
+    <li>AdjectiveFestive->merry</li>
+    <li>AdjectiveFestive->sparkling</li>
+    <li>HolidayDecoration->wreath</li>
+    <li>HolidayDecoration->ornaments</li>
+    <li>HolidayDecoration->tinsel</li>
+    <li>HolidayDrink->eggnog</li>
+    <li>HolidayDrink->hot cocoa</li>
+    <li>HolidayDrink->mulled cider</li>
+    <li>WinterGame->a snowball fight</li>
+    <li>WinterGame->sledding</li>
+    <li>WinterGame->ice skating</li>
+    <li>SourceOfLight->candles</li>
+    <li>SourceOfLight->a fireplace</li>
+    <li>SourceOfLight->holiday lights</li>
+    <li>WinterWeather->snow</li>
+    <li>WinterWeather->frost</li>
+    <li>WinterWeather->chilly winds</li>
+    <li>HolidayRole->gift-giver</li>
+    <li>HolidayRole->caroler</li>
+    <li>HolidayRole->storyteller</li>
+    <li>PersonFriendly->neighbors</li>
+    <li>PersonFriendly->friends</li>
+    <li>PersonFriendly->children</li>
+    <li>HolidayStress->last-minute shopping</li>
+    <li>HolidayStress->tangled lights</li>
+    <li>HolidayScent->pine</li>
+    <li>HolidayScent->cinnamon</li>
+    <li>HolidayScent->peppermint</li>
+    <li>AdjectiveWintry->frosty</li>
+    <li>AdjectiveWintry->snowy</li>
+    <li>AdjectiveWintry->crisp</li>
+    <li>WinterScene->snowy forests</li>
+    <li>WinterScene->icy lakes</li>
+    <li>WinterScene->starry nights</li>
+    <li>AdjectiveBright->shining</li>
+    <li>AdjectiveBright->brilliant</li>
+    <li>AdjectiveBright->dazzling</li>
+    <li>PositiveCharacteristic->warmth</li>
+    <li>PositiveCharacteristic->kindness</li>
+    <li>PositiveCharacteristic->generosity</li>
+    <li>NegativeCharacteristic->greed</li>
+    <li>NegativeCharacteristic->selfishness</li>
+    <li>NegativeCharacteristic->forgetfulness</li>
+    <li>AdjectiveKind->gentle</li>
+    <li>AdjectiveKind->loving</li>
+    <li>AdjectiveKind->warm-hearted</li>
+    <li>AdjectiveGrumpy->bitter</li>
+    <li>AdjectiveGrumpy->cold</li>
+    <li>AdjectiveGrumpy->harsh</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] [HolidayTreat] [AdjectiveFestive] [HolidayDecoration] [HolidayDrink] [WinterGame] [SourceOfLight] [WinterWeather] [PersonFamily] [HolidayRole] [PersonFriendly] [HolidayStress] [HolidayScent] [AdjectiveKind] [AdjectiveGrumpy] [AdjectiveJoyful] [AdjectiveWintry] [WinterScene] [AdjectiveBright] [PositiveCharacteristic] [NegativeCharacteristic] -->
+  <VCE_Speech_Carols.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;la quête de [HolidayTreat] à partager avec tous</li>
+    <li>speechtopic-&gt;l'art d'être [AdjectiveFestive] en décorant [HolidayDecoration]</li>
+    <li>speechtopic-&gt;l'usage de [HolidayDrink] pour réchauffer les cœurs et les mains</li>
+    <li>speechtopic-&gt;la façon dont [WinterGame] rapproche les familles</li>
+    <li>speechtopic-&gt;l'art de chanter des chants de fête à la lueur [SourceOfLight]</li>
+    <li>speechtopic-&gt;une course à travers [WinterWeather] et [WinterWeather] pour la joie des fêtes</li>
+    <li>speechtopic-&gt;la façon dont, pendant les fêtes, chacun devient [PersonFamily] ou [PersonFamily] pour les autres</li>
+    <li>speechtopic-&gt;la nécessité d'avoir des [HolidayRole] pour rendre la saison magique</li>
+    <li>speechtopic-&gt;la joie à répandre auprès [PersonFriendly]</li>
+    <li>speechtopic-&gt;l'union contre [HolidayStress] par le rire et le chant</li>
+    <li>speechtopic-&gt;l'odeur [HolidayScent] dans l'air</li>
+    <li>speechtopic-&gt;la signification du don</li>
+    <li>speechtopic-&gt;la joie d'être ensemble</li>
+    <li>speechtopic-&gt;l'art d'être [AdjectiveKind] sans être [AdjectiveGrumpy]</li>
+    <li>speechtopic-&gt;l'ambiance [AdjectiveJoyful] des célébrations</li>
+    <li>speechtopic-&gt;la beauté des [WinterScene]</li>
+    <li>speechtopic-&gt;la promesse [AdjectiveBright] de la saison</li>
+    <li>speechtopic-&gt;la [PositiveCharacteristic] des traditions des fêtes</li>
+    <li>speechtopic-&gt;la terrible [NegativeCharacteristic] qui fait oublier le sens de la saison</li>
+    <li>speechtopic(p=0.25)-&gt;la réunion de toute la communauté</li>
+    <li>speechtopic(p=0.25)-&gt;l'espoir trouvé dans la bonté et le partage</li>
+    <li>speechtopic(p=0.25)-&gt;la chaleur de la famille et des amis</li>
+    <li>speechtopic(p=0.25)-&gt;la joie à répandre auprès des plus démunis</li>
+    <li>speechtopic(p=0.25)-&gt;la victoire par l'union</li>
+    <li>speechtopic(p=0.25)-&gt;la bonne humeur face aux épreuves de l'hiver</li>
+    <li>speechtopic(p=0.25)-&gt;la force des liens et des cœurs qui se soutiennent</li>
+    <li>speechtopic(p=0.25)-&gt;la liberté de célébrer et d'accueillir la joie</li>
+    <li>HolidayTreat-&gt;biscuits</li>
+    <li>HolidayTreat-&gt;sucres d'orge</li>
+    <li>HolidayTreat-&gt;pain d'épices</li>
+    <li>AdjectiveFestive-&gt;de bonne humeur</li>
+    <li>AdjectiveFestive-&gt;d'humeur festive</li>
+    <li>AdjectiveFestive-&gt;dans l'esprit des fêtes</li>
+    <li>HolidayDecoration-&gt;la couronne</li>
+    <li>HolidayDecoration-&gt;les décorations</li>
+    <li>HolidayDecoration-&gt;les guirlandes</li>
+    <li>HolidayDrink-&gt;lait de poule</li>
+    <li>HolidayDrink-&gt;chocolat chaud</li>
+    <li>HolidayDrink-&gt;cidre chaud épicé</li>
+    <li>WinterGame-&gt;une bataille de boules de neige</li>
+    <li>WinterGame-&gt;la luge</li>
+    <li>WinterGame-&gt;le patin à glace</li>
+    <li>SourceOfLight-&gt;des bougies</li>
+    <li>SourceOfLight-&gt;d'un feu de cheminée</li>
+    <li>SourceOfLight-&gt;des guirlandes lumineuses</li>
+    <li>WinterWeather-&gt;la neige</li>
+    <li>WinterWeather-&gt;le givre</li>
+    <li>WinterWeather-&gt;les vents glacés</li>
+    <li>HolidayRole-&gt;porteurs de cadeaux</li>
+    <li>HolidayRole-&gt;chanteurs</li>
+    <li>HolidayRole-&gt;conteurs</li>
+    <li>PersonFriendly-&gt;des voisins</li>
+    <li>PersonFriendly-&gt;des amis</li>
+    <li>PersonFriendly-&gt;des enfants</li>
+    <li>HolidayStress-&gt;les achats de dernière minute</li>
+    <li>HolidayStress-&gt;les guirlandes emmêlées</li>
+    <li>HolidayScent-&gt;du pin</li>
+    <li>HolidayScent-&gt;de la cannelle</li>
+    <li>HolidayScent-&gt;de la menthe poivrée</li>
+    <li>AdjectiveJoyful-&gt;joyeuse</li>
+    <li>AdjectiveJoyful-&gt;chaleureuse</li>
+    <li>AdjectiveJoyful-&gt;lumineuse</li>
+    <li>WinterScene-&gt;forêts enneigées</li>
+    <li>WinterScene-&gt;lacs gelés</li>
+    <li>WinterScene-&gt;nuits étoilées</li>
+    <li>AdjectiveBright-&gt;radieuse</li>
+    <li>AdjectiveBright-&gt;éclatante</li>
+    <li>AdjectiveBright-&gt;éblouissante</li>
+    <li>PositiveCharacteristic-&gt;chaleur</li>
+    <li>PositiveCharacteristic-&gt;bonté</li>
+    <li>PositiveCharacteristic-&gt;générosité</li>
+    <li>NegativeCharacteristic-&gt;cupidité</li>
+    <li>NegativeCharacteristic-&gt;indifférence</li>
+    <li>NegativeCharacteristic-&gt;négligence</li>
+    <li>AdjectiveKind-&gt;aimable</li>
+    <li>AdjectiveKind-&gt;tendre</li>
+    <li>AdjectiveKind-&gt;sensible</li>
+    <li>AdjectiveGrumpy-&gt;acerbe</li>
+    <li>AdjectiveGrumpy-&gt;revêche</li>
+    <li>AdjectiveGrumpy-&gt;maussade</li>
+  </VCE_Speech_Carols.logRulesInitiator.rulesStrings>
+
+</LanguageData>

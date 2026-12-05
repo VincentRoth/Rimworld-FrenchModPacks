@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: harvest sand crops -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <VCE_HarvestSandy.label>récolter les cultures de sable</VCE_HarvestSandy.label>
+
+  <!-- EN: harvest sand -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <VCE_HarvestSandy.verb>récolter sur le sable</VCE_HarvestSandy.verb>
+
+  <!-- EN: harvesting sand -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <VCE_HarvestSandy.gerund>cueille sur le sable</VCE_HarvestSandy.gerund>
+
+  <!-- EN: sow sand crops -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VCE_SowSandy.label>semer des cultures de sable</VCE_SowSandy.label>
+
+  <!-- EN: sow sand -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <VCE_SowSandy.verb>semer sur le sable</VCE_SowSandy.verb>
+
+  <!-- EN: sowing sand -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <VCE_SowSandy.gerund>sème sur le sable</VCE_SowSandy.gerund>
+
+  <!-- EN: harvest flowers -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VCE_HarvestFlowerGarden.label>récolter des fleurs</VCE_HarvestFlowerGarden.label>
+
+  <!-- EN: harvest flowers -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <VCE_HarvestFlowerGarden.verb>récolter des fleurs</VCE_HarvestFlowerGarden.verb>
+
+  <!-- EN: harvesting flowers -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <VCE_HarvestFlowerGarden.gerund>cueille des fleurs</VCE_HarvestFlowerGarden.gerund>
+
+  <!-- EN: sow flowers -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VCE_SowFlowerGarden.label>semer des fleurs</VCE_SowFlowerGarden.label>
+
+  <!-- EN: sow flowers -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <VCE_SowFlowerGarden.verb>semer des fleurs</VCE_SowFlowerGarden.verb>
+
+  <!-- EN: sowing flowers -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <VCE_SowFlowerGarden.gerund>sème des fleurs</VCE_SowFlowerGarden.gerund>
+
+</LanguageData>

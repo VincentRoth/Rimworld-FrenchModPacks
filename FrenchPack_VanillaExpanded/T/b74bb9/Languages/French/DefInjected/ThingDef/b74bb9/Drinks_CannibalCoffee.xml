@@ -13,4 +13,13 @@
   <!-- Auto (mémoire de traduction, autre mod : dubwise.dubsbadhygiene) : à relire -->
   <VBE_CannibalCoffee.ingestible.ingestReportString>Boit {0}.</VBE_CannibalCoffee.ingestible.ingestReportString>
 
+  <!-- EN: cannibal coffee -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <VBE_CannibalCoffee.label>café cannibale</VBE_CannibalCoffee.label>
+
+  <!-- EN: For a very particular… refined coffee drinker. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VBE_CannibalCoffee.description>Pour un amateur de café très particulier... et raffiné.</VBE_CannibalCoffee.description>
+
 </LanguageData>
