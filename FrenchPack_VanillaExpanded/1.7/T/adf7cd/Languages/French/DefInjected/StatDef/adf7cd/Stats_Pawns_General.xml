@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hunger rate factor -->
+  <!-- Contexte: StatDef : nom de statistique affiché à gauche de la valeur (fiche d'objet, panneaux de stats, onglets du châssis/équipement) - la valeur est sur la même ligne : rester COURT -->
+  <!-- Limite: ~22 car. (EN: 18) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : ebsg.framework) : à relire -->
+  <VRE_HungerRateFactor.label>facteur de faim</VRE_HungerRateFactor.label>
+
+</LanguageData>

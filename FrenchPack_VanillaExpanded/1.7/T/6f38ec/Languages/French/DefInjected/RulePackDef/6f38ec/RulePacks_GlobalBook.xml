@@ -345,7 +345,6 @@
    -->
   <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
   <!-- Conserver tels quels : [Color] [AdjectiveBadass] [AdjectiveAngsty] [depicts] [image] [depiction] [ConceptAny] [TerrainFeature] [Vegetable] [Game] [Animal] [Gore] [NaturalObject] [Enemy] [Community] [Character] [NamePerson] [Weapon] [AdjectiveFriendly] [PersonJob] [Apparel] [ConceptPositive] [bookstyle_adj] [bookstyle] [book] [ShootingSkill] [AnimalsSkill] [ArtSkill] [ConstructionSkill] [CookingSkill] [CraftingSkill] [GrowingSkill] [IntellectualSkill] [MedicalSkill] [MeleeSkill] [MiningSkill] [SocialSkill] [newspaper] [tale_noun] [DATE] [Books] [maybe_adjective] [AdjectiveLarge] [PeopleBadass] [Adjective] [Noun] [Digit] [maybe_letter] [RomanNumeral] [ANYPAWN_nameIndef] [maybe_a] [Trans] -->
-  <!-- Inutilisé en 1.6 (les recettes produisent le manuel du jeu) : anglais recopié, décision du 04/12/2026 -->
   <VBE_BookUtility.rulePack.rulesStrings>
     <li>maybe_adjective-&gt;</li>
     <li>maybe_adjective-&gt;[Color]</li>

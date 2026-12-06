@@ -145,6 +145,8 @@
     <li IfModActive="rh2.cpers.arrest.here">1.7/T/06b931</li>
     <!-- ainoa.storyteller -->
     <li IfModActive="ainoa.storyteller">1.7/T/eea400</li>
+    <!-- wht.autoresourcepermit -->
+    <li IfModActive="wht.autoresourcepermit">1.7/T/4d2f0c</li>
     <!-- maxpaynes.autofactionroads -->
     <li IfModActive="maxpaynes.autofactionroads">1.7/T/ca96b7</li>
     <!-- mlie.betterbeggars -->
@@ -267,9 +269,13 @@
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="ferny.progressionhospitality">1.7/T/7c3e95</li>
     <!-- commun adamas.storefront + orion.hospitality -->
     <li IfModActive="adamas.storefront,orion.hospitality">1.7/T/8d8aeb</li>
+    <!-- orion.cashregister avec cruesoe.progressionlesshospitality -->
+    <li IfModActive="orion.cashregister" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/8de29b</li>
     <!-- adamas.hospital avec ferny.betterarchitect -->
     <li IfModActive="adamas.hospital" IfModActiveAll="ferny.betterarchitect">1.7/T/abafc9</li>
     <!-- adamas.vendingmachines sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="adamas.vendingmachines" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/c3727c</li>
+    <!-- orion.cashregister avec ferny.progressionhospitality -->
+    <li IfModActive="orion.cashregister" IfModActiveAll="ferny.progressionhospitality">1.7/T/e7c0fa</li>
   </v1.7>
 </loadFolders>

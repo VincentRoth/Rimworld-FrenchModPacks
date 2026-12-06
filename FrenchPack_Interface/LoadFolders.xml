@@ -259,6 +259,8 @@
     <li IfModActive="ilyvion.loadingprogress">1.7/T/e0b007</li>
     <!-- zal.lwmfuelfilter -->
     <li IfModActive="zal.lwmfuelfilter">1.7/T/bb124e</li>
+    <!-- firework.mechgrouprenamecaravanlist -->
+    <li IfModActive="firework.mechgrouprenamecaravanlist">1.7/T/38d513</li>
     <!-- rabiosus.minesight -->
     <li IfModActive="rabiosus.minesight">1.7/T/99bdab</li>
     <!-- astryl.modernnotifications -->
@@ -275,6 +277,8 @@
     <li IfModActive="spacemoth.oreoverlay">1.7/T/3ee145</li>
     <!-- jomar.pawncompatibilityeditor -->
     <li IfModActive="jomar.pawncompatibilityeditor">1.7/T/777e7a</li>
+    <!-- local.pawndepth -->
+    <li IfModActive="local.pawndepth">1.7/T/f5485a</li>
     <!-- segaswolf.pawneditor.fork -->
     <li IfModActive="segaswolf.pawneditor.fork">1.7/T/fd2c0b</li>
     <!-- taranchuk.performanceoptimizer -->
@@ -363,5 +367,9 @@
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,sandy.rpgstyleinventory.avilmask.revamped">1.7/T/b7e820</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/d72eae</li>
+    <!-- name.krypt.rimworld.pawntablegrouped sans fluffy.worktab -->
+    <li IfModActive="name.krypt.rimworld.pawntablegrouped" IfModNotActive="fluffy.worktab">1.7/T/d9fe4e</li>
+    <!-- name.krypt.rimworld.pawntablegrouped avec fluffy.worktab -->
+    <li IfModActive="fluffy.worktab" IfModActiveAll="name.krypt.rimworld.pawntablegrouped">1.7/T/ebd37e</li>
   </v1.7>
 </loadFolders>

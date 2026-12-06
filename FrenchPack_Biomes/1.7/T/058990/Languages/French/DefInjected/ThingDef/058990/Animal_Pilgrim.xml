@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pilgrim -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <DA_Pilgrim.label>pèlerin</DA_Pilgrim.label>
+
+  <!-- EN: claws -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_Pilgrim.tools.claws.label>griffes</DA_Pilgrim.tools.claws.label>
+
+  <!-- EN: beak -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_Pilgrim.tools.beak.label>bec</DA_Pilgrim.tools.beak.label>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_Pilgrim.tools.head.label>tête</DA_Pilgrim.tools.head.label>
+
+</LanguageData>

@@ -247,6 +247,8 @@
     <li IfModActive="excalibar.dmscraftable">1.7/T/c4fd53</li>
     <!-- rhodacordex.enemy.mobiledragoon.restored -->
     <li IfModActive="rhodacordex.enemy.mobiledragoon.restored">1.7/T/43dc37</li>
+    <!-- rhodacordex.enemy.mobiledragoon.restored17 -->
+    <li IfModActive="rhodacordex.enemy.mobiledragoon.restored17">1.7/T/df8191</li>
     <!-- aoba.exosuit.framework -->
     <li IfModActive="aoba.exosuit.framework">1.7/T/61cb75</li>
     <!-- cn.amorphousarmor -->
@@ -341,6 +343,8 @@
     <li IfModActive="xmb.ancientthreat.mo" IfModActiveAll="ferny.progressionattire">1.7/T/2773c3</li>
     <!-- aoba.fortress.industrial avec ceteam.combatextended -->
     <li IfModActive="ceteam.combatextended" IfModActiveAll="aoba.fortress.industrial">1.7/T/2a99e1</li>
+    <!-- commun rhodacordex.enemy.mobiledragoon.restored + rhodacordex.enemy.mobiledragoon.restored17 -->
+    <li IfModActive="rhodacordex.enemy.mobiledragoon.restored,rhodacordex.enemy.mobiledragoon.restored17">1.7/T/2e3e16</li>
     <!-- commun aoba.deadmanswitch.core + cephalopod.deadmanswitch.synthriada -->
     <li IfModActive="aoba.deadmanswitch.core,cephalopod.deadmanswitch.synthriada">1.7/T/2f7de8</li>
     <!-- aoba.deadmanswitch.mobiledragoon avec aoba.deadmanswitch.core -->
@@ -359,6 +363,8 @@
     <li IfModActive="xmb.ancienthydroponicfarmfacilities.mo" IfModNotActive="ferny.betterarchitect">1.7/T/402ab7</li>
     <!-- aoba.fortress.industrial.concrete sans aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial.concrete" IfModNotActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete.teddy.extension.patch">1.7/T/4704d2</li>
+    <!-- aoba.fortress.industrial.citadel avec ceteam.combatextended sans aoba.fortress.industrial.nucleardawn + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
+    <li IfModActive="ceteam.combatextended" IfModActiveAll="aoba.fortress.industrial.citadel" IfModNotActive="aoba.fortress.industrial.nucleardawn,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse">1.7/T/57fe1c</li>
     <!-- aoba.deadmanswitch.ancientcorps avec aoba.deadmanswitch.core -->
     <li IfModActive="aoba.deadmanswitch.ancientcorps" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/5a257c</li>
     <!-- aoba.fortress.industrial.concrete sans aoba.fortress.industrial -->
@@ -367,6 +373,8 @@
     <li IfModActive="aoba.fortress.industrial" IfModActiveAll="gy.ppextend">1.7/T/5ce378</li>
     <!-- commun aoba.fortress.industrial.concrete + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch">1.7/T/5cf3b1</li>
+    <!-- aoba.fortress.industrial.citadel sans aoba.fortress.industrial.nucleardawn + ceteam.combatextended + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
+    <li IfModActive="aoba.fortress.industrial.citadel" IfModNotActive="aoba.fortress.industrial.nucleardawn,ceteam.combatextended,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse">1.7/T/6672cd</li>
     <!-- commun aoba.deadmanswitch.ancientcorps + rimthunder.core -->
     <li IfModActive="aoba.deadmanswitch.ancientcorps,rimthunder.core">1.7/T/67030b</li>
     <!-- commun aoba.deadmanswitch.ancientcorps + aoba.deadmanswitch.core -->
@@ -403,8 +411,6 @@
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.factory.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete">1.7/T/ac72fc</li>
     <!-- aoba.deadmanswitch.expedition avec aoba.deadmanswitch.core -->
     <li IfModActive="aoba.deadmanswitch.expedition" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/b1d8c8</li>
-    <!-- aoba.fortress.industrial.citadel sans aoba.fortress.industrial.nucleardawn + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
-    <li IfModActive="aoba.fortress.industrial.citadel" IfModNotActive="aoba.fortress.industrial.nucleardawn,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse">1.7/T/b61d92</li>
     <!-- aoba.deadmanswitch.expedition sans vanillaexpanded.gravship -->
     <li IfModActive="aoba.deadmanswitch.expedition" IfModNotActive="vanillaexpanded.gravship">1.7/T/bc5f4c</li>
     <!-- aoba.fortress.industrial.concrete.teddy.extension.patch sans aoba.fortress.industrial + daniangione.ultimatepatcher.concrete -->
@@ -429,6 +435,8 @@
     <li IfModActive="aoba.fortress.industrial,aoba.motorization.engine">1.7/T/dcbfe7</li>
     <!-- aoba.fortress.industrial.concrete.teddy.factory.patch sans daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.factory.patch" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/dd2d68</li>
+    <!-- aoba.fortress.industrial.citadel avec aoba.fortress.industrial.nucleardawn + ceteam.combatextended + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
+    <li IfModActive="aoba.fortress.industrial.nucleardawn,ceteam.combatextended,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse" IfModActiveAll="aoba.fortress.industrial.citadel">1.7/T/e18a25</li>
     <!-- xmb.ancientthreat.mo avec cruesoe.progressionlessattire -->
     <li IfModActive="xmb.ancientthreat.mo" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/e4e13c</li>
     <!-- aoba.fortress.industrial sans vanillaquestsexpanded.ancients -->

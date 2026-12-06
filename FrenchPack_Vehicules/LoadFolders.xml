@@ -141,6 +141,8 @@
     <li IfModActive="smashphil.vehicleframework">1.7/T/060364</li>
     <!-- nuanki.localflight -->
     <li IfModActive="nuanki.localflight">1.7/T/d1cabc</li>
+    <!-- farxmai2.vanilladeconstructablevehicles -->
+    <li IfModActive="farxmai2.vanilladeconstructablevehicles">1.7/T/043d98</li>
     <!-- tgbm.vve.secondary.weapons -->
     <li IfModActive="tgbm.vve.secondary.weapons">1.7/T/25c032</li>
     <!-- bladebro79.vvedeconstructrandomizedloot -->
@@ -149,6 +151,8 @@
     <li IfModActive="tlupatac.vveraid">1.7/T/edb9f8</li>
     <!-- idontevenreally.wannadothis.anymore -->
     <li IfModActive="idontevenreally.wannadothis.anymore">1.7/T/c9f73a</li>
+    <!-- commun oskarpotocki.vanillavehiclesexpanded + smashphil.vehicleframework -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpanded,smashphil.vehicleframework">1.7/T/0e5339</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">1.7/T/11de12</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 avec cruesoe.progressionlessvehicles -->

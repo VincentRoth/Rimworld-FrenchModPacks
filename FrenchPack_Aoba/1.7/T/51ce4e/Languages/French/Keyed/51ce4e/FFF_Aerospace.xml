@@ -1,0 +1,150 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Departure blocked: {0} errors, {1} warnings -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.UI.TransferBlocked>Départ bloqué : {0} erreurs, {1} avertissements</FFF.UI.TransferBlocked>
+
+  <!-- EN: Readiness checks passed · {1} warnings -->
+  <!-- Conserver tels quels : {1} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.UI.TransferReady>Vérifications de préparation réussies · {1} avertissements</FFF.UI.TransferReady>
+
+  <!-- EN: Fuel: required / available -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.UI.FuelRequiredAvailable>Carburant : requis / disponible</FFF.UI.FuelRequiredAvailable>
+
+  <!-- EN: Locate -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.UI.Locate>Localiser</FFF.UI.Locate>
+
+  <!-- EN: The gravship streaked across the sky with a blazing trail, carrying immense mass into the ground. The horizon turned to light, and violent shockwaves followed, becoming storms and earthquakes that swept across the planet's surface. In a short span, countless lives and landscapes were erased in this world-shattering impact. -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Impact.Ending.Intro>Le vaisseau gravitationnel a traversé le ciel en laissant une traînée flamboyante, emportant une masse immense vers le sol. L'horizon s'est changé en lumière, et de violentes ondes de choc ont suivi, devenues tempêtes et séismes qui ont balayé la surface de la planète. En peu de temps, d'innombrables vies et paysages ont été effacés par cet impact à l'échelle du monde.</FFF.Impact.Ending.Intro>
+
+  <!-- EN: Fortunately, this was not the maximum output the nuclear-thermal engines could produce. After the disaster subsided, most people on the surface survived. Whatever the purpose behind it, this impact will be remembered forever in the history of this world. -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Impact.Ending.Outro>Heureusement, ce n'était pas la puissance maximale que les moteurs nucléothermiques pouvaient produire. Une fois le désastre apaisé, la plupart des habitants de la surface ont survécu. Quelle qu'en soit la raison, cet impact restera à jamais dans l'histoire de ce monde.</FFF.Impact.Ending.Outro>
+
+  <!-- EN: We may never know whether the crew aboard the gravship escaped at the last moment, or vanished entirely in the impact. -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Impact.Ending.Aboard>Nous ne saurons peut-être jamais si l'équipage du vaisseau gravitationnel s'est échappé à la dernière seconde ou s'il a totalement disparu dans l'impact.</FFF.Impact.Ending.Aboard>
+
+  <!-- EN: The gravship cut across the sky, every thermonuclear engine roaring with overwhelming thrust, before driving its colossal mass into the ground. A wall of rising crust surged along the horizon, and the following superheated shockwave became a sea of fire that swept across the planet's surface. -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Impact.Planetkiller.Ending.Intro>Le vaisseau gravitationnel a fendu le ciel, tous ses moteurs thermonucléaires rugissant d'une poussée écrasante, avant d'enfoncer sa masse colossale dans le sol. Un mur d'écorce soulevée a déferlé le long de l'horizon, et l'onde de choc surchauffée qui a suivi est devenue une mer de feu balayant la surface de la planète.</FFF.Impact.Planetkiller.Ending.Intro>
+
+  <!-- EN: This was heavenly fire, a supreme judgment said in sacred texts to belong only to gods.\n\nWhatever the purpose behind it, this world may not recover life for a hundred years. -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Impact.Planetkiller.Ending.Outro>C'était un feu céleste, un jugement suprême qui, disent les textes sacrés, n'appartient qu'aux dieux.\n\nQuelle qu'en soit la raison, ce monde ne retrouvera peut-être pas la vie avant cent ans.</FFF.Impact.Planetkiller.Ending.Outro>
+
+  <!-- EN: No one could survive a cataclysm of this scale. -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Impact.Planetkiller.Ending.Aboard>Personne ne pouvait survivre à un cataclysme de cette ampleur.</FFF.Impact.Planetkiller.Ending.Aboard>
+
+  <!-- EN: Allow walking on open space (restart required) -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Platform.Settings.SpaceTraversal>Autoriser la marche dans l'espace ouvert (redémarrage requis)</FFF.Platform.Settings.SpaceTraversal>
+
+  <!-- EN: Enable the patch that makes vanilla open space passable. Disabled by default. Changes take effect after restarting the game. Other mods may also change space passability. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.Platform.Settings.SpaceTraversalDesc>Active le patch qui rend l'espace ouvert du jeu de base praticable. Désactivé par défaut. Les changements prennent effet après le redémarrage du jeu. D'autres mods peuvent aussi modifier la praticabilité de l'espace.</FFF.Platform.Settings.SpaceTraversalDesc>
+
+  <!-- EN: Cancel all -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Pile.CancelAll>Tout annuler</FFF.Pile.CancelAll>
+
+  <!-- EN: Build -->
+  <!-- Auto (mémoire de traduction, autre mod : chibi.shipholoai) : à relire -->
+  <FFF.Pile.OrderKind.Build>construction</FFF.Pile.OrderKind.Build>
+
+  <!-- EN: Launch sequence started. Waiting for an operator. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <FFF.Transfer.Console.AwaitingOperatorMsg>Séquence de lancement engagée. En attente d'un opérateur.</FFF.Transfer.Console.AwaitingOperatorMsg>
+
+  <!-- EN: Transfer aborted -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <FFF.Transfer.Letter.AbortedLabel>Transfert annulé</FFF.Transfer.Letter.AbortedLabel>
+
+  <!-- EN: The launch was aborted: {0}\n\nThe plan has been kept. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Transfer.Letter.AbortedText>Le lancement a été annulé : {0}\n\nLe plan a été conservé.</FFF.Transfer.Letter.AbortedText>
+
+  <!-- EN: Ship separated -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <FFF.Transfer.Letter.SeparatedLabel>Vaisseau séparé</FFF.Transfer.Letter.SeparatedLabel>
+
+  <!-- EN: {0} has separated and is now its own ship. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Transfer.Letter.SeparatedText>{0} s'est séparé et forme désormais un vaisseau à part entière.</FFF.Transfer.Letter.SeparatedText>
+
+  <!-- EN: Destroyed at the hull edge: -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.Transfer.Letter.Destroyed>Détruit au bord de la coque :</FFF.Transfer.Letter.Destroyed>
+
+  <!-- EN: Left behind: -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.Transfer.Letter.LeftBehind>Laissé sur place :</FFF.Transfer.Letter.LeftBehind>
+
+  <!-- EN: Beams broken: {0}. Beam orders cancelled: {1}. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.Transfer.Letter.BrokenLinks>Faisceaux rompus : {0}. Ordres de faisceau annulés : {1}.</FFF.Transfer.Letter.BrokenLinks>
+
+  <!-- EN: Lost: {0} things that could not be carried. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Transfer.Letter.LostThings>Perdu : {0} objets qui n'ont pas pu être emportés.</FFF.Transfer.Letter.LostThings>
+
+  <!-- EN: The old site was abandoned. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.Transfer.Letter.OriginAbandoned>L'ancien site a été abandonné.</FFF.Transfer.Letter.OriginAbandoned>
+
+  <!-- EN: Fuel -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <FFF.Transfer.UI.FuelHeader>Carburant</FFF.Transfer.UI.FuelHeader>
+
+  <!-- EN: Mass -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Transfer.UI.MassWeight>Masse</FFF.Transfer.UI.MassWeight>
+
+  <!-- EN: Thrust -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Transfer.UI.Thrust>Poussée</FFF.Transfer.UI.Thrust>
+
+  <!-- EN: Range (tiles) -->
+  <!-- Auto (mémoire de traduction, autre mod : maxpaynes.autofactionroads) : à relire -->
+  <FFF.Transfer.UI.MaxDistance>Portée (cases)</FFF.Transfer.UI.MaxDistance>
+
+  <!-- EN: Ready -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Transfer.Engine.Status.Operational>Prêts</FFF.Transfer.Engine.Status.Operational>
+
+  <!-- EN: Switched off -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <FFF.Transfer.Engine.Status.SwitchedOff>Désactivé</FFF.Transfer.Engine.Status.SwitchedOff>
+
+  <!-- EN: No power -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <FFF.Transfer.Engine.Status.NoPower>Pas de courant</FFF.Transfer.Engine.Status.NoPower>
+
+  <!-- EN: Progress -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Transfer.UI.FlightProgress>Progression</FFF.Transfer.UI.FlightProgress>
+
+</LanguageData>

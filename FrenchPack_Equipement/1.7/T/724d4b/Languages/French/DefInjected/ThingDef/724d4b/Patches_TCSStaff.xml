@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: magic staff -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <TCS_ConversionStaff.verbs.Verb_Shoot.label>bâton magique</TCS_ConversionStaff.verbs.Verb_Shoot.label>
+
+</LanguageData>

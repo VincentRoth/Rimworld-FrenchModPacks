@@ -117,6 +117,8 @@
     <li IfModActive="van.datools">1.7/T/be4c83</li>
     <!-- dubwise.dubsappareltweaks -->
     <li IfModActive="dubwise.dubsappareltweaks">1.7/T/374821</li>
+    <!-- pixelbirb.dwc -->
+    <li IfModActive="pixelbirb.dwc">1.7/T/7c94c2</li>
     <!-- fire.hacking -->
     <li IfModActive="fire.hacking">1.7/T/d6a41a</li>
     <!-- kikohi.jewelry -->
@@ -181,6 +183,8 @@
     <li IfModActive="zal.heavyweaponsreloading,zal.rocketreloading">1.7/T/1fa2ce</li>
     <!-- vanillaexpanded.vwe avec lovelydoveymating.withmysuccubuswife.uuuuu -->
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="lovelydoveymating.withmysuccubuswife.uuuuu" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/35a00a</li>
+    <!-- trickity.conversion.staff sans lyn.magicalconversionstaff -->
+    <li IfModActive="trickity.conversion.staff" IfModNotActive="lyn.magicalconversionstaff">1.7/T/3b7757</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/54cbff</li>
     <!-- river.tribal.mittens sans cruesoe.progressionlessattire + ferny.progressionattire -->
@@ -193,6 +197,8 @@
     <li IfModActive="fire.hacking,ushanka.hackingexpansion">1.7/T/8cf578</li>
     <!-- fire.hacking sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="fire.hacking" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/91a9b9</li>
+    <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
+    <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff">1.7/T/c31837</li>
     <!-- commun fire.hacking + ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/c76163</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->

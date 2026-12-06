@@ -235,8 +235,12 @@
     <li IfModActive="soa.compactworkbenches">1.7/T/1211e2</li>
     <!-- vanillaexpanded.vexploratione -->
     <li IfModActive="vanillaexpanded.vexploratione">1.7/T/bb2e21</li>
+    <!-- vanillaexpanded.gravship2 avec oskarpotocki.vfe.insectoid2 -->
+    <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="vanillaexpanded.gravship2">1.7/T/02f473</li>
     <!-- vanillaexpanded.gravship2 sans ferny.progressionscenarios -->
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="ferny.progressionscenarios">1.7/T/11d6d3</li>
+    <!-- vanillaexpanded.gravship2 sans oskarpotocki.vfe.insectoid2 -->
+    <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="oskarpotocki.vfe.insectoid2">1.7/T/18a14f</li>
     <!-- vanillaexpanded.gravship avec ferny.betterarchitect -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">1.7/T/221c4d</li>
     <!-- vanillaexpanded.gravship sans ferny.progressiongravship -->

@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Yoann.SomeMoreJobs"]//li[normalize-space(value)="haul to"]/value</xpath>
+    <value><value>transporter vers</value></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Yoann.SomeMoreJobs"]//li[normalize-space(label)="Default"]/label</xpath>
+    <value><label>Par défaut</label></value>
+  </Operation>
+</Patch>

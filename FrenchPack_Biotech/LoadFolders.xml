@@ -209,6 +209,8 @@
     <li IfModActive="asunib.mechanoidcaravans">1.7/T/9bd70f</li>
     <!-- gondragon.mechanoidwaiter -->
     <li IfModActive="gondragon.mechanoidwaiter">1.7/T/ad9fbd</li>
+    <!-- hyaukyuu.mechlinkreinforcement -->
+    <li IfModActive="hyaukyuu.mechlinkreinforcement">1.7/T/f491a7</li>
     <!-- leo.mechscommandrange.psychicsensitivity -->
     <li IfModActive="leo.mechscommandrange.psychicsensitivity">1.7/T/2907b0</li>
     <!-- jazzberry.mechtechtrader -->
@@ -263,9 +265,13 @@
     <li IfModActive="zhuma.xenotypesummary">1.7/T/e14698</li>
     <!-- gege.xenotypexenogerms -->
     <li IfModActive="gege.xenotypexenogerms">1.7/T/44efea</li>
+    <!-- commun cruesoe.progressionlessrobotics + ferny.progressionrobotics2 + mortis.apexmechanoids -->
+    <li IfModActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2,mortis.apexmechanoids">1.7/T/36bab0</li>
     <!-- resplice.xotr.core avec ferny.progressiongenetics -->
     <li IfModActive="resplice.xotr.core" IfModActiveAll="ferny.progressiongenetics">1.7/T/8d04cf</li>
     <!-- resplice.xotr.core sans ferny.progressiongenetics -->
     <li IfModActive="resplice.xotr.core" IfModNotActive="ferny.progressiongenetics">1.7/T/bc6569</li>
+    <!-- mortis.apexmechanoids avec ferny.progressionrobotics2 -->
+    <li IfModActive="mortis.apexmechanoids" IfModActiveAll="ferny.progressionrobotics2">1.7/T/cd8962</li>
   </v1.7>
 </loadFolders>

@@ -191,6 +191,8 @@
     <li IfModActive="danzinagri.vpe.ravagerreimagined,sarg.alphaanimals">1.7/T/02bc37</li>
     <!-- commun sarg.alphaanimals + vanillastorytellersexpanded.winstonwave -->
     <li IfModActive="sarg.alphaanimals,vanillastorytellersexpanded.winstonwave">1.7/T/02f118</li>
+    <!-- sarg.alphamemes sans vanillaexpanded.vieat -->
+    <li IfModActive="sarg.alphamemes" IfModNotActive="vanillaexpanded.vieat">1.7/T/04a62e</li>
     <!-- sarg.alphaanimals sans danzinagri.vpe.ravagerreimagined -->
     <li IfModActive="sarg.alphaanimals" IfModNotActive="danzinagri.vpe.ravagerreimagined">1.7/T/04fe80</li>
     <!-- sarg.alphaanimals sans cruesoe.progressionlesspower + ferny.progressionpower -->
@@ -255,12 +257,16 @@
     <li IfModActive="sarg.alphacrafts" IfModNotActive="cruesoe.progressionlesskitchen,ferny.progressionkitchen">1.7/T/c2a58b</li>
     <!-- sarg.alphaimplants sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
     <li IfModActive="sarg.alphaimplants" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/da01f8</li>
+    <!-- sarg.alphagenes avec vanillaracesexpanded.phytokin sans vanillaracesexpanded.phytokin -->
+    <li IfModActive="vanillaracesexpanded.phytokin" IfModActiveAll="sarg.alphagenes" IfModNotActive="vanillaracesexpanded.phytokin">1.7/T/df3d9d</li>
     <!-- sarg.alphacrafts sans cruesoe.progressionlessproduction + ferny.progressionproduction -->
     <li IfModActive="sarg.alphacrafts" IfModNotActive="cruesoe.progressionlessproduction,ferny.progressionproduction">1.7/T/e1edd6</li>
     <!-- sarg.alphaanimals avec cruesoe.progressionlesspower -->
     <li IfModActive="sarg.alphaanimals" IfModActiveAll="cruesoe.progressionlesspower">1.7/T/e61080</li>
     <!-- sarg.alphaanimals avec zorin.insectorpatch -->
     <li IfModActive="sarg.alphaanimals" IfModActiveAll="zorin.insectorpatch">1.7/T/e6a3c7</li>
+    <!-- sarg.alphamemes avec vanillaexpanded.vieat -->
+    <li IfModActive="vanillaexpanded.vieat" IfModActiveAll="sarg.alphamemes">1.7/T/e6cfcb</li>
     <!-- sarg.alphacrafts avec ferny.progressionproduction -->
     <li IfModActive="sarg.alphacrafts" IfModActiveAll="ferny.progressionproduction">1.7/T/eaa20d</li>
     <!-- sarg.alphamemes sans xmb.ancienturbanruins.mo -->

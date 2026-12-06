@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Spell messages -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <SSP_SettingSpellMessages>Messages des sorts</SSP_SettingSpellMessages>
+
+  <!-- EN: Show "[You have received an Echo.]" and the like when a Spellbearer kills. -->
+  <!-- Contexte: Infobulle -->
+  <!-- Conserver tels quels : [You have received an Echo.] -->
+  <SSP_SettingSpellMessagesTip>Affiche « [Vous avez reçu un Écho.] » et les messages semblables quand un Porteur de sorts tue.</SSP_SettingSpellMessagesTip>
+
+  <!-- EN: Verbose logging -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.adaptivestorageglobalsettings) : à relire -->
+  <SSP_SettingVerbose>Journal détaillé</SSP_SettingVerbose>
+
+  <!-- EN: General -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <SSP_SettingsTab_General>Général</SSP_SettingsTab_General>
+
+  <!-- EN: Work -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <SSP_SettingsTab_Work>Travail</SSP_SettingsTab_Work>
+
+  <!-- EN: Reset -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : nightmare.aquariums) : à relire -->
+  <SSP_SettingWorkReset>Réinitialiser</SSP_SettingWorkReset>
+
+  <!-- EN: on -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
+  <SSP_SettingWorkOn>activé</SSP_SettingWorkOn>
+
+  <!-- EN: off -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : ilyvion.loadingprogress) : à relire -->
+  <SSP_SettingWorkOff>désactivé</SSP_SettingWorkOff>
+
+  <!-- EN: {0} hours -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.semirandompfork.continued) : à relire -->
+  <SSP_Time_Hours>{0} heures</SSP_Time_Hours>
+
+  <!-- EN: {0} days -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <SSP_Time_Days>{0} jours</SSP_Time_Days>
+
+  <!-- EN: seconds -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <SSP_Tune_Unit_Seconds>secondes</SSP_Tune_Unit_Seconds>
+
+  <!-- EN: cells -->
+  <!-- Auto (mémoire de traduction, autre mod : lg.fleshmassalliedtarget) : à relire -->
+  <SSP_Tune_Unit_Cells>cases</SSP_Tune_Unit_Cells>
+
+  <!-- EN: Psyfocus -->
+  <!-- Auto (mémoire de traduction, autre mod : mlie.clothingsorter) : à relire -->
+  <SSP_Tune_psyfocus>Concentration psychique</SSP_Tune_psyfocus>
+
+  <!-- EN: Neural heat -->
+  <!-- Auto (mémoire de traduction, autre mod : segaswolf.pawneditor.fork) : à relire -->
+  <SSP_Tune_heat>Échauffement neuronal</SSP_Tune_heat>
+
+  <!-- EN: Cooldown -->
+  <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
+  <SSP_Tune_cooldown>Récupération</SSP_Tune_cooldown>
+
+  <!-- EN: Duration -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillafactionsexpanded.core) : à relire -->
+  <SSP_Tune_duration>Durée</SSP_Tune_duration>
+
+  <!-- EN: Range -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SSP_Tune_range>Portée</SSP_Tune_range>
+
+  <!-- EN: Radius -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <SSP_Tune_radius>Rayon</SSP_Tune_radius>
+
+  <!-- EN: Damage -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
+  <SSP_Tune_damage>Dégâts</SSP_Tune_damage>
+
+  <!-- EN: dormant -->
+  <!-- Auto (mémoire de traduction, autre mod : ushanka.hackingexpansion) : à relire -->
+  <SSP_Rank_0>inactif</SSP_Rank_0>
+
+  <!-- EN: Dismiss -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <SSP_Dismiss>Renvoyer</SSP_Dismiss>
+
+  <!-- EN: Strip -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <SSP_Strip>Strip</SSP_Strip>
+
+  <!-- EN: Mode: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <SSP_ModeLine>Mode : {0}</SSP_ModeLine>
+
+  <!-- EN: Assign to group... -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : resplice.xotr.charmweavers) : à relire -->
+  <SSP_GroupCommand>Affecter au groupe...</SSP_GroupCommand>
+
+  <!-- EN: work -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <SSP_Mode_Work>travailler</SSP_Mode_Work>
+
+  <!-- EN: Puppets -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <SSP_Tab_Puppet>Marionnettes</SSP_Tab_Puppet>
+
+  <!-- EN: No puppets. -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <SSP_SoulSeaEmpty_Puppet>Aucune marionnette.</SSP_SoulSeaEmpty_Puppet>
+
+  <!-- EN: Summons -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <SSP_SummonsSection>Invocations</SSP_SummonsSection>
+
+  <!-- EN: ready -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SSP_StatusReady>prêt</SSP_StatusReady>
+
+  <!-- EN: Release -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SSP_Release>Libérer</SSP_Release>
+
+  <!-- EN: Health -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <SSP_Info_Health>Santé</SSP_Info_Health>
+
+  <!-- EN: Gear -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <SSP_Info_Gear>Équipement</SSP_Info_Gear>
+
+  <!-- EN: Skills -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.usefulmarks) : à relire -->
+  <SSP_Info_Skills>Compétences</SSP_Info_Skills>
+
+  <!-- EN: Deploy -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <SSP_Details_Deploy>Déployer</SSP_Details_Deploy>
+
+  <!-- EN: Grow -->
+  <!-- Auto (mémoire de traduction, autre mod : yoann.somemorejobs) : à relire -->
+  <SSP_Details_Grow>Fermier</SSP_Details_Grow>
+
+  <!-- EN: Manage -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SSP_Details_Manage>gestion</SSP_Details_Manage>
+
+  <!-- EN: Skill -->
+  <!-- Auto (mémoire de traduction, autre mod : andromeda.busywork) : à relire -->
+  <SSP_Absorb_Skill>Compétence</SSP_Absorb_Skill>
+
+  <!-- EN: Combat -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vgeneticse) : à relire -->
+  <SSP_Info_Combat>combat</SSP_Info_Combat>
+
+  <!-- EN: {0} ({1}) -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <SSP_MemoryLabel>{0} ({1})</SSP_MemoryLabel>
+
+  <!-- EN: {0} broke. It re-forms in {CASTER_labelShort}'s soul sea in {2}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {CASTER_labelShort} {2} -->
+  <SSP_Memory_BrokenMessage>{0} s'est brisé. Il se reformera dans la mer de l'âme de {CASTER_labelShort} dans {2}.</SSP_Memory_BrokenMessage>
+
+  <!-- EN: Memory -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : helldan.eternalpawns) : à relire -->
+  <SSP_Memory_StatPart>Mémoire</SSP_Memory_StatPart>
+
+</LanguageData>

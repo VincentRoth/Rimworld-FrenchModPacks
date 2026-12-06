@@ -1,0 +1,303 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Disabled: {0} -->
+  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : zhuma.xenotypesummary) : à relire -->
+  <FFF.AirAlert.InspectUnavailable>Désactivé : {0}</FFF.AirAlert.InspectUnavailable>
+
+  <!-- EN: Strike -->
+  <!-- Auto (mémoire de traduction, autre mod : senselessfearful.celetech.arsenal.expanded) : à relire -->
+  <FFF.Bench.Group.Strike>Frappe</FFF.Bench.Group.Strike>
+
+  <!-- EN: Blast radius -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : astryl.psycasts) : à relire -->
+  <FFF.Bench.Stat.Radius>Rayon de l'explosion</FFF.Bench.Stat.Radius>
+
+  <!-- EN: Open folder -->
+  <!-- Auto (mémoire de traduction, autre mod : asunib.gravshipvoyage) : à relire -->
+  <FFF.Blueprint.OpenFolder>Ouvrir le dossier</FFF.Blueprint.OpenFolder>
+
+  <!-- EN: Incoming missile detected -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.BVR.World.DetectedLetter>Missile en approche détecté</FFF.BVR.World.DetectedLetter>
+
+  <!-- EN: Radar has detected {0} approaching {1}.\n\nEstimated arrival: {2}. World air defense is attempting to engage; any surviving missile will face local terminal defenses. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.BVR.World.DetectedLetterText>Le radar a détecté {0} en approche de {1}.\n\nArrivée estimée : {2}. La défense aérienne mondiale tente de l'intercepter ; tout missile qui survivra devra affronter les défenses terminales locales.</FFF.BVR.World.DetectedLetterText>
+
+  <!-- EN: Show air-defense coverage -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.BVR.World.ShowCoverage>Afficher la couverture antiaérienne</FFF.BVR.World.ShowCoverage>
+
+  <!-- EN: Standby -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.dronefactory) : à relire -->
+  <FFF.EW.Throttle.Standby>Veille</FFF.EW.Throttle.Standby>
+
+  <!-- EN: A jammer is transmitting: comms consoles on this map are disabled. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <FFF.EW.Jammer.CommsBlockedMessage>Un brouilleur émet : les consoles de communication de cette carte sont désactivées.</FFF.EW.Jammer.CommsBlockedMessage>
+
+  <!-- EN: On -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <FFF.EW.Tab.PowerOn>Activé</FFF.EW.Tab.PowerOn>
+
+  <!-- EN: Off -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <FFF.EW.Tab.PowerOff>Désactivé</FFF.EW.Tab.PowerOff>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.EW.Group.All>Tout</FFF.EW.Group.All>
+
+  <!-- EN: All -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.EW.Roe.PolicyAll>Tout</FFF.EW.Roe.PolicyAll>
+
+  <!-- EN: No limit -->
+  <!-- Auto (mémoire de traduction, autre mod : petetimessix.simplesidearms) : à relire -->
+  <FFF.EW.Roe.CapUnlimited>Aucune limite</FFF.EW.Roe.CapUnlimited>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.EW.Tab.RadarRange>{0} cases</FFF.EW.Tab.RadarRange>
+
+  <!-- EN: Not deployed -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <FFF.EW.Tab.NotDeployed>Non déployé</FFF.EW.Tab.NotDeployed>
+
+  <!-- EN: Mixed -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.EW.Tab.ThrottleMixed>Mixte</FFF.EW.Tab.ThrottleMixed>
+
+  <!-- EN: Target is too close: minimum range is {0} cells. -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.TurretGun.TooClose>Cible trop proche : la portée minimale est de {0} cases.</FFF.TurretGun.TooClose>
+
+  <!-- EN: {0} tiles -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Card.RangeTiles>{0} cases</FFF.Card.RangeTiles>
+
+  <!-- EN: Fuel -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.exosuit.framework) : à relire -->
+  <FFF.Card.Fuel>Carburant</FFF.Card.Fuel>
+
+  <!-- EN: Distance: {0} tiles -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (mémoire de traduction, autre mod : akaired.rimworldcourier) : à relire -->
+  <FFF.Strike.TargetLabel.Distance>Distance : {0} cases</FFF.Strike.TargetLabel.Distance>
+
+  <!-- EN: {0}: {1} missiles in {2} waves reserved; computing firing solutions. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.Strike.Msg.Confirmed>{0} : {1} missiles réservés en {2} vagues ; calcul des solutions de tir en cours.</FFF.Strike.Msg.Confirmed>
+
+  <!-- EN: {0}: firing solutions ready. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Strike.Msg.Ready>{0} : solutions de tir prêtes.</FFF.Strike.Msg.Ready>
+
+  <!-- EN: {0}, wave {1}: {2} launching, {3} skipped. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <FFF.Strike.Msg.WaveFired>{0}, vague {1} : {2} lancés, {3} ignorés.</FFF.Strike.Msg.WaveFired>
+
+  <!-- EN: {0}: {1} skipped ({2}). -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.Strike.Msg.Skipped>{0} : {1} ignoré(s) ({2}).</FFF.Strike.Msg.Skipped>
+
+  <!-- EN: {0}: {1} could not launch yet and stays in wave {2}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.Strike.Msg.Deferred>{0} : {1} n'a pas encore pu être lancé et reste dans la vague {2}.</FFF.Strike.Msg.Deferred>
+
+  <!-- EN: {0} complete: {1} launched, {2} skipped. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.Strike.Msg.Completed>{0} terminée : {1} lancés, {2} ignorés.</FFF.Strike.Msg.Completed>
+
+  <!-- EN: {0} cancelled; missiles not yet launched are released. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Strike.Msg.Cancelled>{0} annulée ; les missiles pas encore lancés sont libérés.</FFF.Strike.Msg.Cancelled>
+
+  <!-- EN: {0} cancelled: the target is gone. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Strike.Msg.TargetLost>{0} annulée : la cible a disparu.</FFF.Strike.Msg.TargetLost>
+
+  <!-- EN: {0} cancelled: its strike command center was removed. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Strike.Msg.ConsoleLost>{0} annulée : son centre de commandement de frappe a été retiré.</FFF.Strike.Msg.ConsoleLost>
+
+  <!-- EN: Wave {0} -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillastorytellersexpanded.winstonwave) : à relire -->
+  <FFF.Strike.Plan.WaveTitle>Vague {0}</FFF.Strike.Plan.WaveTitle>
+
+  <!-- EN: Clear -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <FFF.Strike.Plan.Clear>Effacer</FFF.Strike.Plan.Clear>
+
+  <!-- EN: Status: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Strike.Exec.State>État : {0}</FFF.Strike.Exec.State>
+
+  <!-- EN: Fire -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Strike.Exec.Fire>Feu</FFF.Strike.Exec.Fire>
+
+  <!-- EN: {0}: {1} missiles in {2} waves reserved; a researcher must compute the firing solutions at the {3}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <FFF.Strike.Msg.ConfirmedManual>{0} : {1} missiles réservés en {2} vagues ; un chercheur doit calculer les solutions de tir au {3}.</FFF.Strike.Msg.ConfirmedManual>
+
+  <!-- EN: {0}: firing solutions for wave {1} are ready. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.Strike.Msg.WaveSolved>{0} : les solutions de tir de la vague {1} sont prêtes.</FFF.Strike.Msg.WaveSolved>
+
+  <!-- EN: Apply -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <FFF.Strike.Adjust.Apply>Appliquer</FFF.Strike.Adjust.Apply>
+
+  <!-- EN: {0} adjusted: {1} missiles in {2} waves ({3} added). -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} {3} -->
+  <FFF.Strike.Msg.Adjusted>{0} ajustée : {1} missiles en {2} vagues ({3} ajoutés).</FFF.Strike.Msg.Adjusted>
+
+  <!-- EN: {0} results -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.noderesearch) : à relire -->
+  <FFF.Strike.Report.Label>{0} résultats</FFF.Strike.Report.Label>
+
+  <!-- EN: {0}: timed launch of wave {1}. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <FFF.Strike.Msg.AutoFire>{0} : lancement programmé de la vague {1}.</FFF.Strike.Msg.AutoFire>
+
+  <!-- EN: {0}: the target moved {1} tiles; {2} unlaunched missiles need new firing solutions. -->
+  <!-- Contexte: Message affiché en haut à gauche -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <FFF.Strike.Msg.TargetMoved>{0} : la cible s'est déplacée de {1} cases ; {2} missiles non lancés ont besoin de nouvelles solutions de tir.</FFF.Strike.Msg.TargetMoved>
+
+  <!-- EN: Currently active -->
+  <!-- Auto (mémoire de traduction, autre mod : jaxe.rimhud) : à relire -->
+  <FFF.UI.ActiveConfig>Utilisée actuellement</FFF.UI.ActiveConfig>
+
+  <!-- EN: Damage -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.UI.DamageChange>Dégâts</FFF.UI.DamageChange>
+
+  <!-- EN: Range -->
+  <!-- Auto (mémoire de traduction, autre mod : tot.celetech.mkiii) : à relire -->
+  <FFF.UI.RangeChange>Portée</FFF.UI.RangeChange>
+
+  <!-- EN: Next missile strike in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.MissileBase.NextFireIn>Prochaine frappe de missiles dans : {0}</FFF.MissileBase.NextFireIn>
+
+  <!-- EN: Position relocating in: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.MissileBase.RelocationIn>Déplacement de la position dans : {0}</FFF.MissileBase.RelocationIn>
+
+  <!-- EN: Ground access denied: enemy regrouping ({0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.expedition) : à relire -->
+  <FFF.MissileBase.ReentryBlockedIn>Accès au sol refusé : l'ennemi se regroupe ({0})</FFF.MissileBase.ReentryBlockedIn>
+
+  <!-- EN: Your pawns have arrived at a missile launch position. The enemy has deployed fire control radars and launch vehicles here, continuously striking nearby colonies. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.MissileBase.ArrivedLetter>Vos colons sont arrivés sur une position de lancement de missiles. L'ennemi y a déployé des radars de conduite de tir et des véhicules lanceurs qui frappent sans relâche les colonies voisines. Détruisez tous les radars de conduite de tir pour neutraliser la position ; si vous vous retirez alors qu'un radar de conduite de tir est encore debout, l'ennemi se regroupe et vous empêche d'y revenir pendant un temps.</FFF.MissileBase.ArrivedLetter>
+
+  <!-- EN: Your pawns have arrived at an enemy field launch position. A search radar sits at its centre, with launch positions, ammunition carriers and crew shelters spread around it. Supply pods keep the garrison fed while any radar is operational. Destroy every fire-control radar to neutralize the position; if you withdraw while a fire-control radar still stands, the enemy regroups and blocks your return for a while. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.FieldLaunchSite.ArrivedLetter>Vos colons sont arrivés sur une position de lancement de campagne ennemie. Un radar de veille se dresse en son centre, entouré de positions de lancement, de porte-munitions et d'abris pour l'équipage. Des capsules de ravitaillement nourrissent la garnison tant qu'un radar fonctionne. Détruisez tous les radars de conduite de tir pour neutraliser la position ; si vous vous retirez alors qu'un radar de conduite de tir est encore debout, l'ennemi se regroupe et vous empêche d'y revenir pendant un temps.</FFF.FieldLaunchSite.ArrivedLetter>
+
+  <!-- EN: {0} has deployed a field missile launch position {3} tiles {2} of {1}. Its launchers can strike your colony; supply pods will keep its garrison fed while its radars run.\n\nDestroy every fire-control radar to neutralize it; knocking out all its radars also cuts off its supplies. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <!-- Conserver tels quels : {0} {3} {2} {1} -->
+  <FFF.FieldLaunchSite.SpawnedLetter>{0} a déployé une position de lancement de missiles de campagne à {3} cases au {2} de {1}. Ses lanceurs peuvent frapper votre colonie ; des capsules de ravitaillement nourriront sa garnison tant que ses radars fonctionnent.\n\nDétruisez tous les radars de conduite de tir pour la neutraliser ; mettre hors service tous ses radars coupe aussi son ravitaillement.</FFF.FieldLaunchSite.SpawnedLetter>
+
+  <!-- EN: Your pawns have arrived at an enemy missile position. Acoustic mirrors listen for aircraft while a hand-aimed fire-control radar and launch rails send out slow pulsejet loitering munitions. Destroy its fire-control radar to neutralize it; the radar stops firing if its crew or its wood-fired generators are lost. If you retreat with a fire-control radar still standing, the enemy will rebuild its defenses and you cannot return for a while. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.EarlyLaunchSite.ArrivedLetter>Vos colons sont arrivés sur une position de missiles ennemie. Des miroirs acoustiques guettent les aéronefs, tandis qu'un radar de conduite de tir pointé à la main et des rampes de lancement envoient de lentes munitions rôdeuses à pulsoréacteur. Détruisez son radar de conduite de tir pour la neutraliser ; le radar cesse de tirer s'il perd son équipage ou ses générateurs à bois. Si vous battez en retraite alors qu'un radar de conduite de tir est encore debout, l'ennemi rebâtira ses défenses et vous ne pourrez pas revenir pendant un temps.</FFF.EarlyLaunchSite.ArrivedLetter>
+
+  <!-- EN: Target: {0} -->
+  <!-- Contexte: En-tête de section -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.deserters) : à relire -->
+  <FFF.Alert.PlayerMissiles.MapHeader>Cible : {0}</FFF.Alert.PlayerMissiles.MapHeader>
+
+  <!-- EN: offline -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.BVR.Offline>hors ligne</FFF.BVR.Offline>
+
+  <!-- EN: Assembly -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.Missile.Tab>Assemblage</FFF.Missile.Tab>
+
+  <!-- EN: Fuel: {0} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (mémoire de traduction, autre mod : smashphil.vehicleframework) : à relire -->
+  <FFF.Missile.Stat.Fuel>Carburant : {0}</FFF.Missile.Stat.Fuel>
+
+  <!-- EN: Incoming missile -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.Missile.IncomingLetter>Missile en approche</FFF.Missile.IncomingLetter>
+
+  <!-- EN: A missile launched by {0} is inbound and will strike the colony shortly. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <FFF.Missile.IncomingLetterDesc>Un missile lancé par {0} approche et frappera la colonie sous peu.</FFF.Missile.IncomingLetterDesc>
+
+  <!-- EN: Inventory -->
+  <!-- Auto (mémoire de traduction, autre mod : shea.vanillaoutpostsexpandedqol) : à relire -->
+  <FFF.Tab.MissileInventory>Inventaire</FFF.Tab.MissileInventory>
+
+  <!-- EN: Features -->
+  <!-- Auto (mémoire de traduction, même mod) : à relire -->
+  <FFF.MissileInventory.Features>Caractéristiques</FFF.MissileInventory.Features>
+
+  <!-- EN: Damage -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.MissileInventory.Stat.Damage>Dégâts</FFF.MissileInventory.Stat.Damage>
+
+  <!-- EN: tiles -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <FFF.MissileInventory.Unit.Tiles>cases</FFF.MissileInventory.Unit.Tiles>
+
+  <!-- EN: Your pawns have arrived at an enemy ballistic launch site. Hardened strategic silos are spread around a search radar and its fire-control radars; the garrison reloads each silo a few days after it fires. Destroy every fire-control radar to neutralize the site; if you withdraw while a fire-control radar still stands, the enemy blocks your return for a while. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.BallisticLaunchSite.ArrivedLetter>Vos colons sont arrivés sur un site de lancement balistique ennemi. Des silos stratégiques renforcés sont répartis autour d'un radar de veille et de ses radars de conduite de tir ; la garnison recharge chaque silo quelques jours après son tir. Détruisez tous les radars de conduite de tir pour neutraliser le site ; si vous vous retirez alors qu'un radar de conduite de tir est encore debout, l'ennemi vous empêche d'y revenir pendant un temps.</FFF.BallisticLaunchSite.ArrivedLetter>
+
+  <!-- EN: Your pawns have arrived at a colonial fleet sea launch station. Its radars, launch positions, ammunition carriers and crew quarters stand on sea platforms joined by deck walkways, held up above the waves by steel pillars. Destroy every fire-control radar to neutralize the station; destroying a pillar sends the decks it alone supports into the sea, along with everything on them. There is no way back by land: leave by shuttle or transport pod. -->
+  <!-- Contexte: Lettre (alerte à droite de l'écran) -->
+  <FFF.SeaLaunchSite.ArrivedLetter>Vos colons sont arrivés sur une station de lancement maritime de la flotte coloniale. Ses radars, ses positions de lancement, ses porte-munitions et les quartiers de l'équipage se dressent sur des plateformes maritimes reliées par des passerelles, maintenues au-dessus des vagues par des piliers d'acier. Détruisez tous les radars de conduite de tir pour neutraliser la station ; détruire un pilier précipite dans la mer les plateformes qu'il soutient seul, avec tout ce qui s'y trouve. Aucun retour possible par voie de terre : partez en navette ou en capsule de transport.</FFF.SeaLaunchSite.ArrivedLetter>
+
+</LanguageData>

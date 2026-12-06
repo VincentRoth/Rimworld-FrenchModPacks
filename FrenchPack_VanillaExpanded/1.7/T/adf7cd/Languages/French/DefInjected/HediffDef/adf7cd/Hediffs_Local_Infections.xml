@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: scaria infection -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_ScariaInfection.label>infection à la scaria</VRE_ScariaInfection.label>
+
+  <!-- EN: a scaria infection -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_ScariaInfection.labelNoun>une infection à la scaria</VRE_ScariaInfection.labelNoun>
+
+  <!-- EN: Scaria: {PAWN_nameDef} -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>Scaria : {PAWN_nameDef}</VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterLabel>
+
+  <!-- EN: {PAWN_nameDef} has developed scaria and has been driven into a manhunting rage. -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterText>{PAWN_nameDef} a contracté la scaria et a été pris{PAWN_gender ? : e} d'une rage de chasse à l'homme.</VRE_ScariaInfection.comps.HediffComp_GiveHediff.letterText>
+
+  <!-- EN: minor -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VRE_ScariaInfection.stages.minor.label>mineur</VRE_ScariaInfection.stages.minor.label>
+
+  <!-- EN: major -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <!-- Auto (mémoire de traduction, autre mod : als.biotechgravship) : à relire -->
+  <VRE_ScariaInfection.stages.major.label>majeur</VRE_ScariaInfection.stages.major.label>
+
+  <!-- EN: extreme -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_ScariaInfection.stages.extreme.label>extrême</VRE_ScariaInfection.stages.extreme.label>
+
+  <!-- EN: advanced -->
+  <!-- Contexte: HediffDef : préfixe de gravité devant le nom (onglet Santé) - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (officiel) : à relire -->
+  <VRE_OldAge.stages.advanced.label>avancée</VRE_OldAge.stages.advanced.label>
+
+</LanguageData>

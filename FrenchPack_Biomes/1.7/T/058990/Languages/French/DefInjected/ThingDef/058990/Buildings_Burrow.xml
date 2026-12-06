@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Troll burrow -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DA_TrollBurrowMutator.comps.CompProximityLetter.letterLabel>Terrier de trolls</DA_TrollBurrowMutator.comps.CompProximityLetter.letterLabel>
+
+  <!-- EN: {PAWN_nameDef} has noticed a large burrow nearby, most likely a troll nest.\n\nTrolls are voracious predators by nature and should be avoided. -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Conserver tels quels : {PAWN_nameDef} -->
+  <DA_TrollBurrowMutator.comps.CompProximityLetter.letterText>{PAWN_nameDef} a remarqué un grand terrier à proximité, sans doute un nid de trolls.\n\nLes trolls sont des prédateurs voraces par nature, mieux vaut les éviter.</DA_TrollBurrowMutator.comps.CompProximityLetter.letterText>
+
+</LanguageData>

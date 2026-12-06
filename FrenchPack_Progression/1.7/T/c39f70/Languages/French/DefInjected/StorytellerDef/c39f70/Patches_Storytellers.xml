@@ -12,6 +12,10 @@
   <!-- FR du jeu de base : Phoebe laisse beaucoup de temps entre les catastrophes pour pouvoir récupérer et développer votre colonie. Mais attention : avec un niveau de difficulté élevée, elle sera aussi rude que les autres. -->
   <Phoebe.description>Chelsea laisse beaucoup de temps entre les catastrophes pour bâtir votre colonie. Mais attention : aux difficultés élevées, elle frappe aussi fort que n'importe qui.</Phoebe.description>
 
+  <!-- EN: Igor holds no regard for boring stories about thriving colonies. The only story worth telling is one of combat. He will send raids every two or three days. All damage is doubled, and enemies will send reinforcements when colonists are lost.\n\nHowever, Igor is a fair combatant. He warns you about upcoming raids 12 hours before they happen, and rewards you with good events after swift raid defense. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VFEMech-IgorInvader.description>Igor se moque des histoires ennuyeuses de colonies prospères. La seule histoire qui vaille d'être racontée est celle du combat. Il enverra des raids tous les deux ou trois jours. Tous les dégâts sont doublés, et les ennemis envoient des renforts quand des colons tombent.\n\nIgor est cependant un adversaire loyal. Il vous prévient des raids 12 heures avant qu'ils n'arrivent, et vous récompense par de bons événements après une défense rapide.</VFEMech-IgorInvader.description>
+
   <!-- EN: Kim sees a special destiny for your colonists - perhaps to follow in her footsteps. She's less likely to harm colonists who have been in the story for years, and more likely to test newcomers with colonist-specific negative events. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <Kim.description>Kim voit un destin particulier pour vos colons, peut-être celui de suivre ses traces. Elle s'en prend moins aux colons présents dans l'histoire depuis des années, et met plus volontiers à l'épreuve les nouveaux venus avec des événements négatifs qui les visent personnellement.</Kim.description>

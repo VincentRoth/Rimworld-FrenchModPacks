@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: head -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_DwarvenMuffton.tools.head.label>tête</DA_DwarvenMuffton.tools.head.label>
+
+  <!-- EN: left hoof -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_DwarvenMuffton.tools.left_hoof.label>sabot gauche</DA_DwarvenMuffton.tools.left_hoof.label>
+
+  <!-- EN: hoof -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_DwarvenMuffton.tools.left_hoof.labelNoLocation>sabot</DA_DwarvenMuffton.tools.left_hoof.labelNoLocation>
+
+  <!-- EN: right hoof -->
+  <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_DwarvenMuffton.tools.right_hoof.label>sabot droit</DA_DwarvenMuffton.tools.right_hoof.label>
+
+  <!-- EN: hoof -->
+  <!-- Contexte: Nom d'attaque sans partie du corps (journal de combat) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <DA_DwarvenMuffton.tools.right_hoof.labelNoLocation>sabot</DA_DwarvenMuffton.tools.right_hoof.labelNoLocation>
+
+  <!-- EN: Drink {0} -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DA_Karhan.ingestible.ingestCommandString>Boire {0}</DA_Karhan.ingestible.ingestCommandString>
+
+  <!-- EN: Drinking {0}. -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : notdvd.fraymod) : à relire -->
+  <DA_Karhan.ingestible.ingestReportString>Boit {0}.</DA_Karhan.ingestible.ingestReportString>
+
+</LanguageData>

@@ -1,0 +1,734 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Adds Synthread as a filler material."]/label</xpath>
+    <value><label>Ajoute le synthé comme matériau de remplissage.</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Immortal Special Items"]/label</xpath>
+    <value><label>Objets spéciaux immortels</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes all special valuable items you get under special circumstances to be immortal, they have no health, can't catch fire, deteriorate from weather or be damaged from combat. These items are things like Mechanoid Chips (Biotech DLC), Shuttle Engines (Odyssey DLC) and Special Mod Added items that drop in combat."]/text</xpath>
+    <value><text>Rend immortels tous les objets de valeur spéciaux obtenus dans des circonstances particulières : ils n'ont plus de points de vie, ne peuvent pas prendre feu, ne se détériorent pas sous les intempéries et ne peuvent pas être endommagés au combat. Il s'agit par exemple des puces de mécanoïde (DLC Biotech), des moteurs de navette (DLC Odyssey) et des objets spéciaux ajoutés par des mods qui sont lâchés au combat.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Immortal Power Conduits (Discontinued)"]/label</xpath>
+    <value><label>Conduits électriques immortels (abandonné)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Makes power conduits immortal, they have no health and can't catch fire."]/text</xpath>
+    <value><text>Rend les câbles électriques immortels : ils n'ont plus de points de vie et ne peuvent pas prendre feu.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Warning: This tweak has been discontinued and may be removed in the next major Rimworld update cycle. It is kept for save compatibility only because suddenly removing it is highly destructive."]/text</xpath>
+    <value><text>Attention : cet ajustement est abandonné et pourra être retiré lors du prochain grand cycle de mise à jour de RimWorld. Il n'est conservé que pour la compatibilité des sauvegardes, car le retirer brutalement serait très destructeur.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Increased Linkables Range"]/label</xpath>
+    <value><label>Portée de liaison accrue</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes linkables to have a maximum connection distance of 50 tiles, removes the line of sight requirement and removes the must be placed adjacent requirement.\nNote: The adjacent change is only for certain linkables like Vitals Monitors."]/text</xpath>
+    <value><text>Donne aux éléments reliables une distance de connexion maximale de 50 cases, supprime l'exigence de ligne de vue et celle d'être placés à côté de l'élément.\nRemarque : le changement d'adjacence ne concerne que certains éléments reliables, comme les moniteurs de signes vitaux.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Interaction Spots Can Overlap"]/label</xpath>
+    <value><label>Zones d'interaction superposables</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Removes the restriction on everything so interaction spots can overlap. The interaction spot is where a pawn stands while using the building and typically where you place a seat for them."]/text</xpath>
+    <value><text>Supprime la restriction sur tous les objets afin que les zones d'interaction puissent se chevaucher. La zone d'interaction est l'endroit où un colon se tient pour utiliser le bâtiment, et généralement l'endroit où l'on place un siège pour lui.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Metal Flammability"]/label</xpath>
+    <value><label>Inflammabilité des métaux</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to customise the flammability stat of each metal. You can make things less or more flammable or completely immune to fire."]/text</xpath>
+    <value><text>Permet de personnaliser la statistique d'inflammabilité de chaque métal. Vous pouvez les rendre plus ou moins inflammables, ou totalement insensibles au feu.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Bioferrite Flammability {FSFMetalFlammabilityBioferrite}"]/label</xpath>
+    <value><label>Inflammabilité de la bioferrite {FSFMetalFlammabilityBioferrite}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Gold Flammability {FSFMetalFlammabilityGold}"]/label</xpath>
+    <value><label>Inflammabilité de l'or {FSFMetalFlammabilityGold}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Silver Flammability {FSFMetalFlammabilitySilver}"]/label</xpath>
+    <value><label>Inflammabilité de l'argent {FSFMetalFlammabilitySilver}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Steel Flammability {FSFMetalFlammabilitySteel}"]/label</xpath>
+    <value><label>Inflammabilité de l'acier {FSFMetalFlammabilitySteel}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the flammability of each metal. The lower the number the less flammable it is. The displayed number is a percentage of its flammability. Setting it to 0 will make that metal completely immune to fire.\nVanilla flammability is 0.4 (40%)."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster l'inflammabilité de chaque métal. Plus le nombre est bas, moins le métal est inflammable. Le nombre affiché est un pourcentage de son inflammabilité. Le mettre à 0 rend ce métal totalement insensible au feu.\nL'inflammabilité du jeu de base est de 0.4 (40 %).</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="More Quests"]/label</xpath>
+    <value><label>Plus de quêtes</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to customise how frequently quests appear."]/text</xpath>
+    <value><text>Permet de personnaliser la fréquence d'apparition des quêtes.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="More Slaves"]/label</xpath>
+    <value><label>Plus d'esclaves</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to customise the number of slaves traders have for sale and makes it so you can request slave caravans. Also removes the Population Intent on slave trading so you always have a full selection of slaves regardless of your colony population."]/text</xpath>
+    <value><text>Permet de personnaliser le nombre d'esclaves que les marchands ont à vendre et permet de demander des caravanes d'esclaves. Supprime aussi l'intention de population dans le commerce d'esclaves, afin que vous ayez toujours un large choix d'esclaves quelle que soit la population de votre colonie.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="More Varied Raid Loot"]/label</xpath>
+    <value><label>Butin de raid plus varié</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Adds new items to the raid loot tables to add some more variety to the rewards for defeating raids. Raid loot is a stack of items given to a raider or a number of raiders to serve as a reward for defeating them, this typically comes in the form of resources, medicine or drugs."]/text</xpath>
+    <value><text>Ajoute de nouveaux objets aux tables de butin de raid pour varier les récompenses obtenues en battant des raids. Le butin de raid est un lot d'objets donné à un ou plusieurs assaillants en guise de récompense pour leur défaite ; il s'agit généralement de ressources, de médicaments ou de drogues.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="No Debuff For Banishing"]/label</xpath>
+    <value><label>Pas de malus au bannissement</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the duration of all thoughts for banishing or rejecting people to expire instantly."]/text</xpath>
+    <value><text>Fait expirer instantanément la durée de toutes les pensées liées au bannissement ou au rejet de personnes.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="No Human Filth"]/label</xpath>
+    <value><label>Pas de saleté humaine</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the human FilthRate stat to 0 so they don't randomly spawn filth."]/text</xpath>
+    <value><text>Met la statistique FilthRate des humains à 0 pour qu'ils ne produisent plus de saleté au hasard.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="No Improvised Weapons"]/label</xpath>
+    <value><label>Pas d'armes improvisées</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Removes the weapon stats from all Ingestible and Resource items so they can no longer be used as weapons.\nNote: If enabled mid save this will cause errors if anyone has these items equipped. You can use the mod Character Editor to move items to the inventory to fix this."]/text</xpath>
+    <value><text>Retire les statistiques d'arme de tous les objets ingérables et de toutes les ressources pour qu'ils ne puissent plus servir d'armes.\nRemarque : si vous l'activez en cours de partie, cela provoquera des erreurs si un colon porte l'un de ces objets. Vous pouvez utiliser le mod Character Editor pour déplacer les objets dans l'inventaire afin de corriger cela.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Power Generation Multiplier"]/label</xpath>
+    <value><label>Multiplicateur de production d'énergie</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to multiply the power generation of all Power Generating items and the Storage Capacity of all Batteries by an input value."]/text</xpath>
+    <value><text>Permet de multiplier la production d'énergie de tous les objets producteurs d'énergie et la capacité de stockage de toutes les batteries par une valeur saisie.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Psychic Sensitivity Bonuses"]/label</xpath>
+    <value><label>Bonus de sensibilité psychique</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the stats Meditation Psyfocus Gain and Neural Heat Recovery Rate to be affected by Psychic Sensitivity. Also removes the bonuses to these stats from all GeneDef's (Genes), HediffDef's (Health Conditions), ThingDef's (Weapons and Apparel) and TraitDef's (Traits). What this means is that Psychic Sensitivity itself will provide these bonuses instead of the aforementioned things. In this way all bonuses are equally balanced, and those that didn't provide bonuses but probably should have do now. So now there is a good reason to stack your psycasters with as much Psychic Sensitivity as you can because doing so will increase their overall recovery speed. With Vanilla Psycasts Expanded the increase in Psyfocus gain will also result in your psycasters gaining XP faster."]/text</xpath>
+    <value><text>Fait dépendre les statistiques de gain de concentration psychique (méditation) et de taux de récupération d'échauffement neuronal de la sensibilité psychique. Retire aussi les bonus à ces statistiques de tous les GeneDef (gènes), HediffDef (états de santé), ThingDef (armes et vêtements) et TraitDef (traits). Autrement dit, c'est la sensibilité psychique elle-même qui fournira ces bonus à la place des éléments précités. Tous les bonus sont ainsi équilibrés de la même façon, et ceux qui n'en donnaient pas alors qu'ils auraient probablement dû en donner en offrent désormais. Il y a donc une bonne raison d'accumuler le plus de sensibilité psychique possible sur vos psycho-sensibles, car cela augmentera leur vitesse de récupération globale. Avec Vanilla Psycasts Expanded, l'augmentation du gain de concentration psychique fera aussi gagner de l'XP plus vite à vos psycho-sensibles.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Randy Fixes"]/label</xpath>
+    <value><label>Correctifs Randy</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Randy is missing the fields TraderCaravanArrival, VisitorGroup, TravelerGroup, OrbitalTraderArrival. This is no doubt so it relies on his randomness. Unfortunately the randomness tends to result in not getting these events very often. This fix adds the fields from Cassandra so these events show up regularly. This is an addition not a replacement, so the original randomness aspect is also present. If Vanilla Psycasts Expanded is loaded this tweak also adds the fields to Basilicus Bestower, as he's an exact copy of Randy except for his unique ability."]/text</xpath>
+    <value><text>Randy n'a pas les champs TraderCaravanArrival, VisitorGroup, TravelerGroup et OrbitalTraderArrival, sans doute pour s'en remettre à son côté aléatoire. Malheureusement, le hasard fait que ces événements surviennent rarement. Ce correctif ajoute les champs de Cassandra pour que ces événements apparaissent régulièrement. Il s'agit d'un ajout et non d'un remplacement : l'aléatoire d'origine reste donc présent. Si Vanilla Psycasts Expanded est chargé, cet ajustement ajoute aussi les champs à Basilicus le Dispensateur, copie exacte de Randy hormis sa capacité unique.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Render Hair Over Clothing"]/label</xpath>
+    <value><label>Cheveux par-dessus les vêtements</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="With the new rendering system clothing is rendered over a pawns head when viewed from behind. This is most noticeable with long hairstyles, instead of the hair draping over the clothing as it should it instead ends up hidden beneath making things look rather odd. This tweak patches all clothing that would pose an issue so hair is rendered over clothing allowing hair to drape over clothing as it should."]/text</xpath>
+    <value><text>Avec le nouveau système de rendu, les vêtements sont dessinés par-dessus la tête d'un colon vu de dos. C'est surtout visible avec les coiffures longues : au lieu de retomber sur le vêtement comme il se doit, la chevelure se retrouve cachée dessous, ce qui paraît assez étrange. Cet ajustement modifie tous les vêtements posant problème pour que les cheveux soient dessinés par-dessus et retombent sur eux comme prévu.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Sealed Power Armour"]/label</xpath>
+    <value><label>Armure assistée étanche</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes power armour to be airtight if it fully covers the head or body. Meaning when the body armour and helmet are worn together it provides full Toxic Environmental Resistance. The helmets will also provide immunity to Toxic Gas."]/text</xpath>
+    <value><text>Rend les armures assistées étanches à l'air si elles couvrent entièrement la tête ou le corps. Ainsi, lorsque l'armure corporelle et le casque sont portés ensemble, ils offrent une résistance totale à l'environnement toxique. Les casques procurent aussi une immunité au gaz toxique.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Sterile Tiles Aren't Ugly"]/label</xpath>
+    <value><label>Carrelage antibactérien neutre</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the beauty bonus of Sterile Tiles to be neutral so they no longer give a beauty penalty."]/text</xpath>
+    <value><text>Rend le bonus de beauté du carrelage antibactérien neutre pour qu'il n'inflige plus de malus de beauté.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Tradeable Goods"]/label</xpath>
+    <value><label>Biens échangeables</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the tradability of a number of items allowing you to sell them to traders. For example this allows you to sell meals and stone blocks."]/text</xpath>
+    <value><text>Modifie la possibilité d'échange de plusieurs objets pour pouvoir les vendre aux marchands. Cela permet par exemple de vendre des repas et des blocs de pierre.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Tribal Patchleather"]/label</xpath>
+    <value><label>Patchwork pour les tribaux</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Adds the patchleather recipe to the crafting spot allowing tribals an easier way to craft leather items."]/text</xpath>
+    <value><text>Ajoute la recette de patchwork au lieu d'assemblage pour offrir aux tribaux un moyen plus simple de fabriquer des objets en cuir.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Quest Reward Pawn Bios"]/label</xpath>
+    <value><label>Bios des colons en récompense</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Stops quests from hiding the bio of pawns given as rewards so you can decide if its worth doing the quest or not."]/text</xpath>
+    <value><text>Empêche les quêtes de cacher la biographie des colons donnés en récompense, pour que vous puissiez décider si la quête en vaut la peine ou non.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Unlock Hediffs For Scenario Settings"]/label</xpath>
+    <value><label>Déverrouiller des états pour les scénarios</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes a number of hediffs so they can be used in the scenario settings. For instance this allows you to create a scenario where anyone can have a chance to spawn with Metal Horrors (Anomaly DLC), as a Mime (Alpha Animals) or a Traitor (Vanilla Expanded Events).\nTo do this in the scenario editor click Add Part -&gt; Forced Health Condition -&gt; (The hediff you want). Set the severity (depending on the hediff severity can do different things), modify the percentage chance and set the context."]/text</xpath>
+    <value><text>Modifie plusieurs états de santé pour qu'ils puissent être utilisés dans les paramètres de scénario. Cela permet par exemple de créer un scénario où n'importe qui a une chance d'apparaître avec une horreur métallique (DLC Anomaly), en mime (Alpha Animals) ou en traître (Vanilla Expanded Events).\nPour cela, dans l'éditeur de scénario, cliquez sur Ajouter partie -&gt; Condition de santé forcée -&gt; (l'état voulu). Réglez la gravité (selon l'état, elle peut avoir différents effets), modifiez le pourcentage de chance et définissez le contexte.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Water Movement Tweaks"]/label</xpath>
+    <value><label>Déplacement dans l'eau</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to customise the pathing cost of water and if the tiles are impassable."]/text</xpath>
+    <value><text>Permet de personnaliser le coût de passage de l'eau et de rendre ou non les cases infranchissables.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Wear Masks With Hats"]/label</xpath>
+    <value><label>Masques avec les chapeaux</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes all items with a label name containing the word mask to the layer EyeCover so they can be worn with hats."]/text</xpath>
+    <value><text>Place tous les objets dont le nom contient le mot « masque » sur la couche EyeCover pour qu'ils puissent être portés avec des chapeaux.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Younger People"]/label</xpath>
+    <value><label>Gens plus jeunes</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="This is intended for games with a high ageing multiplier to ensure a steady supply of new marriage candidates. While the settings are set to 18 to 25 the actual age of people should be between 13 and 25 with it tending toward the average. The numbers can skew outside of that range when you include children and parent/child relationships. After spawning people will age at your set multiplier so you should see older pawns as time goes on provided they don't die and the game doesn't purge them."]/text</xpath>
+    <value><text>Conçu pour les parties avec un multiplicateur de vieillissement élevé, afin d'assurer un flux régulier de nouveaux candidats au mariage. Même si les paramètres sont réglés sur 18 à 25 ans, l'âge réel des gens devrait se situer entre 13 et 25 ans, avec une tendance vers la moyenne. Les chiffres peuvent sortir de cette fourchette lorsqu'on inclut les enfants et les liens parent-enfant. Après leur apparition, les gens vieillissent selon le multiplicateur que vous avez défini ; vous devriez donc voir des colons plus âgés au fil du temps, à condition qu'ils ne meurent pas et que le jeu ne les supprime pas.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Removes all starting research from the Player Research Expedition Faction called Research Expedition which is used for industrial starting scenarios like The Anomaly."]/text</xpath>
+    <value><text>Retire toutes les recherches de départ de la faction de joueur d'expédition de recherche, appelée Expédition de recherche, utilisée pour les scénarios de départ industriels comme L'Anomalie.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Tribal Faction"]/label</xpath>
+    <value><label>Faction tribale</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Removes all starting research from the Player Tribal Faction called New Tribe which is used for tribal starting scenarios like Lost Tribe."]/text</xpath>
+    <value><text>Retire toutes les recherches de départ de la faction de joueur tribale, appelée Nouvelle tribu, utilisée pour les scénarios de départ tribaux comme Tribu Perdue.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Archean (Odyssey DLC)"]/label</xpath>
+    <value><label>Archéen (DLC Odyssey)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Gauranlen (Ideology DLC)"]/label</xpath>
+    <value><label>Gauranlen (DLC Ideology)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Harbinger (Anomaly DLC)"]/label</xpath>
+    <value><label>Arbre-héraut (DLC Anomaly)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Polux (Biotech DLC)"]/label</xpath>
+    <value><label>Polux (DLC Biotech)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input values to adjust the radius and speed at which Polux Plants absorb pollution. The Radius is written in tiles which use a circular radius. The Speed value is written in what the game calls ticks. There are 2500 ticks in one game hour and 60000 ticks in one game day."]/text</xpath>
+    <value><text>Saisissez des valeurs pour ajuster le rayon et la vitesse auxquels les plantes polux absorbent la pollution. Le rayon s'exprime en cases et est circulaire. La vitesse s'exprime en ce que le jeu appelle des ticks. Il y a 2500 ticks dans une heure de jeu et 60000 ticks dans un jour de jeu.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Realistic Shamblers"]/label</xpath>
+    <value><label>Zombies réalistes</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Makes a number of changes to Shamblers so they more accurately resemble people from factions. They can have bionics, they can have helmets and they can have better gear with higher health and quality.\nNote: This will make shamblers especially soldier variants more dangerous as they now can spawn with proper armour."]/text</xpath>
+    <value><text>Apporte plusieurs changements aux zombies pour qu'ils ressemblent davantage à des membres de factions. Ils peuvent avoir des bioniques, des casques et un meilleur équipement, avec plus de points de vie et une meilleure qualité.\nRemarque : cela rendra les zombies, surtout les variantes soldats, plus dangereux, car ils peuvent maintenant apparaître avec de vraies armures.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Shamblers Aggro Further"]/label</xpath>
+    <value><label>Aggro des zombies plus lointain</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the Shambler Acquire Aggro Radius from 20 to 50 and the Keep Aggro Radius from 30 to 60. This causes Shamblers to seek out targets much further than before.\nNote this may negatively affect performance."]/text</xpath>
+    <value><text>Fait passer le rayon d'acquisition d'aggro des zombies de 20 à 50 et le rayon de maintien d'aggro de 30 à 60. Les zombies cherchent ainsi des cibles bien plus loin qu'avant.\nRemarque : cela peut nuire aux performances.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Shamblers Wander Further"]/label</xpath>
+    <value><label>Les zombies errent plus loin</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the Shambler wander radius from 5 to the maximum 12. This causes Shamblers to wander and spread out more instead of idling near the map edge.\nNote this may negatively affect performance."]/text</xpath>
+    <value><text>Fait passer le rayon d'errance des zombies de 5 au maximum de 12. Les zombies errent et se dispersent ainsi davantage au lieu de rester inactifs près du bord de la carte.\nRemarque : cela peut nuire aux performances.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Growth Vat No Default Settings"]/label</xpath>
+    <value><label>Cuve d'incubation sans réglage par défaut</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="When enabled Growth Vats will no longer have any default settings for nutrition.\nNote: This tweak is not needed if No Default Storage Settings is enabled but it will not cause issues if it is."]/text</xpath>
+    <value><text>Une fois activé, les cuves d'incubation n'auront plus aucun réglage par défaut pour la nutrition.\nRemarque : ce réglage est inutile si « Aucun réglage de stockage par défaut » est activé, mais il ne pose aucun problème s'il l'est.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Larger Gene Banks"]/label</xpath>
+    <value><label>Banques de gènes élargies</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to customise the amount of Genepacks a Gene Bank can hold."]/text</xpath>
+    <value><text>Permet de personnaliser le nombre de packs de gènes qu'une banque de gènes peut contenir.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the capacity of Gene Banks. The value is how many Genepacks can be stored per Gene Bank.\nThe Vanilla value Gene Bank 4 (Texture shows 8 slots), Gene Archive 24 (Texture shows 48 slots), Gene Register 80 (Texture shows 144 slots)."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster la capacité des banques de gènes. La valeur est le nombre de packs de gènes pouvant être stockés par banque de gènes.\nValeurs d'origine : banque de gènes 4 (la texture montre 8 emplacements), archive de gènes 24 (la texture montre 48 emplacements), registre de gènes 80 (la texture montre 144 emplacements).</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Larger Gene Processors"]/label</xpath>
+    <value><label>Processeurs de gènes élargis</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to customise the amount of Complexity Gene Processors give."]/text</xpath>
+    <value><text>Permet de personnaliser la complexité que fournissent les processeurs de gènes.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the complexity provided by Gene Processors. The value is how much Complexity given by each Gene Processor.\nThe Vanilla value Gene Processor 2, Gene Subprocessor 4, Gene Macroprocessor 8."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster la complexité fournie par les processeurs de gènes. La valeur est la complexité fournie par chaque processeur de gènes.\nValeurs d'origine : processeur de gènes 2, sous-processeur de gènes 4, macroprocesseur de gènes 8.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="More Genepacks On Traders"]/label</xpath>
+    <value><label>Plus de packs de gènes en vente</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the traders stock for Genepacks and Archite Capsules to the input amount."]/text</xpath>
+    <value><text>Remplace le stock des marchands en packs de gènes et en capsules d'archites par la quantité saisie.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Xenogene Regrow Time"]/label</xpath>
+    <value><label>Repousse des xénogènes</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Allows you to adjust the time it takes for Xenogenes to regrow when using the Implant Genes ability from the Gene Implanter gene."]/text</xpath>
+    <value><text>Permet d'ajuster le temps que mettent les xénogènes à repousser lors de l'utilisation de la capacité Implanter des gènes du gène Implanteur de gènes.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Primitive Fertility Procedures"]/label</xpath>
+    <value><label>Procédures de fertilité primitives</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Adds a new research project for the Neolithic era which provides surgery recipes that use medicine for boosting/inhibiting fertility, inducing/stopping lactation and sterilizing pawns. Locks the sterilize animal and terminate pregnancy surgery recipes to this research. Also makes this research a requirement for the Fertility Procedures research but lowers the research cost to compensate."]/text</xpath>
+    <value><text>Ajoute un nouveau projet de recherche pour l'ère néolithique, qui donne des opérations chirurgicales utilisant des médicaments pour augmenter ou inhiber la fertilité, provoquer ou arrêter la lactation et stériliser des colons. Réserve à cette recherche les opérations de stérilisation d'animal et d'interruption de grossesse. Fait aussi de cette recherche un prérequis de la recherche « procédures de fertilité », mais en réduit le coût pour compenser.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Human Reproduction Settings"]/label</xpath>
+    <value><label>Réglages de reproduction humaine</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Provides a suite of options to adjust how fertility, lactation and pregnancy functions."]/text</xpath>
+    <value><text>Propose une série d'options pour ajuster le fonctionnement de la fertilité, de la lactation et de la grossesse.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the material cost of Animal Traps (Default 45)."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir le coût en matériaux des pièges à animaux (par défaut 45).</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="FSFBetterTrapsBearTrapCost"]/label</xpath>
+    <value><label>FSFBetterTrapsBearTrapCost</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the material cost of Bear Traps (Default 65)."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir le coût en matériaux des pièges à ours (par défaut 65).</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Sky Steel Flammability {FSFMetalFlammabilitySkySteel}"]/label</xpath>
+    <value><label>Inflammabilité de l'acier céleste {FSFMetalFlammabilitySkySteel}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Traitor Minimum Time Range In Ticks"]/label</xpath>
+    <value><label>Délai minimal de révélation du traître (ticks)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Traitor Maximum Time Range In Ticks"]/label</xpath>
+    <value><label>Délai maximal de révélation du traître (ticks)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input values to adjust the minimum and maximum time range of a Traitor reveal. The value is written in what the game calls ticks. There are 2500 ticks in one game hour and 60000 ticks in a day.\nThe Vanilla value is 120000 (2 day) to 360000 (6 days)."]/text</xpath>
+    <value><text>Saisissez des valeurs pour ajuster les délais minimal et maximal avant la révélation d'un traître. La valeur s'exprime en ce que le jeu appelle des ticks. Il y a 2500 ticks dans une heure de jeu et 60000 ticks dans un jour.\nLa valeur d'origine va de 120000 (2 jours) à 360000 (6 jours).</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Causes Anima Trees to drop a seed every 30 to 60 days."]/text</xpath>
+    <value><text>Fait en sorte que les arbres anima lâchent une graine tous les 30 à 60 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Polux Bush Absorption Speed (Default 25000)"]/label</xpath>
+    <value><label>Vitesse d'absorption du buisson polux (défaut 25000)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Twins Birth Gene"]/label</xpath>
+    <value><label>Gène de jumeaux</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Adds a new gene that causes a pawn to always give birth to twins."]/text</xpath>
+    <value><text>Ajoute un nouveau gène qui fait qu'un colon accouche toujours de jumeaux.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Gene Bank Storage Limit"]/label</xpath>
+    <value><label>Capacité des banques de gènes</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Gene Macroprocessor Complexity Increase"]/label</xpath>
+    <value><label>Hausse de complexité du macroprocesseur de gènes</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="No RNG Gene Tools"]/label</xpath>
+    <value><label>Outils de gènes sans aléa</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the randomness of the normal Gene Tools from Alpha Genes to use the Archotech variant which allows you to specifically target a gene of your choice."]/text</xpath>
+    <value><text>Remplace le hasard des outils de gènes normaux d'Alpha Genes par la variante archotech, qui permet de cibler précisément le gène de votre choix.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Warning: These settings are not compatible with the mod Lactation Expansion."]/text</xpath>
+    <value><text>Attention : ces réglages ne sont pas compatibles avec le mod Lactation Expansion.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Refractory Duration In Ticks"]/label</xpath>
+    <value><label>Période réfractaire (en ticks)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the duration of Human Refractory. Ticks are a game term for time. There are 2500 ticks in one game hour and 60000 ticks in one game day.\nThe Vanilla value is 300000 ticks (5 days)."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir la durée de la période réfractaire humaine. Les ticks sont une unité de temps du jeu. Il y a 2500 ticks dans une heure de jeu et 60000 ticks dans un jour de jeu.\nLa valeur de base est de 300000 ticks (5 jours).</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Alpha Genes Asexual Fission Interval"]/text</xpath>
+    <value><text>Intervalle de fission asexuée d'Alpha Genes</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Asexual Fission Interval In Days"]/label</xpath>
+    <value><label>Intervalle de fission asexuée (en jours)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the Asexual Fission Interval for the Alpha Genes Asexual Fission gene.\nThe Vanilla value is 25 days."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir l'intervalle de fission asexuée du gène Fission asexuée d'Alpha Genes.\nLa valeur de base est de 25 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Alpha Genes Oviparous Egg Laying Interval"]/text</xpath>
+    <value><text>Intervalle de ponte ovipare d'Alpha Genes</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Oviparous Egg Laying Interval In Days"]/label</xpath>
+    <value><label>Intervalle de ponte ovipare (en jours)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the Oviparous Egg Laying Interval for the Alpha Genes Oviparous gene. The progress will count up to 50% of this value and remain there until the female is fertilized.\nThe Vanilla value is 9 days."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir l'intervalle de ponte ovipare du gène Ovipare d'Alpha Genes. La progression comptera jusqu'à 50 % de cette valeur et s'y arrêtera jusqu'à ce que la femelle soit fécondée.\nLa valeur de base est de 9 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Alpha Genes Oviparous Egg Days To Hatch"]/text</xpath>
+    <value><text>Jours d'éclosion des œufs ovipares d'Alpha Genes</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Oviparous Egg Days To Hatch"]/label</xpath>
+    <value><label>Jours d'éclosion des œufs ovipares</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set how long it takes for Alpha Genes Human Eggs to hatch.\nThe Vanilla value is 15 days."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir le temps que mettent les œufs humains d'Alpha Genes à éclore.\nLa valeur de base est de 15 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Alpha Genes Parasitic Implantation Duration"]/text</xpath>
+    <value><text>Durée d'implantation parasitaire d'Alpha Genes</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Parasitic Implantation Duration In Days"]/label</xpath>
+    <value><label>Durée d'implantation parasitaire (en jours)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the duration of Parasitic Implantation for the Alpha Genes Parasitic Implantation gene.\nThe Vanilla value is 15 days."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir la durée de l'implantation parasitaire du gène Implantation parasitaire d'Alpha Genes.\nLa valeur de base est de 15 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="VRE Phytokin Sapling Fatigue Duration"]/text</xpath>
+    <value><text>Durée de fatigue de la pousse des phytokins VRE</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Sapling Fatigue Duration In Days"]/label</xpath>
+    <value><label>Fatigue de la pousse (en jours)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the duration for VRE Phytokin Sapling Fatigue.\nThe Vanilla value is 18 days."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir la durée de fatigue de la pousse des phytokins VRE.\nLa valeur de base est de 18 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="VRE Saurid Oviparous Egg Days To Hatch"]/text</xpath>
+    <value><text>Jours d'éclosion des œufs ovipares des saurids VRE</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set how long it takes for VRE Saurid Human Eggs to hatch.\nThe Vanilla value is 18 days."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir le temps que mettent les œufs humains des saurids VRE à éclore.\nLa valeur de base est de 18 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="VRE Saurid Oviparous Egg Fatigue Duration"]/text</xpath>
+    <value><text>Durée de fatigue des œufs ovipares des saurids VRE</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Oviparous Egg Fatigue Duration In Days"]/label</xpath>
+    <value><label>Fatigue des œufs ovipares (en jours)</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to set the duration for VRE Saurid Egg Fatigue.\nThe Vanilla value is 18 days."]/text</xpath>
+    <value><text>Saisissez une valeur pour définir la durée de fatigue des œufs des saurids VRE.\nLa valeur de base est de 18 jours.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the Animusen xenotype from the mod Alpha Genes to use cosmetic Anthrosonae Anthrofox genes."]/text</xpath>
+    <value><text>Modifie le xénotype Animusen du mod Alpha Genes pour qu'il utilise les gènes cosmétiques Anthrofox d'Anthrosonae.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Anthrosonae Catgirl Highmates"]/label</xpath>
+    <value><label>Anthrosonae : psycharmeurs filles-chats</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the Highmates from the Biotech DLC and Lowmates from Vanilla Races Expanded Highmate to use cosmetic Anthrosonae Anthrocat genes. If the Vanilla Expanded version is loaded the Perfect Body gene will be swapped for Strong Immunity to preserve the metabolic efficiency as Perfect Body conflicts with Anthrosonae Fur. Intended for those who find the furry scale of their catgirl companions lacking."]/text</xpath>
+    <value><text>Modifie les psycharmeurs du DLC Biotech et les Lowmates de Vanilla Races Expanded Highmate pour qu'ils utilisent les gènes cosmétiques Anthrocat d'Anthrosonae. Si la version Vanilla Expanded est chargée, le gène Corps parfait sera remplacé par Forte immunité afin de préserver l'efficacité métabolique, car Corps parfait est en conflit avec Anthrosonae Fur. Prévu pour ceux qui trouvent que leurs compagnes félines ne sont pas assez « furry ».</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Anthrosonae Yttakin"]/label</xpath>
+    <value><label>Anthrosonae Yttakin</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes the Yttakin from the Biotech DLC to use cosmetic Anthrosonae Anthrowolf genes."]/text</xpath>
+    <value><text>Modifie les yttakin du DLC Biotech pour qu'ils utilisent les gènes cosmétiques Anthrowolf d'Anthrosonae.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Chemfuel Tanks"]/label</xpath>
+    <value><label>Cuves de chemfuel</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Deepchem Tanks"]/label</xpath>
+    <value><label>Cuves de deepchem</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the amount of fuel that can be stored within the tanks. The vanilla stack limit of Chemfuel and Deepchem is 150, the tanks take up 6 tiles, at 10x stack size with shelves providing 3 slots per tile the recommended minimum storage capacity is 27,000."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster la quantité de carburant stockable dans les cuves. La limite de pile du chemfuel et du deepchem est de 150, les cuves occupent 6 cases ; avec une taille de pile multipliée par 10 et des étagères offrant 3 emplacements par case, la capacité de stockage minimale recommandée est de 27 000.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Helixien Gas Tanks"]/label</xpath>
+    <value><label>Cuves de gaz helixien</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the amount of helixien gas that can be stored within the tanks. The vanilla capacity is 3000."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster la quantité de gaz helixien stockable dans les cuves. La capacité de base est de 3000.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Hemogen Tanks"]/label</xpath>
+    <value><label>Cuves d'hémogène</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the amount of hemogen that can be stored within the tanks. The vanilla capacity is 200, the stack limit of Hemogen Packs is 10, the tank takes up 4 tiles."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster la quantité d'hémogène stockable dans les cuves. La capacité de base est de 200, la limite de pile des packs d'hémogène est de 10 et la cuve occupe 4 cases.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Neutroamine Tanks"]/label</xpath>
+    <value><label>Cuves de neutroamine</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the amount of neutroamine that can be stored within the tanks. The vanilla stack limit of Neutroamine is 150, the tank takes up 6 tiles, at 10x stack size with shelves providing 3 slots per tile the recommended minimum storage capacity is 27,000."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster la quantité de neutroamine stockable dans les cuves. La limite de pile de la neutroamine est de 150, la cuve occupe 6 cases ; avec une taille de pile multipliée par 10 et des étagères offrant 3 emplacements par case, la capacité de stockage minimale recommandée est de 27 000.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Nutrient Paste Tanks"]/label</xpath>
+    <value><label>Cuves de pâte nutritive</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Input a value to adjust the amount of paste that can be stored within the tanks. The vanilla stack limit of Paste Meals is 10, the tank takes up 4 tiles, at 10x stack size with shelves providing 3 slots per tile the recommended minimum storage capacity is 1,200."]/text</xpath>
+    <value><text>Saisissez une valeur pour ajuster la quantité de pâte stockable dans les cuves. La limite de pile des repas de pâte nutritive est de 10, la cuve occupe 4 cases ; avec une taille de pile multipliée par 10 et des étagères offrant 3 emplacements par case, la capacité de stockage minimale recommandée est de 1 200.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Vanilla Quests Expanded Cryptoforge"]/label</xpath>
+    <value><label>Vanilla Quests Expanded Cryptoforge</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Vanilla Quests Expanded Deadlife"]/label</xpath>
+    <value><label>Vanilla Quests Expanded Deadlife</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes Shambler infections from Alpha Genes and Ushankas Necroa Archovirus to be lethal. These infections can no longer be tended and the natural immunity gain is non-existent."]/text</xpath>
+    <value><text>Rend mortelles les infections de zombie d'Alpha Genes et de Necroa Archovirus d'Ushanka. Ces infections ne peuvent plus être soignées et l'immunité naturelle ne progresse plus.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Adds a new gene that allows pawns to rarely give birth to multiple babies. With the gene there is a 97% chance of one baby, a 1% chance of twins, a 1% chance of triplets and a 1% chance of quads."]/text</xpath>
+    <value><text>Ajoute un nouveau gène qui permet rarement aux colons de donner naissance à plusieurs bébés. Avec ce gène, il y a 97 % de chances d'avoir un seul bébé, 1 % de jumeaux, 1 % de triplés et 1 % de quadruplés.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Permanent Shambler Infection"]/label</xpath>
+    <value><label>Infection de zombie permanente</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Adds a hidden hediff that can be applied in the Scenario Settings. This hediff is a Shambler Infection that does not progress and cannot be cured. This allows the pawn to immediately return as a shambler in the event of their death even if they weren't previously infected by a shambler."]/text</xpath>
+    <value><text>Ajoute une affection cachée qui peut être appliquée dans les paramètres du scénario. Cette affection est une infection de zombie qui ne progresse pas et ne peut pas être guérie. Le colon revient ainsi immédiatement en zombie à sa mort, même s'il n'avait pas été infecté par un zombie auparavant.</text></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(label)="Iron Flammability {FSFMetalFlammabilityIron}"]/label</xpath>
+    <value><label>Inflammabilité du fer {FSFMetalFlammabilityIron}</label></value>
+  </Operation>
+</Patch>

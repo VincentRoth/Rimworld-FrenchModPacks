@@ -5,9 +5,6 @@
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <PrimitiveWell.label>puits primitif</PrimitiveWell.label>
-  <!-- EN: Accesses ground water. Water must be hauled to a water tub before it can be used for washing or drinking. -->
-  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
-  <PrimitiveWell.description>Donne accès à l'eau souterraine. L'eau doit être transportée dans un baquet avant de servir à se laver ou à boire.</PrimitiveWell.description>
   <!-- EN: shower -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
