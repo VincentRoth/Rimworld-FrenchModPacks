@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: heavy revolver bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VWEFT_Bullet_HeavyRevolver.label>balle de revolver lourd</VWEFT_Bullet_HeavyRevolver.label>
+
   <!-- EN: heavy revolver -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEFT_Gun_HeavyRevolver.label>revolver lourd</VWEFT_Gun_HeavyRevolver.label>
+
+  <!-- EN: An ornate favorite among wealthy lawmen and bandits alike for its increased firepower and range at the cost of reload speed.\n\nTales of steamworld gunslingers would imply this weapon and ones like it are capable of occasional incredibly lucky shots. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEFT_Gun_HeavyRevolver.description>Une arme ornée, prisée des riches hommes de loi comme des bandits pour sa puissance de feu et sa portée accrues, au détriment de la vitesse de rechargement.\n\nÀ en croire les récits des flingueurs des mondes à vapeur, cette arme et ses semblables sont parfois capables de tirs incroyablement chanceux.</VWEFT_Gun_HeavyRevolver.description>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -25,11 +34,20 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEFT_Gun_HeavyRevolver.verbs.Verb_Shoot.label>revolver lourd</VWEFT_Gun_HeavyRevolver.verbs.Verb_Shoot.label>
 
+  <!-- EN: volcanic pistol bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VWEFT_Bullet_VolcanicPistol.label>balle de pistolet volcanic</VWEFT_Bullet_VolcanicPistol.label>
+
   <!-- EN: volcanic pistol -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEFT_Gun_VolcanicPistol.label>pistolet volcanic</VWEFT_Gun_VolcanicPistol.label>
+
+  <!-- EN: An ornate pistol meant to provide the strength of a full-sized rifle with the portability of a revolver. Surprisingly high ammo capacity and range at the cost of a long time to reload and rather poor accuracy due to recoil.\n\nTales of steamworld gunslingers would imply this weapon and ones like it are capable of occasional incredibly lucky shots. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEFT_Gun_VolcanicPistol.description>Un pistolet orné, conçu pour offrir la puissance d'un fusil de taille normale avec la portabilité d'un revolver. Grande capacité de munitions et portée étonnantes, au prix d'un long rechargement et d'une précision plutôt médiocre à cause du recul.\n\nÀ en croire les récits des flingueurs des mondes à vapeur, cette arme et ses semblables sont parfois capables de tirs incroyablement chanceux.</VWEFT_Gun_VolcanicPistol.description>
 
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -55,6 +73,10 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWEFT_Gun_FrontierPistol.label>pistolet de la frontière</VWEFT_Gun_FrontierPistol.label>
 
+  <!-- EN: An ornate variant of a commonplace Old World pistol, effective at short and medium ranges.\n\nTales of steamworld gunslingers would imply this weapon and ones like it are capable of occasional incredibly lucky shots. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEFT_Gun_FrontierPistol.description>Une variante ornée d'un pistolet courant de l'Ancien Monde, efficace à courte et moyenne portée.\n\nÀ en croire les récits des flingueurs des mondes à vapeur, cette arme et ses semblables sont parfois capables de tirs incroyablement chanceux.</VWEFT_Gun_FrontierPistol.description>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -73,11 +95,20 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWEFT_Gun_FrontierPistol.verbs.Verb_Shoot.label>pistolet de la frontière</VWEFT_Gun_FrontierPistol.verbs.Verb_Shoot.label>
 
+  <!-- EN: frontier pistol bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VWEFT_Bullet_FrontierPistol.label>balle de pistolet de la frontière</VWEFT_Bullet_FrontierPistol.label>
+
   <!-- EN: rolling block rifle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEFT_Gun_RollingBlockRifle.label>fusil à bloc tombant</VWEFT_Gun_RollingBlockRifle.label>
+
+  <!-- EN: An ornate high-power marksmen rifle originally designed for dispatching muffalo in a single shot. Once outfitted with a long-range scope and modernized reloading system it didn't take long for would-be bounty hunters to embrace the hunting instrument.\n\nTales of steamworld gunslingers would imply this weapon and ones like it are capable of occasional incredibly lucky shots. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEFT_Gun_RollingBlockRifle.description>Un fusil de précision orné et puissant, conçu à l'origine pour abattre un muffalo d'une seule balle. Une fois équipé d'une lunette longue portée et d'un système de rechargement modernisé, il n'a pas fallu longtemps aux apprentis chasseurs de primes pour adopter cet instrument de chasse.\n\nÀ en croire les récits des flingueurs des mondes à vapeur, cette arme et ses semblables sont parfois capables de tirs incroyablement chanceux.</VWEFT_Gun_RollingBlockRifle.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -97,11 +128,20 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEFT_Gun_RollingBlockRifle.verbs.Verb_Shoot.label>fusil à bloc tombant</VWEFT_Gun_RollingBlockRifle.verbs.Verb_Shoot.label>
 
+  <!-- EN: rolling block rifle bullet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <VWEFT_Bullet_RollingBlockRifle.label>balle de fusil à bloc tombant</VWEFT_Bullet_RollingBlockRifle.label>
+
   <!-- EN: repeating shotgun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEFT_Gun_RepeatingShotgun.label>fusil de chasse à répétition</VWEFT_Gun_RepeatingShotgun.label>
+
+  <!-- EN: An ornate and surprisingly portable shotgun meant to be fired one handed from a mounted position. Packs a punch, earning the title "boomalope leg".\n\nTales of steamworld gunslingers would imply this weapon and ones like it are capable of occasional incredibly lucky shots. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEFT_Gun_RepeatingShotgun.description>Un fusil de chasse orné et étonnamment portable, conçu pour être tiré d'une main depuis une monture. Il frappe fort, d'où son surnom de « patte de boomalope ».\n\nÀ en croire les récits des flingueurs des mondes à vapeur, cette arme et ses semblables sont parfois capables de tirs incroyablement chanceux.</VWEFT_Gun_RepeatingShotgun.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

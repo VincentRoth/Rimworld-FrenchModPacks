@@ -7,6 +7,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_MeleeWeapon_Hammer.label>marteau</VWE_MeleeWeapon_Hammer.label>
 
+  <!-- EN: A simple, single-handed weapon with a heavy head, designed to deliver powerful blunt force to crush enemies. Using a hammer increases the construction speed slightly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_MeleeWeapon_Hammer.description>Une arme simple à une main, à la tête lourde, conçue pour asséner de puissants coups contondants qui écrasent l'ennemi. Manier un marteau augmente légèrement la vitesse de construction.</VWE_MeleeWeapon_Hammer.description>
+
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
@@ -22,6 +26,10 @@
   <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_MeleeWeapon_BattleAxe.label>hache de bataille</VWE_MeleeWeapon_BattleAxe.label>
+
+  <!-- EN: A hefty, two-handed axe designed for cleaving through foes. Its wide, sharp blade delivers devastating cutting damage, while its mass allows for powerful but slow strikes. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_MeleeWeapon_BattleAxe.description>Une lourde hache à deux mains conçue pour fendre l'ennemi. Sa large lame tranchante inflige des coups dévastateurs, et sa masse permet des frappes puissantes mais lentes.</VWE_MeleeWeapon_BattleAxe.description>
 
   <!-- EN: handle -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->

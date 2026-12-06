@@ -159,6 +159,8 @@
     <li IfModActive="vanillaexpanded.vieat">T/31761e</li>
     <!-- vanillaexpanded.ideo.dryads -->
     <li IfModActive="vanillaexpanded.ideo.dryads">T/bc0e9b</li>
+    <!-- vanillaexpanded.viehar -->
+    <li IfModActive="vanillaexpanded.viehar">T/f41612</li>
     <!-- vanillaexpanded.vmemese -->
     <li IfModActive="vanillaexpanded.vmemese">T/826948</li>
     <!-- vanillaexpanded.ideo.relicsandartifacts -->
@@ -321,8 +323,12 @@
     <li IfModActive="vanillaexpanded.vwec" IfModActiveAll="ferny.progressionarsenal">T/00913e</li>
     <!-- vanillaexpanded.vweft avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vweft" IfModActiveAll="cruesoe.progressionlessarsenal">T/013521</li>
+    <!-- vanillaexpanded.vpersonaweaponse sans lyn.magicalconversionstaff -->
+    <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModNotActive="lyn.magicalconversionstaff">T/02da07</li>
     <!-- vanillaexpanded.ideo.dryads avec vanillaexpanded.vieat -->
     <li IfModActive="vanillaexpanded.ideo.dryads" IfModActiveAll="vanillaexpanded.vieat">T/02da37</li>
+    <!-- vanillaexpanded.vwenl sans cruesoe.progressionlessarsenal + ferny.progressionarsenal + smxrez.nonlethalreexamined -->
+    <li IfModActive="vanillaexpanded.vwenl" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal,smxrez.nonlethalreexamined">T/02f026</li>
     <!-- commun sarg.alphaanimals + vanillastorytellersexpanded.winstonwave -->
     <li IfModActive="sarg.alphaanimals,vanillastorytellersexpanded.winstonwave" IfModNotActive="dibolic.FrenchModsPack.Alpha">T/02f118</li>
     <!-- vanillaracesexpanded.insector sans zorin.insectorpatch -->
@@ -353,6 +359,8 @@
     <li IfModActive="vanillaexpanded.vcookesushi" IfModActiveAll="ferny.progressionkitchen">T/0e7384</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressionarsenal -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="ferny.progressionarsenal">T/0f8de0</li>
+    <!-- commun vanillaexpanded.vwe + vanillaexpanded.vwec -->
+    <li IfModActive="vanillaexpanded.vwe,vanillaexpanded.vwec">T/0fb3a7</li>
     <!-- vanillaracesexpanded.android avec ferny.progressionscenarios -->
     <li IfModActive="vanillaracesexpanded.android" IfModActiveAll="ferny.progressionscenarios">T/0ffb3b</li>
     <!-- vanillaexpanded.vplantsemore sans vanillaexpanded.vcooke + vanillaexpanded.vcookesushi -->
@@ -477,6 +485,8 @@
     <li IfModActive="vanillastorytellersexpanded.winstonwave" IfModNotActive="ferny.betterarchitect">T/430ddb</li>
     <!-- vanillaexpanded.vwe avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="ferny.progressionarsenal">T/4322ad</li>
+    <!-- vanillaexpanded.vwel sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="vanillaexpanded.vwel" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/437233</li>
     <!-- oskarpotocki.vfe.empire sans nightmare.museums -->
     <li IfModActive="oskarpotocki.vfe.empire" IfModNotActive="nightmare.museums">T/440234</li>
     <!-- vanillaexpanded.ideo.dryads sans sarg.alphamemes -->
@@ -487,6 +497,8 @@
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="cruesoe.progressionlessattire">T/48044f</li>
     <!-- vanillaexpanded.temperature avec ferny.progressiontemperature -->
     <li IfModActive="vanillaexpanded.temperature" IfModActiveAll="ferny.progressiontemperature">T/4ac24d</li>
+    <!-- vanillaexpanded.varme sans vanillaexpanded.vappe -->
+    <li IfModActive="vanillaexpanded.varme" IfModNotActive="vanillaexpanded.vappe">T/4c73d0</li>
     <!-- vanillaexpanded.vee avec ferny.victorveto -->
     <li IfModActive="vanillaexpanded.vee" IfModActiveAll="ferny.victorveto">T/4d4803</li>
     <!-- sarg.alphagenes avec vanillaracesexpanded.phytokin -->
@@ -497,8 +509,14 @@
     <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="ferny.progressionscenarios">T/50f04b</li>
     <!-- oskarpotocki.vfe.insectoid2 sans ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModNotActive="ferny.progressionscenarios">T/5163fd</li>
+    <!-- vanillaexpanded.vwehw sans zal.heavyweaponsreloading -->
+    <li IfModActive="vanillaexpanded.vwehw" IfModNotActive="zal.heavyweaponsreloading">T/535a36</li>
     <!-- commun vanillaexpanded.vbrewe + vanillaexpanded.vcooke -->
     <li IfModActive="vanillaexpanded.vbrewe,vanillaexpanded.vcooke">T/539d95</li>
+    <!-- vanillaexpanded.vweq sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="vanillaexpanded.vweq" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/55077d</li>
+    <!-- vanillaexpanded.vwems sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="vanillaexpanded.vwems" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/557ed5</li>
     <!-- vanillaexpanded.vfecore avec cruesoe.progressionlessfurniture -->
     <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="cruesoe.progressionlessfurniture">T/55ecf1</li>
     <!-- oskarpotocki.vfe.empire sans ferny.progressionscenarios -->
@@ -527,6 +545,8 @@
     <li IfModActive="smxrez.laserreexamined" IfModActiveAll="cruesoe.progressionlessarsenal">T/64005b</li>
     <!-- oskarpotocki.vfe.insectoid2 avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="ferny.progressionscenarios">T/651817</li>
+    <!-- vanillaexpanded.varme sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="vanillaexpanded.varme" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">T/664eeb</li>
     <!-- commun oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.pirates -->
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.pirates">T/67deab</li>
     <!-- dubwise.dubsbadhygiene avec cixwow.helixienboiler -->
@@ -559,6 +579,10 @@
     <li IfModActive="vanillaexpanded.temperature" IfModNotActive="cruesoe.progressionlesstemperature,ferny.progressiontemperature">T/7bc631</li>
     <!-- vanillaquestsexpanded.dronefactory avec cruesoe.progressionlessfactories -->
     <li IfModActive="vanillaquestsexpanded.dronefactory" IfModActiveAll="cruesoe.progressionlessfactories">T/7cc229</li>
+    <!-- smxrez.laserreexamined sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="smxrez.laserreexamined" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/7cf8dc</li>
+    <!-- vanillaexpanded.vwe sans zal.rocketreloading -->
+    <li IfModActive="vanillaexpanded.vwe" IfModNotActive="zal.rocketreloading">T/7f3dd9</li>
     <!-- oskarpotocki.vfe.pirates avec ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.pirates" IfModActiveAll="ferny.progressionscenarios">T/7f66ca</li>
     <!-- oskarpotocki.vfe.pirates avec ferny.progressionarsenal -->
@@ -611,6 +635,8 @@
     <li IfModActive="vanillaexpanded.vfesecurity" IfModActiveAll="cruesoe.progressionlessarsenal">T/9cdd92</li>
     <!-- vanillaexpanded.vfecore avec ferny.progressionfurniture -->
     <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="ferny.progressionfurniture">T/9e8804</li>
+    <!-- vanillaexpanded.vwe sans lovelydoveymating.withmysuccubuswife.uuuuu -->
+    <li IfModActive="vanillaexpanded.vwe" IfModNotActive="lovelydoveymating.withmysuccubuswife.uuuuu">T/a13c44</li>
     <!-- commun smxrez.laserreexamined + vanillaexpanded.vwel -->
     <li IfModActive="smxrez.laserreexamined,vanillaexpanded.vwel">T/a145c6</li>
     <!-- oskarpotocki.vfe.insectoid2 avec ferny.progressionstorytellers -->
@@ -629,6 +655,8 @@
     <li IfModActive="vanillaexpanded.vfespacer" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">T/a78932</li>
     <!-- vanillaexpanded.ideo.dryads avec sarg.alphamemes -->
     <li IfModActive="sarg.alphamemes" IfModActiveAll="vanillaexpanded.ideo.dryads">T/a90bb7</li>
+    <!-- vanillaexpanded.vwec sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="vanillaexpanded.vwec" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/a931e7</li>
     <!-- vanillaexpanded.vfecore avec ferny.progressionstorage -->
     <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="ferny.progressionstorage">T/a9a27e</li>
     <!-- oskarpotocki.vfe.pirates sans ferny.progressionstorytellers -->
@@ -661,10 +689,14 @@
     <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,sandy.rpgstyleinventory.avilmask.revamped" IfModNotActive="dibolic.FrenchModsPack.Interface">T/b7e820</li>
     <!-- vanillastorytellersexpanded.winstonwave avec ferny.betterarchitect -->
     <li IfModActive="vanillastorytellersexpanded.winstonwave" IfModActiveAll="ferny.betterarchitect">T/b841ce</li>
+    <!-- vanillaexpanded.vwenl avec smxrez.nonlethalreexamined -->
+    <li IfModActive="vanillaexpanded.vwenl" IfModActiveAll="smxrez.nonlethalreexamined">T/b8a5ea</li>
     <!-- oskarpotocki.vfe.classical sans cruesoe.progressionlessproduction + ferny.progressioncore + ferny.progressionproduction -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModNotActive="cruesoe.progressionlessproduction,ferny.progressioncore,ferny.progressionproduction">T/b93194</li>
     <!-- commun vanillaexpanded.vfeart + vesper.egihologramsandprojectors -->
     <li IfModActive="vanillaexpanded.vfeart,vesper.egihologramsandprojectors" IfModNotActive="dibolic.FrenchModsPack.Construction">T/b99beb</li>
+    <!-- vanillaexpanded.vwehw avec zal.heavyweaponsreloading -->
+    <li IfModActive="vanillaexpanded.vwehw" IfModActiveAll="zal.heavyweaponsreloading">T/ba352b</li>
     <!-- oskarpotocki.vfe.medieval2 sans ferny.progressionproduction -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModNotActive="ferny.progressionproduction">T/bad711</li>
     <!-- vanillaexpanded.vbrewe avec ferny.progressionkitchen -->
@@ -725,10 +757,16 @@
     <li IfModActive="vanillaexpanded.vplantsemore" IfModActiveAll="ferny.progressionkitchen">T/d84dc3</li>
     <!-- commun vanillaexpanded.vcookesushi + vanillaexpanded.vplantsemore -->
     <li IfModActive="vanillaexpanded.vcookesushi,vanillaexpanded.vplantsemore">T/d99e01</li>
+    <!-- vanillaexpanded.vwenl sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="vanillaexpanded.vwenl" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/da28f4</li>
+    <!-- vanillaexpanded.viehar sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="vanillaexpanded.viehar" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">T/daf63e</li>
     <!-- vanillaexpanded.varme avec ferny.progressionattire -->
     <li IfModActive="vanillaexpanded.varme" IfModActiveAll="ferny.progressionattire">T/db4fdc</li>
     <!-- vanillaexpanded.outposts avec matathias.voetownscountoutposts -->
     <li IfModActive="vanillaexpanded.outposts" IfModActiveAll="matathias.voetownscountoutposts">T/dcb169</li>
+    <!-- vanillaexpanded.vwetb sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="vanillaexpanded.vwetb" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/dd9064</li>
     <!-- oskarpotocki.vfe.insectoid2 avec cruesoe.progressionlesshives -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="cruesoe.progressionlesshives">T/dde72b</li>
     <!-- oskarpotocki.vfe.classical sans daniangione.ultimatepatcher.concrete -->
@@ -777,6 +815,8 @@
     <li IfModActive="vanillaexpanded.vbrewe" IfModActiveAll="nishe.sicoffeesandteas">T/fab241</li>
     <!-- vanillaexpanded.vfecore sans meltup.polyamorybeds.vanilla -->
     <li IfModActive="vanillaexpanded.vfecore" IfModNotActive="meltup.polyamorybeds.vanilla">T/fab4ab</li>
+    <!-- vanillaexpanded.vwe sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
+    <li IfModActive="vanillaexpanded.vwe" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal">T/fcb3c1</li>
     <!-- oskarpotocki.vfe.deserters sans ferny.progressionscenarios -->
     <li IfModActive="oskarpotocki.vfe.deserters" IfModNotActive="ferny.progressionscenarios">T/fcc51a</li>
     <!-- oskarpotocki.vfe.medieval2 sans cruesoe.progressionlessattire + ferny.progressionattire -->

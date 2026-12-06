@@ -49,6 +49,11 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_HandheldMortar.verbs.Verb_Shoot.label>mortier portatif</VWE_Gun_HandheldMortar.verbs.Verb_Shoot.label>
 
+  <!-- EN: heavy flamer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VWE_Gun_HeavyFlamer.label>lance-flammes lourd</VWE_Gun_HeavyFlamer.label>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -60,6 +65,16 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <!-- Auto (mémoire de traduction, autre mod : addie.brimstoneangels) : à relire -->
   <VWE_Gun_HeavyFlamer.tools.barrel.label>canon</VWE_Gun_HeavyFlamer.tools.barrel.label>
+
+  <!-- EN: heavy flamer -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VWE_Gun_HeavyFlamer.verbs.Verb_Shoot.label>lance-flammes lourd</VWE_Gun_HeavyFlamer.verbs.Verb_Shoot.label>
+
+  <!-- EN: heavy flamer shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VWE_Bullet_HeavyFlamer.label>jet de lance-flammes lourd</VWE_Bullet_HeavyFlamer.label>
 
   <!-- EN: swarm missile launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

@@ -6,6 +6,11 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertAmulet.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertAmulet.description>
 
+  <!-- EN: amulet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VIE_RelicInertAmulet.label>amulette</VIE_RelicInertAmulet.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
@@ -22,15 +27,30 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertApple.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertApple.description>
 
+  <!-- EN: orb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <VIE_RelicInertApple.label>orbe</VIE_RelicInertApple.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertAxeHead.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertAxeHead.description>
 
+  <!-- EN: axe head -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VIE_RelicInertAxeHead.label>fer de hache</VIE_RelicInertAxeHead.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertBone.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertBone.description>
+
+  <!-- EN: bone -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VIE_RelicInertBone.label>os</VIE_RelicInertBone.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -48,10 +68,20 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertBottle.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertBottle.description>
 
+  <!-- EN: bottle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VIE_RelicInertBottle.label>bouteille</VIE_RelicInertBottle.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertBowl.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertBowl.description>
+
+  <!-- EN: bowl -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VIE_RelicInertBowl.label>bol</VIE_RelicInertBowl.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -80,40 +110,80 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertBrokenSpear.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertBrokenSpear.description>
 
+  <!-- EN: broken spear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VIE_RelicInertBrokenSpear.label>lance brisée</VIE_RelicInertBrokenSpear.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertBucket.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertBucket.description>
+
+  <!-- EN: bucket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VIE_RelicInertBucket.label>seau</VIE_RelicInertBucket.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertCeremonialMask.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertCeremonialMask.description>
 
+  <!-- EN: ceremonial mask -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <VIE_RelicInertCeremonialMask.label>masque cérémoniel</VIE_RelicInertCeremonialMask.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertChain.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertChain.description>
+
+  <!-- EN: chain -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VIE_RelicInertChain.label>chaîne</VIE_RelicInertChain.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertEngine.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertEngine.description>
 
+  <!-- EN: tech -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VIE_RelicInertEngine.label>technologie</VIE_RelicInertEngine.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertEngram.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertEngram.description>
+
+  <!-- EN: engram -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VIE_RelicInertEngram.label>engramme</VIE_RelicInertEngram.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertFossil.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertFossil.description>
 
+  <!-- EN: fossil -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VIE_RelicInertFossil.label>fossile</VIE_RelicInertFossil.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertGauntlet.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertGauntlet.description>
+
+  <!-- EN: gauntlet -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VIE_RelicInertGauntlet.label>gantelet</VIE_RelicInertGauntlet.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -131,25 +201,50 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertIdol.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertIdol.description>
 
+  <!-- EN: idol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VIE_RelicInertIdol.label>idole</VIE_RelicInertIdol.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertImplant.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertImplant.description>
+
+  <!-- EN: implant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <VIE_RelicInertImplant.label>implant</VIE_RelicInertImplant.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertInsectSkull.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertInsectSkull.description>
 
+  <!-- EN: insect skull -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VIE_RelicInertInsectSkull.label>crâne d'insecte</VIE_RelicInertInsectSkull.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertMechanoidHead.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertMechanoidHead.description>
 
+  <!-- EN: mechanoid head -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VIE_RelicInertMechanoidHead.label>tête de mécanoïde</VIE_RelicInertMechanoidHead.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertMedallion.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertMedallion.description>
+
+  <!-- EN: medallion -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VIE_RelicInertMedallion.label>médaillon</VIE_RelicInertMedallion.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -167,10 +262,20 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertPlate.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertPlate.description>
 
+  <!-- EN: slag -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VIE_RelicInertPlate.label>scorie</VIE_RelicInertPlate.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertPolishedRock.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertPolishedRock.description>
+
+  <!-- EN: polished rock -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VIE_RelicInertPolishedRock.label>pierre polie</VIE_RelicInertPolishedRock.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -199,10 +304,20 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertScroll.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertScroll.description>
 
+  <!-- EN: scroll -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VIE_RelicInertScroll.label>parchemin</VIE_RelicInertScroll.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertShroud.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertShroud.description>
+
+  <!-- EN: shroud -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VIE_RelicInertShroud.label>suaire</VIE_RelicInertShroud.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -220,10 +335,20 @@
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertStack.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertStack.description>
 
+  <!-- EN: stack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VIE_RelicInertStack.label>pile</VIE_RelicInertStack.label>
+
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertStatuette.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertStatuette.description>
+
+  <!-- EN: statuette -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VIE_RelicInertStatuette.label>statuette</VIE_RelicInertStatuette.label>
 
   <!-- EN: An object with ideoligious significance. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -240,5 +365,10 @@
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <VIE_RelicInertTools.description>Un objet ayant une signification idéoligieuse.</VIE_RelicInertTools.description>
+
+  <!-- EN: tools -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VIE_RelicInertTools.label>outils</VIE_RelicInertTools.label>
 
 </LanguageData>

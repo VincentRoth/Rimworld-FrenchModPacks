@@ -14,6 +14,15 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Bow_Crossbow_Unique.comps.CompUniqueWeapon.namerLabels.0>arbalète</VWE_Bow_Crossbow_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique crossbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <VWE_Bow_Crossbow_Unique.label>arbalète unique</VWE_Bow_Crossbow_Unique.label>
+
+  <!-- EN: A crossbow with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Bow_Crossbow_Unique.description>Une arbalète aux pièces personnalisées.</VWE_Bow_Crossbow_Unique.description>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -23,6 +32,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <VWE_Bow_Crossbow_Unique.tools.poke.label>estoc</VWE_Bow_Crossbow_Unique.tools.poke.label>
+
+  <!-- EN: unique crossbow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VWE_Bow_Crossbow_Unique.verbs.Verb_Shoot.label>arbalète unique</VWE_Bow_Crossbow_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -37,10 +51,24 @@
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VWE_Bow_Long_Unique.comps.CompUniqueWeapon.namerLabels.0>arc long</VWE_Bow_Long_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique longbow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VWE_Bow_Long_Unique.label>arc long unique</VWE_Bow_Long_Unique.label>
+
+  <!-- EN: A longbow with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Bow_Long_Unique.description>Un arc long aux pièces personnalisées.</VWE_Bow_Long_Unique.description>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <VWE_Bow_Long_Unique.tools.limb.label>branche</VWE_Bow_Long_Unique.tools.limb.label>
+
+  <!-- EN: unique longbow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VWE_Bow_Long_Unique.verbs.Verb_Shoot.label>arc long unique</VWE_Bow_Long_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -55,10 +83,24 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWE_Bow_Compound_Unique.comps.CompUniqueWeapon.namerLabels.0>arc à poulies</VWE_Bow_Compound_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique compond bow -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <VWE_Bow_Compound_Unique.label>arc à poulies unique</VWE_Bow_Compound_Unique.label>
+
+  <!-- EN: A compond bow with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Bow_Compound_Unique.description>Un arc à poulies aux pièces personnalisées.</VWE_Bow_Compound_Unique.description>
+
   <!-- EN: limb -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
   <VWE_Bow_Compound_Unique.tools.limb.label>branche</VWE_Bow_Compound_Unique.tools.limb.label>
+
+  <!-- EN: unique compond bow -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <VWE_Bow_Compound_Unique.verbs.Verb_Shoot.label>arc à poulies unique</VWE_Bow_Compound_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -73,6 +115,10 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.0>revolver</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: six-shooter -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.1>six-coups</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
   <!-- EN: iron -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
@@ -83,6 +129,15 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.3>marteau</VWE_Gun_HandCannon_Unique.comps.CompUniqueWeapon.namerLabels.3>
 
+  <!-- EN: unique heavy revolver -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VWE_Gun_HandCannon_Unique.label>revolver lourd unique</VWE_Gun_HandCannon_Unique.label>
+
+  <!-- EN: A heavy revolver with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_HandCannon_Unique.description>Un revolver lourd aux pièces personnalisées.</VWE_Gun_HandCannon_Unique.description>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -92,6 +147,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_HandCannon_Unique.tools.barrel.label>canon</VWE_Gun_HandCannon_Unique.tools.barrel.label>
+
+  <!-- EN: unique heavy revolver -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VWE_Gun_HandCannon_Unique.verbs.Verb_Shoot.label>revolver lourd unique</VWE_Gun_HandCannon_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -106,6 +166,15 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_CombatHandgun_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet de combat</VWE_Gun_CombatHandgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique combat handgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VWE_Gun_CombatHandgun_Unique.label>pistolet de combat unique</VWE_Gun_CombatHandgun_Unique.label>
+
+  <!-- EN: A combat handgun with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_CombatHandgun_Unique.description>Un pistolet de combat aux pièces personnalisées.</VWE_Gun_CombatHandgun_Unique.description>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -115,6 +184,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_CombatHandgun_Unique.tools.barrel.label>canon</VWE_Gun_CombatHandgun_Unique.tools.barrel.label>
+
+  <!-- EN: unique combat handgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VWE_Gun_CombatHandgun_Unique.verbs.Verb_Shoot.label>pistolet de combat unique</VWE_Gun_CombatHandgun_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -129,6 +203,31 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à canon scié</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: shotgun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil à pompe</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: blaststick -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>bâton pulvérisateur</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: sweeper -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>balayeur</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: gutspewer -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>racleur de tripes</VWE_Gun_SawedOffShotgun_Unique.comps.CompUniqueWeapon.namerLabels.4>
+
+  <!-- EN: unique sawed-off shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <VWE_Gun_SawedOffShotgun_Unique.label>fusil à canon scié unique</VWE_Gun_SawedOffShotgun_Unique.label>
+
+  <!-- EN: A sawed-off shotgun with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_SawedOffShotgun_Unique.description>Un fusil à canon scié aux pièces personnalisées.</VWE_Gun_SawedOffShotgun_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -139,6 +238,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_SawedOffShotgun_Unique.tools.barrel.label>canon</VWE_Gun_SawedOffShotgun_Unique.tools.barrel.label>
 
+  <!-- EN: unique sawed-off shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <VWE_Gun_SawedOffShotgun_Unique.verbs.Verb_Shoot.label>fusil à canon scié unique</VWE_Gun_SawedOffShotgun_Unique.verbs.Verb_Shoot.label>
+
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
@@ -146,6 +250,31 @@
   <!-- EN: on cooldown -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
+
+  <!-- EN: semi-automatic rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil semi-automatique</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
+  <!-- EN: rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: longshot -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>tir de longue portée</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: longshooter -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur longue distance</VWE_Gun_SemiAutomaticRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: unique semi-automatic rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.label>fusil semi-automatique unique</VWE_Gun_SemiAutomaticRifle_Unique.label>
+
+  <!-- EN: A semi-automatic rifle with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.description>Un fusil semi-automatique aux pièces personnalisées.</VWE_Gun_SemiAutomaticRifle_Unique.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -156,6 +285,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_SemiAutomaticRifle_Unique.tools.barrel.label>canon</VWE_Gun_SemiAutomaticRifle_Unique.tools.barrel.label>
+
+  <!-- EN: unique semi-automatic rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <VWE_Gun_SemiAutomaticRifle_Unique.verbs.Verb_Shoot.label>fusil semi-automatique unique</VWE_Gun_SemiAutomaticRifle_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -170,6 +304,27 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à levier</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: longshot -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>tir de longue portée</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: longshooter -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur longue distance</VWE_Gun_LeverActionRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: unique lever-action rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <VWE_Gun_LeverActionRifle_Unique.label>fusil à levier unique</VWE_Gun_LeverActionRifle_Unique.label>
+
+  <!-- EN: A lever-action rifle with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_LeverActionRifle_Unique.description>Un fusil à levier aux pièces personnalisées.</VWE_Gun_LeverActionRifle_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -179,6 +334,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_LeverActionRifle_Unique.tools.barrel.label>canon</VWE_Gun_LeverActionRifle_Unique.tools.barrel.label>
+
+  <!-- EN: unique lever-action rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <VWE_Gun_LeverActionRifle_Unique.verbs.Verb_Shoot.label>fusil à levier unique</VWE_Gun_LeverActionRifle_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -193,6 +353,27 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de tranchée</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: blaststick -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.1>bâton pulvérisateur</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: sweeper -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.2>balayeur</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: gutspewer -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.3>racleur de tripes</VWE_Gun_TrenchGun_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: unique trench gun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VWE_Gun_TrenchGun_Unique.label>fusil de tranchée unique</VWE_Gun_TrenchGun_Unique.label>
+
+  <!-- EN: A trench gun with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_TrenchGun_Unique.description>Un fusil de tranchée aux pièces personnalisées.</VWE_Gun_TrenchGun_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -202,6 +383,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_TrenchGun_Unique.tools.barrel.label>canon</VWE_Gun_TrenchGun_Unique.tools.barrel.label>
+
+  <!-- EN: unique trench gun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VWE_Gun_TrenchGun_Unique.verbs.Verb_Shoot.label>fusil de tranchée unique</VWE_Gun_TrenchGun_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -221,6 +407,19 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.1>pistolet-mitrailleur</VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
 
+  <!-- EN: chugger -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.2>pugilat</VWE_Gun_LightSMG_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: unique light SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VWE_Gun_LightSMG_Unique.label>pistolet-mitrailleur léger unique</VWE_Gun_LightSMG_Unique.label>
+
+  <!-- EN: A light SMG with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_LightSMG_Unique.description>Un pistolet-mitrailleur léger aux pièces personnalisées.</VWE_Gun_LightSMG_Unique.description>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -230,6 +429,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_LightSMG_Unique.tools.barrel.label>canon</VWE_Gun_LightSMG_Unique.tools.barrel.label>
+
+  <!-- EN: unique light SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VWE_Gun_LightSMG_Unique.verbs.Verb_Shoot.label>pistolet-mitrailleur léger unique</VWE_Gun_LightSMG_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -244,6 +448,19 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet-mitrailleur</VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: chugger -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.1>pugilat</VWE_Gun_SMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: unique SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VWE_Gun_SMG_Unique.label>pistolet-mitrailleur unique</VWE_Gun_SMG_Unique.label>
+
+  <!-- EN: A SMG with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_SMG_Unique.description>Un pistolet-mitrailleur aux pièces personnalisées.</VWE_Gun_SMG_Unique.description>
+
   <!-- EN: grip -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~8 car. (EN: 4) max=8 -->
@@ -253,6 +470,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_SMG_Unique.tools.barrel.label>canon</VWE_Gun_SMG_Unique.tools.barrel.label>
+
+  <!-- EN: unique SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VWE_Gun_SMG_Unique.verbs.Verb_Shoot.label>pistolet-mitrailleur unique</VWE_Gun_SMG_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -267,6 +489,19 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.0>mitrailleuse lourde</VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: chugger -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.1>pugilat</VWE_Gun_HMG_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: unique HMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VWE_Gun_HMG_Unique.label>mitrailleuse lourde unique</VWE_Gun_HMG_Unique.label>
+
+  <!-- EN: A HMG with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_HMG_Unique.description>Une mitrailleuse lourde aux pièces personnalisées.</VWE_Gun_HMG_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -276,6 +511,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_HMG_Unique.tools.barrel.label>canon</VWE_Gun_HMG_Unique.tools.barrel.label>
+
+  <!-- EN: unique HMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VWE_Gun_HMG_Unique.verbs.Verb_Shoot.label>mitrailleuse lourde unique</VWE_Gun_HMG_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -290,10 +530,27 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil réglementaire</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: war rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de guerre</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: wargun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>arme de guerre</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
   <!-- EN: fusil -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_ServiceRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: unique service rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VWE_Gun_ServiceRifle_Unique.label>fusil réglementaire unique</VWE_Gun_ServiceRifle_Unique.label>
+
+  <!-- EN: A service rifle with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_ServiceRifle_Unique.description>Un fusil réglementaire aux pièces personnalisées.</VWE_Gun_ServiceRifle_Unique.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -304,6 +561,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ServiceRifle_Unique.tools.barrel.label>canon</VWE_Gun_ServiceRifle_Unique.tools.barrel.label>
+
+  <!-- EN: unique service rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <VWE_Gun_ServiceRifle_Unique.verbs.Verb_Shoot.label>fusil réglementaire unique</VWE_Gun_ServiceRifle_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -318,10 +580,27 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de combat</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: war rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de guerre</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: wargun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>arme de guerre</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
   <!-- EN: fusil -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_BattleRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: unique battle rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <VWE_Gun_BattleRifle_Unique.label>fusil de combat unique</VWE_Gun_BattleRifle_Unique.label>
+
+  <!-- EN: A battle rifle with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_BattleRifle_Unique.description>Un fusil de combat aux pièces personnalisées.</VWE_Gun_BattleRifle_Unique.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -332,6 +611,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_BattleRifle_Unique.tools.barrel.label>canon</VWE_Gun_BattleRifle_Unique.tools.barrel.label>
+
+  <!-- EN: unique battle rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <VWE_Gun_BattleRifle_Unique.verbs.Verb_Shoot.label>fusil de combat unique</VWE_Gun_BattleRifle_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -346,10 +630,27 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.0>carabine</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: war rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de guerre</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: wargun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.2>arme de guerre</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
   <!-- EN: fusil -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil</VWE_Gun_Carbine_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: unique carbine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VWE_Gun_Carbine_Unique.label>carabine unique</VWE_Gun_Carbine_Unique.label>
+
+  <!-- EN: A carbine with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_Carbine_Unique.description>Une carabine aux pièces personnalisées.</VWE_Gun_Carbine_Unique.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -361,6 +662,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_Carbine_Unique.tools.barrel.label>canon</VWE_Gun_Carbine_Unique.tools.barrel.label>
 
+  <!-- EN: unique carbine -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VWE_Gun_Carbine_Unique.verbs.Verb_Shoot.label>carabine unique</VWE_Gun_Carbine_Unique.verbs.Verb_Shoot.label>
+
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
@@ -369,10 +675,43 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_MarksmanRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: precision rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de sniper</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: marksman rifle -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil de tireur d'élite</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: sniper -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>sniper</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: headshotter -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur de tête</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: snipegun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>fusil d'abattage</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+
+  <!-- EN: stalker -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>traqueur</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+
+  <!-- EN: assassinator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>assassin</VWE_Gun_MarksmanRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>
+
+  <!-- EN: unique marksman rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VWE_Gun_MarksmanRifle_Unique.label>fusil de tireur d'élite unique</VWE_Gun_MarksmanRifle_Unique.label>
+
+  <!-- EN: A marksman rifle with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_MarksmanRifle_Unique.description>Un fusil de tireur d'élite aux pièces personnalisées.</VWE_Gun_MarksmanRifle_Unique.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -384,6 +723,11 @@
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_MarksmanRifle_Unique.tools.barrel.label>canon</VWE_Gun_MarksmanRifle_Unique.tools.barrel.label>
 
+  <!-- EN: unique marksman rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VWE_Gun_MarksmanRifle_Unique.verbs.Verb_Shoot.label>fusil de tireur d'élite unique</VWE_Gun_MarksmanRifle_Unique.verbs.Verb_Shoot.label>
+
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>charge</VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.chargeNoun>
@@ -392,10 +736,43 @@
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
   <VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>en recharge</VWE_Gun_AntiMaterialRifle_Unique.comps.CompEquippableAbilityReloadable.cooldownGerund>
 
+  <!-- EN: precision rifle -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de sniper</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
+
   <!-- EN: anti-materiel rifle -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>fusil antimatériel</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: sniper -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>sniper</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: headshotter -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>tireur de tête</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: snipegun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>fusil d'abattage</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+
+  <!-- EN: stalker -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>traqueur</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+
+  <!-- EN: assassinator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>assassin</VWE_Gun_AntiMaterialRifle_Unique.comps.CompUniqueWeapon.namerLabels.6>
+
+  <!-- EN: unique anti-materiel rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <VWE_Gun_AntiMaterialRifle_Unique.label>fusil antimatériel unique</VWE_Gun_AntiMaterialRifle_Unique.label>
+
+  <!-- EN: An anti-materiel rifle with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_AntiMaterialRifle_Unique.description>Un fusil antimatériel aux pièces personnalisées.</VWE_Gun_AntiMaterialRifle_Unique.description>
 
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
@@ -406,6 +783,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_AntiMaterialRifle_Unique.tools.barrel.label>canon</VWE_Gun_AntiMaterialRifle_Unique.tools.barrel.label>
+
+  <!-- EN: unique anti-materiel rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <VWE_Gun_AntiMaterialRifle_Unique.verbs.Verb_Shoot.label>fusil antimatériel unique</VWE_Gun_AntiMaterialRifle_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -420,6 +802,15 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_ChargePistol_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet à impulsion</VWE_Gun_ChargePistol_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique charge pistol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VWE_Gun_ChargePistol_Unique.label>pistolet à impulsion unique</VWE_Gun_ChargePistol_Unique.label>
+
+  <!-- EN: A charge pistol with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_ChargePistol_Unique.description>Un pistolet à impulsion aux pièces personnalisées.</VWE_Gun_ChargePistol_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -429,6 +820,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargePistol_Unique.tools.barrel.label>canon</VWE_Gun_ChargePistol_Unique.tools.barrel.label>
+
+  <!-- EN: unique charge pistol -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <VWE_Gun_ChargePistol_Unique.verbs.Verb_Shoot.label>pistolet à impulsion unique</VWE_Gun_ChargePistol_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -443,6 +839,15 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_ChargeShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil à pompe à impulsion</VWE_Gun_ChargeShotgun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique charge shotgun -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VWE_Gun_ChargeShotgun_Unique.label>fusil à pompe à impulsion unique</VWE_Gun_ChargeShotgun_Unique.label>
+
+  <!-- EN: A charge shotgun with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_ChargeShotgun_Unique.description>Un fusil à pompe à impulsion aux pièces personnalisées.</VWE_Gun_ChargeShotgun_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -452,6 +857,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeShotgun_Unique.tools.barrel.label>canon</VWE_Gun_ChargeShotgun_Unique.tools.barrel.label>
+
+  <!-- EN: unique charge shotgun -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VWE_Gun_ChargeShotgun_Unique.verbs.Verb_Shoot.label>fusil à pompe à impulsion unique</VWE_Gun_ChargeShotgun_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -466,6 +876,15 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_ChargeSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>pistolet-mitrailleur à impulsion</VWE_Gun_ChargeSMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique charge SMG -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VWE_Gun_ChargeSMG_Unique.label>pistolet-mitrailleur à impulsion unique</VWE_Gun_ChargeSMG_Unique.label>
+
+  <!-- EN: A charge SMG with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_ChargeSMG_Unique.description>Un pistolet-mitrailleur à impulsion aux pièces personnalisées.</VWE_Gun_ChargeSMG_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -475,6 +894,11 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeSMG_Unique.tools.barrel.label>canon</VWE_Gun_ChargeSMG_Unique.tools.barrel.label>
+
+  <!-- EN: unique charge SMG -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VWE_Gun_ChargeSMG_Unique.verbs.Verb_Shoot.label>pistolet-mitrailleur à impulsion unique</VWE_Gun_ChargeSMG_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -489,10 +913,24 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWE_Gun_ChargeLMG_Unique.comps.CompUniqueWeapon.namerLabels.0>blaster lourd</VWE_Gun_ChargeLMG_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique charge blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VWE_Gun_ChargeLMG_Unique.label>blaster lourd unique</VWE_Gun_ChargeLMG_Unique.label>
+
+  <!-- EN: A charge blaster with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_ChargeLMG_Unique.description>Un blaster lourd aux pièces personnalisées.</VWE_Gun_ChargeLMG_Unique.description>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeLMG_Unique.tools.barrel.label>canon</VWE_Gun_ChargeLMG_Unique.tools.barrel.label>
+
+  <!-- EN: unique charge blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VWE_Gun_ChargeLMG_Unique.verbs.Verb_Shoot.label>blaster lourd unique</VWE_Gun_ChargeLMG_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -507,10 +945,24 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_ChargeMinigun_Unique.comps.CompUniqueWeapon.namerLabels.0>blaster lourd à impulsion</VWE_Gun_ChargeMinigun_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: unique heavy charge blaster -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <VWE_Gun_ChargeMinigun_Unique.label>blaster lourd à impulsion unique</VWE_Gun_ChargeMinigun_Unique.label>
+
+  <!-- EN: A heavy charge blaster with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_ChargeMinigun_Unique.description>Un blaster lourd à impulsion aux pièces personnalisées.</VWE_Gun_ChargeMinigun_Unique.description>
+
   <!-- EN: barrel -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeMinigun_Unique.tools.barrel.label>canon</VWE_Gun_ChargeMinigun_Unique.tools.barrel.label>
+
+  <!-- EN: unique heavy charge blaster -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <VWE_Gun_ChargeMinigun_Unique.verbs.Verb_Shoot.label>blaster lourd à impulsion unique</VWE_Gun_ChargeMinigun_Unique.verbs.Verb_Shoot.label>
 
   <!-- EN: charge -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
@@ -525,6 +977,35 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>fusil de précision à impulsion</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.0>
 
+  <!-- EN: sniper -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>sniper</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.1>
+
+  <!-- EN: headshotter -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>tireur de tête</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.2>
+
+  <!-- EN: snipegun -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>fusil d'abattage</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.3>
+
+  <!-- EN: stalker -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>traqueur</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.4>
+
+  <!-- EN: assassinator -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>assassin</VWE_Gun_ChargeSniperRifle_Unique.comps.CompUniqueWeapon.namerLabels.5>
+
+  <!-- EN: unique charge sniper rifle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <VWE_Gun_ChargeSniperRifle_Unique.label>fusil de précision à impulsion unique</VWE_Gun_ChargeSniperRifle_Unique.label>
+
+  <!-- EN: A charge sniper rifle with customized parts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWE_Gun_ChargeSniperRifle_Unique.description>Un fusil de précision à impulsion aux pièces personnalisées.</VWE_Gun_ChargeSniperRifle_Unique.description>
+
   <!-- EN: stock -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~9 car. (EN: 5) max=9 -->
@@ -534,5 +1015,10 @@
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~10 car. (EN: 6) max=10 -->
   <VWE_Gun_ChargeSniperRifle_Unique.tools.barrel.label>canon</VWE_Gun_ChargeSniperRifle_Unique.tools.barrel.label>
+
+  <!-- EN: unique charge sniper rifle -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <VWE_Gun_ChargeSniperRifle_Unique.verbs.Verb_Shoot.label>fusil de précision à impulsion unique</VWE_Gun_ChargeSniperRifle_Unique.verbs.Verb_Shoot.label>
 
 </LanguageData>

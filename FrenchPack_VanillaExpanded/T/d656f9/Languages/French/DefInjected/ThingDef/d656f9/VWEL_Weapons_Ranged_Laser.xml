@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: laser pistol shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VWEL_Bullet_LaserPistol.label>tir de pistolet laser</VWEL_Bullet_LaserPistol.label>
+
   <!-- EN: laser pistol -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWEL_Gun_LaserPistol.label>pistolet laser</VWEL_Gun_LaserPistol.label>
+
+  <!-- EN: An ultratech pistol capable of emitting a concentrated beam of light with enough power to deal considerable damage.\n\nBy using advanced battery cells, this weapon is capable of warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_LaserPistol.description>Un pistolet ultratech capable d'émettre un faisceau de lumière concentré assez puissant pour infliger des dégâts considérables.\n\nGrâce à ses cellules de batterie avancées, cette arme peut monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_LaserPistol.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -31,6 +40,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_LaserSMG.label>pistolet-mitrailleur laser</VWEL_Gun_LaserSMG.label>
 
+  <!-- EN: An ultratech submachine gun capable of emitting a concentrated beam of light with enough power to deal considerable damage.\n\nBy using advanced battery cells, this weapon is capable of warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_LaserSMG.description>Un pistolet-mitrailleur ultratech capable d'émettre un faisceau de lumière concentré assez puissant pour infliger des dégâts considérables.\n\nGrâce à ses cellules de batterie avancées, cette arme peut monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_LaserSMG.description>
+
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
@@ -55,6 +68,10 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_LaserRifle.label>fusil laser</VWEL_Gun_LaserRifle.label>
 
+  <!-- EN: An ultratech rifle capable of emitting a concentrated beam of light with enough power to deal considerable damage over medium distance.\n\nBy using advanced battery cells, this weapon is capable of warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_LaserRifle.description>Un fusil ultratech capable d'émettre un faisceau de lumière concentré assez puissant pour infliger des dégâts considérables à moyenne distance.\n\nGrâce à ses cellules de batterie avancées, cette arme peut monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_LaserRifle.description>
+
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
@@ -73,11 +90,24 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserRifle.tools.grip.label>poignée</VWEL_Gun_LaserRifle.tools.grip.label>
 
+  <!-- EN: laser scatter shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <VWEL_Bullet_LaserShotgun.label>tir laser dispersé</VWEL_Bullet_LaserShotgun.label>
+
+  <!-- EN: A broken down laser beam. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Bullet_LaserShotgun.description>Un faisceau laser fragmenté.</VWEL_Bullet_LaserShotgun.description>
+
   <!-- EN: laser shotgun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_LaserShotgun.label>fusil à pompe laser</VWEL_Gun_LaserShotgun.label>
+
+  <!-- EN: An ultratech scatter gun capable of emitting several beams of light with enough power to deal considerable damage.\n\nBy using advanced battery cells, this weapon is capable of warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_LaserShotgun.description>Un fusil à dispersion ultratech capable d'émettre plusieurs faisceaux de lumière assez puissants pour infliger des dégâts considérables.\n\nGrâce à ses cellules de batterie avancées, cette arme peut monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_LaserShotgun.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -97,11 +127,24 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserShotgun.tools.grip.label>poignée</VWEL_Gun_LaserShotgun.tools.grip.label>
 
+  <!-- EN: precise laser shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <VWEL_Bullet_LaserSniperRifle.label>tir laser de précision</VWEL_Bullet_LaserSniperRifle.label>
+
+  <!-- EN: A focused, long range laser beam. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Bullet_LaserSniperRifle.description>Un faisceau laser concentré à longue portée.</VWEL_Bullet_LaserSniperRifle.description>
+
   <!-- EN: laser sniper rifle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_LaserSniperRifle.label>fusil de précision laser</VWEL_Gun_LaserSniperRifle.label>
+
+  <!-- EN: An ultratech sniper rifle capable of emitting a concentrated beam of light with enough power to deal considerable damage over long range.\n\nBy using advanced battery cells, this weapon is capable of warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_LaserSniperRifle.description>Un fusil de précision ultratech capable d'émettre un faisceau de lumière concentré assez puissant pour infliger des dégâts considérables à longue portée.\n\nGrâce à ses cellules de batterie avancées, cette arme peut monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_LaserSniperRifle.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -121,11 +164,24 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserSniperRifle.tools.grip.label>poignée</VWEL_Gun_LaserSniperRifle.tools.grip.label>
 
+  <!-- EN: laser minigun shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <VWEL_Bullet_LaserMinigun.label>tir de minigun laser</VWEL_Bullet_LaserMinigun.label>
+
+  <!-- EN: A narrow, focused laser beam from a multibarrel weapon. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Bullet_LaserMinigun.description>Un faisceau laser étroit et concentré, tiré par une arme à canons multiples.</VWEL_Bullet_LaserMinigun.description>
+
   <!-- EN: laser minigun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_LaserMinigun.label>minigun laser</VWEL_Gun_LaserMinigun.label>
+
+  <!-- EN: An ultratech multi-barrel device capable of emitting a concentrated beam of light with enough power to deal considerable damage with a long, continuous firing mode.\n\nBy using advanced battery cells, this weapon is capable of warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_LaserMinigun.description>Un appareil ultratech à canons multiples capable d'émettre un faisceau de lumière concentré assez puissant pour infliger des dégâts considérables, en tir long et continu.\n\nGrâce à ses cellules de batterie avancées, cette arme peut monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_LaserMinigun.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -145,11 +201,24 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_LaserMinigun.tools.grip.label>poignée</VWEL_Gun_LaserMinigun.tools.grip.label>
 
+  <!-- EN: tesla shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VWEL_Bullet_TeslaGun.label>tir Tesla</VWEL_Bullet_TeslaGun.label>
+
+  <!-- EN: A lightning bolt emitted by a Tesla device. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Bullet_TeslaGun.description>Un éclair émis par un appareil Tesla.</VWEL_Bullet_TeslaGun.description>
+
   <!-- EN: tesla gun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_TeslaGun.label>fusil Tesla</VWEL_Gun_TeslaGun.label>
+
+  <!-- EN: An ultratech arc lightning device capable of emitting a lightning bolt that disable electronic systems and sets enemies on fire.\n\nBy using advanced battery cells, this weapon is capable of warming up, boosting the firing speed with each consecutive shot when standing still.\n\nUsed widely by ultratech marines during mechanoid wars. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_TeslaGun.description>Un appareil ultratech à arc électrique, capable d'émettre un éclair qui désactive les systèmes électroniques et met le feu aux ennemis.\n\nGrâce à ses cellules de batterie avancées, cette arme peut monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nTrès utilisée par les commandos ultratech pendant les guerres mécanoïdes.</VWEL_Gun_TeslaGun.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -169,11 +238,20 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_TeslaGun.tools.grip.label>poignée</VWEL_Gun_TeslaGun.tools.grip.label>
 
+  <!-- EN: unstable laser pistol shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <VWEL_Bullet_SalvagedLaserPistol.label>tir instable de pistolet laser</VWEL_Bullet_SalvagedLaserPistol.label>
+
   <!-- EN: salvaged laser pistol -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessarsenal) : à relire -->
   <VWEL_Gun_SalvagedLaserPistol.label>pistolet laser de récupération</VWEL_Gun_SalvagedLaserPistol.label>
+
+  <!-- EN: A salvaged pistol capable of emitting an unstable beam of light with enough power to deal moderate damage.\n\nBy using makeshift battery cells, this weapon is capable of quickly warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat quickly when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_SalvagedLaserPistol.description>Un pistolet de récupération capable d'émettre un faisceau de lumière instable assez puissant pour infliger des dégâts modérés.\n\nGrâce à ses cellules de batterie de fortune, cette arme peut vite monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut vite surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_SalvagedLaserPistol.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -193,11 +271,26 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_SalvagedLaserPistol.tools.grip.label>poignée</VWEL_Gun_SalvagedLaserPistol.tools.grip.label>
 
+  <!-- EN: unstable laser shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VWEL_Bullet_SalvagedLaserRifle.label>tir laser instable</VWEL_Bullet_SalvagedLaserRifle.label>
+
+  <!-- EN: An unstable laser beam. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.pirates) : à relire -->
+  <VWEL_Bullet_SalvagedLaserRifle.description>Un rayon laser instable.</VWEL_Bullet_SalvagedLaserRifle.description>
+
   <!-- EN: salvaged laser rifle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_SalvagedLaserRifle.label>fusil laser de récupération</VWEL_Gun_SalvagedLaserRifle.label>
+
+  <!-- EN: A salvaged rifle capable of emitting an unstable beam of light with enough power to deal moderate damage over medium distance.\n\nBy using makeshift battery cells, this weapon is capable of quickly warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat quickly when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_SalvagedLaserRifle.description>Un fusil de récupération capable d'émettre un faisceau de lumière instable assez puissant pour infliger des dégâts modérés à moyenne distance.\n\nGrâce à ses cellules de batterie de fortune, cette arme peut vite monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut vite surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_SalvagedLaserRifle.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -217,11 +310,24 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_SalvagedLaserRifle.tools.grip.label>poignée</VWEL_Gun_SalvagedLaserRifle.tools.grip.label>
 
+  <!-- EN: unstable laser scatter shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <VWEL_Bullet_SalvagedLaserShotgun.label>tir laser dispersé instable</VWEL_Bullet_SalvagedLaserShotgun.label>
+
+  <!-- EN: Am unstable, broken down laser beam. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Bullet_SalvagedLaserShotgun.description>Un faisceau laser instable et fragmenté.</VWEL_Bullet_SalvagedLaserShotgun.description>
+
   <!-- EN: salvaged laser shotgun -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_SalvagedLaserShotgun.label>fusil à pompe laser de récupération</VWEL_Gun_SalvagedLaserShotgun.label>
+
+  <!-- EN: A salvaged scattergun capable of emitting several unstable beams of light with enough power to deal moderate damage.\n\nBy using makeshift battery cells, this weapon is capable of quickly warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat quickly when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_SalvagedLaserShotgun.description>Un fusil à dispersion de récupération capable d'émettre plusieurs faisceaux de lumière instables assez puissants pour infliger des dégâts modérés.\n\nGrâce à ses cellules de batterie de fortune, cette arme peut vite monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut vite surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_SalvagedLaserShotgun.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
@@ -241,11 +347,24 @@
   <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.core) : à relire -->
   <VWEL_Gun_SalvagedLaserShotgun.tools.grip.label>poignée</VWEL_Gun_SalvagedLaserShotgun.tools.grip.label>
 
+  <!-- EN: unstable precise laser shot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <VWEL_Bullet_SalvagedLaserSniperRifle.label>tir laser de précision instable</VWEL_Bullet_SalvagedLaserSniperRifle.label>
+
+  <!-- EN: An unstable long range laser beam. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Bullet_SalvagedLaserSniperRifle.description>Un faisceau laser instable à longue portée.</VWEL_Bullet_SalvagedLaserSniperRifle.description>
+
   <!-- EN: salvaged laser sniper rifle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressionarsenal) : à relire -->
   <VWEL_Gun_SalvagedLaserSniperRifle.label>fusil de précision laser de récupération</VWEL_Gun_SalvagedLaserSniperRifle.label>
+
+  <!-- EN: A salvaged sniper rifle capable of emitting an unstable beam of light with enough power to deal moderate damage over long distances.\n\nBy using makeshift battery cells, this weapon is capable of quickly warming up, boosting the firing speed with each consecutive shot when standing still.\n\nThis weapon can overheat quickly when fully warmed up, resulting in a small battery explosion around the user. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VWEL_Gun_SalvagedLaserSniperRifle.description>Un fusil de précision de récupération capable d'émettre un faisceau de lumière instable assez puissant pour infliger des dégâts modérés à longue distance.\n\nGrâce à ses cellules de batterie de fortune, cette arme peut vite monter en régime : sa cadence augmente à chaque tir consécutif tant que le tireur reste immobile.\n\nUne fois à plein régime, cette arme peut vite surchauffer et provoquer une petite explosion de batterie autour de son porteur.</VWEL_Gun_SalvagedLaserSniperRifle.description>
 
   <!-- EN: Standard -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) -->
