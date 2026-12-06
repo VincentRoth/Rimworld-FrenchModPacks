@@ -7,11 +7,19 @@
   <!-- Auto (mémoire de traduction, autre mod : zal.morearchotechgarbage) : à relire -->
   <VFEPD_FilthDirt.label>terre</VFEPD_FilthDirt.label>
 
+  <!-- EN: A small amount of dirt. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthDirt.description>Un peu de terre.</VFEPD_FilthDirt.description>
+
   <!-- EN: animal filth -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthAnimalFilth.label>saleté animale</VFEPD_FilthAnimalFilth.label>
+
+  <!-- EN: A small amount of animal filth. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthAnimalFilth.description>Un peu de saleté animale.</VFEPD_FilthAnimalFilth.description>
 
   <!-- EN: sand -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -19,11 +27,19 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthSand.label>sable</VFEPD_FilthSand.label>
 
+  <!-- EN: A small amount of sand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthSand.description>Un peu de sable.</VFEPD_FilthSand.description>
+
   <!-- EN: trash -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthTrash.label>déchet</VFEPD_FilthTrash.label>
+
+  <!-- EN: A small amount of trash. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthTrash.description>Quelques déchets.</VFEPD_FilthTrash.description>
 
   <!-- EN: rock rubble -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -31,11 +47,19 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthRubbleRock.label>gravats rocheux</VFEPD_FilthRubbleRock.label>
 
+  <!-- EN: A small amount of rock rubble. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthRubbleRock.description>Quelques gravats.</VFEPD_FilthRubbleRock.description>
+
   <!-- EN: scattered slag -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthRubbleSlag.label>débris</VFEPD_FilthRubbleSlag.label>
+
+  <!-- EN: A small amount of scattered slag. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthRubbleSlag.description>Quelques scories éparpillées.</VFEPD_FilthRubbleSlag.description>
 
   <!-- EN: scattered sandbags -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -43,11 +67,19 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthRubbleSandbags.label>sacs de sable éventrés</VFEPD_FilthRubbleSandbags.label>
 
+  <!-- EN: A small amount of scattered sandbags. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthRubbleSandbags.description>Quelques sacs de sable éparpillés.</VFEPD_FilthRubbleSandbags.description>
+
   <!-- EN: blood -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
   <!-- Auto (mémoire de traduction, autre mod : cash.xenoforge) : à relire -->
   <VFEPD_FilthBlood.label>sang</VFEPD_FilthBlood.label>
+
+  <!-- EN: A splatter of blood. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthBlood.description>Une éclaboussure de sang.</VFEPD_FilthBlood.description>
 
   <!-- EN: bugblood -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -55,11 +87,19 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthBugBlood.label>sang d'insecte</VFEPD_FilthBugBlood.label>
 
+  <!-- EN: A splatter of insect blood. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthBugBlood.description>Une éclaboussure de sang d'insecte.</VFEPD_FilthBugBlood.description>
+
   <!-- EN: machine bits -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthMachineBits.label>morceaux de machine</VFEPD_FilthMachineBits.label>
+
+  <!-- EN: A bunch of machine bits. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthMachineBits.description>Quelques morceaux de machine.</VFEPD_FilthMachineBits.description>
 
   <!-- EN: amniotic fluid -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -67,11 +107,19 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthAmnioticFluid.label>liquide amniotique</VFEPD_FilthAmnioticFluid.label>
 
+  <!-- EN: A pool of amniotic fluid. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthAmnioticFluid.description>Une flaque de liquide amniotique.</VFEPD_FilthAmnioticFluid.description>
+
   <!-- EN: slime -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthSlime.label>vase</VFEPD_FilthSlime.label>
+
+  <!-- EN: A spatter of slime. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthSlime.description>Une éclaboussure de bave.</VFEPD_FilthSlime.description>
 
   <!-- EN: vomit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -79,11 +127,19 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthVomit.label>vomi</VFEPD_FilthVomit.label>
 
+  <!-- EN: A small, oozing pool of vomit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthVomit.description>Une petite flaque de vomi qui suinte.</VFEPD_FilthVomit.description>
+
   <!-- EN: firefoam -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthFireFoam.label>mousse anti-incendie</VFEPD_FilthFireFoam.label>
+
+  <!-- EN: A large pile of firefoam. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthFireFoam.description>Un gros tas de mousse anti-incendie.</VFEPD_FilthFireFoam.description>
 
   <!-- EN: chemfuel puddle -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -102,10 +158,36 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthCorpseBile.label>bile</VFEPD_FilthCorpseBile.label>
 
+  <!-- EN: A small spatter of corpse bile. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthCorpseBile.description>Une petite éclaboussure de bile.</VFEPD_FilthCorpseBile.description>
+
   <!-- EN: ash -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
   <!-- Auto (officiel) : à relire -->
   <VFEPD_FilthAsh.label>cendre</VFEPD_FilthAsh.label>
+
+  <!-- EN: A pile of ash. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthAsh.description>Un tas de cendres.</VFEPD_FilthAsh.description>
+
+  <!-- EN: bones -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VFEPD_FilthBones.label>os</VFEPD_FilthBones.label>
+
+  <!-- EN: A pile of bones. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthBones.description>Un tas d'os.</VFEPD_FilthBones.description>
+
+  <!-- EN: radioactive dust -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEPD_FilthRadioactiveDust.label>poussière radioactive</VFEPD_FilthRadioactiveDust.label>
+
+  <!-- EN: A pile of radioactive dust. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FilthRadioactiveDust.description>Un tas de poussière radioactive.</VFEPD_FilthRadioactiveDust.description>
 
 </LanguageData>

@@ -183,6 +183,10 @@
   <!-- Auto (officiel) : à relire -->
   <VFEPD_AlphaGenesAncientShelf.label>ancienne étagère</VFEPD_AlphaGenesAncientShelf.label>
 
+  <!-- EN: A rusted shelf. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AlphaGenesAncientShelf.description>Une étagère rouillée.</VFEPD_AlphaGenesAncientShelf.description>
+
   <!-- EN: ancient pollution pump -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
@@ -200,10 +204,18 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
   <VFEPD_AlphaGenesAncientFaultyLamp.label>ancienne lampe défectueuse</VFEPD_AlphaGenesAncientFaultyLamp.label>
 
+  <!-- EN: A metallic capsule filled with some bioluminescent compound. It seems to have stopped producing light. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AlphaGenesAncientFaultyLamp.description>Une capsule métallique remplie d'un composé bioluminescent. Elle semble avoir cessé d'éclairer.</VFEPD_AlphaGenesAncientFaultyLamp.description>
+
   <!-- EN: ancient lab lamp -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
   <VFEPD_RuinedLabLamp.label>ancienne lampe de laboratoire</VFEPD_RuinedLabLamp.label>
+
+  <!-- EN: A metallic post with a glass cilinder filled with some bioluminescent compound. It seems to have stopped producing light. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedLabLamp.description>Un poteau métallique muni d'un cylindre de verre rempli d'un composé bioluminescent. Il semble avoir cessé d'éclairer.</VFEPD_RuinedLabLamp.description>
 
 </LanguageData>

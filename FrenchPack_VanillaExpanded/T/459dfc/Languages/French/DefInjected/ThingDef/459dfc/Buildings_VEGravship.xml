@@ -7,11 +7,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_Agrocell.label>agrocellule</VFEPD_VGE_Agrocell.label>
 
+  <!-- EN: An enclosed, space-efficient growing unit designed for use on gravships. Upon closer inspection, it's just a decal! -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_Agrocell.description>Une unité de culture fermée et compacte, conçue pour les vaisseaux gravitationnels. À y regarder de plus près, ce n'est qu'un autocollant !</VFEPD_VGE_Agrocell.description>
+
   <!-- EN: compact stove -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CompactStove.label>cuisinière compacte</VFEPD_VGE_CompactStove.label>
+
+  <!-- EN: A space-efficient, gravship-powered stove designed for use aboard gravships. This one seems to be non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CompactStove.description>Une cuisinière compacte alimentée par le vaisseau, conçue pour les vaisseaux gravitationnels. Celle-ci semble hors d'usage.</VFEPD_VGE_CompactStove.description>
 
   <!-- EN: compact drug lab -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -19,11 +27,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CompactDrugLab.label>laboratoire chimique compact</VFEPD_VGE_CompactDrugLab.label>
 
+  <!-- EN: A space-efficient, gravship-powered drug lab designed for use aboard gravships. This one seems to be non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CompactDrugLab.description>Un laboratoire de drogues compact alimenté par le vaisseau, conçu pour les vaisseaux gravitationnels. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactDrugLab.description>
+
   <!-- EN: compact machining table -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CompactMachiningTable.label>établi d'assemblage compact</VFEPD_VGE_CompactMachiningTable.label>
+
+  <!-- EN: A space-efficient, gravship-powered machining table designed for use aboard gravships. This one seems to be non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CompactMachiningTable.description>Une table d'usinage compacte alimentée par le vaisseau, conçue pour les vaisseaux gravitationnels. Celle-ci semble hors d'usage.</VFEPD_VGE_CompactMachiningTable.description>
 
   <!-- EN: compact smithy -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -31,11 +47,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CompactSmithy.label>établi de forgeron compact</VFEPD_VGE_CompactSmithy.label>
 
+  <!-- EN: A space-efficient, gravship-powered smithy designed for use aboard gravships. This one seems to be non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CompactSmithy.description>Une forge compacte alimentée par le vaisseau, conçue pour les vaisseaux gravitationnels. Celle-ci semble hors d'usage.</VFEPD_VGE_CompactSmithy.description>
+
   <!-- EN: compact tailor bench -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CompactTailor.label>établi de tissage compact</VFEPD_VGE_CompactTailor.label>
+
+  <!-- EN: A space-efficient, gravship-powered tailor bench designed for use aboard gravships. This one seems to be non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CompactTailor.description>Un établi de couture compact alimenté par le vaisseau, conçu pour les vaisseaux gravitationnels. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactTailor.description>
 
   <!-- EN: compact biofuel refinery -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -43,11 +67,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CompactRefinery.label>raffinerie compacte</VFEPD_VGE_CompactRefinery.label>
 
+  <!-- EN: A space-efficient, gravship-powered biofuel refinery designed for use aboard gravships. This one seems to be non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CompactRefinery.description>Une raffinerie de biocarburant compacte alimentée par le vaisseau, conçue pour les vaisseaux gravitationnels. Celle-ci semble hors d'usage.</VFEPD_VGE_CompactRefinery.description>
+
   <!-- EN: compact fabrication bench -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CompactFabBench.label>atelier de fabrication compact</VFEPD_VGE_CompactFabBench.label>
+
+  <!-- EN: A space-efficient, gravship-powered fabrication bench designed for use aboard gravships. This one seems to be non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CompactFabBench.description>Un établi de fabrication compact alimenté par le vaisseau, conçu pour les vaisseaux gravitationnels. Celui-ci semble hors d'usage.</VFEPD_VGE_CompactFabBench.description>
 
   <!-- EN: targeting terminal -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -55,11 +87,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_TargetingTerminal.label>terminal de ciblage</VFEPD_VGE_TargetingTerminal.label>
 
+  <!-- EN: A control station dedicated to operating a single gravship artillery piece. Out of order. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_TargetingTerminal.description>Un poste de commande dédié à une seule pièce d'artillerie de vaisseau gravitationnel. Hors service.</VFEPD_VGE_TargetingTerminal.description>
+
   <!-- EN: gauss shell ammo box -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_AmmoBox_GaussShell.label>caisse d'obus de gauss</VFEPD_VGE_AmmoBox_GaussShell.label>
+
+  <!-- EN: A small-sized box containing large fake uranium shells. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_AmmoBox_GaussShell.description>Une petite boîte contenant de faux gros obus à l'uranium.</VFEPD_VGE_AmmoBox_GaussShell.description>
 
   <!-- EN: destroyed small oxygen tank -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -67,11 +107,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_DestroyedSmallOxygenTank.label>petit réservoir d'oxygène détruit</VFEPD_DestroyedSmallOxygenTank.label>
 
+  <!-- EN: This tank once supplied oxygen to the gravship, but it’s now broken and useless. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DestroyedSmallOxygenTank.description>Ce réservoir alimentait autrefois le vaisseau en oxygène, mais il est désormais cassé et inutile.</VFEPD_DestroyedSmallOxygenTank.description>
+
   <!-- EN: destroyed small astrofuel tank -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_DestroyedSmallAstrofuelTank.label>petit réservoir d'astrofuel détruit</VFEPD_DestroyedSmallAstrofuelTank.label>
+
+  <!-- EN: This tank once stored astrofuel for thrusters, but it has been destroyed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DestroyedSmallAstrofuelTank.description>Ce réservoir stockait autrefois l'astrofuel des propulseurs, mais il a été détruit.</VFEPD_DestroyedSmallAstrofuelTank.description>
 
   <!-- EN: destroyed grav field extender -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -79,11 +127,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_DestroyedGravExtender.label>amplificateur de champ gravitationnel détruit</VFEPD_DestroyedGravExtender.label>
 
+  <!-- EN: This device once expanded a gravship’s build area, but it is now shattered. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DestroyedGravExtender.description>Cet appareil étendait autrefois la zone de construction d'un vaisseau, mais il est désormais brisé.</VFEPD_DestroyedGravExtender.description>
+
   <!-- EN: destroyed small thruster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_DestroyedSmallThruster.label>petit propulseur détruit</VFEPD_DestroyedSmallThruster.label>
+
+  <!-- EN: This thruster once powered the gravship, but it is now wrecked beyond use. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DestroyedSmallThruster.description>Ce propulseur faisait autrefois avancer le vaisseau, mais il est désormais détruit et inutilisable.</VFEPD_DestroyedSmallThruster.description>
 
   <!-- EN: destroyed large thruster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -91,11 +147,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_DestroyedLargeThruster.label>grand propulseur détruit</VFEPD_DestroyedLargeThruster.label>
 
+  <!-- EN: This powerful thruster once pushed gravships across space, but now it lies broken. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DestroyedLargeThruster.description>Ce puissant propulseur poussait autrefois les vaisseaux à travers l'espace, mais il gît désormais brisé.</VFEPD_DestroyedLargeThruster.description>
+
   <!-- EN: destroyed small heatsink -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_DestroyedSmallHeatsink.label>petit dissipateur thermique détruit</VFEPD_DestroyedSmallHeatsink.label>
+
+  <!-- EN: This heatsink once cooled the gravship’s systems, but it has burned out. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DestroyedSmallHeatsink.description>Ce dissipateur thermique refroidissait autrefois les systèmes du vaisseau, mais il a grillé.</VFEPD_DestroyedSmallHeatsink.description>
 
   <!-- EN: grav field amplifier -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -103,11 +167,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_GravFieldAmplifier.label>intensificateur de champ gravitationnel</VFEPD_GravFieldAmplifier.label>
 
+  <!-- EN: An advanced ultratech device that dramatically increases the size of a gravship. Inactive. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_GravFieldAmplifier.description>Un appareil ultratechnologique avancé qui augmente fortement la taille d'un vaisseau gravitationnel. Inactif.</VFEPD_GravFieldAmplifier.description>
+
   <!-- EN: gravship shelf -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
   <VFEPD_GravshipShelf.label>étagère de vaisseau</VFEPD_GravshipShelf.label>
+
+  <!-- EN: A reinforced storage shelf designed for use aboard gravships. Made out of cardboard, can't hold any items. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_GravshipShelf.description>Une étagère de stockage renforcée, conçue pour les vaisseaux gravitationnels. Faite en carton, elle ne peut rien contenir.</VFEPD_GravshipShelf.description>
 
   <!-- EN: wall firefoam popper -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -115,17 +187,29 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_WallFirefoamPopper.label>extincteur à mousse mural</VFEPD_WallFirefoamPopper.label>
 
+  <!-- EN: A wall-mounted variant of the firefoam popper. It is empty. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_WallFirefoamPopper.description>Une version murale de l'extincteur à mousse. Elle est vide.</VFEPD_WallFirefoamPopper.description>
+
   <!-- EN: comms terminal -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_CommsTerminal.label>terminal de com</VFEPD_CommsTerminal.label>
 
+  <!-- EN: A compact version of a comms console that allows radio contact with other factions and orbital traders. Inactive. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CommsTerminal.description>Une version compacte de la console de com qui permet le contact radio avec les autres factions et les marchands orbitaux. Hors service.</VFEPD_CommsTerminal.description>
+
   <!-- EN: wall orbital trade beacon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_WallOrbitalTradeBeacon.label>balise orbitale murale</VFEPD_WallOrbitalTradeBeacon.label>
+
+  <!-- EN: A wall-mounted version of an orbital trade beacon. Inactive. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_WallOrbitalTradeBeacon.description>Une version murale de la balise orbitale. Hors service.</VFEPD_WallOrbitalTradeBeacon.description>
 
   <!-- EN: faux plant -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -144,11 +228,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_SealantPopper.label>diffuseur de scellant</VFEPD_SealantPopper.label>
 
+  <!-- EN: An inactive sealant popper. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SealantPopper.description>Un diffuseur de mastic hors service.</VFEPD_SealantPopper.description>
+
   <!-- EN: pilot cockpit -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_PilotCockpit.label>cockpit de pilotage</VFEPD_PilotCockpit.label>
+
+  <!-- EN: An interface that allows launching and piloting a gravjumper. Inactive. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_PilotCockpit.description>Une interface qui permet de lancer et de piloter un gravisauteur. Hors service.</VFEPD_PilotCockpit.description>
 
   <!-- EN: pilot bridge -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -156,11 +248,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_PilotBridge.label>passerelle de pilote</VFEPD_PilotBridge.label>
 
+  <!-- EN: An interface that allows launching and piloting a gravhulk. Inactive. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_PilotBridge.description>Une interface qui permet de lancer et de piloter un gravicolosse. Hors service.</VFEPD_PilotBridge.description>
+
   <!-- EN: copilot console -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_CopilotConsole.label>console de copilote</VFEPD_CopilotConsole.label>
+
+  <!-- EN: An auxiliary interface that allows a copilot to assist in launching and piloting a gravship. Inactive. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CopilotConsole.description>Une interface auxiliaire qui permet à un copilote d'aider au lancement et au pilotage d'un vaisseau gravitationnel. Hors service.</VFEPD_CopilotConsole.description>
 
   <!-- EN: small heatsink -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -168,11 +268,19 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
   <VFEPD_VGE_SmallHeatsink.label>petit dissipateur</VFEPD_VGE_SmallHeatsink.label>
 
+  <!-- EN: A compact thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_SmallHeatsink.description>Un régulateur thermique compact qui absorbe la chaleur des voyages en vaisseau gravitationnel et en convertit lentement une partie en électricité, tout en évitant la surchauffe des systèmes et en réduisant le temps de recharge du moteur à graviton. Non fonctionnel.</VFEPD_VGE_SmallHeatsink.description>
+
   <!-- EN: large heatsink -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_LargeHeatsink.label>grand dissipateur thermique</VFEPD_VGE_LargeHeatsink.label>
+
+  <!-- EN: A large thermal regulator that absorbs heat from gravship travel and slowly converts part of it into usable power while preventing system overheating and decreasing the grav engine cooldown duration. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_LargeHeatsink.description>Un grand régulateur thermique qui absorbe la chaleur des voyages en vaisseau gravitationnel et en convertit lentement une partie en électricité, tout en évitant la surchauffe des systèmes et en réduisant le temps de recharge du moteur à graviton. Non fonctionnel.</VFEPD_VGE_LargeHeatsink.description>
 
   <!-- EN: gravheat absorber -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -180,11 +288,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_GravheatAbsorber.label>absorbeur de chaleur gravitationnelle</VFEPD_VGE_GravheatAbsorber.label>
 
+  <!-- EN: A specialized thermal sink that draws all residual heat from the grav engine, instantly clearing its cooldown. The absorbed heat leaves the gravheat absorber inoperable for an extended period while it safely dissipates the stored energy. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_GravheatAbsorber.description>Un dissipateur thermique spécialisé qui aspire toute la chaleur résiduelle du moteur à graviton et annule instantanément son temps de recharge. La chaleur absorbée rend l'absorbeur de chaleur gravitationnelle inutilisable pendant une longue période, le temps qu'il dissipe sans danger l'énergie stockée. Non fonctionnel.</VFEPD_VGE_GravheatAbsorber.description>
+
   <!-- EN: engineering console -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
   <VFEPD_VGE_EngineeringConsole.label>console d'ingénierie</VFEPD_VGE_EngineeringConsole.label>
+
+  <!-- EN: An interface used to monitor the maintenance status of all gravship components. It draws power directly from the grav engine. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_EngineeringConsole.description>Une interface qui sert à surveiller l'état d'entretien de tous les composants du vaisseau. Elle puise son énergie directement dans le moteur à graviton. Non fonctionnelle.</VFEPD_VGE_EngineeringConsole.description>
 
   <!-- EN: mechanoid grav engine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -192,11 +308,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_MechanoidGravEngine.label>moteur à graviton mécanoïde</VFEPD_VGE_MechanoidGravEngine.label>
 
+  <!-- EN: The cold, artificial heart of a mechanoid orbital platform. This one seems inert. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_MechanoidGravEngine.description>Le cœur froid et artificiel d'une plateforme orbitale mécanoïde. Celui-ci semble inerte.</VFEPD_VGE_MechanoidGravEngine.description>
+
   <!-- EN: large mechanoid thruster -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_LargeMechanoidThruster.label>grand propulseur mécanoïde</VFEPD_VGE_LargeMechanoidThruster.label>
+
+  <!-- EN: A massive astrofuel thruster built by the mechanoid core to propel their orbital platforms. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_LargeMechanoidThruster.description>Un énorme propulseur à astrofuel construit par le noyau mécanoïde pour propulser ses plateformes orbitales. Celui-ci est non fonctionnel.</VFEPD_VGE_LargeMechanoidThruster.description>
 
   <!-- EN: resource processor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -204,11 +328,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_MechanoidResourceProcessor.label>processeur de ressources</VFEPD_VGE_MechanoidResourceProcessor.label>
 
+  <!-- EN: A machine-built structure that sustains mechanoid platforms by breaking down cosmic debris and wreckage into usable resources. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_MechanoidResourceProcessor.description>Une structure bâtie par des machines qui entretient les plateformes mécanoïdes en décomposant les débris et épaves spatiales en ressources utilisables. Celle-ci est non fonctionnelle.</VFEPD_VGE_MechanoidResourceProcessor.description>
+
   <!-- EN: mechanoid pod launcher -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_MechanoidPodLauncher.label>lanceur de capsules mécanoïde</VFEPD_VGE_MechanoidPodLauncher.label>
+
+  <!-- EN: A mechanized launch bay that periodically fires drop pods packed with mechanoids. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_MechanoidPodLauncher.description>Une baie de lancement mécanisée qui tire régulièrement des capsules de largage remplies de mécanoïdes. Celle-ci est non fonctionnelle.</VFEPD_VGE_MechanoidPodLauncher.description>
 
   <!-- EN: mechanoid temp shield -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -216,11 +348,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_MechanoidTempShield.label>bouclier temporaire mécanoïde</VFEPD_VGE_MechanoidTempShield.label>
 
+  <!-- EN: A compact defense unit that projects a localized shield around itself. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_MechanoidTempShield.description>Une unité de défense compacte qui projette un bouclier localisé autour d'elle. Celle-ci est non fonctionnelle.</VFEPD_VGE_MechanoidTempShield.description>
+
   <!-- EN: astrofuel node -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_MechanoidAstrofuelNode.label>nœud d'astrofuel</VFEPD_VGE_MechanoidAstrofuelNode.label>
+
+  <!-- EN: A compact fuel reservoir integrated into mechanoid platforms. Empty and sealed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_MechanoidAstrofuelNode.description>Un réservoir de carburant compact intégré aux plateformes mécanoïdes. Vide et scellé.</VFEPD_VGE_MechanoidAstrofuelNode.description>
 
   <!-- EN: gravcore power coil -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -228,11 +368,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_GravcorePowerCoil.label>bobine à graviton</VFEPD_VGE_GravcorePowerCoil.label>
 
+  <!-- EN: A massive gravtech reactor that channels and amplifies gravitational wave energy into immense electrical output. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_GravcorePowerCoil.description>Un énorme réacteur gravtech qui canalise et amplifie l'énergie des ondes gravitationnelles pour produire une immense quantité d'électricité. Celui-ci est non fonctionnel.</VFEPD_VGE_GravcorePowerCoil.description>
+
   <!-- EN: gravship capacitor -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
   <VFEPD_VGE_GravshipCapacitor.label>condensateur de vaisseau</VFEPD_VGE_GravshipCapacitor.label>
+
+  <!-- EN: Stores high amounts of electricity for later use. Or it would, if it wasn't so fake! -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_GravshipCapacitor.description>Stocke de grandes quantités d'électricité pour une utilisation ultérieure. Du moins, ce serait le cas s'il n'était pas aussi faux !</VFEPD_VGE_GravshipCapacitor.description>
 
   <!-- EN: solar panelling -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -240,11 +388,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_SolarPanelling.label>panneaux solaires</VFEPD_VGE_SolarPanelling.label>
 
+  <!-- EN: Fake solar panelling built out of cardboard. This will probably win a high school science fair or something. We don't have those where I live, so I have only seen them in movies. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_SolarPanelling.description>De faux panneaux solaires en carton. De quoi gagner un concours scientifique de lycée, sans doute. Il n'y en a pas chez moi, alors je n'en ai vu que dans les films.</VFEPD_VGE_SolarPanelling.description>
+
   <!-- EN: gravtech console -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
   <VFEPD_VGE_GravtechConsole.label>console gravtech</VFEPD_VGE_GravtechConsole.label>
+
+  <!-- EN: An interface used to analyze gravdata gathered from gravship launches and travel. Inert. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_GravtechConsole.description>Une interface qui sert à analyser les données gravitationnelles recueillies lors des lancements et des déplacements du vaisseau. Inerte.</VFEPD_VGE_GravtechConsole.description>
 
   <!-- EN: gravship black box -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -252,11 +408,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_GravshipBlackBox.label>boîte noire de vaisseau</VFEPD_VGE_GravshipBlackBox.label>
 
+  <!-- EN: An advanced recorder integrated into the gravship’s systems. The only thing this one would do in an accident is be blown to pieces. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_GravshipBlackBox.description>Un enregistreur avancé intégré aux systèmes du vaisseau. En cas d'accident, celui-ci ne ferait qu'exploser en mille morceaux.</VFEPD_VGE_GravshipBlackBox.description>
+
   <!-- EN: flight computer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_FlightComputer.label>ordinateur de vol</VFEPD_VGE_FlightComputer.label>
+
+  <!-- EN: An advanced computational unit that optimizes data collection during gravship travel. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_FlightComputer.description>Une unité de calcul avancée qui optimise la collecte de données pendant les déplacements du vaisseau. Non fonctionnelle.</VFEPD_VGE_FlightComputer.description>
 
   <!-- EN: gunner subpersona core -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -264,11 +428,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_GunnerSubpersonaCore.label>sous-noyau de tir</VFEPD_VGE_GunnerSubpersonaCore.label>
 
+  <!-- EN: A low-grade subpersona specialized in gravship combat. This one lacks the brain, so it can post on Reddit. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_GunnerSubpersonaCore.description>Une sous-personnalité de bas niveau spécialisée dans le combat en vaisseau. Celle-ci n'a pas de cerveau : elle peut donc poster sur Reddit.</VFEPD_VGE_GunnerSubpersonaCore.description>
+
   <!-- EN: maintenance hub -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_MaintenanceHub.label>centre de maintenance</VFEPD_VGE_MaintenanceHub.label>
+
+  <!-- EN: A centralized system that optimizes and automates routine upkeep across the gravship. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_MaintenanceHub.description>Un système centralisé qui optimise et automatise l'entretien courant de tout le vaisseau. Celui-ci est non fonctionnel.</VFEPD_VGE_MaintenanceHub.description>
 
   <!-- EN: capacitor harmonizer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -276,11 +448,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_CapacitorHarmonizer.label>harmoniseur de condensateurs</VFEPD_VGE_CapacitorHarmonizer.label>
 
+  <!-- EN: A specialized device that balances and synchronizes energy flow between nearby capacitors. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_CapacitorHarmonizer.description>Un appareil spécialisé qui équilibre et synchronise le flux d'énergie entre les condensateurs voisins. Celui-ci est non fonctionnel.</VFEPD_VGE_CapacitorHarmonizer.description>
+
   <!-- EN: gravlift -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_Gravlift.label>élévateur gravitationnel</VFEPD_VGE_Gravlift.label>
+
+  <!-- EN: A complex vertical launch and stabilization platform integrated into the gravship’s core structure. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_Gravlift.description>Une plateforme complexe de lancement vertical et de stabilisation, intégrée à la structure centrale du vaisseau. Celle-ci est non fonctionnelle.</VFEPD_VGE_Gravlift.description>
 
   <!-- EN: oxyalgae plant -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -288,11 +468,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_OxyalgaePlant.label>plant d'oxyalgues</VFEPD_VGE_OxyalgaePlant.label>
 
+  <!-- EN: A fast-growing aquatic plant cultivated in hydroponics and used to generate oxygen when converted in algae oxygenator. This one seems to be a plastic plants. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_OxyalgaePlant.description>Une plante aquatique à croissance rapide, cultivée en hydroponie et transformée en oxygène dans l'oxygénateur à algues. Celle-ci semble en plastique.</VFEPD_VGE_OxyalgaePlant.description>
+
   <!-- EN: astrofuel pipe -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_AstrofuelPipe.label>conduite d'astrofuel</VFEPD_VGE_AstrofuelPipe.label>
+
+  <!-- EN: Steel pipes. These do not transport anything. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_AstrofuelPipe.description>Des tuyaux en acier. Ils ne transportent rien.</VFEPD_VGE_AstrofuelPipe.description>
 
   <!-- EN: oxygen pipe -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -300,11 +488,19 @@
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_OxygenPipe.label>tuyau d'oxygène</VFEPD_VGE_OxygenPipe.label>
 
+  <!-- EN: Steel pipes. These do not transport anything. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_OxygenPipe.description>Des tuyaux en acier. Ils ne transportent rien.</VFEPD_VGE_OxygenPipe.description>
+
   <!-- EN: giant astrofuel tank -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
   <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.gravship) : à relire -->
   <VFEPD_VGE_GiantAstrofuelTank.label>réservoir d'astrofuel géant</VFEPD_VGE_GiantAstrofuelTank.label>
+
+  <!-- EN: A monumental astrofuel storage tank that supplies fuel for thrusters on a gravship. Sealed and empty -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_GiantAstrofuelTank.description>Un réservoir d'astrofuel monumental qui alimente les propulseurs d'un vaisseau gravitationnel. Scellé et vide.</VFEPD_VGE_GiantAstrofuelTank.description>
 
   <!-- EN: astrofuel tap -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -333,6 +529,10 @@
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
   <!-- Auto (mémoire de traduction, autre mod : ferny.progressiongravship) : à relire -->
   <VFEPD_VGE_AstrofuelGenerator.label>générateur à astrofuel</VFEPD_VGE_AstrofuelGenerator.label>
+
+  <!-- EN: Produces power by consuming astrofuel. Much more efficient than chemfuel generators. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VGE_AstrofuelGenerator.description>Produit de l'électricité en consommant de l'astrofuel. Bien plus efficace que les groupes électrogènes au chemfuel.</VFEPD_VGE_AstrofuelGenerator.description>
 
   <!-- EN: industrial astrofuel generator -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->

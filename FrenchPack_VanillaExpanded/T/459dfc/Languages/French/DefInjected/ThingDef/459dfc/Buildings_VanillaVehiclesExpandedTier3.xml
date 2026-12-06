@@ -7,11 +7,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Badger.label>Badger</VFEPD_Badger.label>
 
+  <!-- EN: A tracked, armoured fighting vehicle, the Badger is designed to transport scouts and infantry while providing covering fire to suppress enemy troops. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Badger.description>Un véhicule de combat blindé à chenilles : le Badger est conçu pour transporter éclaireurs et fantassins tout en fournissant un tir de couverture pour neutraliser les troupes ennemies. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Badger.description>
+
   <!-- EN: Big Rig -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_BigRig.label>Big Rig</VFEPD_BigRig.label>
+
+  <!-- EN: A dedicated cargo transporter, the Big Rig is the epitome of bulk material transportation. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_BigRig.description>Un transport de marchandises spécialisé : le Big Rig est l'incarnation même du transport en vrac. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_BigRig.description>
 
   <!-- EN: Burya -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -19,11 +27,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Burya.label>Burya</VFEPD_Burya.label>
 
+  <!-- EN: A dedicated multiple launch rocket system platform, the Burya is a long-range siege and area denial weapon that can be operated by a two-man crew for faster loading speeds. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Burya.description>Une plateforme de lance-roquettes multiple spécialisée : le Burya est une arme de siège et d'interdiction de zone à longue portée, servie par un équipage de deux pour recharger plus vite. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Burya.description>
+
   <!-- EN: Goliath -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessrobotics) : à relire -->
   <VFEPD_Goliath.label>goliath</VFEPD_Goliath.label>
+
+  <!-- EN: More of a movable mini-base than a deployment pod, Goliath is an expensive but powerful solution to any immovable enemy object. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Goliath.description>Plus une mini-base mobile qu'une capsule de déploiement, le Goliath est une solution coûteuse mais puissante face à tout objet ennemi inamovible. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Goliath.description>
 
   <!-- EN: Hermano -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -31,11 +47,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Hermano.label>Hermano</VFEPD_Hermano.label>
 
+  <!-- EN: A dedicated refrigeration vehicle, the Hermano is a decent cargo transporter with a specific niche in ferrying perishable goods. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Hermano.description>Un véhicule frigorifique spécialisé : le Hermano est un transport de marchandises correct, spécialisé dans l'acheminement des denrées périssables. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Hermano.description>
+
   <!-- EN: Lightning -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Lightning.label>Lightning</VFEPD_Lightning.label>
+
+  <!-- EN: A fast general purpose transporter, the Lightning is an excellent road vehicle for getting an appreciable amount of cargo in a very small time frame. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Lightning.description>Un transport polyvalent rapide : la Lightning est un excellent véhicule routier pour livrer une quantité appréciable de cargaison en très peu de temps. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Lightning.description>
 
   <!-- EN: Louie -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -43,11 +67,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Louie.label>Louie</VFEPD_Louie.label>
 
+  <!-- EN: An armoured transport aircraft, the Louie is a robust and agile mobile mode of transportation. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Louie.description>Un aéronef de transport blindé : le Louie est un moyen de transport mobile, robuste et agile. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Louie.description>
+
   <!-- EN: Marshal -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Marshal.label>Marshal</VFEPD_Marshal.label>
+
+  <!-- EN: A general main battle tank, the Marshal is an improved combat vehicle that performs well in any engagement. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Marshal.description>Un char de combat principal polyvalent : le Marshal est un véhicule de combat amélioré, efficace dans tous les engagements. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Marshal.description>
 
   <!-- EN: Nomad -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -55,11 +87,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Nomad.label>Nomad</VFEPD_Nomad.label>
 
+  <!-- EN: An armoured all-rounder vehicle, the Nomad performs remarkably well in all categories with an excellent cargo and passenger capacity. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Nomad.description>Un véhicule polyvalent blindé : le Nomad se comporte remarquablement bien dans tous les domaines, avec une excellente capacité de chargement et de passagers. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Nomad.description>
+
   <!-- EN: Paladin -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Paladin.label>Paladin</VFEPD_Paladin.label>
+
+  <!-- EN: A general purpose armoured personnel carrier, the Paladin is a fast and hardy troop transport. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Paladin.description>Un transport de troupes blindé polyvalent : le Paladin est un transport rapide et robuste. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Paladin.description>
 
   <!-- EN: Springbok -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -67,11 +107,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Springbok.label>Springbok</VFEPD_Springbok.label>
 
+  <!-- EN: A general all-rounder vehicle, the Springbok performs well in all categories with a good cargo and passenger capacity. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Springbok.description>Un véhicule polyvalent : le Springbok se comporte bien dans tous les domaines, avec une bonne capacité de chargement et de passagers. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Springbok.description>
+
   <!-- EN: Udar -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_Udar.label>Udar</VFEPD_Udar.label>
+
+  <!-- EN: A dedicated artillery unit, the Udar is a long-range siege weapon that can be operated by a two-man crew for faster loading speeds. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Udar.description>Une unité d'artillerie spécialisée : l'Udar est une arme de siège à longue portée, servie par un équipage de deux pour recharger plus vite. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_Udar.description>
 
   <!-- EN: classical car wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -79,11 +127,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_ClassicCarWreck.label>épave de voiture de collection</VFEPD_ClassicCarWreck.label>
 
+  <!-- EN: An ancient, broken classic car. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ClassicCarWreck.description>Une ancienne voiture de collection, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_ClassicCarWreck.description>
+
   <!-- EN: supercar wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_SupercarWreck.label>épave de supercar</VFEPD_SupercarWreck.label>
+
+  <!-- EN: An ancient, broken supercar. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SupercarWreck.description>Une ancienne supercar, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_SupercarWreck.description>
 
   <!-- EN: battle tank wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -91,11 +147,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_BattleTankWreck.label>épave de char de combat</VFEPD_BattleTankWreck.label>
 
+  <!-- EN: An ancient, broken battle tank. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_BattleTankWreck.description>Un ancien char de combat, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_BattleTankWreck.description>
+
   <!-- EN: light armored vehicle wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_LightArmoredVehicleWreck.label>épave de véhicule blindé léger</VFEPD_LightArmoredVehicleWreck.label>
+
+  <!-- EN: An ancient, broken light armored vehicle. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_LightArmoredVehicleWreck.description>Un ancien véhicule blindé léger, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_LightArmoredVehicleWreck.description>
 
   <!-- EN: offroad jeep wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -103,11 +167,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_OffroadJeepWreck.label>épave de jeep tout-terrain</VFEPD_OffroadJeepWreck.label>
 
+  <!-- EN: An ancient, broken offroad jeep. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_OffroadJeepWreck.description>Une ancienne jeep tout-terrain, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_OffroadJeepWreck.description>
+
   <!-- EN: helicopter wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_HelicopterWreck.label>épave d'hélicoptère</VFEPD_HelicopterWreck.label>
+
+  <!-- EN: An ancient, broken helicopter. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_HelicopterWreck.description>Un ancien hélicoptère, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_HelicopterWreck.description>
 
   <!-- EN: truck wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -115,11 +187,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_TruckWreck.label>épave de camion</VFEPD_TruckWreck.label>
 
+  <!-- EN: An ancient, broken truck. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_TruckWreck.description>Un ancien camion, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_TruckWreck.description>
+
   <!-- EN: artillery wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_ArtilleryWreck.label>épave d'artillerie</VFEPD_ArtilleryWreck.label>
+
+  <!-- EN: An ancient, broken self propelled artillery. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ArtilleryWreck.description>Une ancienne pièce d'artillerie automotrice, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_ArtilleryWreck.description>
 
   <!-- EN: cargo helicopter wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -127,11 +207,19 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_CargoHelicopterWreck.label>épave d'hélicoptère cargo</VFEPD_CargoHelicopterWreck.label>
 
+  <!-- EN: An ancient, crashed cargo helicopter. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CargoHelicopterWreck.description>Un ancien hélicoptère cargo écrasé. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_CargoHelicopterWreck.description>
+
   <!-- EN: refrigerated truck wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_RefrigeratedTruckWreck.label>épave de camion frigorifique</VFEPD_RefrigeratedTruckWreck.label>
+
+  <!-- EN: An ancient, broken refrigerated truck. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RefrigeratedTruckWreck.description>Un ancien camion frigorifique, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_RefrigeratedTruckWreck.description>
 
   <!-- EN: infantry fighting vehicle wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -139,16 +227,28 @@
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_InfantryFightingVehicleWreck.label>épave de véhicule de combat d'infanterie</VFEPD_InfantryFightingVehicleWreck.label>
 
+  <!-- EN: An ancient, broken infantry fighting vehicle. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_InfantryFightingVehicleWreck.description>Un ancien véhicule de combat d'infanterie, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_InfantryFightingVehicleWreck.description>
+
   <!-- EN: rocket artillery wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_RocketArtilleryWreck.label>épave d'artillerie à roquettes</VFEPD_RocketArtilleryWreck.label>
 
+  <!-- EN: An ancient, broken rocket artillery truck. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RocketArtilleryWreck.description>Un ancien camion lance-roquettes, en panne. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_RocketArtilleryWreck.description>
+
   <!-- EN: siege pod wreck -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpandedtier3) : à relire -->
   <VFEPD_SiegePodWreck.label>épave de nacelle de siège</VFEPD_SiegePodWreck.label>
+
+  <!-- EN: An ancient, destroyed siege pod. Everything that isn't rusted away was looted long ago. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SiegePodWreck.description>Une ancienne capsule de siège détruite. Tout ce qui n'a pas été rongé par la rouille a été pillé il y a longtemps.</VFEPD_SiegePodWreck.description>
 
 </LanguageData>

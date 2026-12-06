@@ -17,6 +17,11 @@
   <!-- Auto (officiel) : à relire -->
   <FFE_DoBillsCook.gerund>cuisine</FFE_DoBillsCook.gerund>
 
+  <!-- EN: cook on meat mincer -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <FFE_DoBillsMeatMincer.label>cuisiner au hachoir à viande</FFE_DoBillsMeatMincer.label>
+
   <!-- EN: cook -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphabiomes) : à relire -->

@@ -1,11 +1,63 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: decorative condiment table -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <VFEPD_CondimentPrepTable.label>table à condiments décorative</VFEPD_CondimentPrepTable.label>
+
+  <!-- EN: A working table to cut, slice and prepare condiments used in gourmet recipes. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <VFEPD_CondimentPrepTable.description>Une table de travail pour couper, trancher et préparer les condiments utilisés dans les recettes de gourmet.</VFEPD_CondimentPrepTable.description>
+
+  <!-- EN: sugarcane -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VFEPD_Sugarcane.label>canne à sucre</VFEPD_Sugarcane.label>
+
+  <!-- EN: A fake, thick, tall, tropical grass with jointed stems. While not exactly the most nutritious thing to eat on its own, this genetically modified sugarcane is easily milled into sugar and then used for a variety of culinary creations - Particularly desserts. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Sugarcane.description>Une fausse graminée tropicale, épaisse et haute, aux tiges articulées. Pas vraiment nourrissante à manger telle quelle, cette canne à sucre génétiquement modifiée se moud facilement en sucre, qui sert ensuite à toutes sortes de créations culinaires, en particulier les desserts.</VFEPD_Sugarcane.description>
+
+  <!-- EN: allspice -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VFEPD_Allspice.label>tout-épice</VFEPD_Allspice.label>
+
+  <!-- EN: A fake, anomalous, leafy vine bearing tiny unpalatable green fruits. When ground finely during cooking the fruits release a complex, peppery flavor, perfect for spicing dishes. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Allspice.description>Une fausse liane feuillue anormale qui porte de minuscules fruits verts immangeables. Moulus finement pendant la cuisson, ces fruits libèrent une saveur poivrée complexe, parfaite pour relever les plats.</VFEPD_Allspice.description>
+
   <!-- EN: wheat -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
   <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
   <VFEPD_Wheat.label>blé</VFEPD_Wheat.label>
+
+  <!-- EN: A fake, amber cereal plant that takes almost an entire growing season to come to fruition. While fragile and time-consuming, this wheat has been genetically engineered to gently break into flour with a mere touch. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Wheat.description>Une fausse céréale ambrée qui met presque toute une saison de culture à arriver à maturité. Fragile et longue à cultiver, ce blé a été génétiquement modifié pour se réduire en farine au moindre contact.</VFEPD_Wheat.description>
+
+  <!-- EN: electric pot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <VFEPD_ElectricPot.label>marmite électrique</VFEPD_ElectricPot.label>
+
+  <!-- EN: An electric pot, also called a thermo pot, is a small appliance used for boiling water and maintaining it at a constant temperature. This one is inactive and non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ElectricPot.description>Une bouilloire électrique, aussi appelée thermo-pot, est un petit appareil qui sert à faire bouillir l'eau et à la maintenir à température constante. Celle-ci est inactive et hors d'usage.</VFEPD_ElectricPot.description>
+
+  <!-- EN: grill -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <VFEPD_Grill.label>gril</VFEPD_Grill.label>
+
+  <!-- EN: A grill is a device that cooks food by applying heat from below. This one is inactive and non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Grill.description>Un gril est un appareil qui cuit les aliments par une chaleur venue d'en dessous. Celui-ci est inactif et hors d'usage.</VFEPD_Grill.description>
 
   <!-- EN: deep fryer -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -13,10 +65,28 @@
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesskitchen) : à relire -->
   <VFEPD_DeepFrier.label>friteuse</VFEPD_DeepFrier.label>
 
+  <!-- EN: A deep fryer is a kitchen appliance used for deep frying. This one is inactive and non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DeepFrier.description>Une friteuse est un appareil de cuisine qui sert à la friture. Celle-ci est inactive et hors d'usage.</VFEPD_DeepFrier.description>
+
   <!-- EN: canning machine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlesskitchen) : à relire -->
   <VFEPD_CanningMachine.label>machine à conserves</VFEPD_CanningMachine.label>
+
+  <!-- EN: A canning machine is an appliance to store preserved food inside metallic cans. This one is inactive and non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CanningMachine.description>Une sertisseuse est un appareil qui permet de conserver des aliments dans des boîtes en métal. Celle-ci est inactive et hors d'usage.</VFEPD_CanningMachine.description>
+
+  <!-- EN: cheese press -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vcooke) : à relire -->
+  <VFEPD_CheesePress.label>presse à fromage</VFEPD_CheesePress.label>
+
+  <!-- EN: A cheese press is a device for pressing whey from curds when making cheese. This one is empty and non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CheesePress.description>Une presse à fromage est un appareil qui sert à extraire le petit-lait du caillé pendant la fabrication du fromage. Celle-ci est vide et hors d'usage.</VFEPD_CheesePress.description>
 
 </LanguageData>

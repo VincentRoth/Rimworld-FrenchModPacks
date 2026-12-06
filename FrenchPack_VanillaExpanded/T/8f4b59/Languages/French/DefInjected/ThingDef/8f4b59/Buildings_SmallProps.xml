@@ -1,10 +1,27 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileAgaveProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileAgaveProps.description>
+
+  <!-- EN: agaves -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <GM_PileAgaveProps.label>agaves</GM_PileAgaveProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileAppleProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileAppleProps.description>
+
   <!-- EN: apple -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
   <GM_PileAppleProps.label>pomme</GM_PileAppleProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileBerryProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileBerryProps.description>
 
   <!-- EN: berries -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -12,11 +29,47 @@
   <!-- Auto (officiel) : à relire -->
   <GM_PileBerryProps.label>baie</GM_PileBerryProps.label>
 
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileCornProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileCornProps.description>
+
+  <!-- EN: corns -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <GM_PileCornProps.label>maïs</GM_PileCornProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileDyesProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileDyesProps.description>
+
+  <!-- EN: dyes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <GM_PileDyesProps.label>colorants</GM_PileDyesProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileHopsProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileHopsProps.description>
+
   <!-- EN: hops -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (officiel) : à relire -->
   <GM_PileHopsProps.label>houblon</GM_PileHopsProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileOrangeProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileOrangeProps.description>
+
+  <!-- EN: oranges -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vplantse) : à relire -->
+  <GM_PileOrangeProps.label>orange</GM_PileOrangeProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PilePotatoProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PilePotatoProps.description>
 
   <!-- EN: potatoes -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -24,11 +77,29 @@
   <!-- Auto (officiel) : à relire -->
   <GM_PilePotatoProps.label>pomme de terre</GM_PilePotatoProps.label>
 
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileRiceProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileRiceProps.description>
+
   <!-- EN: rice -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
   <!-- Auto (officiel) : à relire -->
   <GM_PileRiceProps.label>riz</GM_PileRiceProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileTomatoProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileTomatoProps.description>
+
+  <!-- EN: tomatoes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vplantse) : à relire -->
+  <GM_PileTomatoProps.label>tomate</GM_PileTomatoProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileToxiPotatoProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileToxiPotatoProps.description>
 
   <!-- EN: toxipotatoes -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -36,11 +107,28 @@
   <!-- Auto (officiel) : à relire -->
   <GM_PileToxiPotatoProps.label>toxipatates</GM_PileToxiPotatoProps.label>
 
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileBassProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileBassProps.description>
+
+  <!-- EN: basses -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <GM_PileBassProps.label>bars</GM_PileBassProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileBluefishProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileBluefishProps.description>
+
   <!-- EN: bluefish -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
   <!-- Auto (officiel) : à relire -->
   <GM_PileBluefishProps.label>tassergal</GM_PileBluefishProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileCatfishProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileCatfishProps.description>
 
   <!-- EN: catfish -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -48,11 +136,28 @@
   <!-- Auto (officiel) : à relire -->
   <GM_PileCatfishProps.label>poisson-chat</GM_PileCatfishProps.label>
 
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileCodProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileCodProps.description>
+
+  <!-- EN: cods -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <GM_PileCodProps.label>morues</GM_PileCodProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileDogfishProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileDogfishProps.description>
+
   <!-- EN: dogfish -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
   <!-- Auto (officiel) : à relire -->
   <GM_PileDogfishProps.label>aiguillat</GM_PileDogfishProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileFrostfishProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileFrostfishProps.description>
 
   <!-- EN: frostfish -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -60,16 +165,354 @@
   <!-- Auto (officiel) : à relire -->
   <GM_PileFrostfishProps.label>poisson-givre</GM_PileFrostfishProps.label>
 
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileSalmonProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileSalmonProps.description>
+
+  <!-- EN: salmons -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <GM_PileSalmonProps.label>saumons</GM_PileSalmonProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileTilapiaProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileTilapiaProps.description>
+
+  <!-- EN: tilapias -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <GM_PileTilapiaProps.label>tilapias</GM_PileTilapiaProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileToxfishProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileToxfishProps.description>
+
+  <!-- EN: toxfish -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <GM_PileToxfishProps.label>poissons toxiques</GM_PileToxfishProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileTunaProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileTunaProps.description>
+
+  <!-- EN: tunas -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <GM_PileTunaProps.label>thons</GM_PileTunaProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PilePoultryProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PilePoultryProps.description>
+
+  <!-- EN: poultry meat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_PilePoultryProps.label>viande de volaille</GM_PilePoultryProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileSmallGameProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileSmallGameProps.description>
+
+  <!-- EN: small game meat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <GM_PileSmallGameProps.label>viande de petit gibier</GM_PileSmallGameProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileCutMediumProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileCutMediumProps.description>
+
+  <!-- EN: medium cut meat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <GM_PileCutMediumProps.label>pièce de viande moyenne</GM_PileCutMediumProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileCutLargeProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileCutLargeProps.description>
+
+  <!-- EN: large cut meat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <GM_PileCutLargeProps.label>grande pièce de viande</GM_PileCutLargeProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileCutGrandProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileCutGrandProps.description>
+
+  <!-- EN: grand cut meat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <GM_PileCutGrandProps.label>très grande pièce de viande</GM_PileCutGrandProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileEggProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileEggProps.description>
+
   <!-- EN: egg -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaarmoury) : à relire -->
   <GM_PileEggProps.label>œuf</GM_PileEggProps.label>
 
+  <!-- EN: Square -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.0>Carré</GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.0>
+
+  <!-- EN: Round -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.1>Rond</GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.1>
+
+  <!-- EN: Few -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.2>Quelques-uns</GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.2>
+
+  <!-- EN: Large Square -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.3>Grand carré</GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.3>
+
+  <!-- EN: Large Round -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.4>Grand rond</GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.4>
+
+  <!-- EN: Large Few -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.5>Quelques gros</GM_PileEggProps.comps.CompRandomBuildingGraphic.optionalNames.5>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileFabricStackProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileFabricStackProps.description>
+
+  <!-- EN: fabric -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <GM_PileFabricStackProps.label>tissu</GM_PileFabricStackProps.label>
+
+  <!-- EN: A display imitation of the real produce. Variations change the pile shape; rotate to change elevation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PileTextileRackProps.description>Une imitation de produits pour l'étalage. Les variantes changent la forme du tas ; faites pivoter pour changer la hauteur.</GM_PileTextileRackProps.description>
+
+  <!-- EN: carpet rack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <GM_PileTextileRackProps.label>présentoir à tapis</GM_PileTextileRackProps.label>
+
+  <!-- EN: street food -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <GM_StreetFoodsProps.label>cuisine de rue</GM_StreetFoodsProps.label>
+
+  <!-- EN: A decorative street food. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_StreetFoodsProps.description>Un plat de rue décoratif.</GM_StreetFoodsProps.description>
+
+  <!-- EN: paper bowls -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <GM_PaperBowlsProps.label>bols en papier</GM_PaperBowlsProps.label>
+
+  <!-- EN: A decorative paper bowl, for servicing customers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PaperBowlsProps.description>Un bol en papier décoratif, pour servir les clients.</GM_PaperBowlsProps.description>
+
+  <!-- EN: paper plates -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_PaperPlatesProps.label>assiettes en papier</GM_PaperPlatesProps.label>
+
+  <!-- EN: A decorative paper plate, for servicing customers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PaperPlatesProps.description>Une assiette en papier décorative, pour servir les clients.</GM_PaperPlatesProps.description>
+
+  <!-- EN: paper cups -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <GM_PaperCupsProps.label>gobelets en papier</GM_PaperCupsProps.label>
+
+  <!-- EN: A decorative paper cups, for servicing customers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PaperCupsProps.description>Des gobelets en papier décoratifs, pour servir les clients.</GM_PaperCupsProps.description>
+
+  <!-- EN: table grill -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <GM_TableGrillProps.label>gril de table</GM_TableGrillProps.label>
+
+  <!-- EN: A decorative portable grill. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_TableGrillProps.description>Un gril portatif décoratif.</GM_TableGrillProps.description>
+
+  <!-- EN: steamer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <GM_TableSteamerProps.label>cuiseur vapeur</GM_TableSteamerProps.label>
+
+  <!-- EN: A decorative steamer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_TableSteamerProps.description>Un cuiseur vapeur décoratif.</GM_TableSteamerProps.description>
+
+  <!-- EN: food display box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <GM_FoodBoxProps.label>boîte de présentation</GM_FoodBoxProps.label>
+
+  <!-- EN: A decorative food display box. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_FoodBoxProps.description>Une boîte de présentation alimentaire décorative.</GM_FoodBoxProps.description>
+
+  <!-- EN: plastic bags -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_PlasticBagsProps.label>sacs plastique</GM_PlasticBagsProps.label>
+
+  <!-- EN: A decorative pack of plastic bags. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_PlasticBagsProps.description>Un paquet de sacs plastique décoratif.</GM_PlasticBagsProps.description>
+
+  <!-- EN: receipt notepad -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <GM_ReceiptNotepadProps.label>carnet de reçus</GM_ReceiptNotepadProps.label>
+
+  <!-- EN: A decorative notepad. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_ReceiptNotepadProps.description>Un carnet décoratif.</GM_ReceiptNotepadProps.description>
+
+  <!-- EN: abacus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <GM_AbacusProps.label>boulier</GM_AbacusProps.label>
+
+  <!-- EN: A decorative abacus. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_AbacusProps.description>Un boulier décoratif.</GM_AbacusProps.description>
+
+  <!-- EN: calculator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <GM_CalculatorProps.label>calculatrice</GM_CalculatorProps.label>
+
+  <!-- EN: A decorative calculator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_CalculatorProps.description>Une calculatrice décorative.</GM_CalculatorProps.description>
+
+  <!-- EN: cash machine -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_CashierProps.label>caisse enregistreuse</GM_CashierProps.label>
+
+  <!-- EN: A decorative cash machine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_CashierProps.description>Une caisse enregistreuse décorative.</GM_CashierProps.description>
+
+  <!-- EN: coin pouch -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <GM_CoinPouchProps.label>bourse</GM_CoinPouchProps.label>
+
+  <!-- EN: A decorative coin pouch. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_CoinPouchProps.description>Une bourse décorative.</GM_CoinPouchProps.description>
+
+  <!-- EN: electric scale -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <GM_ElectricScaleProps.label>balance électronique</GM_ElectricScaleProps.label>
+
+  <!-- EN: A decorative electric scale. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_ElectricScaleProps.description>Une balance électronique décorative.</GM_ElectricScaleProps.description>
+
+  <!-- EN: receipt spike -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <GM_ReceiptSpikeProps.label>pique-notes</GM_ReceiptSpikeProps.label>
+
+  <!-- EN: A decorative receipt spike. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_ReceiptSpikeProps.description>Un pique-notes décoratif.</GM_ReceiptSpikeProps.description>
+
+  <!-- EN: little scale -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_SmallScaleProps.label>petite balance</GM_SmallScaleProps.label>
+
+  <!-- EN: A decorative little manual scale. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_SmallScaleProps.description>Une petite balance manuelle décorative.</GM_SmallScaleProps.description>
+
+  <!-- EN: cardboard plaque -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <GM_CardboardPlaqueProps.label>étiquette en carton</GM_CardboardPlaqueProps.label>
+
+  <!-- EN: A decorative cardboard price display. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_CardboardPlaqueProps.description>Une étiquette de prix en carton décorative.</GM_CardboardPlaqueProps.description>
+
+  <!-- EN: triangle plaque -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <GM_TrianglePlaqueProps.label>étiquette triangulaire</GM_TrianglePlaqueProps.label>
+
+  <!-- EN: A decorative triangle display plaque. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_TrianglePlaqueProps.description>Une étiquette triangulaire décorative.</GM_TrianglePlaqueProps.description>
+
+  <!-- EN: small table shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <GM_SmallTableShelfProps.label>petite étagère de table</GM_SmallTableShelfProps.label>
+
+  <!-- EN: A decorative small table shelf. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_SmallTableShelfProps.description>Une petite étagère de table décorative.</GM_SmallTableShelfProps.description>
+
+  <!-- EN: A-board -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <GM_ABoardProps.label>chevalet</GM_ABoardProps.label>
+
+  <!-- EN: A decorative sandwich board. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_ABoardProps.description>Un chevalet publicitaire décoratif.</GM_ABoardProps.description>
+
+  <!-- EN: ladder -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <GM_LadderProps.label>échelle</GM_LadderProps.label>
+
+  <!-- EN: A decorative ladder. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_LadderProps.description>Une échelle décorative.</GM_LadderProps.description>
+
+  <!-- EN: hand basket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <GM_HandBasketProps.label>panier à main</GM_HandBasketProps.label>
+
+  <!-- EN: A decorative handheld basket. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_HandBasketProps.description>Un panier à main décoratif.</GM_HandBasketProps.description>
+
+  <!-- EN: trolley -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <GM_TrolleyProps.label>chariot</GM_TrolleyProps.label>
+
+  <!-- EN: A decorative store trolley. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_TrolleyProps.description>Un chariot de magasin décoratif.</GM_TrolleyProps.description>
+
   <!-- EN: barrel -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
   <GM_BarrelSingleProps.label>canon</GM_BarrelSingleProps.label>
+
+  <!-- EN: A decorative barrel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_BarrelSingleProps.description>Un tonneau décoratif.</GM_BarrelSingleProps.description>
 
   <!-- EN: crate -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
@@ -77,16 +520,163 @@
   <!-- Auto (mémoire de traduction, autre mod : sbz.neatstorage) : à relire -->
   <GM_BoxSingleProps.label>caisse</GM_BoxSingleProps.label>
 
+  <!-- EN: A decorative crate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_BoxSingleProps.description>Une caisse décorative.</GM_BoxSingleProps.description>
+
+  <!-- EN: umbrella -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <GM_UmbrellaSmallProps.label>parasol</GM_UmbrellaSmallProps.label>
+
+  <!-- EN: A decorative stand umbrella. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_UmbrellaSmallProps.description>Un parasol sur pied décoratif.</GM_UmbrellaSmallProps.description>
+
+  <!-- EN: hat tower -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <GM_HatTowerProps.label>tour à chapeaux</GM_HatTowerProps.label>
+
+  <!-- EN: A decorative display tower. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_HatTowerProps.description>Une tour de présentation décorative.</GM_HatTowerProps.description>
+
+  <!-- EN: small stand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <GM_SmallStandProps.label>petit stand</GM_SmallStandProps.label>
+
+  <!-- EN: A decorative small market stand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_SmallStandProps.description>Un petit stand de marché décoratif.</GM_SmallStandProps.description>
+
   <!-- EN: vending machine -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
   <!-- Auto (mémoire de traduction, autre mod : adamas.vendingmachines) : à relire -->
   <GM_VendingMachineProps.label>distributeur automatique</GM_VendingMachineProps.label>
 
+  <!-- EN: A decorative vending machine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_VendingMachineProps.description>Un distributeur automatique décoratif.</GM_VendingMachineProps.description>
+
+  <!-- EN: showcase fridge -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <GM_DisplayFridgeProps.label>vitrine réfrigérée</GM_DisplayFridgeProps.label>
+
+  <!-- EN: A decorative showcase fridge. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_DisplayFridgeProps.description>Une vitrine réfrigérée décorative.</GM_DisplayFridgeProps.description>
+
+  <!-- EN: Common table to display your sale goods. Non functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_HangingRackProps.description>Une table ordinaire pour exposer vos marchandises à vendre. Non fonctionnelle.</GM_HangingRackProps.description>
+
+  <!-- EN: hanging rack -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_HangingRackProps.label>filet suspendu</GM_HangingRackProps.label>
+
   <!-- EN: net -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaarmoury) : à relire -->
   <GM_DryingNetProps.label>filet</GM_DryingNetProps.label>
+
+  <!-- EN: A decorative hanging net. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_DryingNetProps.description>Un filet suspendu décoratif.</GM_DryingNetProps.description>
+
+  <!-- EN: Common table to display your sale goods. Non functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_FoodCartProps.description>Une table ordinaire pour exposer vos marchandises à vendre. Non fonctionnelle.</GM_FoodCartProps.description>
+
+  <!-- EN: food cart -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <GM_FoodCartProps.label>chariot de nourriture</GM_FoodCartProps.label>
+
+  <!-- EN: Common table to display your sale goods. Non functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_FoodCartSmallProps.description>Une table ordinaire pour exposer vos marchandises à vendre. Non fonctionnelle.</GM_FoodCartSmallProps.description>
+
+  <!-- EN: small food cart -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <GM_FoodCartSmallProps.label>petit chariot de nourriture</GM_FoodCartSmallProps.label>
+
+  <!-- EN: food cart canopy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <GM_CanopyFoodCartProps.label>auvent de chariot de nourriture</GM_CanopyFoodCartProps.label>
+
+  <!-- EN: Complementary roof for the food cart. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_CanopyFoodCartProps.description>Un toit complémentaire pour le chariot de nourriture.</GM_CanopyFoodCartProps.description>
+
+  <!-- EN: canopy (2x1) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_Canopy2x1Props.label>auvent (2x1)</GM_Canopy2x1Props.label>
+
+  <!-- EN: A decorative canopy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_Canopy2x1Props.description>Un auvent décoratif.</GM_Canopy2x1Props.description>
+
+  <!-- EN: canopy (2x2) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_Canopy2x2Props.label>auvent (2x2)</GM_Canopy2x2Props.label>
+
+  <!-- EN: A decorative canopy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_Canopy2x2Props.description>Un auvent décoratif.</GM_Canopy2x2Props.description>
+
+  <!-- EN: canopy (3x1) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_Canopy3x1Props.label>auvent (3x1)</GM_Canopy3x1Props.label>
+
+  <!-- EN: A decorative canopy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_Canopy3x1Props.description>Un auvent décoratif.</GM_Canopy3x1Props.description>
+
+  <!-- EN: canopy (3x2) -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <GM_Canopy3x2Props.label>auvent (3x2)</GM_Canopy3x2Props.label>
+
+  <!-- EN: A decorative canopy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_Canopy3x2Props.description>Un auvent décoratif.</GM_Canopy3x2Props.description>
+
+  <!-- EN: store sign -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <GM_StoreSignProps.label>enseigne de magasin</GM_StoreSignProps.label>
+
+  <!-- EN: A decorative store sign. Have randomized graphic. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_StoreSignProps.description>Une enseigne de magasin décorative. Son apparence est aléatoire.</GM_StoreSignProps.description>
+
+  <!-- EN: Common table to display your sale goods. Non functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_CashierTableProps.description>Une table ordinaire pour exposer vos marchandises à vendre. Non fonctionnelle.</GM_CashierTableProps.description>
+
+  <!-- EN: cashier table -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <GM_CashierTableProps.label>table de caisse</GM_CashierTableProps.label>
+
+  <!-- EN: Common table to display your sale goods. Non functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <GM_CheckoutCounterProps.description>Une table ordinaire pour exposer vos marchandises à vendre. Non fonctionnelle.</GM_CheckoutCounterProps.description>
+
+  <!-- EN: checkout counter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <GM_CheckoutCounterProps.label>comptoir de caisse</GM_CheckoutCounterProps.label>
 
 </LanguageData>
