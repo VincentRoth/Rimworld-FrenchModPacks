@@ -1,0 +1,424 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.label>ours-scarabée</GR_Bearscarab.label>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.labelPlural>ours-scarabées</GR_Bearscarab.labelPlural>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.labelMale>ours-scarabée</GR_Bearscarab.labelMale>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.labelMalePlural>ours-scarabées</GR_Bearscarab.labelMalePlural>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.labelFemale>ours-scarabée</GR_Bearscarab.labelFemale>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.labelFemalePlural>ours-scarabées</GR_Bearscarab.labelFemalePlural>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.lifeStages.0.label>ours-scarabée</GR_Bearscarab.lifeStages.0.label>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.lifeStages.0.labelPlural>ours-scarabées</GR_Bearscarab.lifeStages.0.labelPlural>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.lifeStages.0.labelMale>ours-scarabée</GR_Bearscarab.lifeStages.0.labelMale>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.lifeStages.0.labelMalePlural>ours-scarabées</GR_Bearscarab.lifeStages.0.labelMalePlural>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.lifeStages.0.labelFemale>ours-scarabée</GR_Bearscarab.lifeStages.0.labelFemale>
+
+  <!-- EN: bearscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Bearscarab.lifeStages.0.labelFemalePlural>ours-scarabées</GR_Bearscarab.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.label>boomalope-scarabée</GR_Boombeetle.label>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.labelPlural>boomalopes-scarabées</GR_Boombeetle.labelPlural>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.labelMale>boomalope-scarabée</GR_Boombeetle.labelMale>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.labelMalePlural>boomalopes-scarabées</GR_Boombeetle.labelMalePlural>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.labelFemale>boomalope-scarabée</GR_Boombeetle.labelFemale>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.labelFemalePlural>boomalopes-scarabées</GR_Boombeetle.labelFemalePlural>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.lifeStages.0.label>boomalope-scarabée</GR_Boombeetle.lifeStages.0.label>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.lifeStages.0.labelPlural>boomalopes-scarabées</GR_Boombeetle.lifeStages.0.labelPlural>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.lifeStages.0.labelMale>boomalope-scarabée</GR_Boombeetle.lifeStages.0.labelMale>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.lifeStages.0.labelMalePlural>boomalopes-scarabées</GR_Boombeetle.lifeStages.0.labelMalePlural>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.lifeStages.0.labelFemale>boomalope-scarabée</GR_Boombeetle.lifeStages.0.labelFemale>
+
+  <!-- EN: boombeetle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Boombeetle.lifeStages.0.labelFemalePlural>boomalopes-scarabées</GR_Boombeetle.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.label>poulet-araignée</GR_Chickenspider.label>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.labelPlural>poulets-araignées</GR_Chickenspider.labelPlural>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.labelMale>poulet-araignée</GR_Chickenspider.labelMale>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.labelMalePlural>poulets-araignées</GR_Chickenspider.labelMalePlural>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.labelFemale>poulet-araignée</GR_Chickenspider.labelFemale>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.labelFemalePlural>poulets-araignées</GR_Chickenspider.labelFemalePlural>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.lifeStages.0.label>poulet-araignée</GR_Chickenspider.lifeStages.0.label>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.lifeStages.0.labelPlural>poulets-araignées</GR_Chickenspider.lifeStages.0.labelPlural>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.lifeStages.0.labelMale>poulet-araignée</GR_Chickenspider.lifeStages.0.labelMale>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.lifeStages.0.labelMalePlural>poulets-araignées</GR_Chickenspider.lifeStages.0.labelMalePlural>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.lifeStages.0.labelFemale>poulet-araignée</GR_Chickenspider.lifeStages.0.labelFemale>
+
+  <!-- EN: chickenspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Chickenspider.lifeStages.0.labelFemalePlural>poulets-araignées</GR_Chickenspider.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.label>muffalopède</GR_Muffalopede.label>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.labelPlural>muffalopèdes</GR_Muffalopede.labelPlural>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.labelMale>muffalopède</GR_Muffalopede.labelMale>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.labelMalePlural>muffalopèdes</GR_Muffalopede.labelMalePlural>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.labelFemale>muffalopède</GR_Muffalopede.labelFemale>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.labelFemalePlural>muffalopèdes</GR_Muffalopede.labelFemalePlural>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.lifeStages.0.label>muffalopède</GR_Muffalopede.lifeStages.0.label>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.lifeStages.0.labelPlural>muffalopèdes</GR_Muffalopede.lifeStages.0.labelPlural>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.lifeStages.0.labelMale>muffalopède</GR_Muffalopede.lifeStages.0.labelMale>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.lifeStages.0.labelMalePlural>muffalopèdes</GR_Muffalopede.lifeStages.0.labelMalePlural>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.lifeStages.0.labelFemale>muffalopède</GR_Muffalopede.lifeStages.0.labelFemale>
+
+  <!-- EN: muffalopede -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Muffalopede.lifeStages.0.labelFemalePlural>muffalopèdes</GR_Muffalopede.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.label>loup-scarabée</GR_Wolfscarab.label>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.labelPlural>loups-scarabées</GR_Wolfscarab.labelPlural>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.labelMale>loup-scarabée</GR_Wolfscarab.labelMale>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.labelMalePlural>loups-scarabées</GR_Wolfscarab.labelMalePlural>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.labelFemale>loup-scarabée</GR_Wolfscarab.labelFemale>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.labelFemalePlural>loups-scarabées</GR_Wolfscarab.labelFemalePlural>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.lifeStages.0.label>loup-scarabée</GR_Wolfscarab.lifeStages.0.label>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.lifeStages.0.labelPlural>loups-scarabées</GR_Wolfscarab.lifeStages.0.labelPlural>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.lifeStages.0.labelMale>loup-scarabée</GR_Wolfscarab.lifeStages.0.labelMale>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.lifeStages.0.labelMalePlural>loups-scarabées</GR_Wolfscarab.lifeStages.0.labelMalePlural>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.lifeStages.0.labelFemale>loup-scarabée</GR_Wolfscarab.lifeStages.0.labelFemale>
+
+  <!-- EN: wolfscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Wolfscarab.lifeStages.0.labelFemalePlural>loups-scarabées</GR_Wolfscarab.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.label>araignée-chat</GR_Spidercat.label>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.labelPlural>araignées-chats</GR_Spidercat.labelPlural>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.labelMale>araignée-chat</GR_Spidercat.labelMale>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.labelMalePlural>araignées-chats</GR_Spidercat.labelMalePlural>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.labelFemale>araignée-chat</GR_Spidercat.labelFemale>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.labelFemalePlural>araignées-chats</GR_Spidercat.labelFemalePlural>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.lifeStages.0.label>araignée-chat</GR_Spidercat.lifeStages.0.label>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.lifeStages.0.labelPlural>araignées-chats</GR_Spidercat.lifeStages.0.labelPlural>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.lifeStages.0.labelMale>araignée-chat</GR_Spidercat.lifeStages.0.labelMale>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.lifeStages.0.labelMalePlural>araignées-chats</GR_Spidercat.lifeStages.0.labelMalePlural>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.lifeStages.0.labelFemale>araignée-chat</GR_Spidercat.lifeStages.0.labelFemale>
+
+  <!-- EN: spidercat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Spidercat.lifeStages.0.labelFemalePlural>araignées-chats</GR_Spidercat.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.label>homme-scarabée</GR_Manscarab.label>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.labelMale>homme-scarabée</GR_Manscarab.labelMale>
+
+  <!-- EN: womanscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Manscarab.labelFemale>femme-scarabée</GR_Manscarab.labelFemale>
+
+  <!-- EN: menscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.labelMalePlural>hommes-scarabées</GR_Manscarab.labelMalePlural>
+
+  <!-- EN: womenscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Manscarab.labelFemalePlural>femmes-scarabées</GR_Manscarab.labelFemalePlural>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.labelPlural>hommes-scarabées</GR_Manscarab.labelPlural>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.lifeStages.0.label>homme-scarabée</GR_Manscarab.lifeStages.0.label>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.lifeStages.0.labelPlural>hommes-scarabées</GR_Manscarab.lifeStages.0.labelPlural>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.lifeStages.0.labelMale>homme-scarabée</GR_Manscarab.lifeStages.0.labelMale>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.lifeStages.0.labelMalePlural>hommes-scarabées</GR_Manscarab.lifeStages.0.labelMalePlural>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.lifeStages.0.labelFemale>femme-scarabée</GR_Manscarab.lifeStages.0.labelFemale>
+
+  <!-- EN: manscarab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Manscarab.lifeStages.0.labelFemalePlural>femmes-scarabées</GR_Manscarab.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

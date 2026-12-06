@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>subject->unveiling genetic fabrics</li>
+    <li>subject_story->embarked on the journey to manipulate the very blueprint of life, crafting tools to unravel and reweave genetic threads</li>
+    <li>subject_story->created the Tissue Grinder and Genome Extractor Table, key instruments in the quest to understand and harness genetic potential</li>
+    <li>subject_gerund->laying the groundwork for a future where biology meets creativity</li>
+   -->
+  <GR_GeneticAlteration.generalRules.rulesStrings>
+    <li>subject-&gt;dévoiler la trame génétique</li>
+    <li>subject_story-&gt;se lança dans la manipulation du plan même du vivant, fabriquant des outils pour démêler et retisser les fils génétiques</li>
+    <li>subject_story-&gt;créa le broyeur de tissus et la table d'extraction de génome, instruments clés de la quête pour comprendre et maîtriser le potentiel génétique</li>
+    <li>subject_gerund-&gt;posant les bases d'un avenir où la biologie rencontre la créativité</li>
+  </GR_GeneticAlteration.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->the architects of life</li>
+    <li>subject_story->transcended traditional breeding, employing the Genomorpher to forge new forms of life</li>
+    <li>subject_story->ushered in the age of the Electrowomb, where gestation becomes a process guided by precision and intent</li>
+    <li>subject_gerund->sculpting the living world with visionary hands</li>
+   -->
+  <GR_GeneticEngineering.generalRules.rulesStrings>
+    <li>subject-&gt;les architectes du vivant</li>
+    <li>subject_story-&gt;dépassa l'élevage traditionnel en se servant du génomorpheur pour forger de nouvelles formes de vie</li>
+    <li>subject_story-&gt;ouvrit l'ère de l'électro-utérus, où la gestation devient un processus guidé par la précision et l'intention</li>
+    <li>subject_gerund-&gt;sculptant le monde vivant de ses mains visionnaires</li>
+  </GR_GeneticEngineering.generalRules.rulesStrings>
+
+  <!-- EN: Manufacture Template Genomes through the Genome Recombinator and duplicate existing Genomes. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <GR_GeneticDuplication.description>Fabriquez des génomes modèles avec le recombinateur de génome et dupliquez les génomes existants.</GR_GeneticDuplication.description>
+
+  <!-- EN: 
+    <li>subject->mirroring life</li>
+    <li>subject_story->mastered the art of genomic replication, ensuring valuable genetic traits can be preserved and replicated</li>
+    <li>subject_story->innovated with the Genome Recombinator, a breakthrough in the efficient duplication of genetic material</li>
+    <li>subject_gerund->duplicating the essence of life for prosperity and progress</li>
+   -->
+  <GR_GeneticDuplication.generalRules.rulesStrings>
+    <li>subject-&gt;le reflet du vivant</li>
+    <li>subject_story-&gt;maîtrisa l'art de la réplication génomique, garantissant la préservation et la reproduction des traits génétiques précieux</li>
+    <li>subject_story-&gt;innova avec le recombinateur de génome, une percée dans la duplication efficace du matériel génétique</li>
+    <li>subject_gerund-&gt;dupliquant l'essence de la vie pour la prospérité et le progrès</li>
+  </GR_GeneticDuplication.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->fusing flesh and innovation</li>
+    <li>subject_story->pioneered the growth of bio-engineered implants, merging organic life with enhancements</li>
+    <li>subject_story->explored the possibilities of augmentation, not just for survival but for the evolution of abilities</li>
+    <li>subject_gerund->cultivating the next step in organismal advancement</li>
+   -->
+  <GR_HybridImplantology.generalRules.rulesStrings>
+    <li>subject-&gt;l'union de la chair et de l'innovation</li>
+    <li>subject_story-&gt;fut pionnier de la culture d'implants biotechnologiques, fusionnant la vie organique et les améliorations</li>
+    <li>subject_story-&gt;explora les possibilités de l'augmentation, non seulement pour survivre mais pour faire évoluer les capacités</li>
+    <li>subject_gerund-&gt;cultivant la prochaine étape de l'évolution des organismes</li>
+  </GR_HybridImplantology.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->bridging genomes</li>
+    <li>subject_story->extended the boundaries of bio-engineering to humans, ensuring compatibility between their biology and the myriad forms of life</li>
+    <li>subject_story->focused on the harmony of existence, where human potential can be expanded through genetic synergy</li>
+    <li>subject_gerund->harmonizing human essence with the genetic chorus of the cosmos</li>
+   -->
+  <GR_GeneticCompatibility.generalRules.rulesStrings>
+    <li>subject-&gt;le pont entre les génomes</li>
+    <li>subject_story-&gt;repoussa les limites de la biotechnologie jusqu'aux humains, assurant la compatibilité entre leur biologie et la myriade de formes de vie</li>
+    <li>subject_story-&gt;se consacra à l'harmonie de l'existence, où le potentiel humain peut s'étendre grâce à la synergie génétique</li>
+    <li>subject_gerund-&gt;accordant l'essence humaine au chœur génétique du cosmos</li>
+  </GR_GeneticCompatibility.generalRules.rulesStrings>
+
+  <!-- EN: Create Biomechanical Lab beacons to find mechahybridizers, and construct mechahybrid antennas to support more mechanoid hybrids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <GR_GeneticMechahybridization.description>Créez des balises de laboratoire biomécanique pour trouver des mécahybrideurs, et construisez des antennes mécahybrides pour entretenir davantage d'hybrides mécanoïdes.</GR_GeneticMechahybridization.description>
+
+  <!-- EN: 
+    <li>subject->the synthesis of organic and machine</li>
+    <li>subject_story->ventured into uncharted territories, blending organic life with mechanoid essence to birth new forms of existence</li>
+    <li>subject_story->established the Biomechanical Lab, a beacon for those who dare to redefine life's boundaries</li>
+    <li>subject_gerund->forging the future with strands of DNA and circuits entwined</li>
+   -->
+  <GR_GeneticMechahybridization.generalRules.rulesStrings>
+    <li>subject-&gt;la synthèse de l'organique et de la machine</li>
+    <li>subject_story-&gt;s'aventura en terre inconnue, mêlant la vie organique à l'essence mécanoïde pour donner naissance à de nouvelles formes d'existence</li>
+    <li>subject_story-&gt;établit le laboratoire biomécanique, phare pour ceux qui osent redéfinir les limites du vivant</li>
+    <li>subject_gerund-&gt;forgeant l'avenir de brins d'ADN et de circuits entrelacés</li>
+  </GR_GeneticMechahybridization.generalRules.rulesStrings>
+
+</LanguageData>

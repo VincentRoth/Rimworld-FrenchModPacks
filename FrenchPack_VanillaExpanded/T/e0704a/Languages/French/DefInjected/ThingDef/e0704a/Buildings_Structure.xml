@@ -1,15 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: rusted laboratory wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <GR_RustedWallA.label>mur de laboratoire rouillé</GR_RustedWallA.label>
+
   <!-- EN: An impassable wall. Capable of holding up a roof. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <GR_RustedWallA.description>Un mur plein, capable de soutenir un plafond.</GR_RustedWallA.description>
 
+  <!-- EN: rusted laboratory wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <GR_RustedWallB.label>mur de laboratoire rouillé</GR_RustedWallB.label>
+
   <!-- EN: An impassable wall. Capable of holding up a roof. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
   <!-- Auto (officiel) : à relire -->
   <GR_RustedWallB.description>Un mur plein, capable de soutenir un plafond.</GR_RustedWallB.description>
+
+  <!-- EN: mech laboratory wall -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <GR_MechLabWall.label>mur de laboratoire mécanoïde</GR_MechLabWall.label>
 
   <!-- EN: An impassable wall. Capable of holding up a roof. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

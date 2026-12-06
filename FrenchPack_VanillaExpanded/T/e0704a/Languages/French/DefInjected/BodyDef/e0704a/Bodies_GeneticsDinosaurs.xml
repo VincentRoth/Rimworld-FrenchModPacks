@@ -125,6 +125,11 @@
   <!-- Auto (officiel) : à relire -->
   <VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_claw.customLabel>pince droite</VGE_TheropodWithClaws.corePart.parts.right_leg.parts.right_claw.customLabel>
 
+  <!-- EN: bipedal other dinosaurs -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <VGE_BipedalOther.label>autres dinosaures bipèdes</VGE_BipedalOther.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -185,6 +190,11 @@
   <!-- Limite: ~13 car. (EN: 8) max=13 -->
   <VGE_BipedalOther.corePart.parts.left_shoulder.parts.left_arm.customLabel>bras gauche</VGE_BipedalOther.corePart.parts.left_shoulder.parts.left_arm.customLabel>
 
+  <!-- EN: left front claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <VGE_BipedalOther.corePart.parts.left_shoulder.parts.left_arm.parts.left_front_claw.customLabel>griffe avant gauche</VGE_BipedalOther.corePart.parts.left_shoulder.parts.left_arm.parts.left_front_claw.customLabel>
+
   <!-- EN: right shoulder -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~21 car. (EN: 14) max=21 -->
@@ -194,6 +204,16 @@
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
   <VGE_BipedalOther.corePart.parts.right_shoulder.parts.right_arm.customLabel>bras droit</VGE_BipedalOther.corePart.parts.right_shoulder.parts.right_arm.customLabel>
+
+  <!-- EN: right front claw -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VGE_BipedalOther.corePart.parts.right_shoulder.parts.right_arm.parts.right_front_claw.customLabel>griffe avant droite</VGE_BipedalOther.corePart.parts.right_shoulder.parts.right_arm.parts.right_front_claw.customLabel>
+
+  <!-- EN: sauropod -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VGE_Sauropod.label>sauropode</VGE_Sauropod.label>
 
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
@@ -269,6 +289,11 @@
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
   <VGE_Sauropod.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>pied arrière droit</VGE_Sauropod.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
 
+  <!-- EN: ceratopsid -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VGE_Ceratopsid.label>cératopsien</VGE_Ceratopsid.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -310,6 +335,11 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
   <VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_horn.customLabel>corne droite</VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.right_horn.customLabel>
+
+  <!-- EN: front horn -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.front_horn.customLabel>corne avant</VGE_Ceratopsid.corePart.parts.Neck.parts.Head.parts.front_horn.customLabel>
 
   <!-- EN: front left leg -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
@@ -354,6 +384,11 @@
   <!-- Limite: ~22 car. (EN: 15) max=22 -->
   <!-- Auto (mémoire de traduction, autre mod : regrowth.botr.core) : à relire -->
   <VGE_Ceratopsid.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>pied arrière droit</VGE_Ceratopsid.corePart.parts.rear_right_leg.parts.rear_right_foot.customLabel>
+
+  <!-- EN: thyreophorae with spikes -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <VGE_ThyreophoraeWithSpikes.label>thyréophore à épines</VGE_ThyreophoraeWithSpikes.label>
 
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->

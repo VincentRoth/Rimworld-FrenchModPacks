@@ -23,11 +23,19 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <RB_VeryToxicSting.deathMessage>{0} a succombé à des piqûres.</RB_VeryToxicSting.deathMessage>
 
+  <!-- EN: chemfuel sting -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <RB_ChemfuelSting.label>dard à chemfuel</RB_ChemfuelSting.label>
+
   <!-- EN: {0} has been stung to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <RB_ChemfuelSting.deathMessage>{0} a succombé à des piqûres.</RB_ChemfuelSting.deathMessage>
+
+  <!-- EN: blinding sting -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <RB_BlindingSting.label>dard aveuglant</RB_BlindingSting.label>
 
   <!-- EN: {0} has been stung to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
@@ -35,11 +43,19 @@
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <RB_BlindingSting.deathMessage>{0} a succombé à des piqûres.</RB_BlindingSting.deathMessage>
 
+  <!-- EN: paralyzing sting -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <RB_ParalyzingSting.label>dard paralysant</RB_ParalyzingSting.label>
+
   <!-- EN: {0} has been stung to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
   <RB_ParalyzingSting.deathMessage>{0} a succombé à des piqûres.</RB_ParalyzingSting.deathMessage>
+
+  <!-- EN: bee explosion -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <BR_BeeExplosion.label>explosion d'abeille</BR_BeeExplosion.label>
 
   <!-- EN: {0} has been poisoned to death. -->
   <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->

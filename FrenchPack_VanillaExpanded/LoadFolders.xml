@@ -307,6 +307,8 @@
     <li IfModActive="mosi.vfec.doubletents">T/66f584</li>
     <!-- kim.vfed.deadlife.ied -->
     <li IfModActive="kim.vfed.deadlife.ied">T/fe32e0</li>
+    <!-- cn.vge.qualitymoreeffective -->
+    <li IfModActive="cn.vge.qualitymoreeffective">T/646205</li>
     <!-- ryan.voe.progressionminingpatch -->
     <li IfModActive="ryan.voe.progressionminingpatch">T/7c6be1</li>
     <!-- gogatio.dronefactory.addon -->
@@ -359,6 +361,8 @@
     <li IfModActive="vanillaexpanded.vaeendandext,vanillaexpanded.vanillaanimalsexpanded">T/0e6823</li>
     <!-- vanillaexpanded.vcookesushi avec ferny.progressionkitchen -->
     <li IfModActive="vanillaexpanded.vcookesushi" IfModActiveAll="ferny.progressionkitchen">T/0e7384</li>
+    <!-- vanillaexpanded.vgeneticse sans cruesoe.progressionlessbionics + ferny.progressionbionics + ferny.progressiongenetics -->
+    <li IfModActive="vanillaexpanded.vgeneticse" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,ferny.progressiongenetics">T/0ec8c4</li>
     <!-- oskarpotocki.vfe.medieval2 avec ferny.progressionarsenal -->
     <li IfModActive="oskarpotocki.vfe.medieval2" IfModActiveAll="ferny.progressionarsenal">T/0f8de0</li>
     <!-- commun vanillaexpanded.vwe + vanillaexpanded.vwec -->
@@ -425,6 +429,8 @@
     <li IfModActive="vanillaquestsexpanded.dronefactory" IfModNotActive="cruesoe.progressionlessfactories,ferny.progressionfactories">T/28cb99</li>
     <!-- vanillaexpanded.vwel avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vwel" IfModActiveAll="cruesoe.progressionlessarsenal">T/2a6bca</li>
+    <!-- vanillaexpanded.vgeneticse sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="vanillaexpanded.vgeneticse" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">T/2a6f38</li>
     <!-- vanillaexpanded.vwetb avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vwetb" IfModActiveAll="ferny.progressionarsenal">T/2b2694</li>
     <!-- vanillaexpanded.vweft sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
