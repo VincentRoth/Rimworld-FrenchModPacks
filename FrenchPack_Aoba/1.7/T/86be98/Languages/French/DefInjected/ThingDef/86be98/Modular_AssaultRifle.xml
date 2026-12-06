@@ -33,7 +33,6 @@
   <!-- EN: caseless assault rifle -->
   <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
   <!-- Limite: ~31 car. (EN: 22) max=31 -->
-  <!-- Auto (mémoire de traduction, même mod) : à relire -->
   <DMSE_Modular_AR.verbs.Verb_Shoot.label>fusil d'assaut sans douille</DMSE_Modular_AR.verbs.Verb_Shoot.label>
 
 </LanguageData>

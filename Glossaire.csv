@@ -919,3 +919,38 @@ gender selector (female / male) / age pills;sélecteur de sexe : femelle / mâle
 hurseman;cheval-homme;créature;hybride;Vanilla Genetics Expanded;;validé;06/12/2026;
 hybrid ability labels;explosion de chemfuel / acide / venimeuse / cryogénique / étourdissante / psionique, piège à chemfuel, nuage venimeux, œufs explosifs, nuées d'insectes;capacité;libellés nominaux courts;Vanilla Genetics Expanded;;validé;06/12/2026;
 hybrid animal names;formes « X-Y » ou « Y X » épicènes, féminin identique (gardés dans Dette_gardes.csv);créature;861 formes acceptées au-delà de la limite;Vanilla Genetics Expanded;;validé;06/12/2026;
+Occultech;occultech;technologie;technologie scellée des flottes coloniales, invariable comme archotech;DMS;;validé;06/12/2026;connaissances sealed / restricted / occulted : scellée / restreinte / occultée
+stele / occultech glyph;stèle / glyphe occultech;bâtiment, objet;banque de données de la flotte et fragments de sa clé;DMS;;validé;06/12/2026;
+SAGE;SAGE;bâtiment;ordinateur de commandement stratégique, sigle gardé (nœud SAGE);DMS;;validé;06/12/2026;
+Colonial Fleet / fleet colony / deviant;flotte coloniale / colonie de la flotte / déviant;faction;;DMS, DMS Expedition;;validé;06/12/2026;
+chain of command / military formality / court-martialed;chaîne de commandement / formalités militaires / traduit en cour martiale;idéologie;mème et préceptes DMS;DMS;;validé;06/12/2026;
+biomatroid / artiprotein;biomatroïde / artiprotéine;général;organismes militaires artificiels, sur automatroïde et artimuscle;DMS;;validé;06/12/2026;
+plasfiber;plastifibre;matériau;;DMS;;validé;06/12/2026;remplace « fibre plastique »
+mothball / mothballed;mise en sommeil / en sommeil;état;unité mise en réserve (mécha en sommeil);DMS, Fortified Features Framework;;validé;06/12/2026;
+crew pod / mobile crew lifter;capsule d'équipage / lanceur d'équipage mobile;véhicule;;DMS;;validé;06/12/2026;lifter robot reste « manutoïde »
+FPV drone;drone FPV;unité;;DMS;;validé;06/12/2026;
+reality anchor / anchored / suppressed;ancre de réalité / ancré dans la réalité / réalité supprimée;objet, état;;DMS;;validé;06/12/2026;
+dragon's breath / slug;souffle du dragon / balle pleine;munition;;DMS;;validé;06/12/2026;
+noms d'unités DMS 1.7 (Lanius, Enterrador, Sepulturero, Velador, Erima, Uca, Frogman, Pravda, Molot, Tsvetnik);inchangés;nom de modèle;noms propres ou étrangers;DMS;;validé;06/12/2026;
+bullhound / hellhound / gravekeeper;molosse / molosse infernal / gardien de tombes;unité;automatroïdes DMS;DMS;;validé;06/12/2026;
+butcher bird / cannon bird / cluster weaver / wildfowl;pie-grièche / oiseau-canon / tisseur de grappes / gibier d'eau;unité;surnoms des drones DMS;DMS;;validé;06/12/2026;
+loitering munition / seeker / warhead / payload / missile body;munition rôdeuse / autodirecteur / ogive / charge utile / corps de missile;missile;;DMS Expedition;;validé;06/12/2026;
+decoy / flak / airburst / surface-to-air;leurre / DCA / fusant / sol-air;missile;;DMS Expedition, Fortifications;;validé;06/12/2026;
+anti-ship;antinavire;missile;cibles navales (rase la mer) ; vaisseau spatial = vaisseau (transfer ship : vaisseau de transfert);DMS Expedition;;validé;06/12/2026;
+re-entry vehicle / MIRV / legacy;corps de rentrée / mirvé / ancienne génération;missile;;DMS Expedition;;validé;06/12/2026;
+BVR warfare;Hors portée visuelle;onglet Architecte;;DMS Expedition;;validé;06/12/2026;
+Magier / Konzentrat;magier / Konzentrat;nom;gardés;DMS Taktikmagier;;validé;06/12/2026;
+construct / gargoyle;golem / gargouille;unité;comme VPE;DMS Taktikmagier;;validé;06/12/2026;
+sigil / ward / field manual;sceau / égide / manuel de campagne;objet, capacité;;DMS Taktikmagier;;validé;06/12/2026;
+fleet missions / Canary Squad;missions de la flotte / Escouade Canari;scénario;;DMS Taktikmagier;;validé;06/12/2026;
+tungsteel;acier au tungstène;matériau;matériau, recettes « fabriquer de l'acier au tungstène ×20 », adjectif de matériau;DMS;;validé;06/12/2026;comme les traductions tierces ; écarte « tungstacier » et « Tungsteel »
+Pioneer Remnants (DMS_Legacy);Vestiges des pionniers;faction;faction hostile de méchas ; « Legacy remnant » dans les textes = Vestiges des pionniers;DMS;;validé;06/12/2026;remplace « Héritages de colonisation » (nom changé en 1.7)
+battle frame / battle friend;châssis de combat / ami de bataille;unité;série de méchas (châssis de combat) / nom de l'unité (ami de bataille);DMS;;validé;06/12/2026;
+exostrider;exoplanétaire;général;;DMS;;validé;06/12/2026;
+structural piles / transfer engines / transfer ship;pieux structurels / moteurs de transfert / vaisseau de transfert;bâtiment, vaisseau;;DMS;;validé;06/12/2026;
+bolt cannon / sentry gun;canon à verrou / tourelle sentinelle;arme;;DMS;;validé;06/12/2026;
+Mech AMR;fusil antimatériel de mécha;arme;;DMS;;validé;06/12/2026;
+ammunition fabricator / rubber slug / riot shotgun;fabricateur de munitions / balle en caoutchouc / fusil antiémeute;bâtiment, munition, arme;;DMS;;validé;06/12/2026;
+Verling bird / dress uniform;oiseau Verling / uniforme de cérémonie;créature, vêtement;;DMS;;validé;06/12/2026;
+nitrogallium / cruise missile launcher;nitrogallium / lanceur de missiles de croisière;matériau, arme;;DMS Expedition;;validé;06/12/2026;
+hound (drone) / bull hound (mécha);limier / molosse;unité;deux unités distinctes;DMS;;validé;06/12/2026;

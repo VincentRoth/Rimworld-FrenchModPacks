@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: chain of command -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <DMS_Meme_ChainOfCommand.label>chaîne de commandement</DMS_Meme_ChainOfCommand.label>
+
+  <!-- EN: The unit was never stood down. Rank is real and orders travel one way. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <DMS_Meme_ChainOfCommand.description>L'unité n'a jamais été démobilisée. Le grade est bien réel et les ordres ne vont que dans un sens.</DMS_Meme_ChainOfCommand.description>
+
+  <!-- EN: 
+    <li>memeAdjective->regimental</li>
+    <li>memeAdjective->uniformed</li>
+    <li>memeAdjective->disciplined</li>
+    <li>memeCreed->command</li>
+    <li>memeCreed->service</li>
+    <li>memeCreed->regiment</li>
+    <li>memeHyphenPrefix->rank</li>
+    <li>memeHyphenPrefix->drill</li>
+    <li>memeConcept->duty</li>
+    <li>memeConcept->discipline</li>
+    <li>memeConcept->command</li>
+    <li>memeConcept->rank</li>
+    <li>memeConcept->orders</li>
+    <li>memeLeaderNoun->commander</li>
+    <li>memeLeaderNoun->colonel</li>
+    <li>memeLeaderNoun->marshal</li>
+    <li>memeLeaderNoun->captain</li>
+    <li>memeMoralist->adjutant</li>
+    <li>memeMoralist->provost</li>
+    <li>memeMoralist->inspector</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <DMS_Meme_ChainOfCommand.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;régimentaire</li>
+    <li>memeAdjective-&gt;en uniforme</li>
+    <li>memeAdjective-&gt;discipliné</li>
+    <li>memeCreed-&gt;commandement</li>
+    <li>memeCreed-&gt;service</li>
+    <li>memeCreed-&gt;régiment</li>
+    <li>memeHyphenPrefix-&gt;grade</li>
+    <li>memeHyphenPrefix-&gt;exercice</li>
+    <li>memeConcept-&gt;devoir</li>
+    <li>memeConcept-&gt;discipline</li>
+    <li>memeConcept-&gt;commandement</li>
+    <li>memeConcept-&gt;grade</li>
+    <li>memeConcept-&gt;ordres</li>
+    <li>memeLeaderNoun-&gt;commandant</li>
+    <li>memeLeaderNoun-&gt;colonel</li>
+    <li>memeLeaderNoun-&gt;maréchal</li>
+    <li>memeLeaderNoun-&gt;capitaine</li>
+    <li>memeMoralist-&gt;adjudant</li>
+    <li>memeMoralist-&gt;prévôt</li>
+    <li>memeMoralist-&gt;inspecteur</li>
+  </DMS_Meme_ChainOfCommand.generalRules.rulesStrings>
+
+</LanguageData>
