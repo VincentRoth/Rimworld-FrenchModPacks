@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="RTMI_MobileSuit"]//li[normalize-space(label)="LaunchRocket"]/label</xpath>
+    <value><label>LaunchRocket</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="RTMI_MobileSuit"]//li[normalize-space(visualLabel)="launch ATGM"]/visualLabel</xpath>
+    <value><visualLabel>lancer un ATGM</visualLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="RTMI_MobileSuit"]//li[normalize-space(description)="launch anti-tank guide missile"]/description</xpath>
+    <value><description>Lancer un missile antichar guidé</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="RTMI_MobileSuit"]//li[normalize-space(visualLabel)="launch smoke grenade"]/visualLabel</xpath>
+    <value><visualLabel>lancer une grenade fumigène</visualLabel></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="RTMI_MobileSuit"]//li[normalize-space(description)="launch smoke screen grenade"]/description</xpath>
+    <value><description>Lancer une grenade fumigène</description></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[defName="RTMI_MobileSuit"]//li[normalize-space(label)="smoke launcher"]/label</xpath>
+    <value><label>lanceur de fumigène</label></value>
+  </Operation>
+</Patch>

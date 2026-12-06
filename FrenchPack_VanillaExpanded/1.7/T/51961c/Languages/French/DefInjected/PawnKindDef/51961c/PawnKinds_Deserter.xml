@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.rebalances.strongerenemies) : à relire -->
+  <VFEE_Deserter.label>déserteur</VFEE_Deserter.label>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.rebalances.strongerenemies) : à relire -->
+  <VFEE_Deserter.labelPlural>déserteurs</VFEE_Deserter.labelPlural>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.rebalances.strongerenemies) : à relire -->
+  <VFEE_Deserter.labelMale>déserteur</VFEE_Deserter.labelMale>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.rebalances.strongerenemies) : à relire -->
+  <VFEE_Deserter.labelMalePlural>déserteurs</VFEE_Deserter.labelMalePlural>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.rebalances.strongerenemies) : à relire -->
+  <VFEE_Deserter.labelFemale>déserteuse</VFEE_Deserter.labelFemale>
+
+  <!-- EN: deserter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.rebalances.strongerenemies) : à relire -->
+  <VFEE_Deserter.labelFemalePlural>déserteuses</VFEE_Deserter.labelFemalePlural>
+
+</LanguageData>

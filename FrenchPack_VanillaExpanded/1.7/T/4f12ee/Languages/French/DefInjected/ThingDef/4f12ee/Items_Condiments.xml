@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A thin and semi-sweet nectar, known for its healing and anti-inflammatory properties. Although healthier than sugar, its high fructose content may be harmful if taken constantly. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_AgaveNectar.description>Un nectar fluide et légèrement sucré, connu pour ses vertus curatives et anti-inflammatoires. Plus sain que le sucre, il peut toutefois nuire à la santé en consommation régulière, à cause de sa forte teneur en fructose.</VCE_AgaveNectar.description>
+  <!-- EN: A thick emulsion of egg, oil, and other herbs. Mayonnaise, while terrible for you, adds a pleasing tang and is very calorically dense. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_Mayo.description>Une émulsion épaisse d'œuf, d'huile et d'herbes. Bien que très mauvaise pour la santé, la mayonnaise apporte une saveur agréable et elle est très calorique.</VCE_Mayo.description>
+  <!-- EN: insect jelly preserves -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VCE_InsectJellyPreserves.label>confiture de gelée d'insecte</VCE_InsectJellyPreserves.label>
+  <!-- EN: Insect jelly cut with sweetener then sealed as a preserve. Very rich and sweet, while being surprisingly healthy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_InsectJellyPreserves.description>De la gelée d'insecte coupée d'édulcorant puis mise en conserve. Très riche et sucrée, et pourtant étonnamment saine.</VCE_InsectJellyPreserves.description>
+  <!-- EN: A mixture of cocoa, water and sugar, forming a bitter-sweet pourable syrup, perfect for coating desserts. While still not good for you, chocolate syrup is not quite as bad as straight sugar. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VCE_ChocolateSyrup.description>Un mélange de cacao, d'eau et de sucre qui forme un sirop fluide et doux-amer, parfait pour napper les desserts. S'il n'est toujours pas bon pour la santé, le sirop de chocolat l'est un peu moins que le sucre pur.</VCE_ChocolateSyrup.description></LanguageData>

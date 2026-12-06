@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ketchup -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <VCE_Ketchup.label>ketchup</VCE_Ketchup.label>
+
+  <!-- EN: hot sauce -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionkitchen) : à relire -->
+  <VCE_HotSauce.label>sauce piquante</VCE_HotSauce.label>
+
+</LanguageData>

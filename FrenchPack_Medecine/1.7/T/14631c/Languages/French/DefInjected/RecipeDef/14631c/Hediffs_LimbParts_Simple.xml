@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install prosthetic hand -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <InstallSimpleProstheticHand.label>installer une prothèse de main</InstallSimpleProstheticHand.label>
+  <!-- EN: Installing prosthetic hand. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticHand.jobString>Installe la prothèse de main.</InstallSimpleProstheticHand.jobString>
+  <!-- EN: install prosthetic finger -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallSimpleProstheticFinger.label>installer une prothèse de doigt</InstallSimpleProstheticFinger.label>
+  <!-- EN: Installing prosthetic finger. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticFinger.jobString>Installe la prothèse de doigt.</InstallSimpleProstheticFinger.jobString>
+  <!-- EN: install prosthetic foot -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <InstallSimpleProstheticFoot.label>installer une prothèse de pied</InstallSimpleProstheticFoot.label>
+  <!-- EN: Installing prosthetic foot. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticFoot.jobString>Installe la prothèse de pied.</InstallSimpleProstheticFoot.jobString>
+  <!-- EN: install prosthetic toe -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <InstallSimpleProstheticToe.label>installer une prothèse d'orteil</InstallSimpleProstheticToe.label>
+  <!-- EN: Installing prosthetic toe. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticToe.jobString>Installe la prothèse d'orteil.</InstallSimpleProstheticToe.jobString></LanguageData>

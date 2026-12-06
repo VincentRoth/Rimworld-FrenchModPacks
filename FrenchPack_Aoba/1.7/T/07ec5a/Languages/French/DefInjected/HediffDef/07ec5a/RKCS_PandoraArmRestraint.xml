@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: stowable restraint arm -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <RKCS_RestraintArmProsthetic.label>bras de contention escamotable</RKCS_RestraintArmProsthetic.label>
+
+  <!-- EN: restraint arm -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <RKCS_RestraintArmProsthetic.labelNoun>bras de contention</RKCS_RestraintArmProsthetic.labelNoun>
+
+  <!-- EN: A stowable restraint prosthetic deployed by the Pandora pack. It takes over one arm, with the natural limb stowed inside the pack. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
+  <RKCS_RestraintArmProsthetic.description>Une prothèse de contention escamotable déployée par le pack Pandora. Elle remplace un bras, le membre naturel étant rangé dans le pack.</RKCS_RestraintArmProsthetic.description>
+
+</LanguageData>

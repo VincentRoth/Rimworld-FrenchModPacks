@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>BanglaNameMale->Names/Bangla/First_Male</li>
+    <li>BanglaNameMMale->Names/Bangla/First_MaleM</li>
+    <li>BanglaNameHMale->Names/Bangla/First_MaleH</li>
+    <li>BanglaNameLastM->Names/Bangla/LastM</li>
+    <li>BanglaNameLastH->Names/Bangla/LastH</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistBanglaMale.rulePack.rulesFiles>
+    <li>BanglaNameMale-&gt;Names/Bangla/First_Male</li>
+    <li>BanglaNameMMale-&gt;Names/Bangla/First_MaleM</li>
+    <li>BanglaNameHMale-&gt;Names/Bangla/First_MaleH</li>
+    <li>BanglaNameLastM-&gt;Names/Bangla/LastM</li>
+    <li>BanglaNameLastH-&gt;Names/Bangla/LastH</li>
+  </NamerColonistBanglaMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>BanglaNameFemaleM->Names/Bangla/First_FemaleM</li>
+    <li>BanglaNameFemaleH->Names/Bangla/First_FemaleH</li>
+    <li>BanglaNameLastM->Names/Bangla/LastM</li>
+    <li>BanglaNameLastH->Names/Bangla/LastH</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistBanglaFemale.rulePack.rulesFiles>
+    <li>BanglaNameFemaleM-&gt;Names/Bangla/First_FemaleM</li>
+    <li>BanglaNameFemaleH-&gt;Names/Bangla/First_FemaleH</li>
+    <li>BanglaNameLastM-&gt;Names/Bangla/LastM</li>
+    <li>BanglaNameLastH-&gt;Names/Bangla/LastH</li>
+  </NamerColonistBanglaFemale.rulePack.rulesFiles>
+
+</LanguageData>

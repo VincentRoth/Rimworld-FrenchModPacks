@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Grand ball delayed reward</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFEE_DelayedGrandBallOutcome.questNameRules.rulesStrings>
+    <li>questName-&gt;Récompense différée du grand bal</li>
+  </VFEE_DelayedGrandBallOutcome.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A delayed reward for hosting the grand ball.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFEE_DelayedGrandBallOutcome.questDescriptionAndNameRules.rulesStrings>
+    <li>questDescription-&gt;Une récompense différée pour avoir organisé le grand bal.</li>
+  </VFEE_DelayedGrandBallOutcome.questDescriptionAndNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>rewardLetterLabel->Noble's gift</li>
+    <li>rewardLetterText->[rewardGiver_nameDef] has contacted you. [rewardDelayTicks_duration] ago, you hosted a [outcome] grand ball for [rewardGiver_objective].\n\nSince then, [rewardGiver_pronoun] has gotten back home safe, and is so appreciative that [rewardGiver_pronoun] wants to give you a personal gift. [rewardGiver_pronoun] is sending you the following via drop pod:\n\n[listOfRewards]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [rewardGiver_nameDef] [rewardDelayTicks_duration] [outcome] [rewardGiver_objective] [rewardGiver_pronoun] [listOfRewards] -->
+  <VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings>
+    <li>rewardLetterLabel-&gt;Cadeau d'un noble</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous avez organisé pour [rewardGiver_objective] un grand bal [outcome].\n\nDepuis, [rewardGiver_pronoun] est bien rentré chez [rewardGiver_objective] et vous en est si reconnaissant qu'[rewardGiver_pronoun] souhaite vous faire un cadeau personnel. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
+  </VFEE_DelayedGrandBallOutcome.questContentRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questName->Art Exhibit delayed reward</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFEE_DelayedArtExhibitOutcome.questNameRules.rulesStrings>
+    <li>questName-&gt;Récompense différée de l'exposition d'art</li>
+  </VFEE_DelayedArtExhibitOutcome.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->A delayed reward for hosting the art exhibit.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFEE_DelayedArtExhibitOutcome.questDescriptionAndNameRules.rulesStrings>
+    <li>questDescription-&gt;Une récompense différée pour avoir organisé l'exposition d'art.</li>
+  </VFEE_DelayedArtExhibitOutcome.questDescriptionAndNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>rewardLetterLabel->Noble's gift</li>
+    <li>rewardLetterText->[rewardGiver_nameDef] has contacted you. [rewardDelayTicks_duration] ago, you hosted a [outcome] art exhibit for [rewardGiver_objective].\n\nSince then, [rewardGiver_pronoun] has gotten back home safe, and is so appreciative that [rewardGiver_pronoun] wants to give you a personal gift. [rewardGiver_pronoun] is sending you the following via drop pod:\n\n[listOfRewards]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [rewardGiver_nameDef] [rewardDelayTicks_duration] [outcome] [rewardGiver_objective] [rewardGiver_pronoun] [listOfRewards] -->
+  <VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings>
+    <li>rewardLetterLabel-&gt;Cadeau d'un noble</li>
+    <li>rewardLetterText-&gt;[rewardGiver_nameDef] vous a contacté. Il y a [rewardDelayTicks_duration], vous avez organisé pour [rewardGiver_objective] une exposition d'art [outcome].\n\nDepuis, [rewardGiver_pronoun] est bien rentré chez [rewardGiver_objective] et vous en est si reconnaissant qu'[rewardGiver_pronoun] souhaite vous faire un cadeau personnel. [rewardGiver_pronoun] vous envoie ceci par capsule de largage :\n\n[listOfRewards]</li>
+  </VFEE_DelayedArtExhibitOutcome.questContentRules.rulesStrings>
+
+</LanguageData>

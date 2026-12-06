@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: warcaskets -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <VFEP_Warcaskets.label>sarcophages de guerre</VFEP_Warcaskets.label>
+
+  <!-- EN: Build warcasket foundries to manufacture basic warcasket parts and outfit pawns to utilise said warcaskets. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFEP_Warcaskets.description>Vous permet de construire des fonderies de sarcophages de guerre pour fabriquer les pièces de base des sarcophages de guerre et en équiper des personnages.</VFEP_Warcaskets.description>
+
+  <!-- EN: 
+    <li>subject->mechanized infantry development</li>
+    <li>subject_story->initiated the age of warcaskets, transforming foot soldiers into titans on the battlefield</li>
+    <li>subject_story->mastered the art of warcasket manufacturing, melding metal and might into a singular force</li>
+    <li>subject_story->ushered in a new era of warfare, where the line between man and machine blurred</li>
+    <li>subject_gerund->pioneering the future of combat</li>
+   -->
+  <VFEP_Warcaskets.generalRules.rulesStrings>
+    <li>subject-&gt;développement de l'infanterie mécanisée</li>
+    <li>subject_story-&gt;a ouvert l'ère des sarcophages de guerre, transformant les fantassins en titans du champ de bataille</li>
+    <li>subject_story-&gt;a maîtrisé l'art de la fabrication des sarcophages de guerre, fondant le métal et la force en une seule puissance</li>
+    <li>subject_story-&gt;a inauguré une nouvelle ère de la guerre, où la frontière entre l'homme et la machine s'estompait</li>
+    <li>subject_gerund-&gt;la création du combat de demain</li>
+  </VFEP_Warcaskets.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->warcasket evolution</li>
+    <li>subject_story->refined warcasket designs for speed, durability, and versatility, setting new standards in mechanized warfare</li>
+    <li>subject_story->crafted war machines that danced in battlefields with lethal grace</li>
+    <li>subject_story->balanced the trinity of speed, protection, and firepower in a symphony of destruction</li>
+    <li>subject_gerund->enhancing the anatomy of war</li>
+   -->
+  <VFEP_AdvancedWarcaskets.generalRules.rulesStrings>
+    <li>subject-&gt;évolution des sarcophages de guerre</li>
+    <li>subject_story-&gt;a affiné la conception des sarcophages de guerre pour la vitesse, la résistance et la polyvalence, établissant de nouvelles normes de la guerre mécanisée</li>
+    <li>subject_story-&gt;a créé des machines de guerre qui dansaient sur les champs de bataille avec une grâce mortelle</li>
+    <li>subject_story-&gt;a équilibré la trinité de la vitesse, de la protection et de la puissance de feu dans une symphonie de destruction</li>
+    <li>subject_gerund-&gt;le perfectionnement de l'anatomie de la guerre</li>
+  </VFEP_AdvancedWarcaskets.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->custom combat solutions</li>
+    <li>subject_story->designed warcaskets with specialized roles, from silent assassins to unstoppable juggernauts</li>
+    <li>subject_story->broke the mold of traditional warfare, introducing units tailored for specific tactical needs</li>
+    <li>subject_story->elevated the warcasket program to new heights with bespoke war machines</li>
+    <li>subject_gerund->specializing the gears of war</li>
+   -->
+  <VFEP_SpecialisedWarcaskets.generalRules.rulesStrings>
+    <li>subject-&gt;solutions de combat sur mesure</li>
+    <li>subject_story-&gt;a conçu des sarcophages de guerre aux rôles spécialisés, de l'assassin silencieux au mastodonte inarrêtable</li>
+    <li>subject_story-&gt;a brisé le moule de la guerre traditionnelle en créant des unités adaptées à des besoins tactiques précis</li>
+    <li>subject_story-&gt;a porté le programme des sarcophages de guerre vers de nouveaux sommets avec des machines de guerre sur mesure</li>
+    <li>subject_gerund-&gt;la spécialisation des rouages de la guerre</li>
+  </VFEP_SpecialisedWarcaskets.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->pinnacle of mechanized warfare</li>
+    <li>subject_story->crafted warcaskets that harnessed spacer-era technology, embodying the zenith of military engineering</li>
+    <li>subject_story->merged the cutting edge of space-age tech with the ancient art of war, creating unparalleled battle machines</li>
+    <li>subject_story->redefined the battlefield with warcaskets that were legends incarnate</li>
+    <li>subject_gerund->achieving the apex of combat evolution</li>
+   -->
+  <VFEP_SpacerWarcaskets.generalRules.rulesStrings>
+    <li>subject-&gt;summum de la guerre mécanisée</li>
+    <li>subject_story-&gt;a créé des sarcophages de guerre exploitant la technologie de l'ère spatiale, sommet de l'ingénierie militaire</li>
+    <li>subject_story-&gt;a uni la pointe de la technologie spatiale à l'art ancestral de la guerre, créant des machines de combat sans égales</li>
+    <li>subject_story-&gt;a redéfini le champ de bataille avec des sarcophages de guerre devenus des légendes vivantes</li>
+    <li>subject_gerund-&gt;l'aboutissement de l'évolution du combat</li>
+  </VFEP_SpacerWarcaskets.generalRules.rulesStrings>
+
+  <!-- EN: warcasket removal -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <VFEP_WarcasketRemoval.label>retrait de sarcophage de guerre</VFEP_WarcasketRemoval.label>
+
+  <!-- EN: Unlocks the operation “remove warcasket” to remove a pawn from a warcasket, losing both their arms and legs, and reducing the warcasket to slag. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFEP_WarcasketRemoval.description>Débloque l'opération « retirer le sarcophage de guerre », qui libère un personnage de son sarcophage de guerre. Il perd ses bras et ses jambes, et le sarcophage de guerre est réduit en scories.</VFEP_WarcasketRemoval.description>
+
+  <!-- EN: 
+    <li>subject->the cost of war</li>
+    <li>subject_story->developed techniques to reclaim warriors from their metal confines, a bittersweet victory over the machine</li>
+    <li>subject_story->faced the grim reality of extracting the human core from the war machine, sacrificing limb for life</li>
+    <li>subject_story->turned the promise of mechanized might into the pain of loss, with every warcasket removal a reminder of war's toll</li>
+    <li>subject_gerund->unraveling the bond between flesh and steel</li>
+   -->
+  <VFEP_WarcasketRemoval.generalRules.rulesStrings>
+    <li>subject-&gt;le prix de la guerre</li>
+    <li>subject_story-&gt;a mis au point des techniques pour libérer les guerriers de leur prison de métal, une victoire douce-amère sur la machine</li>
+    <li>subject_story-&gt;a affronté la sombre réalité de l'extraction de l'être humain de la machine de guerre, sacrifiant des membres pour sauver une vie</li>
+    <li>subject_story-&gt;a transformé la promesse de la puissance mécanisée en douleur de la perte, chaque retrait de sarcophage de guerre rappelant le tribut de la guerre</li>
+    <li>subject_gerund-&gt;la séparation de la chair et de l'acier</li>
+  </VFEP_WarcasketRemoval.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->armament innovation</li>
+    <li>subject_story->engineered devastating weaponry for warcaskets, turning them into walking arsenals</li>
+    <li>subject_story->bridged the gap between artillery power and infantry flexibility</li>
+    <li>subject_story->granted warcaskets the firepower to decimate, defend, and dominate</li>
+    <li>subject_gerund->arming the giants of war</li>
+   -->
+  <VFEP_WarcasketWeaponry.generalRules.rulesStrings>
+    <li>subject-&gt;innovation en armement</li>
+    <li>subject_story-&gt;a conçu un armement dévastateur pour les sarcophages de guerre, les transformant en arsenaux ambulants</li>
+    <li>subject_story-&gt;a comblé l'écart entre la puissance de l'artillerie et la souplesse de l'infanterie</li>
+    <li>subject_story-&gt;a donné aux sarcophages de guerre la puissance de feu pour décimer, défendre et dominer</li>
+    <li>subject_gerund-&gt;l'armement des géants de la guerre</li>
+  </VFEP_WarcasketWeaponry.generalRules.rulesStrings>
+
+  <!-- EN: spacer warcasket weaponry -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 25) max=26 -->
+  <VFEP_SpacerWarcasketWeaponry.label>armement de sarcophage spatial</VFEP_SpacerWarcasketWeaponry.label>
+
+  <!-- EN: Utilise new spacer technologies to create upscaled weapons designed to be mounted on warcaskets. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFEP_SpacerWarcasketWeaponry.description>Vous permet d'utiliser les nouvelles technologies spatiales pour créer des armes agrandies, conçues pour être montées sur des sarcophages de guerre.</VFEP_SpacerWarcasketWeaponry.description>
+
+  <!-- EN: 
+    <li>subject->spacer-grade armaments</li>
+    <li>subject_story->harnessed the mysteries of spacer tech to craft weapons of unrivaled potency for warcaskets</li>
+    <li>subject_story->ushered in an era where warcaskets wielded the power to alter the course of wars with a single shot</li>
+    <li>subject_story->married the art of war to the science of the stars, creating armaments born of the cosmos</li>
+    <li>subject_gerund->wielding the stars' wrath</li>
+   -->
+  <VFEP_SpacerWarcasketWeaponry.generalRules.rulesStrings>
+    <li>subject-&gt;armement de qualité spatiale</li>
+    <li>subject_story-&gt;a exploité les mystères de la technologie spatiale pour forger des armes d'une puissance inégalée pour les sarcophages de guerre</li>
+    <li>subject_story-&gt;a ouvert une ère où les sarcophages de guerre pouvaient changer le cours d'une guerre d'un seul tir</li>
+    <li>subject_story-&gt;a marié l'art de la guerre à la science des étoiles, créant des armes nées du cosmos</li>
+    <li>subject_gerund-&gt;le maniement de la colère des étoiles</li>
+  </VFEP_SpacerWarcasketWeaponry.generalRules.rulesStrings>
+
+  <!-- EN: sweat fermentation -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <VFEP_SweatFermentation.label>fermentation de la sueur</VFEP_SweatFermentation.label>
+
+  <!-- EN: Craft suits which combine alcohol distillation and nutrient paste synthesis to produce rum from recycled human waste. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFEP_SweatFermentation.description>Vous permet de fabriquer des combinaisons qui associent la distillation d'alcool et la synthèse de pâte nutritive pour produire du rhum à partir des déchets humains recyclés.</VFEP_SweatFermentation.description>
+
+  <!-- EN: 
+    <li>subject->biochemical ingenuity</li>
+    <li>subject_story->turned the cycle of waste into a source of sustenance and spirit, crafting rum from the sweat of toil</li>
+    <li>subject_story->blurred the lines between distillation and desperation, finding innovation in the unconventional</li>
+    <li>subject_story->created a self-sustaining cycle of work, waste, and whiskey, fueling both body and morale</li>
+    <li>subject_gerund->brewing resilience from refuse</li>
+   -->
+  <VFEP_SweatFermentation.generalRules.rulesStrings>
+    <li>subject-&gt;ingéniosité biochimique</li>
+    <li>subject_story-&gt;a fait du cycle des déchets une source de subsistance et d'ardeur, en tirant du rhum de la sueur du labeur</li>
+    <li>subject_story-&gt;a brouillé la frontière entre distillation et désespoir, trouvant l'innovation dans l'insolite</li>
+    <li>subject_story-&gt;a créé un cycle autonome de travail, de déchets et d'alcool, qui nourrit à la fois le corps et le moral</li>
+    <li>subject_gerund-&gt;la distillation de la résilience à partir des rebuts</li>
+  </VFEP_SweatFermentation.generalRules.rulesStrings>
+
+</LanguageData>

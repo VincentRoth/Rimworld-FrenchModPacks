@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>LithuanianNameMale->Names/Lithuanian/First_Male</li>
+    <li>LithuanianNameLastMale->Names/Lithuanian/Last_Male</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistLithuanianMale.rulePack.rulesFiles>
+    <li>LithuanianNameMale-&gt;Names/Lithuanian/First_Male</li>
+    <li>LithuanianNameLastMale-&gt;Names/Lithuanian/Last_Male</li>
+  </NamerColonistLithuanianMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>LithuanianNameFemale->Names/Lithuanian/First_Female</li>
+    <li>LithuanianNameLastFemale->Names/Lithuanian/Last_Female</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistLithuanianFemale.rulePack.rulesFiles>
+    <li>LithuanianNameFemale-&gt;Names/Lithuanian/First_Female</li>
+    <li>LithuanianNameLastFemale-&gt;Names/Lithuanian/Last_Female</li>
+  </NamerColonistLithuanianFemale.rulePack.rulesFiles>
+
+</LanguageData>

@@ -1,0 +1,295 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->tar lakes</li>
+    <li>terrain_word->asphalt pits</li>
+    <li>terrain_word->bitumen pools</li>
+    <li>terrain_word->pitch ponds</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_TarLakes.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;lacs de goudron</li>
+    <li>terrain_word-&gt;fosses d'asphalte</li>
+    <li>terrain_word-&gt;mares de bitume</li>
+    <li>terrain_word-&gt;étangs de poix</li>
+  </AB_NamerLandmark_TarLakes.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->propane lakes</li>
+    <li>terrain_word->propane ponds</li>
+    <li>terrain_word->propane pools</li>
+    <li>terrain_word->propane basins</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_PropaneLakes.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;lacs de propane</li>
+    <li>terrain_word-&gt;étangs de propane</li>
+    <li>terrain_word-&gt;mares de propane</li>
+    <li>terrain_word-&gt;bassins de propane</li>
+  </AB_NamerLandmark_PropaneLakes.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->magmatic quagmire</li>
+    <li>terrain_word->magma sinks</li>
+    <li>terrain_word->pyromarsh</li>
+    <li>terrain_word->lavamire</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_MagmaticQuagmire.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;bourbier magmatique</li>
+    <li>terrain_word-&gt;gouffres de magma</li>
+    <li>terrain_word-&gt;pyromarais</li>
+    <li>terrain_word-&gt;fondrière de lave</li>
+  </AB_NamerLandmark_MagmaticQuagmire.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->quicksand pits</li>
+    <li>terrain_word->sinking sands</li>
+    <li>terrain_word->loose earth pockets</li>
+    <li>terrain_word->unstable ground</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vexploratione) : à relire -->
+  <AB_NamerLandmark_QuicksandPits.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;fosses de sables mouvants</li>
+    <li>terrain_word-&gt;sables engloutissants</li>
+    <li>terrain_word-&gt;poches de terre meuble</li>
+    <li>terrain_word-&gt;sol instable</li>
+  </AB_NamerLandmark_QuicksandPits.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=0.2)->[NamePerson]'s noxious springs</li>
+    <li>terrain_word(p=2)->mutagenic spring</li>
+    <li>terrain_word(p=2)->ocular springs</li>
+    <li>terrain_word->ocular spring</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NamePerson] -->
+  <AB_NamerLandmark_MutagenicSprings.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;sources nocives de [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;source mutagène</li>
+    <li>terrain_word(p=2)-&gt;sources oculaires</li>
+    <li>terrain_word-&gt;source oculaire</li>
+  </AB_NamerLandmark_MutagenicSprings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=0.2)->[NamePerson]'s healing fonts</li>
+    <li>terrain_word(p=2)->healing spring</li>
+    <li>terrain_word(p=2)->healing springs</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NamePerson] -->
+  <AB_NamerLandmark_HealingSprings.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;fontaines curatives de [NamePerson]</li>
+    <li>terrain_word(p=2)-&gt;source curative</li>
+    <li>terrain_word(p=2)-&gt;sources curatives</li>
+  </AB_NamerLandmark_HealingSprings.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=2)->sweet forest</li>
+    <li>terrain_word->cream meadows</li>
+    <li>terrain_word->strawberry plains</li>
+    <li>terrain_word->chocolate fields</li>
+    <li>terrain_word->candy orchards</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_SweetForest.rulePack.rulesStrings>
+    <li>terrain_word(p=2)-&gt;forêt sucrée</li>
+    <li>terrain_word-&gt;prairies de crème</li>
+    <li>terrain_word-&gt;plaines de fraises</li>
+    <li>terrain_word-&gt;champs de chocolat</li>
+    <li>terrain_word-&gt;vergers de bonbons</li>
+  </AB_NamerLandmark_SweetForest.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=0.2)->[NamePerson]'s [terrain_word]</li>
+    <li>terrain_word(p=3)->anima desert</li>
+    <li>terrain_word(p=2)->anima sands</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NamePerson] [terrain_word] -->
+  <AB_NamerLandmark_AnimaDesert.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;[terrain_word] de [NamePerson]</li>
+    <li>terrain_word(p=3)-&gt;désert d'anima</li>
+    <li>terrain_word(p=2)-&gt;sables d'anima</li>
+  </AB_NamerLandmark_AnimaDesert.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name(p=0.2)->[NamePerson]'s [terrain_word]</li>
+    <li>terrain_word(p=3)->ocular desert</li>
+    <li>terrain_word(p=2)->ocular sands</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NamePerson] [terrain_word] -->
+  <AB_NamerLandmark_OcularDesert.rulePack.rulesStrings>
+    <li>r_name(p=0.2)-&gt;[terrain_word] de [NamePerson]</li>
+    <li>terrain_word(p=3)-&gt;désert oculaire</li>
+    <li>terrain_word(p=2)-&gt;sables oculaires</li>
+  </AB_NamerLandmark_OcularDesert.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[NamePerson]'s dry meadows</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NamePerson] -->
+  <AB_NamerLandmark_DryMeadows.rulePack.rulesStrings>
+    <li>r_name-&gt;prairies sèches de [NamePerson]</li>
+  </AB_NamerLandmark_DryMeadows.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>r_name->[NamePerson]'s toxic meadows</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [NamePerson] -->
+  <AB_NamerLandmark_ToxicMeadows.rulePack.rulesStrings>
+    <li>r_name-&gt;prairies toxiques de [NamePerson]</li>
+  </AB_NamerLandmark_ToxicMeadows.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->willow forest</li>
+    <li>terrain_word->weeping woods</li>
+    <li>terrain_word->willow groves</li>
+    <li>terrain_word->catkin woods</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_WillowForest.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;forêt de saules</li>
+    <li>terrain_word-&gt;bois pleureurs</li>
+    <li>terrain_word-&gt;saulaies</li>
+    <li>terrain_word-&gt;bois de chatons</li>
+  </AB_NamerLandmark_WillowForest.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->clover forest</li>
+    <li>terrain_word->clover woods</li>
+    <li>terrain_word->shamrock grove</li>
+    <li>terrain_word->greenleaf thicket</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_CloverForest.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;forêt de trèfles</li>
+    <li>terrain_word-&gt;bois de trèfles</li>
+    <li>terrain_word-&gt;bosquet de trèfles</li>
+    <li>terrain_word-&gt;fourré de feuilles vertes</li>
+  </AB_NamerLandmark_CloverForest.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->ginkgo forest</li>
+    <li>terrain_word->ginkgo woods</li>
+    <li>terrain_word->maidenhair grove</li>
+    <li>terrain_word->golden ginkgoes</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_GinkgoForest.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;forêt de ginkgos</li>
+    <li>terrain_word-&gt;bois de ginkgos</li>
+    <li>terrain_word-&gt;bosquet d'arbres aux quarante écus</li>
+    <li>terrain_word-&gt;ginkgos dorés</li>
+  </AB_NamerLandmark_GinkgoForest.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word(p=4)->mauvebloom fields</li>
+    <li>terrain_word->purple meadows</li>
+    <li>terrain_word->mauve plains</li>
+    <li>terrain_word->violet bloomlands</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_MauvebloomFields.rulePack.rulesStrings>
+    <li>terrain_word(p=4)-&gt;champs de mauvebloom</li>
+    <li>terrain_word-&gt;prairies pourpres</li>
+    <li>terrain_word-&gt;plaines mauves</li>
+    <li>terrain_word-&gt;terres fleuries violettes</li>
+  </AB_NamerLandmark_MauvebloomFields.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->gauranlen grove</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_GauranlenGrove.rulePack.rulesStrings>
+    <li>terrain_word-&gt;bosquet Gauranlen</li>
+  </AB_NamerLandmark_GauranlenGrove.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->warped stone grove</li>
+    <li>terrain_word->warped pillar-strewn expanse</li>
+    <li>terrain_word->warped rocky field</li>
+    <li>terrain_word->warped shattered monoliths</li>
+    <li>terrain_word->warped stone thicket</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_WarpedStoneForest.rulePack.rulesStrings>
+    <li>terrain_word-&gt;bosquet de pierre déformée</li>
+    <li>terrain_word-&gt;étendue déformée parsemée de piliers</li>
+    <li>terrain_word-&gt;champ rocheux déformé</li>
+    <li>terrain_word-&gt;monolithes brisés déformés</li>
+    <li>terrain_word-&gt;fourré de pierre déformée</li>
+  </AB_NamerLandmark_WarpedStoneForest.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->obsidian expanse</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <VEE_NamerLandmark_ObsidianExpanse.rulePack.rulesStrings>
+    <li>terrain_word-&gt;étendue d'obsidienne</li>
+  </VEE_NamerLandmark_ObsidianExpanse.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->calcified remnants</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <VEE_NamerLandmark_CalcifiedRemnants.rulePack.rulesStrings>
+    <li>terrain_word-&gt;vestiges calcifiés</li>
+  </VEE_NamerLandmark_CalcifiedRemnants.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->living crystal garden</li>
+    <li>terrain_word->pulsing crystal field</li>
+    <li>terrain_word->alcyonite crystal bed</li>
+    <li>terrain_word->breathing crystal grove</li>
+    <li>terrain_word->living crystal expanse</li>
+    <li>terrain_word->crystalline growth</li>
+    <li>terrain_word->alcyonite garden</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_LivingCrystalBed.rulePack.rulesStrings>
+    <li>terrain_word-&gt;jardin de cristaux vivants</li>
+    <li>terrain_word-&gt;champ de cristaux palpitants</li>
+    <li>terrain_word-&gt;lit de cristaux d'alcyonite</li>
+    <li>terrain_word-&gt;bosquet de cristaux qui respirent</li>
+    <li>terrain_word-&gt;étendue de cristaux vivants</li>
+    <li>terrain_word-&gt;excroissance cristalline</li>
+    <li>terrain_word-&gt;jardin d'alcyonite</li>
+  </AB_NamerLandmark_LivingCrystalBed.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->flesh morass</li>
+    <li>terrain_word->fleshy bog</li>
+    <li>terrain_word->meat mire</li>
+    <li>terrain_word->flesh mire</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_FleshMorass.rulePack.rulesStrings>
+    <li>terrain_word-&gt;marais de chair</li>
+    <li>terrain_word-&gt;tourbière charnue</li>
+    <li>terrain_word-&gt;bourbier de viande</li>
+    <li>terrain_word-&gt;fondrière de chair</li>
+  </AB_NamerLandmark_FleshMorass.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->corrupted intrusion</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_CorruptedIntrusion.rulePack.rulesStrings>
+    <li>terrain_word-&gt;intrusion corrompue</li>
+  </AB_NamerLandmark_CorruptedIntrusion.rulePack.rulesStrings>
+
+  <!-- EN: 
+    <li>terrain_word->gnawing sands</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AB_NamerLandmark_GnawingSands.rulePack.rulesStrings>
+    <li>terrain_word-&gt;sables rongeurs</li>
+  </AB_NamerLandmark_GnawingSands.rulePack.rulesStrings>
+
+</LanguageData>

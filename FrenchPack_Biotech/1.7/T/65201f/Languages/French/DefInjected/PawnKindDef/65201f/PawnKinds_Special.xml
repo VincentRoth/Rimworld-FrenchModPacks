@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SEX_Mechanitor.label>méchanitor</SEX_Mechanitor.label>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SEX_Mechanitor.labelPlural>méchanitors</SEX_Mechanitor.labelPlural>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SEX_Mechanitor.labelMale>méchanitor</SEX_Mechanitor.labelMale>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SEX_Mechanitor.labelMalePlural>méchanitors</SEX_Mechanitor.labelMalePlural>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SEX_Mechanitor.labelFemale>méchanitor</SEX_Mechanitor.labelFemale>
+
+  <!-- EN: mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SEX_Mechanitor.labelFemalePlural>méchanitors</SEX_Mechanitor.labelFemalePlural>
+
+  <!-- EN: insane mechanitor -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SEX_MechanitorEgoProjector.label>méchanitor fou</SEX_MechanitorEgoProjector.label>
+
+  <!-- EN: insane mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SEX_MechanitorEgoProjector.labelPlural>méchanitors fous</SEX_MechanitorEgoProjector.labelPlural>
+
+  <!-- EN: insane mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SEX_MechanitorEgoProjector.labelMale>méchanitor fou</SEX_MechanitorEgoProjector.labelMale>
+
+  <!-- EN: insane mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SEX_MechanitorEgoProjector.labelMalePlural>méchanitors fous</SEX_MechanitorEgoProjector.labelMalePlural>
+
+  <!-- EN: insane mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SEX_MechanitorEgoProjector.labelFemale>méchanitor folle</SEX_MechanitorEgoProjector.labelFemale>
+
+  <!-- EN: insane mechanitor -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <SEX_MechanitorEgoProjector.labelFemalePlural>méchanitors folles</SEX_MechanitorEgoProjector.labelFemalePlural>
+
+</LanguageData>

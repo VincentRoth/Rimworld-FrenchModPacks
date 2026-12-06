@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.label>broyeur</BfG_Mech_Shredder.label>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.labelPlural>broyeurs</BfG_Mech_Shredder.labelPlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.labelMale>broyeur</BfG_Mech_Shredder.labelMale>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.labelMalePlural>broyeurs</BfG_Mech_Shredder.labelMalePlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.labelFemale>broyeuse</BfG_Mech_Shredder.labelFemale>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.labelFemalePlural>broyeuses</BfG_Mech_Shredder.labelFemalePlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.0.label>broyeur</BfG_Mech_Shredder.lifeStages.0.label>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.1.label>broyeur</BfG_Mech_Shredder.lifeStages.1.label>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.0.labelPlural>broyeurs</BfG_Mech_Shredder.lifeStages.0.labelPlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.1.labelPlural>broyeurs</BfG_Mech_Shredder.lifeStages.1.labelPlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.0.labelMale>broyeur</BfG_Mech_Shredder.lifeStages.0.labelMale>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.1.labelMale>broyeur</BfG_Mech_Shredder.lifeStages.1.labelMale>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.0.labelMalePlural>broyeurs</BfG_Mech_Shredder.lifeStages.0.labelMalePlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.1.labelMalePlural>broyeurs</BfG_Mech_Shredder.lifeStages.1.labelMalePlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.0.labelFemale>broyeuse</BfG_Mech_Shredder.lifeStages.0.labelFemale>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.1.labelFemale>broyeuse</BfG_Mech_Shredder.lifeStages.1.labelFemale>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.0.labelFemalePlural>broyeuses</BfG_Mech_Shredder.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: shredder -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <BfG_Mech_Shredder.lifeStages.1.labelFemalePlural>broyeuses</BfG_Mech_Shredder.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Completed on:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <VAspirE.CompletedOn>Accomplie le : </VAspirE.CompletedOn>
+
+  <!-- EN: {0} has achieved their {1} aspiration. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VAspirE.AspirationComplete>{0} a accompli son aspiration « {1} ».</VAspirE.AspirationComplete>
+
+  <!-- EN: {0} aspirations complete: {1} -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <VAspirE.AspirationStat>Aspirations accomplies par {0} : {1}</VAspirE.AspirationStat>
+
+  <!-- EN: {0} gains {1}: {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <VAspirE.Gains>{0} obtient {1} : {2}</VAspirE.Gains>
+
+  <!-- EN: implant -->
+  <VAspirE.Implant>implant</VAspirE.Implant>
+
+  <!-- EN: thought -->
+  <VAspirE.Thought>humeur</VAspirE.Thought>
+
+  <!-- EN: xenotype -->
+  <VAspirE.Xenotype>xénotype</VAspirE.Xenotype>
+
+  <!-- EN: psycast level -->
+  <VAspirE.AbilityLevel>niveau de pouvoir psychique</VAspirE.AbilityLevel>
+
+  <!-- EN: abilities -->
+  <VAspirE.Abilities>pouvoirs</VAspirE.Abilities>
+
+  <!-- EN: trait -->
+  <!-- Auto (mémoire de traduction, autre mod : saltgin.growthmomentreroll) : à relire -->
+  <VAspirE.Trait>traits</VAspirE.Trait>
+
+  <!-- EN: gene -->
+  <!-- Auto (mémoire de traduction, autre mod : saltgin.growthmomentreroll) : à relire -->
+  <VAspirE.Gene>gènes</VAspirE.Gene>
+
+  <!-- EN: {0} completes the recipe {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VAspirE.Recipe>{0} réalise la recette « {1} »</VAspirE.Recipe>
+
+  <!-- EN: {0} gets rid of the health condition {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VAspirE.HediffRemoval>{0} guérit de « {1} »</VAspirE.HediffRemoval>
+
+  <!-- EN: {0} completes the recipe {1}, using at least 1 {2} -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <VAspirE.RecipeProduct>{0} réalise la recette « {1} » avec au moins 1 {2}</VAspirE.RecipeProduct>
+
+  <!-- EN: {0} nuzzled by: {1} -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VAspirE.NuzzledBy>{0} câliné par : {1}</VAspirE.NuzzledBy>
+
+  <!-- EN: {0} is in a colony with greater than {1} wealth -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VAspirE.Wealth>{0} vit dans une colonie dont la richesse dépasse {1}</VAspirE.Wealth>
+
+  <!-- EN: royal title -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VAspirE.Title>titre royal</VAspirE.Title>
+
+  <!-- EN: {0} becomes {1} to another. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VAspirE.Becomes>{0} devient {1} d'une autre personne.</VAspirE.Becomes>
+
+  <!-- EN: {0} becomes {1} to one of these: {2}. -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <VAspirE.BecomesList>{0} devient {1} de l'une de ces personnes : {2}.</VAspirE.BecomesList>
+
+  <!-- EN: condition -->
+  <VAspirE.Condition>affection</VAspirE.Condition>
+
+  <!-- EN: prosthetic -->
+  <VAspirE.Prosthetic>prothèse</VAspirE.Prosthetic>
+
+  <!-- EN: Satisfied when:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <VAspirE.SatisfiedWhen>Accomplie quand : </VAspirE.SatisfiedWhen>
+
+  <!-- EN: {0} has achieved their {1} aspiration. -->
+  <!-- Conserver tels quels : {0} {1} -->
+  <VAspireE.AspirationComplete>{0} a accompli son aspiration « {1} ».</VAspireE.AspirationComplete>
+
+  <!-- EN: Select an aspiration. -->
+  <VAspirE.SelectAspirationSingular>Choisissez une aspiration.</VAspirE.SelectAspirationSingular>
+
+  <!-- EN: Select {0} aspirations. -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.SelectAspirationsPlural>Choisissez {0} aspirations.</VAspirE.SelectAspirationsPlural>
+
+  <!-- EN: Choose an aspiration for {0} to gain: -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.BirthdaySelectAspirationSingular>Choisissez une aspiration à donner à {0} :</VAspirE.BirthdaySelectAspirationSingular>
+
+  <!-- EN: Choose aspirations for {0} to gain: -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.BirthdaySelectAspirationsPlural>Choisissez des aspirations à donner à {0} :</VAspirE.BirthdaySelectAspirationsPlural>
+
+  <!-- EN: Aspirations are goals that {0} will want to achieve in their life. Achieving them will increase their mental break threshold, and if all aspirations are fulfilled, {0} will undergo another growth moment. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.AspirationDesc>Les aspirations sont les objectifs que {0} voudra atteindre dans sa vie. Les accomplir élève son seuil de crise mentale, et si toutes sont accomplies, {0} connaîtra un nouveau moment de croissance.</VAspirE.AspirationDesc>
+
+  <!-- EN: Aspiration {0} was gained. -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.AspirationSelectionArchiveSingular>Aspiration obtenue : {0}.</VAspirE.AspirationSelectionArchiveSingular>
+
+  <!-- EN: Aspirations were gained: {0}. -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.AspirationSelectionArchivePlural>Aspirations obtenues : {0}.</VAspirE.AspirationSelectionArchivePlural>
+
+  <!-- EN: {0} has achieved fulfillment from their aspirations and has experienced a growth moment. -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.FullfilledGrowthMoment>{0} s'épanouit grâce à ses aspirations et a connu un moment de croissance.</VAspirE.FullfilledGrowthMoment>
+
+  <!-- EN: {0_nameDef} has demonstrated excellent determination in meeting their lifelong goals and is incredibly content with what they have achieved in their life. {0_nameDef} hopes that they have made a difference in the world. -->
+  <!-- Contexte: Description / infobulle -->
+  <!-- Conserver tels quels : {0_nameDef} -->
+  <VAspirE.FullfilledGrowthMoment.Desc>{0_nameDef} a fait preuve d'une remarquable détermination pour atteindre les objectifs de sa vie, et est profondément satisfait{0_gender ? : e} de ce qu'{0_pronoun} a accompli. {0_nameDef} espère avoir changé quelque chose dans le monde.</VAspirE.FullfilledGrowthMoment.Desc>
+
+  <!-- EN:  scar (permanent) -->
+  <!-- Espaces à conserver : une espace au début (texte assemblé par le code) -->
+  <VAspirE.Scar> cicatrice (permanente)</VAspirE.Scar>
+
+  <!-- EN: Vanilla Aspirations Expanded -->
+  <VAspirE.ModName>Vanilla Aspirations Expanded</VAspirE.ModName>
+
+  <!-- EN: Search -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.traumaandintegrity) : à relire -->
+  <VAspirE.Search>Rechercher</VAspirE.Search>
+
+  <!-- EN: {0} enabled -->
+  <!-- Conserver tels quels : {0} -->
+  <VAspirE.Enabled>{0} activé</VAspirE.Enabled>
+
+</LanguageData>

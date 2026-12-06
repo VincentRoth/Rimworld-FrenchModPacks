@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install crafter appendage -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallCrafterAppendage.label>installer un appendice d'artisan</InstallCrafterAppendage.label>
+
+  <!-- EN: Install a crafter appendage. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallCrafterAppendage.description>Installer un appendice d'artisan.</InstallCrafterAppendage.description>
+
+  <!-- EN: Installing crafter appendage. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallCrafterAppendage.jobString>Installe un appendice d'artisan.</InstallCrafterAppendage.jobString>
+
+  <!-- EN: install drill appendage -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <InstallDrillAppendage.label>installer un appendice foreur</InstallDrillAppendage.label>
+
+  <!-- EN: Install a drill appendage. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallDrillAppendage.description>Installer un appendice foreur.</InstallDrillAppendage.description>
+
+  <!-- EN: Installing drill appendage. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallDrillAppendage.jobString>Installe un appendice foreur.</InstallDrillAppendage.jobString>
+
+  <!-- EN: install builder appendage -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <InstallBuilderAppendage.label>installer un appendice de bâtisseur</InstallBuilderAppendage.label>
+
+  <!-- EN: Install a builder appendage. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBuilderAppendage.description>Installer un appendice de bâtisseur.</InstallBuilderAppendage.description>
+
+  <!-- EN: Installing builder appendage. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBuilderAppendage.jobString>Installe un appendice de bâtisseur.</InstallBuilderAppendage.jobString>
+
+</LanguageData>

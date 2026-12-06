@@ -7,8 +7,10 @@
     For every mod listed in Families.json, reads
         <OutRoot>\<packageId>\Languages\French
     and writes the translated entries to
-        <family folder>\T\<code>\Languages\French\DefInjected\<Type>\<code>\<file>
-        <family folder>\T\<code>\Languages\French\Keyed\<code>\<file>
+        <family folder>\<GameVersion>\T\<code>\Languages\French\DefInjected\<Type>\<code>\<file>
+        <family folder>\<GameVersion>\T\<code>\Languages\French\Keyed\<code>\<file>
+    (below, "T\" means "<GameVersion>\T\"). The LoadFolders.xml blocks of the other game versions (1.6, frozen in
+    <family folder>\1.6\T) are kept verbatim; About.xml declares every version found in LoadFolders.xml.
     where <code> = 6 hex chars of SHA1(packageId) (or of the condition label for the folders below).
     Short names keep installed paths under 255 characters (Windows limit without long paths; a Workshop
     install already uses ~80); a file name is shortened if still needed. LoadFolders.xml has a comment
@@ -125,6 +127,13 @@ param(
 )
 
 $ErrorActionPreference = 'Stop'
+# Game version written by this script. Translations are copied to <family>\<GameVersion>\T\<code> and listed in the
+# <v<GameVersion>> block of LoadFolders.xml. The blocks of the other versions (1.6: translation frozen on 06/12/2026 in
+# <family>\1.6\T, out\ commit be654c5e) are kept as they are, and every version found in LoadFolders.xml is declared
+# in About.xml: a 1.6 player loads exactly the 1.6 files, a 1.7 player the files of this sync.
+$GameVersion = '1.7'
+$TrRoot = "$GameVersion\T"      # under the family folder
+$TrUrl = "$GameVersion/T"       # same, as written in LoadFolders.xml
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 if (-not $OutRoot) { $OutRoot = Join-Path (Split-Path $root -Parent) 'TranslationExtractTool\out' }
 $families = Get-Content (Join-Path $root 'Families.json') -Raw -Encoding UTF8 | ConvertFrom-Json
@@ -198,7 +207,7 @@ function Get-UniqueRel([string]$rel, [string]$sub) {
     $p = [System.Collections.Generic.List[string]]($rel -split '\\')
     $at = if ($p[0] -eq 'DefInjected' -and $p.Count -ge 3) { 2 } else { 1 }
     $p.Insert($at, $sub)
-    $full = "T\$sub\Languages\French\" + ($p -join '\')
+    $full = "$TrRoot\$sub\Languages\French\" + ($p -join '\')
     if ($InstallPrefix + $full.Length -gt $MaxPath) {
         $name = [System.IO.Path]::GetFileNameWithoutExtension($p[$p.Count - 1])
         $keep = [Math]::Max(4, $name.Length - ($InstallPrefix + $full.Length - $MaxPath) - 7)
@@ -209,6 +218,17 @@ function Get-UniqueRel([string]$rel, [string]$sub) {
 
 # About.xml and Steam_Description.txt of a family (only Families.json, Descriptions.fr.json, WorkshopIds.json and the
 # third-party translations list are read: used by the full sync and by -AboutOnly)
+# blocks of LoadFolders.xml for the other game versions (frozen translations), kept verbatim: version -> raw text
+function Get-OtherVersionBlocks([string]$famDir) {
+    $res = [ordered]@{}
+    $lfFile = Join-Path $famDir 'LoadFolders.xml'
+    if (-not (Test-Path $lfFile)) { return $res }
+    $txt = [System.IO.File]::ReadAllText($lfFile)
+    foreach ($m in [regex]::Matches($txt, '(?s)[ \t]*<v(\d+\.\d+)>.*?</v\1>[ \t]*\r?\n?')) {
+        if ($m.Groups[1].Value -ne $GameVersion) { $res[$m.Groups[1].Value] = $m.Value.TrimEnd() }
+    }
+    return $res
+}
 function Write-FamilyMeta($fam, [string]$famDir) {
     # About.xml
     $names = ($fam.mods | ForEach-Object { '* ' + $_.name }) -join "`n"
@@ -240,7 +260,8 @@ function Write-FamilyMeta($fam, [string]$famDir) {
     [void]$ab.AppendLine('  <author>Dibolic</author>')
     [void]$ab.AppendLine("  <description>$(Esc $desc)</description>")
     [void]$ab.AppendLine('  <supportedVersions>')
-    [void]$ab.AppendLine('    <li>1.6</li>')
+    $versions = @(@((Get-OtherVersionBlocks $famDir).Keys) + $GameVersion | Sort-Object { [version]$_ } -Unique)
+    foreach ($v in $versions) { [void]$ab.AppendLine("    <li>$v</li>") }
     [void]$ab.AppendLine('  </supportedVersions>')
     [void]$ab.AppendLine('  <loadAfter>')
     foreach ($m in $fam.mods) { [void]$ab.AppendLine("    <li>$(Esc $m.packageId)</li>") }
@@ -267,8 +288,14 @@ if ($AboutOnly) {
         if (Test-Path $lfFile) {
             $lines = [System.Collections.Generic.List[string]]([System.IO.File]::ReadAllLines($lfFile))
             $removed = @()
-            for ($i = $lines.Count - 1; $i -ge 0; $i--) {
-                $m = [regex]::Match($lines[$i], '^\s*<li (.*)>T/([0-9a-f]+)</li>\s*$')
+            # only the block of this sync's version: the other versions' blocks are frozen
+            $vStart = -1; $vEnd = -1
+            for ($i = 0; $i -lt $lines.Count; $i++) {
+                if ($lines[$i].Trim() -eq "<v$GameVersion>") { $vStart = $i }
+                elseif ($lines[$i].Trim() -eq "</v$GameVersion>") { $vEnd = $i }
+            }
+            for ($i = $vEnd - 1; $i -gt $vStart; $i--) {
+                $m = [regex]::Match($lines[$i], '^\s*<li (.*)>' + [regex]::Escape($TrUrl) + '/([0-9a-f]+)</li>\s*$')
                 if (-not $m.Success) { continue }
                 $attrs = $m.Groups[1].Value; $code = $m.Groups[2].Value
                 $ids = @([regex]::Matches($attrs, 'IfMod\w+="([^"]*)"') | ForEach-Object { $_.Groups[1].Value -split ',' } | ForEach-Object { $_.Trim().ToLowerInvariant() } | Where-Object { $_ })
@@ -280,15 +307,15 @@ if ($AboutOnly) {
                     if ($inFamily[$id]) { $needOnly += $id }   # moved to another family: its translation must be copied there
                     $removed += $id
                     if ($i -gt 0 -and $lines[$i - 1] -match '^\s*<!--') { $lines.RemoveAt($i); $lines.RemoveAt($i - 1); $i-- } else { $lines.RemoveAt($i) }
-                    $old = Join-Path $famDir "T\$code"
+                    $old = Join-Path $famDir "$TrRoot\$code"
                     if (-not $WhatIf -and (Test-Path $old)) { Remove-Item $old -Recurse -Force }
                 } elseif (@($ids | Where-Object { $_ -notlike 'dibolic.*' -and -not $inFamily[$_] }).Count) {
                     # conditional folder (patch, shared key, priority) naming a mod that left the pack: recomputing it needs the full sync
-                    $needFull += "$($fam.folder)\T\$code"
+                    $needFull += "$($fam.folder)\$TrRoot\$code"
                 }
             }
             if ($removed.Count) {
-                Write-Host "$($fam.folder) : retiré(s) de LoadFolders.xml et T\ : $($removed -join ', ')" -ForegroundColor Yellow
+                Write-Host "$($fam.folder) : retiré(s) de LoadFolders.xml et $TrRoot\ : $($removed -join ', ')" -ForegroundColor Yellow
                 if (-not $WhatIf) { [System.IO.File]::WriteAllLines($lfFile, $lines, $utf8) }
             }
         }
@@ -644,7 +671,7 @@ $summary = @()
 $activeOf = @{}
 foreach ($fam in $families) {
     $famDir = Join-Path $root $fam.folder
-    $trDir = Join-Path $famDir 'T'
+    $trDir = Join-Path $famDir $TrRoot
     if (-not $WhatIf) {
         if ($onlySet.Count -eq 0) {
             foreach ($old in @($trDir, (Join-Path $famDir 'Translations'))) { if (Test-Path $old) { Remove-Item $old -Recurse -Force } }
@@ -771,7 +798,7 @@ foreach ($v in $variantEntries) {
 if (-not $WhatIf) {
     foreach ($fam in $families) {
         $famDir = Join-Path $root $fam.folder
-        $trDir = Join-Path $famDir 'T'
+        $trDir = Join-Path $famDir $TrRoot
         $fb = if ($buckets.ContainsKey($fam.folder)) { $buckets[$fam.folder] } else { @{} }
         if ($onlySet.Count -gt 0) {
             # -Only: touch only the families holding a selected mod or a conditional folder involving one
@@ -789,10 +816,13 @@ if (-not $WhatIf) {
         $lf = New-Object System.Text.StringBuilder
         [void]$lf.AppendLine('<?xml version="1.0" encoding="utf-8"?>')
         [void]$lf.AppendLine('<loadFolders>')
-        [void]$lf.AppendLine('  <v1.6>')
+        # blocks of the other game versions, kept verbatim (frozen translations)
+        $others = Get-OtherVersionBlocks $famDir
+        foreach ($v in @($others.Keys | Where-Object { [version]$_ -lt [version]$GameVersion } | Sort-Object { [version]$_ })) { [void]$lf.AppendLine($others[$v]) }
+        [void]$lf.AppendLine("  <v$GameVersion>")
         foreach ($id in $activeOf[$fam.folder]) {
             [void]$lf.AppendLine("    <!-- $(Esc $id) -->")
-            [void]$lf.AppendLine("    <li IfModActive=`"$(Esc $id)`">T/$(Get-Short $id.ToLowerInvariant())</li>")
+            [void]$lf.AppendLine("    <li IfModActive=`"$(Esc $id)`">$TrUrl/$(Get-Short $id.ToLowerInvariant())</li>")
         }
         foreach ($folder in ($fb.Keys | Sort-Object)) {
             $b = $fb[$folder]
@@ -800,9 +830,10 @@ if (-not $WhatIf) {
             if ($b.all) { $attrs += " IfModActiveAll=`"$(Esc $b.all)`"" }
             if ($b.not) { $attrs += " IfModNotActive=`"$(Esc $b.not)`"" }
             [void]$lf.AppendLine("    <!-- $(Esc $b.label) -->")
-            [void]$lf.AppendLine("    <li $attrs>T/$folder</li>")
+            [void]$lf.AppendLine("    <li $attrs>$TrUrl/$folder</li>")
         }
-        [void]$lf.AppendLine('  </v1.6>')
+        [void]$lf.AppendLine("  </v$GameVersion>")
+        foreach ($v in @($others.Keys | Where-Object { [version]$_ -gt [version]$GameVersion } | Sort-Object { [version]$_ })) { [void]$lf.AppendLine($others[$v]) }
         [void]$lf.AppendLine('</loadFolders>')
         [System.IO.File]::WriteAllText((Join-Path $famDir 'LoadFolders.xml'), $lf.ToString(), $utf8)
 

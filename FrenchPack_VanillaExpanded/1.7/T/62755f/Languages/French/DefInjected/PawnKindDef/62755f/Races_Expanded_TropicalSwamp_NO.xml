@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_Alligator.label>alligator</AEXP_Alligator.label>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.labelPlural>alligators</AEXP_Alligator.labelPlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.labelMale>alligator</AEXP_Alligator.labelMale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.labelMalePlural>alligators</AEXP_Alligator.labelMalePlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.labelFemale>alligator</AEXP_Alligator.labelFemale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.labelFemalePlural>alligators</AEXP_Alligator.labelFemalePlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.0.label>alligator</AEXP_Alligator.lifeStages.0.label>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.1.label>alligator</AEXP_Alligator.lifeStages.1.label>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.2.label>alligator</AEXP_Alligator.lifeStages.2.label>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.0.labelPlural>alligators</AEXP_Alligator.lifeStages.0.labelPlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.1.labelPlural>alligators</AEXP_Alligator.lifeStages.1.labelPlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.2.labelPlural>alligators</AEXP_Alligator.lifeStages.2.labelPlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.0.labelMale>alligator</AEXP_Alligator.lifeStages.0.labelMale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.1.labelMale>alligator</AEXP_Alligator.lifeStages.1.labelMale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.2.labelMale>alligator</AEXP_Alligator.lifeStages.2.labelMale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.0.labelMalePlural>alligators</AEXP_Alligator.lifeStages.0.labelMalePlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.1.labelMalePlural>alligators</AEXP_Alligator.lifeStages.1.labelMalePlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.2.labelMalePlural>alligators</AEXP_Alligator.lifeStages.2.labelMalePlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.0.labelFemale>alligator</AEXP_Alligator.lifeStages.0.labelFemale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.1.labelFemale>alligator</AEXP_Alligator.lifeStages.1.labelFemale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.2.labelFemale>alligator</AEXP_Alligator.lifeStages.2.labelFemale>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.0.labelFemalePlural>alligators</AEXP_Alligator.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.1.labelFemalePlural>alligators</AEXP_Alligator.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: alligator -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AEXP_Alligator.lifeStages.2.labelFemalePlural>alligators</AEXP_Alligator.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pirate ship, top -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <AP_GreyShipChunkTop.label>vaisseau pirate, haut</AP_GreyShipChunkTop.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChunkTop.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChunkTop.description>
+
+  <!-- EN: pirate ship, top large -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <AP_GreyShipChunkTopPointy.label>vaisseau pirate, grand haut</AP_GreyShipChunkTopPointy.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChunkTopPointy.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChunkTopPointy.description>
+
+  <!-- EN: pirate ship, large wing left -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <AP_GreyShipChukWingAlternateLeft.label>vaisseau pirate, grande aile gauche</AP_GreyShipChukWingAlternateLeft.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChukWingAlternateLeft.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChukWingAlternateLeft.description>
+
+  <!-- EN: pirate ship, large wing right -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <AP_GreyShipChukWingAlternateRight.label>vaisseau pirate, grande aile droite</AP_GreyShipChukWingAlternateRight.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChukWingAlternateRight.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChukWingAlternateRight.description>
+
+  <!-- EN: pirate ship, wing left -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <AP_GreyShipChukWingLeft.label>vaisseau pirate, aile gauche</AP_GreyShipChukWingLeft.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChukWingLeft.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChukWingLeft.description>
+
+  <!-- EN: pirate ship, wing right -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <AP_GreyShipChukWingRight.label>vaisseau pirate, aile droite</AP_GreyShipChukWingRight.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChukWingRight.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChukWingRight.description>
+
+  <!-- EN: pirate ship, bottom -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <AP_GreyShipChunkBottom.label>vaisseau pirate, bas</AP_GreyShipChunkBottom.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChunkBottom.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChunkBottom.description>
+
+  <!-- EN: pirate ship, side left -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <AP_GreyShipChunkSideLeft.label>vaisseau pirate, flanc gauche</AP_GreyShipChunkSideLeft.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChunkSideLeft.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChunkSideLeft.description>
+
+  <!-- EN: pirate ship, side right -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <AP_GreyShipChunkSideRight.label>vaisseau pirate, flanc droit</AP_GreyShipChunkSideRight.label>
+
+  <!-- EN: Pirate ships often prey on unsuspecting convoy and trade ships. Fast and agile, they are not designed for prolonged combat, but for hit and run assaults. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <AP_GreyShipChunkSideRight.description>Les vaisseaux pirates s'en prennent souvent aux convois et aux vaisseaux marchands sans méfiance. Rapides et agiles, ils ne sont pas faits pour les combats prolongés, mais pour les attaques éclair.</AP_GreyShipChunkSideRight.description>
+
+</LanguageData>

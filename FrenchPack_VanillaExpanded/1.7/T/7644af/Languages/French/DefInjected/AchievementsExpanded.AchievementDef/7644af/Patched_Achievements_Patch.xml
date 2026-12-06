@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Feeling a Little Shellfish -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <VCE_AchievementFeelingALittleShellfish.label>Une pince de trop</VCE_AchievementFeelingALittleShellfish.label>
+
+  <!-- EN: Make a Lavish meal with lobster -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VCE_AchievementFeelingALittleShellfish.description>Préparer un plat gastronomique avec du homard</VCE_AchievementFeelingALittleShellfish.description>
+
+  <!-- EN: Fugu -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VCE_AchievementFugu.label>Fugu</VCE_AchievementFugu.label>
+
+  <!-- EN: Eat a raw pufferfish -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VCE_AchievementFugu.description>Manger un poisson-globe cru</VCE_AchievementFugu.description>
+
+  <!-- EN: Something Special -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VCE_AchievementSomethingSpecial.label>Quelque chose de spécial</VCE_AchievementSomethingSpecial.label>
+
+  <!-- EN: Catch something that is not a fish -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VCE_AchievementSomethingSpecial.description>Pêcher autre chose qu'un poisson</VCE_AchievementSomethingSpecial.description>
+
+</LanguageData>

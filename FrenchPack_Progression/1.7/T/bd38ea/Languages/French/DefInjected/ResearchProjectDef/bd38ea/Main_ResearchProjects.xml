@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Electric smelter -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <Ferny_ElectricSmelter.label>fonderie électrique</Ferny_ElectricSmelter.label>
+
+  <!-- EN: Build an electric smelter for melting slag chunks and unwanted equipment into useful metal. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_ElectricSmelter.description>Vous permet de construire une fonderie électrique pour fondre les débris d'acier et l'équipement inutile en métal utilisable.</Ferny_ElectricSmelter.description>
+
+  <!-- EN: Electric crematorium -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 20) max=26 -->
+  <Ferny_ElectricCrematorium.label>four crématoire électrique</Ferny_ElectricCrematorium.label>
+
+  <!-- EN: Build a huge stone crematorium which vaporizes corpses with extremely high temperatures. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_ElectricCrematorium.description>Vous permet de construire un immense four crématoire en pierre qui vaporise les cadavres à très haute température.</Ferny_ElectricCrematorium.description>
+
+</LanguageData>

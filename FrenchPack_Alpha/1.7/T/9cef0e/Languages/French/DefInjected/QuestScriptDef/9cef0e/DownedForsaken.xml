@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->The forsaken awakening</li>
+    <li>questName->Forsaken awakening</li>
+    <li>questName->Forsaken salvation</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <OpportunitySite_ForsakenAwakening.questNameRules.rulesStrings>
+    <li>questName-&gt;Le réveil des Délaissés</li>
+    <li>questName-&gt;Réveil délaissé</li>
+    <li>questName-&gt;Salut des Délaissés</li>
+  </OpportunitySite_ForsakenAwakening.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->Your colonists receive a psychic signal emitted from an ancient tomb and are feeling an intuition of the signal location.\n\n This tomb hold an ancient forsaken. You can try and wake him, but be aware he might resist. Without your intervention, he will be reached by another faction in some days, potentially ending in his indoctrination.</li>
+    <li>pawnInvolvedInQuestInfo(priority=1)->[refugee_pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo-></li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [refugee_pawnInvolvedInQuestInfo] -->
+  <OpportunitySite_ForsakenAwakening.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Vos colons captent un signal psychique émis depuis une tombe ancienne et ont l'intuition de l'endroit d'où il provient.\n\n Cette tombe renferme un ancien Délaissé. Vous pouvez tenter de le réveiller, mais il risque de résister. Sans votre intervention, une autre faction l'atteindra dans quelques jours, ce qui pourrait aboutir à son endoctrinement.</li>
+    <li>pawnInvolvedInQuestInfo(priority=1)-&gt;[refugee_pawnInvolvedInQuestInfo]</li>
+    <li>pawnInvolvedInQuestInfo-&gt;</li>
+  </OpportunitySite_ForsakenAwakening.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <OpportunitySite_ForsakenAwakening.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</OpportunitySite_ForsakenAwakening.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The psychic signal has stop, and the signal location is lost. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <OpportunitySite_ForsakenAwakening.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Le signal psychique s'est arrêté, et l'emplacement du signal est perdu. La quête [resolvedQuestName] a expiré.</OpportunitySite_ForsakenAwakening.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

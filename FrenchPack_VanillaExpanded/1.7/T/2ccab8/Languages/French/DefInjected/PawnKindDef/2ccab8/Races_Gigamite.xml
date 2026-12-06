@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.label>gigamite</VFEI2_Gigamite.label>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.labelPlural>gigamites</VFEI2_Gigamite.labelPlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.labelMale>gigamite</VFEI2_Gigamite.labelMale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.labelMalePlural>gigamites</VFEI2_Gigamite.labelMalePlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.labelFemale>gigamite</VFEI2_Gigamite.labelFemale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.labelFemalePlural>gigamites</VFEI2_Gigamite.labelFemalePlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.0.label>gigamite</VFEI2_Gigamite.lifeStages.0.label>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.1.label>gigamite</VFEI2_Gigamite.lifeStages.1.label>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.2.label>gigamite</VFEI2_Gigamite.lifeStages.2.label>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.0.labelPlural>gigamites</VFEI2_Gigamite.lifeStages.0.labelPlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.1.labelPlural>gigamites</VFEI2_Gigamite.lifeStages.1.labelPlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.2.labelPlural>gigamites</VFEI2_Gigamite.lifeStages.2.labelPlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.0.labelMale>gigamite</VFEI2_Gigamite.lifeStages.0.labelMale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.1.labelMale>gigamite</VFEI2_Gigamite.lifeStages.1.labelMale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.2.labelMale>gigamite</VFEI2_Gigamite.lifeStages.2.labelMale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.0.labelMalePlural>gigamites</VFEI2_Gigamite.lifeStages.0.labelMalePlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.1.labelMalePlural>gigamites</VFEI2_Gigamite.lifeStages.1.labelMalePlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.2.labelMalePlural>gigamites</VFEI2_Gigamite.lifeStages.2.labelMalePlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.0.labelFemale>gigamite</VFEI2_Gigamite.lifeStages.0.labelFemale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.1.labelFemale>gigamite</VFEI2_Gigamite.lifeStages.1.labelFemale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.2.labelFemale>gigamite</VFEI2_Gigamite.lifeStages.2.labelFemale>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.0.labelFemalePlural>gigamites</VFEI2_Gigamite.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.1.labelFemalePlural>gigamites</VFEI2_Gigamite.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: gigamite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Gigamite.lifeStages.2.labelFemalePlural>gigamites</VFEI2_Gigamite.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeBionicNose.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeBionicNose.successfullyRemovedHediffMessage>
+
+  <!-- EN: This operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeBionicNose.description>Cette opération met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeBionicNose.description>
+
+  <!-- EN: modularize bionic nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <LTS_ModularizeBionicNose.label>modulariser un nez bionique</LTS_ModularizeBionicNose.label>
+
+  <!-- EN: upgrading bionic nose. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeBionicNose.jobString>Modularise le nez bionique.</LTS_ModularizeBionicNose.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeBionicKidney.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeBionicKidney.successfullyRemovedHediffMessage>
+
+  <!-- EN: This operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeBionicKidney.description>Cette opération met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeBionicKidney.description>
+
+  <!-- EN: modularize bionic kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <LTS_ModularizeBionicKidney.label>modulariser un rein bionique</LTS_ModularizeBionicKidney.label>
+
+  <!-- EN: upgrading bionic kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeBionicKidney.jobString>Modularise le rein bionique.</LTS_ModularizeBionicKidney.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeBionicLung.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeBionicLung.successfullyRemovedHediffMessage>
+
+  <!-- EN: This operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeBionicLung.description>Cette opération met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeBionicLung.description>
+
+  <!-- EN: modularize bionic lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <LTS_ModularizeBionicLung.label>modulariser un poumon bionique</LTS_ModularizeBionicLung.label>
+
+  <!-- EN: upgrading bionic lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeBionicLung.jobString>Modularise le poumon bionique.</LTS_ModularizeBionicLung.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeArchotechJaw.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeArchotechJaw.successfullyRemovedHediffMessage>
+
+  <!-- EN: This medical operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeArchotechJaw.description>Cette opération médicale met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeArchotechJaw.description>
+
+  <!-- EN: modularize archotech jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <LTS_ModularizeArchotechJaw.label>modulariser une mâchoire archotech</LTS_ModularizeArchotechJaw.label>
+
+  <!-- EN: upgrading archotech jaw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeArchotechJaw.jobString>Modularise la mâchoire archotech.</LTS_ModularizeArchotechJaw.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeArchotechSpine.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeArchotechSpine.successfullyRemovedHediffMessage>
+
+  <!-- EN: This medical operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeArchotechSpine.description>Cette opération médicale met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeArchotechSpine.description>
+
+  <!-- EN: modularize archotech spine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <LTS_ModularizeArchotechSpine.label>modulariser une colonne vertébrale archotech</LTS_ModularizeArchotechSpine.label>
+
+  <!-- EN: upgrading archotech spine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeArchotechSpine.jobString>Modularise la colonne vertébrale archotech.</LTS_ModularizeArchotechSpine.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeArchotechNose.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeArchotechNose.successfullyRemovedHediffMessage>
+
+  <!-- EN: This medical operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeArchotechNose.description>Cette opération médicale met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeArchotechNose.description>
+
+  <!-- EN: modularize archotech nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <LTS_ModularizeArchotechNose.label>modulariser un nez archotech</LTS_ModularizeArchotechNose.label>
+
+  <!-- EN: upgrading archotech nose. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeArchotechNose.jobString>Modularise le nez archotech.</LTS_ModularizeArchotechNose.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeArchotechStomach.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeArchotechStomach.successfullyRemovedHediffMessage>
+
+  <!-- EN: This medical operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeArchotechStomach.description>Cette opération médicale met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeArchotechStomach.description>
+
+  <!-- EN: modularize archotech stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <LTS_ModularizeArchotechStomach.label>modulariser un estomac archotech</LTS_ModularizeArchotechStomach.label>
+
+  <!-- EN: upgrading archotech stomach. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeArchotechStomach.jobString>Modularise l'estomac archotech.</LTS_ModularizeArchotechStomach.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeArchotechKidney.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeArchotechKidney.successfullyRemovedHediffMessage>
+
+  <!-- EN: This medical operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeArchotechKidney.description>Cette opération médicale met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeArchotechKidney.description>
+
+  <!-- EN: modularize archotech kidney -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <LTS_ModularizeArchotechKidney.label>modulariser un rein archotech</LTS_ModularizeArchotechKidney.label>
+
+  <!-- EN: upgrading archotech kidney. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeArchotechKidney.jobString>Modularise le rein archotech.</LTS_ModularizeArchotechKidney.jobString>
+
+  <!-- EN: {0} has successfully upgraded {1}'s {2}. -->
+  <!-- Contexte: Message affiché à l'écran après l'opération -->
+  <!-- Conserver tels quels : {0} {1} {2} -->
+  <LTS_ModularizeArchotechLung.successfullyRemovedHediffMessage>{0} a réussi la mise à niveau modulaire chez {1} : {2}.</LTS_ModularizeArchotechLung.successfullyRemovedHediffMessage>
+
+  <!-- EN: This medical operation upgrades a part to recieve modular enhancements. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_ModularizeArchotechLung.description>Cette opération médicale met à niveau une partie pour qu'elle puisse recevoir des améliorations modulaires.</LTS_ModularizeArchotechLung.description>
+
+  <!-- EN: modularize archotech lung -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <LTS_ModularizeArchotechLung.label>modulariser un poumon archotech</LTS_ModularizeArchotechLung.label>
+
+  <!-- EN: upgrading archotech lung. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_ModularizeArchotechLung.jobString>Modularise le poumon archotech.</LTS_ModularizeArchotechLung.jobString>
+
+</LanguageData>

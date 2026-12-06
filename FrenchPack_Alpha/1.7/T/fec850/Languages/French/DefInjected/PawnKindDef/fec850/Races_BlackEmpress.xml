@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.label>impératrice noire</VFEI2_BlackEmpress.label>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.labelPlural>impératrices noires</VFEI2_BlackEmpress.labelPlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.labelMale>impératrice noire</VFEI2_BlackEmpress.labelMale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.labelMalePlural>impératrices noires</VFEI2_BlackEmpress.labelMalePlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.labelFemale>impératrice noire</VFEI2_BlackEmpress.labelFemale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.labelFemalePlural>impératrices noires</VFEI2_BlackEmpress.labelFemalePlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.0.label>impératrice noire</VFEI2_BlackEmpress.lifeStages.0.label>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.1.label>impératrice noire</VFEI2_BlackEmpress.lifeStages.1.label>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.2.label>impératrice noire</VFEI2_BlackEmpress.lifeStages.2.label>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.0.labelPlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.0.labelPlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.1.labelPlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.1.labelPlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.2.labelPlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.2.labelPlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.0.labelMale>impératrice noire</VFEI2_BlackEmpress.lifeStages.0.labelMale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.1.labelMale>impératrice noire</VFEI2_BlackEmpress.lifeStages.1.labelMale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.2.labelMale>impératrice noire</VFEI2_BlackEmpress.lifeStages.2.labelMale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.0.labelMalePlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.0.labelMalePlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.1.labelMalePlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.1.labelMalePlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.2.labelMalePlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.2.labelMalePlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.0.labelFemale>impératrice noire</VFEI2_BlackEmpress.lifeStages.0.labelFemale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.1.labelFemale>impératrice noire</VFEI2_BlackEmpress.lifeStages.1.labelFemale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.2.labelFemale>impératrice noire</VFEI2_BlackEmpress.lifeStages.2.labelFemale>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.0.labelFemalePlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.1.labelFemalePlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: black empress -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VFEI2_BlackEmpress.lifeStages.2.labelFemalePlural>impératrices noires</VFEI2_BlackEmpress.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

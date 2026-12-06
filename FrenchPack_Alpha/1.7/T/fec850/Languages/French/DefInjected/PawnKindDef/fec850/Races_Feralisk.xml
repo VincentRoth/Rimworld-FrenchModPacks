@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.label>feralisk</AA_Feralisk.label>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.labelPlural>feralisks</AA_Feralisk.labelPlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.labelMale>feralisk</AA_Feralisk.labelMale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.labelMalePlural>feralisks</AA_Feralisk.labelMalePlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.labelFemale>feralisk</AA_Feralisk.labelFemale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.labelFemalePlural>feralisks</AA_Feralisk.labelFemalePlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.0.label>feralisk</AA_Feralisk.lifeStages.0.label>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.1.label>feralisk</AA_Feralisk.lifeStages.1.label>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.2.label>feralisk</AA_Feralisk.lifeStages.2.label>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.0.labelPlural>feralisks</AA_Feralisk.lifeStages.0.labelPlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.1.labelPlural>feralisks</AA_Feralisk.lifeStages.1.labelPlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.2.labelPlural>feralisks</AA_Feralisk.lifeStages.2.labelPlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.0.labelMale>feralisk</AA_Feralisk.lifeStages.0.labelMale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.1.labelMale>feralisk</AA_Feralisk.lifeStages.1.labelMale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.2.labelMale>feralisk</AA_Feralisk.lifeStages.2.labelMale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.0.labelMalePlural>feralisks</AA_Feralisk.lifeStages.0.labelMalePlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.1.labelMalePlural>feralisks</AA_Feralisk.lifeStages.1.labelMalePlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.2.labelMalePlural>feralisks</AA_Feralisk.lifeStages.2.labelMalePlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.0.labelFemale>feralisk</AA_Feralisk.lifeStages.0.labelFemale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.1.labelFemale>feralisk</AA_Feralisk.lifeStages.1.labelFemale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.2.labelFemale>feralisk</AA_Feralisk.lifeStages.2.labelFemale>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.0.labelFemalePlural>feralisks</AA_Feralisk.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.1.labelFemalePlural>feralisks</AA_Feralisk.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: feralisk -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AA_Feralisk.lifeStages.2.labelFemalePlural>feralisks</AA_Feralisk.lifeStages.2.labelFemalePlural>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.label>feralisk mère porteuse</AA_FeraliskClutchMother.label>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.labelPlural>feralisks mères porteuses</AA_FeraliskClutchMother.labelPlural>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.labelMale>feralisk mère porteuse</AA_FeraliskClutchMother.labelMale>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.labelMalePlural>feralisks mères porteuses</AA_FeraliskClutchMother.labelMalePlural>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.labelFemale>feralisk mère porteuse</AA_FeraliskClutchMother.labelFemale>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.labelFemalePlural>feralisks mères porteuses</AA_FeraliskClutchMother.labelFemalePlural>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.lifeStages.0.label>feralisk mère porteuse</AA_FeraliskClutchMother.lifeStages.0.label>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.lifeStages.0.labelPlural>feralisks mères porteuses</AA_FeraliskClutchMother.lifeStages.0.labelPlural>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.lifeStages.0.labelMale>feralisk mère porteuse</AA_FeraliskClutchMother.lifeStages.0.labelMale>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.lifeStages.0.labelMalePlural>feralisks mères porteuses</AA_FeraliskClutchMother.lifeStages.0.labelMalePlural>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.lifeStages.0.labelFemale>feralisk mère porteuse</AA_FeraliskClutchMother.lifeStages.0.labelFemale>
+
+  <!-- EN: feralisk clutch mother -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AA_FeraliskClutchMother.lifeStages.0.labelFemalePlural>feralisks mères porteuses</AA_FeraliskClutchMother.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

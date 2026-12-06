@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sealant popper -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VGE_SealantPopper.label>diffuseur de scellant</VGE_SealantPopper.label>
+
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <VGE_SealantPopper.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</VGE_SealantPopper.deathMessage>
+
+  <!-- EN: extinguish -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (officiel) : à relire -->
+  <VGE_ExtinguishAstrofire.label>extinction</VGE_ExtinguishAstrofire.label>
+
+  <!-- EN: {0} has been killed. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <VGE_ExtinguishAstrofire.deathMessage>{0} a été {PAWN_gender ? tué : tuée : tué(e)}.</VGE_ExtinguishAstrofire.deathMessage>
+
+  <!-- EN: astrofire -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <VGE_AstrofireDamage.label>astrofeu</VGE_AstrofireDamage.label>
+
+  <!-- EN: {0} has burned to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sunsetmoderteam.sunsettechnology3) : à relire -->
+  <VGE_AstrofireDamage.deathMessage>{0} est {PAWN_gender ? mort brûlé : morte brûlée : mort(e) brûlé(e)}.</VGE_AstrofireDamage.deathMessage>
+
+  <!-- EN: beam -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.usac.core) : à relire -->
+  <VGE_AnticraftBeamBypassShields.label>rayon</VGE_AnticraftBeamBypassShields.label>
+
+  <!-- EN: {0} has been beamed to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : ghastly.protocolanomaly) : à relire -->
+  <VGE_AnticraftBeamBypassShields.deathMessage>{0} a été touché à mort.</VGE_AnticraftBeamBypassShields.deathMessage>
+
+</LanguageData>

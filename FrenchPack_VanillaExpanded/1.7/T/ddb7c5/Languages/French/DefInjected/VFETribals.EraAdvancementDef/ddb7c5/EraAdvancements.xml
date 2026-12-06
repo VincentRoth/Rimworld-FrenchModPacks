@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Neolithic tech level -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <VFET_FormTribe.label>Niveau technologique néolithique</VFET_FormTribe.label>
+
+  <!-- EN: Medieval tech level -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <VFET_FormTown.label>Niveau technologique médiéval</VFET_FormTown.label>
+
+  <!-- EN: Industrial tech level -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <VFET_FormCity.label>Niveau technologique industriel</VFET_FormCity.label>
+
+  <!-- EN: Spacer tech level -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VFET_FormCollective.label>Niveau technologique spatial</VFET_FormCollective.label>
+
+  <!-- EN: Ultratech tech level -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <VFET_FormNexus.label>Niveau technologique ultra</VFET_FormNexus.label>
+
+</LanguageData>

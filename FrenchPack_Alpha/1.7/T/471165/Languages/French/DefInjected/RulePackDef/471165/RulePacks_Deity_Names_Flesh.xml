@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_deityName->The Gorefather</li>
+    <li>r_deityName->The Sinewlord</li>
+    <li>r_deityName->The Fleshtyrant</li>
+    <li>r_deityName->The Carnagebringer</li>
+    <li>r_deityName->The Rotgiver</li>
+    <li>r_deityName->The Fleshrend</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <AM_NamerDeityFlesh.rulePack.rulesStrings>
+    <li>r_deityName-&gt;le Père du carnage</li>
+    <li>r_deityName-&gt;le Seigneur des tendons</li>
+    <li>r_deityName-&gt;le Tyran de chair</li>
+    <li>r_deityName-&gt;le Porteur de massacre</li>
+    <li>r_deityName-&gt;le Donneur de pourriture</li>
+    <li>r_deityName-&gt;l'Écorcheur</li>
+  </AM_NamerDeityFlesh.rulePack.rulesStrings>
+
+</LanguageData>

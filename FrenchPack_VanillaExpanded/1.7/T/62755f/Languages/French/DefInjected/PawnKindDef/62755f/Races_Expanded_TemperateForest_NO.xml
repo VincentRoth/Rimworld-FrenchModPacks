@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (officiel) : à relire -->
+  <AEXP_Badger.label>blaireau</AEXP_Badger.label>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.labelPlural>blaireaux</AEXP_Badger.labelPlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.labelMale>blaireau</AEXP_Badger.labelMale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.labelMalePlural>blaireaux</AEXP_Badger.labelMalePlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.labelFemale>blaireau</AEXP_Badger.labelFemale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.labelFemalePlural>blaireaux</AEXP_Badger.labelFemalePlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.0.label>blaireau</AEXP_Badger.lifeStages.0.label>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.1.label>blaireau</AEXP_Badger.lifeStages.1.label>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.2.label>blaireau</AEXP_Badger.lifeStages.2.label>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.0.labelPlural>blaireaux</AEXP_Badger.lifeStages.0.labelPlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.1.labelPlural>blaireaux</AEXP_Badger.lifeStages.1.labelPlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.2.labelPlural>blaireaux</AEXP_Badger.lifeStages.2.labelPlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.0.labelMale>blaireau</AEXP_Badger.lifeStages.0.labelMale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.1.labelMale>blaireau</AEXP_Badger.lifeStages.1.labelMale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.2.labelMale>blaireau</AEXP_Badger.lifeStages.2.labelMale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.0.labelMalePlural>blaireaux</AEXP_Badger.lifeStages.0.labelMalePlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.1.labelMalePlural>blaireaux</AEXP_Badger.lifeStages.1.labelMalePlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.2.labelMalePlural>blaireaux</AEXP_Badger.lifeStages.2.labelMalePlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.0.labelFemale>blaireau</AEXP_Badger.lifeStages.0.labelFemale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.1.labelFemale>blaireau</AEXP_Badger.lifeStages.1.labelFemale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.2.labelFemale>blaireau</AEXP_Badger.lifeStages.2.labelFemale>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.0.labelFemalePlural>blaireaux</AEXP_Badger.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.1.labelFemalePlural>blaireaux</AEXP_Badger.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: badger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <AEXP_Badger.lifeStages.2.labelFemalePlural>blaireaux</AEXP_Badger.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

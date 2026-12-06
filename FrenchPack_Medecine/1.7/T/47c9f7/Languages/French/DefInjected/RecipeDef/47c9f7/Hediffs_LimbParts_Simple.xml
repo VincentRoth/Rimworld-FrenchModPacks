@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install prosthetic arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- FR du jeu de base : installer une prothèse de bras -->
+  <InstallSimpleProstheticArm.label>installer une prothèse de bras</InstallSimpleProstheticArm.label>
+
+  <!-- EN: Install a prosthetic arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Installer une prothèse de bras sur un patient. -->
+  <InstallSimpleProstheticArm.description>Installe une prothèse de bras.</InstallSimpleProstheticArm.description>
+
+  <!-- EN: Installing prosthetic arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Installe une prothèse de bras. -->
+  <InstallSimpleProstheticArm.jobString>Installe la prothèse de bras.</InstallSimpleProstheticArm.jobString>
+
+  <!-- EN: install prosthetic forearm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <InstallSimpleProstheticForearm.label>installer une prothèse d'avant-bras</InstallSimpleProstheticForearm.label>
+
+  <!-- EN: Installs a prosthetic forearm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallSimpleProstheticForearm.description>Installe une prothèse d'avant-bras.</InstallSimpleProstheticForearm.description>
+
+  <!-- EN: Installing prosthetic forearm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallSimpleProstheticForearm.jobString>Installe la prothèse d'avant-bras.</InstallSimpleProstheticForearm.jobString>
+
+  <!-- EN: install prosthetic leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- FR du jeu de base : installer une prothèse de jambe -->
+  <InstallSimpleProstheticLeg.label>installer une prothèse de jambe</InstallSimpleProstheticLeg.label>
+
+  <!-- EN: Install a prosthetic leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Installer une prothèse de jambe sur un patient. -->
+  <InstallSimpleProstheticLeg.description>Installe une prothèse de jambe.</InstallSimpleProstheticLeg.description>
+
+  <!-- EN: Installing prosthetic leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Installe une prothèse de jambe. -->
+  <InstallSimpleProstheticLeg.jobString>Installe la prothèse de jambe.</InstallSimpleProstheticLeg.jobString>
+
+</LanguageData>

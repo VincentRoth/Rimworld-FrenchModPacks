@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A hive of insectors, crashlanding in the wilderness. A classic VRE - Insector experience. -->
+  <VRE_InfestedCrash.scenario.summary>Une ruche d'insecteurs qui s'écrase en pleine nature. L'expérience classique de VRE - Insector.</VRE_InfestedCrash.scenario.summary>
+  <!-- EN: Infested Ship -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_InfestedCrash.label>Vaisseau infesté</VRE_InfestedCrash.label>
+  <!-- EN: Infested Ship -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <VRE_InfestedCrash.scenario.name>Vaisseau infesté</VRE_InfestedCrash.scenario.name></LanguageData>

@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Coprocessors -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 12) max=26 -->
+  <USH_CoprocessorResearch.label>coprocesseurs</USH_CoprocessorResearch.label>
+
+  <!-- EN: Additions to cyberpod hacking. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <USH_CoprocessorResearch.description>Vous permet d'ajouter des extensions au piratage par cybercapsule.</USH_CoprocessorResearch.description>
+
+  <!-- EN: cybertech implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <USH_BasicCybertechImplants.label>implants cybertech</USH_BasicCybertechImplants.label>
+
+  <!-- EN: Basics implants that can help make a pawn better at hacking. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <USH_BasicCybertechImplants.description>Vous permet de fabriquer des implants de base qui améliorent les talents de pirate d'un personnage.</USH_BasicCybertechImplants.description>
+
+  <!-- EN: advanced cybertech implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 27) max=26 -->
+  <USH_AdvancedCybertechImplants.label>implants cybertech avancés</USH_AdvancedCybertechImplants.label>
+
+  <!-- EN: Improved implants to help increase a pawns hacking skills. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <USH_AdvancedCybertechImplants.description>Vous permet de fabriquer des implants améliorés qui accroissent les talents de pirate d'un personnage.</USH_AdvancedCybertechImplants.description>
+
+</LanguageData>

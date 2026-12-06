@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: advanced bionic eye -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <AdvancedBionicEye.label>œil bionique avancé</AdvancedBionicEye.label>
+
+  <!-- EN: an advanced bionic eye -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <AdvancedBionicEye.labelNoun>un œil bionique avancé</AdvancedBionicEye.labelNoun>
+
+  <!-- EN: teeth -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <AdvancedBionicJaw.comps.HediffComp_VerbGiver.tools.teeth.label>dents</AdvancedBionicJaw.comps.HediffComp_VerbGiver.tools.teeth.label>
+
+  <!-- EN: exoskeleton suit -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <ExoskeletonSuit.label>exosquelette</ExoskeletonSuit.label>
+
+  <!-- EN: an exoskeleton suit -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <ExoskeletonSuit.labelNoun>un exosquelette</ExoskeletonSuit.labelNoun>
+
+  <!-- EN: An installed exoskeleton suit. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <ExoskeletonSuit.description>Un exosquelette installé.</ExoskeletonSuit.description>
+
+  <!-- EN: protective exoskeleton -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <EPIA_ProtectiveExoskeleton.label>exosquelette de protection</EPIA_ProtectiveExoskeleton.label>
+
+  <!-- EN: An installed protective exoskeleton. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <EPIA_ProtectiveExoskeleton.description>Un exosquelette de protection installé.</EPIA_ProtectiveExoskeleton.description>
+
+  <!-- EN: protective exoskeleton -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <EPIA_ProtectiveExoskeleton.labelNoun>exosquelette de protection</EPIA_ProtectiveExoskeleton.labelNoun>
+
+  <!-- EN: harden protective exoskeleton -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <EPIA_Harden_ProtectiveExoskeleton.label>exosquelette de protection durci</EPIA_Harden_ProtectiveExoskeleton.label>
+
+  <!-- EN: The protective exoskeleton temporarily takes a more protective form at the expense of mobility. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <EPIA_Harden_ProtectiveExoskeleton.description>L'exosquelette de protection prend temporairement une forme plus protectrice au prix de la mobilité.</EPIA_Harden_ProtectiveExoskeleton.description>
+
+  <!-- EN: harden protective exoskeleton -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <EPIA_Harden_ProtectiveExoskeleton.labelNoun>exosquelette de protection durci</EPIA_Harden_ProtectiveExoskeleton.labelNoun>
+
+</LanguageData>

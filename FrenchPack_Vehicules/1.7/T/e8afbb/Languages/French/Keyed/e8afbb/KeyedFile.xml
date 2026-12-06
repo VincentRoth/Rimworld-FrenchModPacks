@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Load: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RTC_Load>Charger : {0}</RTC_Load>
+
+  <!-- EN: Unload: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RTC_Unload>Décharger : {0}</RTC_Unload>
+
+  <!-- EN: Can not load -->
+  <RTC_CanNotLoad>Chargement impossible</RTC_CanNotLoad>
+
+  <!-- EN: No payload -->
+  <RTC_NoPayload>Aucune charge utile</RTC_NoPayload>
+
+  <!-- EN: Dot available -->
+  <RTC_NotAvaliable>Indisponible</RTC_NotAvaliable>
+
+  <!-- EN: Disconnect: {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <RTC_Disconnect>Dételer : {0}</RTC_Disconnect>
+
+  <!-- EN: Not a trailer -->
+  <RTC_TargetIsNotTrailer>Pas une remorque</RTC_TargetIsNotTrailer>
+
+  <!-- EN: Tractor is towing trailer -->
+  <RTC_TargetIsTowing>Le tracteur tire une remorque</RTC_TargetIsTowing>
+
+  <!-- EN: Already towing trailer -->
+  <RTC_AlreadyTowing>Tire déjà une remorque</RTC_AlreadyTowing>
+
+  <!-- EN: Mount point not supported -->
+  <RTC_NotSupportType>Point de fixation non pris en charge</RTC_NotSupportType>
+
+  <!-- EN: Size exceeds(Max {0}) -->
+  <!-- Conserver tels quels : {0} -->
+  <RTC_SizeOutOfLimit>Taille dépassée (max {0})</RTC_SizeOutOfLimit>
+
+</LanguageData>

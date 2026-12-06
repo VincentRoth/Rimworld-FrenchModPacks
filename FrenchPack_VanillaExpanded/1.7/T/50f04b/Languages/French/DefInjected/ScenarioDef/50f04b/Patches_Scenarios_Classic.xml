@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: An imperial family in dire need of help. A very challenging Empire start. -->
+  <VFEE_NewFamily.scenario.summary>Une famille impériale en grande détresse. Un départ impérial très difficile.</VFEE_NewFamily.scenario.summary>
+  <!-- EN: Ambushed Manor -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <VFEE_NewFamily.label>Manoir assiégé</VFEE_NewFamily.label>
+  <!-- EN: Ambushed Manor -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <VFEE_NewFamily.scenario.name>Manoir assiégé</VFEE_NewFamily.scenario.name></LanguageData>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make casting from mold -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <CastFromMold.label>couler une pièce moulée</CastFromMold.label>
+  <!-- EN: Use casting mold and melted steel to make heavy castings. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <CastFromMold.description>Utiliser un moule de fonderie et de l'acier fondu pour fabriquer des pièces moulées lourdes.</CastFromMold.description>
+  <!-- EN: extract metal from casting -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <ExtractMetalFromCasting.label>extraire du métal d'une pièce moulée</ExtractMetalFromCasting.label>
+  <!-- EN: Use heat and strong electromagnets to recycle useful metal from castings. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <ExtractMetalFromCasting.description>Utiliser la chaleur et de puissants électroaimants pour récupérer le métal utile des pièces moulées.</ExtractMetalFromCasting.description></LanguageData>

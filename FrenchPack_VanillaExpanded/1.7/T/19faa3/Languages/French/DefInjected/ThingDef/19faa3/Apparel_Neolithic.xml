@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pelt coat -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.progressionattire) : à relire -->
+  <VAE_Apparel_PeltCoat.label>manteau de fourrure</VAE_Apparel_PeltCoat.label>
+
+  <!-- EN: A heavy coat insulated due to animal pelt, providing warmth and armor. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VAE_Apparel_PeltCoat.description>Un lourd manteau isolé par une fourrure animale, qui tient chaud et protège.</VAE_Apparel_PeltCoat.description>
+
+  <!-- EN: tribal poncho -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VAE_Apparel_TribalPoncho.label>poncho tribal</VAE_Apparel_TribalPoncho.label>
+
+  <!-- EN: A poncho crafted using neolithic tools. While it may look primitive, it is effective at insulating the wearer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VAE_Apparel_TribalPoncho.description>Un poncho fabriqué avec des outils néolithiques. Il a l'air primitif, mais isole efficacement son porteur.</VAE_Apparel_TribalPoncho.description>
+
+  <!-- EN: tribal kilt -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VAE_Apparel_TribalKilt.label>pagne tribal</VAE_Apparel_TribalKilt.label>
+
+  <!-- EN: A kilt crafted using neolithic tools. While it may look primitive, it is effective at insulating the wearer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VAE_Apparel_TribalKilt.description>Un pagne fabriqué avec des outils néolithiques. Il a l'air primitif, mais isole efficacement son porteur.</VAE_Apparel_TribalKilt.description>
+
+</LanguageData>

@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: trench warfare -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <VWE_TrenchWarfare.label>guerre de tranchées</VWE_TrenchWarfare.label>
+  <!-- EN: Adapt a trench warfare doctrine with a selection of weapons for close-quarters combat. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vfesecurity) : à relire -->
+  <VWE_TrenchWarfare.description>Vous permet d'adopter une doctrine de guerre de tranchées, avec un choix d'armes pour le combat rapproché.</VWE_TrenchWarfare.description>
+  <!-- EN: 
+    <li>subject->entrenched defense</li>
+    <li>subject_story->adopted age-old strategies to modern combat, ensuring survival</li>
+    <li>subject_story->innovated in close-quarters battle tactics within the trenches</li>
+    <li>subject_story->engineered fortifications that blend with the landscape for surprise attacks</li>
+    <li>subject_story->developed communication lines within trenches to coordinate assaults</li>
+    <li>subject_gerund->fortifying positions with strategic ingenuity in warfare</li>
+   -->
+  <VWE_TrenchWarfare.generalRules.rulesStrings>
+    <li>subject-&gt;la défense retranchée</li>
+    <li>subject_story-&gt;a adapté de vieilles stratégies au combat moderne pour assurer la survie</li>
+    <li>subject_story-&gt;a innové en tactiques de combat rapproché dans les tranchées</li>
+    <li>subject_story-&gt;a conçu des fortifications qui se fondent dans le paysage pour des attaques surprises</li>
+    <li>subject_story-&gt;a mis au point des lignes de communication dans les tranchées pour coordonner les assauts</li>
+    <li>subject_gerund-&gt;en fortifiant ses positions avec une ingéniosité stratégique</li>
+  </VWE_TrenchWarfare.generalRules.rulesStrings>
+  <!-- EN: heavy weapons -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 13) max=26 -->
+  <VWE_HeavyWeapons.label>armes lourdes</VWE_HeavyWeapons.label>
+  <!-- EN: Construct heavy weapons that offer superior firepower, at the cost of being very physically demanding. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VWE_HeavyWeapons.description>Vous permet de fabriquer des armes lourdes qui offrent une puissance de feu supérieure, au prix d'un grand effort physique.</VWE_HeavyWeapons.description>
+  <!-- EN: laser targeting systems -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 23) max=26 -->
+  <VWE_LaserTargetingSystems.label>systèmes de visée laser</VWE_LaserTargetingSystems.label>
+  <!-- EN: Adapt laser targeting systems for accurate and swift delivery of charged payloads. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VWE_LaserTargetingSystems.description>Vous permet d'adapter des systèmes de visée laser pour lancer des charges avec rapidité et précision.</VWE_LaserTargetingSystems.description></LanguageData>

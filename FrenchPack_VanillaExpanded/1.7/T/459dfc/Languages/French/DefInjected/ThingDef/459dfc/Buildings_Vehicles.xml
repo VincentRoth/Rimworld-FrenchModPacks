@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: forklift -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VFEPD_CarForklift.label>chariot élévateur</VFEPD_CarForklift.label>
+
+  <!-- EN: An industrial style forklift. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CarForklift.description>Un chariot élévateur industriel. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_CarForklift.description>
+
+  <!-- EN: delivery truck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VFEPD_CarDeliveryBlack.label>camion de livraison</VFEPD_CarDeliveryBlack.label>
+
+  <!-- EN: A large delivery truck. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CarDeliveryBlack.description>Un grand camion de livraison. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_CarDeliveryBlack.description>
+
+  <!-- EN: family car -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VFEPD_CarFamilyBlack.label>voiture familiale</VFEPD_CarFamilyBlack.label>
+
+  <!-- EN: A family car. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CarFamilyBlack.description>Une voiture familiale. Non fonctionnelle : tout son câblage interne et son moteur ont été retirés.</VFEPD_CarFamilyBlack.description>
+
+  <!-- EN: pickup truck -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VFEPD_CarPickupBlack.label>pick-up</VFEPD_CarPickupBlack.label>
+
+  <!-- EN: A pickup truck. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CarPickupBlack.description>Un pick-up. Non fonctionnel : tout son câblage interne et son moteur ont été retirés.</VFEPD_CarPickupBlack.description>
+
+  <!-- EN: vintage car -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : cruesoe.progressionlessvehicles) : à relire -->
+  <VFEPD_CarVintageBlack.label>voiture de collection</VFEPD_CarVintageBlack.label>
+
+  <!-- EN: A vintage style car. Non-functional: all its internal wiring and its motor have been removed. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CarVintageBlack.description>Une voiture d'époque. Non fonctionnelle : tout son câblage interne et son moteur ont été retirés.</VFEPD_CarVintageBlack.description>
+
+</LanguageData>

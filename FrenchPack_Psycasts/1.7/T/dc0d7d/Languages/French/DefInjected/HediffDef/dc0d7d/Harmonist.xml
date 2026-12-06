@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mind control -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VPE_MindControlled.label>contrôle mental</VPE_MindControlled.label>
+
+  <!-- EN: Psychically-induced mind control, giving absolute control to another person. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VPE_MindControlled.description>Contrôle mental d'origine psychique, qui donne un contrôle absolu à une autre personne.</VPE_MindControlled.description>
+
+  <!-- EN: mind control -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VPE_MindControlled.labelNoun>contrôle mental</VPE_MindControlled.labelNoun>
+
+  <!-- EN: mind scramble -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VPE_MindScramble.label>esprit confus</VPE_MindScramble.label>
+
+  <!-- EN: Psychically-induced mind scramble, caused by attempting to be two people at once. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VPE_MindScramble.description>Confusion mentale d'origine psychique, causée par la tentative d'être deux personnes à la fois.</VPE_MindScramble.description>
+
+  <!-- EN: mind scramble -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VPE_MindScramble.labelNoun>esprit confus</VPE_MindScramble.labelNoun>
+
+  <!-- EN: psychic guidance -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VPE_PsychicGuidance.label>guidage psychique</VPE_PsychicGuidance.label>
+
+  <!-- EN: Psychically-induced guidance from another person. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VPE_PsychicGuidance.description>Guidage d'origine psychique donné par une autre personne.</VPE_PsychicGuidance.description>
+
+  <!-- EN: psychic guidance -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VPE_PsychicGuidance.labelNoun>guidage psychique</VPE_PsychicGuidance.labelNoun>
+
+  <!-- EN: psychic guide -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VPE_PsychicGuide.label>guide psychique</VPE_PsychicGuide.label>
+
+  <!-- EN: Psychically-induced absence of mind caused by giving guidance to another person. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VPE_PsychicGuide.description>Absence d'esprit d'origine psychique, causée par le guidage d'une autre personne.</VPE_PsychicGuide.description>
+
+  <!-- EN: psychic guide -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VPE_PsychicGuide.labelNoun>guide psychique</VPE_PsychicGuide.labelNoun>
+
+  <!-- EN: lucky -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VPE_Lucky.label>chanceux</VPE_Lucky.label>
+
+  <!-- EN: Psychically-induced luck that allows this person to always hit their target, and never be hit by their enemy. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VPE_Lucky.description>Chance d'origine psychique : cette personne touche toujours sa cible et n'est jamais touchée par l'ennemi.</VPE_Lucky.description>
+
+  <!-- EN: lucky -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VPE_Lucky.labelNoun>chanceux</VPE_Lucky.labelNoun>
+
+  <!-- EN: unlucky -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VPE_UnLucky.label>malchanceux</VPE_UnLucky.label>
+
+  <!-- EN: Psychically-induced bad luck that stops this person from ever hitting their target, whilst always being hit by the enemy. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <VPE_UnLucky.description>Malchance d'origine psychique : cette personne ne touche jamais sa cible et est toujours touchée par l'ennemi.</VPE_UnLucky.description>
+
+  <!-- EN: unlucky -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VPE_UnLucky.labelNoun>malchanceux</VPE_UnLucky.labelNoun>
+
+</LanguageData>

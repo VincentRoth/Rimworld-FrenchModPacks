@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: An imperial family in dire need of help. A classic VFE - Empire experience. -->
+  <VFEE_NewFamily.scenario.summary>Une famille impériale qui a désespérément besoin d'aide. L'expérience classique de VFE - Empire.</VFEE_NewFamily.scenario.summary>
+  <!-- EN: New Family -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VFEE_NewFamily.label>Nouvelle Famille</VFEE_NewFamily.label>
+  <!-- EN: New Family -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <VFEE_NewFamily.scenario.name>Nouvelle Famille</VFEE_NewFamily.scenario.name></LanguageData>

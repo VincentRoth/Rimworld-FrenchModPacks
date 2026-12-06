@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: reloading at TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <PA_ReloadAtBuilding.reportString>se recharge à TargetA.</PA_ReloadAtBuilding.reportString>
+
+  <!-- EN: scavenging corpse of of TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <PA_EquipFromCorpse.reportString>fouille le cadavre de TargetA.</PA_EquipFromCorpse.reportString>
+
+</LanguageData>

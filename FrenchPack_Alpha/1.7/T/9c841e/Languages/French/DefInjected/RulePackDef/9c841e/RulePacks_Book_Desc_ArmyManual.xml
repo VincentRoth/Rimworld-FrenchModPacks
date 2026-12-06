@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->[intro] [conceptExploration]. [writingQualitySentence]. [impactStatement].[ending]</li>
+    <li>ending->\n\nThis manual offers invaluable insights to prepare your colony's forces, but it will be consumed after study.</li>
+    <li>intro->A [writingQualityAdjective] [bookType] dedicated to</li>
+    <li>intro->This [writingQualityAdjective] compilation dives into</li>
+    <li>intro->A [writingQualityAdjective] analysis of</li>
+    <li>intro->An expertly curated [bookType] for</li>
+    <li>conceptExploration->the fundamentals of organized combat and survival</li>
+    <li>conceptExploration->tactical strategies to outwit and outlast any foe</li>
+    <li>conceptExploration->essential warfare techniques and their practical applications</li>
+    <li>conceptExploration->the intricate art of coordinated defense and attack</li>
+    <li>conceptExploration->battlefield survival and leadership principles</li>
+    <li>conceptExploration->the advanced principles of tactical and operational planning</li>
+    <li>impactStatement(quality[greater_than]1)->It equips leaders with the tools needed to turn chaos into victory</li>
+    <li>impactStatement(quality[greater_than]1)->Its lessons will bolster any colony's defensive and offensive capabilities</li>
+    <li>impactStatement(quality[greater_than]1)->This manual transforms even the most disorganized militia into a strategic force</li>
+    <li>impactStatement(quality[greater_than]1)->It provides critical guidance for survival and dominance on the battlefield</li>
+    <li>impactStatement(quality[greater_than]1)->With this knowledge, colonies will be prepared to face even the toughest adversaries</li>
+    <li>impactStatement(quality[less_than]2)->Its disjointed instructions may confuse rather than aid aspiring leaders</li>
+    <li>impactStatement(quality[less_than]2)->A misguided attempt at strategy, this manual leaves much to be desired on the battlefield</li>
+    <li>impactStatement(quality[less_than]2)->While some nuggets of useful advice can be found, they are buried under a sea of contradictions</li>
+    <li>writingQualityAdjective(quality==6)->masterfully crafted</li>
+    <li>writingQualityAdjective(quality==5)->brilliantly insightful</li>
+    <li>writingQualityAdjective(quality==4)->thought-provoking and precise</li>
+    <li>writingQualityAdjective(quality==3)->functional but uninspired</li>
+    <li>writingQualityAdjective(quality==2)->mediocre</li>
+    <li>writingQualityAdjective(quality==1)->barely comprehensible</li>
+    <li>writingQualityAdjective(quality==0)->jumbled mess of a</li>
+    <li>writingQualitySentence(quality[greater_than]3)->It is [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)->It is [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)->It is [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc->a definitive guide to military tactics and survival</li>
+    <li>excellentDesc->an invaluable resource for colonies facing hostile threats</li>
+    <li>excellentDesc->a comprehensive study of strategic and tactical planning</li>
+    <li>excellentExtra->that offers clarity and actionable insights for any leader</li>
+    <li>excellentExtra->that inspires confidence even in the most desperate conditions</li>
+    <li>decentDesc->a serviceable guide to battlefield basics</li>
+    <li>decentDesc->helpful but uneven in its coverage of strategy</li>
+    <li>decentDesc->an average attempt at explaining advanced combat tactics</li>
+    <li>decentExtra->and lacks depth in crucial areas</li>
+    <li>decentExtra->, though its examples are occasionally unclear</li>
+    <li>awfulDesc->a confusing mix of outdated and impractical advice</li>
+    <li>awfulDesc->a poorly written attempt at discussing military tactics</li>
+    <li>awfulDesc->a chaotic jumble of vague ideas and conflicting strategies</li>
+    <li>awfulExtra->and utterly useless for serious battlefield preparation</li>
+    <li>awfulExtra->and likely to cause more harm than good in any engagement</li>
+    <li>bookType(p=3)->military treatise</li>
+    <li>bookType(p=3)->army manual</li>
+    <li>bookType(p=2)->tactical handbook</li>
+    <li>bookType(p=1)->combat guide</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [intro] [conceptExploration] [writingQualitySentence] [impactStatement] [ending] [writingQualityAdjective] [bookType] [greater_than] [less_than] [excellentDesc] [excellentExtra] [decentDesc] [decentExtra] [awfulDesc] [awfulExtra] -->
+  <ABooks_ArmyManual_Description.rulePack.rulesStrings>
+    <li>desc-&gt;[intro] [conceptExploration]. [writingQualitySentence]. [impactStatement].[ending]</li>
+    <li>ending-&gt;\n\nCe manuel offre des enseignements inestimables pour préparer les forces de votre colonie, mais il est consommé après l'étude.</li>
+    <li>intro-&gt;Un [bookType] [writingQualityAdjective] consacré</li>
+    <li>intro-&gt;Ce recueil [writingQualityAdjective] est consacré</li>
+    <li>intro-&gt;Un exposé [writingQualityAdjective] consacré</li>
+    <li>intro-&gt;Un [bookType] soigneusement établi, consacré</li>
+    <li>conceptExploration-&gt;aux fondamentaux du combat organisé et de la survie</li>
+    <li>conceptExploration-&gt;aux stratégies tactiques pour déjouer et user n'importe quel ennemi</li>
+    <li>conceptExploration-&gt;aux techniques de guerre essentielles et à leurs applications pratiques</li>
+    <li>conceptExploration-&gt;à l'art complexe de la défense et de l'attaque coordonnées</li>
+    <li>conceptExploration-&gt;à la survie sur le champ de bataille et aux principes du commandement</li>
+    <li>conceptExploration-&gt;aux principes avancés de la planification tactique et opérationnelle</li>
+    <li>impactStatement(quality[greater_than]1)-&gt;Il donne aux chefs les outils pour transformer le chaos en victoire</li>
+    <li>impactStatement(quality[greater_than]1)-&gt;Ses leçons renforceront les capacités défensives et offensives de n'importe quelle colonie</li>
+    <li>impactStatement(quality[greater_than]1)-&gt;Ce manuel transforme la milice la plus désorganisée en une force stratégique</li>
+    <li>impactStatement(quality[greater_than]1)-&gt;Il fournit des conseils essentiels pour survivre et dominer sur le champ de bataille</li>
+    <li>impactStatement(quality[greater_than]1)-&gt;Avec ce savoir, les colonies seront prêtes à affronter les adversaires les plus coriaces</li>
+    <li>impactStatement(quality[less_than]2)-&gt;Ses instructions décousues risquent d'embrouiller plus que d'aider les chefs en herbe</li>
+    <li>impactStatement(quality[less_than]2)-&gt;Tentative de stratégie malavisée, ce manuel laisse beaucoup à désirer sur le champ de bataille</li>
+    <li>impactStatement(quality[less_than]2)-&gt;On y trouve quelques bons conseils, mais enfouis sous une mer de contradictions</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement conçu</li>
+    <li>writingQualityAdjective(quality==5)-&gt;brillant et perspicace</li>
+    <li>writingQualityAdjective(quality==4)-&gt;stimulant et précis</li>
+    <li>writingQualityAdjective(quality==3)-&gt;fonctionnel mais sans inspiration</li>
+    <li>writingQualityAdjective(quality==2)-&gt;médiocre</li>
+    <li>writingQualityAdjective(quality==1)-&gt;à peine compréhensible</li>
+    <li>writingQualityAdjective(quality==0)-&gt;en désordre complet</li>
+    <li>writingQualitySentence(quality[greater_than]3)-&gt;C'est [excellentDesc] [excellentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]4,quality[greater_than]1)-&gt;C'est [decentDesc] [decentExtra]</li>
+    <li>writingQualitySentence(quality[less_than]2)-&gt;C'est [awfulDesc] [awfulExtra]</li>
+    <li>excellentDesc-&gt;un guide de référence en tactique militaire et en survie</li>
+    <li>excellentDesc-&gt;une ressource inestimable pour les colonies menacées</li>
+    <li>excellentDesc-&gt;une étude complète de la planification stratégique et tactique</li>
+    <li>excellentExtra-&gt;qui apporte clarté et conseils concrets à tout chef</li>
+    <li>excellentExtra-&gt;qui inspire confiance même dans les situations les plus désespérées</li>
+    <li>decentDesc-&gt;un guide correct des bases du champ de bataille</li>
+    <li>decentDesc-&gt;un ouvrage utile mais inégal sur la stratégie</li>
+    <li>decentDesc-&gt;une tentative moyenne d'expliquer des tactiques de combat avancées</li>
+    <li>decentExtra-&gt;qui manque de profondeur sur des points cruciaux</li>
+    <li>decentExtra-&gt;, même si ses exemples sont parfois obscurs</li>
+    <li>awfulDesc-&gt;un mélange déroutant de conseils dépassés et irréalistes</li>
+    <li>awfulDesc-&gt;une tentative mal écrite de traiter de tactique militaire</li>
+    <li>awfulDesc-&gt;un fouillis chaotique d'idées vagues et de stratégies contradictoires</li>
+    <li>awfulExtra-&gt;totalement inutile pour préparer sérieusement une bataille</li>
+    <li>awfulExtra-&gt;qui risque de faire plus de mal que de bien au combat</li>
+    <li>bookType(p=3)-&gt;traité militaire</li>
+    <li>bookType(p=3)-&gt;manuel militaire</li>
+    <li>bookType(p=2)-&gt;manuel tactique</li>
+    <li>bookType(p=1)-&gt;guide de combat</li>
+  </ABooks_ArmyManual_Description.rulePack.rulesStrings>
+
+</LanguageData>

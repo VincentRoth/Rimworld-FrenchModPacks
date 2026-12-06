@@ -1,0 +1,304 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.label>avorton de chair</GR_Fleshling.label>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.labelPlural>avortons de chair</GR_Fleshling.labelPlural>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.labelMale>avorton de chair</GR_Fleshling.labelMale>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.labelMalePlural>avortons de chair</GR_Fleshling.labelMalePlural>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.labelFemale>avorton de chair</GR_Fleshling.labelFemale>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.labelFemalePlural>avortons de chair</GR_Fleshling.labelFemalePlural>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.lifeStages.0.label>avorton de chair</GR_Fleshling.lifeStages.0.label>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.lifeStages.0.labelPlural>avortons de chair</GR_Fleshling.lifeStages.0.labelPlural>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.lifeStages.0.labelMale>avorton de chair</GR_Fleshling.lifeStages.0.labelMale>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.lifeStages.0.labelMalePlural>avortons de chair</GR_Fleshling.lifeStages.0.labelMalePlural>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.lifeStages.0.labelFemale>avorton de chair</GR_Fleshling.lifeStages.0.labelFemale>
+
+  <!-- EN: fleshling -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Fleshling.lifeStages.0.labelFemalePlural>avortons de chair</GR_Fleshling.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.label>abomination de chair aberrante</GR_AberrantFleshbeast.label>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.labelPlural>abominations de chair aberrantes</GR_AberrantFleshbeast.labelPlural>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.labelMale>abomination de chair aberrante</GR_AberrantFleshbeast.labelMale>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.labelMalePlural>abominations de chair aberrantes</GR_AberrantFleshbeast.labelMalePlural>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.labelFemale>abomination de chair aberrante</GR_AberrantFleshbeast.labelFemale>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.labelFemalePlural>abominations de chair aberrantes</GR_AberrantFleshbeast.labelFemalePlural>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.lifeStages.0.label>abomination de chair aberrante</GR_AberrantFleshbeast.lifeStages.0.label>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.lifeStages.0.labelPlural>abominations de chair aberrantes</GR_AberrantFleshbeast.lifeStages.0.labelPlural>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.lifeStages.0.labelMale>abomination de chair aberrante</GR_AberrantFleshbeast.lifeStages.0.labelMale>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.lifeStages.0.labelMalePlural>abominations de chair aberrantes</GR_AberrantFleshbeast.lifeStages.0.labelMalePlural>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.lifeStages.0.labelFemale>abomination de chair aberrante</GR_AberrantFleshbeast.lifeStages.0.labelFemale>
+
+  <!-- EN: aberrant fleshbeast -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <GR_AberrantFleshbeast.lifeStages.0.labelFemalePlural>abominations de chair aberrantes</GR_AberrantFleshbeast.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.label>monstruosité de chair</GR_FleshMonstrosity.label>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.labelPlural>monstruosités de chair</GR_FleshMonstrosity.labelPlural>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.labelMale>monstruosité de chair</GR_FleshMonstrosity.labelMale>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.labelMalePlural>monstruosités de chair</GR_FleshMonstrosity.labelMalePlural>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.labelFemale>monstruosité de chair</GR_FleshMonstrosity.labelFemale>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.labelFemalePlural>monstruosités de chair</GR_FleshMonstrosity.labelFemalePlural>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.lifeStages.0.label>monstruosité de chair</GR_FleshMonstrosity.lifeStages.0.label>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.lifeStages.0.labelPlural>monstruosités de chair</GR_FleshMonstrosity.lifeStages.0.labelPlural>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.lifeStages.0.labelMale>monstruosité de chair</GR_FleshMonstrosity.lifeStages.0.labelMale>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.lifeStages.0.labelMalePlural>monstruosités de chair</GR_FleshMonstrosity.lifeStages.0.labelMalePlural>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.lifeStages.0.labelFemale>monstruosité de chair</GR_FleshMonstrosity.lifeStages.0.labelFemale>
+
+  <!-- EN: flesh monstrosity -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_FleshMonstrosity.lifeStages.0.labelFemalePlural>monstruosités de chair</GR_FleshMonstrosity.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.label>excroissance de chair</GR_FleshGrowth.label>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.labelPlural>excroissances de chair</GR_FleshGrowth.labelPlural>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.labelMale>excroissance de chair</GR_FleshGrowth.labelMale>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.labelMalePlural>excroissances de chair</GR_FleshGrowth.labelMalePlural>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.labelFemale>excroissance de chair</GR_FleshGrowth.labelFemale>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.labelFemalePlural>excroissances de chair</GR_FleshGrowth.labelFemalePlural>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.lifeStages.0.label>excroissance de chair</GR_FleshGrowth.lifeStages.0.label>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.lifeStages.0.labelPlural>excroissances de chair</GR_FleshGrowth.lifeStages.0.labelPlural>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.lifeStages.0.labelMale>excroissance de chair</GR_FleshGrowth.lifeStages.0.labelMale>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.lifeStages.0.labelMalePlural>excroissances de chair</GR_FleshGrowth.lifeStages.0.labelMalePlural>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.lifeStages.0.labelFemale>excroissance de chair</GR_FleshGrowth.lifeStages.0.labelFemale>
+
+  <!-- EN: flesh growth -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_FleshGrowth.lifeStages.0.labelFemalePlural>excroissances de chair</GR_FleshGrowth.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.label>mouches de chair</GR_FleshFlies.label>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.labelPlural>mouches de chair</GR_FleshFlies.labelPlural>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.labelMale>mouches de chair</GR_FleshFlies.labelMale>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.labelMalePlural>mouches de chair</GR_FleshFlies.labelMalePlural>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.labelFemale>mouches de chair</GR_FleshFlies.labelFemale>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.labelFemalePlural>mouches de chair</GR_FleshFlies.labelFemalePlural>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.lifeStages.0.label>mouches de chair</GR_FleshFlies.lifeStages.0.label>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.lifeStages.0.labelPlural>mouches de chair</GR_FleshFlies.lifeStages.0.labelPlural>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.lifeStages.0.labelMale>mouches de chair</GR_FleshFlies.lifeStages.0.labelMale>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.lifeStages.0.labelMalePlural>mouches de chair</GR_FleshFlies.lifeStages.0.labelMalePlural>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.lifeStages.0.labelFemale>mouches de chair</GR_FleshFlies.lifeStages.0.labelFemale>
+
+  <!-- EN: flesh flies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_FleshFlies.lifeStages.0.labelFemalePlural>mouches de chair</GR_FleshFlies.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

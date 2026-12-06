@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>title->[intro] [coreConcept]</li>
+    <li>title->[coreConcept] [suffix]</li>
+    <li>intro->Archotech</li>
+    <li>intro->Ignis</li>
+    <li>intro->Pyro</li>
+    <li>intro->Infernal</li>
+    <li>intro->Eternal</li>
+    <li>intro->Flamebound</li>
+    <li>intro->Promethean</li>
+    <li>intro->Molten</li>
+    <li>intro->Solar</li>
+    <li>intro->Vulcanic</li>
+    <li>coreConcept->Codex</li>
+    <li>coreConcept->Tome</li>
+    <li>coreConcept->Manual</li>
+    <li>coreConcept->Cipher</li>
+    <li>coreConcept->Protocol</li>
+    <li>coreConcept->Algorithm</li>
+    <li>coreConcept->Archive</li>
+    <li>coreConcept->Compendium</li>
+    <li>coreConcept->Log</li>
+    <li>coreConcept->Blueprint</li>
+    <li>coreConcept->Manifest</li>
+    <li>coreConcept->Matrix</li>
+    <li>suffix->of the Pyre</li>
+    <li>suffix->of Eternal Flame</li>
+    <li>suffix->of Ignition</li>
+    <li>suffix->of Emberkind</li>
+    <li>suffix->of Solar Wrath</li>
+    <li>suffix->of Firelink</li>
+    <li>suffix->of Infernal Code</li>
+    <li>suffix->of Radiant Sparks</li>
+    <li>suffix->of Archonic Blaze</li>
+    <li>suffix->of Volcanic Power</li>
+    <li>suffix->of Rebirth</li>
+    <li>suffix->of Plasma Logic</li>
+    <li>suffix->of Quantum Flame</li>
+    <li>suffix->of Ember Protocol</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [intro] [coreConcept] [suffix] -->
+  <ABooks_TomeOfFire_Namer.rulePack.rulesStrings>
+    <li>title-&gt;[coreConcept] [intro]</li>
+    <li>title-&gt;[coreConcept] [suffix]</li>
+    <li>intro-&gt;archotech</li>
+    <li>intro-&gt;ignis</li>
+    <li>intro-&gt;pyro</li>
+    <li>intro-&gt;infernal</li>
+    <li>intro-&gt;éternel</li>
+    <li>intro-&gt;lié aux flammes</li>
+    <li>intro-&gt;prométhéen</li>
+    <li>intro-&gt;en fusion</li>
+    <li>intro-&gt;solaire</li>
+    <li>intro-&gt;volcanique</li>
+    <li>coreConcept-&gt;Codex</li>
+    <li>coreConcept-&gt;Tome</li>
+    <li>coreConcept-&gt;Manuel</li>
+    <li>coreConcept-&gt;Chiffre</li>
+    <li>coreConcept-&gt;Protocole</li>
+    <li>coreConcept-&gt;Algorithme</li>
+    <li>coreConcept-&gt;Fonds</li>
+    <li>coreConcept-&gt;Recueil</li>
+    <li>coreConcept-&gt;Journal</li>
+    <li>coreConcept-&gt;Plan</li>
+    <li>coreConcept-&gt;Manifeste</li>
+    <li>coreConcept-&gt;Schéma</li>
+    <li>suffix-&gt;du bûcher</li>
+    <li>suffix-&gt;de la flamme éternelle</li>
+    <li>suffix-&gt;de l'embrasement</li>
+    <li>suffix-&gt;du peuple des braises</li>
+    <li>suffix-&gt;du courroux solaire</li>
+    <li>suffix-&gt;du lien de feu</li>
+    <li>suffix-&gt;du code infernal</li>
+    <li>suffix-&gt;des étincelles radieuses</li>
+    <li>suffix-&gt;du brasier archonique</li>
+    <li>suffix-&gt;de la puissance volcanique</li>
+    <li>suffix-&gt;de la renaissance</li>
+    <li>suffix-&gt;de la logique du plasma</li>
+    <li>suffix-&gt;de la flamme quantique</li>
+    <li>suffix-&gt;du protocole des braises</li>
+  </ABooks_TomeOfFire_Namer.rulePack.rulesStrings>
+
+</LanguageData>

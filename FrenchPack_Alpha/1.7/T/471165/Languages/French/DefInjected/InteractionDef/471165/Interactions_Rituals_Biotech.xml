@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: embrace the deep rhetoric -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AM_Speech_DirtmoleConversion.label>discours de l'appel des profondeurs</AM_Speech_DirtmoleConversion.label>
+
+  <!-- EN: 
+    <li>r_logentry->[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic->the body being reshaped for life beneath the earth</li>
+    <li>speechtopic->the growth of powerful claws made for digging</li>
+    <li>speechtopic->the strengthening of the body to endure the deep earth</li>
+    <li>speechtopic->the thickening of the skin to withstand the harshness of the underground</li>
+    <li>speechtopic->the sharpening of the senses to navigate through darkness</li>
+    <li>speechtopic->the transformation of the limbs for burrowing through solid earth</li>
+    <li>speechtopic->the reshaping of the body into the form of a dirtmole</li>
+    <li>speechtopic->the loss of the fragile traits of the surface-dwelling body</li>
+    <li>speechtopic->the initiate's body becoming suited to life in the deep</li>
+    <li>speechtopic(p=0.25)->embracing the physical transformation into a dirtmole</li>
+    <li>speechtopic(p=0.25)->leaving the weakness of the surface behind</li>
+    <li>speechtopic(p=0.25)->becoming one with the earth below</li>
+    <li>speechtopic(p=0.25)->accepting the body that belongs beneath the earth</li>
+   -->
+  <!-- Conserver tels quels : [INITIATOR_nameDef] [spokeof] [speechtopic] -->
+  <AM_Speech_DirtmoleConversion.logRulesInitiator.rulesStrings>
+    <li>r_logentry-&gt;[INITIATOR_nameDef] [spokeof] [speechtopic].</li>
+    <li>speechtopic-&gt;du corps remodelé pour vivre sous la terre</li>
+    <li>speechtopic-&gt;de la pousse de puissantes griffes faites pour creuser</li>
+    <li>speechtopic-&gt;du renforcement du corps pour endurer les profondeurs de la terre</li>
+    <li>speechtopic-&gt;de l'épaississement de la peau pour résister à la dureté du monde souterrain</li>
+    <li>speechtopic-&gt;de l'affûtage des sens pour se repérer dans l'obscurité</li>
+    <li>speechtopic-&gt;de la transformation des membres pour fouir la terre ferme</li>
+    <li>speechtopic-&gt;du remodelage du corps en homme-taupe</li>
+    <li>speechtopic-&gt;de la perte des fragiles traits du corps des habitants de la surface</li>
+    <li>speechtopic-&gt;du corps de l'initié qui s'adapte à la vie dans les profondeurs</li>
+    <li>speechtopic(p=0.25)-&gt;de l'acceptation de la transformation physique en homme-taupe</li>
+    <li>speechtopic(p=0.25)-&gt;de l'abandon de la faiblesse de la surface</li>
+    <li>speechtopic(p=0.25)-&gt;de l'union avec la terre d'en bas</li>
+    <li>speechtopic(p=0.25)-&gt;de l'acceptation du corps qui appartient au monde souterrain</li>
+  </AM_Speech_DirtmoleConversion.logRulesInitiator.rulesStrings>
+
+</LanguageData>

@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: hand cannon -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 11) max=26 -->
+  <VFEM2_Matchlocks.label>canon à main</VFEM2_Matchlocks.label>
+  <!-- EN: Craft crude handheld gunpowder tubes that launch devastating shot at short range. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VFEM2_Matchlocks.description>Vous permet de fabriquer de grossiers tubes à poudre portatifs qui tirent des projectiles dévastateurs à courte portée.</VFEM2_Matchlocks.description>
+  <!-- EN: 
+    <li>subject->hand cannons</li>
+    <li>subject_story->made crude handheld gunpowder weapons reliable enough for the field</li>
+    <li>subject_story->brought thunderous short-range firearms into battle</li>
+    <li>subject_story->learned to cast and brace early portable gun barrels</li>
+    <li>subject_gerund->crafting hand cannons</li>
+   -->
+  <VFEM2_Matchlocks.generalRules.rulesStrings>
+    <li>subject-&gt;les canons à main</li>
+    <li>subject_story-&gt;a rendu de grossières armes à poudre portatives assez fiables pour le terrain</li>
+    <li>subject_story-&gt;a introduit au combat de tonitruantes armes à feu à courte portée</li>
+    <li>subject_story-&gt;a appris à couler et à renforcer les premiers canons d'armes portatives</li>
+    <li>subject_gerund-&gt;la fabrication de canons à main</li>
+  </VFEM2_Matchlocks.generalRules.rulesStrings></LanguageData>

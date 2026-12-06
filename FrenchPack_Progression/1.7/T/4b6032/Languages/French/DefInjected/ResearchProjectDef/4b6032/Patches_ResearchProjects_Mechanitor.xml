@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Mechanoids -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <!-- FR du jeu de base : mechtech basique -->
+  <BasicMechtech.label>mécanoïdes</BasicMechtech.label>
+
+  <!-- EN: Large mech gestator -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 19) max=26 -->
+  <!-- FR du jeu de base : mechtech améliorée -->
+  <StandardMechtech.label>grand gestator</StandardMechtech.label>
+
+  <!-- EN: Subcore ripscanner -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <!-- FR du jeu de base : mechtech avancée -->
+  <HighMechtech.label>extrudeur de sous-noyau</HighMechtech.label>
+
+</LanguageData>

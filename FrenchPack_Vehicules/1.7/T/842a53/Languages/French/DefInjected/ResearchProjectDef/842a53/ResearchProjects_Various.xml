@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Learn to build fancy, classic cars such as the springbok. In order to research this project, a springbok wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_ClassicCars.description>Vous apprend à construire des voitures de collection élégantes comme la Springbok. Pour rechercher ce projet, il faut trouver et restaurer une épave de Springbok.</VVE_ClassicCars.description>
+  <!-- EN: light armored vehicles -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 22) max=26 -->
+  <VVE_LightArmoredVehicles.label>véhicules blindés légers</VVE_LightArmoredVehicles.label>
+  <!-- EN: Learn to build light armored vehicles such as the paladin or the badger, that can transport soldiers efficiently and effectively whilst providing them with fire support. In order to research this project, a paladin or badger wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_LightArmoredVehicles.description>Vous apprend à construire des véhicules blindés légers comme le Paladin ou le Badger, qui transportent efficacement les soldats tout en leur fournissant un appui-feu. Pour rechercher ce projet, il faut trouver et restaurer une épave de Paladin ou de Badger.</VVE_LightArmoredVehicles.description>
+  <!-- EN: Learn to build offroad jeeps such as the nomad, that can traverse any terrain with ease. In order to research this project, a nomad wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_OffroadJeeps.description>Vous apprend à construire des jeeps tout-terrain comme le Nomad, capables de traverser facilement tous les terrains. Pour rechercher ce projet, il faut trouver et restaurer une épave de Nomad.</VVE_OffroadJeeps.description></LanguageData>

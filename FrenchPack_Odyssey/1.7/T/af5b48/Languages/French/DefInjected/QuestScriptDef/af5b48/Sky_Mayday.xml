@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Mayday from [shipName]</li>
+    <li>questName->Distress call from [shipName]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] -->
+  <AsuNib_Sky_Mayday.questNameRules.rulesStrings>
+    <li>questName-&gt;Mayday : [shipName]</li>
+    <li>questName-&gt;Appel de détresse : [shipName]</li>
+  </AsuNib_Sky_Mayday.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(skyTorn==false)->[skyOpening]\n\n[skyCrew]\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)->[skyOpening] The rift could not hold all of the ship. Part of the hull came through. The rest is gone.\n\n[skyCrew]\n\n[skyInstruction]</li>
+    <li>skyOpening->We have intercepted a distress call from [shipName], a gravship adrift in orbit. It came through an archotech rift with its crew alive. Its life support is failing.</li>
+    <li>skyCrew(crewOne==true)->The one person aboard is from [colonyName], a colony from another world. A salvager gravship, [enemyShipName], is closing on the ship. It will reach it in [maydayTime].</li>
+    <li>skyCrew(crewOne==false)->The [crewCount] people aboard are from [colonyName], a colony from another world. A salvager gravship, [enemyShipName], is closing on the ship. It will reach it in [maydayTime].</li>
+    <li>skyInstruction->Fly to [shipName] before the salvagers board it. Drive them off and the survivors may join you. Turn on the crew to take the ship for yourself. Stay clear and strip whatever is left.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [skyOpening] [skyCrew] [skyInstruction] [shipName] [colonyName] [enemyShipName] [maydayTime] [crewCount] -->
+  <AsuNib_Sky_Mayday.questDescriptionRules.rulesStrings>
+    <li>questDescription(skyTorn==false)-&gt;[skyOpening]\n\n[skyCrew]\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)-&gt;[skyOpening] La faille n'a pas pu retenir tout le vaisseau. Une partie de la coque est passée. Le reste a disparu.\n\n[skyCrew]\n\n[skyInstruction]</li>
+    <li>skyOpening-&gt;Nous avons intercepté un appel de détresse de [shipName], un vaisseau à la dérive en orbite. Il a traversé une faille archotech avec son équipage en vie. Son système de survie défaille.</li>
+    <li>skyCrew(crewOne==true)-&gt;La seule personne à bord appartient à [colonyName], une colonie d'un autre monde. Un vaisseau de récupérateurs, [enemyShipName], se rapproche. Il l'atteindra dans [maydayTime].</li>
+    <li>skyCrew(crewOne==false)-&gt;Les [crewCount] personnes à bord appartiennent à [colonyName], une colonie d'un autre monde. Un vaisseau de récupérateurs, [enemyShipName], se rapproche. Il l'atteindra dans [maydayTime].</li>
+    <li>skyInstruction-&gt;Rejoignez [shipName] avant que les pilleurs ne l'abordent. Repoussez-les et les survivants pourraient vous rejoindre. Retournez-vous contre l'équipage pour prendre le vaisseau. Restez à l'écart et dépouillez ce qu'il en reste.</li>
+  </AsuNib_Sky_Mayday.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Salvagers have stripped [shipName] bare. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] [resolvedQuestName] -->
+  <AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des récupérateurs ont dépouillé [shipName] jusqu'à l'os. La quête [resolvedQuestName] a expiré.</AsuNib_Sky_Mayday.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

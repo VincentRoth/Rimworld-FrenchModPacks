@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->[excerpt]\n\n[qualityStatement][ending]</li>
+    <li>desc->[excerpt]\n\n[writingQualitySentence][ending]</li>
+    <li>excerpt->"Behold, O seeker, the [randAstralDescriptor] dance of the heavens, where the [astralSign] foretells the coming of [mysticEvent]."</li>
+    <li>excerpt->"Within these hallowed pages lies the truth of the [randAstralDescriptor] firmament, where [celestialBeing] weaves the tapestry of fate."</li>
+    <li>excerpt->"Mark this: [astralSign] rises as [celestialBeing] whispers secrets only the bold dare to grasp."</li>
+    <li>excerpt->"Writ in [randMaterial], this tome calls forth [mysticEvent], casting shadows and light in equal measure."</li>
+    <li>excerpt->"Through the veil of the [randAstralDescriptor] night, the [celestialPhenomenon] guides the worthy toward enlightenment and [mysticEvent]."</li>
+    <li>excerpt->"Dare ye trust the portents of [astralSign]? For the [celestialPhenomenon] carries whispers of [mysticEvent] to those who seek the [randAstralDescriptor] truth."</li>
+    <li>qualityStatement(quality==6)->The tome exudes an aura of divine clarity, rendering its prophecies undeniable.</li>
+    <li>qualityStatement(quality==5)->Its foretellings, while cryptic, resonate with undeniable power and wisdom.</li>
+    <li>qualityStatement(quality==4)->Though veiled in mystic riddles, the book’s prophecies hold a curious charm.</li>
+    <li>qualityStatement(quality==3)->Its omens, though eccentric, offer intriguing glimpses into celestial truths.</li>
+    <li>qualityStatement(quality==2)->Clouded by ramblings, the prophecies waver between insight and folly.</li>
+    <li>qualityStatement(quality==1)->A baffling jumble of absurdity, its "portents" inspire little but confusion.</li>
+    <li>qualityStatement(quality==0)->An incoherent mess, its so-called "portents" are laughable at best.</li>
+    <li>writingQualitySentence(quality==6)->A masterful blend of poetic mysticism and prophetic authority.</li>
+    <li>writingQualitySentence(quality==5)->A captivating exploration of cosmic mysteries, deftly woven together.</li>
+    <li>writingQualitySentence(quality==4)->An engaging, if occasionally obtuse, narrative of celestial lore.</li>
+    <li>writingQualitySentence(quality==3)->A serviceable collection of musings on the heavens, if overly ornate.</li>
+    <li>writingQualitySentence(quality==2)->Unpolished and uneven, but faint sparks of insight persist.</li>
+    <li>writingQualitySentence(quality==1)->Riddled with verbosity and confusion, it struggles to inspire.</li>
+    <li>writingQualitySentence(quality==0)->A chaotic and unintelligible diatribe of celestial nonsense.</li>
+    <li>ending->\n\nUpon reading, this book will trigger a random astronomical incident and inspire awe, granting a mood boost proportional to its quality.</li>
+    <li>randAstralDescriptor->shimmering</li>
+    <li>randAstralDescriptor->enigmatic</li>
+    <li>randAstralDescriptor->ethereal</li>
+    <li>randAstralDescriptor->ancient</li>
+    <li>randAstralDescriptor->luminescent</li>
+    <li>randAstralDescriptor->celestial</li>
+    <li>randAstralDescriptor->esoteric</li>
+    <li>astralSign->Ecliptic Wyrm</li>
+    <li>astralSign->Starward Serpent</li>
+    <li>astralSign->Void's Herald</li>
+    <li>astralSign->Luminous Harbinger</li>
+    <li>astralSign->Comet of Destiny</li>
+    <li>mysticEvent->great awakenings</li>
+    <li>mysticEvent->chaos and order intertwined</li>
+    <li>mysticEvent->the illumination of truth</li>
+    <li>mysticEvent->a herald of cosmic change</li>
+    <li>mysticEvent->revelations beyond mortal grasp</li>
+    <li>celestialBeing->the Starforged Seer</li>
+    <li>celestialBeing->the Cosmic Weaver</li>
+    <li>celestialBeing->the Luminary of Ages</li>
+    <li>celestialBeing->the Voidwatcher</li>
+    <li>celestialBeing->the Stellar Oracle</li>
+    <li>celestialPhenomenon->auroras</li>
+    <li>celestialPhenomenon->eclipses</li>
+    <li>celestialPhenomenon->meteoric showers</li>
+    <li>celestialPhenomenon->solar flares</li>
+    <li>celestialPhenomenon->falling stars</li>
+    <li>randMaterial->stardust ink</li>
+    <li>randMaterial->crystalline parchment</li>
+    <li>randMaterial->voidsteel</li>
+    <li>randMaterial->auric vellum</li>
+    <li>randMaterial->lunar bindings</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [excerpt] [qualityStatement] [ending] [writingQualitySentence] [randAstralDescriptor] [astralSign] [mysticEvent] [celestialBeing] [randMaterial] [celestialPhenomenon] -->
+  <ABooks_BookOfPortents_Description.rulePack.rulesStrings>
+    <li>desc-&gt;[excerpt]\n\n[qualityStatement][ending]</li>
+    <li>desc-&gt;[excerpt]\n\n[writingQualitySentence][ending]</li>
+    <li>excerpt-&gt;« Contemple, ô chercheur, la danse [randAstralDescriptor] des cieux, où [astralSign] annonce la venue de [mysticEvent]. »</li>
+    <li>excerpt-&gt;« En ces pages sacrées repose la vérité du firmament [randAstralDescriptor], où [celestialBeing] tisse la tapisserie du destin. »</li>
+    <li>excerpt-&gt;« Prends garde ! [astralSign] se lève tandis que [celestialBeing] murmure des secrets que seuls les audacieux osent saisir. »</li>
+    <li>excerpt-&gt;« Écrit à [randMaterial], ce tome appelle [mysticEvent], projetant ombre et lumière à parts égales. »</li>
+    <li>excerpt-&gt;« À travers le voile de la nuit [randAstralDescriptor], les [celestialPhenomenon] guident les dignes vers l'illumination et [mysticEvent]. »</li>
+    <li>excerpt-&gt;« Oseras-tu te fier aux présages de [astralSign] ? Car les [celestialPhenomenon] portent les murmures de [mysticEvent] à ceux qui cherchent la vérité [randAstralDescriptor]. »</li>
+    <li>qualityStatement(quality==6)-&gt;Le tome dégage une aura de clarté divine qui rend ses prophéties indéniables.</li>
+    <li>qualityStatement(quality==5)-&gt;Ses prédictions, bien que cryptiques, résonnent d'une puissance et d'une sagesse indéniables.</li>
+    <li>qualityStatement(quality==4)-&gt;Bien que voilées d'énigmes mystiques, les prophéties du livre ont un charme curieux.</li>
+    <li>qualityStatement(quality==3)-&gt;Ses présages, bien qu'excentriques, offrent d'intrigants aperçus de vérités célestes.</li>
+    <li>qualityStatement(quality==2)-&gt;Noyées dans des divagations, les prophéties hésitent entre clairvoyance et folie.</li>
+    <li>qualityStatement(quality==1)-&gt;Un fatras déroutant d'absurdités, dont les « présages » n'inspirent guère que la confusion.</li>
+    <li>qualityStatement(quality==0)-&gt;Un fouillis incohérent, dont les soi-disant « présages » sont au mieux risibles.</li>
+    <li>writingQualitySentence(quality==6)-&gt;Un mélange magistral de mysticisme poétique et d'autorité prophétique.</li>
+    <li>writingQualitySentence(quality==5)-&gt;Une exploration captivante des mystères cosmiques, habilement tissée.</li>
+    <li>writingQualitySentence(quality==4)-&gt;Un récit prenant, quoique parfois obscur, du savoir céleste.</li>
+    <li>writingQualitySentence(quality==3)-&gt;Un recueil correct de réflexions sur les cieux, quoique trop ampoulé.</li>
+    <li>writingQualitySentence(quality==2)-&gt;Brut et inégal, mais de faibles étincelles de clairvoyance persistent.</li>
+    <li>writingQualitySentence(quality==1)-&gt;Truffé de verbiage et de confusion, il peine à inspirer.</li>
+    <li>writingQualitySentence(quality==0)-&gt;Une diatribe chaotique et inintelligible de balivernes célestes.</li>
+    <li>ending-&gt;\n\nÀ sa lecture, ce livre déclenche un événement astronomique au hasard et suscite l'émerveillement, avec un bonus d'humeur proportionnel à sa qualité.</li>
+    <li>randAstralDescriptor-&gt;chatoyante</li>
+    <li>randAstralDescriptor-&gt;énigmatique</li>
+    <li>randAstralDescriptor-&gt;éthérée</li>
+    <li>randAstralDescriptor-&gt;ancienne</li>
+    <li>randAstralDescriptor-&gt;luminescente</li>
+    <li>randAstralDescriptor-&gt;céleste</li>
+    <li>randAstralDescriptor-&gt;ésotérique</li>
+    <li>astralSign-&gt;le Wyrm de l'écliptique</li>
+    <li>astralSign-&gt;le Serpent des étoiles</li>
+    <li>astralSign-&gt;le Héraut du néant</li>
+    <li>astralSign-&gt;le Présage lumineux</li>
+    <li>astralSign-&gt;la Comète du destin</li>
+    <li>mysticEvent-&gt;grands éveils</li>
+    <li>mysticEvent-&gt;chaos et ordre entremêlés</li>
+    <li>mysticEvent-&gt;l'illumination de la vérité</li>
+    <li>mysticEvent-&gt;changements cosmiques</li>
+    <li>mysticEvent-&gt;révélations au-delà de l'entendement mortel</li>
+    <li>celestialBeing-&gt;le Voyant forgé d'étoiles</li>
+    <li>celestialBeing-&gt;le Tisserand cosmique</li>
+    <li>celestialBeing-&gt;la Lumière des âges</li>
+    <li>celestialBeing-&gt;le Guetteur du néant</li>
+    <li>celestialBeing-&gt;l'Oracle stellaire</li>
+    <li>celestialPhenomenon-&gt;aurores</li>
+    <li>celestialPhenomenon-&gt;éclipses</li>
+    <li>celestialPhenomenon-&gt;pluies de météores</li>
+    <li>celestialPhenomenon-&gt;éruptions solaires</li>
+    <li>celestialPhenomenon-&gt;étoiles filantes</li>
+    <li>randMaterial-&gt;l'encre de poussière d'étoile</li>
+    <li>randMaterial-&gt;l'encre sur parchemin cristallin</li>
+    <li>randMaterial-&gt;l'acier du néant</li>
+    <li>randMaterial-&gt;l'encre d'or sur vélin</li>
+    <li>randMaterial-&gt;l'encre lunaire</li>
+  </ABooks_BookOfPortents_Description.rulePack.rulesStrings>
+
+</LanguageData>

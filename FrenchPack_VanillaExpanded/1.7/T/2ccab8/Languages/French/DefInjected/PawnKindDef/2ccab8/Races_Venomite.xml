@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.label>vénomite</VFEI2_Venomite.label>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.labelPlural>vénomites</VFEI2_Venomite.labelPlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.labelMale>vénomite</VFEI2_Venomite.labelMale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.labelMalePlural>vénomites</VFEI2_Venomite.labelMalePlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.labelFemale>vénomite</VFEI2_Venomite.labelFemale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.labelFemalePlural>vénomites</VFEI2_Venomite.labelFemalePlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.0.label>vénomite</VFEI2_Venomite.lifeStages.0.label>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.1.label>vénomite</VFEI2_Venomite.lifeStages.1.label>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.2.label>vénomite</VFEI2_Venomite.lifeStages.2.label>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.0.labelPlural>vénomites</VFEI2_Venomite.lifeStages.0.labelPlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.1.labelPlural>vénomites</VFEI2_Venomite.lifeStages.1.labelPlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.2.labelPlural>vénomites</VFEI2_Venomite.lifeStages.2.labelPlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.0.labelMale>vénomite</VFEI2_Venomite.lifeStages.0.labelMale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.1.labelMale>vénomite</VFEI2_Venomite.lifeStages.1.labelMale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.2.labelMale>vénomite</VFEI2_Venomite.lifeStages.2.labelMale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.0.labelMalePlural>vénomites</VFEI2_Venomite.lifeStages.0.labelMalePlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.1.labelMalePlural>vénomites</VFEI2_Venomite.lifeStages.1.labelMalePlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.2.labelMalePlural>vénomites</VFEI2_Venomite.lifeStages.2.labelMalePlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.0.labelFemale>vénomite</VFEI2_Venomite.lifeStages.0.labelFemale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.1.labelFemale>vénomite</VFEI2_Venomite.lifeStages.1.labelFemale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.2.labelFemale>vénomite</VFEI2_Venomite.lifeStages.2.labelFemale>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.0.labelFemalePlural>vénomites</VFEI2_Venomite.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.1.labelFemalePlural>vénomites</VFEI2_Venomite.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: venomite -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VFEI2_Venomite.lifeStages.2.labelFemalePlural>vénomites</VFEI2_Venomite.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

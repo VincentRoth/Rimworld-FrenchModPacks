@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.label>sanguinarius</AM_Mech_Sanguinarius.label>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.labelPlural>sanguinarius</AM_Mech_Sanguinarius.labelPlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.labelMale>sanguinarius</AM_Mech_Sanguinarius.labelMale>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.labelMalePlural>sanguinarius</AM_Mech_Sanguinarius.labelMalePlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.labelFemale>sanguinarius</AM_Mech_Sanguinarius.labelFemale>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.labelFemalePlural>sanguinarius</AM_Mech_Sanguinarius.labelFemalePlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.0.label>sanguinarius</AM_Mech_Sanguinarius.lifeStages.0.label>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.1.label>sanguinarius</AM_Mech_Sanguinarius.lifeStages.1.label>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.0.labelPlural>sanguinarius</AM_Mech_Sanguinarius.lifeStages.0.labelPlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.1.labelPlural>sanguinarius</AM_Mech_Sanguinarius.lifeStages.1.labelPlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.0.labelMale>sanguinarius</AM_Mech_Sanguinarius.lifeStages.0.labelMale>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.1.labelMale>sanguinarius</AM_Mech_Sanguinarius.lifeStages.1.labelMale>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.0.labelMalePlural>sanguinarius</AM_Mech_Sanguinarius.lifeStages.0.labelMalePlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.1.labelMalePlural>sanguinarius</AM_Mech_Sanguinarius.lifeStages.1.labelMalePlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.0.labelFemale>sanguinarius</AM_Mech_Sanguinarius.lifeStages.0.labelFemale>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.1.labelFemale>sanguinarius</AM_Mech_Sanguinarius.lifeStages.1.labelFemale>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.0.labelFemalePlural>sanguinarius</AM_Mech_Sanguinarius.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: sanguinarius -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <AM_Mech_Sanguinarius.lifeStages.1.labelFemalePlural>sanguinarius</AM_Mech_Sanguinarius.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

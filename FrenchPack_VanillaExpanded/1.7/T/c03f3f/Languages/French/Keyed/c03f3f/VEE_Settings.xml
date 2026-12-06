@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Reset Settings -->
+  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
+  <!-- Auto (mémoire de traduction, autre mod : imranfish.xmlextensions) : à relire -->
+  <VEE_ResetSettings>Réinitialiser les paramètres</VEE_ResetSettings>
+
+  <!-- EN: You need to be ingame to end game conditions -->
+  <VEE_NeedToBeIngame>Vous devez être en partie pour mettre fin aux conditions de jeu</VEE_NeedToBeIngame>
+
+  <!-- EN: Stop world condition... -->
+  <VEE_StopWorldCondition>Arrêter une condition mondiale...</VEE_StopWorldCondition>
+
+  <!-- EN: Stop map condition... -->
+  <VEE_StopMapCondition>Arrêter une condition de la carte...</VEE_StopMapCondition>
+
+  <!-- EN: Number of day(s) in-between purple events: -->
+  <VEE_DaysBetweenPurpleEvents>Nombre de jours entre les événements violets :</VEE_DaysBetweenPurpleEvents>
+
+  <!-- EN: Hide haze visual effects -->
+  <VEE_HideHazeVisualEffects>Masquer l'effet visuel de brume</VEE_HideHazeVisualEffects>
+
+  <!-- EN: Remove the haze visual effect that appears with the "Scorch" purple event. This only affects the visual effect. -->
+  <!-- Contexte: Description / infobulle -->
+  <VEE_HideHazeVisualEffectsDesc>Retire l'effet visuel de brume qui accompagne l'événement violet « Canicule ». N'affecte que l'effet visuel.</VEE_HideHazeVisualEffectsDesc>
+
+</LanguageData>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Wreck of [shipName]</li>
+    <li>questName(skyOrbit==false)->Fall of [shipName]</li>
+    <li>questName(skyOrbit==true)->Drift of [shipName]</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] -->
+  <AsuNib_Sky_Derelict.questNameRules.rulesStrings>
+    <li>questName-&gt;Épave : [shipName]</li>
+    <li>questName(skyOrbit==false)-&gt;Chute : [shipName]</li>
+    <li>questName(skyOrbit==true)-&gt;Dérive : [shipName]</li>
+  </AsuNib_Sky_Derelict.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription(skyTorn==false)->[skyOpening]\n\nIt was built by [colonyName], a colony from another world.\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)->[skyOpening]\n\nIt was built by [colonyName], a colony from another world. The rift could not hold all of the ship. Part of the hull came through. The rest is gone.\n\n[skyInstruction]</li>
+    <li>skyOpening(skyOrbit==false)->We have found a gravship that should not exist. [shipName] came through an archotech rift and crashed on the planet. Nothing aboard is answering.</li>
+    <li>skyOpening(skyOrbit==true)->We have found a gravship drifting in orbit. [shipName] came through an archotech rift and has not moved since. Nothing aboard is answering.</li>
+    <li>skyInstruction(skyOrbit==false)->Strip the hull for anything worth taking. Claim the grav engine to take the ship itself.</li>
+    <li>skyInstruction(skyOrbit==true)->Fly to the wreck and strip it. Claim the grav engine to take the ship itself.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [skyOpening] [colonyName] [skyInstruction] [shipName] -->
+  <AsuNib_Sky_Derelict.questDescriptionRules.rulesStrings>
+    <li>questDescription(skyTorn==false)-&gt;[skyOpening]\n\nIl a été construit par [colonyName], une colonie d'un autre monde.\n\n[skyInstruction]</li>
+    <li>questDescription(skyTorn==true)-&gt;[skyOpening]\n\nIl a été construit par [colonyName], une colonie d'un autre monde. La faille n'a pas pu retenir tout le vaisseau. Une partie de la coque est passée. Le reste a disparu.\n\n[skyInstruction]</li>
+    <li>skyOpening(skyOrbit==false)-&gt;Nous avons trouvé un vaisseau qui ne devrait pas exister. [shipName] a traversé une faille archotech et s'est écrasé sur la planète. Personne à bord ne répond.</li>
+    <li>skyOpening(skyOrbit==true)-&gt;Nous avons trouvé un vaisseau à la dérive en orbite. [shipName] a traversé une faille archotech et n'a pas bougé depuis. Personne à bord ne répond.</li>
+    <li>skyInstruction(skyOrbit==false)-&gt;Dépouillez la coque de tout ce qui vaut la peine d'être pris. Revendiquez le moteur à graviton pour prendre le vaisseau lui-même.</li>
+    <li>skyInstruction(skyOrbit==true)-&gt;Rejoignez l'épave et dépouillez-la. Revendiquez le moteur à graviton pour prendre le vaisseau lui-même.</li>
+  </AsuNib_Sky_Derelict.questDescriptionRules.rulesStrings>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: Scavengers have stripped [shipName] bare. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [shipName] [resolvedQuestName] -->
+  <AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>Des charognards ont dépouillé [shipName] jusqu'à l'os. La quête [resolvedQuestName] a expiré.</AsuNib_Sky_Derelict.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

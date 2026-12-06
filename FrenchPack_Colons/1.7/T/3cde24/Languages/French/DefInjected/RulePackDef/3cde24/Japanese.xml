@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>JapaneseNameMale->Names/Japanese/First_Male</li>
+    <li>JapaneseNameLast->Names/Japanese/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistJapaneseMale.rulePack.rulesFiles>
+    <li>JapaneseNameMale-&gt;Names/Japanese/First_Male</li>
+    <li>JapaneseNameLast-&gt;Names/Japanese/Last</li>
+  </NamerColonistJapaneseMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>JapaneseNameFemale->Names/Japanese/First_Female</li>
+    <li>JapaneseNameLast->Names/Japanese/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistJapaneseFemale.rulePack.rulesFiles>
+    <li>JapaneseNameFemale-&gt;Names/Japanese/First_Female</li>
+    <li>JapaneseNameLast-&gt;Names/Japanese/Last</li>
+  </NamerColonistJapaneseFemale.rulePack.rulesFiles>
+
+</LanguageData>

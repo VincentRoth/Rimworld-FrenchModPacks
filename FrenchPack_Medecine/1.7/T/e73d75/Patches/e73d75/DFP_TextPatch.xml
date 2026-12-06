@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/TipSetDef[defName="EPOEForkedTips"]//tips/li[normalize-space(.)="Research Reinvented: Stepping Stones, changes surgery requirements. Check mod options to disable it or research Penoxycyline."]</xpath>
+    <value><li>Research Reinvented : Stepping Stones change les conditions des opérations. Voyez les options du mod pour le désactiver, ou étudiez la penoxycyline.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/TipSetDef[defName="EPOEForkedTips"]//tips/li[normalize-space(.)="Research Reinvented: Stepping Stones, changes surgery requirements. Research Penoxycyline or check mod options to disable it."]</xpath>
+    <value><li>Research Reinvented : Stepping Stones change les conditions des opérations. Étudiez la penoxycyline, ou voyez les options du mod pour le désactiver.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/TipSetDef[defName="EPOEForkedTips"]//tips/li[normalize-space(.)="Can't do surgery to install body parts? Check mod options for Research Reinvented: Stepping Stones to disable it or research Penoxycyline."]</xpath>
+    <value><li>Impossible d'opérer pour installer des parties du corps ? Voyez les options de Research Reinvented : Stepping Stones pour le désactiver, ou étudiez la penoxycyline.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/TipSetDef[defName="EPOEForkedTips"]//tips/li[normalize-space(.)="Can't do surgery to install body parts? Research Penoxycyline or check mod options for Research Reinvented: Stepping Stones to disable it."]</xpath>
+    <value><li>Impossible d'opérer pour installer des parties du corps ? Étudiez la penoxycyline, ou voyez les options de Research Reinvented : Stepping Stones pour le désactiver.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/TipSetDef[defName="EPOEForkedTips"]//tips/li[normalize-space(.)="Check mod options of Research Reinvented: Stepping Stones to disable it from changing surgery requirements, or research Penoxycyline."]</xpath>
+    <value><li>Voyez les options de Research Reinvented : Stepping Stones pour l'empêcher de changer les conditions des opérations, ou étudiez la penoxycyline.</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/TipSetDef[defName="EPOEForkedTips"]//tips/li[normalize-space(.)="Research Penoxycyline or check mod options of Research Reinvented: Stepping Stones to disable it from changing surgery requirements."]</xpath>
+    <value><li>Étudiez la penoxycyline, ou voyez les options de Research Reinvented : Stepping Stones pour l'empêcher de changer les conditions des opérations.</li></value>
+  </Operation>
+</Patch>

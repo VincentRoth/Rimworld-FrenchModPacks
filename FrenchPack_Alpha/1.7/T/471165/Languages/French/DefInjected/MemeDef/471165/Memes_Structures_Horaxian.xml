@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: void-touched -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AM_Structure_Horaxian.label>touché par le vide</AM_Structure_Horaxian.label>
+
+  <!-- EN: Space to you is a sterile grid, governed by logic. But we perceive the truth—a boundless sea of nightmares beneath the facade. From its depths, a mind rules, its tendrils stretching from the abyss to bless those who heed its call. -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AM_Structure_Horaxian.description>Pour vous, l'espace est une grille stérile gouvernée par la logique. Mais nous percevons la vérité : une mer infinie de cauchemars sous les apparences. Dans ses profondeurs règne un esprit, dont les tentacules s'étendent depuis l'abîme pour bénir ceux qui répondent à son appel.</AM_Structure_Horaxian.description>
+
+  <!-- EN: abyssal sanctum -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AM_Structure_Horaxian.worshipRoomLabel>sanctuaire abyssal</AM_Structure_Horaxian.worshipRoomLabel>
+
+  <!-- EN: 
+    <li>memeAdjective->shadowed</li>
+    <li>memeAdjective->abyssal</li>
+    <li>memeAdjective->corrupt</li>
+    <li>memeAdjective->tainted</li>
+    <li>memeLeaderNoun->shadowcaller</li>
+    <li>memeLeaderNoun->darkseer</li>
+    <li>memeMoralist->shadowbound acolyte</li>
+    <li>memeMoralist->netherseeker</li>
+    <li>memeMoralist->darkwatcher</li>
+    <li>memeMoralist->voidweaver</li>
+   -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AM_Structure_Horaxian.generalRules.rulesStrings>
+    <li>memeAdjective-&gt;ombragé</li>
+    <li>memeAdjective-&gt;abyssal</li>
+    <li>memeAdjective-&gt;corrompu</li>
+    <li>memeAdjective-&gt;souillé</li>
+    <li>memeLeaderNoun-&gt;invocateur d'ombres</li>
+    <li>memeLeaderNoun-&gt;voyant des ténèbres</li>
+    <li>memeMoralist-&gt;acolyte lié à l'ombre</li>
+    <li>memeMoralist-&gt;chercheur des abysses</li>
+    <li>memeMoralist-&gt;guetteur des ténèbres</li>
+    <li>memeMoralist-&gt;tisseur du néant</li>
+  </AM_Structure_Horaxian.generalRules.rulesStrings>
+
+  <!-- EN: void-touched -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AM_Structure_Horaxian.symbolPacks.0.theme>touché par le vide</AM_Structure_Horaxian.symbolPacks.0.theme>
+
+  <!-- EN: void-touched -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AM_Structure_Horaxian.symbolPacks.0.adjective>touché par le vide</AM_Structure_Horaxian.symbolPacks.0.adjective>
+
+  <!-- EN: nightmare devotee -->
+  <!-- Contexte: MemeDef : texte de mème (idéologie) -->
+  <AM_Structure_Horaxian.symbolPacks.0.member>dévot du cauchemar</AM_Structure_Horaxian.symbolPacks.0.member>
+
+</LanguageData>

@@ -1,0 +1,122 @@
+﻿// Fichier de mots : Words/BookWords/CookingSkill (115 lignes, mod Vanilla Books Expanded)
+// Inutilisé en 1.6 (les recettes produisent le manuel du jeu) : anglais recopié, décision du 04/12/2026.
+// Utilisé par : VBE_BookUtility ([CookingSkill])
+// Une ligne = une entrée tirée au hasard par le générateur de texte. Remplacer TODO par le français ; le jeu ignore le texte après //.
+// Fichier copié dans le pack seulement s'il ne reste aucun TODO (sinon l'anglais est gardé).
+// Noms inventés (syllabes, noms propres) : laisser tel quel, l'anglais reste utilisé (Conventions §1).
+// Accord (genre, élision) : découper en plusieurs fichiers et adapter rulesFiles / rulesStrings du RulePackDef.
+cooking // EN: cooking
+grilling // EN: grilling
+brewing // EN: brewing
+chefs // EN: chefs
+culinary arts // EN: culinary arts
+baking // EN: baking
+frying // EN: frying
+broiling // EN: broiling
+boiling // EN: boiling
+seasoning // EN: seasoning
+marinating // EN: marinating
+cake decorating // EN: cake decorating
+pasta rolling // EN: pasta rolling
+butchering // EN: butchering
+dicing // EN: dicing
+canning // EN: canning
+cheese making // EN: cheese making
+alcohol aging // EN: alcohol aging
+food plating // EN: food plating
+candy making // EN: candy making
+microplaning // EN: microplaning
+mixing // EN: mixing
+whipping // EN: whipping
+cooks // EN: cooks
+caramelizing // EN: caramelizing
+stewing // EN: stewing
+simmering // EN: simmering
+preserving // EN: preserving
+barbequing // EN: barbequing
+fermenting // EN: fermenting
+filleting // EN: filleting
+deglazing // EN: deglazing
+descaling // EN: descaling
+garnishing // EN: garnishing
+battering // EN: battering
+proaching // EN: proaching
+blanching // EN: blanching
+creaming // EN: creaming
+infusing // EN: infusing
+julienning // EN: julienning
+leavening // EN: leavening
+parboiling // EN: parboiling
+chocolate tempering // EN: chocolate tempering
+slow cooking // EN: slow cooking
+pickling // EN: pickling
+pureeing // EN: pureeing
+kneading // EN: kneading
+sauteing // EN: sauteing
+smoking // EN: smoking
+scalloping // EN: scalloping
+skewering // EN: skewering
+steaming // EN: steaming
+steeping // EN: steeping
+slicing // EN: slicing
+chopping // EN: chopping
+sweetening // EN: sweetening
+tenderizing // EN: tenderizing
+whisking // EN: whisking
+curing // EN: curing
+dry aging // EN: dry aging
+aromatics // EN: aromatics
+fine dining // EN: fine dining
+stir-fry // EN: stir-fry
+seafood // EN: seafood
+sweets // EN: sweets
+pizza // EN: pizza
+steaks // EN: steaks
+burgers // EN: burgers
+cake // EN: cake
+beer // EN: beer
+booze // EN: booze
+sausage // EN: sausage
+fish // EN: fish
+pasta // EN: pasta
+condiments // EN: condiments
+breakfast // EN: breakfast
+eggs // EN: eggs
+toast // EN: toast
+snacks // EN: snacks
+chips // EN: chips
+crisps // EN: crisps
+fries // EN: fries
+soda // EN: soda
+juice // EN: juice
+milk // EN: milk
+chocolate bars // EN: chocolate bars
+espresso // EN: espresso
+coffee // EN: coffee
+tea // EN: tea
+sandwiches // EN: sandwiches
+platters // EN: platters
+buffets // EN: buffets
+charcuterie // EN: charcuterie
+soups // EN: soups
+stews // EN: stews
+appetizers // EN: appetizers
+rotisserie // EN: rotisserie
+donuts // EN: donuts
+curry // EN: curry
+bagels // EN: bagels
+tacos // EN: tacos
+burritos // EN: burritos
+kebabs // EN: kebabs
+cheese // EN: cheese
+mushrooms // EN: mushrooms
+salads // EN: salads
+cloches // EN: cloches
+silverware // EN: silverware
+butchering // EN: butchering
+desserts // EN: desserts
+gourmets // EN: gourmets
+gourmands // EN: gourmands
+preserves // EN: preserves
+nutrient paste // EN: nutrient paste
+syrups // EN: syrups

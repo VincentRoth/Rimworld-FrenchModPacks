@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: allow unextracted -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <GR_AllowUnextracted.label>autoriser les non extraits</GR_AllowUnextracted.label>
+
+  <!-- EN: Allow corpses that haven't had their genomes extracted by a genome excavator. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <GR_AllowUnextracted.description>Autorise les cadavres dont le génome n'a pas été extrait par un excavateur de génome.</GR_AllowUnextracted.description>
+
+  <!-- EN: allow extracted -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <GR_AllowExtracted.label>autoriser les extraits</GR_AllowExtracted.label>
+
+  <!-- EN: Allow corpses that have had their genomes extracted by a genome excavator. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <GR_AllowExtracted.description>Autorise les cadavres dont le génome a été extrait par un excavateur de génome.</GR_AllowExtracted.description>
+
+</LanguageData>

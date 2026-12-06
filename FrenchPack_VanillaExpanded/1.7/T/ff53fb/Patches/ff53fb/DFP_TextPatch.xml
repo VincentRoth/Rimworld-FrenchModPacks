@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualBehaviorDef[defName="CelebrationPartyDanceDrum"]//li[normalize-space(desc)="Firepit is missing."]/desc</xpath>
+    <value><desc>Il n'y a pas de foyer.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualBehaviorDef[defName="CelebrationPartyDanceDrum"]//li[normalize-space(desc)="Dark firepit is missing."]/desc</xpath>
+    <value><desc>Il n'y a pas de foyer sombre.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualBehaviorDef[defName="CelebrationPartyDanceDrum"]//li[normalize-space(desc)="Firepit is not lit."]/desc</xpath>
+    <value><desc>Le foyer n'est pas allumé.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualBehaviorDef[defName="CelebrationPartyDanceDrum"]//li[normalize-space(desc)="Dark firepit is not lit."]/desc</xpath>
+    <value><desc>Le foyer sombre n'est pas allumé.</desc></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualBehaviorDef[defName="CelebrationPartyDanceDrum"]//li[normalize-space(desc)="No drums."]/desc</xpath>
+    <value><desc>Il n'y a pas de tambour.</desc></value>
+  </Operation>
+</Patch>

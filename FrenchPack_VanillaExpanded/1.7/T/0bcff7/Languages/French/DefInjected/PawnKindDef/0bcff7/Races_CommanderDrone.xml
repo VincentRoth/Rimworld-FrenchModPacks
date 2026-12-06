@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.label>drone commandant</DFA_CommanderDrone.label>
+
+  <!-- EN: commander drones -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <DFA_CommanderDrone.labelPlural>drones commandants</DFA_CommanderDrone.labelPlural>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.labelMale>drone commandant</DFA_CommanderDrone.labelMale>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.labelMalePlural>drones commandants</DFA_CommanderDrone.labelMalePlural>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.labelFemale>drone commandant</DFA_CommanderDrone.labelFemale>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.labelFemalePlural>drones commandants</DFA_CommanderDrone.labelFemalePlural>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.lifeStages.0.label>drone commandant</DFA_CommanderDrone.lifeStages.0.label>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.lifeStages.0.labelPlural>drones commandants</DFA_CommanderDrone.lifeStages.0.labelPlural>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.lifeStages.0.labelMale>drone commandant</DFA_CommanderDrone.lifeStages.0.labelMale>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.lifeStages.0.labelMalePlural>drones commandants</DFA_CommanderDrone.lifeStages.0.labelMalePlural>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.lifeStages.0.labelFemale>drone commandant</DFA_CommanderDrone.lifeStages.0.labelFemale>
+
+  <!-- EN: commander drone -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DFA_CommanderDrone.lifeStages.0.labelFemalePlural>drones commandants</DFA_CommanderDrone.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

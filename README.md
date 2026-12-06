@@ -46,6 +46,13 @@ L'inventaire de tous les mods actifs à traduire, avec une famille proposée pou
 
 ## Fonctionnement de la synchro
 
+### Versions du jeu (1.6 figée, 1.7 synchronisée)
+Depuis le 06/12/2026, chaque famille gère deux versions du jeu, chacune dans son propre bloc de `LoadFolders.xml` (le jeu ne lit que le bloc de sa version) :
+- `<famille>\1.6\T\<code>` + bloc `<v1.6>` : traduction 1.6 **figée** telle qu'elle était à la fin de la famille Vanilla Expanded (`out\` commit `be654c5e`, pack synchronisé le 06/12/2026). Ni la synchro ni `-AboutOnly` n'y touchent : le bloc est recopié tel quel. Pour corriger la 1.6 un jour : synchroniser depuis une copie de `out\` à ce commit avec `$GameVersion = '1.6'` (variable en tête de `Sync-Translations.ps1`).
+- `<famille>\1.7\T\<code>` + bloc `<v1.7>` : sortie de la synchro (`$GameVersion`). Les chemins plus bas (`T\<code>`) s'entendent sous ce dossier.
+- `About.xml` déclare toutes les versions présentes dans `LoadFolders.xml`.
+- Gel fait à partir d'une synchro **complète** de `out\` (et non de l'ancien `T\`) : les synchros `-Only` avaient laissé dans l'ancien `T\` 30 fichiers périmés (clés chargées deux fois, ex. `FSF_Core_Settings` dans une vingtaine de dossiers), 9 fichiers d'une ancienne répartition et 4 dossiers conditionnels jamais écrits ; mêmes traductions, sans ces restes (décision de l'utilisateur du 06/12/2026). Une synchro `-Only` ne nettoie que les dossiers des mods choisis : refaire une synchro complète après des changements de répartition (dossiers « O sans P », communs).
+
 ### Ce qui est copié
 - Les entrées encore à `TODO` ne sont **pas copiées** : un fichier inachevé ne peut jamais remplacer l'anglais par « TODO » en jeu.
 - **Clé non valide comme balise XML** (defName commençant par un chiffre) : entrée `<rep><path>clé</path><trans>texte</trans></rep>`, traitée comme les autres.

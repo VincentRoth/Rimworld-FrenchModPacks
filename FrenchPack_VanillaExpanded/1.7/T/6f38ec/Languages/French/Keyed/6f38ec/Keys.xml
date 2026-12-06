@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Book -->
+  <VBE.Book>Livre</VBE.Book>
+
+  <!-- EN: Read {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VBE.ReadBook>Lire {0}</VBE.ReadBook>
+
+  <!-- EN: Can't read: This skillbook is not sufficient. -->
+  <VBE.CantReadSkillBookTooSimple>Lecture impossible : ce manuel ne suffit pas.</VBE.CantReadSkillBookTooSimple>
+
+  <!-- EN: Read newspaper -->
+  <VBE.ReadNewsPaper>Lire le journal</VBE.ReadNewsPaper>
+
+  <!-- EN: Relevant until:  -->
+  <!-- Espaces à conserver : une espace à la fin (texte assemblé par le code) -->
+  <VBE.NewspaperRelevantUntil>Pertinent jusqu'au : </VBE.NewspaperRelevantUntil>
+
+  <!-- EN: Can't read: This newspaper is out of date. -->
+  <VBE.CantReadNewsPaperExpired>Lecture impossible : ce journal est périmé.</VBE.CantReadNewsPaperExpired>
+
+  <!-- EN: Read {0} -->
+  <!-- Conserver tels quels : {0} -->
+  <VBE.ReadBlueprint>Lire {0}</VBE.ReadBlueprint>
+
+  <!-- EN: Can't read: This technology is already known. -->
+  <VBE.CantReadBlueprintAlreadyResearched>Lecture impossible : cette technologie est déjà connue.</VBE.CantReadBlueprintAlreadyResearched>
+
+  <!-- EN: Can't read: This technology is too advanced. -->
+  <VBE.CantReadBlueprintTooAdvanced>Lecture impossible : cette technologie est trop avancée.</VBE.CantReadBlueprintTooAdvanced>
+
+  <!-- EN: Can't read: This blueprint is already used. -->
+  <VBE.CantReadBlueprintUsed>Lecture impossible : ce plan a déjà servi.</VBE.CantReadBlueprintUsed>
+
+  <!-- EN: Read map -->
+  <VBE.ReadMap>Lire la carte</VBE.ReadMap>
+
+  <!-- EN: Can't read: This map is already used -->
+  <VBE.CantReadMapUsed>Lecture impossible : cette carte a déjà servi</VBE.CantReadMapUsed>
+
+  <!-- EN: New location found -->
+  <VBE.LocationsOpened>Nouveau lieu découvert</VBE.LocationsOpened>
+
+  <!-- EN: Reading the map has unlocked a new location. -->
+  <!-- Contexte: Description / infobulle -->
+  <VBE.LocationsOpenedDesc>La lecture de la carte a révélé un nouveau lieu.</VBE.LocationsOpenedDesc>
+
+</LanguageData>

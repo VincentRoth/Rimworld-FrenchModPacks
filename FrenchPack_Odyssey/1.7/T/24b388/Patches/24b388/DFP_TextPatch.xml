@@ -1,0 +1,59 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/ResearchProjectDef[defName="OrbitalTech"]//customUnlockTexts/li[normalize-space(.)="Vac barrier roof"]</xpath>
+    <value><li>Toit hermétique</li></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualBehaviorDef[defName="GravshipLaunch"]//li[normalize-space(label)="gravtech researcher"]/label</xpath>
+    <value><label>chercheur gravtech</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualBehaviorDef[defName="GravshipLaunch"]//li[normalize-space(label)="gravtech engineer"]/label</xpath>
+    <value><label>ingénieur gravtech</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="{PAWN_labelShort}'s research ability"]/label</xpath>
+    <value><label>capacité de recherche de {PAWN_labelShort}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(labelAbstract)="gravtech researcher's research ability"]/labelAbstract</xpath>
+    <value><labelAbstract>capacité de recherche du chercheur gravtech</labelAbstract></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="{PAWN_labelShort}'s maintenance ability"]/label</xpath>
+    <value><label>capacité d'entretien de {PAWN_labelShort}</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(labelAbstract)="gravtech engineer's maintenance ability"]/labelAbstract</xpath>
+    <value><labelAbstract>capacité d'entretien de l'ingénieur gravtech</labelAbstract></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="giant thrusters"]/label</xpath>
+    <value><label>propulseurs géants</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="Average maintenance of the gravship"]/label</xpath>
+    <value><label>entretien moyen du vaisseau</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="manned copilot console"]/label</xpath>
+    <value><label>console de copilote occupée</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/RitualOutcomeEffectDef[defName="GravshipLaunch"]//li[normalize-space(label)="landing near grav anchor"]/label</xpath>
+    <value><label>atterrissage près d'une ancre</label></value>
+  </Operation>
+</Patch>

@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: pilot -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.properties.roles.0.label>pilote</AV_DelaCierva.properties.roles.0.label>
+
+  <!-- EN: passenger -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <AV_DelaCierva.properties.roles.1.label>passager</AV_DelaCierva.properties.roles.1.label>
+
+  <!-- EN: Cierva C30 -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <AV_DelaCierva.label>Cierva C.30</AV_DelaCierva.label>
+
+  <!-- EN: An early rotary-wing aircraft developed by Juan de la Cierva that used an unpowered rotor for lift and a conventional propeller for thrust. Safer and more stable than fixed-wing aircraft at low speeds, it was an important step toward modern helicopter design.\n\nBeing a flying vehicle, it is extremely obvious when on the move.\n\n<color=#bb8f04>Crew:</color> Pilot x1, Passenger x1\n<color=#bb8f04>Fuel type:</color> Chemfuel -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#bb8f04> </color> -->
+  <AV_DelaCierva.description>Un des premiers aéronefs à voilure tournante, mis au point par Juan de la Cierva, qui utilisait un rotor non motorisé pour la portance et une hélice classique pour la propulsion. Plus sûr et plus stable à basse vitesse que les avions à voilure fixe, il fut une étape importante vers l'hélicoptère moderne.\n\nComme tout véhicule volant, il est extrêmement repérable lorsqu'il se déplace.\n\n&lt;color=#bb8f04&gt;Équipage :&lt;/color&gt; pilote x1, passager x1\n&lt;color=#bb8f04&gt;Carburant :&lt;/color&gt; chemfuel</AV_DelaCierva.description>
+
+  <!-- EN: Engine -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.0.label>moteur</AV_DelaCierva.components.0.label>
+
+  <!-- EN: Left Landing Wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.1.label>train d'atterrissage gauche</AV_DelaCierva.components.1.label>
+
+  <!-- EN: Right Landing Wheel -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.2.label>train d'atterrissage droit</AV_DelaCierva.components.2.label>
+
+  <!-- EN: Left Horizontal Stabilizer -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.3.label>stabilisateur horizontal gauche</AV_DelaCierva.components.3.label>
+
+  <!-- EN: Right Horizontal Stabilizer -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : rimthunderteams.rimthunder.flyingchariot) : à relire -->
+  <AV_DelaCierva.components.4.label>stabilisateur horizontal droit</AV_DelaCierva.components.4.label>
+
+  <!-- EN: Fuel Intake -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <AV_DelaCierva.components.5.label>prise de carburant</AV_DelaCierva.components.5.label>
+
+  <!-- EN: Rudder -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.6.label>gouvernail de direction</AV_DelaCierva.components.6.label>
+
+  <!-- EN: Fuselage -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.7.label>fuselage</AV_DelaCierva.components.7.label>
+
+  <!-- EN: Chemtank -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.8.label>réservoir de chemfuel</AV_DelaCierva.components.8.label>
+
+  <!-- EN: Rotor mast -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.9.label>mât du rotor</AV_DelaCierva.components.9.label>
+
+  <!-- EN: Dashboard -->
+  <!-- Contexte: ThingDef : texte associé à l'objet -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vanillavehiclesexpanded) : à relire -->
+  <AV_DelaCierva.components.10.label>tableau de bord</AV_DelaCierva.components.10.label>
+
+</LanguageData>

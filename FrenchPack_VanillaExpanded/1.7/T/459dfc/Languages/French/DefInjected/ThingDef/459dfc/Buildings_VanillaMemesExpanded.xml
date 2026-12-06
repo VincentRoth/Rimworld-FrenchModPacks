@@ -1,0 +1,316 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: space junk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VFEPD_SpaceJunk.label>débris spatiaux</VFEPD_SpaceJunk.label>
+
+  <!-- EN: Ancient chunks of space junk that fell from orbit. Perhaps a relic of an ancient space battle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <VFEPD_SpaceJunk.description>Des fragments anciens de débris spatiaux tombés de l'orbite. Peut-être une relique d'une ancienne bataille spatiale.</VFEPD_SpaceJunk.description>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFEPD_Tentacle.label>tentacule</VFEPD_Tentacle.label>
+
+  <!-- EN: This is a fleck prop for "Tentacle". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Tentacle.description>Décor à particules « Tentacule ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Tentacle.description>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFEPD_TentacleTwo.label>tentacule</VFEPD_TentacleTwo.label>
+
+  <!-- EN: This is a fleck prop for "Tentacle". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_TentacleTwo.description>Décor à particules « Tentacule ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_TentacleTwo.description>
+
+  <!-- EN: tentacle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : breadmo.cinders) : à relire -->
+  <VFEPD_TentacleThree.label>tentacule</VFEPD_TentacleThree.label>
+
+  <!-- EN: This is a fleck prop for "Tentacle". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_TentacleThree.description>Décor à particules « Tentacule ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_TentacleThree.description>
+
+  <!-- EN: eldritch rune -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VFEPD_EldritchRune.label>rune indicible</VFEPD_EldritchRune.label>
+
+  <!-- EN: This is a mote prop for "Eldritch Rune". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_EldritchRune.description>Décor à effet visuel « Rune indicible ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_EldritchRune.description>
+
+  <!-- EN: torii -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VFEPD_Torii.label>torii</VFEPD_Torii.label>
+
+  <!-- EN: This is a fleck prop for "Torii". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Torii.description>Décor à particules « Torii ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Torii.description>
+
+  <!-- EN: authoritarian star -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <VFEPD_AuthStar.label>étoile autoritaire</VFEPD_AuthStar.label>
+
+  <!-- EN: This is a fleck prop for "Authoritarian star". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AuthStar.description>Décor à particules « Étoile autoritaire ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_AuthStar.description>
+
+  <!-- EN: swderptika -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <VFEPD_SwderptikaMote.label>swderptika</VFEPD_SwderptikaMote.label>
+
+  <!-- EN: This is a mote prop for "Swderptika". Intrinsically laggy, though less than effecter props. Use in moderation. Punch a nazi. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SwderptikaMote.description>Décor à effet visuel « Swderptika ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération. Frappez les nazis.</VFEPD_SwderptikaMote.description>
+
+  <!-- EN: scarab mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VFEPD_ScarabMote.label>scarabée</VFEPD_ScarabMote.label>
+
+  <!-- EN: This is a fleck prop for "Scarab Mote". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ScarabMote.description>Décor à particules « Scarabée ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_ScarabMote.description>
+
+  <!-- EN: insect cloud mote -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_InsectCloudMote.label>nuée d'insectes</VFEPD_InsectCloudMote.label>
+
+  <!-- EN: This is a fleck prop for "Insect Cloud Mote". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_InsectCloudMote.description>Décor à particules « Nuée d'insectes ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_InsectCloudMote.description>
+
+  <!-- EN: pentagram -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VFEPD_PentagramsMote.label>pentagramme</VFEPD_PentagramsMote.label>
+
+  <!-- EN: This is a mote prop for "Pentagram". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_PentagramsMote.description>Décor à effet visuel « Pentagramme ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_PentagramsMote.description>
+
+  <!-- EN: crystal ball -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VFEPD_CrystalBall.label>boule de cristal</VFEPD_CrystalBall.label>
+
+  <!-- EN: This is a mote prop for "Crystal Ball". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CrystalBall.description>Décor à effet visuel « Boule de cristal ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_CrystalBall.description>
+
+  <!-- EN: graph -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VFEPD_Graph.label>graphique</VFEPD_Graph.label>
+
+  <!-- EN: This is a fleck prop for "Graph". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Graph.description>Décor à particules « Graphique ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Graph.description>
+
+  <!-- EN: stonks -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VFEPD_Stonks.label>stonks</VFEPD_Stonks.label>
+
+  <!-- EN: This is a fleck prop for "Stonks". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Stonks.description>Décor à particules « Stonks ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Stonks.description>
+
+  <!-- EN: greek column -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <VFEPD_GreekColumn.label>colonne grecque</VFEPD_GreekColumn.label>
+
+  <!-- EN: This is a mote prop for "Greek Column". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_GreekColumn.description>Décor à effet visuel « Colonne grecque ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_GreekColumn.description>
+
+  <!-- EN: grapes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : oskarpotocki.vfe.medieval2) : à relire -->
+  <VFEPD_Grapes.label>raisin</VFEPD_Grapes.label>
+
+  <!-- EN: This is a fleck prop for "Grapes". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Grapes.description>Décor à particules « Raisins ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Grapes.description>
+
+  <!-- EN: falling meteor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VFEPD_FallingMeteor.label>chute de météore</VFEPD_FallingMeteor.label>
+
+  <!-- EN: This is a fleck prop for "Falling Meteor". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_FallingMeteor.description>Décor à particules « Chute de météore ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_FallingMeteor.description>
+
+  <!-- EN: statue -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_Statue.label>statue</VFEPD_Statue.label>
+
+  <!-- EN: This is a mote prop for "Statue". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Statue.description>Décor à effet visuel « Statue ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_Statue.description>
+
+  <!-- EN: huge star -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~14 car. (EN: 9) max=14 soft -->
+  <VFEPD_HugeStar.label>étoile géante</VFEPD_HugeStar.label>
+
+  <!-- EN: This is a mote prop for "Huge Star". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_HugeStar.description>Décor à effet visuel « Étoile géante ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_HugeStar.description>
+
+  <!-- EN: pantheist symbol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEPD_PantheistSymbol.label>symbole panthéiste</VFEPD_PantheistSymbol.label>
+
+  <!-- EN: This is a mote prop for "Pantheist Symbol". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_PantheistSymbol.description>Décor à effet visuel « Symbole panthéiste ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_PantheistSymbol.description>
+
+  <!-- EN: galaxy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~10 car. (EN: 6) max=10 soft -->
+  <VFEPD_Galaxy.label>galaxie</VFEPD_Galaxy.label>
+
+  <!-- EN: This is a fleck prop for "Galaxy". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Galaxy.description>Décor à particules « Galaxie ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Galaxy.description>
+
+  <!-- EN: omnist symbol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <VFEPD_OmnistSymbol.label>symbole omniste</VFEPD_OmnistSymbol.label>
+
+  <!-- EN: This is a mote prop for "Omnist Symbol". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_OmnistSymbol.description>Décor à effet visuel « Symbole omniste ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_OmnistSymbol.description>
+
+  <!-- EN: cross -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~9 car. (EN: 5) max=9 soft -->
+  <VFEPD_Cross.label>croix</VFEPD_Cross.label>
+
+  <!-- EN: This is a fleck prop for "Cross". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Cross.description>Décor à particules « Croix ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Cross.description>
+
+  <!-- EN: ohm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <VFEPD_Ohm.label>om</VFEPD_Ohm.label>
+
+  <!-- EN: This is a fleck prop for "Ohm". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Ohm.description>Décor à particules « Om ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Ohm.description>
+
+  <!-- EN: crescent -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VFEPD_Crescent.label>croissant</VFEPD_Crescent.label>
+
+  <!-- EN: This is a fleck prop for "Crescent". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Crescent.description>Décor à particules « Croissant ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Crescent.description>
+
+  <!-- EN: yin yang -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <VFEPD_YinYangMote.label>yin-yang</VFEPD_YinYangMote.label>
+
+  <!-- EN: This is a fleck prop for "Yin Yang". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_YinYangMote.description>Décor à particules « Yin-yang ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_YinYangMote.description>
+
+  <!-- EN: atom symbol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VFEPD_Atom.label>symbole de l'atome</VFEPD_Atom.label>
+
+  <!-- EN: This is a mote prop for "Atom Symbol". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Atom.description>Décor à effet visuel « Symbole de l'atome ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_Atom.description>
+
+  <!-- EN: bulb -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <VFEPD_Bulb.label>ampoule</VFEPD_Bulb.label>
+
+  <!-- EN: This is a fleck prop for "Bulb". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Bulb.description>Décor à particules « Ampoule ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_Bulb.description>
+
+  <!-- EN: yoga symbol -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <VFEPD_Yoga.label>symbole du yoga</VFEPD_Yoga.label>
+
+  <!-- EN: This is a mote prop for "Yoga Symbol". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_Yoga.description>Décor à effet visuel « Symbole du yoga ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_Yoga.description>
+
+  <!-- EN: divination star A -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_DivinationStarA.label>étoile divinatoire A</VFEPD_DivinationStarA.label>
+
+  <!-- EN: This is a fleck prop for "Divination Star A". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DivinationStarA.description>Décor à particules « Étoile divinatoire A ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_DivinationStarA.description>
+
+  <!-- EN: divination star B -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_DivinationStarB.label>étoile divinatoire B</VFEPD_DivinationStarB.label>
+
+  <!-- EN: This is a fleck prop for "Divination Star B". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DivinationStarB.description>Décor à particules « Étoile divinatoire B ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_DivinationStarB.description>
+
+  <!-- EN: divination star C -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_DivinationStarC.label>étoile divinatoire C</VFEPD_DivinationStarC.label>
+
+  <!-- EN: This is a fleck prop for "Divination Star C". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_DivinationStarC.description>Décor à particules « Étoile divinatoire C ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_DivinationStarC.description>
+
+  <!-- EN: trading standard -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEPD_TradingStandard.label>étendard commercial</VFEPD_TradingStandard.label>
+
+  <!-- EN: This is a mote prop for "Trading Standard". Intrinsically laggy, though less than effecter props. Use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_TradingStandard.description>Décor à effet visuel « Étendard commercial ». Coûteux en performances par nature, mais moins que les décors à effets complexes. À utiliser avec modération.</VFEPD_TradingStandard.description>
+
+  <!-- EN: trading confetti -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEPD_TradingConfetti.label>confettis commerciaux</VFEPD_TradingConfetti.label>
+
+  <!-- EN: This is an effecter prop for "Trading Confetti". Intrinsically laggy, use in moderation. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_TradingConfetti.description>Décor à effet complexe « Confettis commerciaux ». Coûteux en performances par nature, à utiliser avec modération.</VFEPD_TradingConfetti.description>
+
+</LanguageData>

@@ -1,0 +1,179 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>subject->classic car restoration</li>
+    <li>subject_story->began the journey of bringing elegance back to the roads by restoring a springbok wreck</li>
+    <li>subject_story->merged timeless designs with modern engineering to recreate the charm of classic cars</li>
+    <li>subject_gerund->reviving automotive elegance</li>
+   -->
+  <VVE_ClassicCars.generalRules.rulesStrings>
+    <li>subject-&gt;la restauration des voitures de collection</li>
+    <li>subject_story-&gt;a commencé à ramener l'élégance sur les routes en restaurant une épave de Springbok</li>
+    <li>subject_story-&gt;a allié des lignes intemporelles à l'ingénierie moderne pour recréer le charme des voitures de collection</li>
+    <li>subject_gerund-&gt;la renaissance de l'élégance automobile</li>
+  </VVE_ClassicCars.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build fast and luxurious supercars such as the lightning. In order to research this project, a lightning wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_SuperCars.description>Vous apprend à construire des supercars rapides et luxueuses comme la Lightning. Pour rechercher ce projet, il faut trouver et restaurer une épave de Lightning.</VVE_SuperCars.description>
+
+  <!-- EN: 
+    <li>subject->supercar engineering</li>
+    <li>subject_story->advanced to crafting vehicles that epitomize speed and luxury, starting with the restoration of a lightning wreck</li>
+    <li>subject_story->pushed the limits of performance and aesthetics to create the ultimate driving machines</li>
+    <li>subject_gerund->crafting speed and luxury</li>
+   -->
+  <VVE_SuperCars.generalRules.rulesStrings>
+    <li>subject-&gt;l'ingénierie des supercars</li>
+    <li>subject_story-&gt;est passé à la fabrication de véhicules qui incarnent la vitesse et le luxe, en commençant par restaurer une épave de Lightning</li>
+    <li>subject_story-&gt;a repoussé les limites de la performance et de l'esthétique pour créer les machines de conduite ultimes</li>
+    <li>subject_gerund-&gt;la création de vitesse et de luxe</li>
+  </VVE_SuperCars.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build heavily armored battle tanks such as the marshal, equipped with a variety of weapons. In order to research this project, a marshal wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_BattleTanks.description>Vous apprend à construire des chars de combat lourdement blindés comme le Marshal, équipés d'armes variées. Pour rechercher ce projet, il faut trouver et restaurer une épave de Marshal.</VVE_BattleTanks.description>
+
+  <!-- EN: 
+    <li>subject->battle tank production</li>
+    <li>subject_story->initiated the era of armored warfare by resurrecting the prowess of a marshal wreck</li>
+    <li>subject_story->combined devastating firepower with impenetrable armor to dominate the battlefield</li>
+    <li>subject_gerund->dominating with armored might</li>
+   -->
+  <VVE_BattleTanks.generalRules.rulesStrings>
+    <li>subject-&gt;la production de chars de combat</li>
+    <li>subject_story-&gt;a ouvert l'ère de la guerre blindée en ressuscitant la puissance d'une épave de Marshal</li>
+    <li>subject_story-&gt;a allié une puissance de feu dévastatrice à un blindage impénétrable pour dominer le champ de bataille</li>
+    <li>subject_gerund-&gt;la domination par la force blindée</li>
+  </VVE_BattleTanks.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->light armored mobility</li>
+    <li>subject_story->stepped into the realm of tactical versatility by restoring wrecks like the paladin or badger</li>
+    <li>subject_story->designed vehicles that balance speed, protection, and firepower to support troops on the move</li>
+    <li>subject_gerund->enhancing battlefield mobility</li>
+   -->
+  <VVE_LightArmoredVehicles.generalRules.rulesStrings>
+    <li>subject-&gt;la mobilité blindée légère</li>
+    <li>subject_story-&gt;est entré dans le domaine de la polyvalence tactique en restaurant des épaves comme le Paladin ou le Badger</li>
+    <li>subject_story-&gt;a conçu des véhicules qui équilibrent vitesse, protection et puissance de feu pour appuyer les troupes en mouvement</li>
+    <li>subject_gerund-&gt;l'amélioration de la mobilité sur le champ de bataille</li>
+  </VVE_LightArmoredVehicles.generalRules.rulesStrings>
+
+  <!-- EN: 
+    <li>subject->offroad jeep construction</li>
+    <li>subject_story->started mastering the craft of building versatile offroad jeeps like the nomad, requiring the restoration of a wreck</li>
+    <li>subject_story->unlocked the potential to explore and operate in previously inaccessible terrains</li>
+    <li>subject_gerund->navigating rugged landscapes</li>
+   -->
+  <VVE_OffroadJeeps.generalRules.rulesStrings>
+    <li>subject-&gt;la construction de jeeps tout-terrain</li>
+    <li>subject_story-&gt;a commencé à maîtriser la construction de jeeps tout-terrain polyvalentes comme le Nomad, qui demande la restauration d'une épave</li>
+    <li>subject_story-&gt;a ouvert la voie à l'exploration de terrains jusque-là inaccessibles</li>
+    <li>subject_gerund-&gt;la traversée des paysages accidentés</li>
+  </VVE_OffroadJeeps.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build a large transport helicopter called louie, that can deliver both cargo and troops over long distances with ease. In order to research this project, a louie wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_Louie.description>Vous apprend à construire un grand hélicoptère de transport appelé Louie, qui livre facilement fret et troupes sur de longues distances. Pour rechercher ce projet, il faut trouver et restaurer une épave de Louie.</VVE_Louie.description>
+
+  <!-- EN: 
+    <li>subject->louie helicopter development</li>
+    <li>subject_story->ventured into aerial logistics by learning to build the louie, a large transport helicopter, starting from a wreck</li>
+    <li>subject_story->enabled rapid and flexible transport of cargo and troops over vast distances</li>
+    <li>subject_gerund->mastering aerial transport</li>
+   -->
+  <VVE_Louie.generalRules.rulesStrings>
+    <li>subject-&gt;le développement de l'hélicoptère Louie</li>
+    <li>subject_story-&gt;s'est lancé dans la logistique aérienne en apprenant à construire le Louie, un grand hélicoptère de transport, à partir d'une épave</li>
+    <li>subject_story-&gt;a permis le transport rapide et souple de fret et de troupes sur de vastes distances</li>
+    <li>subject_gerund-&gt;la maîtrise du transport aérien</li>
+  </VVE_Louie.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build large, long-distance trucks such as the big rig or hermano, capable of delivering large amounts of cargo over extremely long distances. In order to research this project, a big rig or hermano wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_BigRigs.description>Vous apprend à construire de grands camions longue distance comme le Big Rig ou le Hermano, capables de livrer de grandes quantités de cargaison sur de très longues distances. Pour rechercher ce projet, il faut trouver et restaurer une épave de Big Rig ou de Hermano.</VVE_BigRigs.description>
+
+  <!-- EN: 
+    <li>subject->big rig trucking</li>
+    <li>subject_story->advanced to constructing monumental long-haul trucks like the big rig or hermano, following the recovery and study of a wreck</li>
+    <li>subject_story->dramatically increased cargo capacity and operational range for ground transport</li>
+    <li>subject_gerund->revolutionizing overland cargo delivery</li>
+   -->
+  <VVE_BigRigs.generalRules.rulesStrings>
+    <li>subject-&gt;le transport routier lourd</li>
+    <li>subject_story-&gt;est passé à la construction de monumentaux camions longue distance comme le Big Rig ou le Hermano, après la récupération et l'étude d'une épave</li>
+    <li>subject_story-&gt;a fortement accru la capacité de chargement et le rayon d'action du transport terrestre</li>
+    <li>subject_gerund-&gt;la révolution du transport de marchandises par la route</li>
+  </VVE_BigRigs.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build a dual-rotor cargo helicopter called cherokee, capable of delivering thousands of kilograms of resources via air routes. In order to research this project, a cherokee wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_Cherokee.description>Vous apprend à construire un hélicoptère cargo birotor appelé Cherokee, capable de livrer des milliers de kilos de ressources par les airs. Pour rechercher ce projet, il faut trouver et restaurer une épave de Cherokee.</VVE_Cherokee.description>
+
+  <!-- EN: 
+    <li>subject->cherokee helicopter creation</li>
+    <li>subject_story->expanded aerial logistics capabilities by designing the cherokee, a dual-rotor cargo helicopter, requiring the reconstruction of a wreck</li>
+    <li>subject_story->facilitated the movement of massive loads via air, bypassing ground-based obstacles</li>
+    <li>subject_gerund->lifting logistics to new heights</li>
+   -->
+  <VVE_Cherokee.generalRules.rulesStrings>
+    <li>subject-&gt;la création de l'hélicoptère Cherokee</li>
+    <li>subject_story-&gt;a étendu ses capacités de logistique aérienne en concevant le Cherokee, un hélicoptère cargo birotor, ce qui a demandé la reconstruction d'une épave</li>
+    <li>subject_story-&gt;a facilité le déplacement de charges massives par les airs, en contournant les obstacles au sol</li>
+    <li>subject_gerund-&gt;la logistique portée à de nouveaux sommets</li>
+  </VVE_Cherokee.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build a powerful, self-propelled artillery such as the famous udar, capable of raining artillery fire on enemies on the local map. In order to research this project, an udar wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_SelfpropelledArtillery.description>Vous apprend à construire une puissante artillerie automotrice comme le célèbre Udar, capable de faire pleuvoir le feu de l'artillerie sur les ennemis de la carte locale. Pour rechercher ce projet, il faut trouver et restaurer une épave d'Udar.</VVE_SelfpropelledArtillery.description>
+
+  <!-- EN: 
+    <li>subject->self-propelled artillery construction</li>
+    <li>subject_story->embarked on creating the udar, a formidable self-propelled artillery piece, after restoring a wreck</li>
+    <li>subject_story->enhanced battlefield support with mobile artillery capable of precise, long-range bombardments on local maps</li>
+    <li>subject_gerund->deploying strategic firepower</li>
+   -->
+  <VVE_SelfpropelledArtillery.generalRules.rulesStrings>
+    <li>subject-&gt;la construction d'artillerie automotrice</li>
+    <li>subject_story-&gt;s'est lancé dans la création de l'Udar, une redoutable pièce d'artillerie automotrice, après avoir restauré une épave</li>
+    <li>subject_story-&gt;a renforcé l'appui sur le champ de bataille avec une artillerie mobile capable de bombardements précis et à longue portée sur les cartes locales</li>
+    <li>subject_gerund-&gt;le déploiement d'une puissance de feu stratégique</li>
+  </VVE_SelfpropelledArtillery.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build multiple launch rocket systems with the ability to blanket a whole area with missiles. In order to research this project, a burya wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_RocketArtillery.description>Vous apprend à construire des lance-roquettes multiples capables de couvrir de missiles une zone entière. Pour rechercher ce projet, il faut trouver et restaurer une épave de Burya.</VVE_RocketArtillery.description>
+
+  <!-- EN: 
+    <li>subject->rocket artillery development</li>
+    <li>subject_story->progressed to assembling multiple launch rocket systems like the burya, necessitating the reconstruction of a wreck</li>
+    <li>subject_story->introduced area saturation capabilities with volleys of missiles, transforming area denial and suppression tactics</li>
+    <li>subject_gerund->massing aerial assault</li>
+   -->
+  <VVE_RocketArtillery.generalRules.rulesStrings>
+    <li>subject-&gt;le développement de l'artillerie à roquettes</li>
+    <li>subject_story-&gt;est passé à l'assemblage de lance-roquettes multiples comme le Burya, ce qui a demandé la reconstruction d'une épave</li>
+    <li>subject_story-&gt;a apporté la saturation de zone par des salves de missiles, transformant les tactiques d'interdiction et de suppression</li>
+    <li>subject_gerund-&gt;l'assaut aérien massif</li>
+  </VVE_RocketArtillery.generalRules.rulesStrings>
+
+  <!-- EN: Learn to build powerful siege pods that act as temporary, moving bases during assaults in enemy territory. In order to research this project, a goliath wreck needs to be found and restored. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <VVE_SiegePods.description>Vous apprend à construire de puissantes nacelles de siège qui servent de bases mobiles temporaires lors des assauts en territoire ennemi. Pour rechercher ce projet, il faut trouver et restaurer une épave de Goliath.</VVE_SiegePods.description>
+
+  <!-- EN: 
+    <li>subject->siege pod engineering</li>
+    <li>subject_story->advanced to fabricating siege pods for dynamic assault bases, following the salvage of a goliath wreck</li>
+    <li>subject_story->created mobile bases that can be deployed during assaults, providing logistical and combat support in enemy territory</li>
+    <li>subject_gerund->establishing mobile fortresses</li>
+   -->
+  <VVE_SiegePods.generalRules.rulesStrings>
+    <li>subject-&gt;l'ingénierie des nacelles de siège</li>
+    <li>subject_story-&gt;est passé à la fabrication de nacelles de siège servant de bases d'assaut mobiles, après la récupération d'une épave de Goliath</li>
+    <li>subject_story-&gt;a créé des bases mobiles déployables pendant les assauts, apportant un soutien logistique et de combat en territoire ennemi</li>
+    <li>subject_gerund-&gt;l'établissement de forteresses mobiles</li>
+  </VVE_SiegePods.generalRules.rulesStrings>
+
+</LanguageData>

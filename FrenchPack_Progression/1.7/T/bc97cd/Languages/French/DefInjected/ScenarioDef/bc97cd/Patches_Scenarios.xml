@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Forsaken Ones -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <AG_ForsakenCrashlanded.label>Les Délaissés</AG_ForsakenCrashlanded.label>
+  <!-- EN: Forsaken Ones -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <AG_ForsakenCrashlanded.scenario.name>Les Délaissés</AG_ForsakenCrashlanded.scenario.name></LanguageData>

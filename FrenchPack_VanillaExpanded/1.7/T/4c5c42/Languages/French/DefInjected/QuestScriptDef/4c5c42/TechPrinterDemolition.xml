@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->Techprinter demolition</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <VFED_TechprinterDemolition.questNameRules.rulesStrings>
+    <li>questName-&gt;Démolition d'imprimantes de schémas techniques</li>
+  </VFED_TechprinterDemolition.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->We have received the news of a techprinter installation belonging to [empire_name] near our location. Techprinters are a huge environmental hazard, and are used by techfriars to replicate their knowledge on techprints.\n\nTechite discs used in this process are extremely toxic and flammable. We might be able to ignite a stack of these discs and see the inferno unfold.\n\nThe techprinter installation is protected by:\n[forces_description].\n\nTwo palintone turrets are located at the installation. They are powerful, anti-infantry weapons firing large-caliber shells at incredible speeds, dealing heavy damage over significant ranges. Their ammo needs to be stored right next to them, and a precise shot might set off a chain explosion.\n\nWe have also been informed that the location is protected by a number of ground-mounted striker turrets. Despite the limited range, these turrets can easily reveal our approach and provide covering fire for the imperial army.\n\nTwo techfriars are most certainly at the installation. Killing them is not necessary.\n\nThe techprinter installation is protected by a number of surveillance pillars. They should not be approached, and instead should be disabled from afar - either by destroying them, or cutting off their power. Once activated, they will greatly increase our visibility.\n\nThe objective of this assignment is to destroy the techprinters by any means necessary. Once that is done, the reward will arrive and we will have to make our escape.\n\nOnce we arrive at the installation, we can expect an imperial response if our visibility is high enough. We will only have a limited amount of time to complete the mission.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [empire_name] [forces_description] -->
+  <VFED_TechprinterDemolition.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;Nous avons appris qu'une installation d'imprimantes de schémas techniques appartenant à [empire_name] se trouve près de nous. Ces imprimantes sont une immense source de pollution, et les frères techniciens s'en servent pour reproduire leur savoir sur des schémas techniques.\n\nLes disques de technite utilisés sont extrêmement toxiques et inflammables. Nous pourrions enflammer une pile de ces disques et regarder l'enfer se déchaîner.\n\nL'installation est protégée par :\n[forces_description].\n\nDeux tourelles palintone se trouvent sur place. Ce sont de puissantes armes anti-infanterie, qui tirent des obus de gros calibre à une vitesse incroyable et infligent de lourds dégâts à grande distance. Leurs munitions doivent être stockées juste à côté, et un tir précis pourrait déclencher une explosion en chaîne.\n\nNous avons aussi appris que les lieux sont protégés par plusieurs tourelles frappeuses fixées au sol. Malgré leur portée limitée, elles peuvent facilement révéler notre approche et couvrir l'armée impériale.\n\nDeux frères techniciens sont presque à coup sûr sur place. Il n'est pas nécessaire de les tuer.\n\nL'installation est protégée par plusieurs piliers de surveillance. Il ne faut pas s'en approcher, mais les neutraliser à distance, en les détruisant ou en coupant leur alimentation. Une fois activés, ils augmenteront fortement notre visibilité.\n\nL'objectif de cette mission est de détruire les imprimantes par tous les moyens. Ensuite, la récompense arrivera et nous devrons prendre la fuite.\n\nUne fois à l'installation, attendons-nous à une riposte impériale si notre visibilité est assez élevée. Nous n'aurons qu'un temps limité pour accomplir la mission.</li>
+  </VFED_TechprinterDemolition.questDescriptionRules.rulesStrings>
+
+</LanguageData>

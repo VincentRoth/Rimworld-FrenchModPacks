@@ -1,0 +1,186 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: drank chicha morada -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <AC_DrankChichaMorada.label>a bu de la chicha morada</AC_DrankChichaMorada.label>
+
+  <!-- EN: A traditional beverage made from purple corn, spiced with cinnamon and cloves, and flavored with fruits like pineapple. Provides a 10% manipulation buff for 5 hours. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_DrankChichaMorada.description>Une boisson traditionnelle à base de maïs violet, épicée à la cannelle et au clou de girofle, et parfumée de fruits comme l'ananas. Donne +10 % de manipulation pendant 5 heures.</AC_DrankChichaMorada.description>
+
+  <!-- EN: drank chicha morada -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <AC_DrankChichaMorada.labelNoun>a bu de la chicha morada</AC_DrankChichaMorada.labelNoun>
+
+  <!-- EN: drank chicha morada based cocktail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <AC_ChichaMoradaAsIngredient.label>a bu un cocktail à la chicha morada</AC_ChichaMoradaAsIngredient.label>
+
+  <!-- EN: This colonist drank a cocktail that had chicha morada as one of its ingredients. Provides a 5% manipulation buff for 24 hours. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_ChichaMoradaAsIngredient.description>Ce colon a bu un cocktail contenant de la chicha morada. Donne +5 % de manipulation pendant 24 heures.</AC_ChichaMoradaAsIngredient.description>
+
+  <!-- EN: drank chicha morada based cocktail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <AC_ChichaMoradaAsIngredient.labelNoun>a bu un cocktail à la chicha morada</AC_ChichaMoradaAsIngredient.labelNoun>
+
+  <!-- EN: sake high -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AC_SakeHigh.label>sous l'effet du saké</AC_SakeHigh.label>
+
+  <!-- EN: a sake high -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <AC_SakeHigh.labelNoun>une ivresse au saké</AC_SakeHigh.labelNoun>
+
+  <!-- EN: Drank some sake. Mildly increases relaxation and therefore decreases mental break threshold by 5% for a short period. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_SakeHigh.description>A bu du saké. Détend légèrement et abaisse donc le seuil de crise de nerfs de 5 % pendant une courte période.</AC_SakeHigh.description>
+
+  <!-- EN: beet kvass high -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AC_BeetKvassHigh.label>sous l'effet du kvas de betterave</AC_BeetKvassHigh.label>
+
+  <!-- EN: a beet kvass high -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <AC_BeetKvassHigh.labelNoun>une ivresse au kvas de betterave</AC_BeetKvassHigh.labelNoun>
+
+  <!-- EN: Drank some beet kvass. Provides a cooling sensation to the body, lowering the minimum comfortable temperature by 3°C due to its hydrating and restorative properties. Also grants a slight immunity gain boost (5%) for its probiotic benefits. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_BeetKvassHigh.description>A bu du kvas de betterave. Procure une sensation de fraîcheur au corps et abaisse la température minimale de confort de 3 °C grâce à ses propriétés hydratantes et revigorantes. Donne aussi un léger bonus de vitesse de réponse immunitaire (5 %) grâce à ses bienfaits probiotiques.</AC_BeetKvassHigh.description>
+
+  <!-- EN: drank beet kvass based cocktail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <AC_BeetKvassAsIngredient.label>a bu un cocktail au kvas de betterave</AC_BeetKvassAsIngredient.label>
+
+  <!-- EN: This colonist drank a cocktail that had beet kvass as one of its ingredients. Provides a cooling sensation to the body, lowering the minimum comfortable temperature by 3°C due to its hydrating and restorative properties. Also grants a slight immunity gain boost (5%) for its probiotic benefits. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_BeetKvassAsIngredient.description>Ce colon a bu un cocktail contenant du kvas de betterave. Procure une sensation de fraîcheur au corps et abaisse la température minimale de confort de 3 °C grâce à ses propriétés hydratantes et revigorantes. Donne aussi un léger bonus de vitesse de réponse immunitaire (5 %) grâce à ses bienfaits probiotiques.</AC_BeetKvassAsIngredient.description>
+
+  <!-- EN: drank beet kvass based cocktail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <AC_BeetKvassAsIngredient.labelNoun>a bu un cocktail au kvas de betterave</AC_BeetKvassAsIngredient.labelNoun>
+
+  <!-- EN: drank sake based cocktail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC_SakeAsIngredient.label>a bu un cocktail au saké</AC_SakeAsIngredient.label>
+
+  <!-- EN: This colonist drank a cocktail that had sake as one of its ingredients. Provides a 5% manipulation buff for 5 hours. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_SakeAsIngredient.description>Ce colon a bu un cocktail contenant du saké. Donne +5 % de manipulation pendant 5 heures.</AC_SakeAsIngredient.description>
+
+  <!-- EN: drank sake based cocktail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <AC_SakeAsIngredient.labelNoun>a bu un cocktail au saké</AC_SakeAsIngredient.labelNoun>
+
+  <!-- EN: drank artisanal kombucha -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <AC_DrankArtisanalKombucha.label>a bu du kombucha artisanal</AC_DrankArtisanalKombucha.label>
+
+  <!-- EN: Tannins naturally found in tea, once metabolised, increase stimuli in the nervous system, suppressing the urge to sleep and boosting the immune system. Increases immunity gain speed by 15% and provides 10% reduction in rest fall rate for 5 hours. Kombucha acts as a home remedy against the flu, reducing its severity by 5%. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_DrankArtisanalKombucha.description>Les tanins naturellement présents dans le thé, une fois métabolisés, stimulent le système nerveux : ils réduisent l'envie de dormir et renforcent le système immunitaire. Augmente la vitesse de réponse immunitaire de 15 % et réduit la vitesse de baisse du repos de 10 % pendant 5 heures. Le kombucha sert de remède de grand-mère contre la grippe et en réduit la gravité de 5 %.</AC_DrankArtisanalKombucha.description>
+
+  <!-- EN: drank artisanal kombucha -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <AC_DrankArtisanalKombucha.labelNoun>a bu du kombucha artisanal</AC_DrankArtisanalKombucha.labelNoun>
+
+  <!-- EN: chocolate liquor high -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <AC_ChocolateLiquorHigh.label>sous l'effet de la liqueur de chocolat</AC_ChocolateLiquorHigh.label>
+
+  <!-- EN: a chocolate liquor high -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <AC_ChocolateLiquorHigh.labelNoun>une ivresse à la liqueur de chocolat</AC_ChocolateLiquorHigh.labelNoun>
+
+  <!-- EN: Drank some chocolate liquor. Thanks to natural compounds like theobromine, provides a mildly decreased pain shock threshold by 10% for a short period. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_ChocolateLiquorHigh.description>A bu de la liqueur de chocolat. Grâce à des composés naturels comme la théobromine, abaisse légèrement le seuil de choc à la douleur de 10 % pendant une courte période.</AC_ChocolateLiquorHigh.description>
+
+  <!-- EN: coffee liquor high -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AC_CoffeeLiquorHigh.label>sous l'effet de la liqueur de café</AC_CoffeeLiquorHigh.label>
+
+  <!-- EN: a coffee liquor high -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <AC_CoffeeLiquorHigh.labelNoun>une ivresse à la liqueur de café</AC_CoffeeLiquorHigh.labelNoun>
+
+  <!-- EN: Drank some coffee liquor. Caffeine naturally found in coffee once metabolised increases the stimuli in one's nervous system, suppressing ones urge to sleep, as well as clearing ones mind. Increases learning speed by a 8% amount and 8% reduction in rest fall rate. Increases global work speed by 8%. for a short period. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_CoffeeLiquorHigh.description>A bu de la liqueur de café. La caféine naturellement présente dans le café, une fois métabolisée, stimule le système nerveux, réduit l'envie de dormir et éclaircit l'esprit. Augmente la vitesse d'apprentissage de 8 % et réduit la vitesse de baisse du repos de 8 %. Augmente la vitesse générale de travail de 8 %, pendant une courte période.</AC_CoffeeLiquorHigh.description>
+
+  <!-- EN: drank chocolate liquor based cocktail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <AC_ChocolateLiquorAsIngredient.label>a bu un cocktail à la liqueur de chocolat</AC_ChocolateLiquorAsIngredient.label>
+
+  <!-- EN: This colonist drank a cocktail that had chocolate liquor as one of its ingredients. Thanks to natural compounds like theobromine, provides a mildly decreased pain shock threshold by 10% for 5 hours. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_ChocolateLiquorAsIngredient.description>Ce colon a bu un cocktail contenant de la liqueur de chocolat. Grâce à des composés naturels comme la théobromine, abaisse légèrement le seuil de choc à la douleur de 10 % pendant 5 heures.</AC_ChocolateLiquorAsIngredient.description>
+
+  <!-- EN: drank chocolate liquor based cocktail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~51 car. (EN: 37) max=51 -->
+  <AC_ChocolateLiquorAsIngredient.labelNoun>a bu un cocktail à la liqueur de chocolat</AC_ChocolateLiquorAsIngredient.labelNoun>
+
+  <!-- EN: drank coffee liquor based cocktail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <AC_CoffeeLiquorAsIngredient.label>a bu un cocktail à la liqueur de café</AC_CoffeeLiquorAsIngredient.label>
+
+  <!-- EN: This colonist drank a cocktail that had coffee liquor as one of its ingredients. Considerably reduces rest fall factor by 25% for 5 hours. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_CoffeeLiquorAsIngredient.description>Ce colon a bu un cocktail contenant de la liqueur de café. Réduit nettement la vitesse de baisse du repos, de 25 %, pendant 5 heures.</AC_CoffeeLiquorAsIngredient.description>
+
+  <!-- EN: drank coffee liquor based cocktail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~47 car. (EN: 34) max=47 -->
+  <AC_CoffeeLiquorAsIngredient.labelNoun>a bu un cocktail à la liqueur de café</AC_CoffeeLiquorAsIngredient.labelNoun>
+
+  <!-- EN: iced elixir high -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <AC_IcedElixirHigh.label>sous l'effet de l'élixir glacé</AC_IcedElixirHigh.label>
+
+  <!-- EN: an iced elixir high -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <AC_IcedElixirHigh.labelNoun>une ivresse à l'élixir glacé</AC_IcedElixirHigh.labelNoun>
+
+  <!-- EN: Drank some iced elixir. Provides a heating sensation to the body, lowering the minimum comfortable temperature by 10°C. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_IcedElixirHigh.description>A bu de l'élixir glacé. Procure une sensation de chaleur au corps et abaisse la température minimale de confort de 10 °C.</AC_IcedElixirHigh.description>
+
+  <!-- EN: drank iced elixir based cocktail -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <AC_IcedElixirAsIngredient.label>a bu un cocktail à l'élixir glacé</AC_IcedElixirAsIngredient.label>
+
+  <!-- EN: This colonist drank a cocktail that had iced elixir as one of its ingredients. Provides a heating sensation to the body, lowering the minimum comfortable temperature by 10°C. -->
+  <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
+  <AC_IcedElixirAsIngredient.description>Ce colon a bu un cocktail contenant de l'élixir glacé. Procure une sensation de chaleur au corps et abaisse la température minimale de confort de 10 °C.</AC_IcedElixirAsIngredient.description>
+
+  <!-- EN: drank iced elixir based cocktail -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <AC_IcedElixirAsIngredient.labelNoun>a bu un cocktail à l'élixir glacé</AC_IcedElixirAsIngredient.labelNoun>
+
+</LanguageData>

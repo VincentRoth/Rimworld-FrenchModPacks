@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Reset -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaracesexpanded.starjack) : à relire -->
+  <AI_Reset>Réinitialiser</AI_Reset>
+
+  <!-- EN: Prosthetic implant body limit -->
+  <AI_ProstheticBodyLimit>Limite corporelle des implants prothétiques</AI_ProstheticBodyLimit>
+
+  <!-- EN: Minimum body size allowed for prosthetic body implants. Any animal below this body size can't receive these implants. -->
+  <!-- Contexte: Infobulle -->
+  <AI_ProstheticBodyLimitTooltip>Taille corporelle minimale requise pour les implants prothétiques. Un animal plus petit ne peut pas recevoir ces implants.</AI_ProstheticBodyLimitTooltip>
+
+  <!-- EN: Bionic implant body limit -->
+  <AI_BionicBodyLimit>Limite corporelle des implants bioniques</AI_BionicBodyLimit>
+
+  <!-- EN: Minimum body size allowed for bionic body implants. Any animal below this body size can't receive these implants. -->
+  <!-- Contexte: Infobulle -->
+  <AI_BionicBodyLimitTooltip>Taille corporelle minimale requise pour les implants bioniques. Un animal plus petit ne peut pas recevoir ces implants.</AI_BionicBodyLimitTooltip>
+
+  <!-- EN: Archotech implant body limit -->
+  <AI_ArchotechBodyLimit>Limite corporelle des implants archotech</AI_ArchotechBodyLimit>
+
+  <!-- EN: Minimum body size allowed for archotech body implants. Any animal below this body size can't receive these implants. -->
+  <!-- Contexte: Infobulle -->
+  <AI_ArchotechBodyLimitTooltip>Taille corporelle minimale requise pour les implants archotech. Un animal plus petit ne peut pas recevoir ces implants.</AI_ArchotechBodyLimitTooltip>
+
+  <!-- EN: This ability needs to target its caster -->
+  <AI_NeedToTargetCaster>Cette capacité doit cibler son lanceur</AI_NeedToTargetCaster>
+
+</LanguageData>

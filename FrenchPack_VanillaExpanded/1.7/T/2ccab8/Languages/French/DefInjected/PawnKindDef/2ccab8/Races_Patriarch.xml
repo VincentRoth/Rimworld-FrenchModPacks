@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.label>patriarche</VFEI2_Patriarch.label>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.labelPlural>patriarches</VFEI2_Patriarch.labelPlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.labelMale>patriarche</VFEI2_Patriarch.labelMale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.labelMalePlural>patriarches</VFEI2_Patriarch.labelMalePlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.labelFemale>patriarche</VFEI2_Patriarch.labelFemale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.labelFemalePlural>patriarches</VFEI2_Patriarch.labelFemalePlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.0.label>patriarche</VFEI2_Patriarch.lifeStages.0.label>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.1.label>patriarche</VFEI2_Patriarch.lifeStages.1.label>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.2.label>patriarche</VFEI2_Patriarch.lifeStages.2.label>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.0.labelPlural>patriarches</VFEI2_Patriarch.lifeStages.0.labelPlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.1.labelPlural>patriarches</VFEI2_Patriarch.lifeStages.1.labelPlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.2.labelPlural>patriarches</VFEI2_Patriarch.lifeStages.2.labelPlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.0.labelMale>patriarche</VFEI2_Patriarch.lifeStages.0.labelMale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.1.labelMale>patriarche</VFEI2_Patriarch.lifeStages.1.labelMale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.2.labelMale>patriarche</VFEI2_Patriarch.lifeStages.2.labelMale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.0.labelMalePlural>patriarches</VFEI2_Patriarch.lifeStages.0.labelMalePlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.1.labelMalePlural>patriarches</VFEI2_Patriarch.lifeStages.1.labelMalePlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.2.labelMalePlural>patriarches</VFEI2_Patriarch.lifeStages.2.labelMalePlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.0.labelFemale>patriarche</VFEI2_Patriarch.lifeStages.0.labelFemale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.1.labelFemale>patriarche</VFEI2_Patriarch.lifeStages.1.labelFemale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.2.labelFemale>patriarche</VFEI2_Patriarch.lifeStages.2.labelFemale>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.0.labelFemalePlural>patriarches</VFEI2_Patriarch.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.1.labelFemalePlural>patriarches</VFEI2_Patriarch.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: patriarch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VFEI2_Patriarch.lifeStages.2.labelFemalePlural>patriarches</VFEI2_Patriarch.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

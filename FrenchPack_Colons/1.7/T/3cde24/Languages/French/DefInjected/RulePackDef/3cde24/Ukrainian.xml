@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>UkrainianNameMale->Names/Ukrainian/First_Male</li>
+    <li>UkrainianNameLastMale->Names/Ukrainian/Last_Male</li>
+    <li>UkrainianNameLast->Names/Ukrainian/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistUkrainianMale.rulePack.rulesFiles>
+    <li>UkrainianNameMale-&gt;Names/Ukrainian/First_Male</li>
+    <li>UkrainianNameLastMale-&gt;Names/Ukrainian/Last_Male</li>
+    <li>UkrainianNameLast-&gt;Names/Ukrainian/Last</li>
+  </NamerColonistUkrainianMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>UkrainianNameFemale->Names/Ukrainian/First_Female</li>
+    <li>UkrainianNameLastFemale->Names/Ukrainian/Last_Female</li>
+    <li>UkrainianNameLast->Names/Ukrainian/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistUkrainianFemale.rulePack.rulesFiles>
+    <li>UkrainianNameFemale-&gt;Names/Ukrainian/First_Female</li>
+    <li>UkrainianNameLastFemale-&gt;Names/Ukrainian/Last_Female</li>
+    <li>UkrainianNameLast-&gt;Names/Ukrainian/Last</li>
+  </NamerColonistUkrainianFemale.rulePack.rulesFiles>
+
+</LanguageData>

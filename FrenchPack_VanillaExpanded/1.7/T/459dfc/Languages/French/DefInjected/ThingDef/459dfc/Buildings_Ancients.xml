@@ -1,0 +1,1166 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: ancient educator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEPD_AncientEducator.label>ancien éducateur</VFEPD_AncientEducator.label>
+
+  <!-- EN: A very old interactive machine that’s commonly used in the vaults to pass the time. This one is just deactivated. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientEducator.description>Une très vieille machine interactive, couramment utilisée dans les abris pour passer le temps. Celle-ci est simplement désactivée.</VFEPD_AncientEducator.description>
+
+  <!-- EN: ancient foosball table -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientFoosballTable.label>ancien baby-foot</VFEPD_AncientFoosballTable.label>
+
+  <!-- EN: An old relic of the times, foosball table allows players to engage in the long forgotten game of football without leaving the safety of the vault. Or it would, but its rods are soldered and immobile. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientFoosballTable.description>Vestige d'une autre époque, le baby-foot permet de jouer au football, ce jeu oublié depuis longtemps, sans quitter la sécurité de l'abri. En théorie, du moins : ses barres sont soudées et immobiles.</VFEPD_AncientFoosballTable.description>
+
+  <!-- EN: large hermetic crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VFEPD_LargeSupplyCrate.label>grande caisse hermétique</VFEPD_LargeSupplyCrate.label>
+
+  <!-- EN: A large crate with some building resources and components. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_LargeSupplyCrate.description>Une grande caisse contenant des ressources de construction et des composants. Scellée.</VFEPD_LargeSupplyCrate.description>
+
+  <!-- EN: pipeline junction -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_PipelineJunction.label>jonction de pipeline</VFEPD_PipelineJunction.label>
+
+  <!-- EN: A large underground chemfuel pipeline. Not connected to anything. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_PipelineJunction.description>Un grand pipeline souterrain de chemfuel. Raccordé à rien.</VFEPD_PipelineJunction.description>
+
+  <!-- EN: ancient bed -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEPD_AncientBedTwo.label>ancien lit</VFEPD_AncientBedTwo.label>
+
+  <!-- EN: An old-fashioned metal bed frame with a hard mattress and uncomfortable duvet. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientBedTwo.description>Un cadre de lit en métal à l'ancienne, avec un matelas dur et une couette inconfortable.</VFEPD_AncientBedTwo.description>
+
+  <!-- EN: rusted hospital bed -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RustedHospitalBed.label>lit d'hôpital rouillé</VFEPD_RustedHospitalBed.label>
+
+  <!-- EN: An old-fashioned metal bed frame with a hard mattress and uncomfortable duvet. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RustedHospitalBed.description>Un cadre de lit en métal à l'ancienne, avec un matelas dur et une couette inconfortable.</VFEPD_RustedHospitalBed.description>
+
+  <!-- EN: wheeled bed -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_WheeledBed.label>lit à roulettes</VFEPD_WheeledBed.label>
+
+  <!-- EN: An old-fashioned metal bed frame with a hard mattress and uncomfortable duvet. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_WheeledBed.description>Un cadre de lit en métal à l'ancienne, avec un matelas dur et une couette inconfortable.</VFEPD_WheeledBed.description>
+
+  <!-- EN: ancient cryptosleep suspender -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <VFEPD_AncientCryptosleepSuspender.label>ancien suspenseur cryogénique</VFEPD_AncientCryptosleepSuspender.label>
+
+  <!-- EN: An ancient medical pod that uses partial cryptosleep to slow down the degredation of wounds and help the body heal. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientCryptosleepSuspender.description>Un ancien caisson médical qui utilise un hypersommeil partiel pour ralentir l'aggravation des blessures et aider le corps à guérir. Scellé.</VFEPD_AncientCryptosleepSuspender.description>
+
+  <!-- EN: ancient cryptosleep sarcophagus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <VFEPD_AncientCryptosleepSarcophagus.label>ancien sarcophage d'hypersommeil</VFEPD_AncientCryptosleepSarcophagus.label>
+
+  <!-- EN: An ancient cryptosleep sarcophagus. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientCryptosleepSarcophagus.description>Un ancien sarcophage d'hypersommeil. Scellé.</VFEPD_AncientCryptosleepSarcophagus.description>
+
+  <!-- EN: ancient monitor bank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VFEPD_AncientMonitorBank.label>ancien bloc d'écrans</VFEPD_AncientMonitorBank.label>
+
+  <!-- EN: A small set of old computer screens. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientMonitorBank.description>Un petit ensemble de vieux écrans d'ordinateur.</VFEPD_AncientMonitorBank.description>
+
+  <!-- EN: ancient broken defensive turret -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <VFEPD_AncientBrokenDefensiveTurret.label>ancienne tourelle défensive détruite</VFEPD_AncientBrokenDefensiveTurret.label>
+
+  <!-- EN: A destroyed defensive turret top. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientBrokenDefensiveTurret.description>Le sommet détruit d'une tourelle défensive.</VFEPD_AncientBrokenDefensiveTurret.description>
+
+  <!-- EN: ancient busted turret platform -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <VFEPD_AncientBustedTurretPlatform.label>ancienne plateforme de tourelle détruite</VFEPD_AncientBustedTurretPlatform.label>
+
+  <!-- EN: A destroyed platform for a turret. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientBustedTurretPlatform.description>La plateforme détruite d'une tourelle.</VFEPD_AncientBustedTurretPlatform.description>
+
+  <!-- EN: ancient fuel tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_AncientFuelTank.label>ancien réservoir de carburant</VFEPD_AncientFuelTank.label>
+
+  <!-- EN: A large fuel tank that could be deconstructed for fuel. If it still had any. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientFuelTank.description>Un grand réservoir de carburant qu'on pourrait déconstruire pour en récupérer. S'il en restait.</VFEPD_AncientFuelTank.description>
+
+  <!-- EN: ancient input terminal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <VFEPD_AncientInputTerminal.label>ancien terminal de saisie</VFEPD_AncientInputTerminal.label>
+
+  <!-- EN: A station with buttons and levers. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientInputTerminal.description>Un poste muni de boutons et de leviers.</VFEPD_AncientInputTerminal.description>
+
+  <!-- EN: ancient transmitter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <VFEPD_AncientTransmitter.label>ancien émetteur</VFEPD_AncientTransmitter.label>
+
+  <!-- EN: A transmitter used to send signals over long range. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientTransmitter.description>Un émetteur servant à envoyer des signaux à longue distance. Hors d'usage.</VFEPD_AncientTransmitter.description>
+
+  <!-- EN: ancient machinery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_AncientMachinery.label>ancienne machinerie</VFEPD_AncientMachinery.label>
+
+  <!-- EN: A set of old machine blocks. Their purpose, if they ever had any, has long been forgotten. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientMachinery.description>Un ensemble de vieux blocs de machines. Leur fonction, si elles en ont jamais eu une, est oubliée depuis longtemps.</VFEPD_AncientMachinery.description>
+
+  <!-- EN: ancient water filter -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VFEPD_AncientWaterFilter.label>ancien filtre à eau</VFEPD_AncientWaterFilter.label>
+
+  <!-- EN: A large water filtration system. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientWaterFilter.description>Un grand système de filtration de l'eau.</VFEPD_AncientWaterFilter.description>
+
+  <!-- EN: ancient computer desk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <VFEPD_AncientComputerDesk.label>ancien bureau informatique</VFEPD_AncientComputerDesk.label>
+
+  <!-- EN: An old, no longer operational computer desk. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientComputerDesk.description>Un vieux bureau informatique qui ne fonctionne plus.</VFEPD_AncientComputerDesk.description>
+
+  <!-- EN: ancient shuttle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <VFEPD_AncientShuttle.label>ancienne navette</VFEPD_AncientShuttle.label>
+
+  <!-- EN: An ancient, no longer operational shuttle. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientShuttle.description>Une ancienne navette qui ne fonctionne plus.</VFEPD_AncientShuttle.description>
+
+  <!-- EN: ancient vitals monitor -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphagenes) : à relire -->
+  <VFEPD_AncientVitalsMonitorTwo.label>ancien moniteur de signes vitaux</VFEPD_AncientVitalsMonitorTwo.label>
+
+  <!-- EN: An old set of monitors to check up on the healing progress of wounded soldiers. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientVitalsMonitorTwo.description>Un vieil ensemble d'écrans servant à suivre la guérison des soldats blessés. Hors d'usage.</VFEPD_AncientVitalsMonitorTwo.description>
+
+  <!-- EN: ancient chemfuel powered generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <VFEPD_AncientChemfuelPoweredGenerator_Old.label>ancien générateur à chemfuel</VFEPD_AncientChemfuelPoweredGenerator_Old.label>
+
+  <!-- EN: Produces a reliable stream of power by consuming chemfuel. Or it would, if it was working. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientChemfuelPoweredGenerator_Old.description>Produit un flux d'électricité fiable en consommant du chemfuel. Du moins, s'il fonctionnait.</VFEPD_AncientChemfuelPoweredGenerator_Old.description>
+
+  <!-- EN: ancient chemfuel powered generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~47 car. (EN: 34) max=47 soft -->
+  <VFEPD_AncientChemfuelPoweredGenerator.label>ancien générateur à chemfuel</VFEPD_AncientChemfuelPoweredGenerator.label>
+
+  <!-- EN: Produces a reliable stream of power by consuming chemfuel. Or it would, if it was working. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientChemfuelPoweredGenerator.description>Produit un flux d'électricité fiable en consommant du chemfuel. Du moins, s'il fonctionnait.</VFEPD_AncientChemfuelPoweredGenerator.description>
+
+  <!-- EN: ancient geothermal plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <VFEPD_AncientGeothermalPlant.label>ancienne centrale géothermique</VFEPD_AncientGeothermalPlant.label>
+
+  <!-- EN: Produces electricity from geothermal steam geysers. Or it would, if it was working. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientGeothermalPlant.description>Produit de l'électricité à partir des geysers de vapeur géothermique. Du moins, si elle fonctionnait.</VFEPD_AncientGeothermalPlant.description>
+
+  <!-- EN: ancient battery -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <VFEPD_AncientBattery.label>ancienne batterie</VFEPD_AncientBattery.label>
+
+  <!-- EN: An old, large battery commonly found in vaults, capable of sustaining the entire compound for a nearly infinite amount of time. This one is out-of-service. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientBattery.description>Une vieille et grande batterie qu'on trouve souvent dans les abris, capable d'alimenter tout le complexe pendant une durée presque infinie. Celle-ci est hors service.</VFEPD_AncientBattery.description>
+
+  <!-- EN: ancient bio-battery tank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <VFEPD_AncientBioBatteryTank.label>ancienne cuve de biobatterie</VFEPD_AncientBioBatteryTank.label>
+
+  <!-- EN: Produces a reliable stream of power by consuming biological material such as humans or animals. This one is out-of-service. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientBioBatteryTank.description>Produit un flux d'électricité fiable en consommant de la matière biologique, comme des humains ou des animaux. Celle-ci est hors service.</VFEPD_AncientBioBatteryTank.description>
+
+  <!-- EN: ancient solar generator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <VFEPD_AncientSolarGenerator.label>ancien générateur solaire</VFEPD_AncientSolarGenerator.label>
+
+  <!-- EN: The only light this would catch would be if it was set on fire. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientSolarGenerator.description>La seule lumière qu'il pourrait capter, ce serait en y mettant le feu.</VFEPD_AncientSolarGenerator.description>
+
+  <!-- EN: ancient supply slingshot -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <VFEPD_AncientSupplySlingshot.label>ancienne catapulte de ravitaillement</VFEPD_AncientSupplySlingshot.label>
+
+  <!-- EN: Often found in ancient vaults, supply slingshot is a complex mechanism that catapults a supply crate across huge distances. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientSupplySlingshot.description>Fréquente dans les anciens abris, la catapulte de ravitaillement est un mécanisme complexe qui projette une caisse de ravitaillement à de très grandes distances. Celle-ci est hors d'usage.</VFEPD_AncientSupplySlingshot.description>
+
+  <!-- EN: ancient broadcasting station -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientBroadcastingStation.label>ancienne station d'émission</VFEPD_AncientBroadcastingStation.label>
+
+  <!-- EN: An ancient broadcasting station. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientBroadcastingStation.description>Une ancienne station d'émission. Celle-ci est hors d'usage.</VFEPD_AncientBroadcastingStation.description>
+
+  <!-- EN: ancient broadcasting station -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientBroadcastingStation_Old.label>ancienne station d'émission</VFEPD_AncientBroadcastingStation_Old.label>
+
+  <!-- EN: An ancient broadcasting station. This one is non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientBroadcastingStation_Old.description>Une ancienne station d'émission. Celle-ci est hors d'usage.</VFEPD_AncientBroadcastingStation_Old.description>
+
+  <!-- EN: ancient supply crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <VFEPD_AncientSupplyCrate.label>ancienne caisse de ravitaillement</VFEPD_AncientSupplyCrate.label>
+
+  <!-- EN: An ancient crate with some building resources and components. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientSupplyCrate.description>Une ancienne caisse contenant des ressources de construction et des composants. Scellée.</VFEPD_AncientSupplyCrate.description>
+
+  <!-- EN: ancient cooler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VFEPD_AncientCooler.label>ancien refroidisseur</VFEPD_AncientCooler.label>
+
+  <!-- EN: An ancient cooler. This one is out-of-service. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientCooler.description>Un ancien refroidisseur. Celui-ci est hors service.</VFEPD_AncientCooler.description>
+
+  <!-- EN: ancient heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VFEPD_AncientHeater.label>ancien radiateur</VFEPD_AncientHeater.label>
+
+  <!-- EN: An ancient heater. This one is out-of-service. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientHeater.description>Un ancien radiateur. Celui-ci est hors service.</VFEPD_AncientHeater.description>
+
+  <!-- EN: simulation drive -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEPD_SimulationDrive.label>unité de simulation</VFEPD_SimulationDrive.label>
+
+  <!-- EN: A compact supercomputer. Made of cardboard. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SimulationDrive.description>Un supercalculateur compact. En carton.</VFEPD_SimulationDrive.description>
+
+  <!-- EN: gene-tailoring pod -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <VFEPD_GeneTailoringPod.label>module de modification génétique</VFEPD_GeneTailoringPod.label>
+
+  <!-- EN: An old and inactive gene-tailoring pod. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_GeneTailoringPod.description>Un vieux module de modification génétique hors service.</VFEPD_GeneTailoringPod.description>
+
+  <!-- EN: archogen injector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_ArchogenInjector.label>injecteur d'archogène</VFEPD_ArchogenInjector.label>
+
+  <!-- EN: An old and inactive archogen injector. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ArchogenInjector.description>Un vieil injecteur archogène hors service.</VFEPD_ArchogenInjector.description>
+
+  <!-- EN: neurostabilizer array -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_NeurostabilizerArray.label>matrice neurostabilisatrice</VFEPD_NeurostabilizerArray.label>
+
+  <!-- EN: An old and inactive neurostabilizer array. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_NeurostabilizerArray.description>Une vieille matrice neurostabilisatrice hors service.</VFEPD_NeurostabilizerArray.description>
+
+  <!-- EN: cognitive recovery array -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_CognitiveRecoveryArray.label>matrice de récupération cognitive</VFEPD_CognitiveRecoveryArray.label>
+
+  <!-- EN: An old and inactive cognitive recovery array. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CognitiveRecoveryArray.description>Une vieille matrice de récupération cognitive hors service.</VFEPD_CognitiveRecoveryArray.description>
+
+  <!-- EN: rapid infusion pump -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RapidInfusionPump.label>pompe à perfusion rapide</VFEPD_RapidInfusionPump.label>
+
+  <!-- EN: An old and inactive rapid infusion pump. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RapidInfusionPump.description>Une vieille pompe à perfusion rapide hors service.</VFEPD_RapidInfusionPump.description>
+
+  <!-- EN: archite recycler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_ArchiteRecycler.label>recycleur d'archites</VFEPD_ArchiteRecycler.label>
+
+  <!-- EN: An old and inactive archite recycler. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ArchiteRecycler.description>Un vieux recycleur d'archites hors service.</VFEPD_ArchiteRecycler.description>
+
+  <!-- EN: genomic attenuator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_GenomicAttenuator.label>atténuateur génomique</VFEPD_GenomicAttenuator.label>
+
+  <!-- EN: An old and inactive genomic attenuator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_GenomicAttenuator.description>Un vieil atténuateur génomique hors service.</VFEPD_GenomicAttenuator.description>
+
+  <!-- EN: rejection buffer coil -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RejectionBufferCoil.label>bobine tampon anti-rejet</VFEPD_RejectionBufferCoil.label>
+
+  <!-- EN: An old and inactive rejection buffer coil. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RejectionBufferCoil.description>Une vieille bobine tampon anti-rejet hors service.</VFEPD_RejectionBufferCoil.description>
+
+  <!-- EN: spliceframe uplink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_SpliceframeUplink.label>relais d'épissage</VFEPD_SpliceframeUplink.label>
+
+  <!-- EN: An old and inactive spliceframe uplink. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SpliceframeUplink.description>Un vieux relais d'épissage hors service.</VFEPD_SpliceframeUplink.description>
+
+  <!-- EN: mutagen inhibitor core -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_MutagenInhibitorCore.label>noyau inhibiteur mutagène</VFEPD_MutagenInhibitorCore.label>
+
+  <!-- EN: An old and inactive mutagen inhibitor core. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_MutagenInhibitorCore.description>Un vieux noyau inhibiteur mutagène hors service.</VFEPD_MutagenInhibitorCore.description>
+
+  <!-- EN: trait selection prism -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_TraitSelectionPrism.label>prisme de sélection de traits</VFEPD_TraitSelectionPrism.label>
+
+  <!-- EN: An old and inactive trait selection prism. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_TraitSelectionPrism.description>Un vieux prisme de sélection de traits hors service.</VFEPD_TraitSelectionPrism.description>
+
+  <!-- EN: aberration redirector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AberrationRedirector.label>redirecteur d'aberrations</VFEPD_AberrationRedirector.label>
+
+  <!-- EN: An old and inactive aberration redirector. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AberrationRedirector.description>Un vieux redirecteur d'aberrations hors service.</VFEPD_AberrationRedirector.description>
+
+  <!-- EN: complexity harmonizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_ComplexityHarmonizer.label>harmoniseur de complexité</VFEPD_ComplexityHarmonizer.label>
+
+  <!-- EN: An old and inactive complexity harmonizer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ComplexityHarmonizer.description>Un vieil harmoniseur de complexité hors service.</VFEPD_ComplexityHarmonizer.description>
+
+  <!-- EN: archite pathing array -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_ArchitePathingArray.label>matrice de routage archite</VFEPD_ArchitePathingArray.label>
+
+  <!-- EN: An old and inactive archite pathing array. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ArchitePathingArray.description>Une vieille matrice de routage archite hors service.</VFEPD_ArchitePathingArray.description>
+
+  <!-- EN: ruined archogen injector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedArchogenInjector.label>injecteur d'archogène détruit</VFEPD_RuinedArchogenInjector.label>
+
+  <!-- EN: A ruined archogen injector. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedArchogenInjector.description>Un injecteur archogène détruit.</VFEPD_RuinedArchogenInjector.description>
+
+  <!-- EN: ruined neurostabilizer array -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedNeurostabilizerArray.label>matrice neurostabilisatrice détruite</VFEPD_RuinedNeurostabilizerArray.label>
+
+  <!-- EN: A ruined neurostabilizer array -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedNeurostabilizerArray.description>Une matrice neurostabilisatrice détruite.</VFEPD_RuinedNeurostabilizerArray.description>
+
+  <!-- EN: ruined cognitive recovery array -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedCognitiveRecoveryArray.label>matrice de récupération cognitive détruite</VFEPD_RuinedCognitiveRecoveryArray.label>
+
+  <!-- EN: A ruined cognitive recovery array -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedCognitiveRecoveryArray.description>Une matrice de récupération cognitive détruite.</VFEPD_RuinedCognitiveRecoveryArray.description>
+
+  <!-- EN: ruined rapid infusion pump -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedRapidInfusionPump.label>pompe à perfusion rapide détruite</VFEPD_RuinedRapidInfusionPump.label>
+
+  <!-- EN: A ruined rapid infusion pump -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedRapidInfusionPump.description>Une pompe à perfusion rapide détruite.</VFEPD_RuinedRapidInfusionPump.description>
+
+  <!-- EN: ruined archite recycler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedArchiteRecycler.label>recycleur d'archites détruit</VFEPD_RuinedArchiteRecycler.label>
+
+  <!-- EN: A ruined archite recycler -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedArchiteRecycler.description>Un recycleur d'archites détruit.</VFEPD_RuinedArchiteRecycler.description>
+
+  <!-- EN: ruined genomic attenuator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedGenomicAttenuator.label>atténuateur génomique détruit</VFEPD_RuinedGenomicAttenuator.label>
+
+  <!-- EN: A ruined genomic attenuator -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedGenomicAttenuator.description>Un atténuateur génomique détruit.</VFEPD_RuinedGenomicAttenuator.description>
+
+  <!-- EN: ruined rejection buffer coil -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedRejectionBufferCoil.label>bobine tampon anti-rejet détruite</VFEPD_RuinedRejectionBufferCoil.label>
+
+  <!-- EN: A ruined rejection buffer coil -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedRejectionBufferCoil.description>Une bobine tampon anti-rejet détruite.</VFEPD_RuinedRejectionBufferCoil.description>
+
+  <!-- EN: ruined spliceframe uplink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedSpliceframeUplink.label>relais d'épissage détruit</VFEPD_RuinedSpliceframeUplink.label>
+
+  <!-- EN: A ruined spliceframe uplink -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedSpliceframeUplink.description>Un relais d'épissage détruit.</VFEPD_RuinedSpliceframeUplink.description>
+
+  <!-- EN: ruined mutagen inhibitor core -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedMutagenInhibitorCore.label>noyau inhibiteur mutagène détruit</VFEPD_RuinedMutagenInhibitorCore.label>
+
+  <!-- EN: A ruined mutagen inhibitor core -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedMutagenInhibitorCore.description>Un noyau inhibiteur mutagène détruit.</VFEPD_RuinedMutagenInhibitorCore.description>
+
+  <!-- EN: ruined trait selection prism -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedTraitSelectionPrism.label>prisme de sélection de traits détruit</VFEPD_RuinedTraitSelectionPrism.label>
+
+  <!-- EN: A ruined trait selection prism -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedTraitSelectionPrism.description>Un prisme de sélection de traits détruit.</VFEPD_RuinedTraitSelectionPrism.description>
+
+  <!-- EN: ruined aberration redirector -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedAberrationRedirector.label>redirecteur d'aberrations détruit</VFEPD_RuinedAberrationRedirector.label>
+
+  <!-- EN: A ruined aberration redirector -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedAberrationRedirector.description>Un redirecteur d'aberrations détruit.</VFEPD_RuinedAberrationRedirector.description>
+
+  <!-- EN: ruined complexity harmonizer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedComplexityHarmonizer.label>harmoniseur de complexité détruit</VFEPD_RuinedComplexityHarmonizer.label>
+
+  <!-- EN: A ruined complexity harmonizer -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedComplexityHarmonizer.description>Un harmoniseur de complexité détruit.</VFEPD_RuinedComplexityHarmonizer.description>
+
+  <!-- EN: ruined archite pathing array -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RuinedArchitePathingArray.label>matrice de routage archite détruite</VFEPD_RuinedArchitePathingArray.label>
+
+  <!-- EN: A ruined archite pathing array -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RuinedArchitePathingArray.description>Une matrice de routage archite détruite.</VFEPD_RuinedArchitePathingArray.description>
+
+  <!-- EN: ancient faux plant -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientFauxPlant.label>ancienne fausse plante</VFEPD_AncientFauxPlant.label>
+
+  <!-- EN: An ancient faux plant. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientFauxPlant.description>Une ancienne plante artificielle.</VFEPD_AncientFauxPlant.description>
+
+  <!-- EN: ancient hospital armchair -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientHospitalArmchair.label>ancien fauteuil d'hôpital</VFEPD_AncientHospitalArmchair.label>
+
+  <!-- EN: An ancient hospital armchair. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientHospitalArmchair.description>Un ancien fauteuil d'hôpital.</VFEPD_AncientHospitalArmchair.description>
+
+  <!-- EN: ancient hospital bench -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientHospitalBench.label>ancien banc d'hôpital</VFEPD_AncientHospitalBench.label>
+
+  <!-- EN: An ancient hospital bench. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientHospitalBench.description>Un ancien banc d'hôpital.</VFEPD_AncientHospitalBench.description>
+
+  <!-- EN: ancient hospital crib -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientHospitalCrib.label>ancien berceau d'hôpital</VFEPD_AncientHospitalCrib.label>
+
+  <!-- EN: An ancient hospital crib. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientHospitalCrib.description>Un ancien berceau d'hôpital.</VFEPD_AncientHospitalCrib.description>
+
+  <!-- EN: ancient incubator -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientIncubator.label>ancienne couveuse</VFEPD_AncientIncubator.label>
+
+  <!-- EN: An ancient incubator. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientIncubator.description>Une ancienne couveuse.</VFEPD_AncientIncubator.description>
+
+  <!-- EN: ancient IV stand -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientIVStand.label>ancien pied à perfusion</VFEPD_AncientIVStand.label>
+
+  <!-- EN: An ancient IV stand. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientIVStand.description>Un ancien pied à perfusion.</VFEPD_AncientIVStand.description>
+
+  <!-- EN: ancient kitchenette -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientKitchenette.label>ancienne kitchenette</VFEPD_AncientKitchenette.label>
+
+  <!-- EN: An ancient kitchenette. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientKitchenette.description>Une ancienne kitchenette.</VFEPD_AncientKitchenette.description>
+
+  <!-- EN: ancient small sink -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientSink.label>ancien petit lavabo</VFEPD_AncientSink.label>
+
+  <!-- EN: An ancient small sink. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientSink.description>Un ancien petit évier.</VFEPD_AncientSink.description>
+
+  <!-- EN: ancient medical partition -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientMedicalPartition.label>ancien paravent médical</VFEPD_AncientMedicalPartition.label>
+
+  <!-- EN: An ancient medical partition. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientMedicalPartition.description>Un ancien paravent médical.</VFEPD_AncientMedicalPartition.description>
+
+  <!-- EN: ancient office desk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientOfficeDesk.label>ancien bureau</VFEPD_AncientOfficeDesk.label>
+
+  <!-- EN: An ancient office desk. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientOfficeDesk.description>Un ancien bureau.</VFEPD_AncientOfficeDesk.description>
+
+  <!-- EN: ancient repair desk -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientRepairBench.label>ancien établi de réparation</VFEPD_AncientRepairBench.label>
+
+  <!-- EN: An ancient repair desk. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientRepairBench.description>Un ancien établi de réparation.</VFEPD_AncientRepairBench.description>
+
+  <!-- EN: ancient research countertop -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientResearchCountertop.label>ancien plan de travail de recherche</VFEPD_AncientResearchCountertop.label>
+
+  <!-- EN: An ancient research countertop. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientResearchCountertop.description>Un ancien plan de travail de laboratoire.</VFEPD_AncientResearchCountertop.description>
+
+  <!-- EN: busted control panel -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_BustedControlPanel.label>panneau de commande cassé</VFEPD_BustedControlPanel.label>
+
+  <!-- EN: An ancient, busted control panel. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_BustedControlPanel.description>Un ancien panneau de commande hors d'usage.</VFEPD_BustedControlPanel.description>
+
+  <!-- EN: ancient office printer -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientOfficePrinter.label>ancienne imprimante de bureau</VFEPD_AncientOfficePrinter.label>
+
+  <!-- EN: An ancient office printer. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientOfficePrinter.description>Une ancienne imprimante de bureau.</VFEPD_AncientOfficePrinter.description>
+
+  <!-- EN: trip warning sign -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientTripWarning.label>panneau « attention chute »</VFEPD_AncientTripWarning.label>
+
+  <!-- EN: An ancient warning sign. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientTripWarning.description>Un ancien panneau d'avertissement.</VFEPD_AncientTripWarning.description>
+
+  <!-- EN: ancient storage heater -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientStorageHeater.label>ancien radiateur à accumulation</VFEPD_AncientStorageHeater.label>
+
+  <!-- EN: An ancient storage heater. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientStorageHeater.description>Un ancien radiateur à accumulation.</VFEPD_AncientStorageHeater.description>
+
+  <!-- EN: ancient sun lamp -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientSunLamp.label>ancienne lampe horticole</VFEPD_AncientSunLamp.label>
+
+  <!-- EN: An ancient sun lamp. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientSunLamp.description>Une ancienne lampe solaire. Hors d'usage.</VFEPD_AncientSunLamp.description>
+
+  <!-- EN: ancient vault lamp -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientVaultLamp.label>ancienne lampe d'abri</VFEPD_AncientVaultLamp.label>
+
+  <!-- EN: An ancient sun lamp. Non-functional. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientVaultLamp.description>Une ancienne lampe solaire. Hors d'usage.</VFEPD_AncientVaultLamp.description>
+
+  <!-- EN: ancient toy box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientToyBox.label>ancien coffre à jouets</VFEPD_AncientToyBox.label>
+
+  <!-- EN: An ancient toy box. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientToyBox.description>Un ancien coffre à jouets.</VFEPD_AncientToyBox.description>
+
+  <!-- EN: ancient water cooler -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientWaterCooler.label>ancienne fontaine à eau</VFEPD_AncientWaterCooler.label>
+
+  <!-- EN: An ancient water cooler. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientWaterCooler.description>Une ancienne fontaine à eau.</VFEPD_AncientWaterCooler.description>
+
+  <!-- EN: creepy baby toy -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_CreepyBabyToy.label>jouet de bébé inquiétant</VFEPD_CreepyBabyToy.label>
+
+  <!-- EN: A creepy baby toy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_CreepyBabyToy.description>Un jouet de bébé inquiétant.</VFEPD_CreepyBabyToy.description>
+
+  <!-- EN: rotten military crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_LargeWoodenMilitaryCrate.label>caisse militaire pourrie</VFEPD_LargeWoodenMilitaryCrate.label>
+
+  <!-- EN: A rotten military crate. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_LargeWoodenMilitaryCrate.description>Une caisse militaire pourrie. Scellée.</VFEPD_LargeWoodenMilitaryCrate.description>
+
+  <!-- EN: rotten military box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_WoodenMilitaryCrate.label>boîte militaire pourrie</VFEPD_WoodenMilitaryCrate.label>
+
+  <!-- EN: A rotten military box. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_WoodenMilitaryCrate.description>Une boîte militaire pourrie. Scellée.</VFEPD_WoodenMilitaryCrate.description>
+
+  <!-- EN: trash bags -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RubbishPile.label>sacs-poubelle</VFEPD_RubbishPile.label>
+
+  <!-- EN: Some trash bags. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RubbishPile.description>Quelques sacs-poubelle.</VFEPD_RubbishPile.description>
+
+  <!-- EN: rusted wheeled tray -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_RustedWheeledTray.label>chariot rouillé</VFEPD_RustedWheeledTray.label>
+
+  <!-- EN: A rusted wheeled tray. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_RustedWheeledTray.description>Un chariot à roulettes rouillé.</VFEPD_RustedWheeledTray.description>
+
+  <!-- EN: vault terminal -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_VaultTerminal.label>terminal d'abri</VFEPD_VaultTerminal.label>
+
+  <!-- EN: An ancient vault terminal. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VaultTerminal.description>Un ancien terminal d'abri.</VFEPD_VaultTerminal.description>
+
+  <!-- EN: vault terminal bank -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_VaultTerminalBank.label>rangée de terminaux d'abri</VFEPD_VaultTerminalBank.label>
+
+  <!-- EN: An ancient vault terminal bank. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VaultTerminalBank.description>Un ancien bloc de terminaux d'abri.</VFEPD_VaultTerminalBank.description>
+
+  <!-- EN: warped mop bucket -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_WarpedMopBucket.label>seau à serpillière déformé</VFEPD_WarpedMopBucket.label>
+
+  <!-- EN: A warped mop bucket. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_WarpedMopBucket.description>Un seau de serpillière déformé.</VFEPD_WarpedMopBucket.description>
+
+  <!-- EN: empty containment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_EmptyContainment.label>confinement vide</VFEPD_EmptyContainment.label>
+
+  <!-- EN: An empty empty containment building. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_EmptyContainment.description>Un bâtiment de confinement vide.</VFEPD_EmptyContainment.description>
+
+  <!-- EN: spliceling containment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_SplicelingContainment.label>confinement d'avorton chimérique</VFEPD_SplicelingContainment.label>
+
+  <!-- EN: A fake spliceling containment building. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SplicelingContainment.description>Un faux bâtiment de confinement d'avorton chimérique.</VFEPD_SplicelingContainment.description>
+
+  <!-- EN: splicehulk containment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_SplicehulkContainment.label>confinement de mastodonte chimérique</VFEPD_SplicehulkContainment.label>
+
+  <!-- EN: A fake splicehulk containment building. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SplicehulkContainment.description>Un faux bâtiment de confinement de mastodonte chimérique.</VFEPD_SplicehulkContainment.description>
+
+  <!-- EN: splicefiend containment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_SplicefiendContainment.label>confinement de démon chimérique</VFEPD_SplicefiendContainment.label>
+
+  <!-- EN: A fake splicefiend containment building. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SplicefiendContainment.description>Un faux bâtiment de confinement de démon chimérique.</VFEPD_SplicefiendContainment.description>
+
+  <!-- EN: splicetoots containment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_SplicetootsContainment.label>confinement de pétards chimériques</VFEPD_SplicetootsContainment.label>
+
+  <!-- EN: A fake splicetoots containment building. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_SplicetootsContainment.description>Un faux bâtiment de confinement de pétards chimériques.</VFEPD_SplicetootsContainment.description>
+
+  <!-- EN: archite capsule containment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_ArchiteCapsuleContainment_Empty.label>confinement de capsule d'archites</VFEPD_ArchiteCapsuleContainment_Empty.label>
+
+  <!-- EN: An empty archite capsule containment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ArchiteCapsuleContainment_Empty.description>Un confinement de capsule d'archites vide.</VFEPD_ArchiteCapsuleContainment_Empty.description>
+
+  <!-- EN: archite capsule containment -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_ArchiteCapsuleContainment.label>confinement de capsule d'archites</VFEPD_ArchiteCapsuleContainment.label>
+
+  <!-- EN: A fake archite capsule containment. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_ArchiteCapsuleContainment.description>Un faux confinement de capsule d'archites.</VFEPD_ArchiteCapsuleContainment.description>
+
+  <!-- EN: ancient genepack crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientGenepackCrate_Empty.label>ancienne caisse de packs de gènes</VFEPD_AncientGenepackCrate_Empty.label>
+
+  <!-- EN: An empty ancient genepack crate. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientGenepackCrate_Empty.description>Une ancienne caisse de packs de gènes vide.</VFEPD_AncientGenepackCrate_Empty.description>
+
+  <!-- EN: ancient genepack crate -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientGenepackCrate.label>ancienne caisse de packs de gènes</VFEPD_AncientGenepackCrate.label>
+
+  <!-- EN: An ancient genepack crate. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientGenepackCrate.description>Une ancienne caisse de packs de gènes. Scellée.</VFEPD_AncientGenepackCrate.description>
+
+  <!-- EN: pneumatic tube launch port -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubeLaunchPort.label>station d'envoi pneumatique</VFEPD_PneumaticTubeLaunchPort.label>
+
+  <!-- EN: A fake pneumatic tube launch port. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_PneumaticTubeLaunchPort.description>Une fausse station d'envoi pneumatique.</VFEPD_PneumaticTubeLaunchPort.description>
+
+  <!-- EN: pneumatic tubes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes.label>tubes pneumatiques</VFEPD_PneumaticTubes.label>
+
+  <!-- EN: Fake pneumatic tubes. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_PneumaticTubes.description>De faux tubes pneumatiques.</VFEPD_PneumaticTubes.description>
+
+  <!-- EN: ancient emergency purifier -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientEmergencyPurifier.label>ancien purificateur d'urgence</VFEPD_AncientEmergencyPurifier.label>
+
+  <!-- EN: An ancient emergency purifier. It may look on, but it actually isn't. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientEmergencyPurifier.description>Un ancien purificateur d'urgence. Il a l'air allumé, mais il ne l'est pas.</VFEPD_AncientEmergencyPurifier.description>
+
+  <!-- EN: ancient emergency purifier -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~36 car. (EN: 26) max=36 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientEmergencyPurifier_Off.label>ancien purificateur d'urgence</VFEPD_AncientEmergencyPurifier_Off.label>
+
+  <!-- EN: An ancient emergency purifier. Permanently off. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientEmergencyPurifier_Off.description>Un ancien purificateur d'urgence. Éteint pour toujours.</VFEPD_AncientEmergencyPurifier_Off.description>
+
+  <!-- EN: locked vault door -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <VFEPD_LockedVaultDoor.label>porte d'abri verrouillée</VFEPD_LockedVaultDoor.label>
+
+  <!-- EN: A sealed vault entrance leading to an underground laboratory. Upon closer inspection, it turns out to be just cardboard. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_LockedVaultDoor.description>Une entrée d'abri scellée qui mène à un laboratoire souterrain. À y regarder de plus près, ce n'est que du carton.</VFEPD_LockedVaultDoor.description>
+
+  <!-- EN: vault ramp -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_VaultRamp.label>rampe d'abri</VFEPD_VaultRamp.label>
+
+  <!-- EN: A heavily reinforced vehicle ramp with personnel access stairway going down the middle. Upon closer inspection, it turns out to be just cardboard. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_VaultRamp.description>Une rampe pour véhicules lourdement renforcée, avec un escalier d'accès pour le personnel qui descend en son milieu. À y regarder de plus près, ce n'est que du carton.</VFEPD_VaultRamp.description>
+
+  <!-- EN: empty storage shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_StorageShelf_Empty.label>étagère vide</VFEPD_StorageShelf_Empty.label>
+
+  <!-- EN: An empty, wobbly storage shelf. Anything of value is long gone. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_StorageShelf_Empty.description>Une étagère de rangement vide et branlante. Tout ce qui avait de la valeur a disparu depuis longtemps.</VFEPD_StorageShelf_Empty.description>
+
+  <!-- EN: survival meals shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_StorageShelf_Meals.label>étagère de repas de survie</VFEPD_StorageShelf_Meals.label>
+
+  <!-- EN: A wobbly storage shelf containing fake packaged survival meals. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_StorageShelf_Meals.description>Une étagère branlante garnie de faux repas de survie emballés.</VFEPD_StorageShelf_Meals.description>
+
+  <!-- EN: medicine shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_StorageShelf_Medicine.label>étagère à médicaments</VFEPD_StorageShelf_Medicine.label>
+
+  <!-- EN: A wobbly storage shelf containing fake medicine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_StorageShelf_Medicine.description>Une étagère branlante garnie de faux médicaments.</VFEPD_StorageShelf_Medicine.description>
+
+  <!-- EN: neutroamine shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_StorageShelf_Neutroamine.label>étagère de neutroamine</VFEPD_StorageShelf_Neutroamine.label>
+
+  <!-- EN: A wobbly storage shelf containing fake bottles of neutroamine. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_StorageShelf_Neutroamine.description>Une étagère branlante garnie de fausses bouteilles de neutroamine.</VFEPD_StorageShelf_Neutroamine.description>
+
+  <!-- EN: patient gowns shelf -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_StorageShelf_Gowns.label>étagère de blouses</VFEPD_StorageShelf_Gowns.label>
+
+  <!-- EN: A wobbly storage shelf with stacks of fake patient gowns. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_StorageShelf_Gowns.description>Une étagère branlante garnie de piles de fausses blouses de patient.</VFEPD_StorageShelf_Gowns.description>
+
+  <!-- EN: empty ancient organ box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientOrganBox_Empty.label>ancienne glacière à organes vide</VFEPD_AncientOrganBox_Empty.label>
+
+  <!-- EN: An empty storage box with a built-in cooling system, typically used to preserve organs over extended durations. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientOrganBox_Empty.description>Une boîte de stockage vide, avec un système de refroidissement intégré, qui servait à conserver des organes sur de longues durées.</VFEPD_AncientOrganBox_Empty.description>
+
+  <!-- EN: ancient organ box -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_AncientOrganBox.label>ancienne glacière à organes</VFEPD_AncientOrganBox.label>
+
+  <!-- EN: A secure storage box with a built-in cooling system, typically used to preserve organs over extended durations. Sealed shut. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <VFEPD_AncientOrganBox.description>Un caisson sécurisé doté d'un système de refroidissement intégré, servant en général à conserver des organes longtemps. Scellé.</VFEPD_AncientOrganBox.description>
+
+  <!-- EN: busted ancient wonderdoc -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_BustedAncientWonderdoc.label>ancien docteur miracle cassé</VFEPD_BustedAncientWonderdoc.label>
+
+  <!-- EN: Once capable of performing powerful wondercycles, this ancient medical machine has fully broken down after a catastrophic malfunction. Its chambers are cracked, its systems dead, and it can no longer be used. Some valuables may still be salvaged from it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_BustedAncientWonderdoc.description>Autrefois capable d'exécuter de puissants cycles miracles, cette ancienne machine médicale est entièrement hors service après une panne catastrophique. Ses chambres sont fissurées, ses systèmes morts, et elle est inutilisable. On peut encore en récupérer quelques objets de valeur.</VFEPD_BustedAncientWonderdoc.description>
+
+  <!-- EN: pneumatic tubes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Long.label>tubes pneumatiques</VFEPD_PneumaticTubes_Long.label>
+
+  <!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Long.description>Un réseau d'anciens tubes servant à acheminer de petits et moyens objets entre les abris. Quelques capsules y sont encore coincées.</VFEPD_PneumaticTubes_Long.description>
+
+  <!-- EN: pneumatic tubes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Triple.label>tubes pneumatiques</VFEPD_PneumaticTubes_Triple.label>
+
+  <!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Triple.description>Un réseau d'anciens tubes servant à acheminer de petits et moyens objets entre les abris. Quelques capsules y sont encore coincées.</VFEPD_PneumaticTubes_Triple.description>
+
+  <!-- EN: pneumatic tubes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Corner.label>tubes pneumatiques</VFEPD_PneumaticTubes_Corner.label>
+
+  <!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Corner.description>Un réseau d'anciens tubes servant à acheminer de petits et moyens objets entre les abris. Quelques capsules y sont encore coincées.</VFEPD_PneumaticTubes_Corner.description>
+
+  <!-- EN: underground pneumatic tubes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Underground.label>tubes pneumatiques souterrains</VFEPD_PneumaticTubes_Underground.label>
+
+  <!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Underground.description>Un réseau d'anciens tubes servant à acheminer de petits et moyens objets entre les abris. Quelques capsules y sont encore coincées.</VFEPD_PneumaticTubes_Underground.description>
+
+  <!-- EN: pneumatic tubes -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Wall.label>tubes pneumatiques</VFEPD_PneumaticTubes_Wall.label>
+
+  <!-- EN: A network of ancient tubes used to deliver small and medium items between vaults. Some of the capsules remain stuck inside. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Wall.description>Un réseau d'anciens tubes servant à acheminer de petits et moyens objets entre les abris. Quelques capsules y sont encore coincées.</VFEPD_PneumaticTubes_Wall.description>
+
+  <!-- EN: empty pneumatic tubes terminus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~41 car. (EN: 30) max=41 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Terminus.label>terminus de tubes pneumatiques vide</VFEPD_PneumaticTubes_Terminus.label>
+
+  <!-- EN: The pneumatic tubes network had an exit port here. It is empty. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Terminus.description>Le réseau de tubes pneumatiques avait ici un point de sortie. Il est vide.</VFEPD_PneumaticTubes_Terminus.description>
+
+  <!-- EN: closed pneumatic tubes terminus -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Terminus_Closed.label>terminus de tubes pneumatiques fermé</VFEPD_PneumaticTubes_Terminus_Closed.label>
+
+  <!-- EN: The pneumatic tubes network had an exit port here. It can be opened to access its contents. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <VFEPD_PneumaticTubes_Terminus_Closed.description>Le réseau de tubes pneumatiques avait ici un point de sortie. On peut l'ouvrir pour accéder à son contenu.</VFEPD_PneumaticTubes_Terminus_Closed.description>
+
+</LanguageData>

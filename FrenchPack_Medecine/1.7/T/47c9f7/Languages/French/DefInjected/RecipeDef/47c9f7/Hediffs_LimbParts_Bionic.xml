@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install bionic internal support -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~43 car. (EN: 31) max=43 soft -->
+  <InstallBionicInternalSupport.label>installer un support interne bionique</InstallBionicInternalSupport.label>
+
+  <!-- EN: Install a bionic internal support. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicInternalSupport.description>Installe un support interne bionique.</InstallBionicInternalSupport.description>
+
+  <!-- EN: Installing bionic internal support. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicInternalSupport.jobString>Installe le support interne bionique.</InstallBionicInternalSupport.jobString>
+
+  <!-- EN: install bionic arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- FR du jeu de base : installer un bras bionique -->
+  <InstallBionicArm.label>installer un bras bionique</InstallBionicArm.label>
+
+  <!-- EN: Install a bionic arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Installer un bras bionique sur un patient. -->
+  <InstallBionicArm.description>Installe un bras bionique.</InstallBionicArm.description>
+
+  <!-- EN: Installing bionic arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Installe un bras bionique. -->
+  <InstallBionicArm.jobString>Installe le bras bionique.</InstallBionicArm.jobString>
+
+  <!-- EN: install bionic forearm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <InstallBionicForearm.label>installer un avant-bras bionique</InstallBionicForearm.label>
+
+  <!-- EN: Installs a bionic forearm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallBionicForearm.description>Installe un avant-bras bionique.</InstallBionicForearm.description>
+
+  <!-- EN: Installing bionic forearm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallBionicForearm.jobString>Installe l'avant-bras bionique.</InstallBionicForearm.jobString>
+
+  <!-- EN: install bionic leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <!-- FR du jeu de base : installer une jambe bionique -->
+  <InstallBionicLeg.label>installer une jambe bionique</InstallBionicLeg.label>
+
+  <!-- EN: Install a bionic leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- FR du jeu de base : Installer une jambe bionique sur un patient. -->
+  <InstallBionicLeg.description>Installe une jambe bionique.</InstallBionicLeg.description>
+
+  <!-- EN: Installing bionic leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <!-- FR du jeu de base : Installe une jambe bionique. -->
+  <InstallBionicLeg.jobString>Installe la jambe bionique.</InstallBionicLeg.jobString>
+
+</LanguageData>

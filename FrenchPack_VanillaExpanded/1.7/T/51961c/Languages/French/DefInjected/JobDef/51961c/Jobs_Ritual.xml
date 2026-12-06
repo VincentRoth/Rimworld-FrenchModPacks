@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dancing with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_WaltzGoTo.reportString>danse avec TargetA.</VFEE_WaltzGoTo.reportString>
+
+  <!-- EN: dancing with TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_WaltzDip.reportString>danse avec TargetB.</VFEE_WaltzDip.reportString>
+
+  <!-- EN: going to my position. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_WaltzGoToStart.reportString>se rend à sa position.</VFEE_WaltzGoToStart.reportString>
+
+  <!-- EN: dancing with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_WaltzWait.reportString>danse avec TargetA.</VFEE_WaltzWait.reportString>
+
+  <!-- EN: dancing with TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_WaltzDipped.reportString>danse avec TargetA.</VFEE_WaltzDipped.reportString>
+
+  <!-- EN: Presenting TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_ArtPresent.reportString>présente TargetB.</VFEE_ArtPresent.reportString>
+
+  <!-- EN: waiting. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <VFEE_ArtStandBy.reportString>attend.</VFEE_ArtStandBy.reportString>
+
+  <!-- EN: Spectating TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_ArtSpectate.reportString>admire TargetB.</VFEE_ArtSpectate.reportString>
+
+  <!-- EN: Honoring TargetB. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_GiveHonor.reportString>honore TargetB.</VFEE_GiveHonor.reportString>
+
+  <!-- EN: Guarding. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEE_ParadeGuardGoto.reportString>monte la garde.</VFEE_ParadeGuardGoto.reportString>
+
+</LanguageData>

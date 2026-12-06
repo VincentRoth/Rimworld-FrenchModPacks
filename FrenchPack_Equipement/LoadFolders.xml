@@ -102,4 +102,106 @@
     <!-- fire.hacking avec cruesoe.progressionlessbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="cruesoe.progressionlessbionics">1.6/T/fd3bb4</li>
   </v1.6>
+  <v1.7>
+    <!-- lyn.magicalconversionstaff -->
+    <li IfModActive="lyn.magicalconversionstaff">1.7/T/724d4b</li>
+    <!-- xrushha.notdemo.animagear -->
+    <li IfModActive="xrushha.notdemo.animagear">1.7/T/cc9f39</li>
+    <!-- tsa.archotechtools -->
+    <li IfModActive="tsa.archotechtools">1.7/T/98ab22</li>
+    <!-- catlover366.bootsandgloves -->
+    <li IfModActive="catlover366.bootsandgloves">1.7/T/2af575</li>
+    <!-- danzinagri.configurabledynamiccooldown -->
+    <li IfModActive="danzinagri.configurabledynamiccooldown">1.7/T/92d5a2</li>
+    <!-- van.datools -->
+    <li IfModActive="van.datools">1.7/T/be4c83</li>
+    <!-- dubwise.dubsappareltweaks -->
+    <li IfModActive="dubwise.dubsappareltweaks">1.7/T/374821</li>
+    <!-- fire.hacking -->
+    <li IfModActive="fire.hacking">1.7/T/d6a41a</li>
+    <!-- kikohi.jewelry -->
+    <li IfModActive="kikohi.jewelry">1.7/T/fbdd4b</li>
+    <!-- gerrymon.mco -->
+    <li IfModActive="gerrymon.mco">1.7/T/d23254</li>
+    <!-- notfood.mendandrecycle -->
+    <li IfModActive="notfood.mendandrecycle">1.7/T/a88281</li>
+    <!-- arquebus.morepersonatraits -->
+    <li IfModActive="arquebus.morepersonatraits">1.7/T/332d91</li>
+    <!-- cn.morereasonablemortars -->
+    <li IfModActive="cn.morereasonablemortars">1.7/T/6e5fef</li>
+    <!-- siggi.nonlethaltraps -->
+    <li IfModActive="siggi.nonlethaltraps">1.7/T/f4e1a8</li>
+    <!-- ocarina.prisonerjumpsuits -->
+    <li IfModActive="ocarina.prisonerjumpsuits">1.7/T/bdbbfd</li>
+    <!-- lovelydoveymating.withmysuccubuswife.uuuuu -->
+    <li IfModActive="lovelydoveymating.withmysuccubuswife.uuuuu">1.7/T/3855b3</li>
+    <!-- zal.rocketreloading -->
+    <li IfModActive="zal.rocketreloading">1.7/T/9a30bc</li>
+    <!-- river.tribal.shoes -->
+    <li IfModActive="river.tribal.shoes">1.7/T/0c2a82</li>
+    <!-- ratys.rtsolarflareshield -->
+    <li IfModActive="ratys.rtsolarflareshield">1.7/T/ad2bcd</li>
+    <!-- petetimessix.simplesidearms -->
+    <li IfModActive="petetimessix.simplesidearms">1.7/T/53800e</li>
+    <!-- syrus.simplesidearmsswitchweapon -->
+    <li IfModActive="syrus.simplesidearmsswitchweapon">1.7/T/45c06e</li>
+    <!-- usgiyi.slaveoutfits -->
+    <li IfModActive="usgiyi.slaveoutfits">1.7/T/46c401</li>
+    <!-- denev.smartturretcovering -->
+    <li IfModActive="denev.smartturretcovering">1.7/T/20f654</li>
+    <!-- notdvd.spacerpack2 -->
+    <li IfModActive="notdvd.spacerpack2">1.7/T/f383c7</li>
+    <!-- lts.ps -->
+    <li IfModActive="lts.ps">1.7/T/db9d4f</li>
+    <!-- gerrymon.stylizedslavecollar -->
+    <li IfModActive="gerrymon.stylizedslavecollar">1.7/T/a7c52a</li>
+    <!-- sunsetmoderteam.sunsettechnology3 -->
+    <li IfModActive="sunsetmoderteam.sunsettechnology3">1.7/T/86d44c</li>
+    <!-- memegoddess.thickarmor -->
+    <li IfModActive="memegoddess.thickarmor">1.7/T/1c7318</li>
+    <!-- arquebus.thrumboplushie -->
+    <li IfModActive="arquebus.thrumboplushie">1.7/T/65aa28</li>
+    <!-- propickelz.tinkerbench -->
+    <li IfModActive="propickelz.tinkerbench">1.7/T/89b9a4</li>
+    <!-- trickity.conversion.staff -->
+    <li IfModActive="trickity.conversion.staff">1.7/T/c1efa4</li>
+    <!-- ushanka.hackingexpansion -->
+    <li IfModActive="ushanka.hackingexpansion">1.7/T/d551de</li>
+    <!-- prestigespecialistarmours.final -->
+    <li IfModActive="prestigespecialistarmours.final">1.7/T/70b7c4</li>
+    <!-- honeybadger.wallmountedturretsversiontwo -->
+    <li IfModActive="honeybadger.wallmountedturretsversiontwo">1.7/T/2d49af</li>
+    <!-- craftableodysseytraps.sentinel -->
+    <li IfModActive="craftableodysseytraps.sentinel">1.7/T/ea3a69</li>
+    <!-- ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics + fire.hacking -->
+    <li IfModActive="ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,fire.hacking">1.7/T/0274ad</li>
+    <!-- river.tribal.mittens avec ferny.progressionattire -->
+    <li IfModActive="river.tribal.mittens" IfModActiveAll="ferny.progressionattire">1.7/T/1e60d9</li>
+    <!-- commun zal.heavyweaponsreloading + zal.rocketreloading -->
+    <li IfModActive="zal.heavyweaponsreloading,zal.rocketreloading">1.7/T/1fa2ce</li>
+    <!-- vanillaexpanded.vwe avec lovelydoveymating.withmysuccubuswife.uuuuu -->
+    <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="lovelydoveymating.withmysuccubuswife.uuuuu" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/35a00a</li>
+    <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
+    <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/54cbff</li>
+    <!-- river.tribal.mittens sans cruesoe.progressionlessattire + ferny.progressionattire -->
+    <li IfModActive="river.tribal.mittens" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/56491e</li>
+    <!-- vanillaexpanded.vpersonaweaponse avec lyn.magicalconversionstaff -->
+    <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e18e4</li>
+    <!-- fire.hacking avec ferny.progressionbionics -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="ferny.progressionbionics">1.7/T/863d4c</li>
+    <!-- commun fire.hacking + ushanka.hackingexpansion -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion">1.7/T/8cf578</li>
+    <!-- fire.hacking sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="fire.hacking" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/91a9b9</li>
+    <!-- commun fire.hacking + ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/c76163</li>
+    <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->
+    <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped">1.7/T/d72eae</li>
+    <!-- vanillaexpanded.vwe avec zal.rocketreloading -->
+    <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="zal.rocketreloading" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/e13734</li>
+    <!-- river.tribal.mittens avec cruesoe.progressionlessattire -->
+    <li IfModActive="river.tribal.mittens" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/e23f2a</li>
+    <!-- fire.hacking avec cruesoe.progressionlessbionics -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/fd3bb4</li>
+  </v1.7>
 </loadFolders>

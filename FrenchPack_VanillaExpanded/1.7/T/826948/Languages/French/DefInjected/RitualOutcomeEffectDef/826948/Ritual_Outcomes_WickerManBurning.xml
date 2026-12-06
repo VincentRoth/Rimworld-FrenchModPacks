@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A prisoner of the colony will be locked in a cage, and set fire, killing the prisoner in the process. Depending on ritual quality, participants will get between {MINMOOD} and {MAXMOOD} mood for {MOODDAYS} days. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <!-- Conserver tels quels : {MINMOOD} {MAXMOOD} {MOODDAYS} -->
+  <VME_WickerManBurningOutcome.description>Un prisonnier de la colonie est enfermé dans une cage à laquelle on met le feu, ce qui le tue. Selon la qualité du rituel, les participants reçoivent entre {MINMOOD} et {MAXMOOD} d'humeur pendant {MOODDAYS} jours.</VME_WickerManBurningOutcome.description>
+
+  <!-- EN: participant count -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_WickerManBurningOutcome.comps.0.label>nombre de participants</VME_WickerManBurningOutcome.comps.0.label>
+
+  <!-- EN: {PAWN_labelShort}'s social impact -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <!-- Auto (mémoire de traduction, autre mod : gulmadred.breedingritual) : à relire -->
+  <VME_WickerManBurningOutcome.comps.1.label>impact social de {PAWN_labelShort}</VME_WickerManBurningOutcome.comps.1.label>
+
+  <!-- EN: speaker's social impact -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_WickerManBurningOutcome.comps.1.labelAbstract>impact social de l'orateur</VME_WickerManBurningOutcome.comps.1.labelAbstract>
+
+  <!-- EN: Terrible -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : telardo.romanceontherim) : à relire -->
+  <VME_WickerManBurningOutcome.outcomeChances.0.label>Désastreux</VME_WickerManBurningOutcome.outcomeChances.0.label>
+
+  <!-- EN: The {0} was terrible! The prisoner rattled the cage all the time and it smelled like rotten bacon. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <!-- Conserver tels quels : {0} -->
+  <VME_WickerManBurningOutcome.outcomeChances.0.description>La {0} était un désastre ! Le prisonnier a secoué la cage tout du long, et ça sentait le bacon pourri.</VME_WickerManBurningOutcome.outcomeChances.0.description>
+
+  <!-- EN: Lackluster -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Auto (officiel) : à relire -->
+  <VME_WickerManBurningOutcome.outcomeChances.1.label>Terne</VME_WickerManBurningOutcome.outcomeChances.1.label>
+
+  <!-- EN: The {0} was lackluster. The prisoner just burned to death too fast, and the fire didn't even lift our spirits much. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <!-- Conserver tels quels : {0} -->
+  <VME_WickerManBurningOutcome.outcomeChances.1.description>La {0} était décevante. Le prisonnier a brûlé trop vite, et le feu ne nous a même pas beaucoup remonté le moral.</VME_WickerManBurningOutcome.outcomeChances.1.description>
+
+  <!-- EN: Good -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (mémoire de traduction, autre mod : mx.waymakers) : à relire -->
+  <VME_WickerManBurningOutcome.outcomeChances.2.label>Bonne</VME_WickerManBurningOutcome.outcomeChances.2.label>
+
+  <!-- EN: The {0} was good. The anguished cries of the prisoner will resonate with us for a long time, another soul consumed by the flames. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <!-- Conserver tels quels : {0} -->
+  <VME_WickerManBurningOutcome.outcomeChances.2.description>La {0} était réussie. Les cris d'angoisse du prisonnier résonneront longtemps en nous : une âme de plus consumée par les flammes.</VME_WickerManBurningOutcome.outcomeChances.2.description>
+
+  <!-- EN: Glorious -->
+  <!-- Contexte: Libellé (interface) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <!-- Auto (mémoire de traduction, autre mod : mx.waymakers) : à relire -->
+  <VME_WickerManBurningOutcome.outcomeChances.3.label>Glorieuse</VME_WickerManBurningOutcome.outcomeChances.3.label>
+
+  <!-- EN: The {0} was glorious! We will forever remember the thrashing of the prisoner, the frightened crescendo of screams as another soul was consumed by the holy flames. -->
+  <!-- Contexte: Description d'un sous-élément de la def (infobulle) -->
+  <!-- Conserver tels quels : {0} -->
+  <VME_WickerManBurningOutcome.outcomeChances.3.description>La {0} était glorieuse ! Nous nous souviendrons à jamais des soubresauts du prisonnier, du crescendo terrifié de ses cris, tandis qu'une âme de plus était consumée par les flammes sacrées.</VME_WickerManBurningOutcome.outcomeChances.3.description>
+
+</LanguageData>

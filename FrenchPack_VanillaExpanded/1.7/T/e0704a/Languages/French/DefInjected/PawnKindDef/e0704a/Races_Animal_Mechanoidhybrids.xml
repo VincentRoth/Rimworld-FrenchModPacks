@@ -1,0 +1,724 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.label>ours mécanoïde</GR_Mechabear.label>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.labelPlural>ours mécanoïdes</GR_Mechabear.labelPlural>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.labelMale>ours mécanoïde</GR_Mechabear.labelMale>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.labelMalePlural>ours mécanoïdes</GR_Mechabear.labelMalePlural>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.labelFemale>ours mécanoïde</GR_Mechabear.labelFemale>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.labelFemalePlural>ours mécanoïdes</GR_Mechabear.labelFemalePlural>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.lifeStages.0.label>ours mécanoïde</GR_Mechabear.lifeStages.0.label>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.lifeStages.0.labelPlural>ours mécanoïdes</GR_Mechabear.lifeStages.0.labelPlural>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.lifeStages.0.labelMale>ours mécanoïde</GR_Mechabear.lifeStages.0.labelMale>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.lifeStages.0.labelMalePlural>ours mécanoïdes</GR_Mechabear.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.lifeStages.0.labelFemale>ours mécanoïde</GR_Mechabear.lifeStages.0.labelFemale>
+
+  <!-- EN: mechabear -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechabear.lifeStages.0.labelFemalePlural>ours mécanoïdes</GR_Mechabear.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.label>boomalope mécanoïde</GR_Mechalope.label>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.labelPlural>boomalopes mécanoïdes</GR_Mechalope.labelPlural>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.labelMale>boomalope mécanoïde</GR_Mechalope.labelMale>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.labelMalePlural>boomalopes mécanoïdes</GR_Mechalope.labelMalePlural>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.labelFemale>boomalope mécanoïde</GR_Mechalope.labelFemale>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.labelFemalePlural>boomalopes mécanoïdes</GR_Mechalope.labelFemalePlural>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.lifeStages.0.label>boomalope mécanoïde</GR_Mechalope.lifeStages.0.label>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.lifeStages.0.labelPlural>boomalopes mécanoïdes</GR_Mechalope.lifeStages.0.labelPlural>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.lifeStages.0.labelMale>boomalope mécanoïde</GR_Mechalope.lifeStages.0.labelMale>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.lifeStages.0.labelMalePlural>boomalopes mécanoïdes</GR_Mechalope.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.lifeStages.0.labelFemale>boomalope mécanoïde</GR_Mechalope.lifeStages.0.labelFemale>
+
+  <!-- EN: mechalope -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechalope.lifeStages.0.labelFemalePlural>boomalopes mécanoïdes</GR_Mechalope.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.label>poulet mécanoïde</GR_Mechachicken.label>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.labelPlural>poulets mécanoïdes</GR_Mechachicken.labelPlural>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.labelMale>poulet mécanoïde</GR_Mechachicken.labelMale>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.labelMalePlural>poulets mécanoïdes</GR_Mechachicken.labelMalePlural>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.labelFemale>poulet mécanoïde</GR_Mechachicken.labelFemale>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.labelFemalePlural>poulets mécanoïdes</GR_Mechachicken.labelFemalePlural>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.lifeStages.0.label>poulet mécanoïde</GR_Mechachicken.lifeStages.0.label>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.lifeStages.0.labelPlural>poulets mécanoïdes</GR_Mechachicken.lifeStages.0.labelPlural>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.lifeStages.0.labelMale>poulet mécanoïde</GR_Mechachicken.lifeStages.0.labelMale>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.lifeStages.0.labelMalePlural>poulets mécanoïdes</GR_Mechachicken.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.lifeStages.0.labelFemale>poulet mécanoïde</GR_Mechachicken.lifeStages.0.labelFemale>
+
+  <!-- EN: mecha-chicken -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechachicken.lifeStages.0.labelFemalePlural>poulets mécanoïdes</GR_Mechachicken.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.label>araignée mécanoïde</GR_Mechaspider.label>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.labelPlural>araignées mécanoïdes</GR_Mechaspider.labelPlural>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.labelMale>araignée mécanoïde</GR_Mechaspider.labelMale>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.labelMalePlural>araignées mécanoïdes</GR_Mechaspider.labelMalePlural>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.labelFemale>araignée mécanoïde</GR_Mechaspider.labelFemale>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.labelFemalePlural>araignées mécanoïdes</GR_Mechaspider.labelFemalePlural>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.lifeStages.0.label>araignée mécanoïde</GR_Mechaspider.lifeStages.0.label>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.lifeStages.0.labelPlural>araignées mécanoïdes</GR_Mechaspider.lifeStages.0.labelPlural>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.lifeStages.0.labelMale>araignée mécanoïde</GR_Mechaspider.lifeStages.0.labelMale>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.lifeStages.0.labelMalePlural>araignées mécanoïdes</GR_Mechaspider.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.lifeStages.0.labelFemale>araignée mécanoïde</GR_Mechaspider.lifeStages.0.labelFemale>
+
+  <!-- EN: mechaspider -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaspider.lifeStages.0.labelFemalePlural>araignées mécanoïdes</GR_Mechaspider.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.label>muffalo mécanoïde</GR_Mechamuffalo.label>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.labelPlural>muffalos mécanoïdes</GR_Mechamuffalo.labelPlural>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.labelMale>muffalo mécanoïde</GR_Mechamuffalo.labelMale>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.labelMalePlural>muffalos mécanoïdes</GR_Mechamuffalo.labelMalePlural>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.labelFemale>muffalo mécanoïde</GR_Mechamuffalo.labelFemale>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.labelFemalePlural>muffalos mécanoïdes</GR_Mechamuffalo.labelFemalePlural>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.lifeStages.0.label>muffalo mécanoïde</GR_Mechamuffalo.lifeStages.0.label>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.lifeStages.0.labelPlural>muffalos mécanoïdes</GR_Mechamuffalo.lifeStages.0.labelPlural>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.lifeStages.0.labelMale>muffalo mécanoïde</GR_Mechamuffalo.lifeStages.0.labelMale>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.lifeStages.0.labelMalePlural>muffalos mécanoïdes</GR_Mechamuffalo.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.lifeStages.0.labelFemale>muffalo mécanoïde</GR_Mechamuffalo.lifeStages.0.labelFemale>
+
+  <!-- EN: mecha-muffalo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <GR_Mechamuffalo.lifeStages.0.labelFemalePlural>muffalos mécanoïdes</GR_Mechamuffalo.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.label>rat mécanoïde</GR_Mecharat.label>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.labelPlural>rats mécanoïdes</GR_Mecharat.labelPlural>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.labelMale>rat mécanoïde</GR_Mecharat.labelMale>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.labelMalePlural>rats mécanoïdes</GR_Mecharat.labelMalePlural>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.labelFemale>rat mécanoïde</GR_Mecharat.labelFemale>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.labelFemalePlural>rats mécanoïdes</GR_Mecharat.labelFemalePlural>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.lifeStages.0.label>rat mécanoïde</GR_Mecharat.lifeStages.0.label>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.lifeStages.0.labelPlural>rats mécanoïdes</GR_Mecharat.lifeStages.0.labelPlural>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.lifeStages.0.labelMale>rat mécanoïde</GR_Mecharat.lifeStages.0.labelMale>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.lifeStages.0.labelMalePlural>rats mécanoïdes</GR_Mecharat.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.lifeStages.0.labelFemale>rat mécanoïde</GR_Mecharat.lifeStages.0.labelFemale>
+
+  <!-- EN: mecha-rat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mecharat.lifeStages.0.labelFemalePlural>rats mécanoïdes</GR_Mecharat.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.label>tortue mécanoïde</GR_Mechaturtle.label>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.labelPlural>tortues mécanoïdes</GR_Mechaturtle.labelPlural>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.labelMale>tortue mécanoïde</GR_Mechaturtle.labelMale>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.labelMalePlural>tortues mécanoïdes</GR_Mechaturtle.labelMalePlural>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.labelFemale>tortue mécanoïde</GR_Mechaturtle.labelFemale>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.labelFemalePlural>tortues mécanoïdes</GR_Mechaturtle.labelFemalePlural>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.lifeStages.0.label>tortue mécanoïde</GR_Mechaturtle.lifeStages.0.label>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.lifeStages.0.labelPlural>tortues mécanoïdes</GR_Mechaturtle.lifeStages.0.labelPlural>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.lifeStages.0.labelMale>tortue mécanoïde</GR_Mechaturtle.lifeStages.0.labelMale>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.lifeStages.0.labelMalePlural>tortues mécanoïdes</GR_Mechaturtle.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.lifeStages.0.labelFemale>tortue mécanoïde</GR_Mechaturtle.lifeStages.0.labelFemale>
+
+  <!-- EN: mechaturtle -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechaturtle.lifeStages.0.labelFemalePlural>tortues mécanoïdes</GR_Mechaturtle.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.label>loup mécanoïde</GR_Mechawolf.label>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.labelPlural>loups mécanoïdes</GR_Mechawolf.labelPlural>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.labelMale>loup mécanoïde</GR_Mechawolf.labelMale>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.labelMalePlural>loups mécanoïdes</GR_Mechawolf.labelMalePlural>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.labelFemale>loup mécanoïde</GR_Mechawolf.labelFemale>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.labelFemalePlural>loups mécanoïdes</GR_Mechawolf.labelFemalePlural>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.lifeStages.0.label>loup mécanoïde</GR_Mechawolf.lifeStages.0.label>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.lifeStages.0.labelPlural>loups mécanoïdes</GR_Mechawolf.lifeStages.0.labelPlural>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.lifeStages.0.labelMale>loup mécanoïde</GR_Mechawolf.lifeStages.0.labelMale>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.lifeStages.0.labelMalePlural>loups mécanoïdes</GR_Mechawolf.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.lifeStages.0.labelFemale>loup mécanoïde</GR_Mechawolf.lifeStages.0.labelFemale>
+
+  <!-- EN: mechawolf -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <GR_Mechawolf.lifeStages.0.labelFemalePlural>loups mécanoïdes</GR_Mechawolf.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.label>thrumbo mécanoïde</GR_Mechathrumbo.label>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.labelPlural>thrumbos mécanoïdes</GR_Mechathrumbo.labelPlural>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.labelMale>thrumbo mécanoïde</GR_Mechathrumbo.labelMale>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.labelMalePlural>thrumbos mécanoïdes</GR_Mechathrumbo.labelMalePlural>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.labelFemale>thrumbo mécanoïde</GR_Mechathrumbo.labelFemale>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.labelFemalePlural>thrumbos mécanoïdes</GR_Mechathrumbo.labelFemalePlural>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.lifeStages.0.label>thrumbo mécanoïde</GR_Mechathrumbo.lifeStages.0.label>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.lifeStages.0.labelPlural>thrumbos mécanoïdes</GR_Mechathrumbo.lifeStages.0.labelPlural>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.lifeStages.0.labelMale>thrumbo mécanoïde</GR_Mechathrumbo.lifeStages.0.labelMale>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.lifeStages.0.labelMalePlural>thrumbos mécanoïdes</GR_Mechathrumbo.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.lifeStages.0.labelFemale>thrumbo mécanoïde</GR_Mechathrumbo.lifeStages.0.labelFemale>
+
+  <!-- EN: mechathrumbo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <GR_Mechathrumbo.lifeStages.0.labelFemalePlural>thrumbos mécanoïdes</GR_Mechathrumbo.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.label>chat mécanoïde</GR_Mechacat.label>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.labelPlural>chats mécanoïdes</GR_Mechacat.labelPlural>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.labelMale>chat mécanoïde</GR_Mechacat.labelMale>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.labelMalePlural>chats mécanoïdes</GR_Mechacat.labelMalePlural>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.labelFemale>chat mécanoïde</GR_Mechacat.labelFemale>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.labelFemalePlural>chats mécanoïdes</GR_Mechacat.labelFemalePlural>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.lifeStages.0.label>chat mécanoïde</GR_Mechacat.lifeStages.0.label>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.lifeStages.0.labelPlural>chats mécanoïdes</GR_Mechacat.lifeStages.0.labelPlural>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.lifeStages.0.labelMale>chat mécanoïde</GR_Mechacat.lifeStages.0.labelMale>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.lifeStages.0.labelMalePlural>chats mécanoïdes</GR_Mechacat.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.lifeStages.0.labelFemale>chat mécanoïde</GR_Mechacat.lifeStages.0.labelFemale>
+
+  <!-- EN: mechacat -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <GR_Mechacat.lifeStages.0.labelFemalePlural>chats mécanoïdes</GR_Mechacat.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.label>cheval mécanoïde</GR_Mechahorse.label>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.labelPlural>chevaux mécanoïdes</GR_Mechahorse.labelPlural>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.labelMale>cheval mécanoïde</GR_Mechahorse.labelMale>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.labelMalePlural>chevaux mécanoïdes</GR_Mechahorse.labelMalePlural>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.labelFemale>cheval mécanoïde</GR_Mechahorse.labelFemale>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.labelFemalePlural>chevaux mécanoïdes</GR_Mechahorse.labelFemalePlural>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.lifeStages.0.label>cheval mécanoïde</GR_Mechahorse.lifeStages.0.label>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.lifeStages.0.labelPlural>chevaux mécanoïdes</GR_Mechahorse.lifeStages.0.labelPlural>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.lifeStages.0.labelMale>cheval mécanoïde</GR_Mechahorse.lifeStages.0.labelMale>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.lifeStages.0.labelMalePlural>chevaux mécanoïdes</GR_Mechahorse.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.lifeStages.0.labelFemale>cheval mécanoïde</GR_Mechahorse.lifeStages.0.labelFemale>
+
+  <!-- EN: mecha-horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <GR_Mechahorse.lifeStages.0.labelFemalePlural>chevaux mécanoïdes</GR_Mechahorse.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.label>mime mécanoïde</GR_Mechamime.label>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.labelPlural>mimes mécanoïdes</GR_Mechamime.labelPlural>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.labelMale>mime mécanoïde</GR_Mechamime.labelMale>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.labelMalePlural>mimes mécanoïdes</GR_Mechamime.labelMalePlural>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.labelFemale>mime mécanoïde</GR_Mechamime.labelFemale>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.labelFemalePlural>mimes mécanoïdes</GR_Mechamime.labelFemalePlural>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.lifeStages.0.label>mime mécanoïde</GR_Mechamime.lifeStages.0.label>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.lifeStages.0.labelPlural>mimes mécanoïdes</GR_Mechamime.lifeStages.0.labelPlural>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.lifeStages.0.labelMale>mime mécanoïde</GR_Mechamime.lifeStages.0.labelMale>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.lifeStages.0.labelMalePlural>mimes mécanoïdes</GR_Mechamime.lifeStages.0.labelMalePlural>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.lifeStages.0.labelFemale>mime mécanoïde</GR_Mechamime.lifeStages.0.labelFemale>
+
+  <!-- EN: mecha-mime -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <GR_Mechamime.lifeStages.0.labelFemalePlural>mimes mécanoïdes</GR_Mechamime.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

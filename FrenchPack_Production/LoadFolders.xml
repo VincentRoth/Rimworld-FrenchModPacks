@@ -58,4 +58,62 @@
     <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
     <li IfModActive="chrisb.craftablegravcoremechhips,chrisb.recipesoftherim" IfModNotActive="dibolic.FrenchModsPack.Odyssey">1.6/T/db6ab1</li>
   </v1.6>
+  <v1.7>
+    <!-- wyr3d.worthlessjunkadjusted -->
+    <li IfModActive="wyr3d.worthlessjunkadjusted">1.7/T/31df75</li>
+    <!-- ogre.advancedhydroponics -->
+    <li IfModActive="ogre.advancedhydroponics">1.7/T/2504ef</li>
+    <!-- kattalisk.allproductionxp -->
+    <li IfModActive="kattalisk.allproductionxp">1.7/T/baabb4</li>
+    <!-- rabiosus.autousetechprint -->
+    <li IfModActive="rabiosus.autousetechprint">1.7/T/e25fa0</li>
+    <!-- tastytoes745.powerpriority -->
+    <li IfModActive="tastytoes745.powerpriority">1.7/T/764f58</li>
+    <!-- kikohi.bettergroundpenetratingscanner -->
+    <li IfModActive="kikohi.bettergroundpenetratingscanner">1.7/T/f7390a</li>
+    <!-- syrus.butcherrotten -->
+    <li IfModActive="syrus.butcherrotten">1.7/T/5df0cd</li>
+    <!-- kathanon.craftwithcolor -->
+    <li IfModActive="kathanon.craftwithcolor">1.7/T/497e39</li>
+    <!-- alias.degeneralizework -->
+    <li IfModActive="alias.degeneralizework">1.7/T/36fef1</li>
+    <!-- pvbo.extractedpsilocap -->
+    <li IfModActive="pvbo.extractedpsilocap">1.7/T/6ec981</li>
+    <!-- gatc.hemosteel -->
+    <li IfModActive="gatc.hemosteel">1.7/T/c6a8f7</li>
+    <!-- llunak.improvedautoslaughter -->
+    <li IfModActive="llunak.improvedautoslaughter">1.7/T/602339</li>
+    <!-- tleno.marketablecraftsmanship -->
+    <li IfModActive="tleno.marketablecraftsmanship">1.7/T/f3b4ad</li>
+    <!-- cn.moreusefulmaterials -->
+    <li IfModActive="cn.moreusefulmaterials">1.7/T/aaf07a</li>
+    <!-- natsume.moreusefulmaterialsexpansion2 -->
+    <li IfModActive="natsume.moreusefulmaterialsexpansion2">1.7/T/a43fa5</li>
+    <!-- assssssqwww.moreusefulmaterialsvefactorypatch -->
+    <li IfModActive="assssssqwww.moreusefulmaterialsvefactorypatch">1.7/T/4c3ea5</li>
+    <!-- kasa.mushroombeer -->
+    <li IfModActive="kasa.mushroombeer">1.7/T/fcbf2a</li>
+    <!-- onimods.clothweaving -->
+    <li IfModActive="onimods.clothweaving">1.7/T/3a5eba</li>
+    <!-- mrkociak.randomisedstonerefineryvanother -->
+    <li IfModActive="mrkociak.randomisedstonerefineryvanother">1.7/T/6056dd</li>
+    <!-- chrisb.recipesoftherim -->
+    <li IfModActive="chrisb.recipesoftherim">1.7/T/325754</li>
+    <!-- mrhydralisk.skilledrefueling -->
+    <li IfModActive="mrhydralisk.skilledrefueling">1.7/T/b3f683</li>
+    <!-- mrhydralisk.skilledslaughtering -->
+    <li IfModActive="mrhydralisk.skilledslaughtering">1.7/T/4de003</li>
+    <!-- talias.brewery -->
+    <li IfModActive="talias.brewery">1.7/T/891210</li>
+    <!-- talias.furnace -->
+    <li IfModActive="talias.furnace">1.7/T/783049</li>
+    <!-- puremj.mjrimmods.vanillafixhaulafterslaughter -->
+    <li IfModActive="puremj.mjrimmods.vanillafixhaulafterslaughter">1.7/T/9c18ea</li>
+    <!-- dubwise.dubsbadhygiene avec wyr3d.worthlessjunkadjusted -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="wyr3d.worthlessjunkadjusted" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/2defa3</li>
+    <!-- oskarpotocki.vfe.classical avec talias.furnace -->
+    <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="talias.furnace" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/9b9243</li>
+    <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
+    <li IfModActive="chrisb.craftablegravcoremechhips,chrisb.recipesoftherim" IfModNotActive="dibolic.FrenchModsPack.Odyssey">1.7/T/db6ab1</li>
+  </v1.7>
 </loadFolders>

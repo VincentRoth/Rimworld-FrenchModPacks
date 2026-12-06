@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.label>aura</VFE_Mech_Aura.label>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.labelPlural>auras</VFE_Mech_Aura.labelPlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.labelMale>aura</VFE_Mech_Aura.labelMale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.labelMalePlural>auras</VFE_Mech_Aura.labelMalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.labelFemale>aura</VFE_Mech_Aura.labelFemale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.labelFemalePlural>auras</VFE_Mech_Aura.labelFemalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.lifeStages.0.label>aura</VFE_Mech_Aura.lifeStages.0.label>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.lifeStages.0.labelPlural>auras</VFE_Mech_Aura.lifeStages.0.labelPlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.lifeStages.0.labelMale>aura</VFE_Mech_Aura.lifeStages.0.labelMale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.lifeStages.0.labelMalePlural>auras</VFE_Mech_Aura.lifeStages.0.labelMalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.lifeStages.0.labelFemale>aura</VFE_Mech_Aura.lifeStages.0.labelFemale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VFE_Mech_Aura.lifeStages.0.labelFemalePlural>auras</VFE_Mech_Aura.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

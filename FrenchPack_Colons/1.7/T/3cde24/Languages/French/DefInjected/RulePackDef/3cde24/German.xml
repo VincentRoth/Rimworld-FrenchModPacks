@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>GermanNameMale->Names/German/First_Male</li>
+    <li>GermanNameLast->Names/German/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistGermanMale.rulePack.rulesFiles>
+    <li>GermanNameMale-&gt;Names/German/First_Male</li>
+    <li>GermanNameLast-&gt;Names/German/Last</li>
+  </NamerColonistGermanMale.rulePack.rulesFiles>
+
+  <!-- EN: 
+    <li>GermanNameFemale->Names/German/First_Female</li>
+    <li>GermanNameLast->Names/German/Last</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} | fichiers de mots (symbole->chemin sous Strings/, sans .txt). Pré-rempli avec l'anglais : les listes traduites vont dans Strings/ au même chemin. À modifier seulement pour découper une liste (féminin, élision, pluriel), comme l'officiel (GlobalUtility : BusinessType_Feminine->Words/Nouns/BusinessTypes_Feminine), en adaptant aussi rulesStrings -->
+  <NamerColonistGermanFemale.rulePack.rulesFiles>
+    <li>GermanNameFemale-&gt;Names/German/First_Female</li>
+    <li>GermanNameLast-&gt;Names/German/Last</li>
+  </NamerColonistGermanFemale.rulePack.rulesFiles>
+
+</LanguageData>

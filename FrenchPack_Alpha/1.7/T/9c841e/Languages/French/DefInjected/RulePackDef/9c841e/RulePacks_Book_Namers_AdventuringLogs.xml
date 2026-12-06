@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>title->[adjective] [subject] of [location]</li>
+    <li>title->[adjective] [subject] of the [event]</li>
+    <li>title->The [subject] of [adjective] [location]</li>
+    <li>title->[subject] Among [location]</li>
+    <li>title->[subject]: Chronicles of [event]</li>
+    <li>title->The [adjective] [subject]</li>
+    <li>adjective->Perilous</li>
+    <li>adjective->Uncharted</li>
+    <li>adjective->Fabled</li>
+    <li>adjective->Forgotten</li>
+    <li>adjective->Wondrous</li>
+    <li>adjective->Cursed</li>
+    <li>adjective->Blazing</li>
+    <li>adjective->Lost</li>
+    <li>adjective->Heroic</li>
+    <li>adjective->Harrowing</li>
+    <li>subject->Journeys</li>
+    <li>subject->Travels</li>
+    <li>subject->Adventures</li>
+    <li>subject->Expeditions</li>
+    <li>subject->Logs</li>
+    <li>subject->Tales</li>
+    <li>subject->Explorations</li>
+    <li>location->the Rim</li>
+    <li>location->the Unknown</li>
+    <li>location->the Wastes</li>
+    <li>location->the Outer Reaches</li>
+    <li>location->the Blazing Desert</li>
+    <li>location->the Frozen Tundra</li>
+    <li>location->the Forgotten Jungle</li>
+    <li>location->the Abyss</li>
+    <li>location->Archotech Ruins</li>
+    <li>location->the Shattered Peaks</li>
+    <li>event->Discovery</li>
+    <li>event->Survival</li>
+    <li>event->Reckoning</li>
+    <li>event->Mystery</li>
+    <li>event->Conquest</li>
+    <li>event->Awakening</li>
+    <li>event->Legend</li>
+    <li>event->Folly</li>
+    <li>event->Triumph</li>
+    <li>event->Doom</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [adjective] [subject] [location] [event] -->
+  <ABooks_AdventuringLogs_Namer.rulePack.rulesStrings>
+    <li>title-&gt;[subject] [adjective] [location]</li>
+    <li>title-&gt;[subject] [adjective] : [event]</li>
+    <li>title-&gt;Ces [subject] [adjective] [location]</li>
+    <li>title-&gt;[subject] [location]</li>
+    <li>title-&gt;[subject] : chroniques [eventOf]</li>
+    <li>title-&gt;[subject] [adjective]</li>
+    <li>adjective-&gt;périlleux</li>
+    <li>adjective-&gt;inexplorés</li>
+    <li>adjective-&gt;légendaires</li>
+    <li>adjective-&gt;oubliés</li>
+    <li>adjective-&gt;merveilleux</li>
+    <li>adjective-&gt;maudits</li>
+    <li>adjective-&gt;flamboyants</li>
+    <li>adjective-&gt;perdus</li>
+    <li>adjective-&gt;héroïques</li>
+    <li>adjective-&gt;éprouvants</li>
+    <li>subject-&gt;Voyages</li>
+    <li>subject-&gt;Périples</li>
+    <li>subject-&gt;Récits d'aventure</li>
+    <li>subject-&gt;Journaux de bord</li>
+    <li>subject-&gt;Carnets</li>
+    <li>subject-&gt;Récits</li>
+    <li>subject-&gt;Mémoires</li>
+    <li>location-&gt;sur la Bordure</li>
+    <li>location-&gt;dans l'inconnu</li>
+    <li>location-&gt;dans les terres désolées</li>
+    <li>location-&gt;aux confins</li>
+    <li>location-&gt;dans le désert brûlant</li>
+    <li>location-&gt;dans la toundra gelée</li>
+    <li>location-&gt;dans la jungle oubliée</li>
+    <li>location-&gt;dans l'abîme</li>
+    <li>location-&gt;dans les ruines archotechs</li>
+    <li>location-&gt;dans les pics brisés</li>
+    <li>event-&gt;la découverte</li>
+    <li>event-&gt;la survie</li>
+    <li>event-&gt;le jugement</li>
+    <li>event-&gt;le mystère</li>
+    <li>event-&gt;la conquête</li>
+    <li>event-&gt;l'éveil</li>
+    <li>event-&gt;la légende</li>
+    <li>event-&gt;la folie</li>
+    <li>event-&gt;le triomphe</li>
+    <li>event-&gt;la perte</li>
+    <li>eventOf-&gt;de la découverte</li>
+    <li>eventOf-&gt;de la survie</li>
+    <li>eventOf-&gt;du jugement</li>
+    <li>eventOf-&gt;du mystère</li>
+    <li>eventOf-&gt;de la conquête</li>
+    <li>eventOf-&gt;de l'éveil</li>
+    <li>eventOf-&gt;de la légende</li>
+    <li>eventOf-&gt;de la folie</li>
+    <li>eventOf-&gt;du triomphe</li>
+    <li>eventOf-&gt;de la perte</li>
+  </ABooks_AdventuringLogs_Namer.rulePack.rulesStrings>
+
+</LanguageData>

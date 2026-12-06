@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.label>ave des neiges</AA_FrostAve.label>
+
+  <!-- EN: frost aves -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <AA_FrostAve.labelPlural>aves des neiges</AA_FrostAve.labelPlural>
+
+  <!-- EN: frost ave chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AA_FrostAve.lifeStages.frost_ave_chick.label>poussin d'ave des neiges</AA_FrostAve.lifeStages.frost_ave_chick.label>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.labelMale>ave des neiges</AA_FrostAve.labelMale>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.labelMalePlural>aves des neiges</AA_FrostAve.labelMalePlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.labelFemale>ave des neiges</AA_FrostAve.labelFemale>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.labelFemalePlural>aves des neiges</AA_FrostAve.labelFemalePlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.1.label>ave des neiges</AA_FrostAve.lifeStages.1.label>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.2.label>ave des neiges</AA_FrostAve.lifeStages.2.label>
+
+  <!-- EN: frost ave chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AA_FrostAve.lifeStages.frost_ave_chick.labelPlural>poussins d'ave des neiges</AA_FrostAve.lifeStages.frost_ave_chick.labelPlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.1.labelPlural>aves des neiges</AA_FrostAve.lifeStages.1.labelPlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.2.labelPlural>aves des neiges</AA_FrostAve.lifeStages.2.labelPlural>
+
+  <!-- EN: frost ave chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AA_FrostAve.lifeStages.frost_ave_chick.labelMale>poussin d'ave des neiges</AA_FrostAve.lifeStages.frost_ave_chick.labelMale>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.1.labelMale>ave des neiges</AA_FrostAve.lifeStages.1.labelMale>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.2.labelMale>ave des neiges</AA_FrostAve.lifeStages.2.labelMale>
+
+  <!-- EN: frost ave chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AA_FrostAve.lifeStages.frost_ave_chick.labelMalePlural>poussins d'ave des neiges</AA_FrostAve.lifeStages.frost_ave_chick.labelMalePlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.1.labelMalePlural>aves des neiges</AA_FrostAve.lifeStages.1.labelMalePlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.2.labelMalePlural>aves des neiges</AA_FrostAve.lifeStages.2.labelMalePlural>
+
+  <!-- EN: frost ave chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AA_FrostAve.lifeStages.frost_ave_chick.labelFemale>poussin d'ave des neiges</AA_FrostAve.lifeStages.frost_ave_chick.labelFemale>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.1.labelFemale>ave des neiges</AA_FrostAve.lifeStages.1.labelFemale>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.2.labelFemale>ave des neiges</AA_FrostAve.lifeStages.2.labelFemale>
+
+  <!-- EN: frost ave chick -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AA_FrostAve.lifeStages.frost_ave_chick.labelFemalePlural>poussins d'ave des neiges</AA_FrostAve.lifeStages.frost_ave_chick.labelFemalePlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.1.labelFemalePlural>aves des neiges</AA_FrostAve.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: frost ave -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_FrostAve.lifeStages.2.labelFemalePlural>aves des neiges</AA_FrostAve.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

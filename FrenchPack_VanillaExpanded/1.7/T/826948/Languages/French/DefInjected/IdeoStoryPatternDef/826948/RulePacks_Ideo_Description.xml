@@ -1,0 +1,646 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>serketistBasis   ->There is no higher lifeform than the Hive Queens. Their nourishing jelly is like ambrosia, and the entire world should be remade in their image.</li>
+    <li>serketistBasis   ->In its hubris, humanity accidentally stumbled upon the creation of the perfect lifeform: Insectoids.</li>
+    <li>serketistBasis   ->The runaway creation of some forgotten ancient geneticist, Insectoids have evolved to become the perfect lifeform.</li>
+    <li>serketistBasis   ->Threatened by the Mechanoid menace, mankind engineered the perfect lifeform: Insectoids.</li>
+    <li>serketistBasis   ->Led by the sacred Hive Queens, Insectoids are the perfect lifeform in the galaxy.</li>
+    <li>serketistFact    ->They are the pinnacle of evolution. [InsectAdjective]. [InsectAdjective2]. [InsectAdjective3]. Everyone should strive to become like them.</li>
+    <li>serketistProphecy->[itIsSaid] we will learn from them, becoming like a tidal wave that will wash over our enemies.</li>
+    <li>itIsSaid->Perhaps, with time,</li>
+    <li>itIsSaid->It is written in our destiny that</li>
+    <li>itIsSaid->Either through technology or more arcane means</li>
+    <li>itIsSaid->We will revere their ways, their collective intelligence and</li>
+    <li>itIsSaid->By revering the Will of the Hive Queen</li>
+    <li>InsectAdjective->Adaptive</li>
+    <li>InsectAdjective->Ravenous</li>
+    <li>InsectAdjective->Overpowering</li>
+    <li>InsectAdjective2->Versatile</li>
+    <li>InsectAdjective2->Uncompromising</li>
+    <li>InsectAdjective2->Destructive</li>
+    <li>InsectAdjective3->Complex</li>
+    <li>InsectAdjective3->Indestructible</li>
+    <li>InsectAdjective3->Resistant</li>
+   -->
+  <!-- Conserver tels quels : [InsectAdjective] [InsectAdjective2] [InsectAdjective3] [itIsSaid] -->
+  <VME_SerketistDescription.rules.rulesStrings>
+    <li>serketistBasis-&gt;Il n'existe pas de forme de vie supérieure aux reines de la ruche. Leur gelée nourricière est comme l'ambroisie, et le monde entier devrait être refait à leur image.</li>
+    <li>serketistBasis-&gt;Dans son orgueil, l'humanité a créé par accident la forme de vie parfaite : les insectoïdes.</li>
+    <li>serketistBasis-&gt;Création incontrôlée d'un ancien généticien oublié, les insectoïdes ont évolué jusqu'à devenir la forme de vie parfaite.</li>
+    <li>serketistBasis-&gt;Menacée par les mécanoïdes, l'humanité a conçu la forme de vie parfaite : les insectoïdes.</li>
+    <li>serketistBasis-&gt;Menés par les reines sacrées de la ruche, les insectoïdes sont la forme de vie parfaite de la galaxie.</li>
+    <li>serketistFact-&gt;Ils sont le sommet de l'évolution. [InsectAdjective]. [InsectAdjective2]. [InsectAdjective3]. Chacun devrait s'efforcer de leur ressembler.</li>
+    <li>serketistProphecy-&gt;[itIsSaid] nous apprendrons d'eux et deviendrons comme un raz-de-marée qui submergera nos ennemis.</li>
+    <li>itIsSaid-&gt;Peut-être qu'avec le temps,</li>
+    <li>itIsSaid-&gt;Il est écrit dans notre destin que</li>
+    <li>itIsSaid-&gt;Que ce soit par la technologie ou par des moyens plus mystérieux,</li>
+    <li>itIsSaid-&gt;Nous révérerons leurs voies, leur intelligence collective, et</li>
+    <li>itIsSaid-&gt;En révérant la volonté de la reine de la ruche,</li>
+    <li>InsectAdjective-&gt;Adaptables</li>
+    <li>InsectAdjective-&gt;Voraces</li>
+    <li>InsectAdjective-&gt;Écrasants</li>
+    <li>InsectAdjective2-&gt;Polyvalents</li>
+    <li>InsectAdjective2-&gt;Intransigeants</li>
+    <li>InsectAdjective2-&gt;Destructeurs</li>
+    <li>InsectAdjective3-&gt;Complexes</li>
+    <li>InsectAdjective3-&gt;Indestructibles</li>
+    <li>InsectAdjective3-&gt;Résistants</li>
+  </VME_SerketistDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>chthonianBasis   ->There are vast entities in this world that defy any explanation. Concepts far more ancient than mere Gods.</li>
+    <li>chthonianBasis   ->Beyond the Veil, a whole new universe of insanity-inducing Old Gods awaits.</li>
+    <li>chthonianBasis   ->Gods are not the ultimate predator in the Universe, for there are ancient entities far more powerful. Entities that should be respected... and feared.</li>
+    <li>chthonianBasis   ->In the unknown vastness of space, there are insane entities that could remake the whole Universe with a simple wayward thought.</li>
+    <li>chthonianFact    ->We are like insects to these entities. Not even worthy of their attention. As insignificant to them as an ant would be to us.</li>
+    <li>chthonianFact    ->They do not care about humanity. We are nothing to them. Not even a footnote.</li>
+    <li>chthonianFact    ->Though powerful, they are uncaring. So far beyond our intelligence that we are not even sapient in their eyes.</li>
+    <li>chthonianFact    ->From their point of view, we don't even exist. The same way you don't think about the microbes in the surface of the chair you are sitting on.</li>
+    <li>chthonianProphecy->[weMustBe] careful, for it wouldn't be wise to attract their attention, as they could destroy us in an instant.</li>
+    <li>chthonianProphecy->[byWorshipping] them, perhaps we can avoid their gaze.</li>
+    <li>chthonianProphecy->Don't be fooled: they don't deserve our devotion. But perhaps by showing a false façade of piety we can avoid their attention long enough.</li>
+    <li>chthonianProphecy->Even so, a lot can be learned from them. Eldritch knowledge awaits those brave -or foolish- enough to peek into the screaming visage of madness.</li>
+    <li>weMustBe->We must be</li>
+    <li>weMustBe->It is imperative that we are</li>
+    <li>weMustBe->We'd better be</li>
+    <li>byWorshipping->By worshipping</li>
+    <li>byWorshipping->We hope if we worshop</li>
+   -->
+  <!-- Conserver tels quels : [weMustBe] [byWorshipping] -->
+  <VME_ChthonianDescription.rules.rulesStrings>
+    <li>chthonianBasis-&gt;Il existe dans ce monde de vastes entités qui défient toute explication. Des concepts bien plus anciens que de simples dieux.</li>
+    <li>chthonianBasis-&gt;Au-delà du Voile attend tout un univers de Grands Anciens qui rendent fou.</li>
+    <li>chthonianBasis-&gt;Les dieux ne sont pas les prédateurs suprêmes de l'Univers : il existe des entités anciennes bien plus puissantes. Des entités à respecter... et à craindre.</li>
+    <li>chthonianBasis-&gt;Dans l'immensité inconnue de l'espace, des entités démentes pourraient refaire tout l'Univers d'une simple pensée vagabonde.</li>
+    <li>chthonianFact-&gt;Nous sommes comme des insectes pour ces entités. Pas même dignes de leur attention. Aussi insignifiants pour elles qu'une fourmi l'est pour nous.</li>
+    <li>chthonianFact-&gt;L'humanité leur est indifférente. Nous ne sommes rien pour elles. Pas même une note de bas de page.</li>
+    <li>chthonianFact-&gt;Bien que puissantes, elles sont indifférentes. Si loin au-delà de notre intelligence qu'à leurs yeux, nous ne sommes même pas doués de raison.</li>
+    <li>chthonianFact-&gt;De leur point de vue, nous n'existons même pas, tout comme vous ne pensez pas aux microbes à la surface de la chaise où vous êtes assis.</li>
+    <li>chthonianProphecy-&gt;[weMustBe] prudents, car il serait malavisé d'attirer leur attention : elles pourraient nous détruire en un instant.</li>
+    <li>chthonianProphecy-&gt;[byWorshipping], peut-être pourrons-nous échapper à leur regard.</li>
+    <li>chthonianProphecy-&gt;Ne vous y trompez pas : elles ne méritent pas notre dévotion. Mais peut-être qu'en affichant une fausse piété, nous échapperons assez longtemps à leur attention.</li>
+    <li>chthonianProphecy-&gt;Malgré tout, il y a beaucoup à apprendre d'elles. Un savoir indicible attend ceux qui sont assez braves, ou assez fous, pour contempler le visage hurlant de la folie.</li>
+    <li>weMustBe-&gt;Nous devons être</li>
+    <li>weMustBe-&gt;Il est impératif que nous soyons</li>
+    <li>weMustBe-&gt;Nous avons intérêt à être</li>
+    <li>byWorshipping-&gt;En les vénérant</li>
+    <li>byWorshipping-&gt;Si nous les vénérons</li>
+  </VME_ChthonianDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>esotericismBasis   ->Beyond the grasp of common science, there is an unsurpassed wealth of secret knowledge.</li>
+    <li>esotericismBasis   ->Hidden to the prying eyes of scientists and philosophers, an occult world of hidden knowledge awaits.</li>
+    <li>esotericismBasis   ->Science can only bring you so far. Beyond the veil of reality there is a trove of secret knowledge, waiting to be uncovered.</li>
+    <li>esotericismBasis   ->The Universe is too vast to be limited to the constraints of pure math and physics. Beyond such human limitations there is a vast treasure of secret knowledge that can be accessed by those willing to do so at any cost necessary.</li>
+    <li>esotericismFact    ->Only a select few have the mental strength to acquire such insights.</li>
+    <li>esotericismFact    ->These occult insights are not for everyone. Only a small group of sages can explore and observe them. The Chosen Ones.</li>
+    <li>esotericismFact    ->Such insights would probably be too much for the common folk. Only those with great mental fortitude can peer into the occult... and keep their minds intact.</li>
+    <li>esotericismProphecy->Perhaps by delving into such knowledge we can even trascend our mortal existence.</li>
+    <li>esotericismProphecy->Given enough time, we will crack the most guarded secrets, and finally understand our place in this Universe.</li>
+    <li>esotericismProphecy->The alchemists of antiquity might not have been so foolish in their search for gold, but we are much more ambitious: we will apply the transmundane to our very souls and become more than human.</li>
+    <li>esotericismProphecy->With such knowledge, we will have a clear advantage over the rest of this planet's inhabitants, and our domination will be all but secured.</li>
+   -->
+  <VME_EsotericismDescription.rules.rulesStrings>
+    <li>esotericismBasis-&gt;Au-delà de la portée de la science ordinaire existe une richesse inégalée de savoirs secrets.</li>
+    <li>esotericismBasis-&gt;Caché aux yeux indiscrets des scientifiques et des philosophes, un monde occulte de savoirs cachés nous attend.</li>
+    <li>esotericismBasis-&gt;La science ne mène pas bien loin. Au-delà du voile de la réalité se trouve un trésor de savoirs secrets qui n'attend que d'être découvert.</li>
+    <li>esotericismBasis-&gt;L'Univers est trop vaste pour se limiter aux contraintes des mathématiques et de la physique pures. Au-delà de ces limites humaines s'étend un vaste trésor de savoirs secrets, accessible à ceux qui sont prêts à en payer le prix, quel qu'il soit.</li>
+    <li>esotericismFact-&gt;Seuls quelques élus ont la force mentale d'acquérir de tels savoirs.</li>
+    <li>esotericismFact-&gt;Ces savoirs occultes ne sont pas pour tout le monde. Seul un petit groupe de sages peut les explorer et les observer : les Élus.</li>
+    <li>esotericismFact-&gt;De tels savoirs seraient sans doute trop pour le commun des mortels. Seuls ceux qui ont une grande force mentale peuvent sonder l'occulte... et garder l'esprit intact.</li>
+    <li>esotericismProphecy-&gt;Peut-être qu'en explorant ce savoir, nous pourrons même transcender notre existence mortelle.</li>
+    <li>esotericismProphecy-&gt;Avec le temps, nous percerons les secrets les mieux gardés et comprendrons enfin notre place dans l'Univers.</li>
+    <li>esotericismProphecy-&gt;Les alchimistes de l'Antiquité n'étaient peut-être pas si fous de chercher l'or, mais nous sommes bien plus ambitieux : nous appliquerons le transmondain à nos âmes mêmes pour devenir plus qu'humains.</li>
+    <li>esotericismProphecy-&gt;Grâce à ce savoir, nous aurons un net avantage sur les autres habitants de cette planète, et notre domination sera pour ainsi dire assurée.</li>
+  </VME_EsotericismDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>lesson(priority=-1)->stuff happens</li>
+    <li>r_pattern->"[r_lessonIntro] [r_lessonMain]. [r_lessonReinforcement]"\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution->[founder_nameFull]</li>
+    <li>lessonAttribution(p=2)-><i>[attributionSource_titleCase]</i> by [founder_nameFull]</li>
+    <li>lessonAttribution->[founder_nameFull]'s letter to [believer_nameFull]</li>
+    <li>lessonAttribution->[founder_nameFull], on [founder_possessive] deathbed</li>
+    <li>lessonAttribution->[founder_nameFull], just before execution</li>
+    <li>lessonAttribution->[founder_nameFull], [speech] on the [TerrainFeature]</li>
+    <li>lessonAttribution->[founder_nameFull], [speech] in the [Community]</li>
+    <li>attributionSource->[memeConcept]</li>
+    <li>attributionSource->[memeAdjective] [memeConcept]</li>
+    <li>attributionSource->A [memeAdjective] Life</li>
+    <li>attributionSource->Reflections by a [attributionJob]</li>
+    <li>attributionSource->Journal of a [attributionJob]</li>
+    <li>attributionSource->Thoughts of a [attributionJob]</li>
+    <li>attributionSource->Life of a [attributionJob]</li>
+    <li>attributionJob->[memeAdjective] [place_job]</li>
+    <li>attributionJob->[place_job]</li>
+    <li>speech->Speech</li>
+    <li>speech->Address</li>
+    <li>lessonIntro->After so many sleepless nights of careful deliberation, I came to a simple conclussion:</li>
+    <li>lessonIntro->What is a fundamental truth of human existence?</li>
+    <li>lessonIntro->I have suffered a lot in this life. But this suffering has taught me a simple principle:</li>
+    <li>lessonIntro->Growing in squalor on the [place_summary] [place_name], I learned a sincere axiom:</li>
+    <li>lessonIntro->Internalize this lesson, for it will serve you well:</li>
+    <li>lessonIntro->Are you feeling lost? Perhaps you haven't yet figured out this very simple concept:</li>
+    <li>lessonIntro->They tried to tempt me with a life of rich, dull productivity, but they couldn't fool me:</li>
+    <li>lessonMain->pleasure, the satisfaction of bodily desires, is the highest good and proper aim of human life. Whether through religion or philosophy our entire lives should be focused on enjoying ourselves as much as possible</li>
+    <li>lessonMain->I finally figured out the only reason to be alive is to enjoy it</li>
+    <li>lessonMain->the only way to get rid of temptation is to yield to it</li>
+    <li>lessonMain->salvation is for the feeble. I don't want salvation, I want life, all of life, the miserable as well as the superb</li>
+    <li>lessonMain->pleasure is not a need, but an incentive</li>
+    <li>lessonMain->the most responsible way of life right now is to enjoy ourselves while we can</li>
+    <li>lessonMain->you can live to be a hundred if you give up all the things that make you want to live to be a hundred</li>
+    <li>lessonReinforcement->No one can argue with that.</li>
+    <li>lessonReinforcement->Only fools think otherwise.</li>
+    <li>lessonReinforcement->And as we now know, that was soon to become evident to everyone.</li>
+    <li>lessonReinforcement->Everything that has happened since has reinforced that fact.</li>
+    <li>lessonReinforcement->It is as if that is etched directly into my mind.</li>
+    <li>lessonReinforcement->It is something I'll never forget.</li>
+   -->
+  <!-- Conserver tels quels : [r_lessonIntro] [r_lessonMain] [r_lessonReinforcement] [lessonAttribution] [founder_nameFull] <i> [attributionSource_titleCase] </i> [believer_nameFull] [founder_possessive] [speech] [TerrainFeature] [Community] [memeConcept] [memeAdjective] [attributionJob] [place_job] [place_summary] [place_name] -->
+  <VME_HedonistDescription.rules.rulesStrings>
+    <li>lesson(priority=-1)-&gt;il se passe des choses</li>
+    <li>r_pattern-&gt;« [r_lessonIntro] [r_lessonMain]. [r_lessonReinforcement] »\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull]</li>
+    <li>lessonAttribution(p=2)-&gt;&lt;i&gt;[attributionSource_titleCase]&lt;/i&gt;, par [founder_nameFull]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], lettre à [believer_nameFull]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], sur son lit de mort</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], juste avant son exécution</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] sur [TerrainFeature]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] dans [Community]</li>
+    <li>attributionSource-&gt;[memeConcept]</li>
+    <li>attributionSource-&gt;[memeConcept] [memeAdjective]</li>
+    <li>attributionSource-&gt;Une vie [memeAdjective]</li>
+    <li>attributionSource-&gt;Réflexions d'un [attributionJob]</li>
+    <li>attributionSource-&gt;Journal d'un [attributionJob]</li>
+    <li>attributionSource-&gt;Pensées d'un [attributionJob]</li>
+    <li>attributionSource-&gt;Vie d'un [attributionJob]</li>
+    <li>attributionJob-&gt;[place_job] [memeAdjective]</li>
+    <li>attributionJob-&gt;[place_job]</li>
+    <li>speech-&gt;discours</li>
+    <li>speech-&gt;allocution</li>
+    <li>lessonIntro-&gt;Après tant de nuits blanches à réfléchir avec soin, je suis arrivé à une conclusion simple :</li>
+    <li>lessonIntro-&gt;Quelle est la vérité fondamentale de l'existence humaine ?</li>
+    <li>lessonIntro-&gt;J'ai beaucoup souffert dans cette vie. Mais cette souffrance m'a appris un principe simple :</li>
+    <li>lessonIntro-&gt;En grandissant dans la misère, sur [place_summary] [place_name], j'ai appris un axiome sincère :</li>
+    <li>lessonIntro-&gt;Intériorisez cette leçon, elle vous sera utile :</li>
+    <li>lessonIntro-&gt;Vous vous sentez perdu ? Peut-être n'avez-vous pas encore saisi ce concept tout simple :</li>
+    <li>lessonIntro-&gt;Ils ont voulu me tenter avec une vie de productivité riche et morne, mais ils ne m'ont pas eu :</li>
+    <li>lessonMain-&gt;le plaisir, la satisfaction des désirs du corps, est le bien suprême et le but légitime de la vie humaine. Que ce soit par la religion ou la philosophie, notre vie entière devrait viser à profiter le plus possible</li>
+    <li>lessonMain-&gt;j'ai enfin compris que la seule raison de vivre, c'est d'en profiter</li>
+    <li>lessonMain-&gt;le seul moyen de se débarrasser d'une tentation, c'est d'y céder</li>
+    <li>lessonMain-&gt;le salut est pour les faibles. Je ne veux pas le salut, je veux la vie, toute la vie, la misérable comme la sublime</li>
+    <li>lessonMain-&gt;le plaisir n'est pas un besoin, mais une motivation</li>
+    <li>lessonMain-&gt;la façon de vivre la plus responsable en ce moment, c'est de profiter tant que nous le pouvons</li>
+    <li>lessonMain-&gt;on peut vivre jusqu'à cent ans si l'on renonce à tout ce qui donne envie de vivre jusqu'à cent ans</li>
+    <li>lessonReinforcement-&gt;Personne ne peut le contester.</li>
+    <li>lessonReinforcement-&gt;Seuls les imbéciles pensent autrement.</li>
+    <li>lessonReinforcement-&gt;Et comme nous le savons aujourd'hui, ce fut bientôt évident pour tous.</li>
+    <li>lessonReinforcement-&gt;Tout ce qui s'est passé depuis l'a confirmé.</li>
+    <li>lessonReinforcement-&gt;C'est comme si c'était gravé dans mon esprit.</li>
+    <li>lessonReinforcement-&gt;C'est une chose que je n'oublierai jamais.</li>
+  </VME_HedonistDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>eschatologismBasis   ->This world is tainted, impure, and it must be purged. We shall bring the end of days and a new Universe will be reborn from the ashes of the current one.</li>
+    <li>eschatologismBasis   ->There is nothing of value in this world anymore. Vast post-human intelligences scheming in the dark. Vicious genetically engineered creations rampaging across the land. Greedy, stupid, ambitious humans preying on the weak. It must all be destroyed.</li>
+    <li>eschatologismBasis   ->This world needs to be purged. Too long have we left it go unchecked. Human stupidity running rampant and ruining everything.</li>
+    <li>eschatologismBasis   ->It is an inescapable fact: the only way forward is to start over and begin anew. This world must be destroyed.</li>
+    <li>eschatologismBasis   ->There is no longer room for compromise. This world is tainted, impure. It must be destroyed.</li>
+    <li>eschatologismFact    ->Either through atomic fire or another means, we must bring the Apocalypse.</li>
+    <li>eschatologismFact    ->The Great Battle at the End of Everything is coming, and we will be prepared.</li>
+    <li>eschatologismFact    ->No one must be left alive to rebuild, for the seeds of corruption lie deep within each and any of us.</li>
+    <li>eschatologismFact    ->Nothing but charred remains should be left.</li>
+    <li>eschatologismFact    ->Once everything has been destroyed. We, the Chosen, shall recreate the world to our liking.</li>
+    <li>eschatologismProphecy->We will be triumphant.</li>
+    <li>eschatologismProphecy->No one shall be ready for our wrath.</li>
+    <li>eschatologismProphecy->When we finally strike, all shall fall before us.</li>
+    <li>eschatologismProphecy->The days of this world are counted.</li>
+   -->
+  <VME_EschatologismDescription.rules.rulesStrings>
+    <li>eschatologismBasis-&gt;Ce monde est souillé, impur, et il doit être purgé. Nous apporterons la fin des temps, et un nouvel Univers renaîtra des cendres de celui-ci.</li>
+    <li>eschatologismBasis-&gt;Il n'y a plus rien de valeur dans ce monde. De vastes intelligences posthumaines complotent dans l'ombre. De cruelles créations génétiques ravagent les terres. Des humains avides, stupides et ambitieux s'en prennent aux faibles. Tout doit être détruit.</li>
+    <li>eschatologismBasis-&gt;Ce monde doit être purgé. Nous l'avons trop longtemps laissé aller sans contrôle, et la bêtise humaine se déchaîne et ruine tout.</li>
+    <li>eschatologismBasis-&gt;C'est un fait incontournable : la seule voie possible est de tout reprendre à zéro. Ce monde doit être détruit.</li>
+    <li>eschatologismBasis-&gt;Il n'y a plus de place pour le compromis. Ce monde est souillé, impur. Il doit être détruit.</li>
+    <li>eschatologismFact-&gt;Par le feu atomique ou par un autre moyen, nous devons provoquer l'Apocalypse.</li>
+    <li>eschatologismFact-&gt;La Grande Bataille de la Fin de Toute Chose approche, et nous serons prêts.</li>
+    <li>eschatologismFact-&gt;Personne ne doit survivre pour reconstruire, car les graines de la corruption se cachent au plus profond de chacun de nous.</li>
+    <li>eschatologismFact-&gt;Il ne doit rester que des restes calcinés.</li>
+    <li>eschatologismFact-&gt;Une fois tout détruit, nous, les Élus, recréerons le monde à notre goût.</li>
+    <li>eschatologismProphecy-&gt;Nous triompherons.</li>
+    <li>eschatologismProphecy-&gt;Personne ne sera prêt à affronter notre colère.</li>
+    <li>eschatologismProphecy-&gt;Quand nous frapperons enfin, tous tomberont devant nous.</li>
+    <li>eschatologismProphecy-&gt;Les jours de ce monde sont comptés.</li>
+  </VME_EschatologismDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>lesson(priority=-1)->stuff happens</li>
+    <li>r_pattern->"[r_lessonIntro] [r_lessonMain]. [r_lessonReinforcement]"\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution->[founder_nameFull], on a [speechadjective] [speech] on the [TerrainFeature]</li>
+    <li>lessonAttribution->[founder_nameFull], [speechadjective] [speech] in the [Community]</li>
+    <li>speechadjective->rousing</li>
+    <li>speechadjective->public</li>
+    <li>speechadjective->multitudinous</li>
+    <li>speechadjective->political</li>
+    <li>speechadjective->passionate</li>
+    <li>speechadjective->fiery</li>
+    <li>speech->Speech</li>
+    <li>speech->Address</li>
+    <li>speech->Disquisition</li>
+    <li>speech->Declamation</li>
+    <li>lessonIntro->The entire struggle for survival is a conquest of the means of existence.</li>
+    <li>lessonIntro->I also extend noble respects to the revolutionary martyrs, both sung and unsung, who sacrificed their precious lives in the sacred war for achieving the reunification and independence of our people.</li>
+    <li>lessonIntro->We cannot think of our people today without remembering the sweats and blood shed by the generation of the victors in the war, the great spirit they demonstrated and the ennobling sacrifice of the warriors.</li>
+    <li>lessonIntro->There is only one order. It is categorical and obligatory for every one. It already wings over and enflames hearts from [place_name] to corners of this world: Conquer!</li>
+    <li>lessonIntro->Nothing is possible unless one will commands, a will which has to be obeyed by others, beginning at the top and ending only at the very bottom.</li>
+    <li>lessonIntro->My fellow-countrymen, man does not exist on theories and phrases, on declarations or on systems of political philosophy; he lives on what he can gain from the soil by his own labor.</li>
+    <li>lessonIntro->Our victory was the victory of the ennobling patriotism and mass heroism of our citizens, the victory of justice and progress over injustice and reaction, the future of mankind over our enemies.</li>
+    <li>lessonMain->To those who can hear me, I say - do not despair</li>
+    <li>lessonMain->No one will be astonished if now, when this phase may be considered overcome, we throw off whatever and whoever would like to deflect us from marching toward fulfillment of our movement</li>
+    <li>lessonMain->We are actors in a new era in which we can have no truck with the mentality of the past</li>
+    <li>lessonMain->Youth marched conscious of its historic responsibility toward a goal sensed but not clearly defined</li>
+    <li>lessonMain->In these days our generations are not merely faced with territorial and political problems, but also with supreme issues of the existence of our faith, our civilization and our culture, which are now at stake once more</li>
+    <li>lessonMain->Certain people wished to be in our ranks in order to create among us a controlling body or a new minority group. That could not be permitted</li>
+    <li>lessonReinforcement->Together, we will march towards the dawn of a new era.</li>
+    <li>lessonReinforcement->Our future is bright, and we will persevere.</li>
+    <li>lessonReinforcement->Whatever projects there may exist now, the historic destiny of our era will be settled.</li>
+    <li>lessonReinforcement->For this reason, because we know that ours is the truth, and because we have labored for it endlessly, we look upon events with serenity.</li>
+    <li>lessonReinforcement->We have called you together to carry our work to completion, for it is heralded by continuous triumphs.</li>
+    <li>lessonReinforcement->It is not enough to set our goal. It must be pursued with constancy and sacrifice.</li>
+   -->
+  <!-- Conserver tels quels : [r_lessonIntro] [r_lessonMain] [r_lessonReinforcement] [lessonAttribution] [founder_nameFull] [speechadjective] [speech] [TerrainFeature] [Community] [place_name] -->
+  <VME_AuthoritarianDescription.rules.rulesStrings>
+    <li>lesson(priority=-1)-&gt;il se passe des choses</li>
+    <li>r_pattern-&gt;« [r_lessonIntro] [r_lessonMain]. [r_lessonReinforcement] »\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], lors d'un [speech] [speechadjective] sur [TerrainFeature]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] [speechadjective] dans [Community]</li>
+    <li>speechadjective-&gt;enflammé</li>
+    <li>speechadjective-&gt;public</li>
+    <li>speechadjective-&gt;devant les foules</li>
+    <li>speechadjective-&gt;politique</li>
+    <li>speechadjective-&gt;passionné</li>
+    <li>speechadjective-&gt;fougueux</li>
+    <li>speech-&gt;discours</li>
+    <li>speech-&gt;sermon</li>
+    <li>speech-&gt;exposé</li>
+    <li>speech-&gt;plaidoyer</li>
+    <li>lessonIntro-&gt;Toute la lutte pour la survie est une conquête des moyens d'existence.</li>
+    <li>lessonIntro-&gt;Je rends aussi un noble hommage aux martyrs révolutionnaires, célèbres ou anonymes, qui ont sacrifié leur vie précieuse dans la guerre sacrée pour la réunification et l'indépendance de notre peuple.</li>
+    <li>lessonIntro-&gt;Nous ne pouvons penser à notre peuple aujourd'hui sans nous souvenir de la sueur et du sang versés par la génération des vainqueurs de la guerre, du grand esprit dont elle a fait preuve et du sacrifice qui ennoblit ses guerriers.</li>
+    <li>lessonIntro-&gt;Il n'y a qu'un seul ordre. Il est catégorique et s'impose à tous. Il vole déjà au-dessus des cœurs et les enflamme, de [place_name] jusqu'aux confins de ce monde : Conquérir !</li>
+    <li>lessonIntro-&gt;Rien n'est possible sans une volonté qui commande, une volonté à laquelle les autres doivent obéir, du sommet jusqu'à la base.</li>
+    <li>lessonIntro-&gt;Mes chers compatriotes, l'homme ne vit pas de théories et de formules, de déclarations ou de systèmes de philosophie politique ; il vit de ce qu'il tire du sol par son propre travail.</li>
+    <li>lessonIntro-&gt;Notre victoire fut celle du patriotisme qui ennoblit et de l'héroïsme de masse de nos citoyens, celle de la justice et du progrès sur l'injustice et la réaction, celle de l'avenir de l'humanité sur nos ennemis.</li>
+    <li>lessonMain-&gt;À ceux qui peuvent m'entendre, je dis : ne désespérez pas</li>
+    <li>lessonMain-&gt;Personne ne s'étonnera si, maintenant que cette phase peut être considérée comme surmontée, nous rejetons tout ce et tous ceux qui voudraient nous détourner de l'accomplissement de notre mouvement</li>
+    <li>lessonMain-&gt;Nous sommes les acteurs d'une ère nouvelle où nous ne pouvons rien avoir à faire avec la mentalité du passé</li>
+    <li>lessonMain-&gt;La jeunesse a marché, consciente de sa responsabilité historique, vers un but pressenti mais pas clairement défini</li>
+    <li>lessonMain-&gt;En ces jours, nos générations ne font pas seulement face à des problèmes territoriaux et politiques, mais aussi aux questions suprêmes de l'existence de notre foi, de notre civilisation et de notre culture, qui sont à nouveau en jeu</li>
+    <li>lessonMain-&gt;Certains voulaient rejoindre nos rangs pour créer parmi nous un organe de contrôle ou une nouvelle minorité. Cela ne pouvait être permis</li>
+    <li>lessonReinforcement-&gt;Ensemble, nous marcherons vers l'aube d'une ère nouvelle.</li>
+    <li>lessonReinforcement-&gt;Notre avenir est radieux, et nous persévérerons.</li>
+    <li>lessonReinforcement-&gt;Quels que soient les projets actuels, le destin historique de notre ère sera scellé.</li>
+    <li>lessonReinforcement-&gt;C'est pourquoi, parce que nous savons que la vérité est de notre côté et que nous avons œuvré pour elle sans relâche, nous regardons les événements avec sérénité.</li>
+    <li>lessonReinforcement-&gt;Nous vous avons réunis pour mener notre œuvre à son terme, car elle est annoncée par des triomphes continus.</li>
+    <li>lessonReinforcement-&gt;Il ne suffit pas de fixer notre but. Il faut le poursuivre avec constance et sacrifice.</li>
+  </VME_AuthoritarianDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>story(priority=-999)-></li>
+    <li>setup->There is no order without a firm hand directing things. This was clear to [founderName], our first [leaderTitle].</li>
+    <li>setup->We are the Chosen of [founder_possessive] Divine Will. The sons and daughters of [founderName] [honorific], our first [leaderTitle].</li>
+    <li>setup->It is told that the first [leaderTitle] of our people, [founderName] [honorific] was forged by the Universe from the clay of creation itself.</li>
+    <li>setup->From the terrible chaos embraced by our ancients arose [founderName], our first [leaderTitle].</li>
+    <li>setup->From humble and unremarkable origins, [founderName], our first [leaderTitle], raised above [founder_possessive] station, imposing [founder_possessive] unwavering will.</li>
+    <li>honorific->The Magnificent</li>
+    <li>honorific->The Great</li>
+    <li>honorific->The Saint</li>
+    <li>honorific->The Awe-Inspiring</li>
+    <li>honorific->The Conqueror</li>
+    <li>honorific->The Resplendent</li>
+    <li>story(uses=1,priority=-10)->The [memberNamePlural] swore eternal loyalty to [founderName] and [founder_possessive] descendants, forever bound in devoted servitude.</li>
+    <li>story(uses=1,priority=-10)->[founderName] inspired many to lead a life of righteousness, and thus received our unnending devotion.</li>
+    <li>story(uses=1,priority=-10)->With an army of [founder_possessive] followers at [founder_possessive] command, the line of [founderName] has lasted till the present, represented by our beloved leader.</li>
+    <li>story(uses=1,priority=-10)->Our beloved leader, the latest successor of [founderName], will bring us to prosperity, allowing all of us to live a [memeAdjective] life.</li>
+   -->
+  <!-- Conserver tels quels : [founderName] [leaderTitle] [founder_possessive] [honorific] [memberNamePlural] [memeAdjective] -->
+  <VME_CultOfPersonalityDescription.rules.rulesStrings>
+    <li>story(priority=-999)-&gt;</li>
+    <li>setup-&gt;Il n'y a pas d'ordre sans une main ferme pour diriger les choses. C'était clair pour [founderName], notre premier [leaderTitle].</li>
+    <li>setup-&gt;Nous sommes les Élus de sa Volonté divine. Les fils et les filles de [founderName] [honorific], notre premier [leaderTitle].</li>
+    <li>setup-&gt;On raconte que le premier [leaderTitle] de notre peuple, [founderName] [honorific], fut façonné par l'Univers dans l'argile même de la création.</li>
+    <li>setup-&gt;Du terrible chaos embrassé par nos anciens surgit [founderName], notre premier [leaderTitle].</li>
+    <li>setup-&gt;Parti d'origines humbles et ordinaires, [founderName], notre premier [leaderTitle], s'éleva au-dessus de sa condition et imposa sa volonté inébranlable.</li>
+    <li>honorific-&gt;le Magnifique</li>
+    <li>honorific-&gt;le Grand</li>
+    <li>honorific-&gt;le Saint</li>
+    <li>honorific-&gt;l'Impressionnant</li>
+    <li>honorific-&gt;le Conquérant</li>
+    <li>honorific-&gt;le Resplendissant</li>
+    <li>story(uses=1,priority=-10)-&gt;Les [memberNamePlural] jurèrent une loyauté éternelle à [founderName] et à ses descendants, à jamais liés par une servitude dévouée.</li>
+    <li>story(uses=1,priority=-10)-&gt;[founderName] inspira beaucoup de gens à mener une vie droite, et reçut ainsi notre dévotion sans fin.</li>
+    <li>story(uses=1,priority=-10)-&gt;Avec une armée de fidèles à ses ordres, la lignée de [founderName] a duré jusqu'à nos jours, représentée par notre chef bien-aimé.</li>
+    <li>story(uses=1,priority=-10)-&gt;Notre chef bien-aimé, dernier successeur de [founderName], nous mènera à la prospérité et nous permettra à tous de vivre une vie [memeAdjective].</li>
+  </VME_CultOfPersonalityDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>episode(priority=-1)-></li>
+    <li>creation->[deity0_name] is in all things. We are all made from stardust, and we are a part of divinity as much as any [Animal] might be.</li>
+    <li>creation->Everything is part of an all-encompassing, immanent God, [deity0_name]. All forms of reality may then be considered either modes of that Being, or identical with it.</li>
+    <li>creation->The Universe, in the sense of the totality of all existence, and God are identical. Divinity is all around us, forming [deity0_name].</li>
+    <li>creation->There was a neverending void. In that void, [deity0_name] was formed, thus beginning the reckoning of time.</li>
+    <li>episode(uses=1)->Only through carefully studying [deity0_name] can we truly understand the nature of reality.</li>
+    <li>episode(uses=1)->We must recognize this immanent divinity in everything around us, and respect all creations inside [deity0_name] as sacred.</li>
+    <li>episode(uses=1)->If we want to truly understand the nature of [deity0_name] we must engage in quiet and respectful contemplation of everything on it.</li>
+    <li>episode(uses=1)->Controlling [deity0_name] would be a natural consequence of our own intrinsic divinity.</li>
+   -->
+  <!-- Conserver tels quels : [deity0_name] [Animal] -->
+  <VME_PantheismDescription.rules.rulesStrings>
+    <li>episode(priority=-1)-&gt;</li>
+    <li>creation-&gt;[deity0_name] est en toute chose. Nous sommes tous faits de poussière d'étoiles, et nous faisons partie du divin autant que n'importe quel [Animal].</li>
+    <li>creation-&gt;Tout fait partie d'un Dieu immanent et universel, [deity0_name]. Toutes les formes de la réalité peuvent alors être vues comme des manifestations de cet Être, ou comme identiques à lui.</li>
+    <li>creation-&gt;L'Univers, au sens de la totalité de l'existence, et Dieu ne font qu'un. Le divin est partout autour de nous, et forme [deity0_name].</li>
+    <li>creation-&gt;Il y avait un vide sans fin. Dans ce vide se forma [deity0_name], et ainsi commença le compte du temps.</li>
+    <li>episode(uses=1)-&gt;Ce n'est qu'en étudiant attentivement [deity0_name] que nous pourrons vraiment comprendre la nature de la réalité.</li>
+    <li>episode(uses=1)-&gt;Nous devons reconnaître ce divin immanent en toute chose autour de nous, et respecter comme sacrée toute création au sein de [deity0_name].</li>
+    <li>episode(uses=1)-&gt;Pour vraiment comprendre la nature de [deity0_name], nous devons contempler en silence et avec respect tout ce qu'il contient.</li>
+    <li>episode(uses=1)-&gt;Maîtriser [deity0_name] serait la conséquence naturelle de notre propre divinité intrinsèque.</li>
+  </VME_PantheismDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>episode(priority=-1)-></li>
+    <li>creation->It is limiting beyond words to bind oneself to any particular god or belief. The combined gifts of all supreme beings, philosophers and forces is what should truly be appreciated.</li>
+    <li>creation->All religions and ideologies point to the whole truth, that a single transcendent purpose unites all things.</li>
+    <li>creation->It seems that the teachings of the ancient [religion] and [religion2] scholars had a lot of truth to teach us.</li>
+    <li>creation->Truth can be found in all religions and ideologies, as they are all part of the greater human experience. Whether it is the teachings of the [religion] texts or the philosophies of the ancient [religion2] scholars, we can learn about the universe by opening our minds to this truth.</li>
+    <li>creation->Human beings are inquisitive creatures, and as such we have invented some incredible concepts: either [religion] teachings or [religion2] tennets hold a portion of the complete truth, and as such all beliefs are intrinsically true and useful.</li>
+    <li>creation->All religions and ideologies are legitimate. A single transcendent purpose unites all things and people, and you can reach this universal purpose by any means, either by the study of the ancient [religion] texts or by following the [religion2] dogma.</li>
+    <li>episode(uses=1)->Only through carefully studying all beliefs can we truly understand the nature of reality.</li>
+    <li>episode(uses=1)->We must recognize that all religions contain varying elements of a common truth, and respect all beliefs accordingly.</li>
+    <li>religion->Christian</li>
+    <li>religion->Buddhist</li>
+    <li>religion->Muslim</li>
+    <li>religion->Jewish</li>
+    <li>religion->Taoist</li>
+    <li>religion->Confucianist</li>
+    <li>religion->Zoroastrian</li>
+    <li>religion2->Capitalist</li>
+    <li>religion2->Communist</li>
+    <li>religion2->Authoritarian</li>
+    <li>religion2->Freethinking</li>
+    <li>religion2->Freemason</li>
+    <li>religion2->Ecologist</li>
+    <li>religion2->Anarchist</li>
+    <li>religion2->Libertarian</li>
+    <li>religion2->Utopian</li>
+   -->
+  <!-- Conserver tels quels : [religion] [religion2] -->
+  <VME_OmnismDescription.rules.rulesStrings>
+    <li>episode(priority=-1)-&gt;</li>
+    <li>creation-&gt;Il est incroyablement réducteur de se lier à un dieu ou à une croyance en particulier. Ce sont les dons réunis de tous les êtres suprêmes, philosophes et forces qu'il faut vraiment apprécier.</li>
+    <li>creation-&gt;Toutes les religions et idéologies désignent la vérité tout entière : un même but transcendant unit toute chose.</li>
+    <li>creation-&gt;Il semble que les enseignements des anciens érudits [religion] et [religion2] aient beaucoup de vérités à nous apprendre.</li>
+    <li>creation-&gt;La vérité se trouve dans toutes les religions et idéologies, car elles font toutes partie de la grande expérience humaine. Que ce soit dans les textes [religion] ou dans la philosophie des anciens érudits [religion2], nous pouvons apprendre sur l'univers en ouvrant notre esprit à cette vérité.</li>
+    <li>creation-&gt;Les humains sont des créatures curieuses, et nous avons inventé des concepts incroyables : enseignements [religion] comme dogmes [religion2], chacun détient une part de la vérité complète, et toutes les croyances sont donc intrinsèquement vraies et utiles.</li>
+    <li>creation-&gt;Toutes les religions et idéologies sont légitimes. Un même but transcendant unit toutes les choses et tous les peuples, et l'on peut atteindre ce but universel par n'importe quel moyen, que ce soit l'étude des anciens textes [religion] ou le dogme [religion2].</li>
+    <li>episode(uses=1)-&gt;Ce n'est qu'en étudiant attentivement toutes les croyances que nous pourrons vraiment comprendre la nature de la réalité.</li>
+    <li>episode(uses=1)-&gt;Nous devons reconnaître que toutes les religions contiennent divers éléments d'une vérité commune, et respecter toutes les croyances en conséquence.</li>
+    <li>religion-&gt;chrétiens</li>
+    <li>religion-&gt;bouddhistes</li>
+    <li>religion-&gt;musulmans</li>
+    <li>religion-&gt;juifs</li>
+    <li>religion-&gt;taoïstes</li>
+    <li>religion-&gt;confucianistes</li>
+    <li>religion-&gt;zoroastriens</li>
+    <li>religion2-&gt;capitalistes</li>
+    <li>religion2-&gt;communistes</li>
+    <li>religion2-&gt;autoritaires</li>
+    <li>religion2-&gt;libres penseurs</li>
+    <li>religion2-&gt;francs-maçons</li>
+    <li>religion2-&gt;écologistes</li>
+    <li>religion2-&gt;anarchistes</li>
+    <li>religion2-&gt;libertariens</li>
+    <li>religion2-&gt;utopistes</li>
+  </VME_OmnismDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>story(priority=-999)-></li>
+    <li>setup->[founderName] made us see that the existence of God, of the divine and the supernatural, is unknown and unknowable.</li>
+    <li>setup->[founderName] was the first to realize that we didn't need Gods to explain the Universe.</li>
+    <li>setup->Struck by the non-spiritual nature of the world, [founderName] studied history and philosophy and discovered the new truth that guides us.</li>
+    <li>setup->During an ancient ritual, [founderName] began to question the validity of [founder_possessive] former beliefs. Why put your whole life in service of an unknowable God?</li>
+    <li>setup->[founderName]'s tough life had made [founder_objective] reject [founder_possessive] faith. Gods are unknowable and should have no bearing on a person's day to day.</li>
+    <li>story(uses=1,priority=-10)->The [memberNamePlural] would still be worshipping ancient spirits without [founderName]'s teachings, and thus [founder_pronoun] will always be remembered amongst our people as: [honorific].</li>
+    <li>story(uses=1,priority=-10)->[founderName]'s speech at a [ritualName] inspired many to lead a [memeAdjective] life, free of the shackles of magical thinking. Thus [founder_pronoun] will always be remembered amongst our people as: [honorific].</li>
+    <li>story(uses=1,priority=-10)->[founderName] will always be remembered amongst our people as [honorific]: The one that forever banished magical thinking from our minds.</li>
+    <li>honorific->The Godkiller</li>
+    <li>honorific->The Atheist</li>
+    <li>honorific->The Agnostic</li>
+    <li>honorific->The Disenter</li>
+    <li>honorific->The Light in the Dark</li>
+    <li>honorific->The Unbeliever</li>
+    <li>honorific->The Heretic</li>
+   -->
+  <!-- Conserver tels quels : [founderName] [founder_possessive] [founder_objective] [memberNamePlural] [founder_pronoun] [honorific] [ritualName] [memeAdjective] -->
+  <VME_AgnosticismDescription.rules.rulesStrings>
+    <li>story(priority=-999)-&gt;</li>
+    <li>setup-&gt;[founderName] nous a fait voir que l'existence de Dieu, du divin et du surnaturel est inconnue et inconnaissable.</li>
+    <li>setup-&gt;[founderName] fut le premier à comprendre que nous n'avions pas besoin de dieux pour expliquer l'Univers.</li>
+    <li>setup-&gt;Frappé par la nature non spirituelle du monde, [founderName] étudia l'histoire et la philosophie, et découvrit la vérité nouvelle qui nous guide.</li>
+    <li>setup-&gt;Pendant un rituel ancien, [founderName] commença à douter de ses anciennes croyances. Pourquoi consacrer toute sa vie à un dieu inconnaissable ?</li>
+    <li>setup-&gt;Sa vie difficile avait poussé [founderName] à rejeter sa foi. Les dieux sont inconnaissables et ne devraient avoir aucune influence sur le quotidien.</li>
+    <li>story(uses=1,priority=-10)-&gt;Sans les enseignements de [founderName], les [memberNamePlural] vénéreraient encore d'anciens esprits ; notre peuple se souviendra donc toujours de [founderName] sous le nom de [honorific].</li>
+    <li>story(uses=1,priority=-10)-&gt;Le discours de [founderName] lors d'un [ritualName] inspira beaucoup de gens à mener une vie [memeAdjective], libérée des chaînes de la pensée magique. Notre peuple s'en souviendra donc toujours sous le nom de [honorific].</li>
+    <li>story(uses=1,priority=-10)-&gt;Notre peuple se souviendra toujours de [founderName] sous le nom de [honorific] : celui qui bannit à jamais la pensée magique de nos esprits.</li>
+    <li>honorific-&gt;Tueur de dieux</li>
+    <li>honorific-&gt;l'Athée</li>
+    <li>honorific-&gt;l'Agnostique</li>
+    <li>honorific-&gt;le Dissident</li>
+    <li>honorific-&gt;la Lumière dans les ténèbres</li>
+    <li>honorific-&gt;l'Incroyant</li>
+    <li>honorific-&gt;l'Hérétique</li>
+  </VME_AgnosticismDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>lesson(priority=-1)->stuff happens</li>
+    <li>r_pattern->"[r_lessonIntro] [r_lesson]. [r_lessonReinforcement]"\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution->[founder_nameFull]</li>
+    <li>lessonAttribution->[founder_nameFull]'s letter to [believer_nameFull]</li>
+    <li>lessonAttribution->[founder_nameFull], on [founder_possessive] mindfulness dissertation</li>
+    <li>lessonAttribution->[founder_nameFull], [speech] on the [TerrainFeature]</li>
+    <li>lessonAttribution->[founder_nameFull], [speech] in the [Community]</li>
+    <li>speech->Meditation Speech</li>
+    <li>speech->Know-Yourself Address</li>
+    <li>lessonIntro->I always repeat, "letting go is the hardest asana":</li>
+    <li>lessonIntro->It took me long years of intense meditation to understand that</li>
+    <li>lessonIntro->We must not be like the [foeLeader], who don't know themselves. Observing them did teach me one thing:</li>
+    <li>lessonIntro->By teaching Yoga on the [place_summary] [place_name], I realized that</li>
+    <li>lessonIntro->Find your center and set intentions for the day as you begin to focus on your breath – body connection. You will then realize that</li>
+    <li>lessonIntro->You must start with a series of breath to movement flows, energizing and invigorating the body and the mind. And you will finally know that</li>
+    <li>lessonIntro->A flower does not think of competing to the flower next to it. It just blooms. One thing will become increasingly clear then: that</li>
+    <li>lessonIntro->You will begin the journey of the self, through the self, to the self. Then you'll see that</li>
+    <li>lessonIntro->You cannot always control what goes on outside. But you can always control what goes on inside. Once that is achieved you will see that</li>
+    <li>lessonIntro->The longest journey of any person is the journey inward. This journey shows you that</li>
+    <li>lessonIntro->Truth lies in pursuing a spiritual philosophy without adherence to a religion, personal growth and inner peace of an individual are more important than a relationship with the divine, and thus</li>
+    <li>lessonReinforcement->Just breathe.</li>
+    <li>lessonReinforcement->Be where you are, not where you think you should be.</li>
+    <li>lessonReinforcement->The pose begins when you want to leave it.</li>
+    <li>lessonReinforcement->Inhale the future, exhale the past.</li>
+    <li>lessonReinforcement->It's not about being good at something. It's about being good to yourself.</li>
+   -->
+  <!-- Conserver tels quels : [r_lessonIntro] [r_lesson] [r_lessonReinforcement] [lessonAttribution] [founder_nameFull] [believer_nameFull] [founder_possessive] [speech] [TerrainFeature] [Community] [foeLeader] [place_summary] [place_name] -->
+  <VME_SecularSpiritualityDescription.rules.rulesStrings>
+    <li>lesson(priority=-1)-&gt;il se passe des choses</li>
+    <li>r_pattern-&gt;« [r_lessonIntro] [r_lesson]. [r_lessonReinforcement] »\n\n  - [lessonAttribution]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], lettre à [believer_nameFull]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], dans sa thèse sur la pleine conscience</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] sur [TerrainFeature]</li>
+    <li>lessonAttribution-&gt;[founder_nameFull], [speech] dans [Community]</li>
+    <li>speech-&gt;discours de méditation</li>
+    <li>speech-&gt;allocution « Connais-toi toi-même »</li>
+    <li>lessonIntro-&gt;Je le répète sans cesse : « lâcher prise est la plus difficile des postures » :</li>
+    <li>lessonIntro-&gt;Il m'a fallu de longues années de méditation intense pour comprendre que</li>
+    <li>lessonIntro-&gt;Nous ne devons pas être comme les [foeLeader], qui ne se connaissent pas eux-mêmes. Les observer m'a appris une chose :</li>
+    <li>lessonIntro-&gt;En enseignant le yoga sur [place_summary] [place_name], j'ai compris que</li>
+    <li>lessonIntro-&gt;Trouvez votre centre et fixez vos intentions pour la journée en vous concentrant sur le lien entre le souffle et le corps. Vous comprendrez alors que</li>
+    <li>lessonIntro-&gt;Commencez par une série d'enchaînements entre souffle et mouvement, qui dynamisent et revigorent le corps et l'esprit. Vous saurez enfin que</li>
+    <li>lessonIntro-&gt;Une fleur ne pense pas à rivaliser avec la fleur d'à côté. Elle fleurit, tout simplement. Une chose deviendra alors de plus en plus claire :</li>
+    <li>lessonIntro-&gt;Vous commencerez le voyage du soi, par le soi, vers le soi. Vous verrez alors que</li>
+    <li>lessonIntro-&gt;On ne peut pas toujours maîtriser ce qui se passe à l'extérieur. Mais on peut toujours maîtriser ce qui se passe à l'intérieur. Une fois cela accompli, vous verrez que</li>
+    <li>lessonIntro-&gt;Le plus long voyage d'une personne est le voyage intérieur. Ce voyage vous montre que</li>
+    <li>lessonIntro-&gt;La vérité consiste à suivre une philosophie spirituelle sans adhérer à une religion ; l'épanouissement personnel et la paix intérieure comptent plus qu'une relation avec le divin, et ainsi</li>
+    <li>lessonReinforcement-&gt;Respirez, tout simplement.</li>
+    <li>lessonReinforcement-&gt;Soyez là où vous êtes, pas là où vous pensez devoir être.</li>
+    <li>lessonReinforcement-&gt;La posture commence quand vous voulez la quitter.</li>
+    <li>lessonReinforcement-&gt;Inspirez l'avenir, expirez le passé.</li>
+    <li>lessonReinforcement-&gt;Il ne s'agit pas d'être bon en quelque chose. Il s'agit d'être bon envers soi-même.</li>
+  </VME_SecularSpiritualityDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>episode(priority=-1)-></li>
+    <li>r_pattern->"[r_creation] [r_episode] [r_episode]."\n\n  - Lao Tzu, Tao Te Ching</li>
+    <li>creation->By living in harmony with the Tao, one can achieve perfection and become one with the unplanned rhythms of the universe.</li>
+    <li>creation->Being deeply loved by someone gives you strength, while loving someone deeply gives you courage.</li>
+    <li>creation->Simplicity, patience, compassion. These three are the greatest treasures.</li>
+    <li>creation->The journey of a thousand miles begins with a single step.</li>
+    <li>creation->Life is a series of natural and spontaneous changes. Don't resist them; that only creates sorrow. Let reality be reality. Let things flow naturally forward in whatever way they like.</li>
+    <li>episode(uses=1)->When you are content to be simply yourself and don't compare or compete, everyone will respect you.</li>
+    <li>episode(uses=1)->The truth is not always beautiful, nor beautiful words the truth.</li>
+    <li>episode(uses=1)->Because one believes in oneself, one doesn't try to convince others. Because one is content with oneself, one doesn't need others' approval. Because one accepts oneself, the whole world accepts him or her.</li>
+    <li>episode(uses=1)->Care about what other people think and you will always be their prisoner.</li>
+   -->
+  <!-- Conserver tels quels : [r_creation] [r_episode] -->
+  <VME_TaoismDescription.rules.rulesStrings>
+    <li>episode(priority=-1)-&gt;</li>
+    <li>r_pattern-&gt;« [r_creation] [r_episode] [r_episode]. »\n\n  - Lao Tseu, Tao Te King</li>
+    <li>creation-&gt;En vivant en harmonie avec le Tao, on peut atteindre la perfection et ne faire qu'un avec les rythmes spontanés de l'univers.</li>
+    <li>creation-&gt;Être profondément aimé par quelqu'un vous donne de la force, tandis qu'aimer quelqu'un profondément vous donne du courage.</li>
+    <li>creation-&gt;Simplicité, patience, compassion. Ce sont les trois plus grands trésors.</li>
+    <li>creation-&gt;Un voyage de mille lieues commence par un premier pas.</li>
+    <li>creation-&gt;La vie est une suite de changements naturels et spontanés. Ne leur résistez pas, cela ne crée que du chagrin. Laissez la réalité être la réalité. Laissez les choses suivre leur cours naturel, comme elles l'entendent.</li>
+    <li>episode(uses=1)-&gt;Quand vous vous contentez d'être vous-même, sans comparer ni rivaliser, tout le monde vous respecte.</li>
+    <li>episode(uses=1)-&gt;La vérité n'est pas toujours belle, et les belles paroles ne sont pas toujours la vérité.</li>
+    <li>episode(uses=1)-&gt;Parce qu'on croit en soi, on n'essaie pas de convaincre les autres. Parce qu'on est content de soi, on n'a pas besoin de l'approbation des autres. Parce qu'on s'accepte soi-même, le monde entier nous accepte.</li>
+    <li>episode(uses=1)-&gt;Souciez-vous de ce que pensent les autres et vous serez toujours leur prisonnier.</li>
+  </VME_TaoismDescription.rules.rulesStrings>
+
+  <!-- EN: 
+    <li>episodeCorporate(priority=-1)-></li>
+    <li>r_pattern->"To: All Employees\n\nFrom: Upper Management\n\nSubject: [subject]\n\n[r_introMemo] [r_episodeCorporate] [r_episodeCorporate]"</li>
+    <li>introMemo->Coworkers, it has come to my attention that many in the office have been spending time doing unapproved activities.</li>
+    <li>introMemo->This is to remind the division that, starting today, we are now filing all Testing Procedure Specification (TPS) reports with new cover sheets.</li>
+    <li>introMemo->In our efforts to make your orientation a pleasant one, we have implemented an employee self-service system to assist you in completing the new hire process, including benefits enrollment.</li>
+    <li>introMemo->As you know, tomorrow afternoon we’ll be meeting to discuss the status of all of our current projects.</li>
+    <li>introMemo->For tomorrow’s 3 p.m. staff meeting in the conference room, please bring 5 copies of the aforementioned materials.</li>
+    <li>introMemo->Due to your excellent performance in the last year —especially your work in the Northwest Region!— we would like to feature you as one of our spotlight employees.</li>
+    <li>introMemo->Do you know the #1 thing that matters most to our customers? Money, of course.</li>
+    <li>introMemo->Are you using the 3 most useful collaboration tools?. We'd really appreciate it if you get those synergies flowing.</li>
+    <li>introMemo->Good morning. There are some exciting changes coming to our department that I wish to alert you to.</li>
+    <li>introMemo->I am very pleased that you have accepted our offer and are joining our team.</li>
+    <li>introMemo->We are very happy to have you as a part of our team. The staff here is looking forward to helping you fill the management void we have had for some time.</li>
+    <li>episodeCorporate(uses=1)->This memo is a reminder to use your work hours for work.</li>
+    <li>episodeCorporate(uses=1)->Of course, we don't want you to view our organization as a place of drudgery and draconian rules. We encourage a fun and competitive environment.</li>
+    <li>episodeCorporate(uses=1)->Though this change may initially seem like a headache and an extra step, it is necessary to ensure the proper functioning of our company.</li>
+    <li>episodeCorporate(uses=1)->Please be sure to follow this new procedure.</li>
+    <li>episodeCorporate(uses=1)->I think I don't need to remind you all that we are a team, no, a family. And families stick together, no matter the challenge.</li>
+    <li>episodeCorporate(uses=1)->This critical issue will be discussed in an all-hands meeting, ASAP.</li>
+    <li>episodeCorporate(uses=1)->It is prioritary that we start thinking outside the box. And let's all sing from the same hymn sheet.</li>
+    <li>episodeCorporate(uses=1)->Let's take it to the next level, people.</li>
+    <li>episodeCorporate(uses=1)->Our executive management has decided that some restructuring of our department is in order so that our transition through this merger can be as seamless as possible. You'll receive more info shortly.</li>
+    <li>episodeCorporate(uses=1)->We are scheduling a staff meeting for tomorrow from 12 pm to 1 pm where we will outline the steps of this important transition; lunch will be provided.</li>
+    <li>episodeCorporate(uses=1)->Your experience and vision will be a great asset to this group, and I know that the team is looking forward to working with you.</li>
+    <li>subject->Inappropriate use of time on Google Doodle games</li>
+    <li>subject->Please reload ink on the printer once it runs out</li>
+    <li>subject->Fall Clothes Line Promotion</li>
+    <li>subject->Don't invite Steve to the meeting. He'll dress like a ghost</li>
+    <li>subject->Warning: Unattended items in your desks may be stolen. The Company is not responsible for your belongings</li>
+    <li>subject->Office Memo to All Employees</li>
+    <li>subject->Restroom Use Policy</li>
+    <li>subject->Company's Position On "Streaking"</li>
+    <li>subject->Customer Satisfaction</li>
+    <li>subject->Boss's Rules</li>
+    <li>subject->Prospective Employee Assessment</li>
+    <li>subject->Re: Request For A Raise</li>
+    <li>subject->Re: that is my last email!</li>
+    <li>subject->Your Company's Early Retirement Program</li>
+    <li>subject->PARKING VIOLATION</li>
+    <li>subject->Forwarded for Your Consideration</li>
+    <li>subject->For your Information (FYI)</li>
+    <li>subject->Give Us the Benefit of Your Present Thinking</li>
+    <li>subject->Under Consideration</li>
+    <li>subject->The milestones have almost been reached</li>
+    <li>subject->Clarification</li>
+   -->
+  <!-- Conserver tels quels : [subject] [r_introMemo] [r_episodeCorporate] -->
+  <VME_CorporateDescription.rules.rulesStrings>
+    <li>episodeCorporate(priority=-1)-&gt;</li>
+    <li>r_pattern-&gt;« À : tous les employés\n\nDe : la direction\n\nObjet : [subject]\n\n[r_introMemo] [r_episodeCorporate] [r_episodeCorporate] »</li>
+    <li>introMemo-&gt;Chers collègues, j'ai appris que beaucoup d'entre vous passaient du temps au bureau à des activités non autorisées.</li>
+    <li>introMemo-&gt;Nous rappelons au service qu'à compter d'aujourd'hui, tous les rapports de spécifications des procédures de test (SPT) doivent être remis avec les nouvelles pages de garde.</li>
+    <li>introMemo-&gt;Pour que votre intégration se passe au mieux, nous avons mis en place un portail libre-service qui vous aidera dans vos démarches d'embauche, y compris l'adhésion aux avantages sociaux.</li>
+    <li>introMemo-&gt;Comme vous le savez, nous nous réunirons demain après-midi pour faire le point sur tous nos projets en cours.</li>
+    <li>introMemo-&gt;Pour la réunion du personnel de demain, 15 h, en salle de conférence, merci d'apporter 5 exemplaires des documents susmentionnés.</li>
+    <li>introMemo-&gt;Grâce à vos excellents résultats de l'an dernier (en particulier votre travail dans la région Nord-Ouest !), nous aimerions vous mettre à l'honneur parmi nos employés vedettes.</li>
+    <li>introMemo-&gt;Savez-vous ce qui compte le plus pour nos clients ? L'argent, bien sûr.</li>
+    <li>introMemo-&gt;Utilisez-vous les 3 outils collaboratifs les plus utiles ? Nous apprécierions vraiment que vous fassiez circuler ces synergies.</li>
+    <li>introMemo-&gt;Bonjour. Des changements passionnants arrivent dans notre service, et je souhaite vous en avertir.</li>
+    <li>introMemo-&gt;Je suis ravi que vous ayez accepté notre offre et que vous rejoigniez notre équipe.</li>
+    <li>introMemo-&gt;Nous sommes très heureux de vous compter dans notre équipe. Le personnel a hâte de vous aider à combler le vide de direction que nous connaissons depuis un moment.</li>
+    <li>episodeCorporate(uses=1)-&gt;Ce mémo vous rappelle que vos heures de travail sont faites pour travailler.</li>
+    <li>episodeCorporate(uses=1)-&gt;Bien sûr, nous ne voulons pas que vous voyiez notre organisation comme un lieu de corvées et de règles draconiennes. Nous encourageons un environnement ludique et compétitif.</li>
+    <li>episodeCorporate(uses=1)-&gt;Même si ce changement peut d'abord sembler un casse-tête et une étape de plus, il est nécessaire au bon fonctionnement de notre entreprise.</li>
+    <li>episodeCorporate(uses=1)-&gt;Merci de bien suivre cette nouvelle procédure.</li>
+    <li>episodeCorporate(uses=1)-&gt;Je crois inutile de vous rappeler que nous sommes une équipe, que dis-je, une famille. Et une famille se serre les coudes, quel que soit le défi.</li>
+    <li>episodeCorporate(uses=1)-&gt;Cette question cruciale sera abordée en réunion plénière, au plus vite.</li>
+    <li>episodeCorporate(uses=1)-&gt;Il est prioritaire de commencer à sortir des sentiers battus. Et accordons nos violons.</li>
+    <li>episodeCorporate(uses=1)-&gt;Passons à la vitesse supérieure, tout le monde.</li>
+    <li>episodeCorporate(uses=1)-&gt;Notre direction générale a décidé de restructurer notre service pour que notre transition à travers cette fusion se fasse le plus en douceur possible. Vous recevrez bientôt plus d'informations.</li>
+    <li>episodeCorporate(uses=1)-&gt;Nous organisons demain de 12 h à 13 h une réunion du personnel pour présenter les étapes de cette transition importante ; le déjeuner sera fourni.</li>
+    <li>episodeCorporate(uses=1)-&gt;Votre expérience et votre vision seront un atout précieux pour ce groupe, et je sais que l'équipe a hâte de travailler avec vous.</li>
+    <li>subject-&gt;Usage inapproprié du temps de travail sur des mini-jeux en ligne</li>
+    <li>subject-&gt;Merci de recharger l'encre de l'imprimante quand elle est vide</li>
+    <li>subject-&gt;Promotion de la collection d'automne</li>
+    <li>subject-&gt;N'invitez pas Steve à la réunion. Il va encore se déguiser en fantôme</li>
+    <li>subject-&gt;Attention : les objets laissés sans surveillance sur vos bureaux peuvent être volés. L'entreprise décline toute responsabilité</li>
+    <li>subject-&gt;Note de service à tous les employés</li>
+    <li>subject-&gt;Règlement d'utilisation des toilettes</li>
+    <li>subject-&gt;Position de l'entreprise sur le « streaking »</li>
+    <li>subject-&gt;Satisfaction client</li>
+    <li>subject-&gt;Règles du patron</li>
+    <li>subject-&gt;Évaluation des candidats</li>
+    <li>subject-&gt;RE : Demande d'augmentation</li>
+    <li>subject-&gt;RE : c'est mon dernier e-mail !</li>
+    <li>subject-&gt;Votre programme de préretraite</li>
+    <li>subject-&gt;INFRACTION DE STATIONNEMENT</li>
+    <li>subject-&gt;Transmis pour examen</li>
+    <li>subject-&gt;Pour information</li>
+    <li>subject-&gt;Faites-nous profiter de vos réflexions actuelles</li>
+    <li>subject-&gt;À l'étude</li>
+    <li>subject-&gt;Les jalons sont presque atteints</li>
+    <li>subject-&gt;Clarification</li>
+  </VME_CorporateDescription.rules.rulesStrings>
+
+</LanguageData>

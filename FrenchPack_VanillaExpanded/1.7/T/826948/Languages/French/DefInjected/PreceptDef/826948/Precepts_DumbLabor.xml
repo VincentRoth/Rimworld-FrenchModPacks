@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: exalted -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphamemes) : à relire -->
+  <VME_DumbLabor_Exalted.label>exaltante</VME_DumbLabor_Exalted.label>
+
+  <!-- EN: A day of hard work cleaning or hauling is to be respected. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Exalted.description>Une journée de dur labeur à nettoyer ou à transporter mérite le respect.</VME_DumbLabor_Exalted.description>
+
+  <!-- EN: liked -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Liked.label>appréciés</VME_DumbLabor_Liked.label>
+
+  <!-- EN: Hard work is good for your body and for your mind. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Liked.description>Le travail dur fait du bien au corps et à l'esprit.</VME_DumbLabor_Liked.description>
+
+  <!-- EN: indifferent -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Indifferent.label>indifférent</VME_DumbLabor_Indifferent.label>
+
+  <!-- EN: Dumb tasks are necessary. That's all there is to it. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Indifferent.description>Les travaux ménagers sont nécessaires. C'est tout.</VME_DumbLabor_Indifferent.description>
+
+  <!-- EN: disliked -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Disliked.label>mal vus</VME_DumbLabor_Disliked.label>
+
+  <!-- EN: We'd rather not do cleaning and hauling tasks, as they are incredibly exhausting, but they are necessary. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Disliked.description>Nous préférerions éviter le ménage et le transport, car ils sont incroyablement épuisants, mais ils sont nécessaires.</VME_DumbLabor_Disliked.description>
+
+  <!-- EN: horrible -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <VME_DumbLabor_Horrible.label>horrible</VME_DumbLabor_Horrible.label>
+
+  <!-- EN: We should not suffer the the dishonor of dumb labor.\n\n<color=#E5E54C>Gameplay effect:</color>\n - Leader and Moralist roles will be incapable of Dumb Labor. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Conserver tels quels : <color=#E5E54C> </color> -->
+  <VME_DumbLabor_Horrible.description>Nous ne devons pas subir le déshonneur des travaux ménagers.\n\n&lt;color=#E5E54C&gt;Effet en jeu :&lt;/color&gt;\n - Les rôles de chef et de moraliste seront incapables de faire des travaux ménagers.</VME_DumbLabor_Horrible.description>
+
+</LanguageData>

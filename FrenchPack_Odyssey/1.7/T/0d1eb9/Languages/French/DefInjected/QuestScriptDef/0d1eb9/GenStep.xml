@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName->[adjective] [orbital] [stash_noun]</li>
+    <li>questName->[orbital] [stash_noun]</li>
+    <li>adjective->Hidden</li>
+    <li>adjective->Secret</li>
+    <li>orbital->Anomaly Orbital</li>
+    <li>orbital->Anomaly Asteroid</li>
+    <li>stash_noun->Research Station</li>
+    <li>stash_noun->Research Site</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [adjective] [orbital] [stash_noun] -->
+  <Opportunity_AbandonedAnomalyPlatform.questNameRules.rulesStrings>
+    <li>questName-&gt;[stash_noun] [orbital] [adjective]</li>
+    <li>questName-&gt;[stash_noun] [orbital]</li>
+    <li>adjective-&gt;cachée</li>
+    <li>adjective-&gt;secrète</li>
+    <li>orbital-&gt;orbitale d'Anomalie</li>
+    <li>orbital-&gt;d'astéroïde d'Anomalie</li>
+    <li>stash_noun-&gt;Station de recherche</li>
+    <li>stash_noun-&gt;Installation de recherche</li>
+  </Opportunity_AbandonedAnomalyPlatform.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[discoveryMethod] an unusual asteroid orbiting the planet. The asteroid is shrouded in darkness with a hollow core which contains several structures.\n\nYou hear a distress signal from a researcher that is quickly cut off by a loud paniced scream.\n\nBe warned - the buildings may contain defense systems and roaming anomaly entities.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [discoveryMethod] -->
+  <Opportunity_AbandonedAnomalyPlatform.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] un astéroïde inhabituel en orbite autour de la planète. L'astéroïde est plongé dans l'obscurité et possède un cœur creux qui contient plusieurs structures.\n\nVous entendez un signal de détresse d'un chercheur, rapidement coupé par un cri de panique strident.\n\nAttention : les bâtiments peuvent contenir des systèmes de défense et des entités d'Anomalie qui rôdent.</li>
+  </Opportunity_AbandonedAnomalyPlatform.questDescriptionRules.rulesStrings>
+
+  <!-- EN: You have discovered -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <Opportunity_AbandonedAnomalyPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Vous avez découvert</Opportunity_AbandonedAnomalyPlatform.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+
+</LanguageData>

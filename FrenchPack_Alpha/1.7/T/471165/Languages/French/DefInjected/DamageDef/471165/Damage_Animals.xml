@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: toxic sting -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_ToxicBolt.label>dard toxique</AM_ToxicBolt.label>
+
+  <!-- EN: {0} has been stung to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_ToxicBolt.deathMessage>{0} a succombé à des piqûres.</AM_ToxicBolt.deathMessage>
+
+  <!-- EN: acid spit -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_AcidSpit.label>crachat d'acide</AM_AcidSpit.label>
+
+  <!-- EN: toxic sting -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_ToxicSting.label>dard toxique</AM_ToxicSting.label>
+
+  <!-- EN: {0} has been stung to death. -->
+  <!-- Contexte: DamageDef : texte de type de dégât (journal, mort) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : sarg.alphaanimals) : à relire -->
+  <AM_ToxicSting.deathMessage>{0} a succombé à des piqûres.</AM_ToxicSting.deathMessage>
+
+</LanguageData>

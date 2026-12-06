@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: brew tea quickly -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VBE_MakeTeaFast.label>préparer du thé rapidement</VBE_MakeTeaFast.label>
+  <!-- EN: Brew a pleasing, aromatic beverage prepared by steeping a bag of tea leaves in boiling water. The dedicated kettle of a tea counter heats the water much faster than a stove or pot, speeding up the brewing process significantly. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <VBE_MakeTeaFast.description>Prépare une boisson agréable et aromatique en faisant infuser un sachet de feuilles de thé dans de l'eau bouillante. La bouilloire d'un comptoir à thé chauffe l'eau bien plus vite qu'une cuisinière ou qu'une marmite, ce qui accélère nettement l'infusion.</VBE_MakeTeaFast.description>
+  <!-- EN: Brewing tea quickly. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <VBE_MakeTeaFast.jobString>Prépare rapidement du thé.</VBE_MakeTeaFast.jobString></LanguageData>

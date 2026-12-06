@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bandit -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Bandit.label>bandit</Bandit.label>
+
+  <!-- EN: bandit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Bandit.labelPlural>bandits</Bandit.labelPlural>
+
+  <!-- EN: bandit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Bandit.labelMale>bandit</Bandit.labelMale>
+
+  <!-- EN: bandit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Bandit.labelMalePlural>bandits</Bandit.labelMalePlural>
+
+  <!-- EN: bandit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Bandit.labelFemale>bandit</Bandit.labelFemale>
+
+  <!-- EN: bandit -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Bandit.labelFemalePlural>bandits</Bandit.labelFemalePlural>
+
+  <!-- EN: bounty hunter -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BountyHunter.label>chasseur de primes</BountyHunter.label>
+
+  <!-- EN: bounty hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BountyHunter.labelPlural>chasseurs de primes</BountyHunter.labelPlural>
+
+  <!-- EN: bounty hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BountyHunter.labelMale>chasseur de primes</BountyHunter.labelMale>
+
+  <!-- EN: bounty hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BountyHunter.labelMalePlural>chasseurs de primes</BountyHunter.labelMalePlural>
+
+  <!-- EN: bounty hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BountyHunter.labelFemale>chasseuse de primes</BountyHunter.labelFemale>
+
+  <!-- EN: bounty hunter -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BountyHunter.labelFemalePlural>chasseuses de primes</BountyHunter.labelFemalePlural>
+
+  <!-- EN: outlaw -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Outlaw.label>hors-la-loi</Outlaw.label>
+
+  <!-- EN: outlaw -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Outlaw.labelPlural>hors-la-loi</Outlaw.labelPlural>
+
+  <!-- EN: outlaw -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Outlaw.labelMale>hors-la-loi</Outlaw.labelMale>
+
+  <!-- EN: outlaw -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Outlaw.labelMalePlural>hors-la-loi</Outlaw.labelMalePlural>
+
+  <!-- EN: outlaw -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Outlaw.labelFemale>hors-la-loi</Outlaw.labelFemale>
+
+  <!-- EN: outlaw -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <Outlaw.labelFemalePlural>hors-la-loi</Outlaw.labelFemalePlural>
+
+  <!-- EN: gunslinger -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gunslinger.label>flingueur</Gunslinger.label>
+
+  <!-- EN: gunslinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gunslinger.labelPlural>flingueurs</Gunslinger.labelPlural>
+
+  <!-- EN: gunslinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gunslinger.labelMale>flingueur</Gunslinger.labelMale>
+
+  <!-- EN: gunslinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gunslinger.labelMalePlural>flingueurs</Gunslinger.labelMalePlural>
+
+  <!-- EN: gunslinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gunslinger.labelFemale>flingueuse</Gunslinger.labelFemale>
+
+  <!-- EN: gunslinger -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <Gunslinger.labelFemalePlural>flingueuses</Gunslinger.labelFemalePlural>
+
+  <!-- EN: bandit leader -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BanditLeader.label>chef de bande</BanditLeader.label>
+
+  <!-- EN: bandit leaders -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <BanditLeader.labelPlural>chefs de bande</BanditLeader.labelPlural>
+
+  <!-- EN: bandit leader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BanditLeader.labelMale>chef de bande</BanditLeader.labelMale>
+
+  <!-- EN: bandit leader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BanditLeader.labelMalePlural>chefs de bande</BanditLeader.labelMalePlural>
+
+  <!-- EN: bandit leader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BanditLeader.labelFemale>cheffe de bande</BanditLeader.labelFemale>
+
+  <!-- EN: bandit leader -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BanditLeader.labelFemalePlural>cheffes de bande</BanditLeader.labelFemalePlural>
+
+</LanguageData>

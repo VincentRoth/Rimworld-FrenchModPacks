@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Conquerors -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <Ferny_BlasterConqueror.label>conquérants</Ferny_BlasterConqueror.label>
+
+  <!-- EN: Gestate conqueror infantry mechanoids armed with blasters, carbines or spitters. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_BlasterConqueror.description>Vous permet de produire des mécanoïdes d'infanterie conquérants armés de blasters, de carabines ou de cracheurs.</Ferny_BlasterConqueror.description>
+
+  <!-- EN: Apex combat mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <Ferny_Lasher.label>mécas de combat suprêmes</Ferny_Lasher.label>
+
+  <!-- EN: Gestate the haze, lasher and pulse combat mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Lasher.description>Vous permet de produire les mécanoïdes de combat brume, fouetteur et pulse.</Ferny_Lasher.description>
+
+  <!-- EN: Apex support mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <Ferny_Tinker.label>mécas de soutien suprêmes</Ferny_Tinker.label>
+
+  <!-- EN: Gestate the frostivus, tinker and vassal support mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Tinker.description>Vous permet de produire les mécanoïdes de soutien frostivus, bricoleur et vassal.</Ferny_Tinker.description>
+
+  <!-- EN: Mech facilities -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <Ferny_MechRepairStation.label>installations mech</Ferny_MechRepairStation.label>
+
+  <!-- EN: Build mech repair stations, stasis chambers, gestator amplifiers and purifier stations. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_MechRepairStation.description>Vous permet de construire des stations de réparation, des chambres de stase, des amplificateurs de gestator et des stations de purification.</Ferny_MechRepairStation.description>
+
+  <!-- EN: Commander mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <Ferny_Dominus.label>mécanoïdes commandants</Ferny_Dominus.label>
+
+  <!-- EN: Gestate the celerus, dominus and terminus commander mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Dominus.description>Vous permet de produire les mécanoïdes commandants celerus, dominus et terminus.</Ferny_Dominus.description>
+
+  <!-- EN: Commander weapons -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <Ferny_DominionPsyspear.label>armes de commandant</Ferny_DominionPsyspear.label>
+
+  <!-- EN: Craft the skipblade, dominion psy-spear and severing blade from commander mechanoid technology. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_DominionPsyspear.description>Vous permet de fabriquer la lame de saut, la psi-lance du Dominion et la lame tranchante à partir de la technologie des mécanoïdes commandants.</Ferny_DominionPsyspear.description>
+
+  <!-- EN: Apex medium mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 17) max=26 -->
+  <Ferny_Javelin.label>mécanoïdes moyens suprêmes</Ferny_Javelin.label>
+
+  <!-- EN: Gestate the javelin and siren mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Javelin.description>Vous permet de produire les mécanoïdes javelot et sirène.</Ferny_Javelin.description>
+
+  <!-- EN: Apex heavy mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <Ferny_Maul.label>mécanoïdes lourds suprêmes</Ferny_Maul.label>
+
+  <!-- EN: Gestate the aegis, dynamo, mantis and maul heavy mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Maul.description>Vous permet de produire les mécanoïdes lourds égide, dynamo, mante et masse.</Ferny_Maul.description>
+
+  <!-- EN: Apex ultra-heavy mechs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 22) max=26 -->
+  <Ferny_Ravager.label>mécas ultra-lourds suprêmes</Ferny_Ravager.label>
+
+  <!-- EN: Gestate the gazer, ravager and ingestor ultra-heavy mechanoids. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Ravager.description>Vous permet de produire les mécanoïdes ultra-lourds observateur, ravageur et ingestor.</Ferny_Ravager.description>
+
+</LanguageData>

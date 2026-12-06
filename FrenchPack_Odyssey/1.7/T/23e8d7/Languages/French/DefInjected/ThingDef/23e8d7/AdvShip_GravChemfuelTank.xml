@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AdvShip_GravChemfuelTank.comps.CompRefuelable.fuelLabel>Carburant</AdvShip_GravChemfuelTank.comps.CompRefuelable.fuelLabel>
+
+  <!-- EN: Chemfuel -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <AdvShip_GravChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>Carburant</AdvShip_GravChemfuelTank.comps.CompRefuelable.fuelGizmoLabel>
+
+</LanguageData>

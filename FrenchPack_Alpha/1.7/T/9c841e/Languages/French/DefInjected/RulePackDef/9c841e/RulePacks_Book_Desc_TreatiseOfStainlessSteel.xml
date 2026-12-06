@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->[intro]. [contextStatement] [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc->[intro] and [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>intro->This [writingQualityAdjective] treatise delves into the enduring legacy of stainless steel</li>
+    <li>intro->An indispensable [bookType] exploring the properties and applications of stainless steel</li>
+    <li>intro->A [writingQualityAdjective] text chronicling the creation and utility of stainless steel</li>
+    <li>intro->A timeless [bookType] dedicated to the study of stainless steel</li>
+    <li>intro->A comprehensive [bookType] unlocking the potential of stainless steel</li>
+    <li>intro->This [writingQualityAdjective] work reveals the secrets behind crafting stainless steel</li>
+    <li>conceptExploration->its resistance to corrosion and practical versatility</li>
+    <li>conceptExploration->its significance in tools, architecture, and machinery</li>
+    <li>conceptExploration->its unique ability to withstand harsh conditions</li>
+    <li>conceptExploration->the scientific principles behind its creation</li>
+    <li>conceptExploration->its transformative impact on advanced colonies</li>
+    <li>conceptExploration->its mysterious resilience and adaptability</li>
+    <li>conceptExploration->its applications in industrial and survival contexts</li>
+    <li>contextStatement->Compiled from ancient manufacturing notes and cutting-edge discoveries, this [bookType] examines</li>
+    <li>contextStatement->Drawing from Old Earth engineering traditions, it illuminates</li>
+    <li>contextStatement->Inspired by Rim tinkering and ingenuity, it explores</li>
+    <li>contextStatement->Blending scientific rigor with practical insights, it reveals</li>
+    <li>contextStatement->Born from necessity and curiosity, this work explains</li>
+    <li>writingQualityAdjective->masterfully detailed</li>
+    <li>writingQualityAdjective->thoroughly researched</li>
+    <li>writingQualityAdjective->engaging and insightful</li>
+    <li>writingQualityAdjective->functional but basic</li>
+    <li>writingQualitySentence->It is [decentDesc] [decentExtra]</li>
+    <li>decentDesc->a reasonable but incomplete guide</li>
+    <li>decentDesc->a basic overview for novice metallurgists</li>
+    <li>decentDesc->a serviceable introduction to stainless steel</li>
+    <li>decentExtra->that leaves room for improvement</li>
+    <li>decentExtra->with gaps in detail</li>
+    <li>maybe_date->Published [date_form], it remains relevant today.</li>
+    <li>maybe_date->Compiled [date_form], it reflects timeless knowledge.</li>
+    <li>maybe_date->Its origins trace back to [date_form].</li>
+    <li>date_form->recently</li>
+    <li>date_form->in a forgotten age</li>
+    <li>date_form->on the Rim</li>
+    <li>date_form->during the peak of industrial expansion</li>
+    <li>bookType(p=3)->treatise</li>
+    <li>bookType(p=2)->manual</li>
+    <li>bookType(p=1)->guide</li>
+    <li>ending->\n\nThis book will always be of Normal quality, and will be destroyed after being read.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [intro] [contextStatement] [conceptExploration] [writingQualitySentence] [maybe_date] [ending] [writingQualityAdjective] [bookType] [decentDesc] [decentExtra] [date_form] -->
+  <ABooks_TreatiseOfStainlessSteel_Description.rulePack.rulesStrings>
+    <li>desc-&gt;[intro]. [contextStatement] [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>desc-&gt;[intro], ainsi que [conceptExploration]. [writingQualitySentence]. [maybe_date][ending]</li>
+    <li>intro-&gt;Ce traité [writingQualityAdjective] se penche sur l'héritage durable de l'acier inoxydable</li>
+    <li>intro-&gt;Un [bookType] indispensable qui explore les propriétés et les usages de l'acier inoxydable</li>
+    <li>intro-&gt;Un texte [writingQualityAdjective] qui retrace la création et l'utilité de l'acier inoxydable</li>
+    <li>intro-&gt;Un [bookType] intemporel consacré à l'étude de l'acier inoxydable</li>
+    <li>intro-&gt;Un [bookType] complet qui libère le potentiel de l'acier inoxydable</li>
+    <li>intro-&gt;Cet ouvrage [writingQualityAdjective] révèle les secrets de fabrication de l'acier inoxydable</li>
+    <li>conceptExploration-&gt;sa résistance à la corrosion et sa polyvalence</li>
+    <li>conceptExploration-&gt;son importance dans les outils, l'architecture et les machines</li>
+    <li>conceptExploration-&gt;sa capacité unique à résister aux conditions extrêmes</li>
+    <li>conceptExploration-&gt;les principes scientifiques de sa fabrication</li>
+    <li>conceptExploration-&gt;son influence décisive sur les colonies avancées</li>
+    <li>conceptExploration-&gt;sa résistance et sa capacité d'adaptation mystérieuses</li>
+    <li>conceptExploration-&gt;ses usages industriels et de survie</li>
+    <li>contextStatement-&gt;Compilé à partir d'anciennes notes de fabrication et de découvertes de pointe, ce [bookType] examine</li>
+    <li>contextStatement-&gt;Puisant dans les traditions d'ingénierie de la Vieille Terre, il éclaire</li>
+    <li>contextStatement-&gt;Inspiré du bricolage et de l'ingéniosité de la Bordure, il explore</li>
+    <li>contextStatement-&gt;Alliant rigueur scientifique et conseils pratiques, il révèle</li>
+    <li>contextStatement-&gt;Né de la nécessité et de la curiosité, cet ouvrage explique</li>
+    <li>writingQualityAdjective-&gt;magistralement détaillé</li>
+    <li>writingQualityAdjective-&gt;minutieusement documenté</li>
+    <li>writingQualityAdjective-&gt;prenant et éclairant</li>
+    <li>writingQualityAdjective-&gt;fonctionnel mais basique</li>
+    <li>writingQualitySentence-&gt;C'est [decentDesc] [decentExtra]</li>
+    <li>decentDesc-&gt;un guide raisonnable mais incomplet</li>
+    <li>decentDesc-&gt;un aperçu basique pour métallurgistes débutants</li>
+    <li>decentDesc-&gt;une introduction correcte à l'acier inoxydable</li>
+    <li>decentExtra-&gt;qui laisse à désirer</li>
+    <li>decentExtra-&gt;avec des lacunes dans le détail</li>
+    <li>maybe_date-&gt;Publié [date_form], il reste d'actualité.</li>
+    <li>maybe_date-&gt;Compilé [date_form], il reflète un savoir intemporel.</li>
+    <li>maybe_date-&gt;On en situe l'origine [date_form].</li>
+    <li>date_form-&gt;récemment</li>
+    <li>date_form-&gt;à une époque oubliée</li>
+    <li>date_form-&gt;sur la Bordure</li>
+    <li>date_form-&gt;à l'apogée de l'expansion industrielle</li>
+    <li>bookType(p=3)-&gt;traité</li>
+    <li>bookType(p=2)-&gt;manuel</li>
+    <li>bookType(p=1)-&gt;guide</li>
+    <li>ending-&gt;\n\nCe livre est toujours de qualité normale et il est détruit après lecture.</li>
+  </ABooks_TreatiseOfStainlessSteel_Description.rulePack.rulesStrings>
+
+</LanguageData>

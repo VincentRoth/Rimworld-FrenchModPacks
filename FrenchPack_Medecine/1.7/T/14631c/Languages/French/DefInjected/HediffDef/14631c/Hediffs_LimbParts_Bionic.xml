@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: bionic hand -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BionicHand.label>main bionique</BionicHand.label>
+  <!-- EN: a bionic hand -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BionicHand.labelNoun>une main bionique</BionicHand.labelNoun>
+  <!-- EN: fist -->
+  <!-- Contexte: HediffDef : texte d'un composant (soins, permanence, lettres) -->
+  <!-- Auto (officiel) : à relire -->
+  <BionicHand.comps.HediffComp_VerbGiver.tools.fist.label>poing</BionicHand.comps.HediffComp_VerbGiver.tools.fist.label>
+  <!-- EN: bionic finger -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BionicFinger.label>doigt bionique</BionicFinger.label>
+  <!-- EN: a bionic finger -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <BionicFinger.labelNoun>un doigt bionique</BionicFinger.labelNoun>
+  <!-- EN: bionic foot -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <BionicFoot.label>pied bionique</BionicFoot.label>
+  <!-- EN: a bionic foot -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <BionicFoot.labelNoun>un pied bionique</BionicFoot.labelNoun>
+  <!-- EN: bionic toe -->
+  <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <BionicToe.label>orteil bionique</BionicToe.label>
+  <!-- EN: a bionic toe -->
+  <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <BionicToe.labelNoun>un orteil bionique</BionicToe.labelNoun></LanguageData>

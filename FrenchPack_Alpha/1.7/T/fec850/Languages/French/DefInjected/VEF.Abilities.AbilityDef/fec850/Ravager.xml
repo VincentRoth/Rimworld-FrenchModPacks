@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: disabling strike -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 16) max=22 -->
+  <AAVPE_DisablingStrike.label>frappe neutralisante</AAVPE_DisablingStrike.label>
+
+  <!-- EN: Psychically charges the hilt of the caster's weapon to strike with it, in an attempt to disable the target for capture. Ineffective against armour. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <AAVPE_DisablingStrike.description>Charge psychiquement la garde de l'arme du lanceur pour frapper avec, afin de neutraliser la cible pour la capturer. Inefficace contre les armures.</AAVPE_DisablingStrike.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <AAVPE_DisablingStrike.jobReportString>Utilise la capacité : {0}</AAVPE_DisablingStrike.jobReportString>
+
+  <!-- EN: leg skip -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 8) max=22 -->
+  <AAVPE_LegSkip.label>saut aux jambes</AAVPE_LegSkip.label>
+
+  <!-- EN: Charging their weapon with psychic energy, the caster teleports besides the target and mercilessly strikes at their legs, instantly destroying them. Likely -but not always- fatal. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <AAVPE_LegSkip.description>Chargeant son arme d'énergie psychique, le lanceur se téléporte à côté de la cible et frappe ses jambes sans pitié, en les détruisant instantanément. Souvent mortel, mais pas toujours.</AAVPE_LegSkip.description>
+
+  <!-- EN: Using ability: {0} -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) | Texte absent du XML : valeur par défaut fixée par le code (champ absent du XML) -->
+  <!-- Conserver tels quels : {0} -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vpsycastse) : à relire -->
+  <AAVPE_LegSkip.jobReportString>Utilise la capacité : {0}</AAVPE_LegSkip.jobReportString>
+
+</LanguageData>

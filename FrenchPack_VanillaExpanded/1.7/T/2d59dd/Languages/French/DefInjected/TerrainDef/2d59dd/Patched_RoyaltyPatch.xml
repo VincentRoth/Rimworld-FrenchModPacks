@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Exquisite metal tiles, made with no compromises, for expressing economic status. Slow to construct. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.integrations.buildings) : à relire -->
+  <VFEArch_FineSteelTile.description>Carreaux de métal raffinés, réalisés sans aucun compromis, pour afficher son statut économique. Longs à construire.</VFEArch_FineSteelTile.description>
+
+  <!-- EN: fine steel tile -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <VFEArch_FineSteelTile.label>carrelage raffiné en acier</VFEArch_FineSteelTile.label>
+
+  <!-- EN: Exquisite metal tiles, made with no compromises, for expressing economic status. Slow to construct. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.integrations.buildings) : à relire -->
+  <VFEArch_FineSilverTile.description>Carreaux de métal raffinés, réalisés sans aucun compromis, pour afficher son statut économique. Longs à construire.</VFEArch_FineSilverTile.description>
+
+  <!-- EN: fine silver tile -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <VFEArch_FineSilverTile.label>carrelage raffiné en argent</VFEArch_FineSilverTile.label>
+
+  <!-- EN: Exquisite metal tiles, made with no compromises, for expressing economic status. Slow to construct. -->
+  <!-- Contexte: TerrainDef : description du sol (infobulle Architecte) -->
+  <!-- Auto (mémoire de traduction, autre mod : danzinagri.mmmm.integrations.buildings) : à relire -->
+  <VFEArch_FineGoldTile.description>Carreaux de métal raffinés, réalisés sans aucun compromis, pour afficher son statut économique. Longs à construire.</VFEArch_FineGoldTile.description>
+
+  <!-- EN: fine gold tile -->
+  <!-- Contexte: TerrainDef : nom de sol (menu Architecte, inspection) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <VFEArch_FineGoldTile.label>carrelage raffiné en or</VFEArch_FineGoldTile.label>
+
+</LanguageData>

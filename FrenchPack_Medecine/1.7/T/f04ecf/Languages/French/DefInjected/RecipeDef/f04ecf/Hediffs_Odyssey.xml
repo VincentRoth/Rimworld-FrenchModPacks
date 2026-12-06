@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install emergency vac barrier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
+  <LTS_InstallEmergencyVacseal.label>installer une barrière d'urgence anti-vide</LTS_InstallEmergencyVacseal.label>
+
+  <!-- EN: Install a emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_InstallEmergencyVacseal.description>Installe une barrière d'urgence anti-vide.</LTS_InstallEmergencyVacseal.description>
+
+  <!-- EN: Installing emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_InstallEmergencyVacseal.jobString>Installe la barrière d'urgence anti-vide.</LTS_InstallEmergencyVacseal.jobString>
+
+  <!-- EN: remove emergency vac barrier -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <LTS_RemoveEmergencyVacseal.label>retirer une barrière d'urgence anti-vide</LTS_RemoveEmergencyVacseal.label>
+
+  <!-- EN: Remove emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_RemoveEmergencyVacseal.description>Retire une barrière d'urgence anti-vide.</LTS_RemoveEmergencyVacseal.description>
+
+  <!-- EN: Removing emergency vac barrier. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_RemoveEmergencyVacseal.jobString>Retire la barrière d'urgence anti-vide.</LTS_RemoveEmergencyVacseal.jobString>
+
+  <!-- EN: install personal grav engine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
+  <LTS_InstallGravlifter.label>installer un moteur à graviton personnel</LTS_InstallGravlifter.label>
+
+  <!-- EN: Install a personal grav engine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_InstallGravlifter.description>Installe un moteur à graviton personnel.</LTS_InstallGravlifter.description>
+
+  <!-- EN: Installing personal grav engine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_InstallGravlifter.jobString>Installe le moteur à graviton personnel.</LTS_InstallGravlifter.jobString>
+
+  <!-- EN: remove personal grav engine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
+  <LTS_RemoveGravlifter.label>retirer un moteur à graviton personnel</LTS_RemoveGravlifter.label>
+
+  <!-- EN: Remove personal grav engine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_RemoveGravlifter.description>Retire un moteur à graviton personnel.</LTS_RemoveGravlifter.description>
+
+  <!-- EN: Removing personal grav engine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_RemoveGravlifter.jobString>Retire le moteur à graviton personnel.</LTS_RemoveGravlifter.jobString>
+
+  <!-- EN: install gunnery assistant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~35 car. (EN: 25) max=35 soft -->
+  <LTS_InstallGunneryAssistant.label>installer un assistant de tir</LTS_InstallGunneryAssistant.label>
+
+  <!-- EN: Install a gunnery assistant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_InstallGunneryAssistant.description>Installe un assistant de tir.</LTS_InstallGunneryAssistant.description>
+
+  <!-- EN: Installing gunnery assistant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_InstallGunneryAssistant.jobString>Installe l'assistant de tir.</LTS_InstallGunneryAssistant.jobString>
+
+  <!-- EN: remove gunnery assistant -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <LTS_RemoveGunneryAssistant.label>retirer un assistant de tir</LTS_RemoveGunneryAssistant.label>
+
+  <!-- EN: Remove gunnery assistant. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <LTS_RemoveGunneryAssistant.description>Retire un assistant de tir.</LTS_RemoveGunneryAssistant.description>
+
+  <!-- EN: Removing gunnery assistant. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <LTS_RemoveGunneryAssistant.jobString>Retire l'assistant de tir.</LTS_RemoveGunneryAssistant.jobString>
+
+</LanguageData>

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: basic implants -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 14) max=26 -->
+  <I_BasicImplants.label>implants de base</I_BasicImplants.label>
+  <!-- EN: Install simple implants for comfort, hormones, communication and control of captives. Covers, depending on your mods: skeletal bracing, lacto-stimulator, voicelock, comms implant, cryptosleep adaptor, internal climate control, brain detonator, brain shocker and neurostreamer. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_BasicImplants.description>Vous permet d'installer des implants simples pour le confort, les hormones, la communication et le contrôle des captifs. Comprend, selon vos mods : renfort squelettique, lacto-stimulateur, verrou vocal, implant de communication, adaptateur d'hypersommeil, climatisation interne, détonateur cérébral, électrochoc cérébral et neurodiffuseur.</I_BasicImplants.description>
+  <!-- EN: hemogenic activator -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 19) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <I_SanguophageImplants.label>activateur hémogénique</I_SanguophageImplants.label>
+  <!-- EN: Manufacture an improved set of artificial hemogen glands that allow a sangophage to more efficiently convert blood into hemogen.\n\nCan only be installed on pawns with the hemogenic gene. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_SanguophageImplants.description>Vous permet de fabriquer un ensemble amélioré de glandes à hémogène artificielles qui permettent à un sanguophage de convertir plus efficacement le sang en hémogène.\n\nNe peut être installé que sur les individus porteurs du gène hémogénique.</I_SanguophageImplants.description>
+  <!-- EN: subdermal armor -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <I_SubdermalArmour.label>armure sous-cutanée</I_SubdermalArmour.label>
+  <!-- EN: Install armor plating beneath the skin. Covers, depending on your mods: subdermal armour and prestige subdermal armour. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_SubdermalArmour.description>Vous permet d'installer un blindage sous la peau. Comprend, selon vos mods : armure sous-cutanée et armure sous-cutanée de prestige.</I_SubdermalArmour.description>
+  <!-- EN: shoulder turret -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 15) max=26 -->
+  <I_ShoulderTurrets.label>tourelle d'épaule</I_ShoulderTurrets.label>
+  <!-- EN: Manufacture a miniature, retractable turret implanted on the shoulder. It's AI allows it to autonomously fire, even on the move, though it's size limits it's effectiveness. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_ShoulderTurrets.description>Vous permet de fabriquer une tourelle miniature rétractable implantée sur l'épaule. Son IA lui permet de tirer de façon autonome, même en mouvement, mais sa taille limite son efficacité.</I_ShoulderTurrets.description>
+  <!-- EN: Manufacture an implant that, through the use of special shielding and shock-dissipation filaments, defends other implants from EMP shock. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_CranialInsulation.description>Vous permet de fabriquer un implant qui, grâce à un blindage spécial et à des filaments de dissipation des chocs, protège les autres implants des impulsions électromagnétiques.</I_CranialInsulation.description>
+  <!-- EN: Manufacture powered artificial tails. Covers, depending on your mods: bionic tail, claw tail and venom tail. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_BionicTails.description>Vous permet de fabriquer des queues artificielles alimentées. Comprend, selon vos mods : queue bionique, queue griffue et queue venimeuse.</I_BionicTails.description>
+  <!-- EN: Install eltex adornments that channel and cool psychic energy. Covers, depending on your mods: eltex adornments and neural heatsink. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_EltexAugmentation.description>Vous permet d'installer des ornements en eltex qui canalisent et refroidissent l'énergie psychique. Comprend, selon vos mods : ornements en eltex et dissipateur neural.</I_EltexAugmentation.description>
+  <!-- EN: biomimicry -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <I_Biomimicry.label>biomimétisme</I_Biomimicry.label>
+  <!-- EN: Install implants that let the body adapt to and mimic its surroundings. Covers, depending on your mods: cellular adaptor and biochameleon device. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <I_Biomimicry.description>Vous permet d'installer des implants qui permettent au corps de s'adapter à son environnement et de l'imiter. Comprend, selon vos mods : adaptateur cellulaire et dispositif biocaméléon.</I_Biomimicry.description>
+  <!-- EN: bionic faceplate -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 16) max=26 -->
+  <!-- Auto (mémoire de traduction, autre mod : lts.i) : à relire -->
+  <LTS_BionicFaceplates.label>plaque faciale bionique</LTS_BionicFaceplates.label>
+  <!-- EN: Manufacture an artificial faceplate with toxin filtering and enhanced sensory capabilities. Nerve-gel split-links extending from the optic nerves allow the user to process visual stimuli from an array of digital eyes, granting greatly enhanced vision and night sight. This disturbing implant is most commonly seen upon members of the most brutal and savage of urbworld transhumanist gangs. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_BionicFaceplates.description>Vous permet de fabriquer une plaque faciale artificielle qui filtre les toxines et améliore les sens. Des liaisons en gel nerveux partant des nerfs optiques permettent de traiter les stimuli visuels d'un ensemble d'yeux numériques, pour une vision et une vision nocturne grandement améliorées. Cet implant dérangeant se voit surtout chez les membres des gangs transhumanistes les plus brutaux et sauvages des mondes urbains.</LTS_BionicFaceplates.description>
+  <!-- EN: Install implants that trigger protective systems in an emergency. Covers, depending on your mods: emergency shield, emergency vac barrier and fire suppression system. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_EmergencyImplants.description>Vous permet d'installer des implants qui déclenchent des systèmes de protection en cas d'urgence. Comprend, selon vos mods : bouclier d'urgence, barrière de vide d'urgence et système anti-incendie.</LTS_EmergencyImplants.description>
+  <!-- EN: Install implants that project fields around the body. Covers, depending on your mods: shield implant and active camouflage. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <LTS_FieldManipulationImplants.description>Vous permet d'installer des implants qui projettent des champs autour du corps. Comprend, selon vos mods : implant bouclier et camouflage actif.</LTS_FieldManipulationImplants.description></LanguageData>

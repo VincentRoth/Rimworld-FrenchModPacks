@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.label>aéroglobe</AA_Aerofleet.label>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.labelPlural>aéroglobes</AA_Aerofleet.labelPlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.labelMale>aéroglobe</AA_Aerofleet.labelMale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.labelMalePlural>aéroglobes</AA_Aerofleet.labelMalePlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.labelFemale>aéroglobe</AA_Aerofleet.labelFemale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.labelFemalePlural>aéroglobes</AA_Aerofleet.labelFemalePlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.0.label>aéroglobe</AA_Aerofleet.lifeStages.0.label>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.1.label>aéroglobe</AA_Aerofleet.lifeStages.1.label>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.2.label>aéroglobe</AA_Aerofleet.lifeStages.2.label>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.0.labelPlural>aéroglobes</AA_Aerofleet.lifeStages.0.labelPlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.1.labelPlural>aéroglobes</AA_Aerofleet.lifeStages.1.labelPlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.2.labelPlural>aéroglobes</AA_Aerofleet.lifeStages.2.labelPlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.0.labelMale>aéroglobe</AA_Aerofleet.lifeStages.0.labelMale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.1.labelMale>aéroglobe</AA_Aerofleet.lifeStages.1.labelMale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.2.labelMale>aéroglobe</AA_Aerofleet.lifeStages.2.labelMale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.0.labelMalePlural>aéroglobes</AA_Aerofleet.lifeStages.0.labelMalePlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.1.labelMalePlural>aéroglobes</AA_Aerofleet.lifeStages.1.labelMalePlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.2.labelMalePlural>aéroglobes</AA_Aerofleet.lifeStages.2.labelMalePlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.0.labelFemale>aéroglobe</AA_Aerofleet.lifeStages.0.labelFemale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.1.labelFemale>aéroglobe</AA_Aerofleet.lifeStages.1.labelFemale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.2.labelFemale>aéroglobe</AA_Aerofleet.lifeStages.2.labelFemale>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.0.labelFemalePlural>aéroglobes</AA_Aerofleet.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.1.labelFemalePlural>aéroglobes</AA_Aerofleet.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <AA_Aerofleet.lifeStages.2.labelFemalePlural>aéroglobes</AA_Aerofleet.lifeStages.2.labelFemalePlural>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.label>aéroglobe colossal</AA_ColossalAerofleet.label>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.labelPlural>aéroglobes colossaux</AA_ColossalAerofleet.labelPlural>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.labelMale>aéroglobe colossal</AA_ColossalAerofleet.labelMale>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.labelMalePlural>aéroglobes colossaux</AA_ColossalAerofleet.labelMalePlural>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.labelFemale>aéroglobe colossal</AA_ColossalAerofleet.labelFemale>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.labelFemalePlural>aéroglobes colossaux</AA_ColossalAerofleet.labelFemalePlural>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.lifeStages.0.label>aéroglobe colossal</AA_ColossalAerofleet.lifeStages.0.label>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.lifeStages.0.labelPlural>aéroglobes colossaux</AA_ColossalAerofleet.lifeStages.0.labelPlural>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.lifeStages.0.labelMale>aéroglobe colossal</AA_ColossalAerofleet.lifeStages.0.labelMale>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.lifeStages.0.labelMalePlural>aéroglobes colossaux</AA_ColossalAerofleet.lifeStages.0.labelMalePlural>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.lifeStages.0.labelFemale>aéroglobe colossal</AA_ColossalAerofleet.lifeStages.0.labelFemale>
+
+  <!-- EN: colossal aerofleet -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <AA_ColossalAerofleet.lifeStages.0.labelFemalePlural>aéroglobes colossaux</AA_ColossalAerofleet.lifeStages.0.labelFemalePlural>
+
+</LanguageData>

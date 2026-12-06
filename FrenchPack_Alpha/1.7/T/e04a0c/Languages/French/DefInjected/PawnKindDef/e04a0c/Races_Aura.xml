@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.label>aura</AM_Aura.label>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.labelPlural>auras</AM_Aura.labelPlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.labelMale>aura</AM_Aura.labelMale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.labelMalePlural>auras</AM_Aura.labelMalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.labelFemale>aura</AM_Aura.labelFemale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.labelFemalePlural>auras</AM_Aura.labelFemalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.0.label>aura</AM_Aura.lifeStages.0.label>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.1.label>aura</AM_Aura.lifeStages.1.label>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.0.labelPlural>auras</AM_Aura.lifeStages.0.labelPlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.1.labelPlural>auras</AM_Aura.lifeStages.1.labelPlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.0.labelMale>aura</AM_Aura.lifeStages.0.labelMale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.1.labelMale>aura</AM_Aura.lifeStages.1.labelMale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.0.labelMalePlural>auras</AM_Aura.lifeStages.0.labelMalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.1.labelMalePlural>auras</AM_Aura.lifeStages.1.labelMalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.0.labelFemale>aura</AM_Aura.lifeStages.0.labelFemale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.1.labelFemale>aura</AM_Aura.lifeStages.1.labelFemale>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.0.labelFemalePlural>auras</AM_Aura.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: aura -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <AM_Aura.lifeStages.1.labelFemalePlural>auras</AM_Aura.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

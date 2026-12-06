@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A group of five lost Neolithic tribespeople attempt to rebuild. Difficult. -->
+  <!-- FR du jeu de base : Cinq membres d'une tribu perdue essaient de reconstruire un foyer. Difficile. -->
+  <LostTribe.scenario.summary>Un groupe de cinq tribaux néolithiques égarés tente de se reconstruire. Difficile.</LostTribe.scenario.summary>
+
+  <!-- EN: Developed Tribe -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- FR du jeu de base : Tribu Perdue -->
+  <LostTribe.label>Tribu développée</LostTribe.label>
+
+  <!-- EN: Developed Tribe -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- FR du jeu de base : Tribu Perdue -->
+  <!-- Auto (même texte que label de la def) : à relire -->
+  <LostTribe.scenario.name>Tribu développée</LostTribe.scenario.name>
+
+  <!-- EN: Abandoned Factory -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <VFE_TheLoneScavenger.label>Usine abandonnée</VFE_TheLoneScavenger.label>
+
+  <!-- EN: Abandoned Factory -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <VFE_TheLoneScavenger.scenario.name>Usine abandonnée</VFE_TheLoneScavenger.scenario.name>
+
+</LanguageData>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: scorned -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <GR_AutonomousWeapons_Scorned.label>méprisé</GR_AutonomousWeapons_Scorned.label>
+
+  <!-- EN: To create automated defences is a waste of time and good material, which could be better spent raising far deadlier animals. -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <GR_AutonomousWeapons_Scorned.description>Construire des défenses automatiques est une perte de temps et de bons matériaux, qu'il vaudrait mieux consacrer à élever des animaux bien plus mortels.</GR_AutonomousWeapons_Scorned.description>
+
+  <!-- EN: Automated turret in colony -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaexpanded.vmemese) : à relire -->
+  <GR_AutonomousWeapons_Scorned.comps.0.description>Tourelle automatique dans la colonie</GR_AutonomousWeapons_Scorned.comps.0.description>
+
+  <!-- EN: Build automated turret -->
+  <!-- Contexte: PreceptDef : texte de précepte (idéologie) -->
+  <!-- Auto (officiel) : à relire -->
+  <GR_AutonomousWeapons_Scorned.comps.1.description>Construire une tourelle automatisée</GR_AutonomousWeapons_Scorned.comps.1.description>
+
+</LanguageData>

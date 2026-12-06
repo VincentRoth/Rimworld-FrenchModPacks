@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>desc->[intro]. [advice]. [warning]. [quirk]. [conclusion]\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc->[intro]. [advice]. [quirk]. [warning] [conclusion]\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc->[intro]. [advice]. [warning]".\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc->[intro]. [advice]. [quirk]".\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc->[intro]. [advice]".\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>intro->"Navigating the [subject_primary] is no small feat</li>
+    <li>intro->"Surviving in the [subject_primary] requires knowledge and grit</li>
+    <li>intro->"The [subject_primary] can be both a sanctuary and a peril</li>
+    <li>intro->"To thrive in the [subject_primary], one must first respect it</li>
+    <li>intro->"The [subject_primary] is as unforgiving as it is beautiful</li>
+    <li>advice->Mastering [key_survival_topic] is crucial for survival</li>
+    <li>advice->Understanding the patterns of local wildlife is vital</li>
+    <li>advice->Locating and preserving [key_resource] should be your top priority</li>
+    <li>advice->Establishing shelter quickly is paramount to survival</li>
+    <li>advice->Keep an eye on the weather—it shifts faster than you might expect</li>
+    <li>advice->Avoid overexertion; conserve your energy whenever possible</li>
+    <li>key_survival_topic->navigation through harsh terrain</li>
+    <li>key_survival_topic->finding and purifying water</li>
+    <li>key_survival_topic->constructing effective shelters</li>
+    <li>key_survival_topic->managing long-term food storage</li>
+    <li>key_survival_topic->avoiding and defending against predators</li>
+    <li>key_survival_topic->identifying safe plant life</li>
+    <li>key_resource->clean water</li>
+    <li>key_resource->adequate food supplies</li>
+    <li>key_resource->materials for shelter</li>
+    <li>key_resource->firewood or other fuel</li>
+    <li>key_resource->tools for defense</li>
+    <li>key_resource->medicine or healing supplies</li>
+    <li>warning->Fail to prepare, and the [subject_primary] will punish you swiftly</li>
+    <li>warning->The nights here are colder and deadlier than you might imagine</li>
+    <li>warning->Inadequate planning could leave you at the mercy of predators</li>
+    <li>warning->Beware of overconfidence; even seasoned explorers fall victim here</li>
+    <li>warning->Misjudging the environment could mean certain doom</li>
+    <li>warning->The [subject_primary] has no tolerance for mistakes</li>
+    <li>quirk->Interestingly, the [subject_primary] boasts some edible plants that taste oddly of [quirky_flavor]</li>
+    <li>quirk->Legends say the [subject_primary] hides treasures in its most desolate reaches</li>
+    <li>quirk->Here, even the insects seem to have survival strategies worth studying</li>
+    <li>quirk->The [subject_primary] is known for its eerie, almost melodic wind patterns</li>
+    <li>quirk->Oddly, the [subject_primary] supports some of the most vibrant sunsets you'll ever see</li>
+    <li>quirky_flavor->mint</li>
+    <li>quirky_flavor->lemongrass</li>
+    <li>quirky_flavor->blueberries</li>
+    <li>quirky_flavor->earthy mushrooms</li>
+    <li>quirky_flavor->spiced honey</li>
+    <li>conclusion->Approach the [subject_primary] with respect and vigilance, and you might just survive."</li>
+    <li>conclusion->Only the prepared and resourceful can truly thrive in this environment."</li>
+    <li>conclusion->It’s a place of harsh lessons—but also remarkable rewards."</li>
+    <li>conclusion->Remember, survival here isn’t just a skill—it’s an art."</li>
+    <li>conclusion->The [subject_primary] doesn’t forgive, but it can be conquered."</li>
+    <li>writingQualitySentence->This [bookType] is [writingQualityAdjective], offering readers insights into the dangers and strategies of survival.</li>
+    <li>writingQualitySentence->With [writingQualityAdjective] prose, this [bookType] provides a wealth of knowledge for the cautious traveler.</li>
+    <li>writingQualitySentence->The [bookType] is a [writingQualityAdjective] resource, blending advice with imagery of the [subject_primary].</li>
+    <li>bookType->survival guide</li>
+    <li>bookType->manual</li>
+    <li>bookType->handbook</li>
+    <li>bookType->compendium</li>
+    <li>bookType->field guide</li>
+    <li>writingQualityAdjective(quality==6)->masterfully written</li>
+    <li>writingQualityAdjective(quality==5)->exquisitely detailed</li>
+    <li>writingQualityAdjective(quality==4)->thoughtfully composed</li>
+    <li>writingQualityAdjective(quality==3)->competently written</li>
+    <li>writingQualityAdjective(quality==2)->somewhat clunky</li>
+    <li>writingQualityAdjective(quality==1)->poorly organized</li>
+    <li>writingQualityAdjective(quality==0)->chaotically thrown together</li>
+    <li>ending->Once studied, this book will vanish into the ether, leaving only the knowledge it imparted.</li>
+    <li>ending->Upon completion, this guide will self-destruct, ensuring its secrets stay with the reader.</li>
+    <li>ending->Absorbing its wisdom, you will lose the book but gain survival know-how.</li>
+    <li>ending->After reading, the book disappears, leaving only the lessons etched in your memory.</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [intro] [advice] [warning] [quirk] [conclusion] [writingQualitySentence] [ending] [subject_primary] [key_survival_topic] [key_resource] [quirky_flavor] [bookType] [writingQualityAdjective] -->
+  <ABooks_SurvivalGuide_Description.rulePack.rulesStrings>
+    <li>desc-&gt;[intro]. [advice]. [warning]. [quirk]. [conclusion]\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc-&gt;[intro]. [advice]. [quirk]. [warning]. [conclusion]\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc-&gt;[intro]. [advice]. [warning]. »\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc-&gt;[intro]. [advice]. [quirk]. »\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>desc-&gt;[intro]. [advice]. »\n\n[writingQualitySentence]\n\n[ending]</li>
+    <li>intro-&gt;« S'orienter dans le biome « [subject_primary] » n'est pas une mince affaire</li>
+    <li>intro-&gt;« Survivre dans le biome « [subject_primary] » demande du savoir et du cran</li>
+    <li>intro-&gt;« Le biome « [subject_primary] » peut être à la fois un refuge et un péril</li>
+    <li>intro-&gt;« Pour prospérer dans le biome « [subject_primary] », il faut d'abord le respecter</li>
+    <li>intro-&gt;« Le biome « [subject_primary] » est aussi impitoyable que beau</li>
+    <li>advice-&gt;Maîtriser [key_survival_topic] est crucial pour survivre</li>
+    <li>advice-&gt;Comprendre les habitudes de la faune locale est vital</li>
+    <li>advice-&gt;Trouver et préserver [key_resource] doit être votre priorité absolue</li>
+    <li>advice-&gt;Bâtir un abri rapidement est essentiel à la survie</li>
+    <li>advice-&gt;elleelle change plus vite que vous ne le pensez</li>
+    <li>advice-&gt;Évitez de vous surmener ; économisez votre énergie dès que possible</li>
+    <li>key_survival_topic-&gt;l'art de s'orienter en terrain hostile</li>
+    <li>key_survival_topic-&gt;l'art de trouver et de purifier l'eau</li>
+    <li>key_survival_topic-&gt;la construction d'abris efficaces</li>
+    <li>key_survival_topic-&gt;la conservation de la nourriture sur la durée</li>
+    <li>key_survival_topic-&gt;l'art d'éviter les prédateurs et de s'en défendre</li>
+    <li>key_survival_topic-&gt;l'identification des plantes sans danger</li>
+    <li>key_resource-&gt;de l'eau potable</li>
+    <li>key_resource-&gt;des provisions suffisantes</li>
+    <li>key_resource-&gt;des matériaux pour s'abriter</li>
+    <li>key_resource-&gt;du bois de chauffage ou un autre combustible</li>
+    <li>key_resource-&gt;des outils de défense</li>
+    <li>key_resource-&gt;des médicaments ou de quoi soigner</li>
+    <li>warning-&gt;Faute de préparation, le biome « [subject_primary] » vous punira vite</li>
+    <li>warning-&gt;Les nuits ici sont plus froides et plus mortelles que vous ne l'imaginez</li>
+    <li>warning-&gt;Une mauvaise planification pourrait vous laisser à la merci des prédateurs</li>
+    <li>warning-&gt;Méfiez-vous de l'excès de confiance ; même les explorateurs aguerris y succombent</li>
+    <li>warning-&gt;Mal juger l'environnement peut signifier une mort certaine</li>
+    <li>warning-&gt;Le biome « [subject_primary] » ne tolère aucune erreur</li>
+    <li>quirk-&gt;Curieusement, le biome « [subject_primary] » abrite des plantes comestibles au goût étrange de [quirky_flavor]</li>
+    <li>quirk-&gt;Les légendes disent que le biome « [subject_primary] » cache des trésors dans ses recoins les plus désolés</li>
+    <li>quirk-&gt;Ici, même les insectes semblent avoir des stratégies de survie dignes d'étude</li>
+    <li>quirk-&gt;Le biome « [subject_primary] » est connu pour ses vents étranges, presque mélodieux</li>
+    <li>quirk-&gt;Bizarrement, le biome « [subject_primary] » offre certains des couchers de soleil les plus éclatants qui soient</li>
+    <li>quirky_flavor-&gt;menthe</li>
+    <li>quirky_flavor-&gt;citronnelle</li>
+    <li>quirky_flavor-&gt;myrtille</li>
+    <li>quirky_flavor-&gt;champignon des bois</li>
+    <li>quirky_flavor-&gt;miel épicé</li>
+    <li>conclusion-&gt;Abordez le biome « [subject_primary] » avec respect et vigilance, et vous survivrez peut-être. »</li>
+    <li>conclusion-&gt;Seuls les plus préparés et les plus débrouillards peuvent vraiment prospérer dans ce milieu. »</li>
+    <li>conclusion-&gt;C'est un lieu de leçons dures, mais aussi de récompenses remarquables. »</li>
+    <li>conclusion-&gt;ici, survivreici, survivre n'est pas qu'une compétence, c'est un art. »</li>
+    <li>conclusion-&gt;Le biome « [subject_primary] » ne pardonne pas, mais il peut être conquis. »</li>
+    <li>writingQualitySentence-&gt;Ce [bookType] est [writingQualityAdjective] et offre au lecteur un aperçu des dangers et des stratégies de survie.</li>
+    <li>writingQualitySentence-&gt;Avec sa prose au style [writingQualityAdjective], ce [bookType] apporte une mine de connaissances au voyageur prudent.</li>
+    <li>writingQualitySentence-&gt;Ce [bookType] est une ressource au style [writingQualityAdjective], qui mêle conseils et images du biome « [subject_primary] ».</li>
+    <li>bookType-&gt;guide de survie</li>
+    <li>bookType-&gt;manuel</li>
+    <li>bookType-&gt;guide pratique</li>
+    <li>bookType-&gt;recueil</li>
+    <li>bookType-&gt;guide de terrain</li>
+    <li>writingQualityAdjective(quality==6)-&gt;magistralement écrit</li>
+    <li>writingQualityAdjective(quality==5)-&gt;d'une précision exquise</li>
+    <li>writingQualityAdjective(quality==4)-&gt;composé avec soin</li>
+    <li>writingQualityAdjective(quality==3)-&gt;écrit avec compétence</li>
+    <li>writingQualityAdjective(quality==2)-&gt;un peu lourd</li>
+    <li>writingQualityAdjective(quality==1)-&gt;mal organisé</li>
+    <li>writingQualityAdjective(quality==0)-&gt;bâclé dans le chaos</li>
+    <li>ending-&gt;Une fois étudié, ce livre se dissipe dans l'éther, ne laissant que le savoir qu'il a transmis.</li>
+    <li>ending-&gt;Une fois terminé, ce guide s'autodétruit, pour que ses secrets restent avec le lecteur.</li>
+    <li>ending-&gt;En absorbant sa sagesse, vous perdez le livre mais gagnez un savoir-faire de survie.</li>
+    <li>ending-&gt;Après lecture, le livre disparaît, ne laissant que les leçons gravées dans votre mémoire.</li>
+  </ABooks_SurvivalGuide_Description.rulePack.rulesStrings>
+
+</LanguageData>

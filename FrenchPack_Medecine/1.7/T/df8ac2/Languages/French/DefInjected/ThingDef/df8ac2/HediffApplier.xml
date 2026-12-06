@@ -1,0 +1,202 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Haste Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ArchotechHermesBeacon.label>balise de hâte</ArchotechHermesBeacon.label>
+
+  <!-- EN: This strange archotech device increases movement speed of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechHermesBeacon.description>Cet étrange dispositif archotech augmente la vitesse de déplacement de toute personne à proximité.</ArchotechHermesBeacon.description>
+
+  <!-- EN: Knowledge Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <ArchotechBrainBeacon.label>balise de savoir</ArchotechBrainBeacon.label>
+
+  <!-- EN: This strange archotech device increases learning speed of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechBrainBeacon.description>Cet étrange dispositif archotech augmente la vitesse d'apprentissage de toute personne à proximité.</ArchotechBrainBeacon.description>
+
+  <!-- EN: Protection Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <ArchotechProtectMyBootyBeacon.label>balise de protection</ArchotechProtectMyBootyBeacon.label>
+
+  <!-- EN: This strange archotech device increases armor of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechProtectMyBootyBeacon.description>Cet étrange dispositif archotech augmente l'armure de toute personne à proximité.</ArchotechProtectMyBootyBeacon.description>
+
+  <!-- EN: Health Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ArchotechHealMyBootyBeacon.label>balise de santé</ArchotechHealMyBootyBeacon.label>
+
+  <!-- EN: This strange archotech device increases healing speed and medical capabilities of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechHealMyBootyBeacon.description>Cet étrange dispositif archotech augmente la vitesse de guérison et les capacités médicales de toute personne à proximité.</ArchotechHealMyBootyBeacon.description>
+
+  <!-- EN: Combat Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ArchotechPewPewBeacon.label>balise de combat</ArchotechPewPewBeacon.label>
+
+  <!-- EN: This strange archotech device increases combat capabilities of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechPewPewBeacon.description>Cet étrange dispositif archotech augmente les capacités de combat de toute personne à proximité.</ArchotechPewPewBeacon.description>
+
+  <!-- EN: Mining Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ArchotechDiggeyBeacon.label>balise de minage</ArchotechDiggeyBeacon.label>
+
+  <!-- EN: This strange archotech device increases mining and drilling speed of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechDiggeyBeacon.description>Cet étrange dispositif archotech augmente la vitesse de minage et de forage de toute personne à proximité.</ArchotechDiggeyBeacon.description>
+
+  <!-- EN: Flora Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ArchotechPlantBeacon.label>balise de flore</ArchotechPlantBeacon.label>
+
+  <!-- EN: This strange archotech device increases plant work speed and yield of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechPlantBeacon.description>Cet étrange dispositif archotech augmente la vitesse de travail sur les plantes et le rendement de toute personne à proximité.</ArchotechPlantBeacon.description>
+
+  <!-- EN: Gourmet Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <ArchotechRamseyBeacon.label>balise de gastronomie</ArchotechRamseyBeacon.label>
+
+  <!-- EN: This strange archotech device increases cooking speed and lower the chance of food poisoning of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechRamseyBeacon.description>Cet étrange dispositif archotech augmente la vitesse de cuisine et réduit le risque d'intoxication alimentaire de toute personne à proximité.</ArchotechRamseyBeacon.description>
+
+  <!-- EN: Social Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ArchotechChadBeacon.label>balise sociale</ArchotechChadBeacon.label>
+
+  <!-- EN: This strange archotech device increases charisma of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechChadBeacon.description>Cet étrange dispositif archotech augmente le charisme de toute personne à proximité.</ArchotechChadBeacon.description>
+
+  <!-- EN: Fauna Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <ArchotechZooBeacon.label>balise de faune</ArchotechZooBeacon.label>
+
+  <!-- EN: This strange archotech device increases animal tame and train chance of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechZooBeacon.description>Cet étrange dispositif archotech augmente les chances d'apprivoiser et de dresser des animaux de toute personne à proximité.</ArchotechZooBeacon.description>
+
+  <!-- EN: Temperature Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~26 car. (EN: 18) max=26 soft -->
+  <ArchotechTempBeacon.label>balise de température</ArchotechTempBeacon.label>
+
+  <!-- EN: This strange archotech device increases temperature tolerance of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechTempBeacon.description>Cet étrange dispositif archotech augmente la tolérance aux températures de toute personne à proximité.</ArchotechTempBeacon.description>
+
+  <!-- EN: Construction Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
+  <ArchotechConstructBeacon.label>balise de construction</ArchotechConstructBeacon.label>
+
+  <!-- EN: This strange archotech device increases building speed of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechConstructBeacon.description>Cet étrange dispositif archotech augmente la vitesse de construction de toute personne à proximité.</ArchotechConstructBeacon.description>
+
+  <!-- EN: Motivation Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <ArchotechGenerictBeacon.label>balise de motivation</ArchotechGenerictBeacon.label>
+
+  <!-- EN: This strange archotech device increases work speed of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechGenerictBeacon.description>Cet étrange dispositif archotech augmente la vitesse de travail de toute personne à proximité.</ArchotechGenerictBeacon.description>
+
+  <!-- EN: Slowness Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <ArchotechSlownessBeacon.label>balise de lenteur</ArchotechSlownessBeacon.label>
+
+  <!-- EN: This strange archotech device decreases movement speed of any nearby enemy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechSlownessBeacon.description>Cet étrange dispositif archotech réduit la vitesse de déplacement de tout ennemi à proximité.</ArchotechSlownessBeacon.description>
+
+  <!-- EN: Fragility Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <ArchotechFragilityBeacon.label>balise de fragilité</ArchotechFragilityBeacon.label>
+
+  <!-- EN: This strange archotech device decreases defense of any nearby enemy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechFragilityBeacon.description>Cet étrange dispositif archotech réduit la défense de tout ennemi à proximité.</ArchotechFragilityBeacon.description>
+
+  <!-- EN: Blindness Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <ArchotechBlindnessBeacon.label>balise de cécité</ArchotechBlindnessBeacon.label>
+
+  <!-- EN: This strange archotech device decreases sight of any nearby enemy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechBlindnessBeacon.description>Cet étrange dispositif archotech réduit la vue de tout ennemi à proximité.</ArchotechBlindnessBeacon.description>
+
+  <!-- EN: Psychic amplifier Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~34 car. (EN: 24) max=34 soft -->
+  <ArchotechPsychicAmpBeacon.label>balise d'amplification psychique</ArchotechPsychicAmpBeacon.label>
+
+  <!-- EN: This strange archotech device increases psychic sensitivity of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechPsychicAmpBeacon.description>Cet étrange dispositif archotech augmente la sensibilité psychique de toute personne à proximité.</ArchotechPsychicAmpBeacon.description>
+
+  <!-- EN: Psychic deafness Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <ArchotechPsychicDeafnessBeacon.label>balise de surdité psychique</ArchotechPsychicDeafnessBeacon.label>
+
+  <!-- EN: This strange archotech device decreases psychic sensitivity of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechPsychicDeafnessBeacon.description>Cet étrange dispositif archotech réduit la sensibilité psychique de toute personne à proximité.</ArchotechPsychicDeafnessBeacon.description>
+
+  <!-- EN: Strength Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <ArchotechHaulingBeacon.label>balise de force</ArchotechHaulingBeacon.label>
+
+  <!-- EN: This strange archotech device increases carrying capacity of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechHaulingBeacon.description>Cet étrange dispositif archotech augmente la capacité de transport de toute personne à proximité.</ArchotechHaulingBeacon.description>
+
+  <!-- EN: Growth Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <ArchotechMeatLeatherYieldBeacon.label>balise de croissance</ArchotechMeatLeatherYieldBeacon.label>
+
+  <!-- EN: This strange archotech device increases meat and leather yield of any creature nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechMeatLeatherYieldBeacon.description>Cet étrange dispositif archotech augmente le rendement en viande et en cuir de toute créature à proximité.</ArchotechMeatLeatherYieldBeacon.description>
+
+  <!-- EN: Pain Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <ArchotechPainIncreaseBeacon.label>balise de douleur</ArchotechPainIncreaseBeacon.label>
+
+  <!-- EN: This strange archotech device decreases pain tolerance of any nearby enemy. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechPainIncreaseBeacon.description>Cet étrange dispositif archotech réduit la tolérance à la douleur de tout ennemi à proximité.</ArchotechPainIncreaseBeacon.description>
+
+  <!-- EN: Pain suppression Beacon -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <ArchotechPainDecreaseBeacon.label>balise anti-douleur</ArchotechPainDecreaseBeacon.label>
+
+  <!-- EN: This strange archotech device increases pain tolerance of anyone nearby. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <ArchotechPainDecreaseBeacon.description>Cet étrange dispositif archotech augmente la tolérance à la douleur de toute personne à proximité.</ArchotechPainDecreaseBeacon.description>
+
+</LanguageData>

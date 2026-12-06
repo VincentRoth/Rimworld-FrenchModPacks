@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: relaxing in a bath. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEC_Relax_Thermaebath.reportString>se détend dans un bain.</VFEC_Relax_Thermaebath.reportString>
+
+  <!-- EN: performing on stage. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEC_Stage_Performance.reportString>se produit sur scène.</VFEC_Stage_Performance.reportString>
+
+  <!-- EN: watching a stage performance. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <VFEC_Stage_WatchPerformance.reportString>regarde un spectacle.</VFEC_Stage_WatchPerformance.reportString>
+
+</LanguageData>

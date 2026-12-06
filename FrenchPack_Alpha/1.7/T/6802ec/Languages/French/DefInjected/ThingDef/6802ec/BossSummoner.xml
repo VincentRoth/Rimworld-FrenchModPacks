@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A mech-band signaling device. When activated, it puts out a powerful mech signal pulse, which will attract an ultra-heavy set of feral mechanoid siege machines to attack with their escorts. If you can defeat the starfire, you can collect special technologies from its corpse. The signal pulse burns out the transmitter, so this building can only be used once. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <SA_BurnoutMechlinkBoosterStarfire.description>Un appareil de signalisation mechbande. Une fois activé, il émet une puissante impulsion de signal mécanoïde qui attire un groupe ultra-lourd de machines de siège mécanoïdes sauvages, avec leurs escortes. Si vous parvenez à vaincre le feu stellaire, vous pourrez récupérer des technologies spéciales sur sa carcasse. L'impulsion grille l'émetteur : ce bâtiment ne peut donc servir qu'une fois.</SA_BurnoutMechlinkBoosterStarfire.description>
+
+  <!-- EN: Summon triple siege threat -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <SA_BurnoutMechlinkBoosterStarfire.comps.CompUsable.useLabel>Invoquer une triple menace de siège</SA_BurnoutMechlinkBoosterStarfire.comps.CompUsable.useLabel>
+
+</LanguageData>
