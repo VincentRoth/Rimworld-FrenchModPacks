@@ -35,7 +35,7 @@
     Limite aux packageIds donnés (séparés par des virgules, entre guillemets).
 
 .PARAMETER Parallel
-    Extractions simultanées avec -Apply (défaut 3).
+    Extractions simultanées avec -Apply (défaut 8 : l'extracteur n'utilise qu'un cœur, 0,5 à 3 Go de mémoire selon le mod ; mesuré le 06/12/2026 sur 16 cœurs et 62 Go).
 
 .EXAMPLE
     .\Update-Extractions.ps1                 # liste les mods à réextraire
@@ -47,7 +47,7 @@ param(
     [switch]$Apply,
     [switch]$Init,
     [string]$Only,
-    [int]$Parallel = 3,
+    [int]$Parallel = 8,
     [string]$GamePath = 'C:\Program Files (x86)\Steam\steamapps\common\RimWorld',
     [string]$WorkshopPath = 'C:\Program Files (x86)\Steam\steamapps\workshop\content\294100'
 )

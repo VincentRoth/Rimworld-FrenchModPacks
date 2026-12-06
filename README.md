@@ -93,5 +93,6 @@ Depuis le 06/12/2026, chaque famille gère deux versions du jeu, chacune dans so
 | [`Dette.md`](Dette.md) | **Tout ce qui est ouvert** : écarts à reprendre, décisions en attente, vérifications en jeu, points ouverts des familles |
 | [`Dette_historique.md`](Dette_historique.md) | Ce qui est fait : corrections, travaux d'outil, vérifications en jeu, comptes rendus des familles |
 | `Dette_gardes.csv` | Cas gardés volontairement, ignorés par `Audit-Dette.ps1` |
+| `Priorite-Traductions.ps1` | Mods à traduire en premier : entrées à `TODO` ou `ATTENTION` dont le texte est figé dans la sauvegarde (scénarios, quêtes, lettres et messages, noms générés, fichiers de mots ; journal à part, non figé), listées par catégorie (textes gardés en anglais à dessein écartés : `Inventaire\Textes_gardes.csv`) ; CSV dans `Inventaire\work\Priorites_traduction*.csv` |
 | [`Constats\`](Constats/README.md) | Constats et relais datés (tests en jeu, diagnostics), clos une fois leurs restes reportés dans `Dette.md` |
 | [`Inventaire\`](Inventaire/README.md) | Mods à traduire, familles, traductions tierces, règles de choix |
