@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biotech</packageId>
   <name>Traductions françaises - Biotech (gènes, mécanoïdes, enfants)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Fray of the Fog, EBSG Framework, Childhood Backstories, Mechanitor Encounters, ReSplice: Charmweavers…
+  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Fray of the Fog, EBSG Framework, Childhood Backstories, Mechanitor Encounters…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -11,6 +11,7 @@ Mods couverts :
 * [DR] Mechanitor: Resonance
 * [WYD] Worthless Mechanoids
 * 1trickPwnyta's Biotech Patch
+* Apex Mechanoids
 * Archotech Genetics
 * Better Gene Inheritance
 * Better Gene Processor UI
@@ -43,8 +44,10 @@ Mods couverts :
 * Mech Charger Booster
 * Mech Work Tab
 * Mechanitor Encounters
+* Mechanitor Resonance: Universal Mech Analysis
 * Mechanoid Caravans: Rewritten
 * Mechanoid Waiter
+* Mechlink Reinforcement
 * Mechs Command Range by Psychic Sensitivity
 * Mechtech Trader
 * More Immersive Children
@@ -80,6 +83,7 @@ Mods couverts :
     <li>mjcg.mechresonance</li>
     <li>wyr3d.worthlessmechanoids</li>
     <li>biotechpatch.1trickpwnyta</li>
+    <li>mortis.apexmechanoids</li>
     <li>neronix17.archotech.genetics</li>
     <li>redmattis.bettergeneinheritance</li>
     <li>tomblenz.bettergeneui</li>
@@ -112,8 +116,10 @@ Mods couverts :
     <li>azzyh.mechchargerbooster</li>
     <li>spacemoth.mechtab</li>
     <li>makinglovetomy.warqueenmechwife.allnightlong</li>
+    <li>lzzd.mechresonance.universalanalysis</li>
     <li>asunib.mechanoidcaravans</li>
     <li>gondragon.mechanoidwaiter</li>
+    <li>hyaukyuu.mechlinkreinforcement</li>
     <li>leo.mechscommandrange.psychicsensitivity</li>
     <li>jazzberry.mechtechtrader</li>
     <li>public.learning</li>

@@ -73,6 +73,29 @@ Pour que l'utilisateur puisse désactiver un mod `[Fr]` d'un autre auteur, tous 
    - termes différents : relire les libellés courts. Ils révèlent les contextes manqués (21/11 : *sway* = balancement et non recul ; *belt* = « utilitaire », comme l'officiel).
 4. **Bilan** : le mod de traduction est désactivable quand toutes ses cibles actives sont à 100 % (colonne `desactivable` de `Inventaire\Traductions_tierces.csv`, après `New-Inventaire.ps1 -SkipScan -SkipMeasure` ; vérifier aussi la colonne `autresApports`). Une entrée vide en anglais est laissée vide et comptée comme traduite (depuis le 21/11/2026).
 
+## Maintenance des mods (version du jeu active, 06/12/2026)
+
+Les mods du pack sont mis à jour sur le workshop : leurs textes anglais changent, des textes apparaissent ou disparaissent. On ne réextrait que les mods changés depuis leur extraction, puis on ne traduit et ne synchronise que ceux-là. À faire chaque semaine, ou à la demande quand l'utilisateur voit une mise à jour.
+
+1. **Repérage** (Claude peut le lancer, lecture seule) : `.\Update-Extractions.ps1` liste les mods de `Families.json` à réextraire, avec la raison : `mis à jour` (manifeste Steam installé différent de celui de l'extraction, lu dans `steamapps\workshop\appworkshop_294100.acf` ; date du fichier le plus récent pour un mod du dossier `Mods\`), `autre copie du mod` (l'extracteur prend maintenant une autre publication du même packageId), `extrait en <version>`, `jamais extrait`. L'état de chaque extraction est gardé dans `out\_maintenance\extractions.csv`, commité avec `out\`. Laisser Steam finir ses téléchargements avant : un mod téléchargé pendant son extraction serait incohérent (et l'extraction lit les fichiers que Steam veut remplacer : message « fichier de contenu verrouillé »).
+2. **Réextraction** : `.\Update-Extractions.ps1 -Apply` (fusion, jamais `--fresh` ; 3 extractions en parallèle, `-Parallel`). Relevé par mod dans `Inventaire\work\maintenance\Maintenance_<date>.csv` (entrées, à traduire, EN modifiés, obsolètes), journaux à côté ; l'état n'est enregistré que pour les extractions réussies. Refuse de démarrer si une autre extraction tourne.
+3. **Nouveaux mods** : si l'utilisateur a ajouté des mods, `Inventaire\New-Inventaire.ps1` (scan complet), familles à valider, `Export-Families.ps1`, puis l'étape 2 les extrait (`jamais extrait`).
+4. **Remplissage** : pour chaque mod changé, `extract.cmd --fill-official <id>` puis `extract.cmd --fill-tm <id> --tm-global`.
+5. **Traduction** des `TODO` (feuille : `--export-todo 'id1,id2'`), relecture des `ATTENTION` (anglais modifié : la traduction conservée est peut-être fausse), suppression des `OBSOLETE` devenus inutiles si besoin. Mêmes étapes que pour une famille : termes nouveaux proposés d'abord, typographie, `--check`, `Audit-Dette.ps1 -Only`.
+6. **Synchronisation** des mods touchés seulement : `Sync-Translations.ps1 -Only 'id1,id2'`. Une synchro complète si un dossier conditionnel a changé de répartition (une synchro `-Only` ne nettoie que les dossiers des mods choisis).
+7. **Compte rendu** et commit de `out\` (« Maintenance <date> : <mods> »), comme l'étape 8 d'une famille.
+
+## Passage à une nouvelle version du jeu (méthode suivie pour 1.6 → 1.7, 06/12/2026)
+
+1. **Finir la version en cours** (familles en cours traduites, `out\` commité) : c'est l'état figé de l'ancienne version (1.6 : commit `be654c5e` de `out\`).
+2. **Vérifier** `Version.txt` du jeu : tous les outils lisent la version qui y est (extracteur, `New-Inventaire.ps1` et son scanner, `Update-WorkshopIds.ps1`, `Update-Extractions.ps1`). Le jeu doit rester sur la nouvelle version pendant tout le passage.
+3. **Figer le pack de l'ancienne version** : dans chaque famille, `T\` → `<ancienne>\T\` et bloc `<v<ancienne>>` de `LoadFolders.xml` vers ces chemins (fait pour 1.6, voir README du pack, « Versions du jeu ») ; régler `$GameVersion` en tête de `Sync-Translations.ps1` sur la nouvelle version. La copie figée est faite depuis une synchro **complète** (une synchro `-Only` laisse des fichiers périmés). L'utilisateur commite le déplacement à part.
+4. **Inventaire** de la nouvelle version : mettre de côté `Inventaire\work\mesures` (mesures de l'ancienne version, sinon réutilisées) et `work\inventory.csv`, puis `New-Inventaire.ps1` (scan complet). Comparer à l'ancien inventaire : nouveaux mods (familles à valider, `Choix_familles.csv`), mods disparus ou devenus inactifs (gardés dans le pack), mods restés sur d'anciennes versions (`Exclusions.csv`), français embarqué dont la couverture a changé (`Inclusions.csv` après relecture, ou retour « à traduire »). Puis `Export-Families.ps1` et `Sync-Translations.ps1 -AboutOnly`.
+5. **Réextraction complète** de tous les mods de `Families.json` (fusion) : boucle sur l'extracteur, 3 en parallèle, plusieurs heures (les ProgressionLESS prennent jusqu'à une demi-heure chacun). Puis `.\Update-Extractions.ps1 -Init` (état de départ de la maintenance) suivi de `.\Update-Extractions.ps1 -Apply` (mods mis à jour pendant la réextraction).
+6. **Références officielles** : `New-Officiel.ps1` (traductions officielles de la nouvelle version), puis `--calibrate` sur Core et les DLC : nouveau relevé de référence à noter dans `CLAUDE.md`.
+7. **Tri** par famille (`Status-Translations.ps1`) : `--fill-official`, `--fill-tm all`, puis traduction des `TODO` et relecture des `ATTENTION` par lots de famille, avec les étapes habituelles.
+8. **Synchronisation complète** une fois (la sortie de la nouvelle version remplace la copie de départ), contrôles, commit de `out\`. L'utilisateur déploie et teste le pack dans les deux versions.
+
 ## Ce que Claude ne fait pas
 
 - Rien dans le jeu, le workshop ou `Mods\` : `Deploy-Mod.ps1` est lancé par l'utilisateur.

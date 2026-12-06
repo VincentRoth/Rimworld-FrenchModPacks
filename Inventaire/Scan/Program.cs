@@ -9,6 +9,10 @@ const string Game = @"C:\Program Files (x86)\Steam\steamapps\common\RimWorld";
 const string Workshop = @"C:\Program Files (x86)\Steam\steamapps\workshop\content\294100";
 string cfg = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.UserProfile), @"AppData\LocalLow\Ludeon Studios\RimWorld by Ludeon Studios\Config\ModsConfig.xml");
 string outCsv = args.Length > 0 ? args[0] : "inventory.csv";
+// version du jeu installé (Version.txt : "1.7.5028 rev893") : dossiers, dépendances et LoadFolders lus pour cette version
+var gameVer = Version.Parse(Regex.Match(File.ReadAllText(Path.Combine(Game, "Version.txt")), @"^\d+\.\d+").Value);
+string gv = $"v{gameVer.Major}.{gameVer.Minor}";
+Console.WriteLine($"Version du jeu : {gameVer}");
 
 var active = new List<string>();
 // "_steam" : suffixe ajouté par le jeu quand deux copies d'un mod portent le même packageId
@@ -43,15 +47,15 @@ foreach (var (dir, src) in dirs)
     var a1 = meta.SelectSingleNode("author")?.InnerText.Trim(); if (!string.IsNullOrEmpty(a1)) authors.Add(a1);
     foreach (XmlNode n in meta.SelectNodes("authors/li")) authors.Add(n.InnerText.Trim());
     var deps = new HashSet<string>();
-    foreach (XmlNode n in meta.SelectNodes("modDependencies/li/packageId|modDependenciesByVersion/v1.6/li/packageId")) deps.Add(n.InnerText.Trim().ToLowerInvariant());
+    foreach (XmlNode n in meta.SelectNodes("modDependencies/li/packageId|modDependenciesByVersion/" + gv + "/li/packageId")) deps.Add(n.InnerText.Trim().ToLowerInvariant());
     var la = new HashSet<string>();
-    foreach (XmlNode n in meta.SelectNodes("loadAfter/li|loadAfterByVersion/v1.6/li")) la.Add(n.InnerText.Trim().ToLowerInvariant());
+    foreach (XmlNode n in meta.SelectNodes("loadAfter/li|loadAfterByVersion/" + gv + "/li")) la.Add(n.InnerText.Trim().ToLowerInvariant());
     string versions = string.Join(",", meta.SelectNodes("supportedVersions/li").Cast<XmlNode>().Select(n => n.InnerText.Trim()));
     string desc = meta.SelectSingleNode("description")?.InnerText ?? "";
     desc = Regex.Replace(desc, @"\[[^\]]*\]|<[^>]*>", " "); desc = Regex.Replace(desc, @"\s+", " ").Trim();
     if (desc.Length > 220) desc = desc[..220];
 
-    // Dossiers chargés en 1.6 (toutes conditions supposées remplies)
+    // Dossiers chargés dans la version du jeu (toutes conditions supposées remplies)
     var folders = new List<string>(); var ifActive = new HashSet<string>();
     string lf = Path.Combine(dir, "LoadFolders.xml");
     bool usedLf = false;
@@ -60,11 +64,11 @@ foreach (var (dir, src) in dirs)
         try
         {
             var ld = new XmlDocument(); ld.Load(lf);
-            // comme le jeu : v1.6, sinon la plus haute version déclarée <= 1.6, sinon "default"
-            var v = ld.DocumentElement.SelectSingleNode("v1.6")
+            // comme le jeu : version du jeu, sinon la plus haute version déclarée inférieure, sinon "default"
+            var v = ld.DocumentElement.SelectSingleNode(gv)
                 ?? ld.DocumentElement.ChildNodes.OfType<XmlElement>()
                     .Select(e => (e, ver: e.Name.StartsWith("v") && Version.TryParse(e.Name[1..], out var x) ? x : null))
-                    .Where(t => t.ver != null && t.ver <= new Version(1, 6)).OrderByDescending(t => t.ver).Select(t => (XmlNode)t.e).FirstOrDefault()
+                    .Where(t => t.ver != null && t.ver <= gameVer).OrderByDescending(t => t.ver).Select(t => (XmlNode)t.e).FirstOrDefault()
                 ?? ld.DocumentElement.SelectSingleNode("default");
             if (v != null)
             {
@@ -85,7 +89,7 @@ foreach (var (dir, src) in dirs)
         folders.Add(dir);
         if (Directory.Exists(Path.Combine(dir, "Common"))) folders.Add(Path.Combine(dir, "Common"));
         var vers = Directory.GetDirectories(dir).Select(Path.GetFileName).Where(n => Regex.IsMatch(n, @"^\d\.\d+$"))
-            .Select(n => (n, v: Version.Parse(n))).Where(x => x.v <= new Version(1, 6)).OrderByDescending(x => x.v).ToList();
+            .Select(n => (n, v: Version.Parse(n))).Where(x => x.v <= gameVer).OrderByDescending(x => x.v).ToList();
         if (vers.Count > 0) folders.Add(Path.Combine(dir, vers[0].n));
     }
     folders = folders.Where(Directory.Exists).Distinct(StringComparer.OrdinalIgnoreCase).ToList();

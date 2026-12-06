@@ -43,6 +43,9 @@ $GameMods = 'C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods'
 $extractor = Join-Path $rimRoot 'TranslationExtractTool\bin\Release\net10.0\TranslationExtractor.exe'
 $outRoot = Join-Path $rimRoot 'TranslationExtractTool\out'
 New-Item -ItemType Directory -Force $work | Out-Null
+# version du jeu installé (Version.txt : "1.7.5028 rev893" -> "1.7")
+$gameVer = [regex]::Match((Get-Content (Join-Path (Split-Path $GameMods -Parent) 'Version.txt') -Raw), '^\d+\.\d+').Value
+Write-Host "Version du jeu : $gameVer"
 
 # ---------- 1. scan ----------
 $invCsv = Join-Path $work 'inventory.csv'
@@ -53,9 +56,9 @@ if (-not $SkipScan) {
     & dotnet (Join-Path $work 'scan-bin\InventoryScan.dll') $invCsv
 }
 $raw = Import-Csv $invCsv -Delimiter ';' -Encoding UTF8
-# doublons de packageId (ex. DMS 1.6 et DMS 1.7 publiés séparément) : une ligne, la copie active, puis celle qui déclare 1.6,
+# doublons de packageId (ex. DMS 1.6 et DMS 1.7 publiés séparément) : une ligne, la copie active, puis celle qui déclare la version du jeu,
 # puis la plus fournie
-$inv = $raw | Group-Object packageId | ForEach-Object { $_.Group | Sort-Object @{e = { $_.actif }; d = $true }, @{e = { ",$($_.versions)," -match ',1\.6,' }; d = $true }, @{e = { [int]$_.totalEstime }; d = $true } | Select-Object -First 1 }
+$inv = $raw | Group-Object packageId | ForEach-Object { $_.Group | Sort-Object @{e = { $_.actif }; d = $true }, @{e = { ",$($_.versions)," -match ",$([regex]::Escape($gameVer))," }; d = $true }, @{e = { [int]$_.totalEstime }; d = $true } | Select-Object -First 1 }
 $byPid = @{}; foreach ($r in $inv) { $byPid[$r.packageId] = $r }
 
 $reTrad = '(?i)fran[cç]ais|french|\[fr\]|\bfr\b|traduction|translat'

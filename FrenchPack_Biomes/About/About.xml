@@ -3,21 +3,23 @@
   <packageId>dibolic.FrenchModsPack.Biomes</packageId>
   <name>Traductions françaises - Biomes, plantes et animaux</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : ReGrowth 2, LandingZone, Fabled Cervidae, Outland - Toxic Forest, Biomes! Fossils…
+  <description>Traductions françaises de mods de biomes, de plantes, du monde et des animaux. Principaux mods : Dark Ages : Beasts and Monsters, ReGrowth 2, LandingZone, Fabled Cervidae, Outland - Toxic Forest…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * Anima Wood - Pale Retexture
 * Anima Wood (Continued)
-* Animal Tab (Continued 1.6)
+* Animal Tab — Unofficial Update
 * Biome Compatibility Project
 * Biomes! Fossils
 * Caravan Item Selection Enhanced
 * Choose Where To Land
+* Dark Ages : Beasts and Monsters
 * Dont Leave it Behind
 * Fabled Cervidae
 * Giddy-Up 2 - Continued
+* Giddy-Up 2: Take Flight
 * Infestations Spawn in Darkness (Continued)
 * LandingZone
 * Linked Planters
@@ -29,6 +31,7 @@ Mods couverts :
 * Nice Plants Menu
 * Outland - Toxic Forest
 * ReGrowth 2
+* ReGrowth: Boiling
 * Royal Thrumbos (Continued)
 * Scattered Stones 1.7
 * Truly Anything in Hydroponics</description>
@@ -44,9 +47,11 @@ Mods couverts :
     <li>biomesteam.biomesfossils</li>
     <li>kopp.caravanitemselectionenhanced</li>
     <li>kearril.choosewheretoland</li>
+    <li>van.beasts</li>
     <li>sk.dontleaveit</li>
     <li>scurvyez.fabledcervidae</li>
     <li>memegoddess.giddyup</li>
+    <li>phonicmas.giddyup.takeflight</li>
     <li>koth.infestationsspawnindarkness</li>
     <li>wcb.landingzone</li>
     <li>rswallen.linkedplanters</li>
@@ -58,6 +63,7 @@ Mods couverts :
     <li>andromeda.niceplantsmenu</li>
     <li>neronix17.outland.toxicforest</li>
     <li>regrowth.botr.core</li>
+    <li>regrowth.botr.boilingforest</li>
     <li>mlie.royalthrumbos</li>
     <li>owlchemist.scatteredstones</li>
     <li>ceramic.trulyanythinginhydroponics</li>
