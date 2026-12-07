@@ -19,7 +19,6 @@
     <li>knowledge->previous experiments</li>
     <li>knowledge->[RECIPIENT_possessive] knowledge</li>
    -->
-  <!-- Correction 02/12/2026 : préposition dans [knowledge] (« discuté de d'anciennes » vu en jeu) -->
   <!-- Conserver tels quels : [RECIPIENT_nameDef] [talkabout] [knowledge] [subject] [INITIATOR_nameDef] [RECIPIENT_possessive] -->
   <RR_ScienceTalk.logRulesInitiator.rulesStrings>
     <li>r_logentry-&gt;[RECIPIENT_nameDef] a [talkabout] avec [INITIATOR_nameDef] [knowledge] en lien avec [subject].</li>

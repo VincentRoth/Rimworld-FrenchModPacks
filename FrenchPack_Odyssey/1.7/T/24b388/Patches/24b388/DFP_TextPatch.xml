@@ -4,7 +4,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/ResearchProjectDef[defName="OrbitalTech"]//customUnlockTexts/li[normalize-space(.)="Vac barrier roof"]</xpath>
-    <value><li>Toit hermétique</li></value>
+    <value><li>Toit anti-vide</li></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

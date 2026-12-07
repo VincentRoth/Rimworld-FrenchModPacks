@@ -4,7 +4,7 @@
   <!-- EN: ancient mini shotgun turret -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
   <!-- Limite souple (nom d'objet, indicative) : ~38 car. (EN: 27) max=38 soft -->
-  <BreadMoAM_Turret_ShotgunTurret.label>mini-tourelle fusil antique</BreadMoAM_Turret_ShotgunTurret.label>
+  <BreadMoAM_Turret_ShotgunTurret.label>mini-tourelle fusil ancienne</BreadMoAM_Turret_ShotgunTurret.label>
 
   <!-- EN: An ancient compact mini shotgun turret. Requires steel to refurbish its barrel after heavy use. May explode when damaged. Its dumb AI brain can't be directly controlled, so beware of friendly fire. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -13,7 +13,7 @@
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>
+  <BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</BreadMoAM_Turret_ShotgunTurret.comps.CompRefuelable.fuelLabel>
 
   <!-- EN: Barrel durability -->
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
@@ -60,7 +60,7 @@
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelLabel>
+  <BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</BreadMoAM_Turret_ShotgunTurretN.comps.CompRefuelable.fuelLabel>
 
   <!-- EN: Barrel durability -->
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
@@ -97,7 +97,7 @@
   <!-- EN: Shots until barrel change -->
   <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
-  <BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelLabel>Tirs avant changement de canon</BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelLabel>
+  <BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</BreadMoAM_Turret_LargeShotgun.comps.CompRefuelable.fuelLabel>
 
   <!-- EN: Barrel durability -->
   <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->

@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Victor.AnimaBionicsForked.Settings"]//li[normalize-space(label)="Visible Anima Eyes."]/label</xpath>
+    <value><label>Yeux Anima visibles.</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Victor.AnimaBionicsForked.Settings"]//li[normalize-space(tooltip)="Texture by Seti."]/tooltip</xpath>
+    <value><tooltip>Texture par Seti.</tooltip></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Victor.AnimaBionicsForked.Settings"]//li[normalize-space(label)="Visible Anima Jaw."]/label</xpath>
+    <value><label>Mâchoire Anima visible.</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Victor.AnimaBionicsForked.Settings"]//li[normalize-space(label)="Visible Anima Horn."]/label</xpath>
+    <value><label>Corne Anima visible.</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Victor.AnimaBionicsForked.Settings"]//li[normalize-space(label)="Visible Anima Spine."]/label</xpath>
+    <value><label>Colonne vertébrale Anima visible.</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="Victor.AnimaBionicsForked.Settings"]//li[normalize-space(label)="Visible Anima Barkskin."]/label</xpath>
+    <value><label>Peau d'écorce Anima visible.</label></value>
+  </Operation>
+</Patch>

@@ -32,6 +32,15 @@
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_AnimalBed.description>Vous permet de construire un lit confortable où les animaux peuvent se reposer.</Ferny_AnimalBed.description>
 
+  <!-- EN: Tables -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 6) max=26 -->
+  <Ferny_Tables.label>tables</Ferny_Tables.label>
+
+  <!-- EN: Build tables for colonists to gather, eat, and spend time around. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Tables.description>Vous permet de construire des tables autour desquelles les colons se réunissent, mangent et passent du temps.</Ferny_Tables.description>
+
   <!-- EN: Bedrolls -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 8) max=26 -->
@@ -40,6 +49,11 @@
   <!-- EN: Make simple portable bedrolls for sleeping anywhere. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_Bedroll.description>Vous permet de fabriquer de simples sacs de couchage portables pour dormir n'importe où.</Ferny_Bedroll.description>
+
+  <!-- EN: Chairs -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 6) max=26 -->
+  <Ferny_Chair.label>chaises</Ferny_Chair.label>
 
   <!-- EN: Build simple chairs for dining, work, and gathering around tables. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
@@ -89,6 +103,11 @@
   <!-- EN: Build simple bridges over shallow water and unstable ground. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_Bridge.description>Vous permet de construire de simples ponts au-dessus des eaux peu profondes et des sols instables.</Ferny_Bridge.description>
+
+  <!-- EN: Floors -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 6) max=26 -->
+  <Ferny_Floors.label>sols</Ferny_Floors.label>
 
   <!-- EN: Chess table -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->

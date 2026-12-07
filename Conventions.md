@@ -1,6 +1,6 @@
 # Conventions de traduction
 
-Règles suivies pour toutes les familles du pack. Les termes un par un sont dans [`Glossaire.csv`](Glossaire.csv). Ce fichier n'est pas déployé : `Deploy-Mod.ps1` ne copie que les dossiers des familles.
+Règles suivies pour toutes les familles du pack. Les termes un par un sont dans [`Glossaire.csv`](Glossaire.csv) : un terme vaut pour les mods de sa colonne `mods`, sauf s'il porte `générique` dans la colonne `portee` (nom forgé de matériau ou de ressource repris par d'autres mods : deepchem, astrofuel, vaccolithe ; à marquer ainsi à la validation) ; un champ contenant « ; » se met entre guillemets. Ce fichier n'est pas déployé : `Deploy-Mod.ps1` ne copie que les dossiers des familles.
 
 Source des règles : la traduction française officielle de Core et des DLC (Royalty, Ideology, Biotech, Anomaly, Odyssey), mesurée sur les fichiers `DefInjected` et `Keyed` du jeu (relevé du 19/11/2026). Quand un comptage est donné, il vient de ce relevé.
 

@@ -27,6 +27,11 @@
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <Make_ComponentTransmission.jobString>Assemble du métal.</Make_ComponentTransmission.jobString>
 
+  <!-- EN: assemble a medium engine, which is common used by tanks, trucks and aircrafts. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.motorization.engine) : à relire -->
+  <Make_EngineAssemble_Medium.description>Assembler un moteur moyen, couramment utilisé par les chars, les camions et les avions.</Make_EngineAssemble_Medium.description>
+
   <!-- EN: make heavy compoment -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~28 car. (EN: 20) max=28 soft -->

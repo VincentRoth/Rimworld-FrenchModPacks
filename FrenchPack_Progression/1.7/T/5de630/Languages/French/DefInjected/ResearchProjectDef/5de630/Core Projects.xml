@@ -1,6 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: knife -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 5) max=26 -->
+  <Ferny_Knife.label>couteau</Ferny_Knife.label>
+
+  <!-- EN: Craft small metal blades with handles, useful for quick cuts and close-range stabbing. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Knife.description>Vous permet de fabriquer de petites lames métalliques à manche, utiles pour trancher vite et poignarder de près.</Ferny_Knife.description>
+
   <!-- EN: breach axe -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
   <!-- Limite: ~26 car. (EN: 10) max=26 -->
@@ -18,6 +27,24 @@
   <!-- EN: Craft short spear-handled blades designed for quick thrusts into vital organs. -->
   <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
   <Ferny_Ikwa.description>Vous permet de fabriquer de courtes lames à manche de lance, conçues pour frapper vite les organes vitaux.</Ferny_Ikwa.description>
+
+  <!-- EN: mace -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 4) max=26 -->
+  <Ferny_Mace.label>masse</Ferny_Mace.label>
+
+  <!-- EN: Craft refined impact weapons with weighted heads for efficient, armor-crushing swings. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Mace.description>Vous permet de fabriquer des armes contondantes perfectionnées à tête lestée, pour des coups efficaces qui écrasent les armures.</Ferny_Mace.description>
+
+  <!-- EN: gladius -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 7) max=26 -->
+  <Ferny_Gladius.label>glaive</Ferny_Gladius.label>
+
+  <!-- EN: Craft short ancient-style swords balanced for fast stabbing and close slashing. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Ferny_Gladius.description>Vous permet de fabriquer de courtes épées à l'antique, équilibrées pour frapper d'estoc rapidement et trancher de près.</Ferny_Gladius.description>
 
   <!-- EN: spear -->
   <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
