@@ -84,6 +84,17 @@ Depuis le 06/12/2026, chaque famille gère deux versions du jeu, chacune dans so
 - Les mods qui embarquent déjà leur propre traduction française à jour (≥ 95 %) sont écartés (78 mods, dont Remove All Bodyparts (Continued)). Ceux dont le français est incomplet ou périmé sont traduits en entier (36 mods, dont EPOE Forked et Dubs Bad Hygiene) ; le détail est dans `Inventaire\Inventaire_mods.csv`. L'extracteur avec `--skip-shipped` n'extrait que ce qui manque.
 - `FrenchPack_Aoba` regroupe les anciens packs Cinders, DeadManSwitch, Exosuit et Fortifications (mods d'AOBA et de Bread MO, et leurs extensions).
 
+## Collections Steam (`New-Collections.ps1`)
+
+Une collection Workshop par famille, contenant les **mods sources** traduits de la famille (pas les packs `FrenchPack_*`). `New-Collections.ps1 -Family <nom>` écrit `Collections\collection_<nom>.js`, un script à coller dans la console de la page **« Modifier la collection »** (`steamcommunity.com/sharedfiles/managecollection/?id=…`), connecté en propriétaire de la collection.
+
+- **Contenu attendu** : mods de la famille (`Families.json`) traduits à plus de `-Threshold` % (50 par défaut, mesuré comme `Status-Translations.ps1`) ; un mod sans texte à traduire est retenu (signalé). `-Exclude <packageId>` en écarte (copie locale pour des PR…).
+- **Publication retenue** : une seule par mod, celle qui déclare `-GameVersion` (1.7 par défaut) ; à défaut, la plus haute version déclarée inférieure (« repli de version », signalé : un mod 1.6 qui tourne en 1.7). Les `About.xml` du workshop sont lus en lecture seule (`WorkshopIds.json` n'en garde qu'une et peut dater d'avant la 1.7). Deux packageId distincts pour 1.6 et 1.7 (ex. Enemy Mobile Dragoon Restored) : écarter l'ancien avec `-Exclude`.
+- **Utilisation** : le script affiche le diff (à ajouter, à retirer) et ne modifie rien ; `await collectionApply()` applique après confirmation (`{add:false}` ou `{remove:false}` pour limiter ; une requête toutes les 0,7 s) puis relance le diff de contrôle. `collectionDiff()` le réaffiche.
+- **Pas de session à gérer** : le script utilise les fonctions de la page (`AddSpecifiedChildToCollection`, `RemoveChildFromCollection`, `g_sessionID`).
+- **Piège** : la liste « Abonnements » de la page est plafonnée à 999 entrées. Un mod absent des listes est ajouté par la même requête `addchild` envoyée directement (testé sur Aoba, 08/12/2026). Ces points d'accès Steam ne sont pas documentés : en cas d'échec, la console affiche `Echec (success=…)`.
+- La collection générale (tous les packs) reste manuelle.
+
 ## Documents de travail
 
 | Document | Rôle |

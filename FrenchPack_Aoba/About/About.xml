@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Aoba</packageId>
   <name>Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises des mods d'AOBA et de (Bread) MO : The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions. Principaux mods : The Dead Man's Switch, The Dead Man's Switch - Synthriada, Cinders of the Embergarden, Ancient urban ruins, Ascension Megacorp…
+  <description>Traductions françaises des mods d'AOBA et de (Bread) MO : The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions. Principaux mods : The Dead Man's Switch, The Dead Man's Switch - Synthriada, Fortified Features Framework, Cinders of the Embergarden, Ancient urban ruins…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -22,7 +22,6 @@ Mods couverts :
 * Cinders of the Embergarden
 * Cinders of the Embergarden Craftables
 * Dead Man Switch - Craftables
-* Enemy Mobile Dragoon Restored
 * Enemy Mobile Dragoon Restored [1.7]
 * Exosuit Dedicated Layer
 * Exosuit Framework
@@ -79,7 +78,6 @@ Mods couverts :
     <li>breadmo.cinders</li>
     <li>excalibar.cotecraftable</li>
     <li>excalibar.dmscraftable</li>
-    <li>rhodacordex.enemy.mobiledragoon.restored</li>
     <li>rhodacordex.enemy.mobiledragoon.restored17</li>
     <li>aruminon.exosuitdedicatedlayer</li>
     <li>aoba.exosuit.framework</li>

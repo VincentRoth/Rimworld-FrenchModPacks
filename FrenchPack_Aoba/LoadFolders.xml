@@ -245,8 +245,6 @@
     <li IfModActive="excalibar.cotecraftable">1.7/T/54ee6c</li>
     <!-- excalibar.dmscraftable -->
     <li IfModActive="excalibar.dmscraftable">1.7/T/c4fd53</li>
-    <!-- rhodacordex.enemy.mobiledragoon.restored -->
-    <li IfModActive="rhodacordex.enemy.mobiledragoon.restored">1.7/T/43dc37</li>
     <!-- rhodacordex.enemy.mobiledragoon.restored17 -->
     <li IfModActive="rhodacordex.enemy.mobiledragoon.restored17">1.7/T/df8191</li>
     <!-- aoba.exosuit.framework -->
@@ -343,8 +341,6 @@
     <li IfModActive="xmb.ancientthreat.mo" IfModActiveAll="ferny.progressionattire">1.7/T/2773c3</li>
     <!-- aoba.fortress.industrial avec ceteam.combatextended -->
     <li IfModActive="ceteam.combatextended" IfModActiveAll="aoba.fortress.industrial">1.7/T/2a99e1</li>
-    <!-- commun rhodacordex.enemy.mobiledragoon.restored + rhodacordex.enemy.mobiledragoon.restored17 -->
-    <li IfModActive="rhodacordex.enemy.mobiledragoon.restored,rhodacordex.enemy.mobiledragoon.restored17">1.7/T/2e3e16</li>
     <!-- commun aoba.deadmanswitch.core + cephalopod.deadmanswitch.synthriada -->
     <li IfModActive="aoba.deadmanswitch.core,cephalopod.deadmanswitch.synthriada">1.7/T/2f7de8</li>
     <!-- aoba.deadmanswitch.mobiledragoon avec aoba.deadmanswitch.core -->
