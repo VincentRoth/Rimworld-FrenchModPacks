@@ -8,7 +8,7 @@
       - Syntaxe : raccourcis non développés (§, }P{), {X_gender ? ...} sans « : », accolades ou crochets
         non appariés, « S'[X_pronoun] » (donnerait « S'elle »), « [X_objective] a » (donnerait « la a »),
         TODO laissé dans un texte ;
-      - Termes : vie-morte, stellique, cataphractaire, pion, méca, mechanitor ou mécanitor (officiel : méchanitor), « mécha » hors famille Aoba,
+      - Termes : vie-morte, stellique, cataphractaire, pion, méca (sauf mods où le glossaire le valide), mechanitor ou mécanitor (officiel : méchanitor), « mécha » hors famille Aoba,
         message des navettes au masculin, tiret long ;
       - Majuscules des libellés (label en majuscule, hors types affichés tels quels, Conventions §2) ;
       - Descriptions de recherche à l'infinitif, jobString au nom (« Fabrication de… ») ;
@@ -16,7 +16,7 @@
       - Formes des PawnKind : pluriel identique au singulier, féminin identique au masculin ;
       - Scénarios (07/12/2026) : nom (label, scenario.name) en minuscule ; scenario.name différent de label ;
       - Termes lus dans l'anglais (commentaire « EN: ») : « void » traduit « vide » (officiel Anomaly : néant ;
-        le vide spatial reste « vide », à garder) ; « ancient » traduit « antique » (« ancien » ; Antiquité,
+        le vide spatial reste « vide » : anglais qui parle de l'espace et symboles de gènes ignorés) ; « ancient » traduit « antique » (« ancien » ; Antiquité,
         religions et « Danger antique » officiel exceptés) ;
       - Glossaire (07/12/2026) : terme de plusieurs mots du Glossaire.csv (validé ou officiel) présent dans
         l'anglais, dont le terme français manque dans la traduction. Chaque ligne ne vaut que pour les mods
@@ -163,6 +163,11 @@ function Get-Scope([string]$mods) {
     return $set
 }
 $glossRows = @(Import-Csv (Join-Path $root 'Glossaire.csv') -Delimiter ';' -Encoding UTF8)
+# « méca » validated in the glossary for some mods (« neurofibre méca », EBSG « mécas ×»): not flagged there
+$mecaOk = @{}
+foreach ($g in $glossRows) {
+    if ($g.statut -in 'validé', 'officiel' -and $g.francais -match '(?i)\bmécas?\b') { $s = Get-Scope $g.mods; if ($s) { foreach ($m in $s.Keys) { $mecaOk[$m] = 1 } } }
+}
 foreach ($g in $glossRows) {
     if ($g.statut -notin 'validé', 'officiel') { continue }
     # French that is a note rather than a term (« noms validés le 30/11… », « carrelage marbré en {matériau} »)
@@ -347,7 +352,7 @@ foreach ($md in $mods) {
             if ($v -cmatch '\bTODO\b') { Add-Finding 'Syntaxe' 'TODO dans un texte' $mod $type $rel $k $v }
             # terms
             foreach ($tr in $termRules) {
-                if ($v -match $tr.r) { if ($tr.n -eq 'tiret long') { Add-Finding 'Tiret long' $tr.n $mod $type $rel $k $v } else { Add-Finding 'Termes' $tr.n $mod $type $rel $k $v } }
+                if ($v -match $tr.r) { if ($mecaOk[$mod] -and $tr.n -like 'méca *') { continue }; if ($tr.n -eq 'tiret long') { Add-Finding 'Tiret long' $tr.n $mod $type $rel $k $v } else { Add-Finding 'Termes' $tr.n $mod $type $rel $k $v } }
             }
             if (-not $isAoba -and $v -match '(?i)\bméchas?\b') { Add-Finding '« mécha » hors série Aoba' 'mécha hors famille Aoba (mécanoïde)' $mod $type $rel $k $v }
             if ($field -eq 'cooldownEndedMessage' -and $v -match 'prêt') { Add-Finding 'Termes' 'navette : tournure neutre « peut de nouveau décoller »' $mod $type $rel $k $v }
@@ -394,7 +399,10 @@ foreach ($md in $mods) {
                     $v -notmatch '(?i)\b(?:grecs?|grecques?|romains?|romaines?|égyptiens?|égyptiennes?|antiquité|classiques?|perses?|babylonien\w*|grèce|rome|égypte|\w+[iï]smes?)\b|\bantiques? (?:grecs?|grecques?|romains?|romaines?)|\bdangers? antiques?|à l''antique|\bcultures? antiques?') {
                     Add-Finding 'Termes' 'ancient traduit « antique » (« ancien », sauf Antiquité : « grec antique »)' $mod $type $rel $k $v
                 }
-                if ($en -match '(?i)\bvoid\b' -and $v -match '(?i)\bvides?\b') {
+                # void: « néant » is Anomaly's void (monolith, cult, grey dimension); the void of space stays « vide »,
+                # and gene symbols (xenotype name fragments) are not checked
+                if ($en -match '(?i)\bvoid\b' -and $v -match '(?i)\bvides?\b' -and $k -notmatch '\.symbolPack\.' -and
+                    $en -notmatch '(?i)\b(?:space|stars?|vacuum|gravship|comet|asteroids?|hull|spacecraft)\b') {
                     Add-Finding 'Termes' 'void traduit « vide » (officiel Anomaly : néant)' $mod $type $rel $k $v
                 }
                 # validated glossary terms: the English term is in the text, its French term is not
