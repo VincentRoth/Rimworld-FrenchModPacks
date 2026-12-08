@@ -24,7 +24,7 @@ Régénérer (≈ 3 min ; 10 à 15 min de plus si de nouveaux mods doivent être
 ```
 powershell -NoProfile -ExecutionPolicy Bypass -File .\Inventaire\New-Inventaire.ps1
 ```
-`-SkipScan` réutilise le dernier scan ; `-SkipMeasure` ne relance pas l'extracteur. Le script lit ModsConfig.xml, le workshop, le dossier Mods du jeu, `mods_audit\mods_inventaire.csv` et `Families.json`. Il n'écrit que dans ce dossier. L'extracteur y est lancé avec `--out work\mesures\…`, jamais vers `TranslationExtractTool\out\` ni vers un mod.
+`-SkipScan` réutilise le dernier scan ; `-SkipMeasure` ne relance pas l'extracteur. Le script lit ModsConfig.xml, le workshop, le dossier Mods du jeu, `mods_audit\mods_inventaire.csv` et `Families.json`. Il n'écrit que dans ce dossier. L'extracteur y est lancé avec `--out work\mesures\…`, jamais vers `TranslationExtractTool\out\` ni vers un mod. Depuis le 08/12/2026, un mod avec français embarqué mais sans mesure de l'extracteur (inactif d'une série, gardé par `Choix_familles.csv`) est mesuré d'après le `report.txt` de son extraction dans `out` (section « Traduction déjà fournie »), au lieu de rester « couverture à mesurer » : un mod à jour (≥ 95 %) est alors exclu, sauf s'il est dans `Inclusions.csv`.
 
 ## Règles
 

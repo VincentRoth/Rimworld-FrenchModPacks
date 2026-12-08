@@ -99,6 +99,19 @@ foreach ($log in Get-ChildItem $measureDir -File | Where-Object Extension -eq '.
     if ($m.Success) { $measured[$id] = [pscustomobject]@{ done = [int]$m.Groups[1].Value; total = [int]$m.Groups[2].Value; unused = $unused } }
     elseif ($o.Success) { $measured[$id] = [pscustomobject]@{ done = -1; total = [int]$o.Groups[1].Value; unused = 0 } }
 }
+# Mod avec français embarqué mais sans mesure ci-dessus (inactif d'une série, mod de traduction gardé par choix manuel...) :
+# la couverture est lue dans le report.txt de son extraction dans out\ (section « Traduction déjà fournie »), si elle existe.
+foreach ($r in $inv) {
+    if (-not $r.frDossiers -or $measured[$r.packageId]) { continue }
+    $rep = Join-Path (Join-Path $outRoot $r.packageId) 'report.txt'
+    if (-not (Test-Path $rep)) { continue }
+    $txt = Get-Content $rep -Raw -Encoding UTF8
+    $m = [regex]::Match($txt, 'Couverture des textes extraits : (\d+)/(\d+)')
+    if (-not $m.Success) { continue }
+    $u = [regex]::Match($txt, 'aucune entrée extraite \(obsolètes ou noms différents\) : (\d+)')
+    $measured[$r.packageId] = [pscustomobject]@{ done = [int]$m.Groups[1].Value; total = [int]$m.Groups[2].Value; unused = $(if ($u.Success) { [int]$u.Groups[1].Value } else { 0 }) }
+}
+
 # mods déjà extraits dans out\ : nombre exact d'entrées
 $outCount = @{}
 foreach ($d in Get-ChildItem $outRoot -Directory -ErrorAction SilentlyContinue) {
