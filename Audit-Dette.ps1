@@ -93,7 +93,7 @@ if (Test-Path $keptFile) {
 $capsTypes = @{}
 foreach ($t in @('WorkTypeDef','StatCategoryDef','ConceptDef','ScenarioDef','StorytellerDef','FactionDef','DifficultyDef',
         'TipSetDef','BackstoryDef','Vehicles.UpgradeTreeDef','Vehicles.VehicleTurretDef','Vehicles.IndicatorDef',
-        'Exosuit.SlotDef','WalkerGear.SlotDef','Fortified.FFF_CamoDef','XmlExtensions.SettingsMenuDef',
+        'Exosuit.SlotDef','WalkerGear.SlotDef','Fortified.FFF_CamoDef','Fortified.CompanyDef','XmlExtensions.SettingsMenuDef',
         'ModSettingsFramework.ModOptionCategoryDef','USAC.USACProductDef','VBE.BackgroundImageDef',
         'Sandy_Detailed_RPG_Inventory.ItemSlotDef','PawnTableDef','AchievementsExpanded.AchievementDef',
         'AchievementsExpanded.AchievementTabDef','AlphaPrefabs.PrefabCategoryDef','VSEWW.ModifierDef',
