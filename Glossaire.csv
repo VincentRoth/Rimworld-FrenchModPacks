@@ -285,7 +285,7 @@ waybill / intel map / confidential / dilapidated map;bordereau de livraison / ca
 CPU / GPU / HDD;processeur / carte graphique / disque dur;objet;;Ancient urban ruins;;validé;23/11/2026;;
 metalblood / integrated parasite armor / rampage parasite;ferrosang / armure parasitaire intégrée / parasites de rage;implant, drogue;;Ancient urban ruins;;validé;23/11/2026;;
 surgical bag / survival kit / first aid kit / hemostatic agent;trousse chirurgicale / trousse de survie / trousse de secours / agent hémostatique;objet;;Ancient urban ruins;;validé;23/11/2026;;
-wave rifle / low visibility / general machine gun;fusil Val / discret / mitrailleuse polyvalente;arme;;Ancient urban ruins;;validé;23/11/2026;noms propres gardés : Rattler, Copperhead, Vintorez, Mjölnir, Spear;
+armes d'Ancient Urban Ruins (désignations réelles : ASVAL, AK101, MK17, SR25…);désignations gardées, graphie usuelle (AS Val, AK-101, Mk 17, SR-25, M4A1 SOPMOD II), libellés de tir alignés sur le nom;arme;;Ancient urban ruins;;validé;08/12/2026;remplace les noms descriptifs du 23/11 (fusil Val, discret, mitrailleuse polyvalente, Rattler, Copperhead, Vintorez, Mjölnir), retirés par le mod;
 concealed / defensive rig, assault dress, fully enclosed helmet;gilet blindé discret / défensif, tenue d'assaut, casque intégral;vêtement;;Ancient urban ruins;;validé;23/11/2026;;
 level schedule / permitted floors / sleeping, working, joy level;étages / étages autorisés / Sommeil, Travail, Loisirs : {0};interface;onglet du bas (level = étage d'immeuble);Ancient urban ruins;;validé;23/11/2026;;
 aurelian;aurélien;roche;"sols : « en aurélien » ; à reprendre dans le mod d'origine";Gulden Biome, Flooring Floors;;validé;23/11/2026;;
@@ -969,3 +969,5 @@ pale scourge / pale trolls;fléau pâle / trolls pâles;condition, créature;;Da
 strange stone formation;étrange formation rocheuse;objet de carte;;Dark Ages : Beasts and Monsters;;validé;06/12/2026;;
 ravaged armor;armure ravagée;affection;;VPE - Ravager Reimagined;;validé;06/12/2026;;
 mechs work (bouton);travail des mécas;interface;"bouton de la barre du bas (onglet de travail des mécanoïdes) ; « méca » faute de place, « mécanoïde » dans l'infobulle";WVC - Work Modes;;validé;08/12/2026;remplace « méchas » (jamais « mécha » hors série Aoba);
+automatroid / mechanical body / robot (DMS Upgrades);automatroïde;général;"unité visée par les améliorations de DMS Upgrades (« More modifications for DMS automatroids ») ; les mots génériques de l'anglais désignent la même unité";DMS Upgrades;;validé;08/12/2026;remplace « mécha » (traduction faite sur le chinois);
+overclock / overclocked;surcadencer / surcadencé;terme;"pousser un appareil, un muscle artificiel ou un esprit au-delà de son régime ; distinct de « surcharge » (overload), mécanisme de CeleTech";DMS Upgrades, CeleTech Arsenal Expanded;;validé;08/12/2026;« esprit surcadencé » (trait CeleTech) remplace « esprit surchargé »;

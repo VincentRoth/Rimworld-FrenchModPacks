@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="ACGrantsXP"]//li[normalize-space(label)="Should Dubs Bad Hygiene recipes give XP?"]/label</xpath>
+    <value><label>Les recettes de Dubs Bad Hygiene donnent-elles de l'XP ?</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="ACGrantsXP"]//li[normalize-space(label)="Should Vanilla Plants Expanded - More Plants recipes give XP?"]/label</xpath>
+    <value><label>Les recettes de Vanilla Plants Expanded - More Plants donnent-elles de l'XP ?</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="ACGrantsXP"]//li[normalize-space(label)="Should Vanilla Gravship Expanded - Chapter 1 recipes give XP?"]/label</xpath>
+    <value><label>Les recettes de Vanilla Gravship Expanded - Chapter 1 donnent-elles de l'XP ?</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="ACGrantsXP"]//li[normalize-space(label)="Should Cloth Production recipes give XP?"]/label</xpath>
+    <value><label>Les recettes de Cloth Production donnent-elles de l'XP ?</label></value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <success>Always</success>
+    <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="ACGrantsXP"]//li[normalize-space(label)="Should Vanilla Iron and Steel (Continued) recipes give XP?"]/label</xpath>
+    <value><label>Les recettes de Vanilla Iron and Steel (Continued) donnent-elles de l'XP ?</label></value>
+  </Operation>
+</Patch>

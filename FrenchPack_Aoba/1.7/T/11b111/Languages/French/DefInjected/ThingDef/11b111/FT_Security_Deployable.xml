@@ -118,8 +118,7 @@
   <!-- EN: infantry autocannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: infantry heavy machine gun -->
-  <FT_InfantryAutoCannon.label>mitrailleuse lourde d'infanterie</FT_InfantryAutoCannon.label>
+  <FT_InfantryAutoCannon.label>canon automatique d'infanterie</FT_InfantryAutoCannon.label>
 
   <!-- EN: An air-cooled heavy gun mounted on tripod. It's quite heavy but accurate and powerful, Necessitates a gunner for its operation and deployment. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
@@ -128,8 +127,7 @@
   <!-- EN: infantry autocannon -->
   <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point | Texte remplacé : texte de la traduction anglaise du mod (Languages/English/DefInjected), qui remplace en jeu celui du XML -->
   <!-- Limite souple (nom d'objet, indicative) : ~27 car. (EN: 19) max=27 soft -->
-  <!-- ATTENTION : texte EN modifié depuis la traduction. Ancien EN: infantry heavy machine gun -->
-  <FT_Gun_InfantryAutoCannon.label>mitrailleuse lourde d'infanterie</FT_Gun_InfantryAutoCannon.label>
+  <FT_Gun_InfantryAutoCannon.label>canon automatique d'infanterie</FT_Gun_InfantryAutoCannon.label>
 
   <!-- EN: A portable heavy machine gun designed for anti armor and long range suppress. -->
   <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->

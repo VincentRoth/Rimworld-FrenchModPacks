@@ -1,40 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Anima Attunement -->
+  <!-- EN: Animattunement -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <AnimaAttunedSTNL.label>harmonisation anima</AnimaAttunedSTNL.label>
 
-  <!-- EN: This person is attuned to an Anima tree. -->
+  <!-- EN: Every hour, this Animancer will increase the maturity of immature anima grass in the region by 10% of their current psychic sensitivity. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AnimaAttunedSTNL.description>Cette personne est en harmonie avec un arbre anima.</AnimaAttunedSTNL.description>
+  <AnimaAttunedSTNL.description>Toutes les heures, cet animancien fait mûrir l'herbe anima immature de la région de 10 % de sa sensibilité psychique actuelle.</AnimaAttunedSTNL.description>
 
-  <!-- EN: This pawn is attuned to an Anima tree. -->
-  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
-  <AnimaAttunedSTNL.descriptionShort>Ce personnage est en harmonie avec un arbre anima.</AnimaAttunedSTNL.descriptionShort>
-
-  <!-- EN: Anima Attunement -->
+  <!-- EN: Animattunement -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
   <AnimaAttunedSTNL.labelNoun>harmonisation anima</AnimaAttunedSTNL.labelNoun>
 
-  <!-- EN: Anima-Mind -->
+  <!-- EN: Animind -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <AnimaMindSTNL.label>esprit anima</AnimaMindSTNL.label>
 
-  <!-- EN: This person has linked their mind to an Anima tree, giving them enhanced consciousness and psychic sensitivity. -->
+  <!-- EN: This creature's mind is attuned to the ambient flow of anima energy, having anima grass in the region will drastically increase its psychic sensitivity. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AnimaMindSTNL.description>Cette personne a lié son esprit à un arbre anima, ce qui renforce sa conscience et sa sensibilité psychique.</AnimaMindSTNL.description>
+  <AnimaMindSTNL.description>L'esprit de cette créature est accordé au flux ambiant d'énergie anima : l'herbe anima de la région augmente fortement sa sensibilité psychique.</AnimaMindSTNL.description>
 
-  <!-- EN: This person has linked their mind to an Anima tree, giving them enhanced consciousness and psychic sensitivity. -->
-  <!-- Contexte: HediffDef : texte d'affection (onglet Santé, lettres) -->
-  <AnimaMindSTNL.descriptionShort>Cette personne a lié son esprit à un arbre anima, ce qui renforce sa conscience et sa sensibilité psychique.</AnimaMindSTNL.descriptionShort>
-
-  <!-- EN: Anima-Mind -->
+  <!-- EN: Animind -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
   <AnimaMindSTNL.labelNoun>esprit anima</AnimaMindSTNL.labelNoun>
 
   <!-- EN: Mind reaped -->
@@ -51,18 +43,22 @@
   <!-- Limite: ~17 car. (EN: 11) max=17 -->
   <AnimareapedSTNL.labelNoun>esprit récolté</AnimareapedSTNL.labelNoun>
 
-  <!-- EN: Second-Mind -->
+  <!-- EN: Anima awakening -->
   <!-- Contexte: HediffDef : nom de l'affection/prothèse (onglet Santé, infobulle de la partie du corps) -->
-  <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <AnimareaperSTNL.label>second esprit</AnimareaperSTNL.label>
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AnimareaperSTNL.label>éveil anima</AnimareaperSTNL.label>
 
-  <!-- EN: This Animancer has absorbed energy from a creature. -->
+  <!-- EN: This Animancer has absorbed energy from a creature, and is now using it to empower themselves. -->
   <!-- Contexte: HediffDef : description (infobulle de l'onglet Santé) -->
-  <AnimareaperSTNL.description>Cet animancien a absorbé l'énergie d'une créature.</AnimareaperSTNL.description>
+  <AnimareaperSTNL.description>Cet animancien a absorbé l'énergie d'une créature et s'en sert pour se renforcer.</AnimareaperSTNL.description>
 
-  <!-- EN: Second-Mind -->
+  <!-- EN: Anima awakening -->
   <!-- Contexte: HediffDef : nom commun (« une {0} », lettre/journal) | Texte absent du XML : forme absente du XML (repris de label) -->
-  <!-- Limite: ~17 car. (EN: 11) max=17 -->
-  <AnimareaperSTNL.labelNoun>second esprit</AnimareaperSTNL.labelNoun>
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <AnimareaperSTNL.labelNoun>éveil anima</AnimareaperSTNL.labelNoun>
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AnimaAttunedSTNL.descriptionShort>Ce personnage est en harmonie avec un arbre anima.</AnimaAttunedSTNL.descriptionShort> EN: This pawn is attuned to an Anima tree. -->
+
+  <!-- OBSOLETE (clé disparue de l'extraction) : <AnimaMindSTNL.descriptionShort>Cette personne a lié son esprit à un arbre anima, ce qui renforce sa conscience et sa sensibilité psychique.</AnimaMindSTNL.descriptionShort> EN: This person has linked their mind to an Anima tree, giving them enhanced consciousness and psychic sensitivity. -->
 
 </LanguageData>
