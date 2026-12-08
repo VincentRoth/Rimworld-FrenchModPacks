@@ -683,13 +683,13 @@ tweak (mods de réglages);ajustement;terme;FSF Tweaks et Tweaks Galore;FSF Tweak
 skyfaller;chute du ciel;terme;pas d'officiel;FSF Tweaks;;validé;30/11/2026;;
 initiate lovin;initiative amoureuse;gène;description : faire l'amour;FSF Tweaks;;validé;30/11/2026;;
 twin birth;gémellité;gène;;FSF Tweaks;;validé;30/11/2026;;
-linkables / chat on comms / pathing cost;éléments reliables / bavarder en com / coût de passage;terme;;FSF Tweaks;;validé;30/11/2026;;
+linkables / chat on comms / pathing cost;annexes / bavarder en com / coût de passage;terme;;FSF Tweaks, Relevant Stats in Description;;validé;30/11/2026;linkables : « annexes » comme Better Architect (08/12/2026, remplace « éléments reliables »);
 highmate;psycharmeur;xénotype;officiel Biotech, Anthrosonae : psycharmeurs filles-chats;FSF Tweaks;;validé;30/11/2026;;
 meditation focus (objet) / meditation focus strength (curseur);foyer de méditation / puissance de méditation;terme;décision de l'utilisateur du 30/11/2026 pour le curseur;FSF Tweaks;;validé;30/11/2026;;
 gloomlight / darklight;lueur sombre / lumière tamisée;objet;darklight officiel;Tweaks Galore;;validé;30/11/2026;;
-tainted apparel / flatten / favor / dignified meditation / restock;vêtements souillés / aplanir / faveur / méditation digne / réassort;terme;techprint gardé;Tweaks Galore;;validé;30/11/2026;;
+tainted apparel / flatten / favor / dignified meditation / restock;vêtements souillés / aplanir / faveur / méditation digne / réapprovisionnement;terme;techprints = schémas techniques (officiel);Tweaks Galore, Trading Options;réapprovisionnement, schémas techniques;validé;30/11/2026;restock et techprints alignés sur l'officiel le 08/12/2026 (remplacent « réassort » et « techprint » gardé);
 Megasloth to Megatherium;gardé en anglais;terme;l'officiel français dit déjà mégathérium (megasloth);Tweaks Galore;;validé;30/11/2026;;
-mudstone / sky steel / sanity;argilite / acier céleste / santé mentale;terme;;MMMM;;validé;30/11/2026;;
+mudstone / sky steel / sanity;argilite / acier céleste / santé mentale;terme;sky steel = ressource d'Alpha Animals (AA_SkySteel);Alpha Animals, MMMM, VFE Factory;;validé;30/11/2026;;
 highthrall;haut-thrall;terme;thrall gardé comme dans le glossaire VPE;MMMM;;validé;30/11/2026;;
 Passive Skill / Passive: X / Talent 1: X;Compétence passive / Passif : X / Talent 1 : X;terme;préfixes des capacités des voies;VPE Arknights, Oripathy, Ragnarok;;validé;30/11/2026;;
 Arknights operators (Wis'adel, W, Civilight Eterna, Amiya, Ines, Mudrock, Silence, Shining, Saileach, Kal'tsit, Crownslayer, Meteor, Ascalon, Mon3tr);gardés;nom propre;voies (labels avec majuscule), Amiya (Guard) = Amiya (garde);VPE - Arknights;;validé;30/11/2026;;
@@ -971,3 +971,12 @@ ravaged armor;armure ravagée;affection;;VPE - Ravager Reimagined;;validé;06/12
 mechs work (bouton);travail des mécas;interface;"bouton de la barre du bas (onglet de travail des mécanoïdes) ; « méca » faute de place, « mécanoïde » dans l'infobulle";WVC - Work Modes;;validé;08/12/2026;remplace « méchas » (jamais « mécha » hors série Aoba);
 automatroid / mechanical body / robot (DMS Upgrades);automatroïde;général;"unité visée par les améliorations de DMS Upgrades (« More modifications for DMS automatroids ») ; les mots génériques de l'anglais désignent la même unité";DMS Upgrades;;validé;08/12/2026;remplace « mécha » (traduction faite sur le chinois);
 overclock / overclocked;surcadencer / surcadencé;terme;"pousser un appareil, un muscle artificiel ou un esprit au-delà de son régime ; distinct de « surcharge » (overload), mécanisme de CeleTech";DMS Upgrades, CeleTech Arsenal Expanded;;validé;08/12/2026;« esprit surcadencé » (trait CeleTech) remplace « esprit surchargé »;
+search radar / strike command center / passive acoustic radar / launch rail / sea launch platform / sea platform / firing solutions;radar de veille / centre de commandement des frappes / radar acoustique passif / rampe de lancement / plateforme de lancement en mer / plateforme maritime / solutions de tir;bâtiment;noms d'opérations : « Opération [nom] [complément] », compléments invariables (« de fer », « pourpre », « du tonnerre »);DMS Expedition, Aoba Framework;;validé;08/12/2026;« miroir acoustique » abandonné;
+snapping tadpole / froglet / ironcasket beetle / goldilox;têtard claqueur / crapelet / scarabée cercueil-de-fer / goldilox (pluriel goldiloxes);créature;;Dark Ages : Beasts and Monsters;;validé;08/12/2026;;
+animal tantrum / alpha fighting;crise de colère animale / combat de dominance;terme;tantrum = crise de colère (officiel);Vanilla Ranching Expanded, VFE Core;;validé;08/12/2026;;
+fleshling (VGE);avorton de chair;créature;"créature de Vanilla Gravship Expanded, reprise par Vanilla Aspirations ; « créature de chair » reste pour flesh creature";VGE, Vanilla Aspirations Expanded;;validé;08/12/2026;remplace le provisoire « créature de chair » du lot A (02/12);
+ocularkin;oculien;xénotype;;Alpha Genes;;validé;08/12/2026;;
+vanometric;vanométrique;adjectif;;VFE Power, Vanometric Generator, Vanilla Furniture Expanded Pack, Alpha Props;;validé;08/12/2026;;générique
+fleshbeast;abomination de chair;créature;officiel Anomaly;Alpha Animals, VPE Fleshshaper, Progression Bionics, ProgressionLess Bionics;abomination de chair;validé;08/12/2026;« bête de chair » écarté;
+nuzzle;câliner;interaction;l'officiel dit « renifler » (interaction) et « caressé » (pensée) : écart voulu, plus naturel et cohérent dans nos mods;VFE Core, Alpha Animals, Character Development, Tweaks Galore, VGE;renifler;validé;08/12/2026;choix de l'utilisateur;
+chunk (stone, officiel);gravats en X (objet) / morceau de roche (description) / morceaux (catégorie);objet;officiel Core : ChunkGranite = « gravats en granite », catégorie Chunks = « morceaux »;Gravtech, FSF Tweaks;gravats en granite;validé;08/12/2026;« gravats de vaccolithe » conforme, rien à changer;

@@ -20,7 +20,7 @@
   <InstallAdvancedBionicArm.description>Installe un bras bionique avancé.</InstallAdvancedBionicArm.description>
   <!-- EN: Installing advanced bionic arm. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAdvancedBionicArm.jobString>Installe le bras bionique avancé.</InstallAdvancedBionicArm.jobString>
+  <InstallAdvancedBionicArm.jobString>Installe un bras bionique avancé.</InstallAdvancedBionicArm.jobString>
   <!-- EN: assemble advanced bionic leg -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~39 car. (EN: 28) max=39 soft -->
@@ -40,7 +40,7 @@
   <InstallAdvancedBionicLeg.description>Installe une jambe bionique avancée.</InstallAdvancedBionicLeg.description>
   <!-- EN: Installing advanced bionic leg. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAdvancedBionicLeg.jobString>Installe la jambe bionique avancée.</InstallAdvancedBionicLeg.jobString>
+  <InstallAdvancedBionicLeg.jobString>Installe une jambe bionique avancée.</InstallAdvancedBionicLeg.jobString>
   <!-- EN: assemble advanced bionic hand -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
@@ -60,7 +60,7 @@
   <InstallAdvancedBionicHand.description>Installe une main bionique avancée.</InstallAdvancedBionicHand.description>
   <!-- EN: Installing advanced bionic hand. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAdvancedBionicHand.jobString>Installe la main bionique avancée.</InstallAdvancedBionicHand.jobString>
+  <InstallAdvancedBionicHand.jobString>Installe une main bionique avancée.</InstallAdvancedBionicHand.jobString>
   <!-- EN: assemble advanced bionic foot -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
   <!-- Limite souple (nom d'objet, indicative) : ~40 car. (EN: 29) max=40 soft -->
@@ -80,4 +80,4 @@
   <InstallAdvancedBionicFoot.description>Installe un pied bionique.</InstallAdvancedBionicFoot.description>
   <!-- EN: Installing advanced bionic foot. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallAdvancedBionicFoot.jobString>Installe le pied bionique avancé.</InstallAdvancedBionicFoot.jobString></LanguageData>
+  <InstallAdvancedBionicFoot.jobString>Installe un pied bionique avancé.</InstallAdvancedBionicFoot.jobString></LanguageData>

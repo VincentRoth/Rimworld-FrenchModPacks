@@ -12,7 +12,7 @@
 
   <!-- EN: Installing golden eye. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallGoldenEye.jobString>Installe l'œil doré.</InstallGoldenEye.jobString>
+  <InstallGoldenEye.jobString>Installe un œil doré.</InstallGoldenEye.jobString>
 
   <!-- EN: install light receptor -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -25,7 +25,7 @@
 
   <!-- EN: Installing light receptor. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallLightReceptor.jobString>Installe le récepteur de lumière.</InstallLightReceptor.jobString>
+  <InstallLightReceptor.jobString>Installe un récepteur de lumière.</InstallLightReceptor.jobString>
 
   <!-- EN: install replacement spine -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -38,7 +38,7 @@
 
   <!-- EN: Installing a replacement spine. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallSimpleSpine.jobString>Installe la colonne de remplacement.</InstallSimpleSpine.jobString>
+  <InstallSimpleSpine.jobString>Installe une colonne de remplacement.</InstallSimpleSpine.jobString>
 
   <!-- EN: Installs a prosthetic hand. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
@@ -67,7 +67,7 @@
 
   <!-- EN: Installing hydraulic jaw. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallHydraulicJaw.jobString>Installe la mâchoire hydraulique.</InstallHydraulicJaw.jobString>
+  <InstallHydraulicJaw.jobString>Installe une mâchoire hydraulique.</InstallHydraulicJaw.jobString>
 
   <!-- EN: install artificial nose -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -80,7 +80,7 @@
 
   <!-- EN: Installing artificial nose. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallArtificialNose.jobString>Installe le nez artificiel.</InstallArtificialNose.jobString>
+  <InstallArtificialNose.jobString>Installe un nez artificiel.</InstallArtificialNose.jobString>
 
   <!-- EN: install scyther blade -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -93,7 +93,7 @@
 
   <!-- EN: Installing scyther blade. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallScytherBlade.jobString>Installe la lame de faucheur.</InstallScytherBlade.jobString>
+  <InstallScytherBlade.jobString>Installe une lame de faucheur.</InstallScytherBlade.jobString>
 
   <!-- EN: remove scyther blade -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -102,10 +102,10 @@
 
   <!-- EN: Remove the scyther blade implant. -->
   <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
-  <EPIA_RemoveScytherBlade.description>Retire l'implant de lame de faucheur.</EPIA_RemoveScytherBlade.description>
+  <EPIA_RemoveScytherBlade.description>Retire un implant de lame de faucheur.</EPIA_RemoveScytherBlade.description>
 
   <!-- EN: Removing scyther blade. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <EPIA_RemoveScytherBlade.jobString>Retire la lame de faucheur.</EPIA_RemoveScytherBlade.jobString>
+  <EPIA_RemoveScytherBlade.jobString>Retire une lame de faucheur.</EPIA_RemoveScytherBlade.jobString>
 
 </LanguageData>

@@ -39,7 +39,7 @@
   <Operation Class="PatchOperationReplace">
     <success>Always</success>
     <xpath>Defs/XmlExtensions.SettingsMenuDef[defName="FrozenSnowFoxTweaksSettings"]//li[normalize-space(text)="Changes linkables to have a maximum connection distance of 50 tiles, removes the line of sight requirement and removes the must be placed adjacent requirement.\nNote: The adjacent change is only for certain linkables like Vitals Monitors."]/text</xpath>
-    <value><text>Donne aux éléments reliables une distance de connexion maximale de 50 cases, supprime l'exigence de ligne de vue et celle d'être placés à côté de l'élément.\nRemarque : le changement d'adjacence ne concerne que certains éléments reliables, comme les moniteurs de signes vitaux.</text></value>
+    <value><text>Donne aux annexes une distance de connexion maximale de 50 cases, supprime l'exigence de ligne de vue et celle d'être placées à côté de l'élément.\nRemarque : le changement d'adjacence ne concerne que certaines annexes, comme les moniteurs de signes vitaux.</text></value>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <success>Always</success>

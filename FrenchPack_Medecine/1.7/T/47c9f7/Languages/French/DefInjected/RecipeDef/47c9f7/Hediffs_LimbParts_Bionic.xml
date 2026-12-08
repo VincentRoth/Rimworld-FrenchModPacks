@@ -12,7 +12,7 @@
 
   <!-- EN: Installing bionic internal support. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallBionicInternalSupport.jobString>Installe le support interne bionique.</InstallBionicInternalSupport.jobString>
+  <InstallBionicInternalSupport.jobString>Installe un support interne bionique.</InstallBionicInternalSupport.jobString>
 
   <!-- EN: install bionic arm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -28,7 +28,7 @@
   <!-- EN: Installing bionic arm. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <!-- FR du jeu de base : Installe un bras bionique. -->
-  <InstallBionicArm.jobString>Installe le bras bionique.</InstallBionicArm.jobString>
+  <InstallBionicArm.jobString>Installe un bras bionique.</InstallBionicArm.jobString>
 
   <!-- EN: install bionic forearm -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -41,7 +41,7 @@
 
   <!-- EN: Installing bionic forearm. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
-  <InstallBionicForearm.jobString>Installe l'avant-bras bionique.</InstallBionicForearm.jobString>
+  <InstallBionicForearm.jobString>Installe un avant-bras bionique.</InstallBionicForearm.jobString>
 
   <!-- EN: install bionic leg -->
   <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
@@ -57,6 +57,6 @@
   <!-- EN: Installing bionic leg. -->
   <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
   <!-- FR du jeu de base : Installe une jambe bionique. -->
-  <InstallBionicLeg.jobString>Installe la jambe bionique.</InstallBionicLeg.jobString>
+  <InstallBionicLeg.jobString>Installe une jambe bionique.</InstallBionicLeg.jobString>
 
 </LanguageData>

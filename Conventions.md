@@ -87,8 +87,8 @@ L'officiel nomme les onglets par des **noms**, en minuscules : « structures »,
 
 | Champ | Forme officielle | Exemple officiel |
 |---|---|---|
-| `RecipeDef.label` | infinitif, minuscule | « installer un cœur surrénal » |
-| `RecipeDef.jobString` | 3e personne du présent, majuscule, point final (« Fabrique » 83, « Installe » 53, « Retire » 28 ; forme nominale rare) | « Installe la prothèse d'orteil. » |
+| `RecipeDef.label` | infinitif, minuscule ; opérations à l'article indéfini (« installer un/une X », « retirer un/une X ») | « installer un cœur surrénal », « retirer une glande d'armure » |
+| `RecipeDef.jobString` | 3e personne du présent, majuscule, point final (« Fabrique » 83, « Installe » 53, « Retire » 28 ; forme nominale rare). Opérations à l'**article indéfini**, comme la description (« Installer un bras bionique sur un patient. ») : « Installe un » 33, « Installe une » 18, « Retire un » 17, « Retire une » 6 dans l'officiel ; l'article défini n'y apparaît que pour quelques retraits récents (« Retire la glande cutanovide », stérilet). Aligné le 08/12/2026 (844 textes) ; `Audit-Dette.ps1` le relève. | « Installe un bras bionique. », « Retire une glande d'armure. » |
 | `JobDef.reportString` | 3e personne du présent, minuscule, point final | « apporte TargetB à TargetA. » |
 | `WorkGiverDef.verb` / `.gerund` | infinitif / 3e personne, **minuscules** (inséré dans une phrase du menu) | « relâcher » / « relâche », « construire un toit » / « construit un toit » |
 | `WorkTypeDef.verb` / `.label` | majuscule (titres de l'onglet Travail) | « Nettoyer », « Construire » |
@@ -155,3 +155,20 @@ La limite indiquée par l'extracteur est un repère :
 Un dépassement de quelques caractères est accepté si raccourcir rendrait le texte artificiel.
 
 **Recherche qui porte le nom d'un bâtiment** (Progression, VFE…) : elle reprend le nom complet du bâtiment, tel qu'il est traduit dans son mod (« grand établi de forgeron électrique », « radiateur à gaz »), même au-delà de la limite du bouton de l'arbre de recherche. Pas de forme courte propre à la recherche (« grande forge »). Décision de l'utilisateur du 05/12/2026.
+
+## 9. Comportement du jeu vérifié dans le code (décompilation)
+
+Déplacé de `Dette.md` §6 le 09/12/2026. Ce qui fonde les règles ci-dessus ; à compléter à chaque nouvelle vérification.
+
+- `JobDef.reportString` (19/11/2026) : le jeu met la majuscule (`Pawn.GetJobReport()` et la file d'attente appellent `CapitalizeFirst()`). Les minuscules sont correctes.
+- Libellés des interfaces propres aux mods (19/11/2026) : résultats dans Conventions §2, « Interfaces des mods ». À vérifier de la même façon pour tout nouveau type de def propre à un mod, avant de changer sa casse.
+- `{X_gender ? … }` (22/11/2026) : résolu dans les textes formatés et dans les textes de grammaire quand le mod fournit les constantes du colon (`GrammarResolver.ResolveAllFunctions`, `RulesForPawn`).
+- Clé en double (22/11/2026) : DefInjected et Keyed, le dernier fichier chargé l'emporte (`SetOrAdd`), avec une ligne « Duplicate » dans le rapport ; pour une liste entière, le fichier est abandonné.
+- defName à point (22/11/2026) : la clé DefInjected est coupée au premier point (`path.Split('.')[0]` dans `DefInjectionPackage`), `<rep><path>` compris. Menus XML Extensions : chaque élément accepte `tKey`, `tKeyTip`, `tKeyMessage` et affiche le Keyed de la langue active s'il existe ; autres types : seul un patch qui remplace l'anglais est possible.
+- defName commençant par un chiffre : clé écrite comme balise XML invalide, tout le fichier est rejeté ; l'outil écrit `<rep>` depuis le 24/11/2026. Essayé seulement hors du jeu (`matathias.empire`) : aucun mod de `out\` n'en a besoin.
+- TKey des quêtes (24/11/2026) : `TKeySystem.BuildMappings` n'utilise que `TKeySystemHardcodedMapping` (Core et DLC) ; les attributs `TKey` des mods sont ignorés.
+- Handles de liste (24/11/2026) : `TranslationHandleUtility.NormalizedHandle` met `_` devant une valeur toute en chiffres ; une clé `stages.1` est lue comme un rang.
+- Traits au féminin (27/11/2026) : `TraitDegreeData.GetLabelFor(Gender)` renvoie `labelFemale` pour une colonne s'il est renseigné, sinon `label` (`labelMale` existe aussi, inutile : `label` est au masculin).
+- Scénarios (27/11/2026) : `ScenarioDef.PostLoad` copie `label` et `description` dans `scenario.name` / `scenario.description` avant l'injection ; la liste des scénarios affiche ces champs, une traduction de `label` seule n'y apparaît pas. Même schéma pour `SkillDef.label` (copie de `skillLabel`).
+- Defs générées (27/11/2026) : `PlayDataLoader` injecte les traductions (`InjectIntoData_BeforeImpliedDefs`) avant `GenerateImpliedDefs_PreResolve` ; recettes `Make_*`, terrains de roche, catégories de touches sont composés avec le Keyed et les libellés déjà traduits, sans clé à fournir.
+- `TradeRequest.LetterTextFavorReceiver` (24/11/2026) : « Qui doit recevoir la faveur [asker_faction_royalFavorLabel]… » est la phrase officielle ; gardée telle quelle dans Trader Ships, Better Traders Guild et Alpha Crafts (décision de l'utilisateur).

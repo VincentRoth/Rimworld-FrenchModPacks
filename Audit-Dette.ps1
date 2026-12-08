@@ -5,6 +5,8 @@
 .DESCRIPTION
     Lit TranslationExtractTool\out\<packageId>\Languages\French (lecture seule) et Families.json, et relève
     sur les entrées traduites (hors TODO et commentaires) :
+      - Encodage (08/12/2026) : texte mal décodé (UTF-8 lu en Windows-1252 : « Ã© », « Ã  », « â€™ »,
+        « Â« », « Å“ ») ou octets invalides (U+FFFD), dans les XML et les fichiers de mots (Strings\*.txt) ;
       - Syntaxe : raccourcis non développés (§, }P{), {X_gender ? ...} sans « : », accolades ou crochets
         non appariés, « S'[X_pronoun] » (donnerait « S'elle »), « [X_objective] a » (donnerait « la a »),
         TODO laissé dans un texte ;
@@ -12,6 +14,8 @@
         message des navettes au masculin, tiret long ;
       - Majuscules des libellés (label en majuscule, hors types affichés tels quels, Conventions §2) ;
       - Descriptions de recherche à l'infinitif, jobString au nom (« Fabrication de… ») ;
+      - Article des opérations (08/12/2026) : recette « installer / retirer » à l'article défini
+        (officiel : « Installe un bras bionique. », « Retire une glande d'armure. ») ;
       - Accord au genre du colon : participe après un symbole de colon, sans {X_gender ? ...} ;
       - Formes des PawnKind : pluriel identique au singulier, féminin identique au masculin ;
       - Scénarios (07/12/2026) : nom (label, scenario.name) en minuscule ; scenario.name différent de label au même anglais ;
@@ -305,6 +309,23 @@ $keptCount = 0; $keptSeen = @{}
 $cons = @{}
 $consFields = 'label', 'labelShort', 'shortLabel', 'labelPlural', 'labelNoun', 'labelNounPretty', 'pawnLabel', 'pawnsPlural', 'gerundLabel', 'verb', 'gerund'
 
+# ---------- broken encoding
+# UTF-8 bytes decoded as Windows-1252 (C3 A9 shown as two characters instead of e-acute, E2 80 99 for the apostrophe,
+# C5 93 for oe) or invalid bytes (U+FFFD). The regex is built from code points so that no typographic quote ends a PowerShell string.
+# Windows-1252 characters of the bytes 0x80-0x9F, written as code points
+$cp1252High = -join (@(0x20AC,0x201A,0x0192,0x201E,0x2026,0x2020,0x2021,0x02C6,0x2030,0x0160,0x2039,0x0152,0x017D,
+    0x2018,0x2019,0x201C,0x201D,0x2022,0x2013,0x2014,0x02DC,0x2122,0x0161,0x203A,0x0153,0x017E,0x0178) | ForEach-Object { [char]$_ })
+$mojibakeRx = [string][char]0xC3 + '[\x80-\xBF' + $cp1252High + ']|' + [char]0xC2 + '[\xA0-\xBF]|' + [char]0xE2 + [char]0x20AC + '|' + [char]0xC5 + '[' + [char]0x201C + [char]0x2019 + ']|' + [char]0xFFFD
+function Get-MojibakeDetail([string]$text) {
+    $m = [regex]::Match($text, $mojibakeRx)
+    if ($m.Value -eq [string][char]0xFFFD) { return 'octets invalides (caractère de remplacement U+FFFD)' }
+    $shown = $m.Value.Replace([string][char]0xA0, '[insécable]')
+    try {
+        $fixed = [Text.Encoding]::UTF8.GetString([Text.Encoding]::GetEncoding(1252).GetBytes($m.Value + $text.Substring($m.Index + $m.Length, [Math]::Min(1, $text.Length - $m.Index - $m.Length))))
+        return "UTF-8 lu en Windows-1252 : « $shown » (probablement « $($fixed.Substring(0,1)) »)"
+    } catch { return "UTF-8 lu en Windows-1252 : « $shown »" }
+}
+
 # ---------- scan
 $mods = Get-ChildItem $OutRoot -Directory | Where-Object { Test-Path (Join-Path $_.FullName 'Languages\French') }
 $nMods = 0; $nEntries = 0
@@ -340,6 +361,8 @@ foreach ($md in $mods) {
             if ($v -eq 'TODO' -or $v -eq '') { continue }
             $nEntries++
             $field = if ($k -match '\.([A-Za-z]+)(?:\[\d+\])?$') { $Matches[1] } else { '' }
+            # broken encoding (08/12/2026): UTF-8 read as Windows-1252 then saved again, or invalid UTF-8 bytes
+            if ($v -cmatch $mojibakeRx) { Add-Finding 'Encodage' (Get-MojibakeDetail $v) $mod $type $rel $k $v }
             # syntax
             if ($v -match '§|\}P\{') { Add-Finding 'Syntaxe' 'raccourci non développé (§, }P{)' $mod $type $rel $k $v }
             foreach ($g in [regex]::Matches($v, '\{([A-Za-z]+)_gender\s*\?([^{}]*)\}')) {
@@ -444,6 +467,10 @@ foreach ($md in $mods) {
                 Add-Finding 'Descriptions de recherche' 'infinitif en tête (officiel : « Vous permet de… »)' $mod $type $rel $k $v
             }
             if ($type -eq 'RecipeDef' -and $field -eq 'jobString' -and $v -match '^\S+(?:tion|age|ment) d') { Add-Finding 'jobString' 'nom (officiel : 3e personne « Fabrique… »)' $mod $type $rel $k $v }
+            # install / remove operations: indefinite article, as in the official majority (08/12/2026)
+            if ($type -eq 'RecipeDef' -and $field -match '^(?:label|description|jobString)$' -and $v -cmatch '^(?:[Ii]nstaller?|[Rr]etirer?) (?:le|la|les|l'')(?:\s|(?<=l'')\S)') {
+                Add-Finding 'Article des opérations' 'article défini (officiel : « Installe un / Retire une… »)' $mod $type $rel $k $v
+            }
             # gender
             if (($v -cmatch $pawnSym -or ($type -eq 'ThoughtDef' -and $field -eq 'description' -and $v -cmatch '\b(?:Je|je|J''|j'')')) -and
                 $v -notmatch '_gender \?' -and $v -match $participle) {
@@ -463,6 +490,17 @@ foreach ($md in $mods) {
                 }
                 if ($vals["$b.labelFemale"] -eq $lab) { Add-Finding 'Formes des PawnKind' 'féminin identique au masculin' $mod $type $rel "$b.labelFemale" $lab }
             }
+        }
+    }
+    # word files (Strings\**\*.txt): broken encoding only, text before the "//" comment
+    foreach ($fi in (Get-ChildItem $frDir -Recurse -File -Filter *.txt -ErrorAction SilentlyContinue)) {
+        $rel = $fi.FullName.Substring($frDir.Length + 1)
+        $n = 0
+        foreach ($line in [IO.File]::ReadAllLines($fi.FullName, [Text.Encoding]::UTF8)) {
+            $n++
+            $w = ($line -split '//', 2)[0].Trim()
+            if ($w -eq '' -or $w -eq 'TODO') { continue }
+            if ($w -cmatch $mojibakeRx) { Add-Finding 'Encodage' (Get-MojibakeDetail $w) $mod 'Strings' $rel "ligne $n" $w }
         }
     }
     }
