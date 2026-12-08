@@ -14,7 +14,7 @@
       - Descriptions de recherche à l'infinitif, jobString au nom (« Fabrication de… ») ;
       - Accord au genre du colon : participe après un symbole de colon, sans {X_gender ? ...} ;
       - Formes des PawnKind : pluriel identique au singulier, féminin identique au masculin ;
-      - Scénarios (07/12/2026) : nom (label, scenario.name) en minuscule ; scenario.name différent de label ;
+      - Scénarios (07/12/2026) : nom (label, scenario.name) en minuscule ; scenario.name différent de label au même anglais ;
       - Termes lus dans l'anglais (commentaire « EN: ») : « void » traduit « vide » (officiel Anomaly : néant ;
         le vide spatial reste « vide » : anglais qui parle de l'espace et symboles de gènes ignorés) ; « ancient » traduit « antique » (« ancien » ; Antiquité,
         religions et « Danger antique » officiel exceptés) ;
@@ -429,8 +429,10 @@ foreach ($md in $mods) {
                 Add-Finding 'Majuscules des scénarios' 'nom de scénario en minuscule (officiel : « Atterrissage forcé »)' $mod $type $rel $k $v
             }
             if ($type -eq 'ScenarioDef' -and $k -match '^(.*)\.scenario\.name$' -and $vals.Contains("$($Matches[1]).label") -and
-                $vals["$($Matches[1]).label"] -ne 'TODO' -and $vals["$($Matches[1]).label"] -ne $v) {
-                Add-Finding 'Scénarios' 'scenario.name différent de label (le jeu copie label ; corriger les deux)' $mod $type $rel $k $v
+                $vals["$($Matches[1]).label"] -ne 'TODO' -and $vals["$($Matches[1]).label"] -ne $v -and
+                $enOf[$k] -and $enOf[$k] -eq $enOf["$($Matches[1]).label"]) {
+                # PostLoad copies label only when scenario.name is empty: a name of the mod's own (VFEI2 Mercenaries / New Squad) is fine
+                Add-Finding 'Scénarios' 'scenario.name différent de label au même anglais (corriger les deux)' $mod $type $rel $k $v
             }
             # capitals
             if ($field -eq 'label' -and -not $capsTypes[$type] -and -not ($type -eq 'RitualOutcomeEffectDef' -and $k -match 'outcomeChances') -and $type -ne 'Keyed' -and $v -ne 'Particule' -and $v -cmatch '^\p{Lu}\P{Lu}') {
@@ -508,9 +510,20 @@ else {
 if ($PruneKept) {
     if ($onlyList.Count) { Write-Warning '-PruneKept ignoré avec -Only (il faut un relevé complet).' }
     else {
-        $keep = @($keptRows | Where-Object { $keptSeen["$($_.point)|$($_.packageId.ToLowerInvariant())|$($_.cle)"] })
-        $keep | Export-Csv $keptFile -Delimiter ';' -Encoding UTF8 -NoTypeInformation
-        Write-Host ("Dette_gardes.csv : {0} entrées retirées, {1} gardées" -f ($keptRows.Count - $keep.Count), $keep.Count)
+        # keep the raw lines (no BOM, minimal quoting, CRLF) so the diff only shows the removed rows
+        $raw = [IO.File]::ReadAllLines($keptFile, [Text.Encoding]::UTF8)
+        $keepLines = New-Object System.Collections.Generic.List[string]; $gone = New-Object System.Collections.Generic.List[string]
+        $keepLines.Add($raw[0]); $gone.Add($raw[0]); $hdr = @(($raw[0] -split ';') -replace '^"|"$', '')
+        foreach ($line in ($raw | Select-Object -Skip 1)) {
+            if (-not $line.Trim()) { continue }
+            $r = @(ConvertFrom-Csv -InputObject $line -Delimiter ';' -Header $hdr)[0]
+            if ($keptSeen["$($r.point)|$($r.packageId.ToLowerInvariant())|$($r.cle)"]) { $keepLines.Add($line) } else { $gone.Add($line) }
+        }
+        $hadBom = ([IO.File]::ReadAllBytes($keptFile) | Select-Object -First 1) -eq 0xEF
+        [IO.File]::WriteAllText($keptFile, (($keepLines -join "`r`n") + "`r`n"), (New-Object Text.UTF8Encoding $hadBom))
+        $goneFile = Join-Path $root 'Inventaire\work\Dette_gardes_retirees.csv'
+        [IO.File]::WriteAllText($goneFile, (($gone -join "`r`n") + "`r`n"), (New-Object Text.UTF8Encoding $true))
+        Write-Host ("Dette_gardes.csv : {0} entrées retirées (liste : {1}), {2} gardées" -f ($gone.Count - 1), $goneFile, ($keepLines.Count - 1))
     }
 }
 
