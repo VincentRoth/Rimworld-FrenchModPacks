@@ -1,0 +1,92 @@
+{
+    "_lisezmoi": "Textes des descriptions Steam des collections de familles, lus par New-CollectionDescriptions.ps1 (qui ecrit Collections\\description_<Famille>.txt). Marques : {PACK} = lien du pack de la famille (About\\PublishedFileId.txt), {COLL:X} = adresse de la collection X (Collections\\Ids_collections.csv) ; sans ID, le texte garde LIEN_PACK ou LIEN_COLLECTION_X. {INTRO}, {TITRE} et {SERIE_VE} : textes propres a la famille. Modele valide par l'utilisateur le 09/12/2026 sur la famille Aoba.",
+    "modele": "[h1]Traductions françaises - {TITRE} : mods traduits[/h1]\n\nCette collection rassemble les mods traduits en français par le pack [url={PACK}]Traductions françaises - {TITRE}[/url] : {INTRO}\n\n[h2]À quoi sert cette collection[/h2]\n[list]\n[*]Voir quels mods le pack couvre : les mods auxquels vous êtes abonné y sont cochés.\n[*]Découvrir d'autres mods sur ce thème. Certains n'ont pas encore de version 1.7 ; beaucoup fonctionnent quand même, mais vérifiez leur page avant de vous abonner.\n[/list]\n{SERIE_VE}\n[h2]Utiliser le pack[/h2]\n[list]\n[*]Abonnez-vous au [url={PACK}]pack de traduction[/url] : la collection installe les mods, pas leur traduction.\n[*]Inutile d'avoir tous les mods : le pack ne charge la traduction que des mods actifs.\n[*]Placez le pack après les mods qu'il traduit (il le déclare déjà).\n[/list]\n\n[h2]Commentaires[/h2]\nLes commentaires sont fermés sur cette collection. Pour signaler une erreur ou un texte resté en anglais, ou pour faire une suggestion, utilisez les commentaires du [url={PACK}]pack de traduction[/url].\n\n[h2]Voir aussi[/h2]\n[list]\n[*][url={COLL:Tous}]Traductions françaises : tous les packs (en cours)[/url]\n[*][url={COLL:FrEmbarque}]Mods au français intégré[/url]\n[/list]\n",
+    "serieVE": {
+        "VanillaExpanded": "\n[h2]Autres mods Vanilla Expanded[/h2]\nTrois parties de la série sont rangées avec les mods de leur thème, chacune dans sa collection :\n[list]\n[*]Vanilla Psycasts Expanded, Hemosage et Puppeteer : [url={COLL:Psycasts}]collection Psycasts[/url] ;\n[*]Vanilla Gravship Expanded et Vanilla Landmarks Expanded : [url={COLL:Odyssey}]collection Odyssey[/url] ;\n[*]Vanilla Vehicles Expanded, Tier 3 et Upgrades : [url={COLL:Vehicules}]collection Véhicules[/url].\n[/list]\n",
+        "Psycasts": "\n[h2]Série Vanilla Expanded[/h2]\nVanilla Psycasts Expanded est rangé ici avec les autres mods de pouvoirs psychiques. Le reste de la série a sa propre collection, [url={COLL:VanillaExpanded}]Vanilla Expanded[/url] ; Vanilla Gravship Expanded est dans la [url={COLL:Odyssey}]collection Odyssey[/url] et Vanilla Vehicles Expanded dans la [url={COLL:Vehicules}]collection Véhicules[/url].\n",
+        "Odyssey": "\n[h2]Série Vanilla Expanded[/h2]\nVanilla Gravship Expanded et Vanilla Landmarks Expanded sont rangés ici avec les autres mods d'Odyssey. Le reste de la série a sa propre collection, [url={COLL:VanillaExpanded}]Vanilla Expanded[/url] ; Vanilla Psycasts Expanded est dans la [url={COLL:Psycasts}]collection Psycasts[/url] et Vanilla Vehicles Expanded dans la [url={COLL:Vehicules}]collection Véhicules[/url].\n",
+        "Vehicules": "\n[h2]Série Vanilla Expanded[/h2]\nVanilla Vehicles Expanded est rangé ici avec les autres mods de véhicules. Le reste de la série a sa propre collection, [url={COLL:VanillaExpanded}]Vanilla Expanded[/url] ; Vanilla Psycasts Expanded est dans la [url={COLL:Psycasts}]collection Psycasts[/url] et Vanilla Gravship Expanded dans la [url={COLL:Odyssey}]collection Odyssey[/url].\n"
+    },
+    "familles": {
+        "VanillaExpanded": {
+            "titre": "Vanilla Expanded",
+            "intro": "la série Vanilla Expanded d'Oskar Potocki et de son équipe (factions, races, mobilier, armes, cuisine, plantes, animaux, idéologie, quêtes, avant-postes…) et son framework, ainsi que les add-ons et correctifs d'autres auteurs qui s'appuient dessus."
+        },
+        "Alpha": {
+            "titre": "Alpha",
+            "intro": "la série Alpha de Sarg Bjornson (Alpha Animals, Alpha Genes, Alpha Memes, Alpha Mechs, Alpha Biomes, Alpha Prefabs, Alpha Vehicles…) et quelques mods qui la complètent."
+        },
+        "Aoba": {
+            "titre": "AOBA",
+            "intro": "la série The Dead Man's Switch d'AOBA et ses extensions (Ancient Corps, Mobile Dragoon, Synthriada, Taktikmagier, Motorized…), Cinders of the Embergarden, Exosuit Framework et ses exosquelettes (Praetor, Archotech, P-5000…), la série Fortifications (néolithique, médiévale, industrielle) avec Fortified Features Framework, la série « Ancient … » de (Bread) MO (ruines urbaines, industrie minière, fermes hydroponiques…), ainsi que des mods de décor et d'aménagement qui en dépendent ou les accompagnent."
+        },
+        "CeleTech": {
+            "titre": "CeleTech",
+            "intro": "CeleTech Arsenal MKIII et ses extensions (Arsenal Expanded, organes bioniques intégrés, navette, Subsonic Disruptor), ainsi que la faction CeleTech."
+        },
+        "Progression": {
+            "titre": "Progression",
+            "intro": "la série Progression de ferny et sa variante ProgressionLESS de Cruesoe (recherche, bioniques, armement, mobilier, production, véhicules…), les conteurs Progression Storytellers et les autres mods de ferny (Character Development, Worldbuilder, Discoveries, Trauma and Integrity…)."
+        },
+        "Psycasts": {
+            "titre": "Psycasts",
+            "intro": "Vanilla Psycasts Expanded et ses extensions (Hemosage, Puppeteer), de nombreuses voies psychiques supplémentaires (Pyromancer, Geomancer, Voidweaver, Arknights, Ragnarok Online…) et d'autres mods de pouvoirs psychiques (Psycasts², Shadow Slave Psycasts, Anomaly Psycasts…)."
+        },
+        "Odyssey": {
+            "titre": "Odyssey",
+            "intro": "des mods autour du DLC Odyssey : Vanilla Gravship Expanded (chapitres 1 et 2) et Vanilla Landmarks Expanded, GravTech, Gravship Voyage, ainsi que des mods de navettes, d'astéroïdes, d'équipement spatial et d'aménagement des vaisseaux gravitationnels."
+        },
+        "Anomaly": {
+            "titre": "Anomaly",
+            "intro": "des mods autour du DLC Anomaly : entités et confinement, monolithe, creepjoiners, rituels et recherche (Protocol Anomaly: Syndicate, Void universe, Cosmic Monoliths, Grimoires…)."
+        },
+        "Biotech": {
+            "titre": "Biotech",
+            "intro": "des mods autour du DLC Biotech : gènes et xénotypes (ReSplice, EBSG Framework, Archotech Genetics…), méchanitors et mécanoïdes (Apex Mechanoids, Mechanitor Encounters…) et enfants (Childhood Backstories, More Immersive Children…)."
+        },
+        "Vehicules": {
+            "titre": "Véhicules",
+            "intro": "Vehicle Framework, Vanilla Vehicles Expanded et ses extensions (Tier 3, armes secondaires, améliorations…), RimThunder, Titan Vehicles, Engine Industries et d'autres mods de véhicules."
+        },
+        "Medecine": {
+            "titre": "Médecine et implants",
+            "intro": "des mods de médecine, d'implants et de prothèses (Expanded Prosthetics and Organ Engineering, Medical System Expansion 2, Integrated Implants, More Archotech Garbage…), de soins et de biosculptage."
+        },
+        "Equipement": {
+            "titre": "Armes et équipement",
+            "intro": "des mods d'armes, d'armures, de vêtements et d'équipement : Sunset Technology 3, Simple Sidearms, Wall Mounted Turrets, piratage (Ushankas Hacking Expansion), boucliers, tenues médiévales et tribales…"
+        },
+        "Construction": {
+            "titre": "Construction et mobilier",
+            "intro": "des mods de construction et d'aménagement : sols (Flooring Floors, NANAME, Geometric Floors), murs et portes, mobilier et décoration, stockage (Adaptive Storage, LWM's Deep Storage), énergie, musées…"
+        },
+        "Production": {
+            "titre": "Production et travail",
+            "intro": "des mods de production et de travail : matériaux (More Useful Materials), recettes et fabrication (Recipes of the Rim, Best Mix), brasserie et fourneaux, boucherie, priorités d'énergie…"
+        },
+        "Factions": {
+            "titre": "Factions, quêtes et commerce",
+            "intro": "des mods de factions, de quêtes et d'événements, de commerce (marchands, vaisseaux marchands, coursier), d'invités et d'hôpital (Hospitality et ses extensions), et de gestion des prisonniers."
+        },
+        "Colons": {
+            "titre": "Colons",
+            "intro": "des mods sur les colons : romance et intimité (Romance On The Rim, Way Better Romance, Intimacy), hygiène (Dubs Bad Hygiene), apparence (Facial Animation, tatouages, coiffures), compétences, noms et comportement au combat (RunAndGun, Search and Destroy)."
+        },
+        "Ideologie": {
+            "titre": "Idéologie",
+            "intro": "des mods autour de l'idéologie : mèmes et préceptes, styles (ATH, Gerrymon…), rituels et spécialistes, conversion et recrutement, dryades et arbres Gauranlen."
+        },
+        "Biomes": {
+            "titre": "Biomes, plantes et animaux",
+            "intro": "des mods de biomes, de plantes, d'animaux et de carte du monde : ReGrowth 2, Outland, Dark Ages : Beasts and Monsters, montures (Giddy-Up 2), choix du lieu d'atterrissage (LandingZone), caravanes…"
+        },
+        "Interface": {
+            "titre": "Interface",
+            "intro": "des mods d'interface et de confort de jeu : onglets et listes, notifications et alertes, informations à l'écran, recherche, gestion des ordres de fabrication et de l'inventaire, éditeur de personnages (Pawn Editor)…"
+        },
+        "Other": {
+            "titre": "Autres mods",
+            "intro": "des mods divers qui ne relèvent d'aucune autre famille : ajustements généraux (Tweaks Galore, FrozenSnowFox Tweaks), la série Many Many Many Mods Modularized, XML Extensions, Nightmare Core…"
+        }
+    }
+}
