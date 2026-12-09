@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.label>muffton nain</DA_DwarvenMuffton.label>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.labelPlural>mufftons nains</DA_DwarvenMuffton.labelPlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.labelMale>muffton nain</DA_DwarvenMuffton.labelMale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.labelMalePlural>mufftons nains</DA_DwarvenMuffton.labelMalePlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.labelFemale>muffton nain</DA_DwarvenMuffton.labelFemale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.labelFemalePlural>mufftons nains</DA_DwarvenMuffton.labelFemalePlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.0.label>muffton nain</DA_DwarvenMuffton.lifeStages.0.label>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.1.label>muffton nain</DA_DwarvenMuffton.lifeStages.1.label>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.2.label>muffton nain</DA_DwarvenMuffton.lifeStages.2.label>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.0.labelPlural>mufftons nains</DA_DwarvenMuffton.lifeStages.0.labelPlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.1.labelPlural>mufftons nains</DA_DwarvenMuffton.lifeStages.1.labelPlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.2.labelPlural>mufftons nains</DA_DwarvenMuffton.lifeStages.2.labelPlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.0.labelMale>muffton nain</DA_DwarvenMuffton.lifeStages.0.labelMale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.1.labelMale>muffton nain</DA_DwarvenMuffton.lifeStages.1.labelMale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.2.labelMale>muffton nain</DA_DwarvenMuffton.lifeStages.2.labelMale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.0.labelMalePlural>mufftons nains</DA_DwarvenMuffton.lifeStages.0.labelMalePlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.1.labelMalePlural>mufftons nains</DA_DwarvenMuffton.lifeStages.1.labelMalePlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.2.labelMalePlural>mufftons nains</DA_DwarvenMuffton.lifeStages.2.labelMalePlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.0.labelFemale>muffton nain</DA_DwarvenMuffton.lifeStages.0.labelFemale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.1.labelFemale>muffton nain</DA_DwarvenMuffton.lifeStages.1.labelFemale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.2.labelFemale>muffton nain</DA_DwarvenMuffton.lifeStages.2.labelFemale>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.0.labelFemalePlural>mufftons nains</DA_DwarvenMuffton.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.1.labelFemalePlural>mufftons nains</DA_DwarvenMuffton.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: dwarven muffton -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <DA_DwarvenMuffton.lifeStages.2.labelFemalePlural>mufftons nains</DA_DwarvenMuffton.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: ironcasket beetle -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DA_IroncasketBeetle.label>scarabée cercueil-de-fer</DA_IroncasketBeetle.label>
+
   <!-- EN: mandibles -->
   <!-- Contexte: Nom d'une attaque de mêlée (journal de combat, fiche d'info) - très court -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -31,6 +36,15 @@
   <!-- EN: One of the ore deposit started to move frenetically. It appears that it was infested by a ironcasket beetle. The confused insectoid is now fleeing in panic. -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
   <DA_MineableSteelBeetle.comps.CompEmergingAnimal.earlyEmergeLetterText>Un des gisements de minerai s'est mis à bouger frénétiquement. Il semble qu'il était infesté par un scarabée cercueil-de-fer. L'insectoïde désorienté s'enfuit maintenant, pris de panique.</DA_MineableSteelBeetle.comps.CompEmergingAnimal.earlyEmergeLetterText>
+
+  <!-- EN: iron ore -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <DA_MineableIronBeetle.label>minerai de fer</DA_MineableIronBeetle.label>
+
+  <!-- EN: Rock containing bits of iron. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DA_MineableIronBeetle.description>Roche contenant des fragments de fer.</DA_MineableIronBeetle.description>
 
   <!-- EN: Wild ironcasket beetle -->
   <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->

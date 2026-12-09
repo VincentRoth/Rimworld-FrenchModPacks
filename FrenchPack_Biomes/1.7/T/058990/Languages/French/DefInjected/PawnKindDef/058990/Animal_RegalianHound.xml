@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.label>limier rouge impérial</DA_ImperialRedhound.label>
+
+  <!-- EN: imperial redhound puppy -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.label>chiot de limier rouge impérial</DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.label>
+
+  <!-- EN: imperial redhound puppies -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelPlural>chiots de limier rouge impérial</DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelPlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.labelPlural>limiers rouges impériaux</DA_ImperialRedhound.labelPlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.labelMale>limier rouge impérial</DA_ImperialRedhound.labelMale>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.labelMalePlural>limiers rouges impériaux</DA_ImperialRedhound.labelMalePlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.labelFemale>limier rouge impérial</DA_ImperialRedhound.labelFemale>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.labelFemalePlural>limiers rouges impériaux</DA_ImperialRedhound.labelFemalePlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.1.label>limier rouge impérial</DA_ImperialRedhound.lifeStages.1.label>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.2.label>limier rouge impérial</DA_ImperialRedhound.lifeStages.2.label>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.1.labelPlural>limiers rouges impériaux</DA_ImperialRedhound.lifeStages.1.labelPlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.2.labelPlural>limiers rouges impériaux</DA_ImperialRedhound.lifeStages.2.labelPlural>
+
+  <!-- EN: imperial redhound puppy -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelMale>chiot de limier rouge impérial</DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelMale>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.1.labelMale>limier rouge impérial</DA_ImperialRedhound.lifeStages.1.labelMale>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.2.labelMale>limier rouge impérial</DA_ImperialRedhound.lifeStages.2.labelMale>
+
+  <!-- EN: imperial redhound puppy -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelMalePlural>chiots de limier rouge impérial</DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelMalePlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.1.labelMalePlural>limiers rouges impériaux</DA_ImperialRedhound.lifeStages.1.labelMalePlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.2.labelMalePlural>limiers rouges impériaux</DA_ImperialRedhound.lifeStages.2.labelMalePlural>
+
+  <!-- EN: imperial redhound puppy -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelFemale>chiot de limier rouge impérial</DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelFemale>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.1.labelFemale>limier rouge impérial</DA_ImperialRedhound.lifeStages.1.labelFemale>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.2.labelFemale>limier rouge impérial</DA_ImperialRedhound.lifeStages.2.labelFemale>
+
+  <!-- EN: imperial redhound puppy -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelFemalePlural>chiots de limier rouge impérial</DA_ImperialRedhound.lifeStages.imperial_redhound_puppy.labelFemalePlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.1.labelFemalePlural>limiers rouges impériaux</DA_ImperialRedhound.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: imperial redhound -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DA_ImperialRedhound.lifeStages.2.labelFemalePlural>limiers rouges impériaux</DA_ImperialRedhound.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

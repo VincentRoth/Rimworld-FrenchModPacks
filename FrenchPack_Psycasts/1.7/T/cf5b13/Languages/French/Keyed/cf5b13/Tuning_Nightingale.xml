@@ -1,6 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: Flight speed (cells a second) -->
+  <SSP_Tune_night_speed>Vitesse de vol (cases par seconde)</SSP_Tune_night_speed>
+
+  <!-- EN: Drop chance -->
+  <SSP_Tune_night_chance>Probabilité de lâcher l'arme</SSP_Tune_night_chance>
+
+  <!-- EN: Per psylink level -->
+  <SSP_Tune_night_perLevel>Par niveau de lien psychique</SSP_Tune_night_perLevel>
+
+  <!-- EN: At most -->
+  <SSP_Tune_night_max>Au plus</SSP_Tune_night_max>
+
+  <!-- EN: Shaken for -->
+  <SSP_Tune_night_shaken>Ébranlé pendant</SSP_Tune_night_shaken>
+
   <!-- EN: Aiming time -->
   <!-- Auto (mémoire de traduction, autre mod : kaamalauppias.infocardplus) : à relire -->
   <SSP_Tune_night_aimTime>Temps de visée</SSP_Tune_night_aimTime>
@@ -9,8 +24,65 @@
   <!-- Auto (mémoire de traduction, autre mod : ferny.betterarchitect) : à relire -->
   <SSP_Tune_night_move>Vitesse de déplacement</SSP_Tune_night_move>
 
+  <!-- EN: Pain shock threshold -->
+  <SSP_Tune_night_pain>Seuil de choc à la douleur</SSP_Tune_night_pain>
+
+  <!-- EN: Mental break threshold lower by -->
+  <SSP_Tune_night_break>Seuil de crise de nerfs abaissé de</SSP_Tune_night_break>
+
+  <!-- EN: Damage per body size above 1 -->
+  <SSP_Tune_night_perSize>Dégâts par point de taille du corps au-delà de 1</SSP_Tune_night_perSize>
+
+  <!-- EN: Damage at most -->
+  <SSP_Tune_night_scaleMax>Dégâts au plus</SSP_Tune_night_scaleMax>
+
+  <!-- EN: Negotiation ability -->
+  <SSP_Tune_night_negotiation>Talents de diplomate</SSP_Tune_night_negotiation>
+
+  <!-- EN: Trade price improvement -->
+  <SSP_Tune_night_trade>Amélioration des prix commerciaux</SSP_Tune_night_trade>
+
+  <!-- EN: Social impact -->
+  <SSP_Tune_night_social>Impact des discussions</SSP_Tune_night_social>
+
   <!-- EN: Range (tiles) -->
   <!-- Auto (mémoire de traduction, autre mod : aoba.framework) : à relire -->
   <SSP_Tune_night_tiles>Portée (cases)</SSP_Tune_night_tiles>
+
+  <!-- EN: Tiles per psylink level -->
+  <SSP_Tune_night_tilesPerLevel>Cases par niveau de lien psychique</SSP_Tune_night_tilesPerLevel>
+
+  <!-- EN: Carried ally's body size at most -->
+  <SSP_Tune_night_carrySize>Taille du corps max. de l'allié emporté</SSP_Tune_night_carrySize>
+
+  <!-- EN: Song's reach -->
+  <SSP_Tune_night_reach>Portée du chant</SSP_Tune_night_reach>
+
+  <!-- EN: Lured for (x sensitivity) -->
+  <SSP_Tune_night_lure>Envoûté pendant (x sensibilité)</SSP_Tune_night_lure>
+
+  <!-- EN: Lured for at most -->
+  <SSP_Tune_night_lureMax>Envoûté pendant au plus</SSP_Tune_night_lureMax>
+
+  <!-- EN: Stunned for (x sensitivity) -->
+  <SSP_Tune_night_stun>Étourdi pendant (x sensibilité)</SSP_Tune_night_stun>
+
+  <!-- EN: Stunned for at most -->
+  <SSP_Tune_night_stunMax>Étourdi pendant au plus</SSP_Tune_night_stunMax>
+
+  <!-- EN: Only staggers above body size -->
+  <SSP_Tune_night_bigSize>Vacille seulement au-delà d'une taille de corps de</SSP_Tune_night_bigSize>
+
+  <!-- EN: Damage taken -->
+  <SSP_Tune_night_damageTaken>Dégâts subis</SSP_Tune_night_damageTaken>
+
+  <!-- EN: Toxic resistance -->
+  <SSP_Tune_night_toxic>Résistance à la toxicité</SSP_Tune_night_toxic>
+
+  <!-- EN: Bite damage -->
+  <SSP_Tune_night_bite>Dégâts de la morsure</SSP_Tune_night_bite>
+
+  <!-- EN: Claw damage -->
+  <SSP_Tune_night_claw>Dégâts des griffes</SSP_Tune_night_claw>
 
 </LanguageData>

@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: wandering in psychosis -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <DA_Wander_Psychotic_AllSeer.label>errant dans la psychose</DA_Wander_Psychotic_AllSeer.label>
+
   <!-- EN: {0} is no longer wandering in a psychotic state. -->
   <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
   <!-- Conserver tels quels : {0} -->
@@ -15,5 +19,9 @@
   <!-- Conserver tels quels : {0} -->
   <!-- Auto (officiel) : à relire -->
   <DA_Wander_Psychotic_AllSeer.beginLetter>{0} erre dans un état psychotique.</DA_Wander_Psychotic_AllSeer.beginLetter>
+
+  <!-- EN: Mental state: Psychotic wandering -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <DA_Wander_Psychotic_AllSeer.baseInspectLine>État mental : errance psychotique</DA_Wander_Psychotic_AllSeer.baseInspectLine>
 
 </LanguageData>

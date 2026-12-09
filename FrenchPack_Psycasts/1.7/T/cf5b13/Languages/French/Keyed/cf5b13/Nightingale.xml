@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The caster can't land there: it must be open ground, seen, free and not under a thick roof. -->
+  <SSP_Night_BadLanding>Le lanceur ne peut pas atterrir ici : il faut un terrain dégagé, visible, libre et qui ne soit pas sous un toit épais.</SSP_Night_BadLanding>
+
+  <!-- EN: Choose an enemy. -->
+  <SSP_Voice_NotEnemy>Choisissez un ennemi.</SSP_Voice_NotEnemy>
+
+  <!-- EN: {PAWN_labelShort} is psychically deaf and can't hear the voice. -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <SSP_Voice_Deaf>{PAWN_labelShort} est psychiquement hermétique et ne peut pas entendre la voix.</SSP_Voice_Deaf>
+
+  <!-- EN: Dropped! -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <SSP_Command_Dropped>Arme lâchée !</SSP_Command_Dropped>
+
+  <!-- EN: The song leads no further than {0} cells from the first spot. -->
+  <!-- Conserver tels quels : {0} -->
+  <SSP_Siren_TooFar>Le chant ne mène pas au-delà de {0} cases du premier point.</SSP_Siren_TooFar>
+
+  <!-- EN: Fly alone -->
+  <SSP_Night_FlyAlone>Voler seul</SSP_Night_FlyAlone>
+
+  <!-- EN: Carry {PAWN_labelShort} -->
+  <!-- Conserver tels quels : {PAWN_labelShort} -->
+  <SSP_Night_Carry>Emporter {PAWN_labelShort}</SSP_Night_Carry>
+
+  <!-- EN: The night flight has arrived. -->
+  <SSP_Night_Arrived>Le vol nocturne est arrivé.</SSP_Night_Arrived>
+
+  <!-- EN: Weak scale -->
+  <!-- Contexte: Statistique affichée avec une valeur - court -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <SSP_WeakScale_Stat>Écaille fragile</SSP_WeakScale_Stat>
+
+</LanguageData>

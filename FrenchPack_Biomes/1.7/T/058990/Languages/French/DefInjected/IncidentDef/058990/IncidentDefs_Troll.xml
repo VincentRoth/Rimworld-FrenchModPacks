@@ -2,9 +2,17 @@
 <LanguageData>
 
   <!-- EN: pale scourge -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <DA_TrollOutbreak_Incident.label>fléau pâle</DA_TrollOutbreak_Incident.label>
+
+  <!-- EN: pale scourge -->
   <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
   <!-- Limite: ~18 car. (EN: 12) max=18 -->
   <DA_TrollOutbreak_Incident.letterLabel>fléau pâle</DA_TrollOutbreak_Incident.letterLabel>
+
+  <!-- EN: troll burrow -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <DA_TrollBurrow_Incident.label>terrier de trolls</DA_TrollBurrow_Incident.label>
 
   <!-- EN: troll burrow formed -->
   <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->
@@ -14,6 +22,10 @@
   <!-- EN: Trolls have dug their way out from underground and created troll burrows. -->
   <!-- Contexte: IncidentDef : corps de la lettre (conserver {0}, [PAWN_label] etc.) -->
   <DA_TrollBurrow_Incident.letterText>Des trolls ont creusé un passage depuis les profondeurs et creusé des terriers.</DA_TrollBurrow_Incident.letterText>
+
+  <!-- EN: hungry trolls -->
+  <!-- Contexte: IncidentDef : texte d'événement -->
+  <DA_TrollWander_Incident.label>trolls affamés</DA_TrollWander_Incident.label>
 
   <!-- EN: wandering pale trolls -->
   <!-- Contexte: IncidentDef : titre de la lettre (icône d'alerte à droite de l'écran) - court -->

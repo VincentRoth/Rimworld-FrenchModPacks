@@ -17,6 +17,10 @@
   <!-- Conserver tels quels : {0} -->
   <ManhunterAttackColony.recoveryMessage>{0} n'a plus la pulsion de chasser des hommes.</ManhunterAttackColony.recoveryMessage>
 
+  <!-- EN: Maddened: Manhunter -->
+  <!-- Contexte: MentalStateDef : texte d'état mental (barre d'info, journal) -->
+  <ManhunterAttackColony.baseInspectLine>Folie : chasse à l'homme</ManhunterAttackColony.baseInspectLine>
+
   <!-- EN: manhunter -->
   <!-- Contexte: MentalStateDef : lettre d'état mental (conserver les placeholders) | Texte absent du XML : forme absente du XML (repris de label) -->
   <ManhunterAttackColony.beginLetterLabel>chasse à l'homme</ManhunterAttackColony.beginLetterLabel>

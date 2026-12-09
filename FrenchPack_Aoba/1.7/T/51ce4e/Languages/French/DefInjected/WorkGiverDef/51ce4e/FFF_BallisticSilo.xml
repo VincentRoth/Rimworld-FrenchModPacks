@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: assemble ballistic missiles -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <FFF_AssembleBallisticSilo.label>assembler des missiles balistiques</FFF_AssembleBallisticSilo.label>
+
   <!-- EN: assemble -->
   <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
   <!-- Auto (mémoire de traduction, autre mod : vat.epoeforked) : à relire -->

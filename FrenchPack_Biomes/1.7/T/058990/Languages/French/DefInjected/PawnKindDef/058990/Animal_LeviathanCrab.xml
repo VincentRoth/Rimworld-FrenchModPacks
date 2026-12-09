@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.label>crabe léviathan</DA_LeviathanCrab.label>
+
+  <!-- EN: leviathan juvenile -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DA_LeviathanCrab.lifeStages.leviathan_juvenile.label>léviathan juvénile</DA_LeviathanCrab.lifeStages.leviathan_juvenile.label>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.labelPlural>crabes léviathans</DA_LeviathanCrab.labelPlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.labelMale>crabe léviathan</DA_LeviathanCrab.labelMale>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.labelMalePlural>crabes léviathans</DA_LeviathanCrab.labelMalePlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.labelFemale>crabe léviathan</DA_LeviathanCrab.labelFemale>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.labelFemalePlural>crabes léviathans</DA_LeviathanCrab.labelFemalePlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.1.label>crabe léviathan</DA_LeviathanCrab.lifeStages.1.label>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.2.label>crabe léviathan</DA_LeviathanCrab.lifeStages.2.label>
+
+  <!-- EN: leviathan juvenile -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelPlural>léviathans juvéniles</DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelPlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.1.labelPlural>crabes léviathans</DA_LeviathanCrab.lifeStages.1.labelPlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.2.labelPlural>crabes léviathans</DA_LeviathanCrab.lifeStages.2.labelPlural>
+
+  <!-- EN: leviathan juvenile -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelMale>léviathan juvénile</DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelMale>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.1.labelMale>crabe léviathan</DA_LeviathanCrab.lifeStages.1.labelMale>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.2.labelMale>crabe léviathan</DA_LeviathanCrab.lifeStages.2.labelMale>
+
+  <!-- EN: leviathan juvenile -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelMalePlural>léviathans juvéniles</DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelMalePlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.1.labelMalePlural>crabes léviathans</DA_LeviathanCrab.lifeStages.1.labelMalePlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.2.labelMalePlural>crabes léviathans</DA_LeviathanCrab.lifeStages.2.labelMalePlural>
+
+  <!-- EN: leviathan juvenile -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelFemale>léviathan juvénile</DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelFemale>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.1.labelFemale>crabe léviathan</DA_LeviathanCrab.lifeStages.1.labelFemale>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.2.labelFemale>crabe léviathan</DA_LeviathanCrab.lifeStages.2.labelFemale>
+
+  <!-- EN: leviathan juvenile -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelFemalePlural>léviathans juvéniles</DA_LeviathanCrab.lifeStages.leviathan_juvenile.labelFemalePlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.1.labelFemalePlural>crabes léviathans</DA_LeviathanCrab.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: leviathan crab -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_LeviathanCrab.lifeStages.2.labelFemalePlural>crabes léviathans</DA_LeviathanCrab.lifeStages.2.labelFemalePlural>
+
+</LanguageData>

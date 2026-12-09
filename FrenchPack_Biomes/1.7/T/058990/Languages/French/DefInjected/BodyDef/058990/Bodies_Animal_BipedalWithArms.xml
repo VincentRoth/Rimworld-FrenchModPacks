@@ -1,6 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
+  <!-- EN: bipedal animal -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_BipedalAnimalWithClawsAndTail.label>animal bipède</DA_BipedalAnimalWithClawsAndTail.label>
+
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
   <!-- Limite: ~14 car. (EN: 9) max=14 -->
@@ -132,6 +137,11 @@
   <!-- Limite: ~35 car. (EN: 25) max=35 -->
   <!-- Auto (officiel) : à relire -->
   <DA_BipedalAnimalWithClawsAndTail.corePart.parts.rear_right_leg.parts.rear_right_leg_third_claw.customLabel>troisième griffe de la patte arrière droite</DA_BipedalAnimalWithClawsAndTail.corePart.parts.rear_right_leg.parts.rear_right_leg_third_claw.customLabel>
+
+  <!-- EN: bipedal animal -->
+  <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <DA_BipedalAnimalWithClaws.label>animal bipède</DA_BipedalAnimalWithClaws.label>
 
   <!-- EN: left lung -->
   <!-- Contexte: BodyDef : libellé personnalisé d'une partie du corps (onglet Santé) -->
