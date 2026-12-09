@@ -1,0 +1,355 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install Torso -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <InstallNaturalTorso.label>installer un torse</InstallNaturalTorso.label>
+
+  <!-- EN: Installs Torso. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalTorso.description>Installe un torse.</InstallNaturalTorso.description>
+
+  <!-- EN: Installing Torso. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalTorso.jobString>Installe un torse.</InstallNaturalTorso.jobString>
+
+  <!-- EN: install Shoulder -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <InstallNaturalShoulder.label>installer une épaule</InstallNaturalShoulder.label>
+
+  <!-- EN: Installs Shoulder. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalShoulder.description>Installe une épaule.</InstallNaturalShoulder.description>
+
+  <!-- EN: Installing Shoulder. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalShoulder.jobString>Installe une épaule.</InstallNaturalShoulder.jobString>
+
+  <!-- EN: install Arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalArm.label>installer un bras</InstallNaturalArm.label>
+
+  <!-- EN: Installs Arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalArm.description>Installe un bras.</InstallNaturalArm.description>
+
+  <!-- EN: Installing Arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalArm.jobString>Installe un bras.</InstallNaturalArm.jobString>
+
+  <!-- EN: install Hand -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <InstallNaturalHand.label>installer une main</InstallNaturalHand.label>
+
+  <!-- EN: Installs Hand. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalHand.description>Installe une main.</InstallNaturalHand.description>
+
+  <!-- EN: Installing Hand. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalHand.jobString>Installe une main.</InstallNaturalHand.jobString>
+
+  <!-- EN: install Finger -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <InstallNaturalFinger.label>installer un doigt</InstallNaturalFinger.label>
+
+  <!-- EN: Installs Finger. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalFinger.description>Installe un doigt.</InstallNaturalFinger.description>
+
+  <!-- EN: Installing Finger. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalFinger.jobString>Installe un doigt.</InstallNaturalFinger.jobString>
+
+  <!-- EN: install Waist -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <InstallNaturalWaist.label>installer une taille</InstallNaturalWaist.label>
+
+  <!-- EN: Installs Waist. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalWaist.description>Installe une taille.</InstallNaturalWaist.description>
+
+  <!-- EN: Installing Waist. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalWaist.jobString>Installe une taille.</InstallNaturalWaist.jobString>
+
+  <!-- EN: install Toe -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalToe.label>installer un orteil</InstallNaturalToe.label>
+
+  <!-- EN: Installs Toe. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalToe.description>Installe un orteil.</InstallNaturalToe.description>
+
+  <!-- EN: Installing Toe. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalToe.jobString>Installe un orteil.</InstallNaturalToe.jobString>
+
+  <!-- EN: install Clavicle -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~23 car. (EN: 16) max=23 soft -->
+  <InstallNaturalClavicle.label>installer une clavicule</InstallNaturalClavicle.label>
+
+  <!-- EN: Installs Clavicle. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalClavicle.description>Installe une clavicule.</InstallNaturalClavicle.description>
+
+  <!-- EN: Installing Clavicle. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalClavicle.jobString>Installe une clavicule.</InstallNaturalClavicle.jobString>
+
+  <!-- EN: install Sternum -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <InstallNaturalSternum.label>installer un sternum</InstallNaturalSternum.label>
+
+  <!-- EN: Installs Sternum. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalSternum.description>Installe un sternum.</InstallNaturalSternum.description>
+
+  <!-- EN: Installing Sternum. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalSternum.jobString>Installe un sternum.</InstallNaturalSternum.jobString>
+
+  <!-- EN: install Humerus -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <InstallNaturalHumerus.label>installer un humérus</InstallNaturalHumerus.label>
+
+  <!-- EN: Installs Humerus. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalHumerus.description>Installe un humérus.</InstallNaturalHumerus.description>
+
+  <!-- EN: Installing Humerus. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalHumerus.jobString>Installe un humérus.</InstallNaturalHumerus.jobString>
+
+  <!-- EN: install Radius -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <InstallNaturalRadius.label>installer un radius</InstallNaturalRadius.label>
+
+  <!-- EN: Installs Radius. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalRadius.description>Installe un radius.</InstallNaturalRadius.description>
+
+  <!-- EN: Installing Radius. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalRadius.jobString>Installe un radius.</InstallNaturalRadius.jobString>
+
+  <!-- EN: install Pelvis -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~21 car. (EN: 14) max=21 soft -->
+  <InstallNaturalPelvis.label>installer un bassin</InstallNaturalPelvis.label>
+
+  <!-- EN: Installs Pelvis. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalPelvis.description>Installe un bassin.</InstallNaturalPelvis.description>
+
+  <!-- EN: Installing Pelvis. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalPelvis.jobString>Installe un bassin.</InstallNaturalPelvis.jobString>
+
+  <!-- EN: install Femur -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <InstallNaturalFemur.label>installer un fémur</InstallNaturalFemur.label>
+
+  <!-- EN: Installs Femur. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalFemur.description>Installe un fémur.</InstallNaturalFemur.description>
+
+  <!-- EN: Installing Femur. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalFemur.jobString>Installe un fémur.</InstallNaturalFemur.jobString>
+
+  <!-- EN: install Tibia -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <InstallNaturalTibia.label>installer un tibia</InstallNaturalTibia.label>
+
+  <!-- EN: Installs Tibia. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalTibia.description>Installe un tibia.</InstallNaturalTibia.description>
+
+  <!-- EN: Installing Tibia. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalTibia.jobString>Installe un tibia.</InstallNaturalTibia.jobString>
+
+  <!-- EN: install Stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <InstallNaturalStomach.label>installer un estomac</InstallNaturalStomach.label>
+
+  <!-- EN: Installs Stomach. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalStomach.description>Installe un estomac.</InstallNaturalStomach.description>
+
+  <!-- EN: Installing Stomach. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalStomach.jobString>Installe un estomac.</InstallNaturalStomach.jobString>
+
+  <!-- EN: install Head -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <InstallNaturalHead.label>installer une tête</InstallNaturalHead.label>
+
+  <!-- EN: Installs Head. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalHead.description>Installe une tête.</InstallNaturalHead.description>
+
+  <!-- EN: Installing Head. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalHead.jobString>Installe une tête.</InstallNaturalHead.jobString>
+
+  <!-- EN: install Skull -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <InstallNaturalSkull.label>installer un crâne</InstallNaturalSkull.label>
+
+  <!-- EN: Installs Skull. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalSkull.description>Installe un crâne.</InstallNaturalSkull.description>
+
+  <!-- EN: Installing Skull. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalSkull.jobString>Installe un crâne.</InstallNaturalSkull.jobString>
+
+  <!-- EN: install Brain -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <InstallNaturalBrain.label>installer un cerveau</InstallNaturalBrain.label>
+
+  <!-- EN: Installs Brain. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalBrain.description>Installe un cerveau.</InstallNaturalBrain.description>
+
+  <!-- EN: Installing Brain. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalBrain.jobString>Installe un cerveau.</InstallNaturalBrain.jobString>
+
+  <!-- EN: install Eye -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalEye.label>installer un œil</InstallNaturalEye.label>
+
+  <!-- EN: Installs Eye. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalEye.description>Installe un œil.</InstallNaturalEye.description>
+
+  <!-- EN: Installing Eye. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalEye.jobString>Installe un œil.</InstallNaturalEye.jobString>
+
+  <!-- EN: install Ear -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalEar.label>installer une oreille</InstallNaturalEar.label>
+
+  <!-- EN: Installs Ear. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalEar.description>Installe une oreille.</InstallNaturalEar.description>
+
+  <!-- EN: Installing Ear. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalEar.jobString>Installe une oreille.</InstallNaturalEar.jobString>
+
+  <!-- EN: install Nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <InstallNaturalNose.label>installer un nez</InstallNaturalNose.label>
+
+  <!-- EN: Installs Nose. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalNose.description>Installe un nez.</InstallNaturalNose.description>
+
+  <!-- EN: Installing Nose. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalNose.jobString>Installe un nez.</InstallNaturalNose.jobString>
+
+  <!-- EN: install Jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalJaw.label>installer une mâchoire</InstallNaturalJaw.label>
+
+  <!-- EN: Installs Jaw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalJaw.description>Installe une mâchoire.</InstallNaturalJaw.description>
+
+  <!-- EN: Installing Jaw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalJaw.jobString>Installe une mâchoire.</InstallNaturalJaw.jobString>
+
+  <!-- EN: install Neck -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <InstallNaturalNeck.label>installer un cou</InstallNaturalNeck.label>
+
+  <!-- EN: Installs Neck. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalNeck.description>Installe un cou.</InstallNaturalNeck.description>
+
+  <!-- EN: Installing Neck. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalNeck.jobString>Installe un cou.</InstallNaturalNeck.jobString>
+
+  <!-- EN: install Ribcage -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <InstallNaturalRibcage.label>installer une cage thoracique</InstallNaturalRibcage.label>
+
+  <!-- EN: Installs Ribcage. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalRibcage.description>Installe une cage thoracique.</InstallNaturalRibcage.description>
+
+  <!-- EN: Installing Ribcage. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalRibcage.jobString>Installe une cage thoracique.</InstallNaturalRibcage.jobString>
+
+  <!-- EN: install Spine -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~19 car. (EN: 13) max=19 soft -->
+  <InstallNaturalSpine.label>installer une colonne vertébrale</InstallNaturalSpine.label>
+
+  <!-- EN: Installs Spine. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalSpine.description>Installe une colonne vertébrale.</InstallNaturalSpine.description>
+
+  <!-- EN: Installing Spine. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalSpine.jobString>Installe une colonne vertébrale.</InstallNaturalSpine.jobString>
+
+  <!-- EN: install Leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalLeg.label>installer une jambe</InstallNaturalLeg.label>
+
+  <!-- EN: Installs Leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalLeg.description>Installe une jambe.</InstallNaturalLeg.description>
+
+  <!-- EN: Installing Leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalLeg.jobString>Installe une jambe.</InstallNaturalLeg.jobString>
+
+  <!-- EN: install Foot -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <InstallNaturalFoot.label>installer un pied</InstallNaturalFoot.label>
+
+  <!-- EN: Installs Foot. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalFoot.description>Installe un pied.</InstallNaturalFoot.description>
+
+  <!-- EN: Installing Foot. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalFoot.jobString>Installe un pied.</InstallNaturalFoot.jobString>
+
+</LanguageData>

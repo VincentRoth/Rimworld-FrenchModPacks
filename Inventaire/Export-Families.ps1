@@ -27,8 +27,8 @@ $descFile = Join-Path $pack 'Descriptions.fr.json'
 $meta = [ordered]@{
     VanillaExpanded = @{ t = 'Vanilla Expanded'; en = 'French translations for the Vanilla Expanded series and its add-ons.'
         fr = "Traductions françaises de la série Vanilla Expanded (hors Psycasts, Gravship et Vehicles, rangés par thème) et des add-ons qui s'appuient dessus" }
-    Alpha = @{ t = 'Alpha'; en = 'French translations for the Alpha series by Sarg Bjornson.'
-        fr = "Traductions françaises de la série Alpha de Sarg Bjornson" }
+    Alpha = @{ t = 'Alpha'; en = 'French translations for the Alpha series by Sarg Bjornson (except Alpha Vehicles, with the vehicle mods).'
+        fr = "Traductions françaises de la série Alpha de Sarg Bjornson (hors Alpha Vehicles, rangés avec les véhicules)" }
     Aoba = @{ t = "AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications)"; en = "French translations for AOBA and Bread MO mods: The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications and their add-ons."
         fr = "Traductions françaises des mods d'AOBA et de (Bread) MO : The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions" }
     CeleTech = @{ t = 'CeleTech'; en = 'French translations for CeleTech Arsenal MKIII and its extensions.'
@@ -43,8 +43,8 @@ $meta = [ordered]@{
         fr = "Traductions françaises de mods autour du DLC Anomaly (entités, monolithe, creepjoiners…)" }
     Biotech = @{ t = 'Biotech (gènes, mécanoïdes, enfants)'; en = 'French translations for Biotech-related mods: genes and xenotypes, mechanoids, children.'
         fr = "Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants" }
-    Vehicules = @{ t = 'Véhicules'; en = 'French translations for Vehicle Framework, Vanilla Vehicles Expanded, RimThunder and other vehicle mods.'
-        fr = "Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, RimThunder et d'autres mods de véhicules" }
+    Vehicules = @{ t = 'Véhicules'; en = 'French translations for Vehicle Framework, Vanilla Vehicles Expanded, Alpha Vehicles, RimThunder and other vehicle mods.'
+        fr = "Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, Alpha Vehicles, RimThunder et d'autres mods de véhicules" }
     Medecine = @{ t = 'Médecine et implants'; en = 'French translations for medical, implant, prosthetic and biosculpter mods.'
         fr = "Traductions françaises de mods de médecine, d'implants, de prothèses et du biosculpteur" }
     Equipement = @{ t = 'Armes et équipement'; en = 'French translations for weapon, armour, apparel and equipment mods.'

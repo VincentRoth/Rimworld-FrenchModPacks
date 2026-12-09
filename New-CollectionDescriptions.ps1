@@ -42,8 +42,8 @@ foreach ($f in $families) {
     if (-not $fc) { Write-Warning "$short : pas de texte dans Descriptions_collections.json, ignoree"; continue }
     $pubFile = Join-Path $root "$($f.folder)\About\PublishedFileId.txt"
     $pack = if (Test-Path $pubFile) { & $url ((Get-Content $pubFile -Raw).Trim()) } else { 'LIEN_PACK' }
-    $ve = $cfg.serieVE.$short; if (-not $ve) { $ve = '' }
-    $text = $cfg.modele.Replace('{SERIE_VE}', $ve).Replace('{INTRO}', $fc.intro).Replace('{TITRE}', $fc.titre).Replace('{PACK}', $pack)
+    $ve = $cfg.renvois.$short; if (-not $ve) { $ve = '' }
+    $text = $cfg.modele.Replace('{RENVOIS}', $ve).Replace('{INTRO}', $fc.intro).Replace('{TITRE}', $fc.titre).Replace('{PACK}', $pack)
     $text = [regex]::Replace($text, '\{COLL:([A-Za-z]+)\}', {
         param($m) $k = $m.Groups[1].Value
         if ($collIds[$k]) { & $url $collIds[$k] } else { "LIEN_COLLECTION_$k" } })

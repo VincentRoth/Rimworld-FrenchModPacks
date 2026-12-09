@@ -8,6 +8,7 @@
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
+* [ARY] Automatic Stump Chopping [1.5 to 1.7]
 * [WYD] Worthless Junk (Adjusted)
 * Advanced Hydroponics
 * All Production Gives XP
@@ -19,6 +20,7 @@ Mods couverts :
 * Craft with Color
 * De-generalize Work
 * Extracted Psilocap
+* Harvest When Butchering
 * Hemomaterials
 * Improved Auto Slaughter
 * Marketable Craftsmanship
@@ -39,6 +41,7 @@ Mods couverts :
     <li>1.7</li>
   </supportedVersions>
   <loadAfter>
+    <li>arylice.rimworld.automaticstumpchopping</li>
     <li>wyr3d.worthlessjunkadjusted</li>
     <li>ogre.advancedhydroponics</li>
     <li>kattalisk.allproductionxp</li>
@@ -50,6 +53,7 @@ Mods couverts :
     <li>kathanon.craftwithcolor</li>
     <li>alias.degeneralizework</li>
     <li>pvbo.extractedpsilocap</li>
+    <li>mlie.harvestwhenbutchering</li>
     <li>gatc.hemosteel</li>
     <li>llunak.improvedautoslaughter</li>
     <li>tleno.marketablecraftsmanship</li>

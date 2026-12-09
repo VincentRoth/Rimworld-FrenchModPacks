@@ -3,11 +3,15 @@
   <packageId>dibolic.FrenchModsPack.Vehicules</packageId>
   <name>Traductions françaises - Véhicules</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, RimThunder et d'autres mods de véhicules. Principaux mods : Vanilla Vehicles Expanded, VVE - Secondary Weapons, Vehicle Framework, Vanilla Vehicles Expanded - Tier 3, VVE: Tier 3 Upgrades…
+  <description>Traductions françaises de Vehicle Framework, Vanilla Vehicles Expanded, Alpha Vehicles, RimThunder et d'autres mods de véhicules. Principaux mods : Vanilla Vehicles Expanded, VVE - Secondary Weapons, Vehicle Framework, Vanilla Vehicles Expanded - Tier 3, Alpha Vehicles - Early Cars…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
+* Alpha Vehicles - Age of Sail
+* Alpha Vehicles - Early Cars
+* Alpha Vehicles - Early Flight
+* Alpha Vehicles - Neolithic
 * Automatic Parking
 * Better Cargo Interface for Vehicle Framework
 * Engine Industries
@@ -35,6 +39,10 @@ Mods couverts :
     <li>1.7</li>
   </supportedVersions>
   <loadAfter>
+    <li>sarg.alphavehiclesageofsail</li>
+    <li>sarg.alphavehiclesearlycars</li>
+    <li>sarg.alphavehiclesearlyflight</li>
+    <li>sarg.alphavehiclesneolithic</li>
     <li>rabiosus.vfautoparking</li>
     <li>jaeger972.bettervehicleframework</li>
     <li>aoba.motorization.engine</li>

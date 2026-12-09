@@ -3,13 +3,14 @@
   <packageId>dibolic.FrenchModsPack.Alpha</packageId>
   <name>Traductions françaises - Alpha</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de la série Alpha de Sarg Bjornson. Principaux mods : Alpha Animals, Alpha Memes, Alpha Genes, Alpha Prefabs, Alpha Mechs…
+  <description>Traductions françaises de la série Alpha de Sarg Bjornson (hors Alpha Vehicles, rangés avec les véhicules). Principaux mods : Alpha Animals, Alpha Memes, Alpha Genes, Alpha Prefabs, Alpha Mechs…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * Alpha Animals
 * Alpha Armoury
+* Alpha Bees
 * Alpha Biomes
 * Alpha Books
 * Alpha Crafts
@@ -23,10 +24,6 @@ Mods couverts :
 * Alpha Props - Ship Parts
 * Alpha Random
 * Alpha Skills
-* Alpha Vehicles - Age of Sail
-* Alpha Vehicles - Early Cars
-* Alpha Vehicles - Early Flight
-* Alpha Vehicles - Neolithic
 * Forsaken Faction For Alpha Genes
 * Mech Chip Downgrading
 * Simple Additions: Starfire Boss
@@ -37,6 +34,7 @@ Mods couverts :
   <loadAfter>
     <li>sarg.alphaanimals</li>
     <li>sarg.alphaarmoury</li>
+    <li>sarg.rimbees</li>
     <li>sarg.alphabiomes</li>
     <li>sarg.alphabooks</li>
     <li>sarg.alphacrafts</li>
@@ -50,10 +48,6 @@ Mods couverts :
     <li>sarg.alphapropsships</li>
     <li>sarg.alpharandom</li>
     <li>sarg.alphaskills</li>
-    <li>sarg.alphavehiclesageofsail</li>
-    <li>sarg.alphavehiclesearlycars</li>
-    <li>sarg.alphavehiclesearlyflight</li>
-    <li>sarg.alphavehiclesneolithic</li>
     <li>matsay.forsakenfaction</li>
     <li>aury.chipdowngrading</li>
     <li>smxrez.sastarfireboss</li>
@@ -71,7 +65,6 @@ Mods couverts :
     <li>joedox.sarg.alphaprefabs.fr</li>
     <li>joedox.sarg.alpharandom.fr</li>
     <li>joedox.sarg.alphaskills.fr</li>
-    <li>joedox.smashphil.vehicleframework.fr</li>
     <li>joedox.vanillamegapack.fr</li>
     <li>qux.traductions</li>
   </loadAfter>

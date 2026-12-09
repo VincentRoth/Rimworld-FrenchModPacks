@@ -1,10 +1,11 @@
-// Collection Steam « Traductions françaises - Alpha » (FrenchPack_Alpha) : 23 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Alpha » (FrenchPack_Alpha) : 20 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["1541721856", "Alpha Animals"],
   ["3622294464", "Alpha Armoury"],
+  ["1558161673", "Alpha Bees"],
   ["1841354677", "Alpha Biomes"],
   ["3403180654", "Alpha Books"],
   ["3382446150", "Alpha Crafts"],
@@ -18,10 +19,6 @@
   ["3221222211", "Alpha Props - Ship Parts"],
   ["3642631969", "Alpha Random"],
   ["3448953006", "Alpha Skills"],
-  ["3177395100", "Alpha Vehicles - Age of Sail"],
-  ["3337198188", "Alpha Vehicles - Early Cars"],
-  ["3746459582", "Alpha Vehicles - Early Flight"],
-  ["3028675048", "Alpha Vehicles - Neolithic"],
   ["3367948914", "Forsaken Faction For Alpha Genes"],
   ["3318224429", "Mech Chip Downgrading"],
   ["3656792230", "Simple Additions: Starfire Boss"],

@@ -671,7 +671,7 @@
         "folder":  "FrenchPack_Alpha",
         "packageId":  "dibolic.FrenchModsPack.Alpha",
         "name":  "Traductions françaises - Alpha",
-        "summary":  "French translations for the Alpha series by Sarg Bjornson.",
+        "summary":  "French translations for the Alpha series by Sarg Bjornson (except Alpha Vehicles, with the vehicle mods).",
         "mods":  [
                      {
                          "packageId":  "sarg.alphaanimals",
@@ -680,6 +680,10 @@
                      {
                          "packageId":  "sarg.alphaarmoury",
                          "name":  "Alpha Armoury"
+                     },
+                     {
+                         "packageId":  "sarg.rimbees",
+                         "name":  "Alpha Bees"
                      },
                      {
                          "packageId":  "sarg.alphabiomes",
@@ -732,22 +736,6 @@
                      {
                          "packageId":  "sarg.alphaskills",
                          "name":  "Alpha Skills"
-                     },
-                     {
-                         "packageId":  "sarg.alphavehiclesageofsail",
-                         "name":  "Alpha Vehicles - Age of Sail"
-                     },
-                     {
-                         "packageId":  "sarg.alphavehiclesearlycars",
-                         "name":  "Alpha Vehicles - Early Cars"
-                     },
-                     {
-                         "packageId":  "sarg.alphavehiclesearlyflight",
-                         "name":  "Alpha Vehicles - Early Flight"
-                     },
-                     {
-                         "packageId":  "sarg.alphavehiclesneolithic",
-                         "name":  "Alpha Vehicles - Neolithic"
                      },
                      {
                          "packageId":  "matsay.forsakenfaction",
@@ -2115,8 +2103,24 @@
         "folder":  "FrenchPack_Vehicules",
         "packageId":  "dibolic.FrenchModsPack.Vehicules",
         "name":  "Traductions françaises - Véhicules",
-        "summary":  "French translations for Vehicle Framework, Vanilla Vehicles Expanded, RimThunder and other vehicle mods.",
+        "summary":  "French translations for Vehicle Framework, Vanilla Vehicles Expanded, Alpha Vehicles, RimThunder and other vehicle mods.",
         "mods":  [
+                     {
+                         "packageId":  "sarg.alphavehiclesageofsail",
+                         "name":  "Alpha Vehicles - Age of Sail"
+                     },
+                     {
+                         "packageId":  "sarg.alphavehiclesearlycars",
+                         "name":  "Alpha Vehicles - Early Cars"
+                     },
+                     {
+                         "packageId":  "sarg.alphavehiclesearlyflight",
+                         "name":  "Alpha Vehicles - Early Flight"
+                     },
+                     {
+                         "packageId":  "sarg.alphavehiclesneolithic",
+                         "name":  "Alpha Vehicles - Neolithic"
+                     },
                      {
                          "packageId":  "rabiosus.vfautoparking",
                          "name":  "Automatic Parking"
@@ -2266,6 +2270,10 @@
                          "name":  "Expanded Prosthetics and Organ Engineering - Forked"
                      },
                      {
+                         "packageId":  "inglix.fasterbiosculptingpod",
+                         "name":  "Faster Biosculpter Pod"
+                     },
+                     {
                          "packageId":  "cyanobot.flushbiotuning",
                          "name":  "Flush Biosculpter Tuning"
                      },
@@ -2340,6 +2348,10 @@
                      {
                          "packageId":  "valzietine.doctortriage",
                          "name":  "No One Left Bleeding"
+                     },
+                     {
+                         "packageId":  "mlie.removeallbodyparts",
+                         "name":  "Remove All Bodyparts (Continued)"
                      },
                      {
                          "packageId":  "sambucher.selectivebioregeneration",
@@ -2436,6 +2448,10 @@
                      {
                          "packageId":  "lovelydoveymating.withmysuccubuswife.uuuuu",
                          "name":  "Proper Polearms"
+                     },
+                     {
+                         "packageId":  "mlie.qualityanddurability",
+                         "name":  "Quality And Durability (Continued)"
                      },
                      {
                          "packageId":  "zal.rocketreloading",
@@ -2638,6 +2654,10 @@
                          "name":  "Flooring Floors"
                      },
                      {
+                         "packageId":  "theeyeofbrows.fluffybreakdowns",
+                         "name":  "Fluffy Breakdowns (1.7 Update)"
+                     },
+                     {
                          "packageId":  "gm.hotspring",
                          "name":  "Gerrymon\u0027s Hotspring Expanded"
                      },
@@ -2658,6 +2678,10 @@
                          "name":  "LightsOut"
                      },
                      {
+                         "packageId":  "mlie.linkablesettings",
+                         "name":  "Linkable Settings"
+                     },
+                     {
                          "packageId":  "amegakull.amelutereplacer",
                          "name":  "Lute - Guitar Rustic Replacer"
                      },
@@ -2676,6 +2700,10 @@
                      {
                          "packageId":  "amch.moresleepaccelerators",
                          "name":  "More Sleep Accelerators"
+                     },
+                     {
+                         "packageId":  "mlie.moveinteractioncell",
+                         "name":  "Move Interaction Cell"
                      },
                      {
                          "packageId":  "nightmare.museums",
@@ -2704,6 +2732,10 @@
                      {
                          "packageId":  "khamenman.outfitstandsplus",
                          "name":  "Outfit Stands Plus"
+                     },
+                     {
+                         "packageId":  "mlie.perspectivebuildings",
+                         "name":  "Perspective: Buildings (Continued)"
                      },
                      {
                          "packageId":  "owlchemist.perspectivepaths",
@@ -2766,6 +2798,10 @@
                          "name":  "Simple Doors"
                      },
                      {
+                         "packageId":  "mlie.smarterdeconstructionandmining",
+                         "name":  "Smarter Deconstruction and Mining (Continued)"
+                     },
+                     {
                          "packageId":  "moistestwhale.stuffontablesforked",
                          "name":  "Stuff on Tables Forked"
                      },
@@ -2818,6 +2854,10 @@
         "summary":  "French translations for production, crafting and work mods.",
         "mods":  [
                      {
+                         "packageId":  "arylice.rimworld.automaticstumpchopping",
+                         "name":  "[ARY] Automatic Stump Chopping [1.5 to 1.7]"
+                     },
+                     {
                          "packageId":  "wyr3d.worthlessjunkadjusted",
                          "name":  "[WYD] Worthless Junk (Adjusted)"
                      },
@@ -2860,6 +2900,10 @@
                      {
                          "packageId":  "pvbo.extractedpsilocap",
                          "name":  "Extracted Psilocap"
+                     },
+                     {
+                         "packageId":  "mlie.harvestwhenbutchering",
+                         "name":  "Harvest When Butchering"
                      },
                      {
                          "packageId":  "gatc.hemosteel",
@@ -2946,6 +2990,10 @@
                          "name":  "[RH2] CPERS: Arrest Here!"
                      },
                      {
+                         "packageId":  "mlie.xndprofitableweapons",
+                         "name":  "[XND] Profitable Weapons (Continued)"
+                     },
+                     {
                          "packageId":  "ainoa.storyteller",
                          "name":  "Ainoa Aimee Storyteller"
                      },
@@ -2978,12 +3026,28 @@
                          "name":  "Cash Register (Continued)"
                      },
                      {
+                         "packageId":  "mlie.combatreadinesscheck",
+                         "name":  "Combat Readiness Check (Continued)"
+                     },
+                     {
                          "packageId":  "zal.grimtraders",
                          "name":  "Comigo\u0027s Grim Traders (Continued)"
                      },
                      {
+                         "packageId":  "mlie.customprisonerinteractions",
+                         "name":  "Custom Prisoner Interactions"
+                     },
+                     {
                          "packageId":  "vita.donttrashthis",
                          "name":  "Don\u0027t Trash This"
+                     },
+                     {
+                         "packageId":  "mlie.dressfortheweather",
+                         "name":  "Dress for the Weather (Continued)"
+                     },
+                     {
+                         "packageId":  "mlie.emporium",
+                         "name":  "Emporium (Continued)"
                      },
                      {
                          "packageId":  "helldan.eternalpawns",
@@ -3082,8 +3146,20 @@
                          "name":  "Permits: Re-Examined"
                      },
                      {
+                         "packageId":  "mlie.prisoncommons",
+                         "name":  "Prison Commons (Continued)"
+                     },
+                     {
                          "packageId":  "radio14.prisonermanagementpanel",
                          "name":  "PrisonerManagementPanel(囚犯管理面板)"
+                     },
+                     {
+                         "packageId":  "mlie.prisonersdonthavekeys",
+                         "name":  "Prisoners Dont Have Keys"
+                     },
+                     {
+                         "packageId":  "mlie.prisonersshouldfearturrets",
+                         "name":  "Prisoners Should Fear Turrets"
                      },
                      {
                          "packageId":  "jaeger972.questgenerationtweaks",
@@ -3140,6 +3216,10 @@
                      {
                          "packageId":  "lke.smarter.capturethem",
                          "name":  "Smarter Capture Them"
+                     },
+                     {
+                         "packageId":  "mlie.smartervisitors",
+                         "name":  "Smarter Visitors"
                      },
                      {
                          "packageId":  "krelinos.socialexpfromtrade",
@@ -3214,6 +3294,10 @@
                          "name":  "[XND] Visible Pants"
                      },
                      {
+                         "packageId":  "mlie.allmemoriesfade",
+                         "name":  "All Memories Fade"
+                     },
+                     {
                          "packageId":  "royallytipsy.beautystatmod",
                          "name":  "Beauty Matters"
                      },
@@ -3236,6 +3320,10 @@
                      {
                          "packageId":  "gguake.ai.dsfi",
                          "name":  "Do Something for Idle"
+                     },
+                     {
+                         "packageId":  "mlie.drugpolicyfix",
+                         "name":  "Drug Policy Fix (Continued)"
                      },
                      {
                          "packageId":  "dubwise.dubsbadhygiene",
@@ -3282,6 +3370,10 @@
                          "name":  "Mineuchi(Mercy Strike)"
                      },
                      {
+                         "packageId":  "uuugggg.miningpriority",
+                         "name":  "Mining Priority (Continued)"
+                     },
+                     {
                          "packageId":  "morphsassorted.facetattoos",
                          "name":  "Morphs Assorted: Tattoos"
                      },
@@ -3296,6 +3388,10 @@
                      {
                          "packageId":  "llunak.pathfindingavoidance",
                          "name":  "Pathfinding Avoidance"
+                     },
+                     {
+                         "packageId":  "mlie.plantsarefun",
+                         "name":  "Plants Are Fun"
                      },
                      {
                          "packageId":  "alma.reparableartificialparts",
@@ -3590,12 +3686,20 @@
                          "name":  "Auto Tamer (Continued)"
                      },
                      {
+                         "packageId":  "mlie.autonameanimals",
+                         "name":  "Auto-Name Animals (Continued)"
+                     },
+                     {
                          "packageId":  "kopp.biomecompatibilityproject",
                          "name":  "Biome Compatibility Project"
                      },
                      {
                          "packageId":  "biomesteam.biomesfossils",
                          "name":  "Biomes! Fossils"
+                     },
+                     {
+                         "packageId":  "mlie.boommodexpanded",
+                         "name":  "BoomMod Expanded"
                      },
                      {
                          "packageId":  "kopp.caravanitemselectionenhanced",
@@ -3618,12 +3722,20 @@
                          "name":  "Fabled Cervidae"
                      },
                      {
+                         "packageId":  "mlie.fueleconomy",
+                         "name":  "Fuel Economy (Continued)"
+                     },
+                     {
                          "packageId":  "memegoddess.giddyup",
                          "name":  "Giddy-Up 2 - Continued"
                      },
                      {
                          "packageId":  "phonicmas.giddyup.takeflight",
                          "name":  "Giddy-Up 2: Take Flight"
+                     },
+                     {
+                         "packageId":  "mlie.iceisslippery",
+                         "name":  "Ice Is Slippery"
                      },
                      {
                          "packageId":  "koth.infestationsspawnindarkness",
@@ -3666,6 +3778,10 @@
                          "name":  "Outland - Toxic Forest"
                      },
                      {
+                         "packageId":  "mlie.railsandroadsoftherim",
+                         "name":  "Rails and Roads of the Rim (Continued)"
+                     },
+                     {
                          "packageId":  "regrowth.botr.core",
                          "name":  "ReGrowth 2"
                      },
@@ -3680,6 +3796,10 @@
                      {
                          "packageId":  "owlchemist.scatteredstones",
                          "name":  "Scattered Stones 1.7"
+                     },
+                     {
+                         "packageId":  "mlie.somelikeitrotten",
+                         "name":  "Some Like It Rotten"
                      },
                      {
                          "packageId":  "ceramic.trulyanythinginhydroponics",
@@ -3770,6 +3890,10 @@
                          "name":  "Clean Command Bar"
                      },
                      {
+                         "packageId":  "mlie.clothingsorter",
+                         "name":  "Clothing Sorter"
+                     },
+                     {
                          "packageId":  "kikohi.coloreddeepresources",
                          "name":  "Colored deep resources"
                      },
@@ -3780,6 +3904,10 @@
                      {
                          "packageId":  "cheatereater.designationstooltip",
                          "name":  "Designations Tooltip"
+                     },
+                     {
+                         "packageId":  "ganja.dropinventory",
+                         "name":  "Drop All Inventory (Continued)"
                      },
                      {
                          "packageId":  "gideon.drugsafetyfilters",
@@ -3810,6 +3938,10 @@
                          "name":  "Grouped Pawns Lists"
                      },
                      {
+                         "packageId":  "mlie.haulminedchunks",
+                         "name":  "Haul Mined Chunks"
+                     },
+                     {
                          "packageId":  "yefreitor.historyautocleaner",
                          "name":  "History Auto Cleaner"
                      },
@@ -3838,6 +3970,10 @@
                          "name":  "Interaction Bubbles"
                      },
                      {
+                         "packageId":  "mlie.interactionareasettings",
+                         "name":  "Interaction-Area Settings"
+                     },
+                     {
                          "packageId":  "helldan.inventorymanagement",
                          "name":  "Inventory Management"
                      },
@@ -3856,6 +3992,10 @@
                      {
                          "packageId":  "ilyvion.loadingprogress",
                          "name":  "Loading Progress"
+                     },
+                     {
+                         "packageId":  "mlie.logafterdeferror",
+                         "name":  "Log After Def Error (Continued)"
                      },
                      {
                          "packageId":  "zal.lwmfuelfilter",
@@ -3938,6 +4078,10 @@
                          "name":  "Realistic Rooms Rewritten"
                      },
                      {
+                         "packageId":  "mlie.relevantstatsindescription",
+                         "name":  "Relevant Stats In Description"
+                     },
+                     {
                          "packageId":  "petetimessix.researchreinvented",
                          "name":  "Research Reinvented"
                      },
@@ -3990,6 +4134,10 @@
                          "name":  "Show Known Techprints"
                      },
                      {
+                         "packageId":  "mlie.showmodupdates",
+                         "name":  "Show Mod Updates"
+                     },
+                     {
                          "packageId":  "ray1203.simplecamerasetting",
                          "name":  "SimpleCameraSetting"
                      },
@@ -4020,6 +4168,10 @@
                      {
                          "packageId":  "balistafreak.stopdropandroll",
                          "name":  "Stop, Drop, And Roll! [BAL]"
+                     },
+                     {
+                         "packageId":  "mlie.stufflist",
+                         "name":  "Stuff List (Continued)"
                      },
                      {
                          "packageId":  "np.tacticalcrawling",
@@ -4054,6 +4206,10 @@
                          "name":  "Vivid Rim - Needs Tab"
                      },
                      {
+                         "packageId":  "mlie.weaponssorter",
+                         "name":  "Weapons Sorter"
+                     },
+                     {
                          "packageId":  "bodlosh.weaponstats",
                          "name":  "WeaponStats"
                      },
@@ -4076,6 +4232,10 @@
                      {
                          "packageId":  "og.automaticpowerswitch",
                          "name":  "[Og] Automatic Power Switch"
+                     },
+                     {
+                         "packageId":  "mlie.syrharvestyield",
+                         "name":  "[SYR] Harvest Yield (Continued)"
                      },
                      {
                          "packageId":  "danzinagri.mmmm.convergence.genetics",
@@ -4152,6 +4312,10 @@
                      {
                          "packageId":  "nuanki.unlimitedreborn",
                          "name":  "Un-Limited Reborn"
+                     },
+                     {
+                         "packageId":  "mlie.variousspaceshipchunk",
+                         "name":  "Various Space Ship Chunk (Continued)"
                      },
                      {
                          "packageId":  "imranfish.xmlextensions",

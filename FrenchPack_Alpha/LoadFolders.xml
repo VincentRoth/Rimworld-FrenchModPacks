@@ -31,14 +31,6 @@
     <li IfModActive="sarg.alpharandom">1.7/T/a98925</li>
     <!-- sarg.alphaskills -->
     <li IfModActive="sarg.alphaskills">1.7/T/f16398</li>
-    <!-- sarg.alphavehiclesageofsail -->
-    <li IfModActive="sarg.alphavehiclesageofsail">1.7/T/bf28f7</li>
-    <!-- sarg.alphavehiclesearlycars -->
-    <li IfModActive="sarg.alphavehiclesearlycars">1.7/T/a3ac4f</li>
-    <!-- sarg.alphavehiclesearlyflight -->
-    <li IfModActive="sarg.alphavehiclesearlyflight">1.7/T/10e8a0</li>
-    <!-- sarg.alphavehiclesneolithic -->
-    <li IfModActive="sarg.alphavehiclesneolithic">1.7/T/f91ce5</li>
     <!-- matsay.forsakenfaction -->
     <li IfModActive="matsay.forsakenfaction">1.7/T/9cef0e</li>
     <!-- aury.chipdowngrading -->
@@ -121,8 +113,6 @@
     <li IfModActive="sarg.alphaanimals,sarg.alphabiomes,sarg.alphamemes">1.7/T/bff9c4</li>
     <!-- sarg.alphagenes sans danzinagri.mmmm.convergence.genetics -->
     <li IfModActive="sarg.alphagenes" IfModNotActive="danzinagri.mmmm.convergence.genetics">1.7/T/c08a94</li>
-    <!-- commun sarg.alphavehiclesageofsail + sarg.alphavehiclesearlycars + sarg.alphavehiclesearlyflight -->
-    <li IfModActive="sarg.alphavehiclesageofsail,sarg.alphavehiclesearlycars,sarg.alphavehiclesearlyflight">1.7/T/c0c6c0</li>
     <!-- sarg.alphacrafts sans cruesoe.progressionlesskitchen + ferny.progressionkitchen -->
     <li IfModActive="sarg.alphacrafts" IfModNotActive="cruesoe.progressionlesskitchen,ferny.progressionkitchen">1.7/T/c2a58b</li>
     <!-- sarg.alphamechs sans sarg.alphagenes -->

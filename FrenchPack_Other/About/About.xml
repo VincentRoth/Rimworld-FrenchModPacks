@@ -10,6 +10,7 @@ Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod cor
 Mods couverts :
 * [FSF] FrozenSnowFox Tweaks
 * [Og] Automatic Power Switch
+* [SYR] Harvest Yield (Continued)
 * Many Many Many Mods Modularized - Convergence - Genetics
 * Many Many Many Mods Modularized - Convergence - Items
 * Many Many Many Mods Modularized - Convergence - Other
@@ -29,6 +30,7 @@ Mods couverts :
 * Tabula Rasa
 * Tweaks Galore
 * Un-Limited Reborn
+* Various Space Ship Chunk (Continued)
 * XML Extensions</description>
   <supportedVersions>
     <li>1.7</li>
@@ -36,6 +38,7 @@ Mods couverts :
   <loadAfter>
     <li>frozensnowfox.frozensnowfoxtweaks</li>
     <li>og.automaticpowerswitch</li>
+    <li>mlie.syrharvestyield</li>
     <li>danzinagri.mmmm.convergence.genetics</li>
     <li>danzinagri.mmmm.convergence.items</li>
     <li>danzinagri.mmmm.convergence.other</li>
@@ -55,6 +58,7 @@ Mods couverts :
     <li>neronix17.toolbox</li>
     <li>neronix17.tweaksgalore</li>
     <li>nuanki.unlimitedreborn</li>
+    <li>mlie.variousspaceshipchunk</li>
     <li>imranfish.xmlextensions</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
@@ -62,6 +66,7 @@ Mods couverts :
     <li>joedox.imranfish.xmlextensions.fr</li>
     <li>joedox.neronix17.toolbox.fr</li>
     <li>joedox.scorpio.resourcedictionary.fr</li>
+    <li>joedox.syrchalis.harvestyieldpatch.fr</li>
     <li>qux.traductions</li>
   </loadAfter>
 </ModMetaData>

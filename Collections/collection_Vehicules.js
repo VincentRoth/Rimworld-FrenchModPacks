@@ -1,8 +1,12 @@
-// Collection Steam « Traductions françaises - Véhicules » (FrenchPack_Vehicules) : 23 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Véhicules » (FrenchPack_Vehicules) : 27 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3177395100", "Alpha Vehicles - Age of Sail"],
+  ["3337198188", "Alpha Vehicles - Early Cars"],
+  ["3746459582", "Alpha Vehicles - Early Flight"],
+  ["3028675048", "Alpha Vehicles - Neolithic"],
   ["3365473553", "Automatic Parking"],
   ["3614695123", "Better Cargo Interface for Vehicle Framework"],
   ["3009527756", "Engine Industries"],
