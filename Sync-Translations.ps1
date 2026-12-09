@@ -9,8 +9,9 @@
     and writes the translated entries to
         <family folder>\<GameVersion>\T\<code>\Languages\French\DefInjected\<Type>\<code>\<file>
         <family folder>\<GameVersion>\T\<code>\Languages\French\Keyed\<code>\<file>
-    (below, "T\" means "<GameVersion>\T\"). The LoadFolders.xml blocks of the other game versions (1.6, frozen in
-    <family folder>\1.6\T) are kept verbatim; About.xml declares every version found in LoadFolders.xml.
+    (below, "T\" means "<GameVersion>\T\"). The LoadFolders.xml blocks of other game versions (frozen
+    translations in <family folder>\<version>\T; none since 1.6 was removed on 09/12/2026) are kept verbatim;
+    About.xml declares every version found in LoadFolders.xml.
     where <code> = 6 hex chars of SHA1(packageId) (or of the condition label for the folders below).
     Short names keep installed paths under 255 characters (Windows limit without long paths; a Workshop
     install already uses ~80); a file name is shortened if still needed. LoadFolders.xml has a comment
@@ -128,9 +129,10 @@ param(
 
 $ErrorActionPreference = 'Stop'
 # Game version written by this script. Translations are copied to <family>\<GameVersion>\T\<code> and listed in the
-# <v<GameVersion>> block of LoadFolders.xml. The blocks of the other versions (1.6: translation frozen on 06/12/2026 in
-# <family>\1.6\T, out\ commit be654c5e) are kept as they are, and every version found in LoadFolders.xml is declared
-# in About.xml: a 1.6 player loads exactly the 1.6 files, a 1.7 player the files of this sync.
+# <v<GameVersion>> block of LoadFolders.xml. The blocks of other versions (a translation frozen in <family>\<version>\T
+# when the game moves on) are kept as they are, and every version found in LoadFolders.xml is declared in About.xml.
+# The frozen 1.6 translation (06/12/2026, out\ commit be654c5e) was removed before the first publication (09/12/2026):
+# it is still in the pack's git history.
 $GameVersion = '1.7'
 $TrRoot = "$GameVersion\T"      # under the family folder
 $TrUrl = "$GameVersion/T"       # same, as written in LoadFolders.xml

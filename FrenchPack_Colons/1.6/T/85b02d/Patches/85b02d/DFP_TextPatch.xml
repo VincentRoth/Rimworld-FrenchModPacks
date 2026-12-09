@@ -1,9 +1,0 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
-<Patch>
-  <!-- Généré par TranslationExtractTool (TextPatches) : éléments de liste sans handle ajoutés par patch, retrouvés par leur texte anglais. {{clé}} = traduction de Keyed\DFP_TextPatch.xml, remplacée par Sync-Translations.ps1. -->
-  <Operation Class="PatchOperationReplace">
-    <success>Always</success>
-    <xpath>Defs/GeneDef[defName="VRE_Libido_VeryHigh"]//customEffectDescriptions/li[normalize-space(.)="Significantly increases the chance of lovin'."]</xpath>
-    <value><li>Augmente nettement les chances de tomber amoureux.</li></value>
-  </Operation>
-</Patch>

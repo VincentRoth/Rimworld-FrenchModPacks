@@ -46,12 +46,13 @@ L'inventaire de tous les mods actifs à traduire, avec une famille proposée pou
 
 ## Fonctionnement de la synchro
 
-### Versions du jeu (1.6 figée, 1.7 synchronisée)
-Depuis le 06/12/2026, chaque famille gère deux versions du jeu, chacune dans son propre bloc de `LoadFolders.xml` (le jeu ne lit que le bloc de sa version) :
-- `<famille>\1.6\T\<code>` + bloc `<v1.6>` : traduction 1.6 **figée** telle qu'elle était à la fin de la famille Vanilla Expanded (`out\` commit `be654c5e`, pack synchronisé le 06/12/2026). Ni la synchro ni `-AboutOnly` n'y touchent : le bloc est recopié tel quel. Pour corriger la 1.6 un jour : synchroniser depuis une copie de `out\` à ce commit avec `$GameVersion = '1.6'` (variable en tête de `Sync-Translations.ps1`).
-- `<famille>\1.7\T\<code>` + bloc `<v1.7>` : sortie de la synchro (`$GameVersion`). Les chemins plus bas (`T\<code>`) s'entendent sous ce dossier.
-- `About.xml` déclare toutes les versions présentes dans `LoadFolders.xml`.
-- Gel fait à partir d'une synchro **complète** de `out\` (et non de l'ancien `T\`) : les synchros `-Only` avaient laissé dans l'ancien `T\` 30 fichiers périmés (clés chargées deux fois, ex. `FSF_Core_Settings` dans une vingtaine de dossiers), 9 fichiers d'une ancienne répartition et 4 dossiers conditionnels jamais écrits ; mêmes traductions, sans ces restes (décision de l'utilisateur du 06/12/2026). Une synchro `-Only` ne nettoie que les dossiers des mods choisis : refaire une synchro complète après des changements de répartition (dossiers « O sans P », communs).
+### Versions du jeu (1.7 seule)
+Le pack ne vise que la **1.7** (décision de l'utilisateur du 09/12/2026, avant la première publication) :
+- `<famille>\1.7\T\<code>` + bloc `<v1.7>` de `LoadFolders.xml` : sortie de la synchro (`$GameVersion`, variable en tête de `Sync-Translations.ps1`). Les chemins plus bas (`T\<code>`) s'entendent sous ce dossier.
+- `About.xml` déclare toutes les versions présentes dans `LoadFolders.xml` (aujourd'hui 1.7 seule).
+- Mécanisme gardé pour une future version : la synchro recopie tel quel le bloc d'une autre version (`<v1.x>`, traduction figée dans `<famille>\1.x\T`) et le déclare dans `About.xml`. Méthode : `Methode.md`, « Passage à une nouvelle version du jeu ».
+- **1.6 retirée le 09/12/2026** : du 06/12 au 09/12, chaque famille gardait une traduction 1.6 figée (`<famille>\1.6\T`, bloc `<v1.6>`, état de `out\` au commit `be654c5e`). Jamais publiée, sans les corrections de dette et les ajouts faits depuis : supprimée avant la première publication. Elle reste dans l'historique git du pack ; pour la refaire, synchroniser depuis une copie de `out\` à `be654c5e` avec `$GameVersion = '1.6'`.
+- Gel 1.6 (historique) fait à partir d'une synchro **complète** de `out\` (et non de l'ancien `T\`) : les synchros `-Only` avaient laissé dans l'ancien `T\` 30 fichiers périmés (clés chargées deux fois, ex. `FSF_Core_Settings` dans une vingtaine de dossiers), 9 fichiers d'une ancienne répartition et 4 dossiers conditionnels jamais écrits ; mêmes traductions, sans ces restes (décision de l'utilisateur du 06/12/2026). Une synchro `-Only` ne nettoie que les dossiers des mods choisis : refaire une synchro complète après des changements de répartition (dossiers « O sans P », communs).
 
 ### Ce qui est copié
 - Les entrées encore à `TODO` ne sont **pas copiées** : un fichier inachevé ne peut jamais remplacer l'anglais par « TODO » en jeu.
@@ -77,7 +78,7 @@ Depuis le 06/12/2026, chaque famille gère deux versions du jeu, chacune dans so
 
 ## Remarques
 
-- Version visée : RimWorld **1.6**. L'extracteur n'exécute pas les patchs C# et ne voit pas les textes générés par le code du jeu (voir `TranslationExtractTool\README.md`).
+- Version visée : RimWorld **1.7** (1.6 retirée le 09/12/2026). L'extracteur n'exécute pas les patchs C# et ne voit pas les textes générés par le code du jeu (voir `TranslationExtractTool\README.md`).
 - `qux.traductions` (« Traductions française de mods », Qux, workshop 2789325791) est un gros pack qui couvre plus de 300 mods, dont une partie de Vanilla Expanded, `vat.epoeforked` et `xmb.ancienturbanruins.mo`. Ce pack-ci les traduit aussi : ne pas activer les deux pour le même mod. Comme les `[Fr]` de Joedox, il sert de référence seulement (voir `Inventaire\README.md`).
 - The Dead Man's Switch (base), MobileDragoon et Synthetic ont aussi des traductions françaises de Noxpor (mods `[Fr]`) ; ne pas activer les deux pour le même mod.
 - Pour publier, `About\PublishedFileId.txt` est créé uniquement par l'envoi sur Steam ; ne pas l'écrire à la main.

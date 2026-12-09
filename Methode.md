@@ -95,6 +95,7 @@ Les mods du pack sont mis à jour sur le workshop : leurs textes anglais changen
 6. **Références officielles** : `New-Officiel.ps1` (traductions officielles de la nouvelle version), puis `--calibrate` sur Core et les DLC : nouveau relevé de référence à noter dans `CLAUDE.md`.
 7. **Tri** par famille (`Status-Translations.ps1`, ordre donné par `Priorite-Traductions.ps1`) : `--fill-official`, `--fill-tm all`, puis traduction des `TODO` et relecture des `ATTENTION` par lots de famille, avec les étapes habituelles.
 8. **Synchronisation complète** une fois (la sortie de la nouvelle version remplace la copie de départ), contrôles, commit de `out\`. L'utilisateur déploie et teste le pack dans les deux versions.
+9. **Retirer l'ancienne version** si elle n'est plus utile (fait pour 1.6 le 09/12/2026, avant la première publication : copie figée périmée, jamais publiée) : supprimer `<famille>\<ancienne>\` et le bloc `<v<ancienne>>` de chaque `LoadFolders.xml`, puis `Sync-Translations.ps1 -AboutOnly` (`About.xml` ne déclare plus que les versions restantes). Après une publication, retirer une version prive ses joueurs de la traduction : décision de l'utilisateur.
 
 ## Ce que Claude ne fait pas
 

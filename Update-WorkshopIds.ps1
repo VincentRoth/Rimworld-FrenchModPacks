@@ -16,7 +16,7 @@ $ErrorActionPreference = 'Stop'
 if (-not $GameVersion) {
     $vf = Join-Path $GamePath 'Version.txt'
     if (Test-Path $vf) { $m = [regex]::Match((Get-Content $vf -Raw), '^(\d+\.\d+)'); if ($m.Success) { $GameVersion = $m.Groups[1].Value } }
-    if (-not $GameVersion) { $GameVersion = '1.6' }
+    if (-not $GameVersion) { $GameVersion = '1.7' }
 }
 $target = [version]$GameVersion
 $fams = Get-Content $Families -Raw -Encoding UTF8 | ConvertFrom-Json
