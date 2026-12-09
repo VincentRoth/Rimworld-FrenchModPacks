@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Superchief -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <JASV_Superchief_Buildable.label>Superchief</JASV_Superchief_Buildable.label>
+  <!-- EN: The Superchief is a warchief variation that has been refitted to handle anti-horde combat.  The main cannon is replaced with a pair of miniguns firing explosive rounds that make up for their lack of power with squantity, and repurposing the the firecontrol systems allows for more autocannons with enough precision to target at shorter ranges.  The low-shield is removed to allow for additional storage, both for the weapon magazines and the on-board cargo space. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <JASV_Superchief_Buildable.description>Le Superchief est une variante du Warchief réaménagée pour combattre les hordes. Le canon principal est remplacé par une paire de miniguns à munitions explosives, qui compensent leur manque de puissance par la quantité, et la conduite de tir réaffectée permet d'ajouter des canons automatiques assez précis pour viser à courte portée. Le bouclier bas est retiré pour gagner du stockage, pour les chargeurs des armes comme pour la cargaison de bord.</JASV_Superchief_Buildable.description>
+  <!-- EN: Main Turret -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Superchief.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Tourelle princ.</JASV_Superchief.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Front Left AutoCannon -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <JASV_Superchief.comps.CompVehicleTurrets.turrets.1.gizmoLabel>Canon automatique avant gauche</JASV_Superchief.comps.CompVehicleTurrets.turrets.1.gizmoLabel>
+  <!-- EN: Front Right AutoCannon -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <JASV_Superchief.comps.CompVehicleTurrets.turrets.2.gizmoLabel>Canon automatique avant droit</JASV_Superchief.comps.CompVehicleTurrets.turrets.2.gizmoLabel>
+  <!-- EN: Rear Left AutoCannon -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <JASV_Superchief.comps.CompVehicleTurrets.turrets.3.gizmoLabel>Canon automatique arrière gauche</JASV_Superchief.comps.CompVehicleTurrets.turrets.3.gizmoLabel>
+  <!-- EN: Rear Right AutoCannon -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <JASV_Superchief.comps.CompVehicleTurrets.turrets.4.gizmoLabel>Canon automatique arrière droit</JASV_Superchief.comps.CompVehicleTurrets.turrets.4.gizmoLabel>
+  <!-- EN: Superchief -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~15 car. (EN: 10) max=15 soft -->
+  <JASV_Superchief.label>Superchief</JASV_Superchief.label>
+  <!-- EN: The Superchief is a warchief variation that has been refitted to handle anti-horde combat.  The main cannon is replaced with a pair of miniguns firing explosive rounds that make up for their lack of power with squantity, and repurposing the the firecontrol systems allows for more autocannons with enough precision to target at shorter ranges.  The low-shield is removed to allow for additional storage, both for the weapon magazines and the on-board cargo space. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <JASV_Superchief.description>Le Superchief est une variante du Warchief réaménagée pour combattre les hordes. Le canon principal est remplacé par une paire de miniguns à munitions explosives, qui compensent leur manque de puissance par la quantité, et la conduite de tir réaffectée permet d'ajouter des canons automatiques assez précis pour viser à courte portée. Le bouclier bas est retiré pour gagner du stockage, pour les chargeurs des armes comme pour la cargaison de bord.</JASV_Superchief.description></LanguageData>

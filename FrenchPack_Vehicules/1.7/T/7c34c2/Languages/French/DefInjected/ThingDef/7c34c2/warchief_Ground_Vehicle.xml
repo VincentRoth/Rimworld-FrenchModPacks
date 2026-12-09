@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Warchief -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <JASV_Warchief_Buildable.label>Warchief</JASV_Warchief_Buildable.label>
+  <!-- EN: A Colossal super-heavy main battle tank with several guns for offensive capabilities. The craft has a built in low mech shield that protects from conventional fast-moving shots such as bullets or explosives. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <JASV_Warchief_Buildable.description>Un char de combat principal super-lourd et colossal, doté de plusieurs armes offensives. L'engin a un bouclier bas anti-mécanoïdes intégré qui protège des projectiles rapides classiques comme les balles ou les explosifs.</JASV_Warchief_Buildable.description>
+  <!-- EN: Main Turret -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JASV_Warchief.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Tourelle princ.</JASV_Warchief.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Left AutoCannon -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <JASV_Warchief.comps.CompVehicleTurrets.turrets.1.gizmoLabel>Canon automatique gauche</JASV_Warchief.comps.CompVehicleTurrets.turrets.1.gizmoLabel>
+  <!-- EN: Right AutoCannon -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <JASV_Warchief.comps.CompVehicleTurrets.turrets.2.gizmoLabel>Canon automatique droit</JASV_Warchief.comps.CompVehicleTurrets.turrets.2.gizmoLabel>
+  <!-- EN: Warchief -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~13 car. (EN: 8) max=13 soft -->
+  <JASV_Warchief.label>Warchief</JASV_Warchief.label>
+  <!-- EN: A Colossal super-heavy main battle tank with several guns for offensive capabilities. The craft has a built in low mech shield that protects from conventional fast-moving shots such as bullets or explosives.\n\n<color=#bb8f04>Crew: 1</color> gunner x5,\n<color=#bb8f04>Fuel type:</color> Chemfuel -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#bb8f04> </color> -->
+  <JASV_Warchief.description>Un char de combat principal super-lourd et colossal, doté de plusieurs armes offensives. L'engin a un bouclier bas anti-mécanoïdes intégré qui protège des projectiles rapides classiques comme les balles ou les explosifs.\n\n&lt;color=#bb8f04&gt;Équipage : 1&lt;/color&gt; tireur x5,\n&lt;color=#bb8f04&gt;Carburant :&lt;/color&gt; chemfuel</JASV_Warchief.description></LanguageData>

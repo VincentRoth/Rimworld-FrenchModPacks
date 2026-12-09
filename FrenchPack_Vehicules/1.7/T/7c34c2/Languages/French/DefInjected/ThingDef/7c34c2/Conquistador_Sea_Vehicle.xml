@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Conquistador -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <JAHV_Conquistador_Blueprint.label>Conquistador</JAHV_Conquistador_Blueprint.label>
+  <!-- EN: A modified small frigate warship with a heavy flak cannon and expansive cargo bay. The large seacraft displaces a lot of space and should be used in large bodys of water. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <JAHV_Conquistador_Blueprint.description>Une petite frégate de guerre modifiée, armée d'un lourd canon antiaérien et dotée d'une vaste soute. Ce grand navire a un fort tirant d'eau et doit être utilisé sur de grandes étendues d'eau.</JAHV_Conquistador_Blueprint.description>
+  <!-- EN: Main Turret -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <!-- Auto (mémoire de traduction, autre mod : aoba.deadmanswitch.motorized) : à relire -->
+  <JAHV_Conquistador.comps.CompVehicleTurrets.turrets.0.gizmoLabel>Tourelle princ.</JAHV_Conquistador.comps.CompVehicleTurrets.turrets.0.gizmoLabel>
+  <!-- EN: Conquistador -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <JAHV_Conquistador.label>Conquistador</JAHV_Conquistador.label>
+  <!-- EN: A modified small frigate warship with a heavy flak cannon and expansive cargo bay. The large seacraft displaces a lot of space and should be used in large bodys of water.\n\n<color=#bb8f04>Crew:</color> Pilot x2, Passenger x8\n<color=#bb8f04>Fuel type:</color> Chemfuel -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <!-- Conserver tels quels : <color=#bb8f04> </color> -->
+  <JAHV_Conquistador.description>Une petite frégate de guerre modifiée, armée d'un lourd canon antiaérien et dotée d'une vaste soute. Ce grand navire a un fort tirant d'eau et doit être utilisé sur de grandes étendues d'eau.\n\n&lt;color=#bb8f04&gt;Équipage :&lt;/color&gt; pilote x2, passager x8\n&lt;color=#bb8f04&gt;Carburant :&lt;/color&gt; chemfuel</JAHV_Conquistador.description></LanguageData>

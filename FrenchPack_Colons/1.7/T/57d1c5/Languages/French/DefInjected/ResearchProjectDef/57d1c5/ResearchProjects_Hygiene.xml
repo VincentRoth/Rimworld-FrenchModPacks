@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: deep wells -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <DeepWells.label>puits profonds</DeepWells.label>
+  <!-- EN: Drill deeper wells to access a much larger area of ground water. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <DeepWells.description>Vous permet de creuser des puits plus profonds, pour accéder à une bien plus grande zone d'eau souterraine.</DeepWells.description>
+  <!-- EN: irrigation -->
+  <!-- Contexte: ResearchProjectDef : nom du projet (arbre de recherche : bouton à largeur limitée) - court -->
+  <!-- Limite: ~26 car. (EN: 10) max=26 -->
+  <Irrigation.label>irrigation</Irrigation.label>
+  <!-- EN: Build sprinklers that can irrigate soil to improve fertility. -->
+  <!-- Contexte: ResearchProjectDef : description (panneau de droite de l'onglet Recherche) -->
+  <Irrigation.description>Vous permet de construire des arroseurs, qui irriguent le sol pour améliorer sa fertilité.</Irrigation.description></LanguageData>
