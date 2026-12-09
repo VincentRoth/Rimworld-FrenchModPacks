@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.label>« Hirsch »</DMS_Mech_Hirsch.label>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.labelPlural>« Hirsch »</DMS_Mech_Hirsch.labelPlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.labelMale>« Hirsch »</DMS_Mech_Hirsch.labelMale>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.labelMalePlural>« Hirsch »</DMS_Mech_Hirsch.labelMalePlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.labelFemale>« Hirsch »</DMS_Mech_Hirsch.labelFemale>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.labelFemalePlural>« Hirsch »</DMS_Mech_Hirsch.labelFemalePlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.0.label>« Hirsch »</DMS_Mech_Hirsch.lifeStages.0.label>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.1.label>« Hirsch »</DMS_Mech_Hirsch.lifeStages.1.label>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.0.labelPlural>« Hirsch »</DMS_Mech_Hirsch.lifeStages.0.labelPlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.1.labelPlural>« Hirsch »</DMS_Mech_Hirsch.lifeStages.1.labelPlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.0.labelMale>« Hirsch »</DMS_Mech_Hirsch.lifeStages.0.labelMale>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.1.labelMale>« Hirsch »</DMS_Mech_Hirsch.lifeStages.1.labelMale>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.0.labelMalePlural>« Hirsch »</DMS_Mech_Hirsch.lifeStages.0.labelMalePlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.1.labelMalePlural>« Hirsch »</DMS_Mech_Hirsch.lifeStages.1.labelMalePlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.0.labelFemale>« Hirsch »</DMS_Mech_Hirsch.lifeStages.0.labelFemale>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.1.labelFemale>« Hirsch »</DMS_Mech_Hirsch.lifeStages.1.labelFemale>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.0.labelFemalePlural>« Hirsch »</DMS_Mech_Hirsch.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: Hirsch -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <DMS_Mech_Hirsch.lifeStages.1.labelFemalePlural>« Hirsch »</DMS_Mech_Hirsch.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: “Setback” -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 9) max=22 -->
+  <DMS_SetBack.label>« Recul »</DMS_SetBack.label>
+
+  <!-- EN: Unseal the activated embryte used to power the PR protocol and channel it into the hands. Strike the ground to launch everything nearby into the air. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <DMS_SetBack.description>Libérer l'embryte activée qui alimente le protocole PR et la canaliser dans les mains. Frapper le sol pour projeter en l'air tout ce qui est à proximité.</DMS_SetBack.description>
+
+  <!-- EN: Throw -->
+  <!-- Contexte: AbilityDef : nom de la capacité (bouton de la barre de commandes + titre de l'infobulle) - TRÈS court -->
+  <!-- Limite: ~22 car. (EN: 5) max=22 -->
+  <DMS_Cephalopoda_Grasp.label>lancer</DMS_Cephalopoda_Grasp.label>
+
+  <!-- EN: Use the full strength of the artifuscles to throw a nearby ally dozens of meters. Whether they land safely is another matter. -->
+  <!-- Contexte: AbilityDef : infobulle du bouton de capacité -->
+  <DMS_Cephalopoda_Grasp.description>Utiliser toute la force des muscles artificiels pour lancer un allié proche à des dizaines de mètres. Qu'il atterrisse sans dommage est une autre affaire.</DMS_Cephalopoda_Grasp.description>
+
+  <!-- EN: jump -->
+  <!-- Contexte: AbilityDef : texte de capacité (confirmation, journal, message) -->
+  <!-- Auto (officiel) : à relire -->
+  <DMS_Cephalopoda_Grasp.verbProperties.label>saut</DMS_Cephalopoda_Grasp.verbProperties.label>
+
+</LanguageData>

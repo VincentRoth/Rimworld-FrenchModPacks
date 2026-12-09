@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: rope roaming animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTakeRoamingAnimalsToPen.label>attache les animaux errants</APM_LasherTakeRoamingAnimalsToPen.label>
+
+  <!-- EN: rope -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTakeRoamingAnimalsToPen.verb>attacher</APM_LasherTakeRoamingAnimalsToPen.verb>
+
+  <!-- EN: roping -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTakeRoamingAnimalsToPen.gerund>attache</APM_LasherTakeRoamingAnimalsToPen.gerund>
+
+  <!-- EN: feed animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherFeedPatientAnimals.label>nourrir les animaux</APM_LasherFeedPatientAnimals.label>
+
+  <!-- EN: feed -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherFeedPatientAnimals.verb>nourrir</APM_LasherFeedPatientAnimals.verb>
+
+  <!-- EN: feeding -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherFeedPatientAnimals.gerund>nourrit</APM_LasherFeedPatientAnimals.gerund>
+
+  <!-- EN: rope animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTakeToPen.label>attache les animaux</APM_LasherTakeToPen.label>
+
+  <!-- EN: rope -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTakeToPen.verb>attacher</APM_LasherTakeToPen.verb>
+
+  <!-- EN: roping -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTakeToPen.gerund>attache</APM_LasherTakeToPen.gerund>
+
+  <!-- EN: slaughter animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherSlaughter.label>abattre des animaux</APM_LasherSlaughter.label>
+
+  <!-- EN: slaughter -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherSlaughter.verb>abattre</APM_LasherSlaughter.verb>
+
+  <!-- EN: slaughtering -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherSlaughter.gerund>abat</APM_LasherSlaughter.gerund>
+
+  <!-- EN: release to wild -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherReleaseToWild.label>relâcher dans la nature</APM_LasherReleaseToWild.label>
+
+  <!-- EN: release -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherReleaseToWild.verb>relâcher</APM_LasherReleaseToWild.verb>
+
+  <!-- EN: releasing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <APM_LasherReleaseToWild.gerund>libération</APM_LasherReleaseToWild.gerund>
+
+  <!-- EN: milk animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherMilk.label>traire du lait</APM_LasherMilk.label>
+
+  <!-- EN: milk -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherMilk.verb>traire</APM_LasherMilk.verb>
+
+  <!-- EN: milking -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherMilk.gerund>trait</APM_LasherMilk.gerund>
+
+  <!-- EN: shear animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherShear.label>tondre des animaux</APM_LasherShear.label>
+
+  <!-- EN: shear -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherShear.verb>tondre</APM_LasherShear.verb>
+
+  <!-- EN: shearing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherShear.gerund>tond</APM_LasherShear.gerund>
+
+  <!-- EN: tame animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTame.label>apprivoiser des animaux</APM_LasherTame.label>
+
+  <!-- EN: tame -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTame.verb>apprivoiser</APM_LasherTame.verb>
+
+  <!-- EN: taming -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTame.gerund>apprivoise</APM_LasherTame.gerund>
+
+  <!-- EN: train animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTrain.label>dresser des animaux</APM_LasherTrain.label>
+
+  <!-- EN: train -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTrain.verb>dresser</APM_LasherTrain.verb>
+
+  <!-- EN: training -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherTrain.gerund>dresse</APM_LasherTrain.gerund>
+
+  <!-- EN: rebalance penned animals -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherRebalanceAnimalsInPens.label>rebalance les enclos pour animaux</APM_LasherRebalanceAnimalsInPens.label>
+
+  <!-- EN: rope -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherRebalanceAnimalsInPens.verb>attacher</APM_LasherRebalanceAnimalsInPens.verb>
+
+  <!-- EN: roping -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_LasherRebalanceAnimalsInPens.gerund>attache</APM_LasherRebalanceAnimalsInPens.gerund>
+
+</LanguageData>

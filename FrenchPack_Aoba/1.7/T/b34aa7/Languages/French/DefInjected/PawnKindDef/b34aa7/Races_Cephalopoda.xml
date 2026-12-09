@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.label>« Céphalopode »</DMS_Mech_Cephalopoda.label>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.labelPlural>« Céphalopodes »</DMS_Mech_Cephalopoda.labelPlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.labelMale>« Céphalopode »</DMS_Mech_Cephalopoda.labelMale>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.labelMalePlural>« Céphalopodes »</DMS_Mech_Cephalopoda.labelMalePlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.labelFemale>« Céphalopode »</DMS_Mech_Cephalopoda.labelFemale>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.labelFemalePlural>« Céphalopodes »</DMS_Mech_Cephalopoda.labelFemalePlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.0.label>« Céphalopode »</DMS_Mech_Cephalopoda.lifeStages.0.label>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.1.label>« Céphalopode »</DMS_Mech_Cephalopoda.lifeStages.1.label>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.0.labelPlural>« Céphalopodes »</DMS_Mech_Cephalopoda.lifeStages.0.labelPlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.1.labelPlural>« Céphalopodes »</DMS_Mech_Cephalopoda.lifeStages.1.labelPlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.0.labelMale>« Céphalopode »</DMS_Mech_Cephalopoda.lifeStages.0.labelMale>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.1.labelMale>« Céphalopode »</DMS_Mech_Cephalopoda.lifeStages.1.labelMale>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.0.labelMalePlural>« Céphalopodes »</DMS_Mech_Cephalopoda.lifeStages.0.labelMalePlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.1.labelMalePlural>« Céphalopodes »</DMS_Mech_Cephalopoda.lifeStages.1.labelMalePlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.0.labelFemale>« Céphalopode »</DMS_Mech_Cephalopoda.lifeStages.0.labelFemale>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.1.labelFemale>« Céphalopode »</DMS_Mech_Cephalopoda.lifeStages.1.labelFemale>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.0.labelFemalePlural>« Céphalopodes »</DMS_Mech_Cephalopoda.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: Cephalopoda -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <DMS_Mech_Cephalopoda.lifeStages.1.labelFemalePlural>« Céphalopodes »</DMS_Mech_Cephalopoda.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

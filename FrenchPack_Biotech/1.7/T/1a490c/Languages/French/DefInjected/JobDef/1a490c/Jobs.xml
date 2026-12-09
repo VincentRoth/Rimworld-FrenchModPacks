@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Bashing into TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <APM_BashDamage.reportString>charge TargetA.</APM_BashDamage.reportString>
+
+  <!-- EN: retracting grappling hook towards TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <APM_HookPawn.reportString>rétracte le grappin vers TargetA.</APM_HookPawn.reportString>
+
+  <!-- EN: hauling wastepacks to TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <APM_HaulToToxicPurifier.reportString>transporte des déchets toxiques vers TargetA.</APM_HaulToToxicPurifier.reportString>
+
+  <!-- EN: jumping to TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <APM_CastPulseJump.reportString>saute vers TargetA.</APM_CastPulseJump.reportString>
+
+  <!-- EN: singing. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <APM_SirenLureChannel.reportString>chante.</APM_SirenLureChannel.reportString>
+
+  <!-- EN: firing artillery at TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <APM_RavagerArtilleryAttack.reportString>tire à l'artillerie sur TargetA.</APM_RavagerArtilleryAttack.reportString>
+
+  <!-- EN: repairing TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_RepairMech.reportString>répare TargetA.</APM_RepairMech.reportString>
+
+  <!-- EN: shielding TargetA. -->
+  <!-- Contexte: JobDef : activité actuelle du colon dans la barre d'info/fiche (« {TargetA} » = cible à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_ProjectDefenceMatrix.reportString>renforce TargetA.</APM_ProjectDefenceMatrix.reportString>
+
+</LanguageData>

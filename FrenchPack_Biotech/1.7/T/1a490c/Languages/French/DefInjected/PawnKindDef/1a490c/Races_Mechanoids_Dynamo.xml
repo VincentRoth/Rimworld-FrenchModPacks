@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.label>dynamo</APM_Mech_Dynamo.label>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.labelPlural>dynamos</APM_Mech_Dynamo.labelPlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.labelMale>dynamo</APM_Mech_Dynamo.labelMale>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.labelMalePlural>dynamos</APM_Mech_Dynamo.labelMalePlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.labelFemale>dynamo</APM_Mech_Dynamo.labelFemale>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.labelFemalePlural>dynamos</APM_Mech_Dynamo.labelFemalePlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.0.label>dynamo</APM_Mech_Dynamo.lifeStages.0.label>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.1.label>dynamo</APM_Mech_Dynamo.lifeStages.1.label>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.0.labelPlural>dynamos</APM_Mech_Dynamo.lifeStages.0.labelPlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.1.labelPlural>dynamos</APM_Mech_Dynamo.lifeStages.1.labelPlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.0.labelMale>dynamo</APM_Mech_Dynamo.lifeStages.0.labelMale>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.1.labelMale>dynamo</APM_Mech_Dynamo.lifeStages.1.labelMale>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.0.labelMalePlural>dynamos</APM_Mech_Dynamo.lifeStages.0.labelMalePlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.1.labelMalePlural>dynamos</APM_Mech_Dynamo.lifeStages.1.labelMalePlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.0.labelFemale>dynamo</APM_Mech_Dynamo.lifeStages.0.labelFemale>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.1.labelFemale>dynamo</APM_Mech_Dynamo.lifeStages.1.labelFemale>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.0.labelFemalePlural>dynamos</APM_Mech_Dynamo.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: dynamo -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Dynamo.lifeStages.1.labelFemalePlural>dynamos</APM_Mech_Dynamo.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

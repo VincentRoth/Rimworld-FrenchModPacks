@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: execute prisoners -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <APM_SirenDoExecution.label>exécuter les prisonniers</APM_SirenDoExecution.label>
+
+  <!-- EN: execute -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenDoExecution.verb>exécuter</APM_SirenDoExecution.verb>
+
+  <!-- EN: executing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.captureexpansion) : à relire -->
+  <APM_SirenDoExecution.gerund>exécute</APM_SirenDoExecution.gerund>
+
+  <!-- EN: execute slaves -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <APM_SirenExecuteSlave.label>exécuter les esclaves</APM_SirenExecuteSlave.label>
+
+  <!-- EN: execute -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenExecuteSlave.verb>exécuter</APM_SirenExecuteSlave.verb>
+
+  <!-- EN: executing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.captureexpansion) : à relire -->
+  <APM_SirenExecuteSlave.gerund>exécute</APM_SirenExecuteSlave.gerund>
+
+  <!-- EN: emancipate slaves -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenEmancipateSlave.label>affranchir les esclaves</APM_SirenEmancipateSlave.label>
+
+  <!-- EN: emancipate -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenEmancipateSlave.verb>affranchir</APM_SirenEmancipateSlave.verb>
+
+  <!-- EN: emancipating -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenEmancipateSlave.gerund>affranchi</APM_SirenEmancipateSlave.gerund>
+
+  <!-- EN: release prisoners -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <APM_SirenReleasePrisoner.label>libérer les prisonniers</APM_SirenReleasePrisoner.label>
+
+  <!-- EN: release -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenReleasePrisoner.verb>relâcher</APM_SirenReleasePrisoner.verb>
+
+  <!-- EN: releasing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <APM_SirenReleasePrisoner.gerund>libération</APM_SirenReleasePrisoner.gerund>
+
+  <!-- EN: enslave prisoners -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenEnslavePrisoner.label>asservir les prisonniers</APM_SirenEnslavePrisoner.label>
+
+  <!-- EN: enslave -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenEnslavePrisoner.verb>asservir</APM_SirenEnslavePrisoner.verb>
+
+  <!-- EN: enslaving -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenEnslavePrisoner.gerund>asservit</APM_SirenEnslavePrisoner.gerund>
+
+  <!-- EN: take prisoners to bed -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenTakePrisonerToBed.label>conduire des prisonniers au lit</APM_SirenTakePrisonerToBed.label>
+
+  <!-- EN: take to bed -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenTakePrisonerToBed.verb>conduire au lit</APM_SirenTakePrisonerToBed.verb>
+
+  <!-- EN: taking to bed -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenTakePrisonerToBed.gerund>conduit au lit</APM_SirenTakePrisonerToBed.gerund>
+
+  <!-- EN: feed prisoners -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~21 car. (EN: 14) max=21 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenFeedPrisoner.label>nourrir les prisonniers</APM_SirenFeedPrisoner.label>
+
+  <!-- EN: feed -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenFeedPrisoner.verb>nourrir</APM_SirenFeedPrisoner.verb>
+
+  <!-- EN: feeding -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenFeedPrisoner.gerund>nourrit</APM_SirenFeedPrisoner.gerund>
+
+  <!-- EN: imprison slaves -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenImprisonSlave.label>emprisonner des esclaves</APM_SirenImprisonSlave.label>
+
+  <!-- EN: imprison -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenImprisonSlave.verb>emprisonner</APM_SirenImprisonSlave.verb>
+
+  <!-- EN: imprisoning -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenImprisonSlave.gerund>emprisonne</APM_SirenImprisonSlave.gerund>
+
+  <!-- EN: convert prisoners -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenConvertPrisoner.label>convertir les prisonniers</APM_SirenConvertPrisoner.label>
+
+  <!-- EN: convert -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenConvertPrisoner.verb>convertir</APM_SirenConvertPrisoner.verb>
+
+  <!-- EN: converting -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenConvertPrisoner.gerund>converti les prisonniers</APM_SirenConvertPrisoner.gerund>
+
+  <!-- EN: deliver food to prisoners -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenDeliverFoodToPrisoner.label>apporter de la nourriture aux prisonniers</APM_SirenDeliverFoodToPrisoner.label>
+
+  <!-- EN: deliver food for -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenDeliverFoodToPrisoner.verb>apporter de la nourriture pour</APM_SirenDeliverFoodToPrisoner.verb>
+
+  <!-- EN: delivering food for -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenDeliverFoodToPrisoner.gerund>apporte de la nourriture pour</APM_SirenDeliverFoodToPrisoner.gerund>
+
+  <!-- EN: suppress slaves -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenSuppressSlave.label>réprimer les esclaves</APM_SirenSuppressSlave.label>
+
+  <!-- EN: suppress -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenSuppressSlave.verb>réprimer</APM_SirenSuppressSlave.verb>
+
+  <!-- EN: suppressing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <APM_SirenSuppressSlave.gerund>répression</APM_SirenSuppressSlave.gerund>
+
+  <!-- EN: chat with prisoners -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenChatWithPrisoner.label>discuter avec les prisonniers</APM_SirenChatWithPrisoner.label>
+
+  <!-- EN: chat with -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenChatWithPrisoner.verb>discuter avec</APM_SirenChatWithPrisoner.verb>
+
+  <!-- EN: chatting with -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_SirenChatWithPrisoner.gerund>discute avec</APM_SirenChatWithPrisoner.gerund>
+
+</LanguageData>

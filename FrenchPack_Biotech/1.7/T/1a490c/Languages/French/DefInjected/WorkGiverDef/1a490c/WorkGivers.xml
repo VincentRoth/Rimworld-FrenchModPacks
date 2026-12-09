@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: enter repair station -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <APM_EnterRepairStation.label>se faire réparer</APM_EnterRepairStation.label>
+
+  <!-- EN: enter -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <APM_EnterRepairStation.verb>entrer</APM_EnterRepairStation.verb>
+
+  <!-- EN: entering -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (mémoire de traduction, autre mod : vanillaquestsexpanded.ancients) : à relire -->
+  <APM_EnterRepairStation.gerund>entrée</APM_EnterRepairStation.gerund>
+
+  <!-- EN: carry to repair station -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <APM_CarryToRepairStation.label>porter à la station de réparation</APM_CarryToRepairStation.label>
+
+  <!-- EN: carry -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_CarryToRepairStation.verb>porter</APM_CarryToRepairStation.verb>
+
+  <!-- EN: carrying -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_CarryToRepairStation.gerund>porte</APM_CarryToRepairStation.gerund>
+
+  <!-- EN: repair mech -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_TinkerRepairMech.label>réparer un mécanoïde</APM_TinkerRepairMech.label>
+
+  <!-- EN: repair -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_TinkerRepairMech.verb>réparer</APM_TinkerRepairMech.verb>
+
+  <!-- EN: repairing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_TinkerRepairMech.gerund>répare</APM_TinkerRepairMech.gerund>
+
+  <!-- EN: repair building -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <APM_TinkerRepairBuilding.label>réparer les bâtiments</APM_TinkerRepairBuilding.label>
+
+  <!-- EN: repair -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_TinkerRepairBuilding.verb>réparer</APM_TinkerRepairBuilding.verb>
+
+  <!-- EN: repairing -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_TinkerRepairBuilding.gerund>répare</APM_TinkerRepairBuilding.gerund>
+
+  <!-- EN: haul to -->
+  <!-- Contexte: WorkGiverDef : verbe affiché à côté de la cible -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_HaulToToxicPurifier.verb>transporter vers</APM_HaulToToxicPurifier.verb>
+
+  <!-- EN: hauling to -->
+  <!-- Contexte: WorkGiverDef : action en cours (gérondif), barre d'info du colon -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_HaulToToxicPurifier.gerund>transporte vers</APM_HaulToToxicPurifier.gerund>
+
+  <!-- EN: haul wastepacks to purifier station -->
+  <!-- Contexte: WorkGiverDef : libellé de la tâche (liste de travail) -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <APM_HaulToToxicPurifier.label>porter les déchets à la station de purification</APM_HaulToToxicPurifier.label>
+
+</LanguageData>

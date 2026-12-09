@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.label>vassal</APM_Mech_Vassal.label>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.labelPlural>vassaux</APM_Mech_Vassal.labelPlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.labelMale>vassal</APM_Mech_Vassal.labelMale>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.labelMalePlural>vassaux</APM_Mech_Vassal.labelMalePlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.labelFemale>vassal</APM_Mech_Vassal.labelFemale>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.labelFemalePlural>vassaux</APM_Mech_Vassal.labelFemalePlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.0.label>vassal</APM_Mech_Vassal.lifeStages.0.label>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.1.label>vassal</APM_Mech_Vassal.lifeStages.1.label>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.0.labelPlural>vassaux</APM_Mech_Vassal.lifeStages.0.labelPlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.1.labelPlural>vassaux</APM_Mech_Vassal.lifeStages.1.labelPlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.0.labelMale>vassal</APM_Mech_Vassal.lifeStages.0.labelMale>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.1.labelMale>vassal</APM_Mech_Vassal.lifeStages.1.labelMale>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.0.labelMalePlural>vassaux</APM_Mech_Vassal.lifeStages.0.labelMalePlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.1.labelMalePlural>vassaux</APM_Mech_Vassal.lifeStages.1.labelMalePlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.0.labelFemale>vassal</APM_Mech_Vassal.lifeStages.0.labelFemale>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.1.labelFemale>vassal</APM_Mech_Vassal.lifeStages.1.labelFemale>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.0.labelFemalePlural>vassaux</APM_Mech_Vassal.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: vassal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <APM_Mech_Vassal.lifeStages.1.labelFemalePlural>vassaux</APM_Mech_Vassal.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: body -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <!-- Auto (officiel) : à relire -->
+  <APM_DynamoBody.label>corps</APM_DynamoBody.label>
+
+  <!-- EN: power core -->
+  <!-- Contexte: BodyPartDef : nom de partie du corps (onglet Santé, journal) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <APM_DynamoReactor.label>cœur énergétique</APM_DynamoReactor.label>
+
+</LanguageData>

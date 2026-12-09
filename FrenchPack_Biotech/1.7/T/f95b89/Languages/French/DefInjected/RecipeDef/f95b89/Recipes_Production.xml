@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: make mechamancer pack -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <APM_MechamancerPack.label>fabriquer un sac de mécamancien</APM_MechamancerPack.label>
+  <!-- EN: Make a mechamancer pack. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <APM_MechamancerPack.description>Fabriquer un sac de mécamancien.</APM_MechamancerPack.description>
+  <!-- EN: Making mechamancer pack. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <APM_MechamancerPack.jobString>Fabrique un sac de mécamancien.</APM_MechamancerPack.jobString>
+  <!-- EN: make mechamancer suit -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~30 car. (EN: 21) max=30 soft -->
+  <APM_Apparel_MechamancerSuit.label>fabriquer une combinaison de mécamancien</APM_Apparel_MechamancerSuit.label>
+  <!-- EN: Make a mechamancer suit. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <APM_Apparel_MechamancerSuit.description>Fabriquer une combinaison de mécamancien.</APM_Apparel_MechamancerSuit.description>
+  <!-- EN: Making mechamancer suit. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <APM_Apparel_MechamancerSuit.jobString>Fabrique une combinaison de mécamancien.</APM_Apparel_MechamancerSuit.jobString>
+  <!-- EN: make mechamancer helmet -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~32 car. (EN: 23) max=32 soft -->
+  <APM_Apparel_ArmorHelmetMechamancerHelmet.label>fabriquer un casque de mécamancien</APM_Apparel_ArmorHelmetMechamancerHelmet.label>
+  <!-- EN: Make a mechamancer helmet. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <APM_Apparel_ArmorHelmetMechamancerHelmet.description>Fabriquer un casque de mécamancien.</APM_Apparel_ArmorHelmetMechamancerHelmet.description>
+  <!-- EN: Making mechamancer helmet. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <APM_Apparel_ArmorHelmetMechamancerHelmet.jobString>Fabrique un casque de mécamancien.</APM_Apparel_ArmorHelmetMechamancerHelmet.jobString></LanguageData>

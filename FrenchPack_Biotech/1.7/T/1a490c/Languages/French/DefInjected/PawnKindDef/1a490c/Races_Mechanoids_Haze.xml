@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.label>brume</APM_Mech_Haze.label>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.labelPlural>brumes</APM_Mech_Haze.labelPlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.labelMale>brume</APM_Mech_Haze.labelMale>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.labelMalePlural>brumes</APM_Mech_Haze.labelMalePlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.labelFemale>brume</APM_Mech_Haze.labelFemale>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.labelFemalePlural>brumes</APM_Mech_Haze.labelFemalePlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.0.label>brume</APM_Mech_Haze.lifeStages.0.label>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.1.label>brume</APM_Mech_Haze.lifeStages.1.label>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.0.labelPlural>brumes</APM_Mech_Haze.lifeStages.0.labelPlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.1.labelPlural>brumes</APM_Mech_Haze.lifeStages.1.labelPlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.0.labelMale>brume</APM_Mech_Haze.lifeStages.0.labelMale>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.1.labelMale>brume</APM_Mech_Haze.lifeStages.1.labelMale>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.0.labelMalePlural>brumes</APM_Mech_Haze.lifeStages.0.labelMalePlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.1.labelMalePlural>brumes</APM_Mech_Haze.lifeStages.1.labelMalePlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.0.labelFemale>brume</APM_Mech_Haze.lifeStages.0.labelFemale>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.1.labelFemale>brume</APM_Mech_Haze.lifeStages.1.labelFemale>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.0.labelFemalePlural>brumes</APM_Mech_Haze.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: haze -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <APM_Mech_Haze.lifeStages.1.labelFemalePlural>brumes</APM_Mech_Haze.lifeStages.1.labelFemalePlural>
+
+</LanguageData>

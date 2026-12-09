@@ -279,5 +279,7 @@
     <li IfModActive="resplice.xotr.core" IfModNotActive="ferny.progressiongenetics">1.7/T/bc6569</li>
     <!-- mortis.apexmechanoids avec ferny.progressionrobotics2 -->
     <li IfModActive="mortis.apexmechanoids" IfModActiveAll="ferny.progressionrobotics2">1.7/T/cd8962</li>
+    <!-- mortis.apexmechanoids sans cruesoe.progressionlessrobotics + ferny.progressionrobotics2 -->
+    <li IfModActive="mortis.apexmechanoids" IfModNotActive="cruesoe.progressionlessrobotics,ferny.progressionrobotics2">1.7/T/f95b89</li>
   </v1.7>
 </loadFolders>

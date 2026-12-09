@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.label>frostivus</APM_Mech_Frostivus.label>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.labelPlural>frostivus</APM_Mech_Frostivus.labelPlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.labelMale>frostivus</APM_Mech_Frostivus.labelMale>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.labelMalePlural>frostivus</APM_Mech_Frostivus.labelMalePlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.labelFemale>frostivus</APM_Mech_Frostivus.labelFemale>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.labelFemalePlural>frostivus</APM_Mech_Frostivus.labelFemalePlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.0.label>frostivus</APM_Mech_Frostivus.lifeStages.0.label>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.1.label>frostivus</APM_Mech_Frostivus.lifeStages.1.label>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.0.labelPlural>frostivus</APM_Mech_Frostivus.lifeStages.0.labelPlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.1.labelPlural>frostivus</APM_Mech_Frostivus.lifeStages.1.labelPlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.0.labelMale>frostivus</APM_Mech_Frostivus.lifeStages.0.labelMale>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.1.labelMale>frostivus</APM_Mech_Frostivus.lifeStages.1.labelMale>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.0.labelMalePlural>frostivus</APM_Mech_Frostivus.lifeStages.0.labelMalePlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.1.labelMalePlural>frostivus</APM_Mech_Frostivus.lifeStages.1.labelMalePlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.0.labelFemale>frostivus</APM_Mech_Frostivus.lifeStages.0.labelFemale>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.1.labelFemale>frostivus</APM_Mech_Frostivus.lifeStages.1.labelFemale>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.0.labelFemalePlural>frostivus</APM_Mech_Frostivus.lifeStages.0.labelFemalePlural>
+
+  <!-- EN: frostivus -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <APM_Mech_Frostivus.lifeStages.1.labelFemalePlural>frostivus</APM_Mech_Frostivus.lifeStages.1.labelFemalePlural>
+
+</LanguageData>
