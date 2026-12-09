@@ -189,6 +189,8 @@
     <li IfModActive="telardo.romanceontherim">1.7/T/89a026</li>
     <!-- memegoddess.runandgun -->
     <li IfModActive="memegoddess.runandgun">1.7/T/36c451</li>
+    <!-- dreadarm.searchanddestroy -->
+    <li IfModActive="dreadarm.searchanddestroy">1.7/T/7a2da2</li>
     <!-- mersid.sewagetanks -->
     <li IfModActive="mersid.sewagetanks">1.7/T/9b8add</li>
     <!-- puremj.mjrimmods.smartmeditation -->
@@ -223,6 +225,10 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cixwow.helixienboiler">1.7/T/0b846d</li>
     <!-- farxmai2.dbh.expanded avec cruesoe.progressionlesswater -->
     <li IfModActive="farxmai2.dbh.expanded" IfModActiveAll="cruesoe.progressionlesswater">1.7/T/16fc56</li>
+    <!-- farxmai2.dbh.expanded avec ferny.progressionwater -->
+    <li IfModActive="farxmai2.dbh.expanded" IfModActiveAll="ferny.progressionwater">1.7/T/1a0896</li>
+    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesswater + ferny.progressionwater -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesswater,ferny.progressionwater">1.7/T/2de620</li>
     <!-- dubwise.dubsbadhygiene avec wyr3d.worthlessjunkadjusted -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="wyr3d.worthlessjunkadjusted">1.7/T/2defa3</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlessbionics -->
@@ -233,6 +239,8 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/4a85eb</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped + telardo.romanceontherim -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim">1.7/T/54cbff</li>
+    <!-- dubwise.dubsbadhygiene sans ferny.progressionwater -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="ferny.progressionwater">1.7/T/57d1c5</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionbionics -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionbionics">1.7/T/6a8438</li>
     <!-- dubwise.dubsbadhygiene avec cixwow.helixienboiler -->
@@ -241,20 +249,20 @@
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/6d293d</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressiontemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressiontemperature">1.7/T/87626d</li>
+    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesstemperature + cruesoe.progressionlesswater + ferny.progressiontemperature + ferny.progressionwater -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,cruesoe.progressionlesswater,ferny.progressiontemperature,ferny.progressionwater">1.7/T/8f3a19</li>
     <!-- dubwise.dubsbadhygiene sans ferny.betterarchitect -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="ferny.betterarchitect">1.7/T/957342</li>
-    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesstemperature + cruesoe.progressionlesswater + ferny.progressiontemperature -->
-    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,cruesoe.progressionlesswater,ferny.progressiontemperature">1.7/T/b1f1de</li>
     <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesstemperature + ferny.progressiontemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesstemperature,ferny.progressiontemperature">1.7/T/b57436</li>
-    <!-- farxmai2.dbh.expanded sans cruesoe.progressionlesswater -->
-    <li IfModActive="farxmai2.dbh.expanded" IfModNotActive="cruesoe.progressionlesswater">1.7/T/b5a93c</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressionhospitality -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionhospitality">1.7/T/b7f99a</li>
-    <!-- dubwise.dubsbadhygiene sans cruesoe.progressionlesswater -->
-    <li IfModActive="dubwise.dubsbadhygiene" IfModNotActive="cruesoe.progressionlesswater">1.7/T/d011a2</li>
+    <!-- farxmai2.dbh.expanded sans cruesoe.progressionlesswater + ferny.progressionwater -->
+    <li IfModActive="farxmai2.dbh.expanded" IfModNotActive="cruesoe.progressionlesswater,ferny.progressionwater">1.7/T/cf99af</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesswater -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="cruesoe.progressionlesswater">1.7/T/d43923</li>
+    <!-- dubwise.dubsbadhygiene avec ferny.progressionwater -->
+    <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressionwater">1.7/T/e01456</li>
     <!-- vanillaracesexpanded.highmate avec lovelydovey.sex.witheuterpe -->
     <li IfModActive="vanillaracesexpanded.highmate" IfModActiveAll="lovelydovey.sex.witheuterpe" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/e50927</li>
     <!-- dubwise.dubsbadhygiene avec cruesoe.progressionlesstemperature -->

@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Taxi path -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VAP_TaxiDrawLabel>Voie de circulation</VAP_TaxiDrawLabel>
+
+  <!-- EN: A preferred route for taxiing aircraft. -->
+  <!-- Contexte: Description / infobulle -->
+  <VAP_TaxiDrawDesc>Un itinéraire privilégié pour les aéronefs qui roulent au sol.</VAP_TaxiDrawDesc>
+
+  <!-- EN: Shift: Move -->
+  <VAP_TaxiMoveHint>Maj : déplacer</VAP_TaxiMoveHint>
+
+  <!-- EN: Ctrl: Delete -->
+  <VAP_TaxiDeleteHint>Ctrl : supprimer</VAP_TaxiDeleteHint>
+
+  <!-- EN: Q / E: Change direction -->
+  <VAP_TaxiDirectionHint>Q / E : changer de sens</VAP_TaxiDirectionHint>
+
+  <!-- EN: Click: Disconnect -->
+  <VAP_TaxiDisconnectHint>Clic : déconnecter</VAP_TaxiDisconnectHint>
+
+  <!-- EN: Click: Reconnect -->
+  <VAP_TaxiReconnectHint>Clic : reconnecter</VAP_TaxiReconnectHint>
+
+  <!-- EN: Click: Delete -->
+  <VAP_TaxiDeleteClickHint>Clic : supprimer</VAP_TaxiDeleteClickHint>
+
+  <!-- EN: Drag: Delete area -->
+  <VAP_TaxiDeleteAreaHint>Glisser : supprimer une zone</VAP_TaxiDeleteAreaHint>
+
+  <!-- EN: Shift: Snap to 45° -->
+  <VAP_TaxiSnapHint>Maj : aligner sur 45°</VAP_TaxiSnapHint>
+
+  <!-- EN: Right-click: Cancel -->
+  <VAP_TaxiCancelHint>Clic droit : annuler</VAP_TaxiCancelHint>
+
+  <!-- EN: Runway -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VAP_RunwayBothLabel>Piste</VAP_RunwayBothLabel>
+
+  <!-- EN: Aircraft take off and land facing the arrow. Taxi points along the landing centerline serve as exits. Hover over the marker and press Q or E to reverse the approach and stop at the marker. -->
+  <!-- Contexte: Description / infobulle -->
+  <VAP_RunwayBothDesc>Les aéronefs décollent et atterrissent dans le sens de la flèche. Les points de circulation le long de l'axe d'atterrissage servent de sorties. Survolez le repère et appuyez sur Q ou E pour inverser l'approche et vous arrêter au repère.</VAP_RunwayBothDesc>
+
+  <!-- EN: Landing -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VAP_RunwayLandingLabel>Atterrissage</VAP_RunwayLandingLabel>
+
+  <!-- EN: Aircraft touch down here and roll in the arrow's direction. Taxi points along the landing centerline serve as exits. -->
+  <!-- Contexte: Description / infobulle -->
+  <VAP_RunwayLandingDesc>Les aéronefs se posent ici et roulent dans le sens de la flèche. Les points de circulation le long de l'axe d'atterrissage servent de sorties.</VAP_RunwayLandingDesc>
+
+  <!-- EN: Takeoff -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VAP_RunwayTakeoffLabel>Décollage</VAP_RunwayTakeoffLabel>
+
+  <!-- EN: Aircraft take off in the arrow's direction. -->
+  <!-- Contexte: Description / infobulle -->
+  <VAP_RunwayTakeoffDesc>Les aéronefs décollent dans le sens de la flèche.</VAP_RunwayTakeoffDesc>
+
+  <!-- EN: Remove runway -->
+  <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VAP_RemoveRunwayLabel>Retirer la piste</VAP_RemoveRunwayLabel>
+
+  <!-- EN: Click a runway marker to remove it, or drag a rectangle to remove all markers inside. -->
+  <!-- Contexte: Description / infobulle -->
+  <VAP_RemoveRunwayDesc>Cliquez sur un repère de piste pour le retirer, ou tracez un rectangle pour retirer tous les repères qu'il contient.</VAP_RemoveRunwayDesc>
+
+  <!-- EN: Take off from runway -->
+  <VAP_Launch>Décoller depuis une piste</VAP_Launch>
+
+  <!-- EN: Choose a destination and taxi to an available runway for departure. -->
+  <!-- Contexte: Description / infobulle -->
+  <VAP_LaunchDesc>Choisissez une destination et roulez jusqu'à une piste libre pour partir.</VAP_LaunchDesc>
+
+  <!-- EN: Land on runway and park -->
+  <VAP_Land>Atterrir sur une piste et se garer</VAP_Land>
+
+  <!-- EN: No usable runway -->
+  <VAP_NoRunway>Aucune piste utilisable</VAP_NoRunway>
+
+  <!-- EN: No saved parking position -->
+  <VAP_NoStand>Aucune place de stationnement enregistrée</VAP_NoStand>
+
+  <!-- EN: The aircraft must be on a map to take off. -->
+  <VAP_AircraftAPI_VehicleNotSpawned>L'aéronef doit être sur une carte pour décoller.</VAP_AircraftAPI_VehicleNotSpawned>
+
+  <!-- EN: The destination map is unavailable for landing. -->
+  <VAP_AircraftAPI_DestinationUnavailable>La carte de destination n'est pas disponible pour atterrir.</VAP_AircraftAPI_DestinationUnavailable>
+
+  <!-- EN: The aircraft already has a runway reservation. -->
+  <VAP_AircraftAPI_AlreadyInProgress>L'aéronef a déjà une réservation de piste.</VAP_AircraftAPI_AlreadyInProgress>
+
+  <!-- EN: The aircraft's engine cannot be started. -->
+  <VAP_AircraftAPI_CannotStartEngine>Le moteur de l'aéronef ne peut pas démarrer.</VAP_AircraftAPI_CannotStartEngine>
+
+  <!-- EN: Not enough crew -->
+  <VAP_AircraftAPI_NotEnoughOperators>Équipage insuffisant</VAP_AircraftAPI_NotEnoughOperators>
+
+  <!-- EN: The aircraft cannot taxi. -->
+  <VAP_AircraftAPI_CannotTaxi>L'aéronef ne peut pas rouler au sol.</VAP_AircraftAPI_CannotTaxi>
+
+  <!-- EN: The flight path contains an invalid or unreachable destination. -->
+  <VAP_AircraftAPI_InvalidDestination>La trajectoire de vol contient une destination invalide ou inaccessible.</VAP_AircraftAPI_InvalidDestination>
+
+  <!-- EN: The arrival action is missing or does not match this flight. -->
+  <VAP_AircraftAPI_InvalidArrivalAction>L'action à l'arrivée est absente ou ne correspond pas à ce vol.</VAP_AircraftAPI_InvalidArrivalAction>
+
+  <!-- EN: The aircraft did not accept the runway departure job. -->
+  <VAP_AircraftAPI_JobRejected>L'aéronef n'a pas accepté la tâche de départ par la piste.</VAP_AircraftAPI_JobRejected>
+
+  <!-- EN: Q / E: Switch landing approach -->
+  <VAP_LandingModeHint>Q / E : changer l'approche d'atterrissage</VAP_LandingModeHint>
+
+</LanguageData>

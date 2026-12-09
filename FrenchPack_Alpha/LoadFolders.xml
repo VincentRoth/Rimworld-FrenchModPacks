@@ -191,10 +191,14 @@
     <li IfModActive="danzinagri.vpe.ravagerreimagined,sarg.alphaanimals">1.7/T/02bc37</li>
     <!-- commun sarg.alphaanimals + vanillastorytellersexpanded.winstonwave -->
     <li IfModActive="sarg.alphaanimals,vanillastorytellersexpanded.winstonwave">1.7/T/02f118</li>
+    <!-- sarg.alphaanimals avec vanillaexpanded.ranching -->
+    <li IfModActive="vanillaexpanded.ranching" IfModActiveAll="sarg.alphaanimals">1.7/T/042d1b</li>
     <!-- sarg.alphamemes sans vanillaexpanded.vieat -->
     <li IfModActive="sarg.alphamemes" IfModNotActive="vanillaexpanded.vieat">1.7/T/04a62e</li>
     <!-- sarg.alphaanimals sans danzinagri.vpe.ravagerreimagined -->
     <li IfModActive="sarg.alphaanimals" IfModNotActive="danzinagri.vpe.ravagerreimagined">1.7/T/04fe80</li>
+    <!-- sarg.alphaanimals sans vanillaexpanded.ranching -->
+    <li IfModActive="sarg.alphaanimals" IfModNotActive="vanillaexpanded.ranching">1.7/T/1b23eb</li>
     <!-- sarg.alphaanimals sans cruesoe.progressionlesspower + ferny.progressionpower -->
     <li IfModActive="sarg.alphaanimals" IfModNotActive="cruesoe.progressionlesspower,ferny.progressionpower">1.7/T/21f5fc</li>
     <!-- sarg.alphacrafts avec cruesoe.progressionlessproduction -->

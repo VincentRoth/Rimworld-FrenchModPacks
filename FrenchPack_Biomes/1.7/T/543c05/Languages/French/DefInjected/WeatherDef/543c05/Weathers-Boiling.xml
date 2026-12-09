@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: boiling drizzle -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <RG_BoilingDrizzle.label>bruine bouillante</RG_BoilingDrizzle.label>
+
+  <!-- EN: Very fine but prominent boiling rain which makes people and animals suffer from light burn damage, slightly reduces ranged weapon accuracy and movement speed. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <RG_BoilingDrizzle.description>Une pluie bouillante très fine mais marquée, qui inflige de légères brûlures aux personnes et aux animaux, et réduit un peu la précision des armes à distance et la vitesse de déplacement.</RG_BoilingDrizzle.description>
+
+  <!-- EN: boiling rain -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <RG_BoilingRain.label>pluie bouillante</RG_BoilingRain.label>
+
+  <!-- EN: Boiling Rain makes people and animals suffer from burn damage, reduces the accuracy of ranged weapons, extinguishes fire, and slows people down. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <RG_BoilingRain.description>La pluie bouillante inflige des brûlures aux personnes et aux animaux, réduit la précision des armes à distance, éteint les incendies et ralentit les déplacements.</RG_BoilingRain.description>
+
+  <!-- EN: foggy boiling rain -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <RG_BoilingFoggyRain.label>pluie bouillante brumeuse</RG_BoilingFoggyRain.label>
+
+  <!-- EN: Deals burn damage to people and animals and reduces accuracy and movement speed. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <RG_BoilingFoggyRain.description>Inflige des brûlures aux personnes et aux animaux et réduit la précision et la vitesse de déplacement.</RG_BoilingFoggyRain.description>
+
+  <!-- EN: boiling thunderstorm -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <RG_BoilingRainyThunderstorm.label>orage bouillant</RG_BoilingRainyThunderstorm.label>
+
+  <!-- EN: The lightning will start fires, but the boiling rain will put them out. The boiling rain also deals burn damage to people and animals and reduces movement speed and shooting accuracy. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <RG_BoilingRainyThunderstorm.description>La foudre allume des incendies, mais la pluie bouillante les éteint. La pluie bouillante inflige aussi des brûlures aux personnes et aux animaux et réduit la vitesse de déplacement et la précision de tir.</RG_BoilingRainyThunderstorm.description>
+
+</LanguageData>

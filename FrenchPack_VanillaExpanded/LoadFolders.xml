@@ -1213,6 +1213,8 @@
     <li IfModActive="vanillaexpanded.vplantsemore" IfModNotActive="vanillaexpanded.vcooke,vanillaexpanded.vcookesushi">1.7/T/103ca5</li>
     <!-- commun oskarpotocki.vfe.classical + vanillaexpanded.outposts -->
     <li IfModActive="oskarpotocki.vfe.classical,vanillaexpanded.outposts">1.7/T/10eeae</li>
+    <!-- vanillaexpanded.vfecore avec ferny.progressionwaste -->
+    <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="ferny.progressionwaste">1.7/T/126576</li>
     <!-- vanillaexpanded.viehar avec ferny.progressionattire -->
     <li IfModActive="vanillaexpanded.viehar" IfModActiveAll="ferny.progressionattire">1.7/T/1267bf</li>
     <!-- vanillaexpanded.vbrewe avec cruesoe.progressionlesskitchen -->
@@ -1421,8 +1423,6 @@
     <li IfModActive="vanillaracesexpanded.insector" IfModNotActive="danzinagri.mmmm.convergence.genetics,zorin.insectorpatch">1.7/T/7443b1</li>
     <!-- oskarpotocki.vfe.tribals sans cruesoe.progressionlessarsenal -->
     <li IfModActive="oskarpotocki.vfe.tribals" IfModNotActive="cruesoe.progressionlessarsenal">1.7/T/749fce</li>
-    <!-- vanillaexpanded.vfecore sans cruesoe.progressionlesswaste -->
-    <li IfModActive="vanillaexpanded.vfecore" IfModNotActive="cruesoe.progressionlesswaste">1.7/T/77b965</li>
     <!-- oskarpotocki.vfe.pirates avec cruesoe.progressionlessarsenal -->
     <li IfModActive="oskarpotocki.vfe.pirates" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/78068d</li>
     <!-- vanillaexpanded.vplantsemore sans cruesoe.progressionlesskitchen + ferny.progressionkitchen -->
@@ -1607,6 +1607,8 @@
     <li IfModActive="vanillaexpanded.vwenl" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/d4bd13</li>
     <!-- oskarpotocki.vfe.insectoid2 sans ferny.progressionstorytellers -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModNotActive="ferny.progressionstorytellers">1.7/T/d58ec1</li>
+    <!-- vanillaexpanded.vfecore sans cruesoe.progressionlesswaste + ferny.progressionwaste -->
+    <li IfModActive="vanillaexpanded.vfecore" IfModNotActive="cruesoe.progressionlesswaste,ferny.progressionwaste">1.7/T/d776d6</li>
     <!-- vanillaexpanded.vplantsemore avec ferny.progressionkitchen -->
     <li IfModActive="vanillaexpanded.vplantsemore" IfModActiveAll="ferny.progressionkitchen">1.7/T/d84dc3</li>
     <!-- vanillaracesexpanded.sanguophage sans vanillaexpanded.vnutriente -->

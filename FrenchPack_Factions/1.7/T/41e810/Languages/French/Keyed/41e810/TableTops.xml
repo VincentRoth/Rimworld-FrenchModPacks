@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Must be placed on a table. -->
+  <MustPlaceOnTable>Doit être placée sur une table.</MustPlaceOnTable>
+
+  <!-- EN: Must be placed on clear surface. -->
+  <MustPlaceOnFreeSurface>Doit être placée sur une surface dégagée.</MustPlaceOnFreeSurface>
+
+  <!-- EN: Shifts -->
+  <TabRegisterShifts>Services</TabRegisterShifts>
+
+  <!-- EN: + -->
+  <!-- Auto (mémoire de traduction, autre mod : uranv.betterfilter) : à relire -->
+  <TabRegisterShiftsAdd>+</TabRegisterShiftsAdd>
+
+  <!-- EN: × -->
+  <TabRegisterShiftsRemove>×</TabRegisterShiftsRemove>
+
+  <!-- EN: No one -->
+  <TabRegisterShiftsEmpty>Personne</TabRegisterShiftsEmpty>
+
+  <!-- EN: Assign -->
+  <TabRegisterShiftsAssign>Affecter</TabRegisterShiftsAssign>
+
+  <!-- EN: No mod uses this register -->
+  <TabRegisterShiftsRejectedMissingMods>Aucun mod n'utilise cette caisse</TabRegisterShiftsRejectedMissingMods>
+
+  <!-- EN: Doesn't do this kind of work -->
+  <TabRegisterShiftsRejectedNoWork>Ne fait pas ce type de travail</TabRegisterShiftsRejectedNoWork>
+
+  <!-- EN: Stand by -->
+  <TabRegisterShiftsStandby>En attente</TabRegisterShiftsStandby>
+
+  <!-- EN: Colonists with an active shift will wait here. Only more important tasks have priority. -->
+  <!-- Contexte: Description / infobulle -->
+  <TabRegisterShiftsStandbyDesc>Les colons en service attendent ici. Seules les tâches plus importantes passent avant.</TabRegisterShiftsStandbyDesc>
+
+  <!-- EN: Inactive if everyone sleeps -->
+  <InactiveIfEveryoneIsSleeping>Inactive si tout le monde dort</InactiveIfEveryoneIsSleeping>
+
+  <!-- EN: This register and all active shifts are disabled when all currently assigned colonists are sleeping. If they are downed or traveling, the same happens either way. -->
+  <!-- Contexte: Description / infobulle -->
+  <InactiveIfEveryoneIsSleepingDesc>Cette caisse et tous les services actifs sont désactivés quand tous les colons affectés dorment. S'ils sont à terre ou en voyage, c'est aussi le cas.</InactiveIfEveryoneIsSleepingDesc>
+
+  <!-- EN: Radius -->
+  <!-- Contexte: Titre de fenêtre ou d'en-tête -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <RegisterRadiusTitle>Rayon</RegisterRadiusTitle>
+
+  <!-- EN: Radius -->
+  <!-- Auto (mémoire de traduction, autre mod : longrange.celetech.shuttleextension) : à relire -->
+  <RegisterRadiusValue>Rayon</RegisterRadiusValue>
+
+  <!-- EN: Include room -->
+  <RegisterRadiusIncludeRegion>Inclure la pièce</RegisterRadiusIncludeRegion>
+
+</LanguageData>

@@ -1,0 +1,212 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Ceremonies that fit your colony -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <CRIG_Overview.label>Des cérémonies à la mesure de votre colonie</CRIG_Overview.label>
+
+  <!-- EN: Selected ritual -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~22 car. (EN: 15) max=22 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Ritual.label>Rituel sélectionné</CRIG_Ritual.label>
+
+  <!-- EN: How long the ceremony takes -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <CRIG_Duration.label>Durée de la cérémonie</CRIG_Duration.label>
+
+  <!-- EN: One duration or a range -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_DurationMode.label>Une durée ou un intervalle</CRIG_DurationMode.label>
+
+  <!-- EN: Recover from repeating a ritual -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~43 car. (EN: 31) max=43 -->
+  <CRIG_RepeatRecovery.label>Récupérer après la répétition d'un rituel</CRIG_RepeatRecovery.label>
+
+  <!-- EN: Advanced ceremony settings -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <CRIG_Advanced.label>Réglages avancés des cérémonies</CRIG_Advanced.label>
+
+  <!-- EN: When repeating reduces quality -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <CRIG_RepeatMode.label>Quand la répétition réduit la qualité</CRIG_RepeatMode.label>
+
+  <!-- EN: Largest quality reduction -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <CRIG_Penalty.label>Plus forte baisse de qualité</CRIG_Penalty.label>
+
+  <!-- EN: Time spent in ceremony parts -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <CRIG_Stages.label>Durée des étapes de la cérémonie</CRIG_Stages.label>
+
+  <!-- EN: Wait between role abilities -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <CRIG_Cooldowns.label>Délai entre les capacités de rôle</CRIG_Cooldowns.label>
+
+  <!-- EN: Shared role cooldown -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <CRIG_SharedCooldown.label>Délai de rôle partagé</CRIG_SharedCooldown.label>
+
+  <!-- EN: An ability's own cooldown -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <CRIG_OwnCooldown.label>Délai propre d'une capacité</CRIG_OwnCooldown.label>
+
+  <!-- EN: Half-cooldown option -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~28 car. (EN: 20) max=28 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_HalfCooldowns.label>Délais réduits de moitié</CRIG_HalfCooldowns.label>
+
+  <!-- EN: Quality and rewards -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~27 car. (EN: 19) max=27 -->
+  <CRIG_Rewards.label>Qualité et récompenses</CRIG_Rewards.label>
+
+  <!-- EN: Find a quality or reward setting -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <CRIG_RewardSearch.label>Trouver un réglage de qualité ou de récompense</CRIG_RewardSearch.label>
+
+  <!-- EN: Quality values and bonuses -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <CRIG_QualityValue.label>Valeurs et bonus de qualité</CRIG_QualityValue.label>
+
+  <!-- EN: Choose the best permitted result -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~44 car. (EN: 32) max=44 -->
+  <CRIG_BestResult.label>Choisir le meilleur résultat permis</CRIG_BestResult.label>
+
+  <!-- EN: How outcome weights work -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <CRIG_Weight.label>Le poids des résultats</CRIG_Weight.label>
+
+  <!-- EN: Conversion certainty changes -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <CRIG_Certainty.label>Changements de certitude de conversion</CRIG_Certainty.label>
+
+  <!-- EN: How long ritual memories last -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~40 car. (EN: 29) max=40 -->
+  <CRIG_MemoryDuration.label>Durée des souvenirs de rituel</CRIG_MemoryDuration.label>
+
+  <!-- EN: Mood from ritual memories -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <CRIG_Mood.label>Humeur due aux souvenirs de rituel</CRIG_Mood.label>
+
+  <!-- EN: Opinion from ritual memories -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <CRIG_Opinion.label>Opinion due aux souvenirs de rituel</CRIG_Opinion.label>
+
+  <!-- EN: Use custom ceremony settings -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <CRIG_Enabled.label>Réglages de cérémonie personnalisés</CRIG_Enabled.label>
+
+  <!-- EN: Reset one ritual -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_ResetRitual.label>Réinitialiser un rituel</CRIG_ResetRitual.label>
+
+  <!-- EN: Reset every ritual setting -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <CRIG_ResetAll.label>Tout réinitialiser</CRIG_ResetAll.label>
+
+  <!-- EN: Reset one cooldown -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~26 car. (EN: 18) max=26 -->
+  <CRIG_ResetCooldown.label>Réinitialiser un délai</CRIG_ResetCooldown.label>
+
+  <!-- EN: Reset one quality or reward field -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <CRIG_ResetReward.label>Réinitialiser un champ de qualité ou de récompense</CRIG_ResetReward.label>
+
+  <!-- EN: Reset all quality and reward fields -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~48 car. (EN: 35) max=48 -->
+  <CRIG_ResetRewards.label>Réinitialiser toute la qualité et les récompenses</CRIG_ResetRewards.label>
+
+  <!-- EN: Choose which rituals to show -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~39 car. (EN: 28) max=39 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Filter.label>Choisir les rituels affichés</CRIG_Filter.label>
+
+  <!-- EN: Review changed rituals -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~31 car. (EN: 22) max=31 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Modified.label>Revoir les rituels modifiés</CRIG_Modified.label>
+
+  <!-- EN: Find a ritual -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Search.label>Trouver un rituel</CRIG_Search.label>
+
+  <!-- EN: Which numbers can I enter? -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~36 car. (EN: 26) max=36 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Validation.label>Quelles valeurs puis-je saisir ?</CRIG_Validation.label>
+
+  <!-- EN: Mod settings -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Options.label>Options du mod</CRIG_Options.label>
+
+  <!-- EN: Choose the settings appearance -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~41 car. (EN: 30) max=41 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Appearance.label>Choisir l'apparence des options</CRIG_Appearance.label>
+
+  <!-- EN: Reset the global options -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~34 car. (EN: 24) max=34 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_ResetOptions.label>Réinitialiser les options générales</CRIG_ResetOptions.label>
+
+  <!-- EN: Saving and changes already in progress -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~52 car. (EN: 38) max=52 -->
+  <CRIG_Saving.label>Sauvegarde et changements en cours</CRIG_Saving.label>
+
+  <!-- EN: Browse Ideology rituals -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~32 car. (EN: 23) max=32 -->
+  <CRIG_Rituals.label>Parcourir les rituels d'Ideology</CRIG_Rituals.label>
+
+  <!-- EN: First steps -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_QuickStart.label>Premiers pas</CRIG_QuickStart.label>
+
+  <!-- EN: Something looks wrong -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~30 car. (EN: 21) max=30 -->
+  <!-- Auto (mémoire de traduction, autre mod : nuanki.controlledrituals) : à relire -->
+  <CRIG_Troubleshooting.label>Quelque chose ne va pas</CRIG_Troubleshooting.label>
+
+</LanguageData>

@@ -1,0 +1,175 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: cows -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VRE_Bovines.label>bovins</VRE_Bovines.label>
+
+  <!-- EN: Descended from the great bovines of Old Earth, this family encompasses hardy grazing animals bred for meat, milk, labor, and other useful traits. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Bovines.description>Descendants des grands bovins de la Vieille Terre, cette famille regroupe des animaux de pâturage robustes élevés pour la viande, le lait, le travail et d'autres qualités utiles.</VRE_Bovines.description>
+
+  <!-- EN: pigs -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VRE_Suines.label>cochons</VRE_Suines.label>
+
+  <!-- EN: Versatile omnivores prized for their rapid growth and efficient conversion of food into meat, with numerous breeds adapted to different forms of husbandry. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Suines.description>Omnivores polyvalents prisés pour leur croissance rapide et leur conversion efficace de la nourriture en viande, avec de nombreuses races adaptées à différentes formes d'élevage.</VRE_Suines.description>
+
+  <!-- EN: sheep -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_Ovines.label>moutons</VRE_Ovines.label>
+
+  <!-- EN: Herding animals traditionally valued for their fiber and meat, selectively bred into breeds ranging from hardy pasture grazers to specialized producers. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Ovines.description>Animaux de troupeau traditionnellement appréciés pour leur fibre et leur viande, sélectionnés en races allant du robuste brouteur de pâturage au producteur spécialisé.</VRE_Ovines.description>
+
+  <!-- EN: boomalopes -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~15 car. (EN: 10) max=15 -->
+  <VRE_Boomalope.label>boomalopes</VRE_Boomalope.label>
+
+  <!-- EN: Strange, fire-prone livestock descended from engineered animals, selectively bred for their volatile biology and unusual adaptations. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Boomalope.description>Un bétail étrange et sujet aux incendies, descendant d'animaux conçus génétiquement et sélectionné pour sa biologie volatile et ses adaptations insolites.</VRE_Boomalope.description>
+
+  <!-- EN: goats -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_Goats.label>chèvres</VRE_Goats.label>
+
+  <!-- EN: Hardy, domesticated mammals valued for their milk, their ability to digest tough foliage and a remarkable climbing ability. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Goats.description>Mammifères domestiques robustes, appréciés pour leur lait, leur capacité à digérer un feuillage coriace et leurs remarquables talents de grimpeurs.</VRE_Goats.description>
+
+  <!-- EN: horses -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VRE_Horses.label>chevaux</VRE_Horses.label>
+
+  <!-- EN: A family of hardy, hoofed animals valued for their strength, speed, and endurance, serving as reliable mounts and beasts of burden. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Horses.description>Une famille d'animaux à sabots robustes, appréciés pour leur force, leur vitesse et leur endurance, montures fiables et bêtes de somme.</VRE_Horses.description>
+
+  <!-- EN: alpacas -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VRE_Alpaca.label>alpagas</VRE_Alpaca.label>
+
+  <!-- EN: A domesticated species of camelid with dense, luxurious wool and a surprisingly stubborn temperament. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Alpaca.description>Une espèce domestique de camélidés à la laine dense et luxueuse, au tempérament étonnamment têtu.</VRE_Alpaca.description>
+
+  <!-- EN: camels -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VRE_Camels.label>chameaux</VRE_Camels.label>
+
+  <!-- EN: Hardy pack animals adapted to harsh, arid environments, capable of carrying heavy loads over long distances. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Camels.description>Bêtes de somme robustes adaptées aux milieux arides et hostiles, capables de porter de lourdes charges sur de longues distances.</VRE_Camels.description>
+
+  <!-- EN: cassowaries -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VRE_Cassowary.label>casoars</VRE_Cassowary.label>
+
+  <!-- EN: Large, flightless birds with powerful legs and a dangerous, dagger-like claw. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Cassowary.description>Grands oiseaux coureurs aux pattes puissantes, armés d'une griffe dangereuse en forme de poignard.</VRE_Cassowary.description>
+
+  <!-- EN: chickens -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VRE_Chickens.label>poulets</VRE_Chickens.label>
+
+  <!-- EN: Common domesticated birds prized for their eggs, meat, and easygoing nature. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Chickens.description>Oiseaux domestiques courants, prisés pour leurs œufs, leur viande et leur caractère facile.</VRE_Chickens.description>
+
+  <!-- EN: ducks -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_Ducks.label>canards</VRE_Ducks.label>
+
+  <!-- EN: Domesticated waterfowl valued for their eggs, meat, and hardy nature. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Ducks.description>Oiseaux aquatiques domestiques appréciés pour leurs œufs, leur viande et leur robustesse.</VRE_Ducks.description>
+
+  <!-- EN: emus -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VRE_Emus.label>émeus</VRE_Emus.label>
+
+  <!-- EN: Large, flightless birds with long legs and a curious, adaptable nature, but a notorious bad attitude. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Emus.description>Grands oiseaux coureurs aux longues pattes, curieux et adaptables, mais au caractère notoirement difficile.</VRE_Emus.description>
+
+  <!-- EN: megachickens -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_MegaChickens.label>mégapoulets</VRE_MegaChickens.label>
+
+  <!-- EN: Unusual royal farm birds raised by spoiled royalty as a pet project. These birds simply never stop growing. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_MegaChickens.description>Oiseaux de ferme royaux et insolites, élevés par une royauté gâtée comme projet personnel. Ces oiseaux ne cessent jamais de grandir.</VRE_MegaChickens.description>
+
+  <!-- EN: ostriches -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~14 car. (EN: 9) max=14 -->
+  <VRE_Ostriches.label>autruches</VRE_Ostriches.label>
+
+  <!-- EN: Large, flightless birds prized for their speed, hardiness, and enormous eggs. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Ostriches.description>Grands oiseaux coureurs prisés pour leur vitesse, leur robustesse et leurs œufs énormes.</VRE_Ostriches.description>
+
+  <!-- EN: peacocks -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~13 car. (EN: 8) max=13 -->
+  <VRE_Peacocks.label>paons</VRE_Peacocks.label>
+
+  <!-- EN: Striking birds prized for their colorful plumage and magnificent tail feathers. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Peacocks.description>Oiseaux spectaculaires prisés pour leur plumage coloré et leurs magnifiques plumes de queue.</VRE_Peacocks.description>
+
+  <!-- EN: quails -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VRE_Quail.label>cailles</VRE_Quail.label>
+
+  <!-- EN: Small, hardy birds valued for their eggs, meat, and prolific breeding. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Quail.description>Petits oiseaux robustes, appréciés pour leurs œufs, leur viande et leur reproduction prolifique.</VRE_Quail.description>
+
+  <!-- EN: swans -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_Swan.label>cygnes</VRE_Swan.label>
+
+  <!-- EN: Graceful waterfowl known for their striking plumage, long necks, and strong pair bonds. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Swan.description>Oiseaux aquatiques gracieux, connus pour leur plumage remarquable, leur long cou et leurs couples très unis.</VRE_Swan.description>
+
+  <!-- EN: geese -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_Goose.label>oies</VRE_Goose.label>
+
+  <!-- EN: Hardy, territorial birds known for their loud honking and aggressive defense of their flock. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Goose.description>Oiseaux robustes et territoriaux, connus pour leurs cris bruyants et la défense agressive de leur troupeau.</VRE_Goose.description>
+
+  <!-- EN: turkeys -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~12 car. (EN: 7) max=12 -->
+  <VRE_Turkey.label>dindons</VRE_Turkey.label>
+
+  <!-- EN: Large, hardy birds that forage in groups and use their imposing size to intimidate potential threats. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Turkey.description>Grands oiseaux robustes qui se nourrissent en groupe et se servent de leur taille imposante pour intimider les menaces.</VRE_Turkey.description>
+
+</LanguageData>

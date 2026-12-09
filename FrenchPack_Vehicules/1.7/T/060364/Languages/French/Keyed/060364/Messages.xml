@@ -27,6 +27,10 @@
   <!-- Conserver tels quels : {0_labelShort} -->
   <VF_NotEnoughCrew>Pas assez de colons pour faire fonctionner {0_labelShort}.</VF_NotEnoughCrew>
 
+  <!-- EN: Not enough colonists in {0_labelShort} to operate {1}. -->
+  <!-- Conserver tels quels : {0_labelShort} {1} -->
+  <VF_NotEnoughCrewFor>Pas assez de colons dans {0_labelShort} pour faire fonctionner {1}.</VF_NotEnoughCrewFor>
+
   <!-- EN: {0_labelShort} cannot reach destination. Not enough space. -->
   <!-- Conserver tels quels : {0_labelShort} -->
   <VF_CannotFit>{0_labelShort} ne peut pas atteindre la destination. Pas assez de place.</VF_CannotFit>

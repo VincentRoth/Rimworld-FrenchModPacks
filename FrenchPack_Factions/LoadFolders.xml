@@ -157,6 +157,8 @@
     <li IfModActive="arakos.callatrader.acat">1.7/T/427831</li>
     <!-- 8z.callforintel -->
     <li IfModActive="8z.callforintel">1.7/T/e45cd6</li>
+    <!-- orion.cashregister -->
+    <li IfModActive="orion.cashregister">1.7/T/41e810</li>
     <!-- zal.grimtraders -->
     <li IfModActive="zal.grimtraders">1.7/T/436c2a</li>
     <!-- helldan.eternalpawns -->
@@ -267,6 +269,8 @@
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/408fd8</li>
     <!-- adamas.hospital sans ferny.betterarchitect -->
     <li IfModActive="adamas.hospital" IfModNotActive="ferny.betterarchitect">1.7/T/656ff3</li>
+    <!-- orion.cashregister sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="orion.cashregister" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/79e28f</li>
     <!-- adamas.vendingmachines avec ferny.progressionhospitality -->
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="ferny.progressionhospitality">1.7/T/7c3e95</li>
     <!-- commun adamas.storefront + orion.hospitality -->

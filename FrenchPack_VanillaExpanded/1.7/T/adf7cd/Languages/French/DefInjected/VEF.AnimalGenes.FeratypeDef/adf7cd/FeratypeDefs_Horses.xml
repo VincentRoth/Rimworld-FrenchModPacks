@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: The baseliner horse is a large herbivore with a long mane and short coat. It’s an excellent pack animal, but requires some upkeep. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Horse.description>Le cheval de base est un grand herbivore à longue crinière et à poil court. C'est une excellente bête de somme, mais il demande un peu d'entretien.</VRE_Horse.description>
+
+  <!-- EN: horse -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~9 car. (EN: 5) max=9 -->
+  <VRE_Horse.label>cheval</VRE_Horse.label>
+
+  <!-- EN: A desert-adapted equine breed prized for swiftness, intelligence, and unmatched endurance. Its high speed requires a faster metabolism to fuel. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_HorseArabian.description>Une race de chevaux adaptée au désert, prisée pour sa rapidité, son intelligence et son endurance inégalée. Sa grande vitesse exige un métabolisme plus rapide pour l'alimenter.</VRE_HorseArabian.description>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.label>cheval arabe</VRE_HorseArabian.label>
+
+  <!-- EN: A powerful, heavy-set equine feratype engineered for heavy transport and work. It features the largest physical frame and highest pack capacity of all horse breeds, offset by slow movement and high feed consumption. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_HorseDraft.description>Un fératype de chevaux puissant et massif, conçu pour le transport lourd et le travail. Il a la plus grande carrure et la plus forte capacité de charge de toutes les races de chevaux, en contrepartie d'une allure lente et d'une forte consommation de nourriture.</VRE_HorseDraft.description>
+
+  <!-- EN: draft horse -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VRE_HorseDraft.label>cheval de trait</VRE_HorseDraft.label>
+
+  <!-- EN: A compact, remarkably hardy horse breed known for its primitive resilience, exceptional disease resistance, and ability to thrive on minimal forage in harsh conditions. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_HorseKonik.description>Une race de chevaux compacte et remarquablement robuste, connue pour sa résistance primitive, son excellente résistance aux maladies et sa capacité à prospérer avec très peu de fourrage dans des conditions difficiles.</VRE_HorseKonik.description>
+
+  <!-- EN: konik horse -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <VRE_HorseKonik.label>cheval konik</VRE_HorseKonik.label>
+
+  <!-- EN: The baseliner donkey which is a working beast built for rough terrain and arid climates. Though slower and smaller than a horse, its low metabolism, calm temperament, and natural resilience make it an efficient, low-maintenance beast of burden. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Donkey.description>L'âne de base est une bête de travail faite pour les terrains accidentés et les climats arides. Plus lent et plus petit qu'un cheval, il est pourtant une bête de somme efficace et peu exigeante grâce à son métabolisme lent, son calme et sa résistance naturelle.</VRE_Donkey.description>
+
+  <!-- EN: donkey -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~10 car. (EN: 6) max=10 -->
+  <VRE_Donkey.label>âne</VRE_Donkey.label>
+
+  <!-- EN: An infertile hybrid between an equine and an ass. It possesses remarkable stamina, high disease resistance, and hybrid vigor, making it an exceptionally reliable pack beast. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <VRE_Mule.description>Un hybride stérile entre un équidé et un âne. D'une endurance remarquable, très résistant aux maladies et doté de la vigueur des hybrides, c'est une bête de somme exceptionnellement fiable.</VRE_Mule.description>
+
+  <!-- EN: mule -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~8 car. (EN: 4) max=8 -->
+  <VRE_Mule.label>mule</VRE_Mule.label>
+
+</LanguageData>

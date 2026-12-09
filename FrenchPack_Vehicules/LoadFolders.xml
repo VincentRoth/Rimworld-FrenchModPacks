@@ -169,10 +169,14 @@
     <li IfModActive="rimthunder.core" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">1.7/T/3ddfd3</li>
     <!-- oskarpotocki.vanillavehiclesexpanded sans cruesoe.progressionlessvehicles + ferny.progressionvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModNotActive="cruesoe.progressionlessvehicles,ferny.progressionvehicles">1.7/T/41cbcb</li>
+    <!-- zal.spacervehicleshal avec ferny.progressionvehicles -->
+    <li IfModActive="zal.spacervehicleshal" IfModActiveAll="ferny.progressionvehicles">1.7/T/422cba</li>
     <!-- roundtwo.yepanotherupgrademod.sotiredofthisshit avec ceteam.combatextended -->
     <li IfModActive="ceteam.combatextended" IfModActiveAll="roundtwo.yepanotherupgrademod.sotiredofthisshit">1.7/T/438084</li>
     <!-- oskarpotocki.vanillavehiclesexpanded avec cruesoe.progressionlessvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModActiveAll="cruesoe.progressionlessvehicles">1.7/T/5aa24d</li>
+    <!-- oskarpotocki.vanillavehiclesexpandedupgrades avec ferny.progressionvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpandedupgrades" IfModActiveAll="ferny.progressionvehicles">1.7/T/5e8f85</li>
     <!-- aoba.motorization.engine avec ferny.progressionvehicles -->
     <li IfModActive="aoba.motorization.engine,rimthunder.core" IfModActiveAll="ferny.progressionvehicles">1.7/T/5f33b9</li>
     <!-- oskarpotocki.vanillavehiclesexpandedupgrades sans tgbm.vve.secondary.weapons -->
@@ -189,14 +193,20 @@
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedupgrades" IfModActiveAll="tgbm.vve.secondary.weapons">1.7/T/705e3f</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 sans ferny.progressionvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModNotActive="ferny.progressionvehicles">1.7/T/732fd8</li>
+    <!-- zal.spacervehicleshal sans ferny.progressionvehicles -->
+    <li IfModActive="zal.spacervehicleshal" IfModNotActive="ferny.progressionvehicles">1.7/T/7c34c2</li>
     <!-- rimthunder.core sans aoba.deadmanswitch.ancientcorps -->
     <li IfModActive="rimthunder.core" IfModNotActive="aoba.deadmanswitch.ancientcorps">1.7/T/7e4083</li>
     <!-- oskarpotocki.vanillavehiclesexpandedtier3 sans cruesoe.progressionlessvehicles -->
     <li IfModActive="oskarpotocki.vanillavehiclesexpandedtier3" IfModNotActive="cruesoe.progressionlessvehicles">1.7/T/842a53</li>
     <!-- smashphil.vehicleframework avec ferny.betterarchitect -->
     <li IfModActive="smashphil.vehicleframework" IfModActiveAll="ferny.betterarchitect">1.7/T/a0c1c0</li>
+    <!-- oskarpotocki.vanillavehiclesexpandedupgrades sans ferny.progressionvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpandedupgrades" IfModNotActive="ferny.progressionvehicles">1.7/T/a6aa5c</li>
     <!-- aoba.motorization.engine avec cruesoe.progressionlessvehicles -->
     <li IfModActive="aoba.motorization.engine,rimthunder.core" IfModActiveAll="cruesoe.progressionlessvehicles">1.7/T/b89358</li>
+    <!-- oskarpotocki.vanillavehiclesexpanded sans ferny.progressionvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpanded" IfModNotActive="ferny.progressionvehicles">1.7/T/c80fd3</li>
     <!-- commun aoba.motorization.engine + rimthunder.core -->
     <li IfModActive="aoba.motorization.engine,rimthunder.core">1.7/T/cf6756</li>
     <!-- aoba.motorization.engine sans cruesoe.progressionlessvehicles + ferny.progressionvehicles + rimthunder.core -->
@@ -205,6 +215,8 @@
     <li IfModActive="ceteam.combatextended" IfModActiveAll="tgbm.vve.secondary.weapons">1.7/T/d69232</li>
     <!-- roundtwo.yepanotherupgrademod.sotiredofthisshit sans ceteam.combatextended -->
     <li IfModActive="roundtwo.yepanotherupgrademod.sotiredofthisshit" IfModNotActive="ceteam.combatextended">1.7/T/d8e02e</li>
+    <!-- smashphil.vehicleframework sans oskarpotocki.vanillavehiclesexpanded -->
+    <li IfModActive="smashphil.vehicleframework" IfModNotActive="oskarpotocki.vanillavehiclesexpanded">1.7/T/d9ec5b</li>
     <!-- commun aoba.fortress.industrial + aoba.motorization.engine -->
     <li IfModActive="aoba.fortress.industrial,aoba.motorization.engine" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/dcbfe7</li>
     <!-- tgbm.vve.secondary.weapons sans ceteam.combatextended -->

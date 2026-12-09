@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : nom du type de personnage/animal (infobulle, liste de zone) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.label>cheval arabe</VRE_HorseArabian.label>
+
+  <!-- EN: arabian stallion -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~23 car. (EN: 16) max=23 -->
+  <VRE_HorseArabian.labelMale>étalon arabe</VRE_HorseArabian.labelMale>
+
+  <!-- EN: arabian mare -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_HorseArabian.labelFemale>jument arabe</VRE_HorseArabian.labelFemale>
+
+  <!-- EN: arabian foal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_HorseArabian.lifeStages.arabian_foal.label>poulain arabe</VRE_HorseArabian.lifeStages.arabian_foal.label>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.labelPlural>chevaux arabes</VRE_HorseArabian.labelPlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.labelMalePlural>étalons arabes</VRE_HorseArabian.labelMalePlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.labelFemalePlural>juments arabes</VRE_HorseArabian.labelFemalePlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.1.label>jeune cheval arabe</VRE_HorseArabian.lifeStages.1.label>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de ^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.2.label>cheval arabe</VRE_HorseArabian.lifeStages.2.label>
+
+  <!-- EN: arabian foal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_HorseArabian.lifeStages.arabian_foal.labelPlural>poulains arabes</VRE_HorseArabian.lifeStages.arabian_foal.labelPlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.1.labelPlural>jeunes chevaux arabes</VRE_HorseArabian.lifeStages.1.labelPlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.2.labelPlural>chevaux arabes</VRE_HorseArabian.lifeStages.2.labelPlural>
+
+  <!-- EN: arabian foal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_HorseArabian.lifeStages.arabian_foal.labelMale>poulain arabe</VRE_HorseArabian.lifeStages.arabian_foal.labelMale>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.1.labelMale>jeune étalon arabe</VRE_HorseArabian.lifeStages.1.labelMale>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.2.labelMale>étalon arabe</VRE_HorseArabian.lifeStages.2.labelMale>
+
+  <!-- EN: arabian foal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_HorseArabian.lifeStages.arabian_foal.labelMalePlural>poulains arabes</VRE_HorseArabian.lifeStages.arabian_foal.labelMalePlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.1.labelMalePlural>jeunes étalons arabes</VRE_HorseArabian.lifeStages.1.labelMalePlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.2.labelMalePlural>étalons arabes</VRE_HorseArabian.lifeStages.2.labelMalePlural>
+
+  <!-- EN: arabian foal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_HorseArabian.lifeStages.arabian_foal.labelFemale>pouliche arabe</VRE_HorseArabian.lifeStages.arabian_foal.labelFemale>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.1.labelFemale>jeune jument arabe</VRE_HorseArabian.lifeStages.1.labelFemale>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.2.labelFemale>jument arabe</VRE_HorseArabian.lifeStages.2.labelFemale>
+
+  <!-- EN: arabian foal -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <VRE_HorseArabian.lifeStages.arabian_foal.labelFemalePlural>pouliches arabes</VRE_HorseArabian.lifeStages.arabian_foal.labelFemalePlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.1.labelFemalePlural>jeunes juments arabes</VRE_HorseArabian.lifeStages.1.labelFemalePlural>
+
+  <!-- EN: arabian horse -->
+  <!-- Contexte: PawnKindDef : variante de nom (pluriel/genre) | Texte absent du XML : forme absente du XML (repris de label|^label) -->
+  <!-- Limite: ~19 car. (EN: 13) max=19 -->
+  <VRE_HorseArabian.lifeStages.2.labelFemalePlural>juments arabes</VRE_HorseArabian.lifeStages.2.labelFemalePlural>
+
+</LanguageData>
