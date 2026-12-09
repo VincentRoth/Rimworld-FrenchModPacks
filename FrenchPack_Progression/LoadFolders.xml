@@ -401,6 +401,8 @@
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="cruesoe.progressionlessarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/84d70c</li>
     <!-- fire.hacking avec ferny.progressionbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="ferny.progressionbionics" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/863d4c</li>
+    <!-- commun adamas.hospital + cruesoe.progressionlesshospitality + ferny.progressionhospitality + orion.hospitality -->
+    <li IfModActive="adamas.hospital,cruesoe.progressionlesshospitality,ferny.progressionhospitality,orion.hospitality" IfModNotActive="dibolic.FrenchModsPack.Factions">1.7/T/869549</li>
     <!-- dubwise.dubsbadhygiene avec ferny.progressiontemperature -->
     <li IfModActive="dubwise.dubsbadhygiene" IfModActiveAll="ferny.progressiontemperature" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/87626d</li>
     <!-- vat.epoeforkedroyalty avec ferny.progressionbionics -->
@@ -441,6 +443,8 @@
     <li IfModActive="vanillaexpanded.vfespacer" IfModActiveAll="ferny.progressionfurniture" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/9ae412</li>
     <!-- oskarpotocki.vfe.insectoid2 avec ferny.progressionhives -->
     <li IfModActive="oskarpotocki.vfe.insectoid2" IfModActiveAll="ferny.progressionhives" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/9ae65a</li>
+    <!-- commun adamas.hospital + cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="adamas.hospital,cruesoe.progressionlesshospitality,ferny.progressionhospitality" IfModNotActive="dibolic.FrenchModsPack.Factions">1.7/T/9af7be</li>
     <!-- vanillaexpanded.vfesecurity avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vfesecurity" IfModActiveAll="cruesoe.progressionlessarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/9cdd92</li>
     <!-- sarg.alphaimplants avec cruesoe.progressionlessbionics -->

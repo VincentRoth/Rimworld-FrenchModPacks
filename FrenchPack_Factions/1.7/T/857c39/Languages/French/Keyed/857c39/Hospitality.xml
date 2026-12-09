@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A member of {FACTION_name} has bought {ITEM_label} for {1} silver. -->
+  <!-- Conserver tels quels : {FACTION_name} {ITEM_label} {1} -->
+  <GuestBoughtItem>Un membre de {FACTION_name} a acheté {ITEM_label} pour {1} d'argent.</GuestBoughtItem>
+  <!-- EN: A member of {FACTION_name} has taken {ITEM_label} for free. -->
+  <!-- Conserver tels quels : {FACTION_name} {ITEM_label} -->
+  <GuestTookFreeItem>Un membre de {FACTION_name} a pris {ITEM_label} gratuitement.</GuestTookFreeItem></LanguageData>

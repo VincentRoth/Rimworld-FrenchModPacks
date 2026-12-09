@@ -153,9 +153,6 @@
   <!-- Limite: ~58 car. (EN: 43) max=58 -->
   <VFET.StatsReport_BeautyMultiplier>Multiplicateur de beauté selon le niveau technologique de la colonie : {0}</VFET.StatsReport_BeautyMultiplier>
 
-  <!-- EN: Requirements not met: Not all research projects of the previous tech level have been researched. -->
-  <VFET.NotAllReseachProjectsResearched>Conditions non remplies : tous les projets de recherche du niveau technologique précédent ne sont pas terminés.</VFET.NotAllReseachProjectsResearched>
-
   <!-- EN: Wild man in black -->
   <!-- Contexte: Libellé d'interface (à côté d'une valeur/un champ) - court -->
   <!-- Limite: ~25 car. (EN: 17) max=25 -->
@@ -163,9 +160,5 @@
 
   <!-- EN: Customize NPC ideoligion -->
   <VFET.CustomizeNPCIdeologion>Personnaliser l'idéoligion des PNJ</VFET.CustomizeNPCIdeologion>
-
-  <!-- EN: Your ideology will be customized upon researching Culture. -->
-  <!-- Contexte: Description / infobulle -->
-  <VFET.CustomizeNPCIdeologionDesc>Votre idéoligion sera personnalisée une fois la recherche Culture terminée.</VFET.CustomizeNPCIdeologionDesc>
 
 </LanguageData>

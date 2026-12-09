@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Gravship Cutscene Speed -->
+  <AsuNib_Cutscene_Category>Vitesse des cinématiques de vaisseau</AsuNib_Cutscene_Category>
+  <!-- EN: Gravship takeoff speed -->
+  <AsuNib_Cutscene_Takeoff>Vitesse de décollage du vaisseau</AsuNib_Cutscene_Takeoff>
+  <!-- EN: Gravship landing speed -->
+  <AsuNib_Cutscene_Landing>Vitesse d'atterrissage du vaisseau</AsuNib_Cutscene_Landing>
+  <!-- EN: Reset to default -->
+  <!-- Auto (mémoire de traduction, autre mod : ferny.chesterchoose) : à relire -->
+  <AsuNib_Cutscene_Reset>Réinitialiser</AsuNib_Cutscene_Reset>
+  <!-- EN: Higher values make gravships take off faster. -->
+  <!-- Contexte: Infobulle -->
+  <AsuNib_Cutscene_TakeoffTip>Plus la valeur est élevée, plus les vaisseaux décollent vite.</AsuNib_Cutscene_TakeoffTip>
+  <!-- EN: Higher values make gravships land faster. -->
+  <!-- Contexte: Infobulle -->
+  <AsuNib_Cutscene_LandingTip>Plus la valeur est élevée, plus les vaisseaux atterrissent vite.</AsuNib_Cutscene_LandingTip>
+  <!-- EN: Gravship cutscenes match speed -->
+  <AsuNib_Cutscene_Follow>Cinématiques de vaisseau à la vitesse du jeu</AsuNib_Cutscene_Follow>
+  <!-- EN: Gravships take off and land at whatever speed the game is set to. -->
+  <!-- Contexte: Infobulle -->
+  <AsuNib_Cutscene_FollowTip>Les vaisseaux décollent et atterrissent à la vitesse à laquelle le jeu est réglé.</AsuNib_Cutscene_FollowTip></LanguageData>

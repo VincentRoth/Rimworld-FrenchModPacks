@@ -145,6 +145,8 @@
     <li IfModActive="xmb.ancienthydroponicfarmfacilities.mo" IfModNotActive="ferny.betterarchitect">1.7/T/402ab7</li>
     <!-- aoba.fortress.industrial.concrete sans aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial.concrete" IfModNotActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete.teddy.extension.patch">1.7/T/4704d2</li>
+    <!-- aoba.framework sans aoba.fortress.industrial.citadel -->
+    <li IfModActive="aoba.framework" IfModNotActive="aoba.fortress.industrial.citadel">1.7/T/560dfc</li>
     <!-- aoba.fortress.industrial.citadel avec ceteam.combatextended sans aoba.fortress.industrial.nucleardawn + oskarpotocki.vanillafactionsexpanded.core + oskarpotocki.vfe.vikings + sarg.alphaanimals + vanillaexpanded.vcooke + vanillaexpanded.vee + vanillaexpanded.vfesecurity + vanillaexpanded.vgeneticse -->
     <li IfModActive="ceteam.combatextended" IfModActiveAll="aoba.fortress.industrial.citadel" IfModNotActive="aoba.fortress.industrial.nucleardawn,oskarpotocki.vanillafactionsexpanded.core,oskarpotocki.vfe.vikings,sarg.alphaanimals,vanillaexpanded.vcooke,vanillaexpanded.vee,vanillaexpanded.vfesecurity,vanillaexpanded.vgeneticse">1.7/T/57fe1c</li>
     <!-- aoba.deadmanswitch.ancientcorps avec aoba.deadmanswitch.core -->

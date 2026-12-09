@@ -129,23 +129,41 @@
     <li IfModActive="ogliss.wanderjoinsplus">1.7/T/8fa175</li>
     <!-- oskarpotocki.vfe.empire avec smxrez.permitsreexamined -->
     <li IfModActive="oskarpotocki.vfe.empire" IfModActiveAll="smxrez.permitsreexamined" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/05ba7e</li>
+    <!-- orion.gastronomy sans adamas.storefront -->
+    <li IfModActive="orion.gastronomy" IfModNotActive="adamas.storefront">1.7/T/0726bb</li>
     <!-- adamas.vendingmachines avec cruesoe.progressionlesshospitality -->
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/408fd8</li>
+    <!-- orion.hospitality sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="orion.hospitality" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/40daf6</li>
+    <!-- akaired.rimworldcourier sans mrk.researchcommission -->
+    <li IfModActive="akaired.rimworldcourier" IfModNotActive="mrk.researchcommission">1.7/T/500209</li>
+    <!-- commun adamas.storefront + orion.gastronomy -->
+    <li IfModActive="adamas.storefront,orion.gastronomy">1.7/T/6064b4</li>
     <!-- adamas.hospital sans ferny.betterarchitect -->
     <li IfModActive="adamas.hospital" IfModNotActive="ferny.betterarchitect">1.7/T/656ff3</li>
     <!-- orion.cashregister sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="orion.cashregister" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/79e28f</li>
     <!-- adamas.vendingmachines avec ferny.progressionhospitality -->
     <li IfModActive="adamas.vendingmachines" IfModActiveAll="ferny.progressionhospitality">1.7/T/7c3e95</li>
+    <!-- orion.hospitality sans adamas.storefront -->
+    <li IfModActive="orion.hospitality" IfModNotActive="adamas.storefront">1.7/T/857c39</li>
+    <!-- commun adamas.hospital + cruesoe.progressionlesshospitality + ferny.progressionhospitality + orion.hospitality -->
+    <li IfModActive="adamas.hospital,cruesoe.progressionlesshospitality,ferny.progressionhospitality,orion.hospitality">1.7/T/869549</li>
     <!-- commun adamas.storefront + orion.hospitality -->
     <li IfModActive="adamas.storefront,orion.hospitality">1.7/T/8d8aeb</li>
     <!-- orion.cashregister avec cruesoe.progressionlesshospitality -->
     <li IfModActive="orion.cashregister" IfModActiveAll="cruesoe.progressionlesshospitality">1.7/T/8de29b</li>
+    <!-- commun adamas.hospital + cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="adamas.hospital,cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/9af7be</li>
     <!-- adamas.hospital avec ferny.betterarchitect -->
     <li IfModActive="adamas.hospital" IfModActiveAll="ferny.betterarchitect">1.7/T/abafc9</li>
     <!-- adamas.vendingmachines sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
     <li IfModActive="adamas.vendingmachines" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/c3727c</li>
+    <!-- adamas.hospital sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
+    <li IfModActive="adamas.hospital" IfModNotActive="cruesoe.progressionlesshospitality,ferny.progressionhospitality">1.7/T/e5972d</li>
     <!-- orion.cashregister avec ferny.progressionhospitality -->
     <li IfModActive="orion.cashregister" IfModActiveAll="ferny.progressionhospitality">1.7/T/e7c0fa</li>
+    <!-- commun akaired.rimworldcourier + mrk.researchcommission -->
+    <li IfModActive="akaired.rimworldcourier,mrk.researchcommission">1.7/T/f43708</li>
   </v1.7>
 </loadFolders>

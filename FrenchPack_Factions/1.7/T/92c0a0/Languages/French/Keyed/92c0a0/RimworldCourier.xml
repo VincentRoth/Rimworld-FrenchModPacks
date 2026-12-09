@@ -1,9 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Rimworld Courier -->
-  <RC_ModName>Rimworld Courier</RC_ModName>
-
   <!-- EN: Courier board -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
   <!-- Limite: ~19 car. (EN: 13) max=19 -->
@@ -78,9 +75,6 @@
 
   <!-- EN: Not enough food for the trip -->
   <RC_OfferFoodWarning>Pas assez de nourriture pour le trajet</RC_OfferFoodWarning>
-
-  <!-- EN: Accept -->
-  <RC_Accept>Accepter</RC_Accept>
 
   <!-- EN: The caravan is no longer at this settlement. -->
   <RC_Accept_NotHere>La caravane n'est plus dans cette colonie.</RC_Accept_NotHere>

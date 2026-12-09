@@ -9,14 +9,10 @@
     <li IfModActive="tsa.archotechtools">1.7/T/98ab22</li>
     <!-- catlover366.bootsandgloves -->
     <li IfModActive="catlover366.bootsandgloves">1.7/T/2af575</li>
-    <!-- danzinagri.configurabledynamiccooldown -->
-    <li IfModActive="danzinagri.configurabledynamiccooldown">1.7/T/92d5a2</li>
     <!-- van.datools -->
     <li IfModActive="van.datools">1.7/T/be4c83</li>
     <!-- dubwise.dubsappareltweaks -->
     <li IfModActive="dubwise.dubsappareltweaks">1.7/T/374821</li>
-    <!-- pixelbirb.dwc -->
-    <li IfModActive="pixelbirb.dwc">1.7/T/7c94c2</li>
     <!-- fire.hacking -->
     <li IfModActive="fire.hacking">1.7/T/d6a41a</li>
     <!-- kikohi.jewelry -->
@@ -79,6 +75,8 @@
     <li IfModActive="river.tribal.mittens" IfModActiveAll="ferny.progressionattire">1.7/T/1e60d9</li>
     <!-- commun zal.heavyweaponsreloading + zal.rocketreloading -->
     <li IfModActive="zal.heavyweaponsreloading,zal.rocketreloading">1.7/T/1fa2ce</li>
+    <!-- commun oskarpotocki.vanillafactionsexpanded.core + zal.heavyweaponsreloading + zal.rocketreloading -->
+    <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,zal.heavyweaponsreloading,zal.rocketreloading">1.7/T/347f45</li>
     <!-- vanillaexpanded.vwe avec lovelydoveymating.withmysuccubuswife.uuuuu -->
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="lovelydoveymating.withmysuccubuswife.uuuuu" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/35a00a</li>
     <!-- trickity.conversion.staff sans lyn.magicalconversionstaff -->
@@ -105,6 +103,8 @@
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="zal.rocketreloading" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/e13734</li>
     <!-- river.tribal.mittens avec cruesoe.progressionlessattire -->
     <li IfModActive="river.tribal.mittens" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/e23f2a</li>
+    <!-- commun danzinagri.configurabledynamiccooldown + pixelbirb.dwc -->
+    <li IfModActive="danzinagri.configurabledynamiccooldown,pixelbirb.dwc">1.7/T/f74946</li>
     <!-- fire.hacking avec cruesoe.progressionlessbionics -->
     <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/fd3bb4</li>
   </v1.7>

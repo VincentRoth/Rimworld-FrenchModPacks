@@ -37,8 +37,6 @@
     <li IfModActive="nep.getoffmygravship">1.7/T/c9a9e8</li>
     <!-- kilo.capvachelm -->
     <li IfModActive="kilo.capvachelm">1.7/T/e95801</li>
-    <!-- asunib.gravshipcutscenespeed -->
-    <li IfModActive="asunib.gravshipcutscenespeed">1.7/T/c98420</li>
     <!-- asunib.gravshipfleet -->
     <li IfModActive="asunib.gravshipfleet">1.7/T/2f185e</li>
     <!-- sk.gravshipraids -->
@@ -105,8 +103,12 @@
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="ferny.progressionscenarios">1.7/T/11d6d3</li>
     <!-- vanillaexpanded.gravship2 sans oskarpotocki.vfe.insectoid2 -->
     <li IfModActive="vanillaexpanded.gravship2" IfModNotActive="oskarpotocki.vfe.insectoid2">1.7/T/18a14f</li>
+    <!-- vanillaexpanded.gravship sans vanillaexpanded.gravship2 -->
+    <li IfModActive="vanillaexpanded.gravship" IfModNotActive="vanillaexpanded.gravship2">1.7/T/1963bc</li>
     <!-- vanillaexpanded.gravship avec ferny.betterarchitect -->
     <li IfModActive="vanillaexpanded.gravship" IfModActiveAll="ferny.betterarchitect">1.7/T/221c4d</li>
+    <!-- commun asunib.gravshipcutscenespeed + asunib.gravshipfleet -->
+    <li IfModActive="asunib.gravshipcutscenespeed,asunib.gravshipfleet">1.7/T/2b9024</li>
     <!-- vanillaexpanded.gravship sans ferny.progressiongravship -->
     <li IfModActive="vanillaexpanded.gravship" IfModNotActive="ferny.progressiongravship">1.7/T/3950e0</li>
     <!-- als.gravtech sans vanillaexpanded.gravship -->

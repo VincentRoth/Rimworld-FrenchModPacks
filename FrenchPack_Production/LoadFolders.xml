@@ -61,5 +61,7 @@
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="talias.furnace" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/9b9243</li>
     <!-- commun chrisb.craftablegravcoremechhips + chrisb.recipesoftherim -->
     <li IfModActive="chrisb.craftablegravcoremechhips,chrisb.recipesoftherim" IfModNotActive="dibolic.FrenchModsPack.Odyssey">1.7/T/db6ab1</li>
+    <!-- commun puremj.mjrimmods.smartmeditation + puremj.mjrimmods.vanillafixhaulafterslaughter -->
+    <li IfModActive="puremj.mjrimmods.smartmeditation,puremj.mjrimmods.vanillafixhaulafterslaughter" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/e09a5a</li>
   </v1.7>
 </loadFolders>

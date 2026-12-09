@@ -111,6 +111,8 @@
     <li IfModActive="ceteam.combatextended" IfModActiveAll="tgbm.vve.secondary.weapons">1.7/T/d69232</li>
     <!-- roundtwo.yepanotherupgrademod.sotiredofthisshit sans ceteam.combatextended -->
     <li IfModActive="roundtwo.yepanotherupgrademod.sotiredofthisshit" IfModNotActive="ceteam.combatextended">1.7/T/d8e02e</li>
+    <!-- commun jaeger972.bettervehicleframework + smashphil.vehicleframework -->
+    <li IfModActive="jaeger972.bettervehicleframework,smashphil.vehicleframework">1.7/T/d98e5b</li>
     <!-- smashphil.vehicleframework sans oskarpotocki.vanillavehiclesexpanded -->
     <li IfModActive="smashphil.vehicleframework" IfModNotActive="oskarpotocki.vanillavehiclesexpanded">1.7/T/d9ec5b</li>
     <!-- commun aoba.fortress.industrial + aoba.motorization.engine -->

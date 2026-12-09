@@ -79,8 +79,6 @@
     <li IfModActive="amch.moresleepaccelerators">1.7/T/38f4a6</li>
     <!-- nightmare.museums -->
     <li IfModActive="nightmare.museums">1.7/T/3e295b</li>
-    <!-- oels.nanamedoors -->
-    <li IfModActive="oels.nanamedoors">1.7/T/cbfd0a</li>
     <!-- oels.nanamefloors -->
     <li IfModActive="oels.nanamefloors">1.7/T/a17d7f</li>
     <!-- arrisar.nanamefloors.expanded -->
@@ -161,8 +159,12 @@
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete" IfModActiveAll="daniangione.ultimatepatcher.concrete" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/20037f</li>
     <!-- talias.vfehardleatherconcrete sans daniangione.ultimatepatcher.concrete -->
     <li IfModActive="talias.vfehardleatherconcrete" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/233fd1</li>
+    <!-- oels.nanamewalls sans cruesoe.progressionlessfurniture + ferny.progressionfurniture -->
+    <li IfModActive="oels.nanamewalls" IfModNotActive="cruesoe.progressionlessfurniture,ferny.progressionfurniture">1.7/T/2ae4f5</li>
     <!-- aelanna.pouredconcrete avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aelanna.pouredconcrete" IfModActiveAll="daniangione.ultimatepatcher.concrete">1.7/T/2affc4</li>
+    <!-- oels.nanamefloors sans arrisar.nanamefloors.expanded -->
+    <li IfModActive="oels.nanamefloors" IfModNotActive="arrisar.nanamefloors.expanded">1.7/T/35ae35</li>
     <!-- aoba.fortress.industrial.concrete.teddy.extension.patch avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.extension.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/36a354</li>
     <!-- nightmare.museums sans cruesoe.progressionlesshospitality + ferny.progressionhospitality -->
@@ -171,6 +173,8 @@
     <li IfModActive="aelanna.pouredconcrete,daniangione.ultimatepatcher.concrete">1.7/T/59dcb1</li>
     <!-- aoba.fortress.industrial avec gy.ppextend -->
     <li IfModActive="aoba.fortress.industrial" IfModActiveAll="gy.ppextend" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/5ce378</li>
+    <!-- commun co.uk.epicguru.rimforge + co.uk.epicguru.rimforgepoles -->
+    <li IfModActive="co.uk.epicguru.rimforge,co.uk.epicguru.rimforgepoles">1.7/T/5e820f</li>
     <!-- talias.vfehardleatherconcrete avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="talias.vfehardleatherconcrete" IfModActiveAll="daniangione.ultimatepatcher.concrete">1.7/T/621e2a</li>
     <!-- commun echocrosscat.repairhubsforked + lts.i -->
@@ -195,6 +199,8 @@
     <li IfModActive="talias.vfehardleatherconcrete" IfModNotActive="cruesoe.progressionlesskitchen,ferny.progressionkitchen">1.7/T/9547e9</li>
     <!-- oskarpotocki.vfe.classical avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="daniangione.ultimatepatcher.concrete" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/99e953</li>
+    <!-- oels.nanamedoors sans cruesoe.progressionlessfurniture -->
+    <li IfModActive="oels.nanamedoors" IfModNotActive="cruesoe.progressionlessfurniture">1.7/T/9abd24</li>
     <!-- aoba.fortress.industrial.concrete.teddy.factory.patch avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.factory.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete" IfModNotActive="dibolic.FrenchModsPack.Aoba">1.7/T/ac72fc</li>
     <!-- nightmare.museums avec ferny.progressionfurniture -->

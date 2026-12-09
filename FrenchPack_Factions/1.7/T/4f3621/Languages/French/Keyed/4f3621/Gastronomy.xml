@@ -37,13 +37,6 @@
   <!-- Conserver tels quels : {0} -->
   <RestaurantDialogConfirmRemove>Voulez-vous vraiment supprimer « {0} » ?</RestaurantDialogConfirmRemove>
 
-  <!-- EN: Opened -->
-  <TabRegisterOpened>Ouvert</TabRegisterOpened>
-
-  <!-- EN: When checked, patrons can make orders while a shift is active. -->
-  <!-- Contexte: Infobulle -->
-  <TabRegisterOpenedTooltip>Si coché, les clients peuvent commander pendant un service actif.</TabRegisterOpenedTooltip>
-
   <!-- EN: Allow guests -->
   <TabRegisterGuests>Autoriser les invités</TabRegisterGuests>
 
@@ -88,12 +81,6 @@
   <!-- Conserver tels quels : {0} {1} -->
   <TabRegisterDebtTooltip>{0} : {1} (cliquer pour effacer)</TabRegisterDebtTooltip>
 
-  <!-- EN: Radius -->
-  <TabRegisterRadius>Rayon</TabRegisterRadius>
-
-  <!-- EN: Active staff: -->
-  <TabRegisterActiveStaff>Personnel en service :</TabRegisterActiveStaff>
-
   <!-- EN: Seats: -->
   <TabRegisterSeats>Places :</TabRegisterSeats>
 
@@ -109,17 +96,8 @@
   <!-- EN: Orders need cooking: -->
   <TabRegisterNeedsCooking>Commandes à cuisiner :</TabRegisterNeedsCooking>
 
-  <!-- EN: Stocked meals: -->
-  <TabRegisterStocked>Repas en stock :</TabRegisterStocked>
-
   <!-- EN: Unpaid bills: -->
   <TabRegisterDebts>Additions impayées :</TabRegisterDebts>
-
-  <!-- EN: Earned yesterday: -->
-  <TabRegisterEarnedYesterday>Gains d'hier :</TabRegisterEarnedYesterday>
-
-  <!-- EN: Earned today: -->
-  <TabRegisterEarnedToday>Gains du jour :</TabRegisterEarnedToday>
 
   <!-- EN: Dining -->
   <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
@@ -147,14 +125,6 @@
 
   <!-- EN: Eating at restaurant. -->
   <JobDineGoReport>Mange au restaurant.</JobDineGoReport>
-
-  <!-- EN: No register -->
-  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
-  <AlertNoRegister>Pas de caisse</AlertNoRegister>
-
-  <!-- EN: To open your restaurant, you need at least one register. This can be built from the production tab. -->
-  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
-  <AlertNoRegisterExplanation>Pour ouvrir votre restaurant, il vous faut au moins une caisse enregistreuse. Elle se construit depuis l'onglet Production.</AlertNoRegisterExplanation>
 
   <!-- EN: No waiter -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->

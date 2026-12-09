@@ -173,14 +173,6 @@
   <!-- Conserver tels quels : {PAWN_labelShort} {0} {PAWN_possessive} -->
   <HappyGuestJoins>{PAWN_labelShort}, de {0}, a obtenu de sa faction la permission de vous rejoindre à titre d'ambassade. Cela ne dégradera pas vos relations avec sa faction.\n\nVous avez jusqu'à son départ pour décider.</HappyGuestJoins>
 
-  <!-- EN: A member of {FACTION_name} has bought {ITEM_label} for {1} silver. -->
-  <!-- Conserver tels quels : {FACTION_name} {ITEM_label} {1} -->
-  <GuestBoughtItem>Un membre de {FACTION_name} a acheté {ITEM_label} pour {1} d'argent.</GuestBoughtItem>
-
-  <!-- EN: A member of {FACTION_name} has taken {ITEM_label} for free. -->
-  <!-- Conserver tels quels : {FACTION_name} {ITEM_label} -->
-  <GuestTookFreeItem>Un membre de {FACTION_name} a pris {ITEM_label} gratuitement.</GuestTookFreeItem>
-
   <!-- EN: Invite for a visit -->
   <InviteGuests>Inviter en visite</InviteGuests>
 
@@ -322,14 +314,6 @@
   <!-- EN: Ask the group of this guest to go home again. -->
   <!-- Contexte: Infobulle -->
   <SendAwayTooltip>Demande au groupe de cet invité de rentrer chez lui.</SendAwayTooltip>
-
-  <!-- EN: Beds in use: {0}/{1} -->
-  <!-- Conserver tels quels : {0} {1} -->
-  <BedsFilled>Lits occupés : {0}/{1}</BedsFilled>
-
-  <!-- EN: Map settings... -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <MapSettings>Réglages de la carte...</MapSettings>
 
   <!-- EN: Allow new guests -->
   <GuestsWelcome>Accepter de nouveaux invités</GuestsWelcome>
@@ -513,9 +497,6 @@
   <!-- EN: The maximum amount of guest groups that can come within 3 days. (recommended: 5) -->
   <!-- Contexte: Description / infobulle -->
   <MaxIncidentsPer3DaysDesc>Le nombre maximal de groupes d'invités qui peuvent venir en 3 jours. (conseillé : 5)</MaxIncidentsPer3DaysDesc>
-
-  <!-- EN: Silver multiplier -->
-  <SilverMultiplier>Multiplicateur d'argent</SilverMultiplier>
 
   <!-- EN: Scales up how much silver guests bring. Higher faction relationship still means more silver. (recommended: 1) -->
   <!-- Contexte: Description / infobulle -->

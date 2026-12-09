@@ -1,22 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
 
-  <!-- EN: Basic Settings -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <BasicSettings>Réglages de base</BasicSettings>
-
-  <!-- EN: Advanced Settings -->
-  <!-- Contexte: Option dans la fenêtre des paramètres du mod -->
-  <!-- FR du jeu de base : Réglages avancés -->
-  <AdvancedSettings>Réglages avancés</AdvancedSettings>
-
-  <!-- EN: Log debug messages -->
-  <DebugLog>Messages de débogage dans le journal</DebugLog>
-
-  <!-- EN: Turn on debug log. Do not use this on normal game play as it's very spammy. -->
-  <!-- Contexte: Infobulle -->
-  <DebugLogTooltips>Active le journal de débogage. À ne pas utiliser en partie normale : il est très verbeux.</DebugLogTooltips>
-
   <!-- EN: Max Distance to Haul -->
   <MaxDistanceToHaul>Distance de transport maximale</MaxDistanceToHaul>
 

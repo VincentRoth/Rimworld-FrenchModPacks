@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Patients -->
+  <PatientsTab>Patients</PatientsTab>
+  <!-- EN: Accept patients -->
+  <AcceptPatients>Accepter les patients</AcceptPatients>
+  <!-- EN: uncheck this if you want to stop patients from visiting -->
+  <!-- Contexte: Infobulle -->
+  <AcceptPatientsTooltip>décochez pour que les patients cessent de venir</AcceptPatientsTooltip>
+  <!-- EN: Accept surgery -->
+  <AcceptSurgery>Accepter les opérations</AcceptSurgery>
+  <!-- EN: uncheck this if you do not want to get surgery events -->
+  <!-- Contexte: Infobulle -->
+  <AcceptSurgeryTooltip>décochez pour ne plus recevoir de demandes d'opération</AcceptSurgeryTooltip>
+  <!-- EN: Allow patients during danger -->
+  <AcceptDanger>Accepter les patients en cas de danger</AcceptDanger>
+  <!-- EN: Hospital Bed -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~18 car. (EN: 12) max=18 -->
+  <CommandBedSetAsHospitalLabel>Lit d'hôpital</CommandBedSetAsHospitalLabel>
+  <!-- EN: Whether this bed is for patients. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~45 car. (EN: 33) max=45 -->
+  <CommandBedSetAsHospitalDesc>Réserve ou non ce lit aux patients.</CommandBedSetAsHospitalDesc>
+  <!-- EN: Surgery Bed -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~17 car. (EN: 11) max=17 -->
+  <CommandBedSetAsSurgeryLabel>Lit d'opération</CommandBedSetAsSurgeryLabel>
+  <!-- EN: Whether this bed is for surgery patients. -->
+  <!-- Contexte: Bouton/gizmo de la barre de commandes - très court -->
+  <!-- Limite: ~56 car. (EN: 41) max=56 -->
+  <CommandBedSetAsSurgeryDesc>Réserve ou non ce lit aux patients à opérer.</CommandBedSetAsSurgeryDesc></LanguageData>

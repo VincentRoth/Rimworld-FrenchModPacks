@@ -282,7 +282,7 @@ function Write-FamilyMeta($fam, [string]$famDir) {
 if ($AboutOnly) {
     if ($Only) { throw '-AboutOnly et -Only ne se combinent pas.' }
     $inFamily = @{}; foreach ($fam in $families) { foreach ($m in $fam.mods) { $inFamily[$m.packageId.ToLowerInvariant()] = $fam.folder } }
-    $needFull = @(); $needOnly = @()
+    $needFull = @(); $needOnly = @(); $removedAll = @(); $condFolders = @()
     foreach ($fam in $families) {
         $famDir = Join-Path $root $fam.folder
         if (-not (Test-Path $famDir)) { Write-Warning "$($fam.folder) : dossier absent, lancer la synchro complète (ou -Only sur ses mods)"; continue }
@@ -311,18 +311,24 @@ if ($AboutOnly) {
                     if ($i -gt 0 -and $lines[$i - 1] -match '^\s*<!--') { $lines.RemoveAt($i); $lines.RemoveAt($i - 1); $i-- } else { $lines.RemoveAt($i) }
                     $old = Join-Path $famDir "$TrRoot\$code"
                     if (-not $WhatIf -and (Test-Path $old)) { Remove-Item $old -Recurse -Force }
-                } elseif (@($ids | Where-Object { $_ -notlike 'dibolic.*' -and -not $inFamily[$_] }).Count) {
-                    # conditional folder (patch, shared key, priority) naming a mod that left the pack: recomputing it needs the full sync
-                    $needFull += "$($fam.folder)\$TrRoot\$code"
+                } elseif ($ids.Count) {
+                    # conditional folder (patch, shared key, priority): checked after the loop against the mods that left
+                    # the pack in this run. A mod outside Families.json is not enough: the patching mod P of « O sans P » /
+                    # « O avec P » is usually not translated by the pack (ex. fluffy.worktab), and the folder is valid.
+                    $condFolders += [pscustomobject]@{ path = "$($fam.folder)\$TrRoot\$code"; ids = $ids }
                 }
             }
             if ($removed.Count) {
+                $removedAll += $removed
                 Write-Host "$($fam.folder) : retiré(s) de LoadFolders.xml et $TrRoot\ : $($removed -join ', ')" -ForegroundColor Yellow
                 if (-not $WhatIf) { [System.IO.File]::WriteAllLines($lfFile, $lines, $utf8) }
             }
         }
         if (-not $WhatIf) { New-Item -ItemType Directory -Force (Join-Path $famDir 'About') | Out-Null; Write-FamilyMeta $fam $famDir }
     }
+    # conditional folders naming a mod removed from a family in this run (left the pack or moved): recomputing them needs the full sync
+    $removedSet = @{}; foreach ($id in $removedAll) { $removedSet[$id] = $true }
+    foreach ($c in $condFolders) { if (@($c.ids | Where-Object { $removedSet[$_] }).Count) { $needFull += $c.path } }
     if ($needOnly.Count) { Write-Warning "Mod(s) changé(s) de famille, à recopier : .\Sync-Translations.ps1 -Only '$(($needOnly | Select-Object -Unique) -join ',')'" }
     if ($needFull.Count) { Write-Warning "Dossiers conditionnels liés à un mod retiré (synchro complète nécessaire) : $($needFull -join ', ')" }
     Write-Host "About.xml et Steam_Description.txt régénérés pour $(@($families).Count) familles ; aucune traduction recopiée." -ForegroundColor Cyan
@@ -330,7 +336,7 @@ if ($AboutOnly) {
     return
 }
 
-# ---------- 1. index of all DefInjected keys (translated or not), to find keys patched or defined by several mods ----------
+# ---------- 1. index of all DefInjected and Keyed keys (translated or not), to find keys patched or defined by several mods ----------
 $famOf = @{}; $nameOf = @{}; $packOf = @{}
 foreach ($fam in $families) {
     $packOf[$fam.folder] = $fam.packageId
@@ -353,12 +359,18 @@ $index = New-Object System.Collections.Hashtable ([StringComparer]::Ordinal)  # 
 foreach ($fam in $families) {
     foreach ($m in $fam.mods) {
         $pkg = $m.packageId.ToLowerInvariant()
+        # DefInjected (type = folder name) and Keyed (type "Keyed", since 09/12/2026: for a Keyed key the last file loaded
+        # wins silently, cf. Conventions.md §9, so a key of two mods is split like a DefInjected key)
+        $files = @()
         $di = Join-Path $OutRoot "$pkg\Languages\French\DefInjected"
-        if (-not (Test-Path $di)) { continue }
-        foreach ($f in Get-ChildItem $di -Recurse -Filter *.xml) {
+        if (Test-Path $di) { $files += @(Get-ChildItem $di -Recurse -Filter *.xml | ForEach-Object { @{ f = $_; type = $_.Directory.Name } }) }
+        $ki = Join-Path $OutRoot "$pkg\Languages\French\Keyed"
+        if (Test-Path $ki) { $files += @(Get-ChildItem $ki -Recurse -Filter *.xml | Where-Object { $_.Name -ne 'DFP_TextPatch.xml' } | ForEach-Object { @{ f = $_; type = 'Keyed' } }) }
+        foreach ($fi in $files) {
+            $f = $fi.f
             $doc = New-Object System.Xml.XmlDocument
             try { $doc.Load($f.FullName) } catch { continue }
-            $type = $f.Directory.Name
+            $type = $fi.type
             foreach ($el in @($doc.DocumentElement.ChildNodes | Where-Object { $_.NodeType -eq 'Element' })) {
                 $k = "$type|$(Get-Key $el)"
                 if (-not $index.ContainsKey($k)) { $index[$k] = New-Object System.Collections.Generic.List[object] }
@@ -624,6 +636,7 @@ function Filter-File([string]$src, [string]$rel, [string]$pkg, [string]$trDir) {
     $kept = 0; $dropped = 0; $moved = 0; $dup = 0
     $rootEl = $doc.DocumentElement
     $type = Get-DefType $rel
+    if (-not $type -and $rel -like 'Keyed\*') { $type = 'Keyed' }   # Keyed keys are split too (index above)
     foreach ($el in @($rootEl.ChildNodes | Where-Object { $_.NodeType -eq 'Element' })) {
         # comments / whitespace belonging to this entry
         $lead = New-Object System.Collections.Generic.List[System.Xml.XmlNode]

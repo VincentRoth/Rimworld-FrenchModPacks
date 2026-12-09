@@ -118,6 +118,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 
 ## 11. Lettres, messages, quêtes et journal
 
+- [ ] Achat d'un invité avec Hospitality et Storefront actifs : message « {colon} ({faction}) a acheté … pour … d'argent » (texte de Storefront, comme en anglais) ; sans Storefront : « Un membre de … a acheté … » (synchro des Keyed, 09/12).
 - [ ] **Accord au genre dans la grammaire** (`RulePackDef`, `{RECIPIENT_gender ? … }`, confirmé par le code : `GrammarResolver.ResolveAllFunctions`, pas encore vu en jeu) : interactions de Romance on the Rim (« est resté·e un instant silencieux·se », « s'est endormi·e », « touché·e », « lui/elle aussi », formes « ·e »), éveil des Nés de la spirale (« rassuré·e »), interactions entre clones de Genderbending Corrupted Obelisk (`{INITIATOR_gender ? : e}`), journal de séduction d'Intimacy (« Émoustillé·e ») (toutes familles).
 - [ ] Messages de mort accordés (« taillad… », électrocution) (officiel, 07/12).
 - [ ] Quêtes : Better Beggars (à un et à plusieurs personnages, symboles `leLes`, `sPl`, `estSont`, `resterVerb`, `sesLeurs`, `{PAWNSALIVECOUNT_multiple ? … }` ; « mendiants poursuivis » ; lettres de trahison, de mort, d'arrestation) (Factions 27/11, contrôles 02-03/12).

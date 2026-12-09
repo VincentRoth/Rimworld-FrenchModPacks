@@ -33,18 +33,9 @@
   <!-- Contexte: Infobulle -->
   <SettingStandByOnlyWhenCustomersTooltip>Si activé, les colons affectés à une caisse enregistreuse ne s'y tiennent prêts que si au moins un visiteur ou un invité amical se trouve sur la carte. Économise du travail quand il n'y a pas de clients.</SettingStandByOnlyWhenCustomersTooltip>
 
-  <!-- EN: Opened -->
-  <TabRegisterOpened>Ouvert</TabRegisterOpened>
-
   <!-- EN: When checked, customers can visit while a shift is active. -->
   <!-- Contexte: Infobulle -->
   <TabRegisterOpenedTooltip>Si coché, les clients peuvent venir pendant un service actif.</TabRegisterOpenedTooltip>
-
-  <!-- EN: Radius -->
-  <TabRegisterRadius>Rayon</TabRegisterRadius>
-
-  <!-- EN: Active staff: -->
-  <TabRegisterActiveStaff>Personnel en service :</TabRegisterActiveStaff>
 
   <!-- EN: Customers: -->
   <TabRegisterCustomers>Clients :</TabRegisterCustomers>
@@ -52,19 +43,10 @@
   <!-- EN: Stocked: -->
   <TabRegisterStocked>En stock :</TabRegisterStocked>
 
-  <!-- EN: Earned yesterday: -->
-  <TabRegisterEarnedYesterday>Gains d'hier :</TabRegisterEarnedYesterday>
-
-  <!-- EN: Earned today: -->
-  <TabRegisterEarnedToday>Gains du jour :</TabRegisterEarnedToday>
-
-  <!-- EN: No register -->
-  <!-- Contexte: Alerte (à gauche, sous l'écran) -->
-  <AlertNoRegister>Pas de caisse</AlertNoRegister>
-
   <!-- EN: To open your store, you need at least one register. This can be built from the production tab. -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->
-  <AlertNoRegisterExplanation>Pour ouvrir votre boutique, il faut au moins une caisse. Elle se construit depuis l'onglet production.</AlertNoRegisterExplanation>
+  <!-- Texte neutre (boutique ou restaurant) : clé commune avec Gastronomy, Storefront l'emporte (Priorites_cles.csv, 09/12/2026) -->
+  <AlertNoRegisterExplanation>Pour ouvrir votre établissement, il faut au moins une caisse. Elle se construit depuis l'onglet Production.</AlertNoRegisterExplanation>
 
   <!-- EN: No cashier -->
   <!-- Contexte: Alerte (à gauche, sous l'écran) -->

@@ -95,8 +95,12 @@
     <li IfModActive="vanillaexpanded.vpsycastse" IfModActiveAll="statistno1.enchantqualityplusunofficial">1.7/T/7a090d</li>
     <!-- vanillaexpanded.vpsycastse sans statistno1.enchantqualityplusunofficial -->
     <li IfModActive="vanillaexpanded.vpsycastse" IfModNotActive="statistno1.enchantqualityplusunofficial">1.7/T/7f437c</li>
+    <!-- commun vpe.originium.sentinel + vpe.umbra.sentinel -->
+    <li IfModActive="vpe.originium.sentinel,vpe.umbra.sentinel">1.7/T/988709</li>
     <!-- vanillaexpanded.vpsycastse sans ferny.progressionstorytellers -->
     <li IfModActive="vanillaexpanded.vpsycastse" IfModNotActive="ferny.progressionstorytellers">1.7/T/b3ba7c</li>
+    <!-- commun vanillaexpanded.vpe.puppeteer + vanillaexpanded.vpsycastse -->
+    <li IfModActive="vanillaexpanded.vpe.puppeteer,vanillaexpanded.vpsycastse">1.7/T/bc7f33</li>
     <!-- vanillaexpanded.vpsycastse sans danzinagri.vpetweaks -->
     <li IfModActive="vanillaexpanded.vpsycastse" IfModNotActive="danzinagri.vpetweaks">1.7/T/c60838</li>
     <!-- vanillaexpanded.vpsycastse avec ferny.progressionstorytellers -->

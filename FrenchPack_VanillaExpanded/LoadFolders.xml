@@ -337,6 +337,8 @@
     <li IfModActive="vanillaexpanded.vwenl" IfModNotActive="cruesoe.progressionlessarsenal,ferny.progressionarsenal,smxrez.nonlethalreexamined">1.7/T/02f026</li>
     <!-- commun sarg.alphaanimals + vanillastorytellersexpanded.winstonwave -->
     <li IfModActive="sarg.alphaanimals,vanillastorytellersexpanded.winstonwave" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/02f118</li>
+    <!-- vanillaexpanded.vcooke sans danzinagri.mmmm.convergence.items -->
+    <li IfModActive="vanillaexpanded.vcooke" IfModNotActive="danzinagri.mmmm.convergence.items">1.7/T/0371f8</li>
     <!-- vanillaracesexpanded.insector sans zorin.insectorpatch -->
     <li IfModActive="vanillaracesexpanded.insector" IfModNotActive="zorin.insectorpatch">1.7/T/04ada5</li>
     <!-- oskarpotocki.vfe.empire avec smxrez.permitsreexamined -->
@@ -377,10 +379,14 @@
     <li IfModActive="vanillaexpanded.vplantsemore" IfModNotActive="vanillaexpanded.vcooke,vanillaexpanded.vcookesushi">1.7/T/103ca5</li>
     <!-- commun oskarpotocki.vfe.classical + vanillaexpanded.outposts -->
     <li IfModActive="oskarpotocki.vfe.classical,vanillaexpanded.outposts">1.7/T/10eeae</li>
+    <!-- commun vanillaracesexpanded.fungoid + vanillaracesexpanded.sanguophage -->
+    <li IfModActive="vanillaracesexpanded.fungoid,vanillaracesexpanded.sanguophage">1.7/T/11b7ff</li>
     <!-- vanillaexpanded.vfecore avec ferny.progressionwaste -->
     <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="ferny.progressionwaste">1.7/T/126576</li>
     <!-- vanillaexpanded.viehar avec ferny.progressionattire -->
     <li IfModActive="vanillaexpanded.viehar" IfModActiveAll="ferny.progressionattire">1.7/T/1267bf</li>
+    <!-- vanillaracesexpanded.insector sans vanillaexpanded.ranching -->
+    <li IfModActive="vanillaracesexpanded.insector" IfModNotActive="vanillaexpanded.ranching">1.7/T/1379b4</li>
     <!-- vanillaexpanded.vbrewe avec cruesoe.progressionlesskitchen -->
     <li IfModActive="vanillaexpanded.vbrewe" IfModActiveAll="cruesoe.progressionlesskitchen">1.7/T/158234</li>
     <!-- vanillastorytellersexpanded.winstonwave avec ferny.progressionstorytellers -->
@@ -413,6 +419,8 @@
     <li IfModActive="zal.heavyweaponsreloading,zal.rocketreloading" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/1fa2ce</li>
     <!-- vanillaexpanded.vcooke avec ferny.progressionkitchen -->
     <li IfModActive="vanillaexpanded.vcooke" IfModActiveAll="ferny.progressionkitchen">1.7/T/2199cd</li>
+    <!-- commun oskarpotocki.vanillafactionsexpanded.core + vanillaexpanded.vwehw -->
+    <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,vanillaexpanded.vwehw">1.7/T/222cb6</li>
     <!-- oskarpotocki.vfe.empire sans smxrez.permitsreexamined -->
     <li IfModActive="oskarpotocki.vfe.empire" IfModNotActive="smxrez.permitsreexamined">1.7/T/22ca60</li>
     <!-- oskarpotocki.vanillafactionsexpanded.settlersmodule avec ferny.progressionstorytellers -->
@@ -465,6 +473,8 @@
     <li IfModActive="oskarpotocki.vfe.pirates,vanillaexpanded.vwel">1.7/T/32a5a9</li>
     <!-- vanillaexpanded.vnutriente sans ferny.betterarchitect + vanillaexpanded.vchemfuele -->
     <li IfModActive="vanillaexpanded.vnutriente" IfModNotActive="ferny.betterarchitect,vanillaexpanded.vchemfuele">1.7/T/33889c</li>
+    <!-- commun oskarpotocki.vanillafactionsexpanded.core + zal.heavyweaponsreloading + zal.rocketreloading -->
+    <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,zal.heavyweaponsreloading,zal.rocketreloading" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/347f45</li>
     <!-- vanillaexpanded.vwe avec lovelydoveymating.withmysuccubuswife.uuuuu -->
     <li IfModActive="vanillaexpanded.vwe" IfModActiveAll="lovelydoveymating.withmysuccubuswife.uuuuu">1.7/T/35a00a</li>
     <!-- vanillaquestsexpanded.dronefactory avec ferny.nofactoryfloorrequirement -->
@@ -583,6 +593,8 @@
     <li IfModActive="vanillaexpanded.ideo.dryads" IfModActiveAll="redmattis.dryads">1.7/T/6e8303</li>
     <!-- vanillaexpanded.vweq avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vweq" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/721349</li>
+    <!-- commun oskarpotocki.vanillafactionsexpanded.core + sarg.alphaanimals + vanillaexpanded.vaeendandext + vanillaexpanded.vanillaanimalsexpanded -->
+    <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,sarg.alphaanimals,vanillaexpanded.vaeendandext,vanillaexpanded.vanillaanimalsexpanded" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/72726d</li>
     <!-- vanillaracesexpanded.insector sans danzinagri.mmmm.convergence.genetics + zorin.insectorpatch -->
     <li IfModActive="vanillaracesexpanded.insector" IfModNotActive="danzinagri.mmmm.convergence.genetics,zorin.insectorpatch">1.7/T/7443b1</li>
     <!-- oskarpotocki.vfe.tribals sans cruesoe.progressionlessarsenal -->
@@ -619,6 +631,8 @@
     <li IfModActive="vanillaexpanded.vfeproduction" IfModActiveAll="cruesoe.progressionlesskitchen">1.7/T/8cca0c</li>
     <!-- oskarpotocki.vfe.tribals sans ferny.progressionstorytellers -->
     <li IfModActive="oskarpotocki.vfe.tribals" IfModNotActive="ferny.progressionstorytellers">1.7/T/8e3a9c</li>
+    <!-- commun vanillaexpanded.vcookebakery + vanillaexpanded.vcookehaute -->
+    <li IfModActive="vanillaexpanded.vcookebakery,vanillaexpanded.vcookehaute">1.7/T/8f61fb</li>
     <!-- vanillaexpanded.vwetb avec cruesoe.progressionlessarsenal -->
     <li IfModActive="vanillaexpanded.vwetb" IfModActiveAll="cruesoe.progressionlessarsenal">1.7/T/9136c2</li>
     <!-- vanillaexpanded.temperature avec cruesoe.progressionlesstemperature -->
@@ -785,6 +799,8 @@
     <li IfModActive="vanillaexpanded.viehar" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/daf63e</li>
     <!-- vanillaexpanded.varme avec ferny.progressionattire -->
     <li IfModActive="vanillaexpanded.varme" IfModActiveAll="ferny.progressionattire">1.7/T/db4fdc</li>
+    <!-- commun sarg.alphamemes + vanillaexpanded.vmemese -->
+    <li IfModActive="sarg.alphamemes,vanillaexpanded.vmemese" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/dca1fd</li>
     <!-- vanillaexpanded.outposts avec matathias.voetownscountoutposts -->
     <li IfModActive="vanillaexpanded.outposts" IfModActiveAll="matathias.voetownscountoutposts">1.7/T/dcb169</li>
     <!-- vanillaexpanded.vwetb sans cruesoe.progressionlessarsenal + ferny.progressionarsenal -->
@@ -833,6 +849,8 @@
     <li IfModActive="vanillaexpanded.vbrewecandt" IfModNotActive="nishe.sicoffeesandteas">1.7/T/f0f10d</li>
     <!-- oskarpotocki.vfe.classical avec aoba.fortress.industrial -->
     <li IfModActive="oskarpotocki.vfe.classical" IfModActiveAll="aoba.fortress.industrial">1.7/T/f197fc</li>
+    <!-- commun oskarpotocki.vanillafactionsexpanded.core + zal.heavyweaponsreloading -->
+    <li IfModActive="oskarpotocki.vanillafactionsexpanded.core,zal.heavyweaponsreloading">1.7/T/f52fe0</li>
     <!-- vanillaexpanded.vbrewe sans cruesoe.progressionlesskitchen + ferny.progressionkitchen -->
     <li IfModActive="vanillaexpanded.vbrewe" IfModNotActive="cruesoe.progressionlesskitchen,ferny.progressionkitchen">1.7/T/f9811c</li>
     <!-- vanillaexpanded.vbrewe avec nishe.sicoffeesandteas -->
