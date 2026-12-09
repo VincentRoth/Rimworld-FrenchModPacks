@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 49 mods attendus, generes le 2026-12-08.
+// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 51 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -28,6 +28,7 @@
   ["2501486827", "Fortifications - Medieval"],
   ["2501487160", "Fortifications - Medieval - Material"],
   ["2385960678", "Fortifications - Neolithic"],
+  ["3498575851", "Fortified Features Framework"],
   ["3494703684", "Gestatable Mechs for DMS Ancient Corps"],
   ["2660482434", "Igloo"],
   ["3551887989", "Independent Trash bin"],
@@ -50,6 +51,7 @@
   ["3541684563", "The Dead Man\u0027s Switch - More Upgrades"],
   ["3288321439", "The Dead Man\u0027s Switch - Motorized"],
   ["3374615241", "The Dead Man\u0027s Switch - Synthetic"],
+  ["3835512735", "The Dead Man\u0027s Switch - Synthriada"],
   ["3826500999", "The Dead Man\u0027s Switch - Taktikmagier"],
   ["2733135485", "WarCasket Expanded"]
   ];

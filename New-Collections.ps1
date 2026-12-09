@@ -14,34 +14,59 @@
 
 .PARAMETER Family
     Famille (prefixe FrenchPack_ facultatif), ex. Aoba.
+.PARAMETER Registry
+    Au lieu d'une famille : collection des mods au francais embarque (Inventaire\Francais_embarque.csv), lignes de qualite
+    « bonne » hors du pack (colonne pack : exclu, retire, hors inventaire). Ecrit Collections\collection_FrEmbarque.js.
+    -Threshold n'a pas d'effet ; -Exclude et -GameVersion s'appliquent.
 .PARAMETER Threshold
     Seuil d'avancement en % (strictement superieur), 50 par defaut.
 .PARAMETER GameVersion
     Version du jeu visee (1.7 par defaut) : seules les publications Workshop qui la declarent sont retenues ; a defaut, la plus
-    haute version declaree inferieure (signale Â« repli Â»), comme Update-WorkshopIds.ps1. Les publications 1.6 d'un mod republie en 1.7 sont ecartees.
+    haute version declaree inferieure (signale « repli »), comme Update-WorkshopIds.ps1. Les publications 1.6 d'un mod republie en 1.7 sont ecartees.
 .PARAMETER Exclude
-    packageId a ne pas mettre dans la collection (ex. copie locale pour des PR).
+    packageId a ne pas mettre dans la collection, pour un essai. Exclusions durables : Collections\Ajustements.csv
+    (packageId;action;workshopId;raison ; action « exclure », ou « id » = ID Workshop impose, ex. mod installe en copie locale).
+    Un mod garde entierement en anglais a dessein (ligne « * » de Inventaire\Textes_gardes.csv) est retenu quel que soit le seuil.
 .EXAMPLE
     .\New-Collections.ps1 -Family Aoba
+.EXAMPLE
+    .\New-Collections.ps1 -Registry
 #>
 [CmdletBinding()]
 param(
-    [Parameter(Mandatory)][string]$Family,
+    [Parameter(Mandatory, ParameterSetName = 'Family')][string]$Family,
+    [Parameter(Mandatory, ParameterSetName = 'Registry')][switch]$Registry,
     [double]$Threshold = 50,
     [string[]]$Exclude = @(),
     [string]$GameVersion = '1.7'
 )
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
-$folder = if ($Family -like 'FrenchPack_*') { $Family } else { "FrenchPack_$Family" }
-$short = $folder -replace '^FrenchPack_', ''
-
-$families = Get-Content (Join-Path $root 'Families.json') -Raw -Encoding UTF8 | ConvertFrom-Json
-$fam = @($families | Where-Object { $_.folder -eq $folder })
-if ($fam.Count -ne 1) { throw "Famille introuvable : $folder" }
+$regNotes = @()
+if ($Registry) {
+    # Collection des mods au francais embarque : lignes « bonne » du registre, hors du pack (pack = exclu... ou retire...).
+    # Passables, mauvais et non relus n'y entrent pas (decision du 09/12/2026, Inventaire\README.md).
+    $folder = 'Inventaire\Francais_embarque.csv'; $short = 'FrEmbarque'
+    $reg = @(Import-Csv (Join-Path $root $folder) -Delimiter ';' -Encoding UTF8)
+    $regMods = @(); $regIds = @{}
+    foreach ($r in $reg) {
+        if ($r.qualite -ne 'bonne') { continue }
+        if ($r.pack -notmatch '^(exclu|retir|hors)') { $regNotes += "$($r.nom) : qualite bonne mais encore dans le pack ($($r.pack))"; continue }
+        $regMods += [pscustomobject]@{ packageId = $r.packageId; name = $r.nom }
+        if ($r.workshop) { $regIds[$r.packageId.ToLowerInvariant()] = $r.workshop }
+    }
+    $fam = @([pscustomobject]@{ name = 'Mods au francais embarque'; mods = $regMods })
+} else {
+    $folder = if ($Family -like 'FrenchPack_*') { $Family } else { "FrenchPack_$Family" }
+    $short = $folder -replace '^FrenchPack_', ''
+    $families = Get-Content (Join-Path $root 'Families.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+    $fam = @($families | Where-Object { $_.folder -eq $folder })
+    if ($fam.Count -ne 1) { throw "Famille introuvable : $folder" }
+}
 $ids = @{}
 (Get-Content (Join-Path $root 'WorkshopIds.json') -Raw -Encoding UTF8 | ConvertFrom-Json).PSObject.Properties |
     ForEach-Object { $ids[$_.Name.ToLowerInvariant()] = "$($_.Value)" }
+if ($Registry) { foreach ($k in $regIds.Keys) { if (-not $ids[$k]) { $ids[$k] = $regIds[$k] } } }
 
 # Toutes les publications Workshop d'un meme packageId (ex. 1.6 et republication 1.7), lues dans le workshop (lecture seule) :
 # la collection doit les contenir toutes, WorkshopIds.json n'en garde qu'une. Repli sur WorkshopIds.json si le mod n'est pas installe.
@@ -59,13 +84,34 @@ foreach ($d in Get-ChildItem $wsPath -Directory) {
     $pubs[$k] += [pscustomobject]@{ id = $d.Name; name = ([string]$x.ModMetaData.name).Trim(); vers = ($vers -join '/') }
 }
 
-$tmp = Join-Path ([IO.Path]::GetTempPath()) "status_$short.csv"
-& (Join-Path $root 'Status-Translations.ps1') -Only $short -Csv $tmp | Out-Null
 $status = @{}
-foreach ($r in (Import-Csv $tmp -Encoding UTF8)) { $status[$r.PackageId.ToLowerInvariant()] = $r }
-Remove-Item $tmp -ErrorAction SilentlyContinue
+if (-not $Registry) {
+    $tmp = Join-Path ([IO.Path]::GetTempPath()) "status_$short.csv"
+    & (Join-Path $root 'Status-Translations.ps1') -Only $short -Csv $tmp | Out-Null
+    foreach ($r in (Import-Csv $tmp -Encoding UTF8)) { $status[$r.PackageId.ToLowerInvariant()] = $r }
+    Remove-Item $tmp -ErrorAction SilentlyContinue
+}
 
 $excl = @($Exclude | ForEach-Object { $_.ToLowerInvariant() })
+# Ajustements durables (exclusions, ID impose) et mods gardes en anglais a dessein (« * » : retenus malgre le seuil).
+$forcedIds = @{}; $exclWhy = @{}
+$adjPath = Join-Path $root 'Collections\Ajustements.csv'
+if (Test-Path $adjPath) {
+    foreach ($a in (Import-Csv $adjPath -Delimiter ';' -Encoding UTF8)) {
+        $k = $a.packageId.Trim().ToLowerInvariant()
+        switch ($a.action.Trim()) {
+            'exclure' { $exclWhy[$k] = $a.raison }
+            'id'      { $forcedIds[$k] = $a.workshopId.Trim() }
+            default   { Write-Warning "Ajustements.csv : action inconnue « $($a.action) » ($k)" }
+        }
+    }
+}
+$keptWhole = @{}
+$keptPath = Join-Path $root 'Inventaire\Textes_gardes.csv'
+if (Test-Path $keptPath) {
+    Import-Csv $keptPath -Delimiter ';' -Encoding UTF8 | Where-Object { $_.fichier -eq '*' } |
+        ForEach-Object { $keptWhole[$_.packageId.Trim().ToLowerInvariant()] = $true }
+}
 $keep = @(); $skipped = @(); $fallback = @()
 foreach ($m in $fam[0].mods) {
     $pid_ = $m.packageId.ToLowerInvariant()
@@ -73,8 +119,12 @@ foreach ($m in $fam[0].mods) {
     $total = if ($s) { [int]$s.Total } else { 0 }
     $done = if ($s) { [int]$s.Traduites } else { 0 }
     $pct = if ($total -gt 0) { [math]::Round(100.0 * $done / $total, 1) } else { 100.0 }
-    $note = if ($total -eq 0) { 'rien a traduire' } else { '' }
-    $list = @($pubs[$pid_]); if (-not $list.Count -and $ids[$pid_]) { $list = @([pscustomobject]@{ id = $ids[$pid_]; name = $m.name; vers = '' }) }
+    $note = if ($total -eq 0 -and -not $Registry) { 'rien a traduire' } else { '' }
+    if ($keptWhole[$pid_] -and $total -gt 0) { $note = 'garde en anglais a dessein, retenu malgre le seuil' }
+    # @($null) compte 1 element en PowerShell 5.1 : filtrer, sinon le repli sur WorkshopIds.json ne joue jamais.
+    $list = @($pubs[$pid_] | Where-Object { $_ })
+    if ($forcedIds[$pid_]) { $list = @([pscustomobject]@{ id = $forcedIds[$pid_]; name = $m.name; vers = '' }) }
+    elseif (-not $list.Count -and $ids[$pid_]) { $list = @([pscustomobject]@{ id = $ids[$pid_]; name = $m.name; vers = '' }) }
     $list = @($list | Sort-Object id)
     if ($list.Count -gt 1 -or ($list.Count -eq 1 -and $list[0].vers)) {
         $target = [version]$GameVersion
@@ -86,7 +136,8 @@ foreach ($m in $fam[0].mods) {
         $list = @($best)
     }
     if ($excl -contains $pid_) { $skipped += "$($m.name) : exclu (-Exclude)"; continue }
-    if ($pct -le $Threshold) { $skipped += "$($m.name) : $pct % (seuil $Threshold %)"; continue }
+    if ($exclWhy.ContainsKey($pid_)) { $skipped += "$($m.name) : exclu (Ajustements.csv : $($exclWhy[$pid_]))"; continue }
+    if ($pct -le $Threshold -and -not $keptWhole[$pid_]) { $skipped += "$($m.name) : $pct % (seuil $Threshold %)"; continue }
     if (-not $list.Count) { $skipped += "$($m.name) : pas d'ID Workshop ($($m.packageId))"; continue }
     foreach ($pub in $list) {
         $keep += [pscustomobject]@{ id = $pub.id; name = $pub.name; pct = $pct; note = $note }
@@ -170,4 +221,5 @@ $out = Join-Path $outDir "collection_$short.js"
 Write-Host "Ecrit : $out ($($keep.Count) mods)"
 if ($fallback.Count) { Write-Host 'Repli de version :'; $fallback | ForEach-Object { Write-Host "  ! $_" } }
 if ($skipped.Count) { Write-Host 'Ecartes :'; $skipped | ForEach-Object { Write-Host "  - $_" } }
+if ($regNotes.Count) { Write-Host 'Registre, lignes non retenues :'; $regNotes | ForEach-Object { Write-Host "  - $_" } }
 $keep | Where-Object { $_.note } | ForEach-Object { Write-Host "  (inclus, $($_.note)) $($_.name)" }
