@@ -182,6 +182,7 @@ foreach ($r in $rows) {
     while (@($running | Where-Object { -not $_.p.HasExited }).Count -ge $Parallel) { Start-Sleep -Milliseconds 300 }
     $p = Start-Process -FilePath $exe -ArgumentList @($r.packageId) -WorkingDirectory $tool -WindowStyle Hidden -PassThru `
         -RedirectStandardOutput (Join-Path $logs "$($r.packageId).log") -RedirectStandardError (Join-Path $logs "$($r.packageId).err")
+    $null = $p.Handle   # PS 5.1: without a cached handle, ExitCode stays $null once the process has exited
     $running += [pscustomobject]@{ r = $r; p = $p }
 }
 $running | ForEach-Object { $_.p.WaitForExit() }

@@ -335,6 +335,8 @@
     <li IfModActive="breadmo.cinders" IfModNotActive="ceteam.combatextended">1.7/T/1cd0a4</li>
     <!-- aoba.fortress.industrial avec daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete" IfModActiveAll="daniangione.ultimatepatcher.concrete">1.7/T/20037f</li>
+    <!-- aoba.deadmanswitch.expedition sans cruesoe.progressionlessrobotics -->
+    <li IfModActive="aoba.deadmanswitch.expedition" IfModNotActive="cruesoe.progressionlessrobotics">1.7/T/25c86b</li>
     <!-- commun sarg.alphamemes + xmb.ancienturbanruins.mo -->
     <li IfModActive="sarg.alphamemes,xmb.ancienturbanruins.mo" IfModNotActive="dibolic.FrenchModsPack.Alpha">1.7/T/270acd</li>
     <!-- xmb.ancientthreat.mo avec ferny.progressionattire -->
@@ -423,6 +425,8 @@
     <li IfModActive="ceteam.combatextended" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/cfe882</li>
     <!-- aoba.fortress.industrial avec aoba.fortress.industrial.nucleardawn -->
     <li IfModActive="aoba.fortress.industrial.nucleardawn" IfModActiveAll="aoba.fortress.industrial">1.7/T/d1deaa</li>
+    <!-- aoba.deadmanswitch.expedition avec cruesoe.progressionlessrobotics -->
+    <li IfModActive="aoba.deadmanswitch.expedition" IfModActiveAll="cruesoe.progressionlessrobotics">1.7/T/d34cfd</li>
     <!-- breadmo.cinders avec ceteam.combatextended -->
     <li IfModActive="ceteam.combatextended" IfModActiveAll="breadmo.cinders">1.7/T/d5053b</li>
     <!-- aoba.exosuit.framework avec aruminon.exosuitdedicatedlayer -->
