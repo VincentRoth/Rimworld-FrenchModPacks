@@ -1,8 +1,9 @@
-// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 27 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 29 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
+  ["3357749890", "[ARY] Automatic Stump Chopping [1.5 to 1.7]"],
   ["3497961373", "[WYD] Worthless Junk (Adjusted)"],
   ["2237396205", "Advanced Hydroponics"],
   ["3539744423", "All Production Gives XP"],
@@ -14,6 +15,7 @@
   ["2795998250", "Craft with Color"],
   ["2011655761", "De-generalize Work"],
   ["3577612742", "Extracted Psilocap"],
+  ["2898826891", "Harvest When Butchering"],
   ["3620637509", "Hemomaterials"],
   ["3378091537", "Improved Auto Slaughter"],
   ["3713340324", "Marketable Craftsmanship"],

@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: install Arm -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalArm.label>greffer un bras</InstallNaturalArm.label>
+  <!-- EN: Installs Arm. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalArm.description>Greffer un bras sur un patient.</InstallNaturalArm.description>
+  <!-- EN: Installing Arm. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalArm.jobString>Procède à une greffe de bras.</InstallNaturalArm.jobString>
+  <!-- EN: install Stomach -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~22 car. (EN: 15) max=22 soft -->
+  <InstallNaturalStomach.label>greffer un estomac</InstallNaturalStomach.label>
+  <!-- EN: Installs Stomach. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalStomach.description>Greffer un estomac sur un patient.</InstallNaturalStomach.description>
+  <!-- EN: Installing Stomach. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalStomach.jobString>Procède à une greffe d'estomac.</InstallNaturalStomach.jobString>
+  <!-- EN: install Eye -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalEye.label>greffer un œil</InstallNaturalEye.label>
+  <!-- EN: Installs Eye. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalEye.description>Greffer un œil sur un patient.</InstallNaturalEye.description>
+  <!-- EN: Installing Eye. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalEye.jobString>Procède à une greffe d'œil.</InstallNaturalEye.jobString>
+  <!-- EN: install Ear -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalEar.label>greffer une oreille</InstallNaturalEar.label>
+  <!-- EN: Installs Ear. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalEar.description>Greffer une oreille sur un patient.</InstallNaturalEar.description>
+  <!-- EN: Installing Ear. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalEar.jobString>Procède à une greffe d'oreille.</InstallNaturalEar.jobString>
+  <!-- EN: install Nose -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <InstallNaturalNose.label>greffer un nez</InstallNaturalNose.label>
+  <!-- EN: Installs Nose. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalNose.description>Greffer un nez sur un patient.</InstallNaturalNose.description>
+  <!-- EN: Installing Nose. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalNose.jobString>Procède à une greffe de nez.</InstallNaturalNose.jobString>
+  <!-- EN: install Jaw -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalJaw.label>greffer une mâchoire</InstallNaturalJaw.label>
+  <!-- EN: Installs Jaw. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalJaw.description>Greffer une mâchoire sur un patient.</InstallNaturalJaw.description>
+  <!-- EN: Installing Jaw. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalJaw.jobString>Procède à une greffe de mâchoire.</InstallNaturalJaw.jobString>
+  <!-- EN: install Leg -->
+  <!-- Contexte: RecipeDef : nom de l'ordre de fabrication / opération chirurgicale (liste des ordres, menu chirurgie) -->
+  <!-- Limite souple (nom d'objet, indicative) : ~17 car. (EN: 11) max=17 soft -->
+  <InstallNaturalLeg.label>greffer une jambe</InstallNaturalLeg.label>
+  <!-- EN: Installs Leg. -->
+  <!-- Contexte: RecipeDef : infobulle de l'ordre de fabrication -->
+  <InstallNaturalLeg.description>Greffer une jambe sur un patient.</InstallNaturalLeg.description>
+  <!-- EN: Installing Leg. -->
+  <!-- Contexte: RecipeDef : texte d'activité du colon pendant la tâche (barre d'info « {0} » = cible) - verbe à l'infinitif/gérondif -->
+  <InstallNaturalLeg.jobString>Procède à une greffe de jambe.</InstallNaturalLeg.jobString></LanguageData>

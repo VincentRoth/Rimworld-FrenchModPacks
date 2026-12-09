@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 71 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 76 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -31,16 +31,19 @@
   ["2463358089", "Erin\u0027s Decorations"],
   ["3798103163", "Flooring floor patches"],
   ["3531114826", "Flooring Floors"],
+  ["2584064444", "Fluffy Breakdowns (1.7 Update)"],
   ["3717051546", "Gerrymon\u0027s Hotspring Expanded"],
   ["3797400517", "Gerrymon\u0027s Misc Props: Fences"],
   ["3543791340", "Hull Style: NANAME Walls"],
   ["3535926848", "Industrial Hardleather, Concrete and Cheese"],
   ["2584269293", "LightsOut"],
+  ["2739581441", "Linkable Settings"],
   ["3819676715", "Lute - Guitar Rustic Replacer"],
   ["3373064575", "LWM\u0027s Adaptive Deep Storage"],
   ["3107972819", "More animal beds"],
   ["3321312644", "More Multi-Analyzers"],
   ["3201556917", "More Sleep Accelerators"],
+  ["3235960401", "Move Interaction Cell"],
   ["3204176859", "Museums"],
   ["3293767424", "NANAME Doors"],
   ["3293767181", "NANAME Floors"],
@@ -48,6 +51,7 @@
   ["3453755961", "Oharo\u0027s Infinite Neutroreactor"],
   ["3301583634", "Onimods - Electric Torches and Braziers"],
   ["3545172389", "Outfit Stands Plus"],
+  ["3346955193", "Perspective: Buildings (Continued)"],
   ["3280637253", "Perspective: Paths (unlisted)"],
   ["3276496684", "Polyamory Beds (Vanilla Edition)"],
   ["3592333180", "Poured Concrete"],
@@ -63,6 +67,7 @@
   ["3769624561", "RimThunder Functional Furniture Expanded (Continued)"],
   ["3534441698", "Roo\u0027s Painting Expansion"],
   ["3767304373", "Simple Doors"],
+  ["3261302741", "Smarter Deconstruction and Mining (Continued)"],
   ["3289533061", "Stuff on Tables Forked"],
   ["3239657472", "Sun Lamp Auto-Basins"],
   ["2811424412", "TerraPumps"],

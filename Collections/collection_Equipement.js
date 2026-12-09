@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 36 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 37 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -19,6 +19,7 @@
   ["3759609767", "Non-Lethal Traps"],
   ["3402467889", "Prisoner Jumpsuits"],
   ["3430584657", "Proper Polearms"],
+  ["2572086023", "Quality And Durability (Continued)"],
   ["3283748512", "Reloadable Rockets (Continued)"],
   ["2799808270", "River\u0027s Tribal Mittens"],
   ["2797271174", "River\u0027s Tribal Shoes"],

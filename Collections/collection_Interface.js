@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 91 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 100 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -21,9 +21,11 @@
   ["3072081544", "Celsius Patches"],
   ["3521312241", "Cherry Picker"],
   ["3688400757", "Clean Command Bar"],
+  ["2275655161", "Clothing Sorter"],
   ["3203269467", "Colored deep resources"],
   ["2913588675", "Corpse info"],
   ["3743959668", "Designations Tooltip"],
+  ["3520772933", "Drop All Inventory (Continued)"],
   ["3224751808", "Drug Safety Filters Reborn"],
   ["1446523594", "Dubs Mint Menus"],
   ["1926923167", "Extra Alerts"],
@@ -31,6 +33,7 @@
   ["1678847247", "Graphics Settings"],
   ["3525070588", "Ground Targeter"],
   ["2340773428", "Grouped Pawns Lists"],
+  ["2799728059", "Haul Mined Chunks"],
   ["3535493439", "History Auto Cleaner"],
   ["2023661266", "I Clearly Have Enough! (Continued)"],
   ["3547866455", "Improved Map Search"],
@@ -38,11 +41,13 @@
   ["3776660810", "Info Card Plus"],
   ["3677669154", "Ingredient Threshold"],
   ["1516158345", "Interaction Bubbles"],
+  ["3647833135", "Interaction-Area Settings"],
   ["3690087113", "Inventory Management"],
   ["3524716849", "Keyz\u0027 Allow Utilities"],
   ["3595196942", "Knick Knacks - Let your colonists decorate!"],
   ["3212476920", "Linkables Info Expanded"],
   ["3535481557", "Loading Progress"],
+  ["3550944748", "Log After Def Error (Continued)"],
   ["3288440994", "LWM\u0027s Fuel Filter (Continued)"],
   ["3837808142", "Mech Group Rename \u0026 Caravan List"],
   ["3769804600", "Mine Sight"],
@@ -63,6 +68,7 @@
   ["3252220145", "Quick Area"],
   ["1434137894", "RandomPlus"],
   ["2558042766", "Realistic Rooms Rewritten"],
+  ["2692669482", "Relevant Stats In Description"],
   ["2868392160", "Research Reinvented"],
   ["2832684885", "Resize Architect Info"],
   ["1508850027", "RimHUD"],
@@ -76,6 +82,7 @@
   ["3778002533", "Semi Random Research:P-Fork Continued"],
   ["3008486548", "Show Days to Rot in Info Window"],
   ["2920370783", "Show Known Techprints"],
+  ["3218690663", "Show Mod Updates"],
   ["3232415388", "SimpleCameraSetting"],
   ["3742689571", "Sleek Work Schedule Tab"],
   ["1504723424", "Smart Speed"],
@@ -84,6 +91,7 @@
   ["3727983758", "Spellbook"],
   ["3479566439", "Stats"],
   ["2362707956", "Stop, Drop, And Roll! [BAL]"],
+  ["2798767227", "Stuff List (Continued)"],
   ["3665368418", "Tactical Crawling"],
   ["3525414162", "TD Enhancement Pack - Continued"],
   ["3747582914", "Team All Skills"],
@@ -92,6 +100,7 @@
   ["3506573327", "Useful Marks"],
   ["3774189110", "Vanilla Search Bars"],
   ["3716914639", "Vivid Rim - Needs Tab"],
+  ["2290406586", "Weapons Sorter"],
   ["974066449", "WeaponStats"],
   ["2258431182", "What\u0027s That Mod"]
   ];

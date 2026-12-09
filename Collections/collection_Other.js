@@ -1,10 +1,11 @@
-// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 22 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Autres mods » (FrenchPack_Other) : 24 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["2893432492", "[FSF] FrozenSnowFox Tweaks"],
   ["3031634496", "[Og] Automatic Power Switch"],
+  ["3253521389", "[SYR] Harvest Yield (Continued)"],
   ["3810329339", "Many Many Many Mods Modularized - Convergence - Genetics"],
   ["3810336258", "Many Many Many Mods Modularized - Convergence - Items"],
   ["3810340667", "Many Many Many Mods Modularized - Convergence - Other"],
@@ -24,6 +25,7 @@
   ["1660622094", "Tabula Rasa"],
   ["2695164414", "Tweaks Galore"],
   ["3295368629", "Un-Limited Reborn"],
+  ["2014616487", "Various Space Ship Chunk (Continued)"],
   ["2574315206", "XML Extensions"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {

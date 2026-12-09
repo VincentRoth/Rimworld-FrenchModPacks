@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Stomach -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~12 car. (EN: 7) max=12 soft -->
+  <Stomach.label>estomac</Stomach.label>
+  <!-- EN: The organ used for digesting food. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Stomach.description>L'organe qui sert à digérer la nourriture.</Stomach.description>
+  <!-- EN: Eye -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <Eye.label>œil</Eye.label>
+  <!-- EN: A specialized light-sensitive sensory structure of the body that is the image-forming organ of sight. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Eye.description>Une structure sensorielle spécialisée, sensible à la lumière : l'organe de la vue, qui forme les images.</Eye.description>
+  <!-- EN: Ear -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <Ear.label>oreille</Ear.label>
+  <!-- EN: The sensory structure of the body used for hearing. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Ear.description>La structure sensorielle du corps qui sert à entendre.</Ear.description>
+  <!-- EN: Nose -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~8 car. (EN: 4) max=8 soft -->
+  <Nose.label>nez</Nose.label>
+  <!-- EN: The part of the face that bears the nostrils and covers the anterior part of the nasal cavity. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Nose.description>La partie du visage qui porte les narines et recouvre l'avant de la cavité nasale.</Nose.description>
+  <!-- EN: Jaw -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <Jaw.label>mâchoire</Jaw.label>
+  <!-- EN: The parts constituting the walls of the mouth and serving to open and close it. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Jaw.description>Les parties qui forment les parois de la bouche et servent à l'ouvrir et à la fermer.</Jaw.description>
+  <!-- EN: Arm -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <Arm.label>bras</Arm.label>
+  <!-- EN: The part of the body used for various precise actions. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Arm.description>La partie du corps qui sert à de nombreuses actions précises.</Arm.description>
+  <!-- EN: Leg -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~6 car. (EN: 3) max=6 soft -->
+  <Leg.label>jambe</Leg.label>
+  <!-- EN: A limb used especially for supporting the body and for walking. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <Leg.description>Un membre qui sert surtout à soutenir le corps et à marcher.</Leg.description></LanguageData>

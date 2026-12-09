@@ -25,6 +25,8 @@
     <li IfModActive="vat.epoeforkedroyalty">1.7/T/8f09d6</li>
     <!-- vat.epoeforked -->
     <li IfModActive="vat.epoeforked">1.7/T/e73d75</li>
+    <!-- inglix.fasterbiosculptingpod -->
+    <li IfModActive="inglix.fasterbiosculptingpod">1.7/T/6aaae5</li>
     <!-- cyanobot.flushbiotuning -->
     <li IfModActive="cyanobot.flushbiotuning">1.7/T/e86331</li>
     <!-- smuffle.harvestorganspostmortem -->
@@ -91,6 +93,8 @@
     <li IfModActive="onofre150.me.vaccines" IfModActiveAll="ferny.progressiondrugs">1.7/T/32267b</li>
     <!-- vat.epoeforked sans mse2.core + frozensnowfox.advancedbionicsexpansion -->
     <li IfModActive="vat.epoeforked" IfModNotActive="mse2.core,frozensnowfox.advancedbionicsexpansion">1.7/T/377af2</li>
+    <!-- mlie.removeallbodyparts sans vat.epoeforked -->
+    <li IfModActive="mlie.removeallbodyparts" IfModNotActive="vat.epoeforked">1.7/T/3fbd19</li>
     <!-- lts.i avec ferny.progressionbionics -->
     <li IfModActive="lts.i" IfModActiveAll="ferny.progressionbionics">1.7/T/483492</li>
     <!-- vat.epoeforked avec frozensnowfox.advancedbionicsexpansion sans mse2.core -->

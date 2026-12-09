@@ -6,11 +6,14 @@
     clesFr (lignes de texte des XML francais, ordre de grandeur), auteur, maintenance (Mlie / reprise), depot (url d'About.xml si
     GitHub/GitLab/Codeberg), derniereMaj, anglais, modDeTraduction (« probable » : nom [Fr]/French/traduction ou ni Defs ni Assemblies).
     Etape 1 de la procedure « Mods du workshop hors inventaire » (README.md). A relancer periodiquement (mises a jour des mods).
-    Les etapes 2 (mesure par l'extracteur) et 3 (echantillon) restent a ecrire.
+    -Measure (etape 2) : mesure la couverture du francais des mods a contenu (hors mods de traduction) avec l'extracteur,
+    sortie dans work\mesures_hors\<packageId> (jamais out\),  en parallele ; un mod deja mesure n'est pas relance
+    sauf -Force (ou si sa derniere mise a jour Steam est plus recente que la mesure). Colonnes ajoutees : couverture, textes.
+    L'etape 3 (echantillon a relire) reste a ecrire.
 .EXAMPLE
-    .\Inventaire\Find-FrEmbarque.ps1 -Out .\Inventaire\work\FrEmbarque_hors_inventaire.csv
+    .\Inventaire\Find-FrEmbarque.ps1 -Out .\Inventaire\work\FrEmbarque_hors_inventaire.csv -Measure
 #>
-param([string]$Out)
+param([string]$Out = (Join-Path $PSScriptRoot 'work\FrEmbarque_hors_inventaire.csv'), [switch]$Measure, [int]$Parallel = 4, [switch]$Force)
 $ErrorActionPreference = 'Stop'
 $ws = 'C:\Program Files (x86)\Steam\steamapps\workshop\content\294100'
 $inv = 'D:\Jeux\Rimworld\Dibolic_FrenchModsPack\Inventaire'
@@ -38,7 +41,35 @@ $res = foreach ($d in Get-ChildItem $ws -Directory) {
     $depot = if ($url -match '^https?://(www\.)?(github|gitlab|codeberg)\.\w+/[^/]+/[^/#?]+') { $Matches[0] } else { '' }
     $maint = if ($id -like 'mlie.*' -or $depot -match 'emipa606') { 'Mlie (maintenance)' } elseif ($name -match 'Continued|\(fork\)|Forked|Unofficial') { 'reprise' } else { '' }
     [pscustomobject][ordered]@{ packageId = $id; nom = $name; workshop = $d.Name; versions = $vers; clesFr = $frKeys; auteur = $au; maintenance = $maint; depot = $depot; derniereMaj = $upd[$d.Name]
-        anglais = [bool]$en.Count; modDeTraduction = if ($isTr -or -not $hasDefs) { 'probable' } else { '' } }
+        dossier = $d.FullName; anglais = [bool]$en.Count; modDeTraduction = if ($isTr -or -not $hasDefs) { 'probable' } else { '' } }
+}
+$mes = Join-Path $inv 'work\mesures_hors'
+if ($Measure) {
+    $exe = 'D:\Jeux\Rimworld\TranslationExtractTool\bin\Release\net10.0\TranslationExtractor.exe'
+    if (-not (Test-Path $exe)) { throw "Extracteur introuvable : $exe" }
+    New-Item -ItemType Directory -Force $mes | Out-Null
+    $todo = @($res | Where-Object { -not $_.modDeTraduction } | Where-Object {
+        $log = Join-Path $mes "$($_.packageId).log"
+        $Force -or -not (Test-Path $log) -or ($_.derniereMaj -and [datetime]::ParseExact($_.derniereMaj, 'dd/MM/yyyy', $null) -gt (Get-Item $log).LastWriteTime.Date) })
+    Write-Host "Mesure de $($todo.Count) mods ($Parallel en parallele)..."
+    $running = @()
+    foreach ($m in $todo) {
+        while (@($running | Where-Object { -not $_.HasExited }).Count -ge $Parallel) { Start-Sleep -Milliseconds 500 }
+        $o = Join-Path $mes $m.packageId
+        $running += Start-Process -FilePath $exe -ArgumentList @("`"$($m.dossier)`"", '--out', "`"$o`"") -RedirectStandardOutput (Join-Path $mes "$($m.packageId).log") -RedirectStandardError (Join-Path $mes "$($m.packageId).err") -WindowStyle Hidden -PassThru
+    }
+    $running | ForEach-Object { $_.WaitForExit() }
+}
+foreach ($r in $res) {
+    $cov = ''; $txt = ''
+    $log = Join-Path $mes "$($r.packageId).log"
+    if (Test-Path $log) {
+        $l = Get-Content $log -Raw -Encoding UTF8
+        if ($l -match 'Couverture des textes extraits\s*:\s*(\d+)/(\d+)\s*\((\d+)\s*%\)') { $cov = "$($Matches[3]) %"; $txt = "$($Matches[1])/$($Matches[2])" }
+        elseif ($l -match '(\d+) entr.es .crites') { $cov = '0 %'; $txt = "0/$($Matches[1])" }
+        else { $cov = 'echec (voir .log/.err)' }
+    }
+    $r | Add-Member couverture $cov -Force; $r | Add-Member textes $txt -Force
 }
 $res = $res | Sort-Object modDeTraduction, @{ e = 'clesFr'; Descending = $true }
 $res | Export-Csv $Out -Delimiter ';' -Encoding UTF8 -NoTypeInformation

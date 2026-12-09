@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 44 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 48 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -7,12 +7,14 @@
   ["3125246043", "[FM] DBH Addon: Expanded Pack"],
   ["1635901197", "[NL] Facial Animation - WIP"],
   ["2264108215", "[XND] Visible Pants"],
+  ["2800155563", "All Memories Fade"],
   ["3738577207", "Beauty Matters"],
   ["2624048970", "Better Pyromania"],
   ["3521792891", "Categorized Cleaning - Combo"],
   ["3550360467", "Defensive Positions - Forked"],
   ["3790055136", "Dignified Departure"],
   ["1896806569", "Do Something for Idle"],
+  ["2195390245", "Drug Policy Fix (Continued)"],
   ["836308268", "Dubs Bad Hygiene"],
   ["2361911135", "Erin\u0027s Hairstyles - Redux"],
   ["3697891858", "Food Poisoning Investigator"],
@@ -24,10 +26,12 @@
   ["3630896210", "Intimacy - Socio Butterfly"],
   ["1701592470", "Level Up!"],
   ["3719111173", "Mineuchi(Mercy Strike)"],
+  ["3610712721", "Mining Priority (Continued)"],
   ["2961314564", "Morphs Assorted: Tattoos"],
   ["2572109781", "One bed to sleep with all"],
   ["2854739731", "Oracle + Erin\u0027s HD Tattoos"],
   ["3530140490", "Pathfinding Avoidance"],
+  ["3781161160", "Plants Are Fun"],
   ["3754778059", "Reparable Artificial Parts"],
   ["3612563959", "Romance \u0026 Intimacy On The Rim"],
   ["2654432921", "Romance On The Rim"],

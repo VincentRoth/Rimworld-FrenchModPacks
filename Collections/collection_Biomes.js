@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 29 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 35 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -7,15 +7,19 @@
   ["2923819601", "Anima Wood (Continued)"],
   ["3821183602", "Animal Tab — Unofficial Update"],
   ["2900667470", "Auto Tamer (Continued)"],
+  ["3402821177", "Auto-Name Animals (Continued)"],
   ["3535674283", "Biome Compatibility Project"],
   ["3100958580", "Biomes! Fossils"],
+  ["2359846788", "BoomMod Expanded"],
   ["2854310627", "Caravan Item Selection Enhanced"],
   ["3537970831", "Choose Where To Land"],
   ["3472275628", "Dark Ages : Beasts and Monsters"],
   ["3771997038", "Dont Leave it Behind"],
   ["3400548142", "Fabled Cervidae"],
+  ["3546441029", "Fuel Economy (Continued)"],
   ["3674332861", "Giddy-Up 2 - Continued"],
   ["3820121803", "Giddy-Up 2: Take Flight"],
+  ["3317403790", "Ice Is Slippery"],
   ["3551839891", "Infestations Spawn in Darkness (Continued)"],
   ["3610547241", "LandingZone"],
   ["3037074487", "Linked Planters"],
@@ -26,10 +30,12 @@
   ["3453878341", "More Milkable and Shearable Animals"],
   ["3685058533", "Nice Plants Menu"],
   ["2985460903", "Outland - Toxic Forest"],
+  ["3271115410", "Rails and Roads of the Rim (Continued)"],
   ["2260097569", "ReGrowth 2"],
   ["2981924439", "ReGrowth: Boiling"],
   ["2846919540", "Royal Thrumbos (Continued)"],
   ["3528503211", "Scattered Stones 1.7"],
+  ["2503519676", "Some Like It Rotten"],
   ["3791374402", "Truly Anything in Hydroponics"],
   ["3534169351", "Use Bedrolls - Continued"]
   ];

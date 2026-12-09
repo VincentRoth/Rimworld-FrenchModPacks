@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 36 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 38 mods attendus, generes le 2026-12-09.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -15,6 +15,7 @@
   ["1665403571", "Elite Bionics Framework"],
   ["2008970276", "EPOE-Forked: Royalty DLC expansion"],
   ["1949064302", "Expanded Prosthetics and Organ Engineering - Forked"],
+  ["2576257954", "Faster Biosculpter Pod"],
   ["2892332913", "Flush Biosculpter Tuning"],
   ["1204502413", "Harvest Organs Post Mortem Continued"],
   ["2714095848", "Healer Mech Serum Choice"],
@@ -34,6 +35,7 @@
   ["2646064233", "More Archotech Implants"],
   ["3575015788", "More Useful Injection"],
   ["3841754802", "No One Left Bleeding"],
+  ["2040207011", "Remove All Bodyparts (Continued)"],
   ["3217675412", "Selective Bioregeneration"],
   ["3766330903", "Self Surgery"],
   ["3311902091", "Tending Takes Time"],
