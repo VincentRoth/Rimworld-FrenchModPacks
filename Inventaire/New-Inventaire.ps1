@@ -368,7 +368,7 @@ $tierces | Export-Csv (Join-Path $here 'Traductions_tierces.csv') -Delimiter ';'
 # Toutes les traductions tierces installées (actives ou non) et leurs cibles : lu par Sync-Translations.ps1 pour que chaque
 # pack se charge après elles (loadAfter) et que notre traduction l'emporte.
 # Seulement les traductions françaises déclarées comme telles (pas les outils de traduction ni les faux positifs de Is-Trad).
-$cibles = foreach ($tt in $tradTargets | Where-Object { $_.mod.packageId -eq 'qux.traductions' -or $_.mod.nom -match '(?i)\[fr\]|fran[cç]ais|french' }) {
+$cibles = foreach ($tt in $tradTargets | Where-Object { $_.mod.packageId -in @('qux.traductions', 'bobi.tradfr') -or $_.mod.nom -match '(?i)\[fr\]|fran[cç]ais|french' }) {
     [pscustomobject]@{ packageId = $tt.mod.packageId; traduction = $tt.mod.nom; actif = $tt.mod.actif; cibles = ($tt.targets | Sort-Object) -join ',' }
 }
 @($cibles | Sort-Object packageId) | Export-Csv (Join-Path $here 'Traductions_tierces_cibles.csv') -Delimiter ';' -Encoding UTF8 -NoTypeInformation

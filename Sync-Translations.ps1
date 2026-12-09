@@ -84,8 +84,9 @@
     packs the player uses.
 
     About.xml loadAfter: the mods of the family, then the third-party French translations installed
-    (Inventaire\Traductions_tierces_cibles.csv, written by New-Inventaire.ps1): Qux (qux.traductions) for
-    every family, any other one when it targets a mod of the family. The pack is then loaded after them
+    (Inventaire\Traductions_tierces_cibles.csv, written by New-Inventaire.ps1): the mega-packs ($MegaPacks:
+    Qux qux.traductions, Bobi bobi.tradfr) for every family, installed or not, any other one when it targets a
+    mod of the family. The pack is then loaded after them
     and its translation wins when both are active.
 
     Reads only OutRoot; writes only inside this pack folder.
@@ -142,14 +143,19 @@ $families = Get-Content (Join-Path $root 'Families.json') -Raw -Encoding UTF8 | 
 $utf8 = New-Object System.Text.UTF8Encoding($false)
 $descFr = Get-Content (Join-Path $root 'Descriptions.fr.json') -Raw -Encoding UTF8 | ConvertFrom-Json
 # third-party French translations installed (from New-Inventaire.ps1): the families load after them (About.xml loadAfter)
+# Third-party French mega-packs covering many mods: every family loads after them (Qux; Bobi's « Megapack Traduction FR »,
+# workshop 3848098956, added on 09/12/2026 at the user's request)
+$MegaPacks = @('qux.traductions', 'bobi.tradfr')
 $tierTrad = @()
 $tierFile = Join-Path $root 'Inventaire\Traductions_tierces_cibles.csv'
 if (Test-Path $tierFile) {
     $tierTrad = @(Import-Csv $tierFile -Delimiter ';' -Encoding UTF8 | Where-Object { $_.packageId } | ForEach-Object {
         $id = $_.packageId.ToLowerInvariant()
-        [pscustomobject]@{ id = $id; qux = ($id -eq 'qux.traductions'); targets = @($_.cibles -split ',' | ForEach-Object { $_.Trim().ToLowerInvariant() } | Where-Object { $_ }) }
+        [pscustomobject]@{ id = $id; qux = ($MegaPacks -contains $id); targets = @($_.cibles -split ',' | ForEach-Object { $_.Trim().ToLowerInvariant() } | Where-Object { $_ }) }
     })
 } else { Write-Warning "No $tierFile (run Inventaire\New-Inventaire.ps1 -SkipScan -SkipMeasure): third-party translations not added to loadAfter" }
+# the mega-packs are loaded before every family even when not installed here (loadAfter of a missing mod is ignored)
+foreach ($mp in $MegaPacks) { if (-not @($tierTrad | Where-Object { $_.id -eq $mp }).Count) { $tierTrad += [pscustomobject]@{ id = $mp; qux = $true; targets = @() } } }
 # -Only: set of packageIds to re-copy (empty = all)
 $onlySet = @{}
 if ($Only) {
@@ -267,7 +273,7 @@ function Write-FamilyMeta($fam, [string]$famDir) {
     [void]$ab.AppendLine('  </supportedVersions>')
     [void]$ab.AppendLine('  <loadAfter>')
     foreach ($m in $fam.mods) { [void]$ab.AppendLine("    <li>$(Esc $m.packageId)</li>") }
-    # third-party translations installed (Inventaire\Traductions_tierces_cibles.csv): Qux for every family, the
+    # third-party translations installed (Inventaire\Traductions_tierces_cibles.csv): the mega-packs for every family, the
     # others when they target a mod of the family, so that our translation is loaded last and wins
     $famIds = @{}; foreach ($m in $fam.mods) { $famIds[$m.packageId.ToLowerInvariant()] = $true }
     $tierAfter = @($tierTrad | Where-Object { $_.qux -or @($_.targets | Where-Object { $famIds[$_] }).Count } | ForEach-Object id | Where-Object { -not $famIds[$_] })
