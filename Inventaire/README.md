@@ -33,6 +33,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Inventaire\New-Inventaire.
   - `rien à traduire` : aucun texte détecté (mod purement code, textures, patch de compatibilité…).
   - `FR embarqué à jour : exclu` : le français du mod couvre au moins 95 % des textes extraits et a peu de clés obsolètes.
   - `FR embarqué incomplet : tout traduire` : le français du mod est en dessous de ce seuil. On traduit alors **tout le mod** pour garder une traduction cohérente.
+  - Qualité (règle du 09/12/2026) : un français embarqué jugé mauvais à la relecture est remplacé par le nôtre (`Inclusions.csv`), même s'il couvre plus de 95 % des textes. Le mod est inclus au pack tout de suite ; s'il a un dépôt connu, notre traduction est proposée en parallèle à l'auteur par PR, et le mod est retiré du pack (ligne supprimée d'`Inclusions.csv`) une fois la PR acceptée et publiée sur le Workshop. Il rejoint alors la collection Steam des mods au français embarqué de qualité. Cas d'origine : `Dibolic_FrenchModsPack\Constats\Constats_FR_embarque_2026-12-02.md`.
   - `inactif (série)` : mod non actif, gardé parce qu'il appartient à une série couverte.
 - **Volume** (`mesure`)
   - `out\ (extrait)` : nombre exact, le mod est déjà dans `TranslationExtractTool\out`.

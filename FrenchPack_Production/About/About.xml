@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Production</packageId>
   <name>Traductions françaises - Production et travail</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : More Useful Materials, Recipes of the Rim, Axen's Power Priority, [WYD] Worthless Junk (Adjusted), More Useful Materials VFEFactory Patch…
+  <description>Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : More Useful Materials, Recipes of the Rim, Best Mix (Continued), Axen's Power Priority, [WYD] Worthless Junk (Adjusted)…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -13,6 +13,7 @@ Mods couverts :
 * All Production Gives XP
 * Auto Analyze
 * Axen's Power Priority
+* Best Mix (Continued)
 * Better ground-penetrating scanner
 * Butcher Rotten
 * Craft with Color
@@ -25,6 +26,7 @@ Mods couverts :
 * More Useful Materials Expansion
 * More Useful Materials VFEFactory Patch
 * Mushroom Beer
+* No Job Authors
 * Onimods - Cloth Weaving
 * Randomised Stone Refinery V2
 * Recipes of the Rim
@@ -43,6 +45,7 @@ Mods couverts :
     <li>kattalisk.allproductionxp</li>
     <li>rabiosus.autousetechprint</li>
     <li>tastytoes745.powerpriority</li>
+    <li>mlie.bestmix</li>
     <li>kikohi.bettergroundpenetratingscanner</li>
     <li>syrus.butcherrotten</li>
     <li>kathanon.craftwithcolor</li>
@@ -55,6 +58,7 @@ Mods couverts :
     <li>natsume.moreusefulmaterialsexpansion2</li>
     <li>assssssqwww.moreusefulmaterialsvefactorypatch</li>
     <li>kasa.mushroombeer</li>
+    <li>doug.nojobauthors</li>
     <li>onimods.clothweaving</li>
     <li>mrkociak.randomisedstonerefineryvanother</li>
     <li>chrisb.recipesoftherim</li>

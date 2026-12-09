@@ -40,6 +40,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] « toit anti-vide » (VGE, Complementary Odyssey) ; « pavement en béton » ; Dubs Bad Hygiene Expanded « ancienne baignoire » (glossaire 07/12, cohérence 08/12, Colons 27/11).
 - [ ] Museums : les 3 enseignes de nouveau traduites ; une partie sauvegardée avec le libellé anglais perd une fois son choix d'enseigne (Construction, 27/11).
 - [ ] Noms des tonneaux de Brewery (contrôles du 02-03/12).
+- [ ] [JPT] Open The Windows : noms des fenêtres (« baie vitrée ») et boutons « Ouvrir ou fermer », « Lumière », « Air », « Aération automatique » ; état « Fermée », « , mais aérée. » collé après « Fermée » (inclus le 09/12).
 
 ## 4. Établis et recettes
 
@@ -86,6 +87,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Breeding Ritual : bouton « Se réunir pour la procréation » (Idéologie, 28/11).
 - [ ] Permits Reexamined : licences « appeler des médecins », « appeler un traumatologue » (Factions, 27/11).
 - [ ] VPE : noms des voies (empathe, chronopathe…), « portail » (skipdoor), golems (constructs), descriptions officielles de Royalty, Ideology et Anomaly reprises quand VPE les recopie (Psycasts, 28/11).
+- [ ] We Are United : menu « Proposer de rejoindre la colonie / les siens », bulles « Réussite / Échec\n{0} de chance » sur deux lignes ; Use Bedrolls : « Remballer le lit » (inclus le 09/12).
 
 ## 8. Onglets Travail, Recherche, Animaux, Emploi du temps
 
@@ -140,6 +142,7 @@ Repris de `Dette.md` §3 le 09/12/2026 (liste par famille du 27/11 au 08/12).
 - [ ] Fortified : compagnies de DMS Ancient Corps (« Équipe antichar ») affichées telles quelles, majuscule gardée ; sinon les passer en minuscule et retirer `Fortified.CompanyDef` de `$capsTypes` dans `Audit-Dette.ps1` (majuscules, 08/12).
 - [ ] Giddy-Up : zones (glossaire, 07/12).
 - [ ] Better Autocasting : mots-clés de noms de stockage (« enchant », « mend », « thrall », « construct ») gardés en anglais, le code les cherche tels quels (Psycasts, 28/11).
+- [ ] RimSaves (fenêtre de sauvegarde : tri, aperçu, « Supprimer la sélection »), No Job Authors, Use Bedrolls, Raids For Me, Best Mix, Tending Takes Time : réglages traduits ; « {0} sélectionnées {1} » de RimSaves, sens de {1} non vérifié (inclus le 09/12).
 
 ## 13. Sans écran précis (à voir quand ça se présente)
 
