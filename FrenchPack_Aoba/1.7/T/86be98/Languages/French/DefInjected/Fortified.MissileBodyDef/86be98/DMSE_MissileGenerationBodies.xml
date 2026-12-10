@@ -91,11 +91,6 @@
   <!-- Contexte: Description / infobulle - longueur libre -->
   <DMSE_MissileBody_Tochka.description>Un missile balistique tactique à propergol solide. Il est plus précis et bien plus rapide à préparer que les premières fusées, mais sa portée reste très inférieure à celle d'un missile stratégique.\n\nEmplacements : ogive, guidage, propulsion et charge utile. Livré avec un guidage inertiel.</DMSE_MissileBody_Tochka.description>
 
-  <!-- EN: legacy ballistic missile body -->
-  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
-  <!-- Limite: ~40 car. (EN: 29) max=40 -->
-  <DMSE_MissileBody_LegacyBallistic.label>corps de missile balistique ancienne génération</DMSE_MissileBody_LegacyBallistic.label>
-
   <!-- EN: An early liquid-fueled ballistic rocket. It is slow to prepare and wildly inaccurate, but it can be built from industrial materials long before modern guidance exists.\n\nAssembled directly on a launch tower or in a silo. -->
   <!-- Contexte: Description / infobulle - longueur libre -->
   <DMSE_MissileBody_LegacyBallistic.description>Une des premières fusées balistiques à ergols liquides. Elle est longue à préparer et très imprécise, mais peut être construite avec des matériaux industriels bien avant l'apparition du guidage moderne.\n\nAssemblée directement sur une tour de lancement ou dans un silo.</DMSE_MissileBody_LegacyBallistic.description>

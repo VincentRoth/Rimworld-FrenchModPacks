@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 51 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) » (FrenchPack_Aoba) : 52 mods attendus, generes le 2026-12-10.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -21,6 +21,7 @@
   ["3766871012", "Exosuit Dedicated Layer"],
   ["3352894993", "Exosuit Framework"],
   ["3572694485", "Extra Armor For Cinder"],
+  ["3853723758", "Fortification - Ballistic"],
   ["2887532326", "Fortification Industrial - Citadel"],
   ["3093455596", "Fortification Industrial - Frontier"],
   ["2733185331", "Fortification Industrial -Nuclear Dawn"],

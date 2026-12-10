@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Shots until barrel change -->
+  <!-- Contexte: Libellé de carburant (jauge/infobulle du bâtiment) - court -->
+  <!-- Limite: ~35 car. (EN: 25) max=35 -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>Nombre de tirs avant le changement du canon</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelLabel>
+  <!-- EN: Barrel durability -->
+  <!-- Contexte: Libellé de la barre de carburant (bouton/jauge du bâtiment) - court -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>Durabilité du canon</DMSE_Turret_HeavyMortar.comps.CompRefuelable.fuelGizmoLabel>
+  <!-- EN: heavy mortar -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~18 car. (EN: 12) max=18 soft -->
+  <DMSE_Turret_HeavyMortar.label>mortier lourd</DMSE_Turret_HeavyMortar.label>
+  <!-- EN: heavy mortar tube -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~25 car. (EN: 17) max=25 soft -->
+  <DMSE_Gun_HeavyMortar.label>tube de mortier lourd</DMSE_Gun_HeavyMortar.label>
+  <!-- EN: heavy mortar tube -->
+  <!-- Contexte: Nom d'attaque à distance / capacité (fiche d'info, journal) | Texte absent du XML : libellé du verbe unique = nom de l'objet (ThingDef.PostLoad) -->
+  <!-- Limite: ~25 car. (EN: 17) max=25 -->
+  <DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>tube de mortier lourd</DMSE_Gun_HeavyMortar.verbs.Verb_Shoot.label>
+  <!-- EN: departing mortar shell -->
+  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
+  <!-- Limite souple (nom d'objet, indicative) : ~31 car. (EN: 22) max=31 soft -->
+  <DMSE_ArtilleryDeparture_HeavyMortar.label>obus de mortier au départ</DMSE_ArtilleryDeparture_HeavyMortar.label></LanguageData>

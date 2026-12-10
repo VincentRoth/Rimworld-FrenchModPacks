@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: A warhead that detonates above the target and showers fragments over a wide area. Fitted to an air-defense interceptor, it can affect several targets at once. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Ballistic_Warhead_Airburst.description>Une ogive qui explose au-dessus de la cible et arrose d'éclats une large zone. Montée sur un intercepteur de défense aérienne, elle peut toucher plusieurs cibles à la fois.</DMSE_Ballistic_Warhead_Airburst.description>
+  <!-- EN: tungsten penetrator warhead -->
+  <!-- Contexte: Nom/libellé (listes, infobulles, titres) -->
+  <!-- Limite: ~38 car. (EN: 27) max=38 -->
+  <DMSE_Ballistic_Warhead_TungstenPenetrator.label>ogive pénétrante en tungstène</DMSE_Ballistic_Warhead_TungstenPenetrator.label>
+  <!-- EN: A dense tungsten rod that punches through thick rock roofs before detonating. Ideal against underground bunkers and fortifications. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Ballistic_Warhead_TungstenPenetrator.description>Une barre de tungstène dense qui perce les épais plafonds rocheux avant d'exploser. Idéale contre les bunkers souterrains et les fortifications.</DMSE_Ballistic_Warhead_TungstenPenetrator.description>
+  <!-- EN: No secondary charge. -->
+  <!-- Contexte: Description / infobulle - longueur libre -->
+  <DMSE_Ballistic_Payload_None.description>Pas de charge secondaire.</DMSE_Ballistic_Payload_None.description></LanguageData>

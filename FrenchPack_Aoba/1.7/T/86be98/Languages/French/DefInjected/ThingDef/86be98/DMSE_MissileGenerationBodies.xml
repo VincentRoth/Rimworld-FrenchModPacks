@@ -51,9 +51,4 @@
   <!-- Limite souple (nom d'objet, indicative) : ~51 car. (EN: 37) max=51 soft -->
   <DMSE_Incoming_Tochka.label>missile balistique tactique (en approche)</DMSE_Incoming_Tochka.label>
 
-  <!-- EN: legacy ballistic missile (incoming) -->
-  <!-- Contexte: ThingDef : nom de l'objet/bâtiment/créature (menu Architecte, inventaire, titre de sélection, infobulles) - minuscule en anglais, pas de point -->
-  <!-- Limite souple (nom d'objet, indicative) : ~48 car. (EN: 35) max=48 soft -->
-  <DMSE_Incoming_LegacyBallisticMissile.label>missile balistique ancienne génération (en approche)</DMSE_Incoming_LegacyBallisticMissile.label>
-
 </LanguageData>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>questName(p=3)->[stationAdj] [station]</li>
+    <li>questName->[station] [greekLetter]</li>
+    <li>questName->[stationName] [station] [RomanNumeral]</li>
+    <li>stationAdj->derelict</li>
+    <li>stationAdj->silent</li>
+    <li>stationAdj->drifting</li>
+    <li>stationAdj->[stationName]</li>
+    <li>stationName->lighthouse</li>
+    <li>stationName->vigil</li>
+    <li>stationName->sentinel</li>
+    <li>stationName->pioneer</li>
+    <li>stationName->beacon</li>
+    <li>stationName->homestead</li>
+    <li>stationName->waypoint</li>
+    <li>stationName->harbor</li>
+    <li>station(p=2)->station</li>
+    <li>station->outpost</li>
+    <li>station->relay station</li>
+    <li>station->habitat</li>
+    <li>greekLetter->alpha</li>
+    <li>greekLetter->beta</li>
+    <li>greekLetter->gamma</li>
+    <li>greekLetter->delta</li>
+    <li>greekLetter->epsilon</li>
+    <li>greekLetter->omega</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [stationAdj] [station] [greekLetter] [stationName] [RomanNumeral] -->
+  <DMSE_OpportunitySite_DerelictStation.questNameRules.rulesStrings>
+    <li>questName(p=2)-&gt;[stationF] [stationAdj]</li>
+    <li>questName-&gt;[stationM] [stationAdjM]</li>
+    <li>questName-&gt;[station] [greekLetter]</li>
+    <li>questName-&gt;[station] [stationName] [RomanNumeral]</li>
+    <li>station(p=3)-&gt;[stationF]</li>
+    <li>station(p=2)-&gt;[stationM]</li>
+    <li>stationAdj-&gt;abandonnée</li>
+    <li>stationAdj-&gt;silencieuse</li>
+    <li>stationAdj-&gt;à la dérive</li>
+    <li>stationAdj-&gt;[stationName]</li>
+    <li>stationAdjM-&gt;abandonné</li>
+    <li>stationAdjM-&gt;silencieux</li>
+    <li>stationAdjM-&gt;à la dérive</li>
+    <li>stationAdjM-&gt;[stationName]</li>
+    <li>stationName-&gt;Phare</li>
+    <li>stationName-&gt;Vigie</li>
+    <li>stationName-&gt;Sentinelle</li>
+    <li>stationName-&gt;Pionnier</li>
+    <li>stationName-&gt;Balise</li>
+    <li>stationName-&gt;Foyer</li>
+    <li>stationName-&gt;Étape</li>
+    <li>stationName-&gt;Havre</li>
+    <li>stationF(p=2)-&gt;station</li>
+    <li>stationF-&gt;station relais</li>
+    <li>stationM-&gt;avant-poste</li>
+    <li>stationM-&gt;habitat</li>
+    <li>greekLetter-&gt;alpha</li>
+    <li>greekLetter-&gt;bêta</li>
+    <li>greekLetter-&gt;gamma</li>
+    <li>greekLetter-&gt;delta</li>
+    <li>greekLetter-&gt;epsilon</li>
+    <li>greekLetter-&gt;oméga</li>
+  </DMSE_OpportunitySite_DerelictStation.questNameRules.rulesStrings>
+
+  <!-- EN: 
+    <li>questDescription->[discoveryMethod] a derelict orbital station built from prefabricated sections by the colonization pioneers. Its power cells still hold a charge.\n\nThe station's security systems and automatroid guards are still active, but its storerooms have never been looted.\n\nYou can travel to orbital locations using gravships, shuttles, or transport pods.</li>
+   -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [discoveryMethod] -->
+  <DMSE_OpportunitySite_DerelictStation.questDescriptionRules.rulesStrings>
+    <li>questDescription-&gt;[discoveryMethod] une station orbitale abandonnée, bâtie en sections préfabriquées par les pionniers de la colonisation. Ses cellules énergétiques sont encore chargées.\n\nLes systèmes de sécurité de la station et ses gardes automatroïdes sont toujours actifs, mais ses réserves n'ont jamais été pillées.\n\nVous pouvez voyager vers des lieux orbitaux en utilisant des vaisseaux gravitationnels, des navettes ou des capsules de transport.</li>
+  </DMSE_OpportunitySite_DerelictStation.questDescriptionRules.rulesStrings>
+
+  <!-- EN: You have discovered -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Auto (officiel) : à relire -->
+  <DMSE_OpportunitySite_DerelictStation.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>Vous avez découvert</DMSE_OpportunitySite_DerelictStation.root.nodes.IsSet.elseNode.nodes.Set.value.slateRef>
+
+  <!-- EN: Quest expired: [resolvedQuestName] -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <!-- Auto (mémoire de traduction, autre mod : arquebus.morepersonatraits) : à relire -->
+  <DMSE_OpportunitySite_DerelictStation.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>Quête expirée : [resolvedQuestName]</DMSE_OpportunitySite_DerelictStation.root.nodes.WorldObjectTimeout.node.nodes.Letter.label.slateRef>
+
+  <!-- EN: The station's orbit has decayed and it has burned up in the atmosphere. The quest [resolvedQuestName] has expired. -->
+  <!-- Contexte: QuestScriptDef : règles de génération de texte de quête (grammaire à conserver) -->
+  <!-- Conserver tels quels : [resolvedQuestName] -->
+  <DMSE_OpportunitySite_DerelictStation.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>L'orbite de la station s'est dégradée et elle s'est consumée dans l'atmosphère. La quête [resolvedQuestName] a expiré.</DMSE_OpportunitySite_DerelictStation.root.nodes.WorldObjectTimeout.node.nodes.Letter.text.slateRef>
+
+</LanguageData>

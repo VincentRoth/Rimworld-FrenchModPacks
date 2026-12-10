@@ -153,6 +153,8 @@
     <li IfModActive="adaptive.primitivestorage" IfModActiveAll="ferny.progressionstorage" IfModNotActive="dibolic.FrenchModsPack.Construction">1.7/T/0007c5</li>
     <!-- vanillaexpanded.vgeneticse avec ferny.progressiongenetics -->
     <li IfModActive="vanillaexpanded.vgeneticse" IfModActiveAll="ferny.progressiongenetics" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/002d62</li>
+    <!-- oskarpotocki.vanillavehiclesexpandedupgrades avec cruesoe.progressionlessvehicles -->
+    <li IfModActive="oskarpotocki.vanillavehiclesexpandedupgrades" IfModActiveAll="cruesoe.progressionlessvehicles" IfModNotActive="dibolic.FrenchModsPack.Vehicules">1.7/T/0036ec</li>
     <!-- vanillaexpanded.vwec avec ferny.progressionarsenal -->
     <li IfModActive="vanillaexpanded.vwec" IfModActiveAll="ferny.progressionarsenal" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/00913e</li>
     <!-- vanillaexpanded.vweft avec cruesoe.progressionlessarsenal -->
@@ -317,6 +319,8 @@
     <li IfModActive="ferny.progressiontemperature,ferny.progressionwater">1.7/T/5500f0</li>
     <!-- vanillaexpanded.vfecore avec cruesoe.progressionlessfurniture -->
     <li IfModActive="vanillaexpanded.vfecore" IfModActiveAll="cruesoe.progressionlessfurniture" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/55ecf1</li>
+    <!-- zal.spacervehicleshal avec cruesoe.progressionlessvehicles -->
+    <li IfModActive="zal.spacervehicleshal" IfModActiveAll="cruesoe.progressionlessvehicles" IfModNotActive="dibolic.FrenchModsPack.Vehicules">1.7/T/563cbc</li>
     <!-- vanillaexpanded.vfearchitect avec ferny.progressionfurniture -->
     <li IfModActive="vanillaexpanded.vfearchitect" IfModActiveAll="ferny.progressionfurniture" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/598b8a</li>
     <!-- oskarpotocki.vanillavehiclesexpanded avec cruesoe.progressionlessvehicles -->

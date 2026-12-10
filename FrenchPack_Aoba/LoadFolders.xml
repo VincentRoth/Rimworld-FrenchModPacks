@@ -33,6 +33,8 @@
     <li IfModActive="aoba.exosuit.framework">1.7/T/61cb75</li>
     <!-- cn.amorphousarmor -->
     <li IfModActive="cn.amorphousarmor">1.7/T/97ea4a</li>
+    <!-- aoba.fortification.ballistic -->
+    <li IfModActive="aoba.fortification.ballistic">1.7/T/4ce4d6</li>
     <!-- aoba.fortress.industrial.citadel -->
     <li IfModActive="aoba.fortress.industrial.citadel">1.7/T/d9d4b4</li>
     <!-- aoba.fortress.frontier -->
@@ -103,10 +105,10 @@
     <li IfModActive="aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/0998fe</li>
     <!-- aoba.fortress.industrial sans daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial" IfModNotActive="daniangione.ultimatepatcher.concrete">1.7/T/0de815</li>
+    <!-- aoba.fortification.ballistic sans aoba.deadmanswitch.expedition -->
+    <li IfModActive="aoba.fortification.ballistic" IfModNotActive="aoba.deadmanswitch.expedition">1.7/T/0f3046</li>
     <!-- commun aoba.fortress.industrial + aoba.fortress.industrial.concrete + aoba.fortress.industrial.concrete.teddy.extension.patch -->
     <li IfModActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete,aoba.fortress.industrial.concrete.teddy.extension.patch">1.7/T/1080c7</li>
-    <!-- aoba.deadmanswitch.core sans ceteam.combatextended -->
-    <li IfModActive="aoba.deadmanswitch.core" IfModNotActive="ceteam.combatextended">1.7/T/1219d6</li>
     <!-- aoba.fortress.frontier sans ceteam.combatextended -->
     <li IfModActive="aoba.fortress.frontier" IfModNotActive="ceteam.combatextended">1.7/T/156a7e</li>
     <!-- aoba.fortress.industrial.concrete avec daniangione.ultimatepatcher.concrete -->
@@ -195,6 +197,8 @@
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.factory.patch" IfModActiveAll="daniangione.ultimatepatcher.concrete">1.7/T/ac72fc</li>
     <!-- aoba.deadmanswitch.expedition avec aoba.deadmanswitch.core -->
     <li IfModActive="aoba.deadmanswitch.expedition" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/b1d8c8</li>
+    <!-- aoba.deadmanswitch.core sans ceteam.combatextended + ceteam.combatextendedarmory + ceteam.combatextendedguns -->
+    <li IfModActive="aoba.deadmanswitch.core" IfModNotActive="ceteam.combatextended,ceteam.combatextendedarmory,ceteam.combatextendedguns">1.7/T/b589d5</li>
     <!-- aoba.deadmanswitch.expedition sans vanillaexpanded.gravship -->
     <li IfModActive="aoba.deadmanswitch.expedition" IfModNotActive="vanillaexpanded.gravship">1.7/T/bc5f4c</li>
     <!-- aoba.fortress.industrial.concrete.teddy.extension.patch sans aoba.fortress.industrial + daniangione.ultimatepatcher.concrete -->
@@ -207,8 +211,8 @@
     <li IfModActive="aoba.deadmanswitch.motorized" IfModNotActive="ceteam.combatextended">1.7/T/cada3e</li>
     <!-- aoba.fortress.industrial avec ceteam.combatextended sans aoba.fortress.industrial.nucleardawn -->
     <li IfModActive="ceteam.combatextended" IfModActiveAll="aoba.fortress.industrial" IfModNotActive="aoba.fortress.industrial.nucleardawn">1.7/T/cdea98</li>
-    <!-- aoba.deadmanswitch.core avec ceteam.combatextended -->
-    <li IfModActive="ceteam.combatextended" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/cfe882</li>
+    <!-- aoba.deadmanswitch.core avec ceteam.combatextended + ceteam.combatextendedarmory + ceteam.combatextendedguns -->
+    <li IfModActive="ceteam.combatextended,ceteam.combatextendedarmory,ceteam.combatextendedguns" IfModActiveAll="aoba.deadmanswitch.core">1.7/T/d0d5b7</li>
     <!-- aoba.fortress.industrial avec aoba.fortress.industrial.nucleardawn -->
     <li IfModActive="aoba.fortress.industrial.nucleardawn" IfModActiveAll="aoba.fortress.industrial">1.7/T/d1deaa</li>
     <!-- aoba.deadmanswitch.expedition avec cruesoe.progressionlessrobotics -->
@@ -237,5 +241,7 @@
     <li IfModActive="aoba.fortress.industrial.concrete.teddy.extension.patch" IfModNotActive="aoba.fortress.industrial">1.7/T/fafab1</li>
     <!-- aoba.fortress.industrial.concrete sans aoba.fortress.industrial + aoba.fortress.industrial.concrete.teddy.extension.patch + daniangione.ultimatepatcher.concrete -->
     <li IfModActive="aoba.fortress.industrial.concrete" IfModNotActive="aoba.fortress.industrial,aoba.fortress.industrial.concrete.teddy.extension.patch,daniangione.ultimatepatcher.concrete">1.7/T/fc5722</li>
+    <!-- commun aoba.deadmanswitch.expedition + aoba.fortification.ballistic -->
+    <li IfModActive="aoba.deadmanswitch.expedition,aoba.fortification.ballistic">1.7/T/fcb684</li>
   </v1.7>
 </loadFolders>

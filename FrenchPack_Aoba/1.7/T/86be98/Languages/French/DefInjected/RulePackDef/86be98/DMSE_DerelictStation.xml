@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: 
+    <li>r_name(p=3)->[stationAdj] [station]</li>
+    <li>r_name->[station] [greekLetter]</li>
+    <li>r_name->[stationName] [station]</li>
+    <li>stationAdj->derelict</li>
+    <li>stationAdj->silent</li>
+    <li>stationAdj->drifting</li>
+    <li>stationAdj->[stationName]</li>
+    <li>stationName->lighthouse</li>
+    <li>stationName->vigil</li>
+    <li>stationName->sentinel</li>
+    <li>stationName->pioneer</li>
+    <li>stationName->beacon</li>
+    <li>stationName->homestead</li>
+    <li>stationName->waypoint</li>
+    <li>stationName->harbor</li>
+    <li>station(p=2)->station</li>
+    <li>station->outpost</li>
+    <li>station->relay station</li>
+    <li>station->habitat</li>
+    <li>greekLetter->alpha</li>
+    <li>greekLetter->beta</li>
+    <li>greekLetter->gamma</li>
+    <li>greekLetter->delta</li>
+    <li>greekLetter->epsilon</li>
+    <li>greekLetter->omega</li>
+   -->
+  <!-- Contexte: RulePackDef : règles de grammaire (journal de jeu, noms, descriptions d'art) - conserver les [mots-clés] et {0} -->
+  <!-- Conserver tels quels : [stationAdj] [station] [greekLetter] [stationName] -->
+  <DMSE_NamerDerelictStation.rulePack.rulesStrings>
+    <li>r_name(p=2)-&gt;[stationF] [stationAdj]</li>
+    <li>r_name-&gt;[stationM] [stationAdjM]</li>
+    <li>r_name-&gt;[station] [greekLetter]</li>
+    <li>r_name-&gt;[station] [stationName]</li>
+    <li>station(p=3)-&gt;[stationF]</li>
+    <li>station(p=2)-&gt;[stationM]</li>
+    <li>stationAdj-&gt;abandonnée</li>
+    <li>stationAdj-&gt;silencieuse</li>
+    <li>stationAdj-&gt;à la dérive</li>
+    <li>stationAdj-&gt;[stationName]</li>
+    <li>stationAdjM-&gt;abandonné</li>
+    <li>stationAdjM-&gt;silencieux</li>
+    <li>stationAdjM-&gt;à la dérive</li>
+    <li>stationAdjM-&gt;[stationName]</li>
+    <li>stationName-&gt;Phare</li>
+    <li>stationName-&gt;Vigie</li>
+    <li>stationName-&gt;Sentinelle</li>
+    <li>stationName-&gt;Pionnier</li>
+    <li>stationName-&gt;Balise</li>
+    <li>stationName-&gt;Foyer</li>
+    <li>stationName-&gt;Étape</li>
+    <li>stationName-&gt;Havre</li>
+    <li>stationF(p=2)-&gt;station</li>
+    <li>stationF-&gt;station relais</li>
+    <li>stationM-&gt;avant-poste</li>
+    <li>stationM-&gt;habitat</li>
+    <li>greekLetter-&gt;alpha</li>
+    <li>greekLetter-&gt;bêta</li>
+    <li>greekLetter-&gt;gamma</li>
+    <li>greekLetter-&gt;delta</li>
+    <li>greekLetter-&gt;epsilon</li>
+    <li>greekLetter-&gt;oméga</li>
+  </DMSE_NamerDerelictStation.rulePack.rulesStrings>
+
+</LanguageData>

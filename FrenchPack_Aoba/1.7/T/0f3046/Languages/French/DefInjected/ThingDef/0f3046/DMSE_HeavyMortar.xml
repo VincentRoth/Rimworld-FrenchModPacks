@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+
+  <!-- EN: Needs a new reinforced barrel -->
+  <!-- Contexte: Texte d'un composant d'objet (jauge, bouton, message ou texte d'inspection du bâtiment) -->
+  <DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>Nécessite un nouveau canon renforcé</DMSE_Turret_HeavyMortar.comps.CompRefuelable.outOfFuelMessage>
+  <!-- EN: A heavy mortar on a wheeled carriage. The gunner hauls mortar shells from nearby stockpiles and loads them, and that round can also be fired past the horizon at a target on the world map: whatever shell is loaded is what flies the long-range shot. Change the shell storage setting to switch shell types. While a world bombardment is under way, the tube stays fixed on the world target bearing and the gunner does not engage local targets. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Turret_HeavyMortar.description>Un mortier lourd sur affût à roues. Le pointeur va chercher les obus de mortier dans les stocks proches et les charge ; l'obus peut aussi être tiré au-delà de l'horizon sur une cible de la carte du monde : l'obus chargé, quel qu'il soit, est celui du tir à longue portée. Modifiez le réglage de stockage des obus pour changer de type d'obus. Pendant un bombardement sur la carte du monde, le tube reste pointé dans la direction de la cible et le pointeur n'engage pas les cibles locales.</DMSE_Turret_HeavyMortar.description>
+  <!-- EN: The tube of a heavy mortar. It fires whatever shell the gunner has loaded, and through the fire-control crew it can also strike targets on the world map. -->
+  <!-- Contexte: ThingDef : description (fiche d'info, infobulle du menu Architecte) - longueur libre -->
+  <DMSE_Gun_HeavyMortar.description>Le tube d'un mortier lourd. Il tire l'obus chargé par le pointeur et, grâce à l'équipe de conduite de tir, peut aussi frapper des cibles sur la carte du monde.</DMSE_Gun_HeavyMortar.description></LanguageData>
