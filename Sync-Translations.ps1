@@ -170,13 +170,20 @@ function Test-BucketSelected($b) {
     foreach ($id in (("$($b.any),$($b.all)") -split ',')) { if ($id.Trim() -and $onlySet.ContainsKey($id.Trim().ToLowerInvariant())) { return $true } }
     return $false
 }
-$wsFile = Join-Path $root 'WorkshopIds.json'
-$wsIds = if (Test-Path $wsFile) { Get-Content $wsFile -Raw -Encoding UTF8 | ConvertFrom-Json } else { $null }
-function Get-WorkshopUrl([string]$packageId) {
-    if (-not $wsIds) { return $null }
-    $p = $wsIds.PSObject.Properties[$packageId.ToLowerInvariant()]
-    if ($p) { return "https://steamcommunity.com/sharedfiles/filedetails/?id=$($p.Value)" } else { return $null }
+# Steam links: Workshop IDs of the collections (Collections\Ids_collections.csv) and of the published packs
+# (<family>\About\PublishedFileId.txt). An unknown one stays LIEN_COLLECTION_<X> / LIEN_PACK_<X>: run -AboutOnly after each publication
+$collCfg = Get-Content (Join-Path $root 'Collections\Descriptions_collections.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+$collIds = @{}
+$collFile = Join-Path $root 'Collections\Ids_collections.csv'
+if (Test-Path $collFile) { foreach ($r in (Import-Csv $collFile -Delimiter ';' -Encoding UTF8)) { if ("$($r.workshopId)".Trim()) { $collIds[$r.collection.Trim()] = "$($r.workshopId)".Trim() } } }
+$SteamMax = 8000   # Steam refuses a longer Workshop description (bytes, UTF-8)
+$missingLinks = @{}
+function Get-CollectionLink([string]$name) { if ($collIds[$name]) { "https://steamcommunity.com/sharedfiles/filedetails/?id=$($collIds[$name])" } else { $missingLinks["LIEN_COLLECTION_$name"] = $true; "LIEN_COLLECTION_$name" } }
+function Get-PackLink([string]$name) {
+    $pub = Join-Path $root "FrenchPack_$name\About\PublishedFileId.txt"
+    if (Test-Path $pub) { "https://steamcommunity.com/sharedfiles/filedetails/?id=$((Get-Content $pub -Raw).Trim())" } else { $missingLinks["LIEN_PACK_$name"] = $true; "LIEN_PACK_$name" }
 }
+function Write-MissingLinks { if ($missingLinks.Count) { Write-Host "Steam_Description.txt, liens encore à remplir (Collections\Ids_collections.csv, About\PublishedFileId.txt) : $(@($missingLinks.Keys | Sort-Object) -join ', ')" } }
 
 function Esc([string]$s) { $s.Replace('&', '&amp;').Replace('<', '&lt;').Replace('>', '&gt;').Replace('"', '&quot;') }
 
@@ -224,7 +231,7 @@ function Get-UniqueRel([string]$rel, [string]$sub) {
     return ($p -join '\')
 }
 
-# About.xml and Steam_Description.txt of a family (only Families.json, Descriptions.fr.json, WorkshopIds.json and the
+# About.xml and Steam_Description.txt of a family (only Families.json, Descriptions.fr.json, Collections\ and the
 # third-party translations list are read: used by the full sync and by -AboutOnly)
 # blocks of LoadFolders.xml for the other game versions (frozen translations), kept verbatim: version -> raw text
 function Get-OtherVersionBlocks([string]$famDir) {
@@ -244,22 +251,21 @@ function Write-FamilyMeta($fam, [string]$famDir) {
     if (-not $summaryFr) { Write-Warning "No French summary for $($fam.folder) in Descriptions.fr.json"; $summaryFr = [string]$fam.summary }
     $desc = "$summaryFr`n`n$($descFr.intro.about)`n`n$($descFr.intro.covered)`n$names"
 
-    # Steam_Description.txt : texte au format Steam (BBCode), a coller dans la description du Workshop.
-    # Pas de liens dans About.xml : le jeu n'affiche pas le BBCode et les URL n'y sont pas cliquables.
-    $st = New-Object System.Text.StringBuilder
-    [void]$st.AppendLine("[h1]$($fam.name -replace 'French translations - ', $descFr.intro.titlePrefix)[/h1]")
-    [void]$st.AppendLine($summaryFr)
-    [void]$st.AppendLine('')
-    [void]$st.AppendLine($descFr.intro.steamNote)
-    [void]$st.AppendLine('')
-    [void]$st.AppendLine("[b]$($descFr.intro.steamCovered)[/b]")
-    [void]$st.AppendLine('[list]')
-    foreach ($m in $fam.mods) {
-        $u = Get-WorkshopUrl $m.packageId
-        if ($u) { [void]$st.AppendLine("[*] [url=$u]$($m.name)[/url]") } else { [void]$st.AppendLine("[*] $($m.name)") }
+    # Steam_Description.txt: BBCode text to paste in the Workshop description. The mods are not listed there (limit of
+    # 8,000 bytes): the text links to the Steam collection of the family. The list stays in About.xml, shown by the game.
+    $short = $fam.folder -replace '^FrenchPack_', ''
+    $fc = $collCfg.familles.$short
+    if (-not $fc) { Write-Warning "$short : pas de texte dans Collections\Descriptions_collections.json, Steam_Description.txt non écrit" }
+    else {
+        $steam = ([string]$descFr.steam.modele).Replace('{RENVOIS}', [string]$descFr.steam.renvois.$short).Replace('{INTRO}', $fc.intro).Replace('{TITRE}', $fc.titre).Replace('{VERSION}', $GameVersion).Replace('{COLL}', (Get-CollectionLink $short))
+        $steam = [regex]::Replace($steam, '\{COLL:([A-Za-z]+)\}', { param($m) Get-CollectionLink $m.Groups[1].Value })
+        $steam = [regex]::Replace($steam, '\{PACK:([A-Za-z]+)\}', { param($m) Get-PackLink $m.Groups[1].Value })
+        $steam = [regex]::Replace($steam, "\n{3,}", "`n`n").TrimEnd() + "`n"
+        $bytes = $utf8.GetByteCount($steam); if ($bytes -gt $SteamMax) { Write-Warning "$short : Steam_Description.txt, $bytes octets (limite de Steam : $SteamMax)" }
+        [System.IO.File]::WriteAllText((Join-Path $famDir 'Steam_Description.txt'), $steam, $utf8)
     }
-    [void]$st.AppendLine('[/list]')
-    [System.IO.File]::WriteAllText((Join-Path $famDir 'Steam_Description.txt'), $st.ToString(), $utf8)
+    # the game sends this description to Steam when the mod is first uploaded: same limit
+    if ($utf8.GetByteCount($desc) -gt $SteamMax) { Write-Warning "$short : description d'About.xml au-delà de $SteamMax octets (envoyée à Steam à la première publication)" }
     $ab = New-Object System.Text.StringBuilder
     [void]$ab.AppendLine('<?xml version="1.0" encoding="utf-8"?>')
     [void]$ab.AppendLine('<ModMetaData>')
@@ -337,6 +343,7 @@ if ($AboutOnly) {
     foreach ($c in $condFolders) { if (@($c.ids | Where-Object { $removedSet[$_] }).Count) { $needFull += $c.path } }
     if ($needOnly.Count) { Write-Warning "Mod(s) changé(s) de famille, à recopier : .\Sync-Translations.ps1 -Only '$(($needOnly | Select-Object -Unique) -join ',')'" }
     if ($needFull.Count) { Write-Warning "Dossiers conditionnels liés à un mod retiré (synchro complète nécessaire) : $($needFull -join ', ')" }
+    Write-MissingLinks
     Write-Host "About.xml et Steam_Description.txt régénérés pour $(@($families).Count) familles ; aucune traduction recopiée." -ForegroundColor Cyan
     if ($WhatIf) { Write-Host '(dry run, nothing was written)' -ForegroundColor Yellow }
     return

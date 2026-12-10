@@ -1,108 +1,23 @@
 [h1]Traductions françaises - Interface[/h1]
-Traductions françaises de mods d'interface, d'information et de confort de jeu. Principaux mods : Pawn Editor Forked, Loading Progress, Modern Notifications, Some more jobs, Research Reinvented…
 
-Aucun réglage : chaque traduction ne se charge que si le mod correspondant est actif, et seules les entrées traduites remplacent l'anglais. À placer après les mods traduits (déjà déclaré).
+Ce pack traduit en français des mods d'interface et de confort de jeu : onglets et listes, notifications et alertes, informations à l'écran, recherche, gestion des ordres de fabrication et de l'inventaire, éditeur de personnages (Pawn Editor)…
 
-[b]Mods couverts (liens vers le Workshop) :[/b]
+[h2]Mods traduits[/h2]
+La liste complète est dans la collection [url=LIEN_COLLECTION_Interface]Interface : mods traduits[/url] ; les mods auxquels vous êtes abonné y sont cochés.
+
+[h2]Utiliser le pack[/h2]
 [list]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3559591864][DR] Where's My Treasure[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3753101034][UR] Better Filter for Storage, Clothes and Food Restrictions[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3794072113][UR] Mark Book Status[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3761873351]Apparel Policy Builder[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3697920753]Architect Menu Optimizer[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2056012179]Automatic Night Owl[/url]
-[*] Bad Leather Category
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3248501544]Batch Install[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3558407174]Bed Ownership Tools[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3626737803]Better Work Tab[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=935982361]Better Workbench Management[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3663410182]BetterSliders Continued[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3559292908]Bulk Load For Transporters[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3775253009]Busywork[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2725863762]Celsius[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3072081544]Celsius Patches[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3521312241]Cherry Picker[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3688400757]Clean Command Bar[/url]
-[*] Clothing Sorter
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3203269467]Colored deep resources[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2913588675]Corpse info[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3743959668]Designations Tooltip[/url]
-[*] Drop All Inventory (Continued)
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3224751808]Drug Safety Filters Reborn[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1446523594]Dubs Mint Menus[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1926923167]Extra Alerts[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3790129900]Facial Animation Performance Patch[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1678847247]Graphics Settings[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3525070588]Ground Targeter[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2340773428]Grouped Pawns Lists[/url]
-[*] Haul Mined Chunks
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3535493439]History Auto Cleaner[/url]
-[*] I Clearly Have Enough! (Continued)
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3547866455]Improved Map Search[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3211635205]Improved Need Indicator[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3776660810]Info Card Plus[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3677669154]Ingredient Threshold[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1516158345]Interaction Bubbles[/url]
-[*] Interaction-Area Settings
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3690087113]Inventory Management[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3524716849]Keyz' Allow Utilities[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3595196942]Knick Knacks - Let your colonists decorate![/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3212476920]Linkables Info Expanded[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3535481557]Loading Progress[/url]
-[*] Log After Def Error (Continued)
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3288440994]LWM's Fuel Filter (Continued)[/url]
-[*] Mech Group Rename & Caravan List
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3769804600]Mine Sight[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3752932665]Modern Notifications[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3773922864]Mutator and Landmark Defs for Cherry Picker[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3520130671]Nice Bill Tab[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3721023311]Nice Bill Tab - Expansion[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1414302321]Numbers[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2882785661]Ore Overlay[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3692227939]Pawn Compatibility Editor[/url]
-[*] PAWN DEPTH ORDER
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3667931113]Pawn Editor Forked[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3829549663]Pick Up and Haul - Continued[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3768069893]Pillar Planner[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3740513557]Preset Work Schedules[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1994006442]PriorityMaster[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3513846773]Quality Colors (Continued)[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3252220145]Quick Area[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1434137894]RandomPlus[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2558042766]Realistic Rooms Rewritten[/url]
-[*] Relevant Stats In Description
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2868392160]Research Reinvented[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2832684885]Resize Architect Info[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1508850027]RimHUD[/url]
-[*] RimSaves
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3407965871]Room Quality Colors[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2478833213]RPG Style Inventory Revamped[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2209393954]RWLayout[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3562729067]Save File Compression[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3486341728]Schedule Everything![/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3508618083]Search Option[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3778002533]Semi Random Research:P-Fork Continued[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3008486548]Show Days to Rot in Info Window[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2920370783]Show Known Techprints[/url]
-[*] Show Mod Updates
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3232415388]SimpleCameraSetting[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3742689571]Sleek Work Schedule Tab[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=1504723424]Smart Speed[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2245161494]Some more jobs[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3739927574]Some more jobs Compatibility Add-On[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3727983758]Spellbook[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3479566439]Stats[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2362707956]Stop, Drop, And Roll! [BAL][/url]
-[*] Stuff List (Continued)
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3665368418]Tactical Crawling[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3525414162]TD Enhancement Pack - Continued[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3747582914]Team All Skills[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2588873455]UI Not Included: Customizable UI Overhaul[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3544479431]Undraft After Tucking Enhanced[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3506573327]Useful Marks[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3774189110]Vanilla Search Bars[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3716914639]Vivid Rim - Needs Tab[/url]
-[*] Weapons Sorter
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=974066449]WeaponStats[/url]
-[*] [url=https://steamcommunity.com/sharedfiles/filedetails/?id=2258431182]What's That Mod[/url]
+[*]Aucun réglage : la traduction d'un mod ne se charge que si ce mod est actif. Inutile de les avoir tous.
+[*]Placez le pack après les mods qu'il traduit (il le déclare déjà) et après les autres traductions françaises, pour que ses textes l'emportent.
+[*]Vous pouvez l'ajouter à une partie en cours ; les textes déjà générés (noms, quêtes…) restent dans leur langue d'origine.
+[*]Version du jeu : 1.7.
+[/list]
+
+[h2]Signaler une erreur[/h2]
+Un texte resté en anglais, une faute, une suggestion ? Écrivez-le dans les commentaires, avec le nom du mod et le texte affiché (une capture d'écran aide beaucoup).
+
+[h2]Voir aussi[/h2]
+[list]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3853462455]Traductions françaises : tous les packs[/url]
+[*][url=https://steamcommunity.com/sharedfiles/filedetails/?id=3853457832]Mods au français intégré[/url]
 [/list]
