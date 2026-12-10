@@ -8,5 +8,5 @@
   <!-- Limite: ~15 car. (EN: 10) max=15 -->
   <VFEE_NewFamily.label>Nouvelle Famille</VFEE_NewFamily.label>
   <!-- EN: New Family -->
-  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label avant l'injection) -->
+  <!-- Contexte: Texte absent du XML : nom affiché dans la liste des scénarios (ScenarioDef.PostLoad copie label si scenario.name est vide, avant l'injection) -->
   <VFEE_NewFamily.scenario.name>Nouvelle Famille</VFEE_NewFamily.scenario.name></LanguageData>
