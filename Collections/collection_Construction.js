@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 76 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 75 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -43,7 +43,6 @@
   ["3107972819", "More animal beds"],
   ["3321312644", "More Multi-Analyzers"],
   ["3201556917", "More Sleep Accelerators"],
-  ["3235960401", "Move Interaction Cell"],
   ["3204176859", "Museums"],
   ["3293767424", "NANAME Doors"],
   ["3293767181", "NANAME Floors"],

@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 100 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Interface » (FrenchPack_Interface) : 97 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -33,7 +33,6 @@
   ["1678847247", "Graphics Settings"],
   ["3525070588", "Ground Targeter"],
   ["2340773428", "Grouped Pawns Lists"],
-  ["2799728059", "Haul Mined Chunks"],
   ["3535493439", "History Auto Cleaner"],
   ["2023661266", "I Clearly Have Enough! (Continued)"],
   ["3547866455", "Improved Map Search"],
@@ -47,7 +46,6 @@
   ["3595196942", "Knick Knacks - Let your colonists decorate!"],
   ["3212476920", "Linkables Info Expanded"],
   ["3535481557", "Loading Progress"],
-  ["3550944748", "Log After Def Error (Continued)"],
   ["3288440994", "LWM\u0027s Fuel Filter (Continued)"],
   ["3837808142", "Mech Group Rename \u0026 Caravan List"],
   ["3769804600", "Mine Sight"],
@@ -82,7 +80,6 @@
   ["3778002533", "Semi Random Research:P-Fork Continued"],
   ["3008486548", "Show Days to Rot in Info Window"],
   ["2920370783", "Show Known Techprints"],
-  ["3218690663", "Show Mod Updates"],
   ["3232415388", "SimpleCameraSetting"],
   ["3742689571", "Sleek Work Schedule Tab"],
   ["1504723424", "Smart Speed"],

@@ -3,12 +3,13 @@
   <packageId>dibolic.FrenchModsPack.Production</packageId>
   <name>Traductions françaises - Production et travail</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : More Useful Materials, Recipes of the Rim, Best Mix (Continued), Axen's Power Priority, [WYD] Worthless Junk (Adjusted)…
+  <description>Traductions françaises de mods de production, de fabrication et de travail. Principaux mods : More Useful Materials, Recipes of the Rim, Best Mix (Continued), Axen's Power Priority, More Useful Materials VFEFactory Patch…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
 * [ARY] Automatic Stump Chopping [1.5 to 1.7]
+* [SYR] Harvest Yield (Continued)
 * [WYD] Worthless Junk (Adjusted)
 * Advanced Hydroponics
 * All Production Gives XP
@@ -21,12 +22,15 @@ Mods couverts :
 * De-generalize Work
 * Extracted Psilocap
 * Harvest When Butchering
+* Haul Mined Chunks
 * Hemomaterials
 * Improved Auto Slaughter
 * Marketable Craftsmanship
+* Mining Priority (Continued)
 * More Useful Materials
 * More Useful Materials Expansion
 * More Useful Materials VFEFactory Patch
+* Move Interaction Cell
 * Mushroom Beer
 * No Job Authors
 * Onimods - Cloth Weaving
@@ -42,6 +46,7 @@ Mods couverts :
   </supportedVersions>
   <loadAfter>
     <li>arylice.rimworld.automaticstumpchopping</li>
+    <li>mlie.syrharvestyield</li>
     <li>wyr3d.worthlessjunkadjusted</li>
     <li>ogre.advancedhydroponics</li>
     <li>kattalisk.allproductionxp</li>
@@ -54,12 +59,15 @@ Mods couverts :
     <li>alias.degeneralizework</li>
     <li>pvbo.extractedpsilocap</li>
     <li>mlie.harvestwhenbutchering</li>
+    <li>mlie.haulminedchunks</li>
     <li>gatc.hemosteel</li>
     <li>llunak.improvedautoslaughter</li>
     <li>tleno.marketablecraftsmanship</li>
+    <li>uuugggg.miningpriority</li>
     <li>cn.moreusefulmaterials</li>
     <li>natsume.moreusefulmaterialsexpansion2</li>
     <li>assssssqwww.moreusefulmaterialsvefactorypatch</li>
+    <li>mlie.moveinteractioncell</li>
     <li>kasa.mushroombeer</li>
     <li>doug.nojobauthors</li>
     <li>onimods.clothweaving</li>
@@ -75,6 +83,7 @@ Mods couverts :
     <li>joedox.alias.degeneralizework.fr</li>
     <li>joedox.mrkociak.randomisedstonerefinery.fr</li>
     <li>joedox.puremj.mjrimmods.vanillafixhaulafterslaughter.fr</li>
+    <li>joedox.syrchalis.harvestyieldpatch.fr</li>
     <li>qux.traductions</li>
   </loadAfter>
 </ModMetaData>

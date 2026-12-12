@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 48 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Colons » (FrenchPack_Colons) : 47 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -26,7 +26,6 @@
   ["3630896210", "Intimacy - Socio Butterfly"],
   ["1701592470", "Level Up!"],
   ["3719111173", "Mineuchi(Mercy Strike)"],
-  ["3610712721", "Mining Priority (Continued)"],
   ["2961314564", "Morphs Assorted: Tattoos"],
   ["2572109781", "One bed to sleep with all"],
   ["2854739731", "Oracle + Erin\u0027s HD Tattoos"],

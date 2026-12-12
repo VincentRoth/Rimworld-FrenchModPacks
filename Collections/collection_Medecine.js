@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 38 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Médecine et implants » (FrenchPack_Medecine) : 39 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -35,6 +35,7 @@
   ["2646064233", "More Archotech Implants"],
   ["3575015788", "More Useful Injection"],
   ["3841754802", "No One Left Bleeding"],
+  ["2567364887", "Reclaim, Reuse, Recycle (Continued)"],
   ["2040207011", "Remove All Bodyparts (Continued)"],
   ["3217675412", "Selective Bioregeneration"],
   ["3766330903", "Self Surgery"],

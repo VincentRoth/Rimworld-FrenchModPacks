@@ -1,9 +1,10 @@
-// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 29 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Production et travail » (FrenchPack_Production) : 33 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
   ["3357749890", "[ARY] Automatic Stump Chopping [1.5 to 1.7]"],
+  ["3253521389", "[SYR] Harvest Yield (Continued)"],
   ["3497961373", "[WYD] Worthless Junk (Adjusted)"],
   ["2237396205", "Advanced Hydroponics"],
   ["3539744423", "All Production Gives XP"],
@@ -16,12 +17,15 @@
   ["2011655761", "De-generalize Work"],
   ["3577612742", "Extracted Psilocap"],
   ["2898826891", "Harvest When Butchering"],
+  ["2799728059", "Haul Mined Chunks"],
   ["3620637509", "Hemomaterials"],
   ["3378091537", "Improved Auto Slaughter"],
   ["3713340324", "Marketable Craftsmanship"],
+  ["3610712721", "Mining Priority (Continued)"],
   ["3734307960", "More Useful Materials"],
   ["3736684728", "More Useful Materials Expansion"],
   ["3735362309", "More Useful Materials VFEFactory Patch"],
+  ["3235960401", "Move Interaction Cell"],
   ["3329433117", "Mushroom Beer"],
   ["2009825774", "No Job Authors"],
   ["3042484788", "Onimods - Cloth Weaving"],

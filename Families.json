@@ -2354,6 +2354,10 @@
                          "name":  "No One Left Bleeding"
                      },
                      {
+                         "packageId":  "mlie.reclaimreuserecycle",
+                         "name":  "Reclaim, Reuse, Recycle (Continued)"
+                     },
+                     {
                          "packageId":  "mlie.removeallbodyparts",
                          "name":  "Remove All Bodyparts (Continued)"
                      },
@@ -2706,10 +2710,6 @@
                          "name":  "More Sleep Accelerators"
                      },
                      {
-                         "packageId":  "mlie.moveinteractioncell",
-                         "name":  "Move Interaction Cell"
-                     },
-                     {
                          "packageId":  "nightmare.museums",
                          "name":  "Museums"
                      },
@@ -2862,6 +2862,10 @@
                          "name":  "[ARY] Automatic Stump Chopping [1.5 to 1.7]"
                      },
                      {
+                         "packageId":  "mlie.syrharvestyield",
+                         "name":  "[SYR] Harvest Yield (Continued)"
+                     },
+                     {
                          "packageId":  "wyr3d.worthlessjunkadjusted",
                          "name":  "[WYD] Worthless Junk (Adjusted)"
                      },
@@ -2910,6 +2914,10 @@
                          "name":  "Harvest When Butchering"
                      },
                      {
+                         "packageId":  "mlie.haulminedchunks",
+                         "name":  "Haul Mined Chunks"
+                     },
+                     {
                          "packageId":  "gatc.hemosteel",
                          "name":  "Hemomaterials"
                      },
@@ -2922,6 +2930,10 @@
                          "name":  "Marketable Craftsmanship"
                      },
                      {
+                         "packageId":  "uuugggg.miningpriority",
+                         "name":  "Mining Priority (Continued)"
+                     },
+                     {
                          "packageId":  "cn.moreusefulmaterials",
                          "name":  "More Useful Materials"
                      },
@@ -2932,6 +2944,10 @@
                      {
                          "packageId":  "assssssqwww.moreusefulmaterialsvefactorypatch",
                          "name":  "More Useful Materials VFEFactory Patch"
+                     },
+                     {
+                         "packageId":  "mlie.moveinteractioncell",
+                         "name":  "Move Interaction Cell"
                      },
                      {
                          "packageId":  "kasa.mushroombeer",
@@ -3372,10 +3388,6 @@
                      {
                          "packageId":  "azuremine.mineuchi.mod",
                          "name":  "Mineuchi(Mercy Strike)"
-                     },
-                     {
-                         "packageId":  "uuugggg.miningpriority",
-                         "name":  "Mining Priority (Continued)"
                      },
                      {
                          "packageId":  "morphsassorted.facetattoos",
@@ -3942,10 +3954,6 @@
                          "name":  "Grouped Pawns Lists"
                      },
                      {
-                         "packageId":  "mlie.haulminedchunks",
-                         "name":  "Haul Mined Chunks"
-                     },
-                     {
                          "packageId":  "yefreitor.historyautocleaner",
                          "name":  "History Auto Cleaner"
                      },
@@ -3996,10 +4004,6 @@
                      {
                          "packageId":  "ilyvion.loadingprogress",
                          "name":  "Loading Progress"
-                     },
-                     {
-                         "packageId":  "mlie.logafterdeferror",
-                         "name":  "Log After Def Error (Continued)"
                      },
                      {
                          "packageId":  "zal.lwmfuelfilter",
@@ -4138,10 +4142,6 @@
                          "name":  "Show Known Techprints"
                      },
                      {
-                         "packageId":  "mlie.showmodupdates",
-                         "name":  "Show Mod Updates"
-                     },
-                     {
                          "packageId":  "ray1203.simplecamerasetting",
                          "name":  "SimpleCameraSetting"
                      },
@@ -4238,8 +4238,8 @@
                          "name":  "[Og] Automatic Power Switch"
                      },
                      {
-                         "packageId":  "mlie.syrharvestyield",
-                         "name":  "[SYR] Harvest Yield (Continued)"
+                         "packageId":  "mlie.logafterdeferror",
+                         "name":  "Log After Def Error (Continued)"
                      },
                      {
                          "packageId":  "danzinagri.mmmm.convergence.genetics",
@@ -4304,6 +4304,10 @@
                      {
                          "packageId":  "scorpio.resourcedictionary",
                          "name":  "Resource Dictionary"
+                     },
+                     {
+                         "packageId":  "mlie.showmodupdates",
+                         "name":  "Show Mod Updates"
                      },
                      {
                          "packageId":  "neronix17.toolbox",
