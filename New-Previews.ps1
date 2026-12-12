@@ -10,7 +10,7 @@
     Lit seulement les images About\Preview.* du workshop (lecture seule) ; ecrit seulement dans le pack.
 #>
 param([string]$WorkshopPath = 'C:\Program Files (x86)\Steam\steamapps\workshop\content\294100',
-      [string[]]$Only)   # -Only CeleTech,Other : seulement ces familles (prefixe FrenchPack_ facultatif)
+      [string[]]$Only)   # -Only HighTech,Other : seulement ces familles (prefixe FrenchPack_ facultatif)
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Drawing
 $W = 630; $H = 330
@@ -23,7 +23,7 @@ $sources = [ordered]@{
     'FrenchPack_VanillaExpanded' = @('2023507013')   # Vanilla Expanded Framework (id Workshop direct, hors pack)
     'FrenchPack_Alpha'           = @('sarg.alphaanimals', 'sarg.alphamemes', 'sarg.alphagenes')
     'FrenchPack_Aoba'            = @('aoba.deadmanswitch.core', 'breadmo.cinders', 'aoba.exosuit.framework')
-    'FrenchPack_CeleTech'        = @('tot.celetech.mkiii')
+    'FrenchPack_HighTech'        = @('sunsetmoderteam.sunsettechnology3', 'tot.celetech.mkiii', 'notdvd.fraymod')
     'FrenchPack_Progression'     = @('ferny.progressionarsenal', 'ferny.characterdevelopment', 'ferny.progressionfurniture')
     'FrenchPack_Psycasts'        = @('vanillaexpanded.vpsycastse')
     'FrenchPack_Odyssey'         = @('vanillaexpanded.gravship', 'vanillaexpanded.vexploratione')
@@ -45,7 +45,7 @@ $subtitles = [ordered]@{
     'FrenchPack_VanillaExpanded' = "S$([char]0xE9)rie Vanilla Expanded"
     'FrenchPack_Alpha'           = "S$([char]0xE9)rie Alpha"
     'FrenchPack_Aoba'            = "Dead Man's Switch, Cinders, Exosuit, Fortifications"
-    'FrenchPack_CeleTech'        = 'CeleTech Arsenal et extensions'
+    'FrenchPack_HighTech'        = 'Haute Technologie'
     'FrenchPack_Progression'     = 'Progression'
     'FrenchPack_Psycasts'        = 'Psycasts'
     'FrenchPack_Odyssey'         = 'Autour du DLC Odyssey'

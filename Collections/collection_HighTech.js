@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - CeleTech » (FrenchPack_CeleTech) : 6 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Haute technologie » (FrenchPack_HighTech) : 10 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -8,7 +8,11 @@
   ["3446237098", "CeleTech Arsenal MKIII"],
   ["3815639158", "CeleTech Arsenal MKIII - Integrated Bionic Organs"],
   ["3529844914", "CeleTech Faction"],
-  ["3503450120", "CeleTech Subsonic Disruptor"]
+  ["3503450120", "CeleTech Subsonic Disruptor"],
+  ["3466051591", "Fray of the Fog"],
+  ["3726804813", "Hacking Expansion: Research Overhaul"],
+  ["3601719516", "Sunset Technology 3"],
+  ["3573344880", "Ushankas Hacking Expansion"]
   ];
   if (!/\/sharedfiles\/managecollection\//.test(location.pathname) || typeof AddSpecifiedChildToCollection !== 'function') {
     console.error('Ouvrir la page « Modifier la collection » (managecollection) en tant que proprietaire.');

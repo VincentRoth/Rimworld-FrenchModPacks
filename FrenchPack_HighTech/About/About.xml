@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <packageId>dibolic.FrenchModsPack.CeleTech</packageId>
-  <name>Traductions françaises - CeleTech</name>
+  <packageId>dibolic.FrenchModsPack.HighTech</packageId>
+  <name>Traductions françaises - Haute technologie</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de CeleTech Arsenal MKIII et de ses extensions. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, CeleTech Arsenal Expanded, CeleTech Arsenal MKIII - Integrated Bionic Organs, CeleTech Faction…
+  <description>Traductions françaises de grands mods de haute technologie : CeleTech Arsenal MKIII et ses extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion. Principaux mods : CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Ushankas Hacking Expansion…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -13,7 +13,11 @@ Mods couverts :
 * CeleTech Arsenal MKIII
 * CeleTech Arsenal MKIII - Integrated Bionic Organs
 * CeleTech Faction
-* CeleTech Subsonic Disruptor</description>
+* CeleTech Subsonic Disruptor
+* Fray of the Fog
+* Hacking Expansion: Research Overhaul
+* Sunset Technology 3
+* Ushankas Hacking Expansion</description>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
@@ -24,8 +28,13 @@ Mods couverts :
     <li>axzero.celetech.integratedorgans</li>
     <li>ianlee.celetechfaction</li>
     <li>tot.celetech.sub.fbs</li>
+    <li>notdvd.fraymod</li>
+    <li>fire.hacking</li>
+    <li>sunsetmoderteam.sunsettechnology3</li>
+    <li>ushanka.hackingexpansion</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
+    <li>joedox.adaptive.storage.framework.fr</li>
     <li>qux.traductions</li>
   </loadAfter>
 </ModMetaData>

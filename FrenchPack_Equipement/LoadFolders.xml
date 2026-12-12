@@ -13,8 +13,6 @@
     <li IfModActive="van.datools">1.7/T/be4c83</li>
     <!-- dubwise.dubsappareltweaks -->
     <li IfModActive="dubwise.dubsappareltweaks">1.7/T/374821</li>
-    <!-- fire.hacking -->
-    <li IfModActive="fire.hacking">1.7/T/d6a41a</li>
     <!-- kikohi.jewelry -->
     <li IfModActive="kikohi.jewelry">1.7/T/fbdd4b</li>
     <!-- gerrymon.mco -->
@@ -53,8 +51,6 @@
     <li IfModActive="lts.ps">1.7/T/db9d4f</li>
     <!-- gerrymon.stylizedslavecollar -->
     <li IfModActive="gerrymon.stylizedslavecollar">1.7/T/a7c52a</li>
-    <!-- sunsetmoderteam.sunsettechnology3 -->
-    <li IfModActive="sunsetmoderteam.sunsettechnology3">1.7/T/86d44c</li>
     <!-- memegoddess.thickarmor -->
     <li IfModActive="memegoddess.thickarmor">1.7/T/1c7318</li>
     <!-- arquebus.thrumboplushie -->
@@ -63,16 +59,12 @@
     <li IfModActive="propickelz.tinkerbench">1.7/T/89b9a4</li>
     <!-- trickity.conversion.staff -->
     <li IfModActive="trickity.conversion.staff">1.7/T/c1efa4</li>
-    <!-- ushanka.hackingexpansion -->
-    <li IfModActive="ushanka.hackingexpansion">1.7/T/d551de</li>
     <!-- prestigespecialistarmours.final -->
     <li IfModActive="prestigespecialistarmours.final">1.7/T/70b7c4</li>
     <!-- honeybadger.wallmountedturretsversiontwo -->
     <li IfModActive="honeybadger.wallmountedturretsversiontwo">1.7/T/2d49af</li>
     <!-- craftableodysseytraps.sentinel -->
     <li IfModActive="craftableodysseytraps.sentinel">1.7/T/ea3a69</li>
-    <!-- ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics + fire.hacking -->
-    <li IfModActive="ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,fire.hacking">1.7/T/0274ad</li>
     <!-- river.tribal.mittens avec ferny.progressionattire -->
     <li IfModActive="river.tribal.mittens" IfModActiveAll="ferny.progressionattire">1.7/T/1e60d9</li>
     <!-- commun zal.heavyweaponsreloading + zal.rocketreloading -->
@@ -89,16 +81,8 @@
     <li IfModActive="river.tribal.mittens" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/56491e</li>
     <!-- vanillaexpanded.vpersonaweaponse avec lyn.magicalconversionstaff -->
     <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e18e4</li>
-    <!-- fire.hacking avec ferny.progressionbionics -->
-    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="ferny.progressionbionics">1.7/T/863d4c</li>
-    <!-- commun fire.hacking + ushanka.hackingexpansion -->
-    <li IfModActive="fire.hacking,ushanka.hackingexpansion">1.7/T/8cf578</li>
-    <!-- fire.hacking sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
-    <li IfModActive="fire.hacking" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/91a9b9</li>
     <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
     <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff">1.7/T/c31837</li>
-    <!-- commun fire.hacking + ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
-    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/c76163</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped">1.7/T/d72eae</li>
     <!-- vanillaexpanded.vwe avec zal.rocketreloading -->
@@ -107,7 +91,5 @@
     <li IfModActive="river.tribal.mittens" IfModActiveAll="cruesoe.progressionlessattire">1.7/T/e23f2a</li>
     <!-- commun danzinagri.configurabledynamiccooldown + pixelbirb.dwc -->
     <li IfModActive="danzinagri.configurabledynamiccooldown,pixelbirb.dwc">1.7/T/f74946</li>
-    <!-- fire.hacking avec cruesoe.progressionlessbionics -->
-    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/fd3bb4</li>
   </v1.7>
 </loadFolders>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <!-- longrange.celetech.shuttleextension -->
+    <li IfModActive="longrange.celetech.shuttleextension">1.7/T/270b77</li>
+    <!-- senselessfearful.celetech.arsenal.expanded -->
+    <li IfModActive="senselessfearful.celetech.arsenal.expanded">1.7/T/8edc88</li>
+    <!-- tot.celetech.mkiii -->
+    <li IfModActive="tot.celetech.mkiii">1.7/T/fb4fcb</li>
+    <!-- axzero.celetech.integratedorgans -->
+    <li IfModActive="axzero.celetech.integratedorgans">1.7/T/0975b2</li>
+    <!-- ianlee.celetechfaction -->
+    <li IfModActive="ianlee.celetechfaction">1.7/T/407260</li>
+    <!-- tot.celetech.sub.fbs -->
+    <li IfModActive="tot.celetech.sub.fbs">1.7/T/14ca4f</li>
+    <!-- notdvd.fraymod -->
+    <li IfModActive="notdvd.fraymod">1.7/T/0d51ea</li>
+    <!-- fire.hacking -->
+    <li IfModActive="fire.hacking">1.7/T/d6a41a</li>
+    <!-- sunsetmoderteam.sunsettechnology3 -->
+    <li IfModActive="sunsetmoderteam.sunsettechnology3">1.7/T/86d44c</li>
+    <!-- ushanka.hackingexpansion -->
+    <li IfModActive="ushanka.hackingexpansion">1.7/T/d551de</li>
+    <!-- ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics + fire.hacking -->
+    <li IfModActive="ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics,fire.hacking">1.7/T/0274ad</li>
+    <!-- fire.hacking avec ferny.progressionbionics -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="ferny.progressionbionics">1.7/T/863d4c</li>
+    <!-- commun fire.hacking + ushanka.hackingexpansion -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion">1.7/T/8cf578</li>
+    <!-- fire.hacking sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="fire.hacking" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/91a9b9</li>
+    <!-- commun fire.hacking + ushanka.hackingexpansion sans cruesoe.progressionlessbionics + ferny.progressionbionics -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModNotActive="cruesoe.progressionlessbionics,ferny.progressionbionics">1.7/T/c76163</li>
+    <!-- fire.hacking avec cruesoe.progressionlessbionics -->
+    <li IfModActive="fire.hacking,ushanka.hackingexpansion" IfModActiveAll="cruesoe.progressionlessbionics">1.7/T/fd3bb4</li>
+  </v1.7>
+</loadFolders>

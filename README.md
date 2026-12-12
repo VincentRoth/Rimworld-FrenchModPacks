@@ -7,7 +7,7 @@ Traductions françaises de 949 mods RimWorld, réparties en 20 mods (un par fami
 | `FrenchPack_VanillaExpanded` | Vanilla Expanded | 162 | Vanilla Genetics Expanded, Vanilla Furniture Expanded - Props and Decor, Vanilla Ideology Expanded - Memes and Structures, Vanilla Factions Expanded - Medieval 2… |
 | `FrenchPack_Alpha` | mods Alpha | 24 | Alpha Animals, Alpha Memes, Alpha Genes, Alpha Prefabs… |
 | `FrenchPack_Aoba` | AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications) | 50 | The Dead Man's Switch, Cinders of the Embergarden, Ancient urban ruins, Ascension Megacorp… |
-| `FrenchPack_CeleTech` | CeleTech | 6 | CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, CeleTech Arsenal Expanded, CeleTech Arsenal MKIII - Integrated Bionic Organs… |
+| `FrenchPack_HighTech` | Haute technologie (ex-CeleTech, 12/12/2026) | 10 | CeleTech Arsenal - Shuttle Extension, CeleTech Arsenal MKIII, Fray of the Fog, Sunset Technology 3, Ushankas Hacking Expansion… |
 | `FrenchPack_Progression` | Progression | 64 | Progression: Arsenal, Character Development, Progression: Furniture, Worldbuilder… |
 | `FrenchPack_Psycasts` | psycasts | 40 | Vanilla Psycasts Expanded, Psycasts², VPE - Mechanitor, Better autocasting for Vanilla Psycasts Expanded… |
 | `FrenchPack_Odyssey` | Odyssey | 46 | Vanilla Gravship Expanded - Chapter 2, Vanilla Gravship Expanded - Chapter 1, Vanilla Landmarks Expanded, Gravship Voyage… |

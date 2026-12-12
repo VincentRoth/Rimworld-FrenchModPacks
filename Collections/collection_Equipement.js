@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 37 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 34 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -10,7 +10,6 @@
   ["3028566550", "Dark Ages : Medieval Tools"],
   ["2296697286", "Dubs Apparel Tweaks"],
   ["3038525914", "Dynamic Weapon Cooldown"],
-  ["3726804813", "Hacking Expansion: Research Overhaul"],
   ["3203280763", "Jewelry"],
   ["3483685923", "Medieval Coastal Outfits"],
   ["735241897", "MendAndRecycle"],
@@ -31,12 +30,10 @@
   ["3589495626", "Spacer Pack - Repackaged"],
   ["3269174665", "Spacer Shields"],
   ["3040600773", "Stylized Slave Collars and Headgears"],
-  ["3601719516", "Sunset Technology 3"],
   ["3531630021", "Thick Armor - Continued"],
   ["2972704114", "Thrumbo Plushie"],
   ["3522976063", "Tinkering Bench and Biohacking Station"],
   ["2890481507", "T\u0027s Conversion Staff"],
-  ["3573344880", "Ushankas Hacking Expansion"],
   ["3246196440", "Vanilla Prestige Specialist Armours Reworked"],
   ["3525168205", "Wall Mounted Turrets Version 2"],
   ["3523918992", "Wasp Trap/Pack + Sentry Trap/Pack"]

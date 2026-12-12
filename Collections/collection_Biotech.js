@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 67 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Biotech (gènes, mécanoïdes, enfants) » (FrenchPack_Biotech) : 66 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -22,7 +22,6 @@
   ["3634476681", "Expensive Mechlink"],
   ["2951046734", "Expertise Augmentation"],
   ["2882398184", "Forien\u0027s Naturalize Genome"],
-  ["3466051591", "Fray of the Fog"],
   ["3016454783", "Gene Extractor Tiers"],
   ["3352773112", "Gene Fabrication"],
   ["3673202834", "Gene Ledger"],

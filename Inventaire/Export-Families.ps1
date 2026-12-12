@@ -31,8 +31,8 @@ $meta = [ordered]@{
         fr = "Traductions françaises de la série Alpha de Sarg Bjornson (hors Alpha Vehicles, rangés avec les véhicules)" }
     Aoba = @{ t = "AOBA (Dead Man's Switch, Cinders, Exosuit, Fortifications)"; en = "French translations for AOBA and Bread MO mods: The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications and their add-ons."
         fr = "Traductions françaises des mods d'AOBA et de (Bread) MO : The Dead Man's Switch, Cinders of the Embergarden, Exosuit Framework, Fortifications, la série « Ancient … », et leurs extensions" }
-    CeleTech = @{ t = 'CeleTech'; en = 'French translations for CeleTech Arsenal MKIII and its extensions.'
-        fr = "Traductions françaises de CeleTech Arsenal MKIII et de ses extensions" }
+    HighTech = @{ t = 'Haute technologie'; en = 'French translations for large high-tech mods: CeleTech Arsenal MKIII and its extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion.'
+        fr = "Traductions françaises de grands mods de haute technologie : CeleTech Arsenal MKIII et ses extensions, Sunset Technology, Fray of the Fog, Ushankas Hacking Expansion" }
     Progression = @{ t = 'Progression'; en = 'French translations for the Progression (ferny) and ProgressionLESS (Cruesoe) series.'
         fr = "Traductions françaises des séries Progression (ferny) et ProgressionLESS (Cruesoe), et des autres mods de ferny" }
     Psycasts = @{ t = 'Psycasts'; en = 'French translations for Vanilla Psycasts Expanded, its paths and other psycast mods.'
@@ -61,6 +61,8 @@ $meta = [ordered]@{
         fr = "Traductions françaises de mods autour de l'idéologie : mèmes, préceptes, styles, rituels" }
     Biomes = @{ t = 'Biomes, plantes et animaux'; en = 'French translations for biome, plant, world and animal mods.'
         fr = "Traductions françaises de mods de biomes, de plantes, du monde et des animaux" }
+    Medieval = @{ t = "Médiéval et fantastique"; en = "French translations for medieval and fantasy mods: Dark Ages, monsters, medieval tools and outfits, magic."
+        fr = "Traductions françaises de mods médiévaux et fantastiques : Dark Ages, bêtes et monstres, outils et tenues médiévales, magie" }
     Interface = @{ t = 'Interface'; en = 'French translations for interface, information and quality-of-life mods.'
         fr = "Traductions françaises de mods d'interface, d'information et de confort de jeu" }
     Other = @{ t = 'Autres mods'; en = 'French translations for various other mods.'

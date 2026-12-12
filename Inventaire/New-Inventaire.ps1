@@ -156,7 +156,7 @@ $series = @(
     [pscustomobject]@{ f = 'Aoba'; re = '^aoba\.deadmanswitch\.'; why = "AOBA : The Dead Man's Switch" }
     [pscustomobject]@{ f = 'Aoba'; re = '^(breadmo\.cinders|xmb\.)'; why = 'AOBA / Bread MO : Cinders of the Embergarden et série « Ancient … »' }
     [pscustomobject]@{ f = 'Alpha'; re = '^sarg\.'; why = 'série Alpha (Sarg)' }
-    [pscustomobject]@{ f = 'CeleTech'; re = 'celetech'; why = 'série CeleTech' }
+    [pscustomobject]@{ f = 'HighTech'; re = 'celetech'; why = 'série CeleTech' }
     [pscustomobject]@{ f = 'Aoba'; re = '^aoba\.'; why = 'AOBA : Fortifications, framework, tentes…' }
     [pscustomobject]@{ f = 'Progression'; re = '^(cruesoe\.progressionless|ferny\.progression)'; why = 'séries ProgressionLESS (Cruesoe) et Progression (ferny)' }
 )
@@ -222,7 +222,7 @@ foreach ($r in $inv) {
     foreach ($k in $dlcKeywords) { if ($r.nom -match $k.re) { $assign[$r.packageId] = $k.f; $reason[$r.packageId] = "thème DLC $($k.f) (nom du mod)"; break } }
 }
 # anciennes familles regroupées
-$renamed = @{ Fortifications = 'Aoba'; DeadManSwitch = 'Aoba'; Exosuit = 'Aoba'; Cinders = 'Aoba'; Genes = 'Biotech'; Implants = 'Medecine' }
+$renamed = @{ Fortifications = 'Aoba'; CeleTech = 'HighTech'; DeadManSwitch = 'Aoba'; Exosuit = 'Aoba'; Cinders = 'Aoba'; Genes = 'Biotech'; Implants = 'Medecine' }
 foreach ($r in $inv) {
     if ($assign[$r.packageId]) { continue }
     $d = $dom[$r.packageId]; $ex = $existing[$r.packageId]

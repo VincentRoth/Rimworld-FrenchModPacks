@@ -3,7 +3,7 @@
   <packageId>dibolic.FrenchModsPack.Biotech</packageId>
   <name>Traductions françaises - Biotech (gènes, mécanoïdes, enfants)</name>
   <author>Dibolic</author>
-  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Fray of the Fog, Childhood Backstories, EBSG Framework, Mechanitor Encounters…
+  <description>Traductions françaises de mods autour du DLC Biotech : gènes et xénotypes, mécanitors et mécanoïdes, enfants. Principaux mods : Apex Mechanoids, Childhood Backstories, EBSG Framework, Mechanitor Encounters, ReSplice: Charmweavers…
 
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
@@ -27,7 +27,6 @@ Mods couverts :
 * Expensive Mechlink
 * Expertise Augmentation
 * Forien's Naturalize Genome
-* Fray of the Fog
 * Gene Extractor Tiers
 * Gene Fabrication
 * Gene Ledger
@@ -98,7 +97,6 @@ Mods couverts :
     <li>futurplanet.expensivemechlink</li>
     <li>statistno1.expertiseaugmentation</li>
     <li>forien.naturalizegenome</li>
-    <li>notdvd.fraymod</li>
     <li>redmattis.geneextractor</li>
     <li>amch.eragon.hcgenefabrication</li>
     <li>zhuma.geneledger</li>
@@ -148,7 +146,6 @@ Mods couverts :
     <li>gege.xenotypexenogerms</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
-    <li>joedox.adaptive.storage.framework.fr</li>
     <li>joedox.azzyh.mechchargerbooster.fr</li>
     <li>joedox.makinglovetomy.warqueenmechwife.allnightlong.fr</li>
     <li>joedox.redmattis.geneextractor.fr</li>
