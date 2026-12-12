@@ -22,6 +22,7 @@ Traductions françaises de 949 mods RimWorld, réparties en 20 mods (un par fami
 | `FrenchPack_Colons` | colons | 39 | Dubs Bad Hygiene, Romance On The Rim, Intimacy - Gender Works, Way Better Romance… |
 | `FrenchPack_Ideologie` | idéologie | 45 | Worksites Expanded, Breeding Ritual, ATH's styles Norse, ATH's style Draconic… |
 | `FrenchPack_Biomes` | biomes, plantes et animaux | 26 | LandingZone, ReGrowth 2, Fabled Cervidae, Biomes! Fossils… |
+| `FrenchPack_Medieval` | Médiéval et fantastique (non publiée : attend Medieval Overhaul) | 5 | Dark Ages : Beasts and Monsters, Dark Ages : Crypts and Tombs, Dark Ages : Medieval Tools, Medieval Coastal Outfits… |
 | `FrenchPack_Interface` | interface | 86 | Pawn Editor Forked, Loading Progress, Modern Notifications, Research Reinvented… |
 | `FrenchPack_Other` | autres mods | 30 | Fray of the Fog, [FSF] FrozenSnowFox Tweaks, Tweaks Galore, EBSG Framework… |
 

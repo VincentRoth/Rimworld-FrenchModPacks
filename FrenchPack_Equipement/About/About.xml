@@ -8,16 +8,13 @@
 Il n'y a rien à configurer : chaque traduction n'est chargée que si le mod correspondant est actif, et seules les entrées réellement traduites remplacent le texte anglais. Placez ce mod après les mods qu'il traduit (il le déclare déjà).
 
 Mods couverts :
-* [LYN] Magical Conversion Staff
 * Anima Gear - Continued
 * ArchotechTools
 * Cat's Boots and Gloves
 * Configurable Dynamic Weapon Cooldown
-* Dark Ages : Medieval Tools
 * Dubs Apparel Tweaks
 * Dynamic Weapon Cooldown
 * Jewelry
-* Medieval Coastal Outfits
 * MendAndRecycle
 * More Persona Traits
 * More Reasonable Mortars
@@ -47,16 +44,13 @@ Mods couverts :
     <li>1.7</li>
   </supportedVersions>
   <loadAfter>
-    <li>lyn.magicalconversionstaff</li>
     <li>xrushha.notdemo.animagear</li>
     <li>tsa.archotechtools</li>
     <li>catlover366.bootsandgloves</li>
     <li>danzinagri.configurabledynamiccooldown</li>
-    <li>van.datools</li>
     <li>dubwise.dubsappareltweaks</li>
     <li>pixelbirb.dwc</li>
     <li>kikohi.jewelry</li>
-    <li>gerrymon.mco</li>
     <li>notfood.mendandrecycle</li>
     <li>arquebus.morepersonatraits</li>
     <li>cn.morereasonablemortars</li>
@@ -84,11 +78,9 @@ Mods couverts :
     <li>craftableodysseytraps.sentinel</li>
     <!-- traductions tierces -->
     <li>bobi.tradfr</li>
-    <li>joedox.gerrymon.mco.fr</li>
     <li>joedox.kikohi.jewelry.fr</li>
     <li>joedox.lts.ps.fr</li>
     <li>joedox.petetimessix.simplesidearms.fr</li>
-    <li>joedox.van.datools.fr</li>
     <li>joedox.vanillamegapack.fr</li>
     <li>qux.traductions</li>
   </loadAfter>

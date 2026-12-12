@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<loadFolders>
+  <v1.7>
+    <!-- lyn.magicalconversionstaff -->
+    <li IfModActive="lyn.magicalconversionstaff">1.7/T/724d4b</li>
+    <!-- van.beasts -->
+    <li IfModActive="van.beasts">1.7/T/058990</li>
+    <!-- van.dacrypts -->
+    <li IfModActive="van.dacrypts">1.7/T/63f7c4</li>
+    <!-- van.datools -->
+    <li IfModActive="van.datools">1.7/T/be4c83</li>
+    <!-- gerrymon.mco -->
+    <li IfModActive="gerrymon.mco">1.7/T/d23254</li>
+    <!-- vanillaexpanded.vpersonaweaponse avec lyn.magicalconversionstaff -->
+    <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e18e4</li>
+    <!-- van.beasts sans dankpyon.medieval.overhaul -->
+    <li IfModActive="van.beasts" IfModNotActive="dankpyon.medieval.overhaul">1.7/T/897112</li>
+    <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
+    <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.Equipement">1.7/T/c31837</li>
+    <!-- van.beasts avec dankpyon.medieval.overhaul -->
+    <li IfModActive="dankpyon.medieval.overhaul" IfModActiveAll="van.beasts">1.7/T/e654c8</li>
+  </v1.7>
+</loadFolders>

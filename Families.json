@@ -2402,10 +2402,6 @@
         "summary":  "French translations for weapon, armour, apparel and equipment mods.",
         "mods":  [
                      {
-                         "packageId":  "lyn.magicalconversionstaff",
-                         "name":  "[LYN] Magical Conversion Staff"
-                     },
-                     {
                          "packageId":  "xrushha.notdemo.animagear",
                          "name":  "Anima Gear - Continued"
                      },
@@ -2422,10 +2418,6 @@
                          "name":  "Configurable Dynamic Weapon Cooldown"
                      },
                      {
-                         "packageId":  "van.datools",
-                         "name":  "Dark Ages : Medieval Tools"
-                     },
-                     {
                          "packageId":  "dubwise.dubsappareltweaks",
                          "name":  "Dubs Apparel Tweaks"
                      },
@@ -2436,10 +2428,6 @@
                      {
                          "packageId":  "kikohi.jewelry",
                          "name":  "Jewelry"
-                     },
-                     {
-                         "packageId":  "gerrymon.mco",
-                         "name":  "Medieval Coastal Outfits"
                      },
                      {
                          "packageId":  "notfood.mendandrecycle",
@@ -2636,10 +2624,6 @@
                      {
                          "packageId":  "lingluo.customizeroomrole",
                          "name":  "Customize Room Role"
-                     },
-                     {
-                         "packageId":  "van.dacrypts",
-                         "name":  "Dark Ages : Crypts and Tombs"
                      },
                      {
                          "packageId":  "romyashi.deeptreasures",
@@ -3726,10 +3710,6 @@
                          "name":  "Choose Where To Land"
                      },
                      {
-                         "packageId":  "van.beasts",
-                         "name":  "Dark Ages : Beasts and Monsters"
-                     },
-                     {
                          "packageId":  "sk.dontleaveit",
                          "name":  "Dont Leave it Behind"
                      },
@@ -3824,6 +3804,34 @@
                      {
                          "packageId":  "memegoddess.usebedrolls",
                          "name":  "Use Bedrolls - Continued"
+                     }
+                 ]
+    },
+    {
+        "folder":  "FrenchPack_Medieval",
+        "packageId":  "dibolic.FrenchModsPack.Medieval",
+        "name":  "Traductions françaises - Médiéval et fantastique",
+        "summary":  "French translations for medieval and fantasy mods: Dark Ages, monsters, medieval tools and outfits, magic.",
+        "mods":  [
+                     {
+                         "packageId":  "lyn.magicalconversionstaff",
+                         "name":  "[LYN] Magical Conversion Staff"
+                     },
+                     {
+                         "packageId":  "van.beasts",
+                         "name":  "Dark Ages : Beasts and Monsters"
+                     },
+                     {
+                         "packageId":  "van.dacrypts",
+                         "name":  "Dark Ages : Crypts and Tombs"
+                     },
+                     {
+                         "packageId":  "van.datools",
+                         "name":  "Dark Ages : Medieval Tools"
+                     },
+                     {
+                         "packageId":  "gerrymon.mco",
+                         "name":  "Medieval Coastal Outfits"
                      }
                  ]
     },

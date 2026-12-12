@@ -1,17 +1,14 @@
-// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 34 mods attendus, generes le 2026-12-12.
+// Collection Steam « Traductions françaises - Armes et équipement » (FrenchPack_Equipement) : 31 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
   const EXPECTED = [
-  ["3402935530", "[LYN] Magical Conversion Staff"],
   ["3545349562", "Anima Gear - Continued"],
   ["3578285173", "ArchotechTools"],
   ["3552813398", "Cat\u0027s Boots and Gloves"],
-  ["3028566550", "Dark Ages : Medieval Tools"],
   ["2296697286", "Dubs Apparel Tweaks"],
   ["3038525914", "Dynamic Weapon Cooldown"],
   ["3203280763", "Jewelry"],
-  ["3483685923", "Medieval Coastal Outfits"],
   ["735241897", "MendAndRecycle"],
   ["2863308112", "More Persona Traits"],
   ["3586669021", "More Reasonable Mortars"],

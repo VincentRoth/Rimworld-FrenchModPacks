@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 35 mods attendus, generes le 2026-12-09.
+// Collection Steam « Traductions françaises - Biomes, plantes et animaux » (FrenchPack_Biomes) : 34 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -13,7 +13,6 @@
   ["2359846788", "BoomMod Expanded"],
   ["2854310627", "Caravan Item Selection Enhanced"],
   ["3537970831", "Choose Where To Land"],
-  ["3472275628", "Dark Ages : Beasts and Monsters"],
   ["3771997038", "Dont Leave it Behind"],
   ["3400548142", "Fabled Cervidae"],
   ["3546441029", "Fuel Economy (Continued)"],

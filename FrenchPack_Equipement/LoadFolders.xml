@@ -1,22 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <loadFolders>
   <v1.7>
-    <!-- lyn.magicalconversionstaff -->
-    <li IfModActive="lyn.magicalconversionstaff">1.7/T/724d4b</li>
     <!-- xrushha.notdemo.animagear -->
     <li IfModActive="xrushha.notdemo.animagear">1.7/T/cc9f39</li>
     <!-- tsa.archotechtools -->
     <li IfModActive="tsa.archotechtools">1.7/T/98ab22</li>
     <!-- catlover366.bootsandgloves -->
     <li IfModActive="catlover366.bootsandgloves">1.7/T/2af575</li>
-    <!-- van.datools -->
-    <li IfModActive="van.datools">1.7/T/be4c83</li>
     <!-- dubwise.dubsappareltweaks -->
     <li IfModActive="dubwise.dubsappareltweaks">1.7/T/374821</li>
     <!-- kikohi.jewelry -->
     <li IfModActive="kikohi.jewelry">1.7/T/fbdd4b</li>
-    <!-- gerrymon.mco -->
-    <li IfModActive="gerrymon.mco">1.7/T/d23254</li>
     <!-- notfood.mendandrecycle -->
     <li IfModActive="notfood.mendandrecycle">1.7/T/a88281</li>
     <!-- arquebus.morepersonatraits -->
@@ -79,8 +73,6 @@
     <li IfModActive="kikohi.jewelry,sandy.rpgstyleinventory.avilmask.revamped,telardo.romanceontherim" IfModNotActive="dibolic.FrenchModsPack.Colons">1.7/T/54cbff</li>
     <!-- river.tribal.mittens sans cruesoe.progressionlessattire + ferny.progressionattire -->
     <li IfModActive="river.tribal.mittens" IfModNotActive="cruesoe.progressionlessattire,ferny.progressionattire">1.7/T/56491e</li>
-    <!-- vanillaexpanded.vpersonaweaponse avec lyn.magicalconversionstaff -->
-    <li IfModActive="vanillaexpanded.vpersonaweaponse" IfModActiveAll="lyn.magicalconversionstaff" IfModNotActive="dibolic.FrenchModsPack.VanillaExpanded">1.7/T/6e18e4</li>
     <!-- trickity.conversion.staff avec lyn.magicalconversionstaff -->
     <li IfModActive="trickity.conversion.staff" IfModActiveAll="lyn.magicalconversionstaff">1.7/T/c31837</li>
     <!-- commun kikohi.jewelry + sandy.rpgstyleinventory.avilmask.revamped -->

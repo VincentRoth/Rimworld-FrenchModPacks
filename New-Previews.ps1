@@ -39,6 +39,7 @@ $sources = [ordered]@{
     'FrenchPack_Ideologie'       = @('godsfathermixtape.worksitesexpanded', 'mx.waymakers', 'anthitei.athsstylenorse.style')
     'FrenchPack_Biomes'          = @('wcb.landingzone', 'regrowth.botr.core', 'scurvyez.fabledcervidae')
     'FrenchPack_Interface'       = @('segaswolf.pawneditor.fork', 'ilyvion.loadingprogress', 'astryl.modernnotifications')
+    'FrenchPack_Medieval'        = @('van.beasts', 'van.dacrypts', 'gerrymon.mco')
     'FrenchPack_Other'           = @('DanZinagri.MMMM.Rebalances.StrongerEnemies', 'frozensnowfox.frozensnowfoxtweaks', 'neronix17.tweaksgalore')
 }
 $subtitles = [ordered]@{
@@ -61,6 +62,7 @@ $subtitles = [ordered]@{
     'FrenchPack_Ideologie'       = "Id$([char]0xE9)ologie"
     'FrenchPack_Biomes'          = 'Biomes, plantes et animaux'
     'FrenchPack_Interface'       = 'Interface'
+    'FrenchPack_Medieval'        = "M$([char]0xE9)di$([char]0xE9)val et fantastique"
     'FrenchPack_Other'           = 'Mods divers'
 }
 function Get-PreviewImage([string]$packageId) {

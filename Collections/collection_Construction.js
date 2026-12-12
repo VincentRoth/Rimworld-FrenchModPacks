@@ -1,4 +1,4 @@
-// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 75 mods attendus, generes le 2026-12-12.
+// Collection Steam « Traductions françaises - Construction et mobilier » (FrenchPack_Construction) : 74 mods attendus, generes le 2026-12-12.
 // A coller dans la console de la page « Modifier la collection » (.../sharedfiles/managecollection/?id=...),
 // connecte en proprietaire. Affiche le diff ; ne modifie rien tant que collectionApply() n'est pas appele.
 (() => {
@@ -25,7 +25,6 @@
   ["3536708812", "Cargo Holds"],
   ["3174950594", "Craftable Animus Stone"],
   ["3596244156", "Customize Room Role"],
-  ["2963826335", "Dark Ages : Crypts and Tombs"],
   ["2971815439", "Deep Treasures"],
   ["2979598490", "EGI Holograms and Projectors"],
   ["2463358089", "Erin\u0027s Decorations"],
