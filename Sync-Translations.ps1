@@ -251,8 +251,10 @@ function Write-FamilyMeta($fam, [string]$famDir) {
     if (-not $summaryFr) { Write-Warning "No French summary for $($fam.folder) in Descriptions.fr.json"; $summaryFr = [string]$fam.summary }
     $desc = "$summaryFr`n`n$($descFr.intro.about)`n`n$($descFr.intro.covered)`n$names"
 
-    # Steam_Description.txt: BBCode text to paste in the Workshop description. The mods are not listed there (limit of
-    # 8,000 bytes): the text links to the Steam collection of the family. The list stays in About.xml, shown by the game.
+    # Steam_Description.txt: BBCode text to paste in the Workshop description. It links to the Steam collection of the family,
+    # and ends with a compact list of the mod names (one paragraph, no links, inside [noparse]: names like "[FSF] ..." stay
+    # literal), so that the Workshop search finds the pack by the name of a translated mod (12/12/2026). Limit of Steam: 8,000
+    # bytes; past it the list is cut with a count of the missing names and a warning (never silently).
     $short = $fam.folder -replace '^FrenchPack_', ''
     $fc = $collCfg.familles.$short
     if (-not $fc) { Write-Warning "$short : pas de texte dans Collections\Descriptions_collections.json, Steam_Description.txt non écrit" }
@@ -261,6 +263,17 @@ function Write-FamilyMeta($fam, [string]$famDir) {
         $steam = [regex]::Replace($steam, '\{COLL:([A-Za-z]+)\}', { param($m) Get-CollectionLink $m.Groups[1].Value })
         $steam = [regex]::Replace($steam, '\{PACK:([A-Za-z]+)\}', { param($m) Get-PackLink $m.Groups[1].Value })
         $steam = [regex]::Replace($steam, "\n{3,}", "`n`n").TrimEnd() + "`n"
+        $list = @($fam.mods | ForEach-Object { ([string]$_.name).Trim() } | Where-Object { $_ } | Sort-Object -Unique)
+        $head = "`n[hr][/hr]`n[h2]Liste des mods traduits[/h2]`n[noparse]"; $tail = "[/noparse]`n"
+        $kept = $list.Count
+        while ($kept -gt 0) {
+            $more = if ($kept -lt $list.Count) { " … et $($list.Count - $kept) autres (voir la collection)" } else { "." }
+            $cand = $steam + $head + (($list[0..($kept - 1)]) -join ", ") + $more + $tail
+            if ($utf8.GetByteCount($cand) -le $SteamMax) { break }
+            $kept--
+        }
+        if ($kept -gt 0) { $steam = $cand }
+        if ($kept -lt $list.Count) { Write-Warning "$short : Steam_Description.txt, liste des mods coupée à $kept sur $($list.Count) (limite de Steam : $SteamMax octets)" }
         $bytes = $utf8.GetByteCount($steam); if ($bytes -gt $SteamMax) { Write-Warning "$short : Steam_Description.txt, $bytes octets (limite de Steam : $SteamMax)" }
         [System.IO.File]::WriteAllText((Join-Path $famDir 'Steam_Description.txt'), $steam, $utf8)
     }
